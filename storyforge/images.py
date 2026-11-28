@@ -69,7 +69,7 @@ def _local(story, scene, scene_index, out_path):
     prompt = ", ".join(p for p in [scene["visual"], people, story.get("style", ""), "cinematic, highly detailed"] if p)
     gen = torch.Generator().manual_seed(story_seed(story) + scene_index)
     img = _local_pipe(prompt=prompt, negative_prompt=None, num_inference_steps=config.LOCAL_IMAGE_STEPS,
-                      guidance_scale=0.0, width=576, height=1024, generator=gen).images[0]
+                      guidance_scale=0.0, width=512, height=896, generator=gen).images[0]
     img.convert("RGB").save(out_path, quality=95)
     state.count_usage("local_images")
     return out_path

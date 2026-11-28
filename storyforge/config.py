@@ -83,7 +83,7 @@ MAX_IMAGES_PER_VIDEO = env_int("MAX_IMAGES_PER_VIDEO", 7)
 # SD-Turbo: Stability AI Community License (free commercial use under $1M/yr revenue).
 LOCAL_IMAGES = env_bool("LOCAL_IMAGES", True)
 LOCAL_IMAGE_MODEL = env("LOCAL_IMAGE_MODEL", "stabilityai/sd-turbo")
-LOCAL_IMAGE_STEPS = env_int("LOCAL_IMAGE_STEPS", 2)
+LOCAL_IMAGE_STEPS = env_int("LOCAL_IMAGE_STEPS", 1)
 
 GITHUB_REPOSITORY = env("GITHUB_REPOSITORY")
 OFFLINE = env_bool("SF_OFFLINE", False)  # local test mode: placeholder images/voice
