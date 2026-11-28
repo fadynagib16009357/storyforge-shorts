@@ -12,6 +12,10 @@ BASE = "https://generativelanguage.googleapis.com/v1beta"
 _model_cache = None
 
 
+def _headers():
+    return {"x-goog-api-key": config.GEMINI_API_KEY or ""}
+
+
 def _pick_model():
     global _model_cache
     if config.GEMINI_MODEL:
@@ -19,7 +23,7 @@ def _pick_model():
     if _model_cache:
         return _model_cache
     try:
-        r = requests.get(f"{BASE}/models", params={"key": config.GEMINI_API_KEY, "pageSize": 200}, timeout=30)
+        r = requests.get(f"{BASE}/models", params={"pageSize": 200}, headers=_headers(), timeout=30)
         r.raise_for_status()
         cands = []
         for m in r.json().get("models", []):
@@ -54,8 +58,7 @@ def generate_json(prompt, system=None, temperature=0.9, retries=3):
         body["systemInstruction"] = {"parts": [{"text": system}]}
     last = None
     for attempt in range(retries):
-        r = requests.post(f"{BASE}/models/{model}:generateContent", params={"key": config.GEMINI_API_KEY},
-                          json=body, timeout=180)
+        r = requests.post(f"{BASE}/models/{model}:generateContent", headers=_headers(), json=body, timeout=180)
         if r.status_code == 429:
             delay = _retry_delay(r)
             if delay is not None and delay <= 90 and attempt < retries - 1:
