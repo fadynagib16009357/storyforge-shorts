@@ -1,0 +1,82 @@
+name: StoryForge Shorts
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour; each run produces/publishes as much as quotas allow
+  workflow_dispatch:
+    inputs:
+      max_videos:
+        description: "Max videos to render this run (blank = no limit)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write   # commit progress (state/) and store videos on a private draft release
+
+concurrency:
+  group: storyforge
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 58
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      UPLOAD_MODE: ${{ vars.UPLOAD_MODE }}
+      FIRST_BATCH_APPROVED: ${{ vars.FIRST_BATCH_APPROVED }}
+      AUDIT_PASSED: ${{ vars.AUDIT_PASSED }}
+      MAX_READY_QUEUE: ${{ vars.MAX_READY_QUEUE }}
+      MIN_MINUTES_BETWEEN_UPLOADS: ${{ vars.MIN_MINUTES_BETWEEN_UPLOADS }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      CF_IMAGE_MODEL: ${{ vars.CF_IMAGE_MODEL }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Anything to do? (quota pauses, queue full)
+        id: plan
+        run: python -m storyforge plan
+
+      - name: Install system tools
+        if: steps.plan.outputs.work == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
+
+      - name: Cache models and packages
+        if: steps.plan.outputs.work == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+          key: sf-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+
+      - name: Install Python packages
+        if: steps.plan.outputs.work == 'true'
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r requirements.txt
+
+      - name: Produce and publish
+        if: steps.plan.outputs.work == 'true'
+        run: python -m storyforge run --budget 45 ${{ inputs.max_videos && format('--max {0}', inputs.max_videos) || '' }}
+
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "storyforge-bot"
+          git config user.email "storyforge-bot@users.noreply.github.com"
+          git add state/
+          if ! git diff --cached --quiet; then
+            git commit -q -m "state: update $(date -u +%FT%TZ) [skip ci]"
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi
