@@ -1,0 +1,108 @@
+"""Narration with Kokoro-82M (Apache-2.0, runs free on CPU) + word-level timestamps for captions.
+
+Emotional delivery is approximated per line: speaking rate, pause length and level change
+with each scene's `delivery` tag (whisper / tense / sad / warm ...).
+"""
+import re
+
+import numpy as np
+
+from . import config
+
+SR = 24000
+DELIVERY = {  # speed multiplier, pause after line (s), gain
+    "calm": (1.00, 0.30, 1.00),
+    "intrigue": (0.97, 0.38, 1.00),
+    "tense": (0.95, 0.42, 1.00),
+    "whisper": (0.90, 0.50, 0.82),
+    "sad": (0.91, 0.48, 0.92),
+    "soft": (0.93, 0.42, 0.90),
+    "warm": (0.97, 0.34, 1.00),
+    "urgent": (1.08, 0.18, 1.05),
+}
+BEAT_PAUSE = {"hook": 0.30, "twist": 0.15, "end": 0.20}
+_pipes = {}
+
+
+def _pipe(voice):
+    from kokoro import KPipeline
+    lang = "b" if voice.startswith("b") else "a"
+    if lang not in _pipes:
+        _pipes[lang] = KPipeline(lang_code=lang, repo_id="hexgrad/Kokoro-82M")
+    return _pipes[lang]
+
+
+def _speakable(text):
+    t = text.replace("—", ", ").replace("…", "... ").replace('"', "")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def synth_line(text, voice, speed):
+    """Returns (audio float32 @24k, [(word, start, end), ...])."""
+    if config.OFFLINE:
+        return _placeholder(text, speed)
+    pipe = _pipe(voice)
+    chunks, words, offset = [], [], 0.0
+    for res in pipe(_speakable(text), voice=voice, speed=speed, split_pattern=None):
+        audio = res.audio.detach().cpu().numpy() if hasattr(res.audio, "detach") else np.asarray(res.audio)
+        toks = getattr(res, "tokens", None) or []
+        for t in toks:
+            st, en = getattr(t, "start_ts", None), getattr(t, "end_ts", None)
+            if st is None or en is None or not re.search(r"\w", t.text):
+                continue
+            words.append((t.text, offset + st, offset + en))
+        chunks.append(audio.astype(np.float32))
+        offset += len(audio) / SR
+    audio = np.concatenate(chunks) if chunks else np.zeros(SR // 2, np.float32)
+    if not words:
+        words = _estimate_words(text, len(audio) / SR)
+    return audio, words
+
+
+def _estimate_words(text, dur):
+    ws = text.split()
+    weights = np.array([len(w) + 2 for w in ws], float)
+    edges = np.concatenate([[0], np.cumsum(weights)]) / weights.sum() * dur
+    return [(w, edges[i], edges[i + 1]) for i, w in enumerate(ws)]
+
+
+def _placeholder(text, speed):
+    """Offline test 'voice': soft syllable-like tones with realistic timing (never published)."""
+    dur = max(1.0, (len(text) / 14.5) / speed)
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    words = _estimate_words(text, dur)
+    env = np.zeros(n, np.float32)
+    for _, a, b in words:
+        i0, i1 = int(a * SR), int(b * SR * 0.92)
+        if i1 > i0:
+            env[i0:i1] = np.hanning(i1 - i0)
+    f0 = 140 + 25 * np.sin(2 * np.pi * 0.7 * t)
+    sig = np.sin(2 * np.pi * np.cumsum(f0) / SR) + 0.4 * np.sin(4 * np.pi * np.cumsum(f0) / SR)
+    return (0.35 * env * sig).astype(np.float32), words
+
+
+def narrate(story, speed_scale=1.0):
+    """Synthesizes the whole story. Returns dict with audio, per-scene timing, and word timings."""
+    voice = story["voice"]
+    pieces, scenes, all_words, cursor = [], [], [], 0.25
+    pieces.append(np.zeros(int(0.25 * SR), np.float32))  # tiny lead-in; hook still starts < 0.3s
+    for i, sc in enumerate(story["scenes"]):
+        spd, pause, gain = DELIVERY.get(sc.get("delivery", "calm"), DELIVERY["calm"])
+        audio, words = synth_line(sc["text"], voice, spd * speed_scale)
+        audio = audio * gain
+        start = cursor
+        pieces.append(audio)
+        cursor += len(audio) / SR
+        all_words += [(w, start + a, start + b, i) for (w, a, b) in words]
+        p = pause + BEAT_PAUSE.get(sc.get("beat"), 0.0)
+        if i + 1 < len(story["scenes"]) and story["scenes"][i + 1].get("beat") == "twist" and sc.get("beat") != "twist":
+            p += 0.35  # dramatic beat before the twist
+        p /= speed_scale
+        pieces.append(np.zeros(int(p * SR), np.float32))
+        scenes.append({"start": start, "speech_end": cursor, "end": cursor + p})
+        cursor += p
+    audio = np.concatenate(pieces)
+    peak = np.max(np.abs(audio)) or 1.0
+    audio = (audio / peak * 0.89).astype(np.float32)
+    return {"audio": audio, "sr": SR, "scenes": scenes, "words": all_words, "duration": len(audio) / SR}

@@ -1,0 +1,89 @@
+"""Animated word-by-word captions (ASS subtitles burned in by ffmpeg/libass)."""
+import re
+
+from . import config
+
+ACCENT = {  # ASS colours are &HBBGGRR
+    "horror": "&H3C3CFF&", "mystery": "&H3CC8FF&", "emotional": "&H7FD4FF&",
+    "psychological": "&HFFD65C&", "scifi": "&HFFE15A&", "lesson": "&H5CE6A0&",
+}
+ACTIVE = "&H00F0FF&"  # bright yellow for the word being spoken
+
+
+def _t(sec):
+    sec = max(0.0, sec)
+    h, rem = divmod(sec, 3600)
+    m, s = divmod(rem, 60)
+    return f"{int(h)}:{int(m):02d}:{s:05.2f}"
+
+
+def _clean(w):
+    w = re.sub(r"[{}\\]", "", w).replace('"', "").replace("“", "").replace("”", "")
+    w = w.strip().rstrip(",;:").replace("—", "")
+    if w.endswith(".") and not w.endswith("..."):
+        w = w[:-1]
+    return w.upper()
+
+
+def chunk_words(words, max_words=3, max_chars=16):
+    chunks, cur = [], []
+    for w in words:
+        text = _clean(w[0])
+        if not text:
+            continue
+        cur.append((text, w[1], w[2], w[0]))
+        joined = " ".join(c[0] for c in cur)
+        if len(cur) >= max_words or len(joined) >= max_chars or re.search(r"[.!?…,—]$", w[0].strip('"”')):
+            chunks.append(cur)
+            cur = []
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+def build_ass(story, words, duration, out_path):
+    accent = ACCENT.get(story.get("mood"), "&H3CC8FF&")
+    emph = set()
+    for sc in story["scenes"]:
+        for e in sc.get("emphasis", []):
+            emph.update(_clean(x) for x in e.split())
+    header = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {config.WIDTH}
+PlayResY: {config.HEIGHT}
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,{config.CAPTION_FONT},96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,4,5,60,60,0,1
+Style: Tag,{config.CAPTION_FONT},40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,4,0,3,10,0,8,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    lines = []
+    chunks = chunk_words([(w, a, b) for (w, a, b, _i) in words])
+    pos = r"\pos(540,1300)"
+    for ci, ch in enumerate(chunks):
+        chunk_end = chunks[ci + 1][0][1] if ci + 1 < len(chunks) else ch[-1][2] + 0.4
+        chunk_end = min(chunk_end, ch[-1][2] + 0.6)
+        for wi, (txt, a, b, _raw) in enumerate(ch):
+            start = a if wi else a - 0.04
+            end = ch[wi + 1][1] if wi + 1 < len(ch) else chunk_end
+            parts = []
+            for wj, (t2, *_r) in enumerate(ch):
+                if wj == wi:
+                    parts.append(r"{\c" + ACTIVE + r"\fscx108\fscy108}" + t2 + r"{\r}")
+                elif t2 in emph:
+                    parts.append(r"{\c" + accent + "}" + t2 + r"{\r}")
+                else:
+                    parts.append(t2)
+            anim = r"\fscx70\fscy70\alpha&H40&\t(0,110,\fscx100\fscy100\alpha&H00&)" if wi == 0 else ""
+            lines.append(f"Dialogue: 0,{_t(start)},{_t(end)},Cap,,0,0,0,,{{{pos}{anim}}}" + " ".join(parts))
+    # Clear fiction label at the start and the end of every video
+    lines.append(f"Dialogue: 1,{_t(0)},{_t(3.2)},Tag,,0,0,0,,{{\\pos(540,230)\\fad(150,400)}}FICTIONAL STORY")
+    lines.append(f"Dialogue: 1,{_t(duration - 2.6)},{_t(duration)},Tag,,0,0,0,,{{\\pos(540,230)\\fad(300,0)}}FICTION • AI-GENERATED VISUALS & VOICE")
+    with open(out_path, "w", encoding="utf-8") as f:
+        f.write(header + "\n".join(lines) + "\n")
+    return out_path
