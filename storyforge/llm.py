@@ -56,9 +56,20 @@ def generate_json(prompt, system=None, temperature=0.9, retries=3):
     }
     if system:
         body["systemInstruction"] = {"parts": [{"text": system}]}
+    if "gemini-3" in model or "latest" in model:
+        body["generationConfig"]["thinkingConfig"] = {"thinkingLevel": "low"}
+    elif "2.5" in model:
+        body["generationConfig"]["thinkingConfig"] = {"thinkingBudget": 512}
     last = None
     for attempt in range(retries):
-        r = requests.post(f"{BASE}/models/{model}:generateContent", headers=_headers(), json=body, timeout=180)
+        try:
+            r = requests.post(f"{BASE}/models/{model}:generateContent", headers=_headers(), json=body, timeout=300)
+        except requests.exceptions.Timeout:
+            last = "timeout"
+            continue
+        if r.status_code == 400 and "thinking" in r.text.lower() and "thinkingConfig" in body["generationConfig"]:
+            body["generationConfig"].pop("thinkingConfig")  # model doesn't support it: retry plainly
+            continue
         if r.status_code == 429:
             delay = _retry_delay(r)
             if delay is not None and delay <= 90 and attempt < retries - 1:
