@@ -44,7 +44,7 @@ def generate(story, scene_index, out_path):
     if until:
         raise QuotaExhausted("cloudflare", until, "still paused")
     url = f"https://api.cloudflare.com/client/v4/accounts/{config.CF_ACCOUNT_ID}/ai/run/{config.CF_IMAGE_MODEL}"
-    payload = {"prompt": prompt, "steps": config.CF_IMAGE_STEPS, "seed": story_seed(story)}  # same seed per story keeps faces/style closer
+    payload = {"prompt": prompt, "steps": config.CF_IMAGE_STEPS}
     for attempt in range(3):
         r = requests.post(url, headers={"Authorization": f"Bearer {config.CF_API_TOKEN}"}, json=payload, timeout=120)
         body = r.text
@@ -55,7 +55,8 @@ def generate(story, scene_index, out_path):
             raise QuotaExhausted("cloudflare", reset, "daily free neurons used")
         if r.status_code >= 500:
             continue
-        r.raise_for_status()
+        if r.status_code >= 400:
+            raise RuntimeError(f"Cloudflare {r.status_code}: {body[:400]}")
         data = r.json()
         b64 = (data.get("result") or {}).get("image")
         if not b64:
