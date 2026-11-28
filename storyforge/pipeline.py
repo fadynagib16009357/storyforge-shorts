@@ -122,6 +122,7 @@ def produce_one(story, resumed=False):
     if problems:
         raise QualityRejected("output failed checks: " + "; ".join(problems))
 
+    _preview_sheet(out, story["id"], meta["duration"])
     sha = hashlib.sha256(out.read_bytes()).hexdigest()
     asset = storage.put(out)
     # also keep a thumbnail-size preview frame for quick review
@@ -143,6 +144,20 @@ def produce_one(story, resumed=False):
     state.save("wip", {})
     shutil.rmtree(wd, ignore_errors=True)
     return out
+
+
+def _preview_sheet(video, story_id, duration):
+    """Six still frames side by side, committed to state/previews/ for quick review in the browser."""
+    import subprocess
+    d = config.STATE_DIR / "previews"
+    d.mkdir(parents=True, exist_ok=True)
+    fps = 6 / max(1.0, duration)
+    try:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video),
+                        "-vf", f"fps={fps:.4f},scale=270:480,tile=6x1", "-frames:v", "1", "-q:v", "4",
+                        str(d / f"{story_id}.jpg")], check=True, timeout=120)
+    except Exception as e:
+        log(f"preview failed: {e}")
 
 
 # ======================= publishing =======================
