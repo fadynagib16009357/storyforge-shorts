@@ -175,6 +175,8 @@ def publish_due():
     if config.UPLOAD_MODE == "public" and flags.get("audit_lock"):
         log("Uploads stopped: YouTube locked an upload to private (API project not audited yet). See STATUS.md.")
         return
+    if not _in_post_window():
+        return
     q = state.queue()
     last = max((state.parse(i["uploaded_at"]) for i in q["items"] if i.get("uploaded_at")), default=None)
     if last and (state.now() - last).total_seconds() < config.MIN_MINUTES_BETWEEN_UPLOADS * 60:
@@ -213,6 +215,15 @@ def publish_due():
         item["asset"] = None
         break  # one upload per run keeps a natural spacing between posts
     state.save_queue(q)
+
+
+def _in_post_window():
+    try:
+        a, b = (int(x) for x in config.POST_WINDOW_UTC.split("-"))
+    except ValueError:
+        return True
+    h = state.now().hour
+    return (a <= h < b) if a < b else (h >= a or h < b)
 
 
 def verify_uploads():

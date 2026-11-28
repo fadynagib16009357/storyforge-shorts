@@ -41,6 +41,22 @@ def chunk_words(words, max_words=3, max_chars=16):
     return chunks
 
 
+def _screen_hook(story):
+    yt = story.get("yt", {})
+    text = yt.get("screen_hook") or re.sub(r"#\w+", "", yt.get("title", "")).strip()
+    text = re.sub(r"[{}\\]", "", text).upper()
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        if len(cur) + len(w) + 1 > 18 and cur:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    if cur:
+        lines.append(cur)
+    return "\\N".join(lines[:3])
+
+
 def build_ass(story, words, duration, out_path):
     accent = ACCENT.get(story.get("mood"), "&H3CC8FF&")
     emph = set()
@@ -57,7 +73,8 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,{config.CAPTION_FONT},96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,4,5,60,60,0,1
-Style: Tag,{config.CAPTION_FONT},40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,4,0,3,10,0,8,60,60,0,1
+Style: Hook,{config.CAPTION_FONT},70,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,1,0,3,14,0,8,80,80,0,1
+Style: Tag,{config.CAPTION_FONT},34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,4,0,3,10,0,8,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -82,7 +99,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             anim = r"\fscx70\fscy70\alpha&H40&\t(0,110,\fscx100\fscy100\alpha&H00&)" if wi == 0 else ""
             lines.append(f"Dialogue: 0,{_t(start)},{_t(end)},Cap,,0,0,0,,{{{pos}{anim}}}" + " ".join(parts))
     # Clear fiction label at the start and the end of every video
-    lines.append(f"Dialogue: 1,{_t(0)},{_t(3.2)},Tag,,0,0,0,,{{\\pos(540,230)\\fad(150,400)}}FICTIONAL STORY")
+    lines.append(f"Dialogue: 1,{_t(0)},{_t(3.2)},Tag,,0,0,0,,{{\\pos(540,200)\\fad(150,400)}}FICTIONAL STORY")
+    hook = _screen_hook(story)
+    if hook:
+        lines.append(f"Dialogue: 2,{_t(0)},{_t(3.0)},Hook,,0,0,0,,{{\\pos(540,290)\\fad(0,300)"
+                     f"\\fscx85\\fscy85\\t(0,150,\\fscx100\\fscy100)}}{hook}")
     lines.append(f"Dialogue: 1,{_t(duration - 2.6)},{_t(duration)},Tag,,0,0,0,,{{\\pos(540,230)\\fad(300,0)}}FICTION • AI-GENERATED VISUALS & VOICE")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(header + "\n".join(lines) + "\n")

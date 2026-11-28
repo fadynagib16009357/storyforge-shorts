@@ -21,10 +21,10 @@ Hard rules:
 - Family-friendly language (no profanity), but written for a general audience, not specifically for children.
 - Plain, vivid spoken English. Short sentences. Every line must move the story.
 Craft rules:
-- Scene 1 is the HOOK: one line under 16 words that creates an irresistible question within the first 2 seconds. No greetings, no "Imagine...", no "Did you know".
+- Scene 1 is the HOOK: one line under 14 words that creates an irresistible question within the first 2 seconds: start mid-action or with a shocking specific fact. No greetings, no "Imagine...", no "Did you know", no "This is the story of".
 - Escalate tension every scene. Plant a clue the twist pays off. No filler.
-- Ending: a surprising twist or an emotionally satisfying payoff in the last 2-3 scenes; the final line should land hard.
-- Total narration 110-130 words across 11-14 scenes (each 4-16 words). Brevity = retention.
+- Ending: a surprising twist or an emotionally satisfying payoff in the last 2-3 scenes; the final line should land hard and, ideally, echo or flip the hook so the video loops naturally and viewers rewatch.
+- Total narration 100-120 words across 10-13 scenes (each 4-15 words), about 45 seconds. Shorter stories keep more viewers to the end, which is what YouTube rewards.
 """
 
 SCHEMA_HINT = {
@@ -44,8 +44,8 @@ SCHEMA_HINT = {
         "beat": "hook|build|twist|end",
         "emphasis": ["1-2 key words from the line to highlight in captions"],
     }],
-    "yt": {"title": "curiosity-driven YouTube title under 70 chars, no clickbait lies, no ALL CAPS",
-           "hook_line": "one-line teaser for the description",
+    "yt": {"title": "curiosity-gap YouTube title under 60 chars with a concrete detail (a number, object or place); must be honest to the story; no ALL CAPS",
+           "hook_line": "one-line teaser for the description", "screen_hook": "3-7 word on-screen headline shown in the first 3 seconds, e.g. 'Never count the 14th step'",
            "hashtags": ["#Shorts", "4-6 relevant hashtags"]},
 }
 

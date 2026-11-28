@@ -70,6 +70,9 @@ AUDIT_PASSED = env_bool("AUDIT_PASSED", False)  # set true once YouTube approves
 FIRST_BATCH_SIZE = env_int("FIRST_BATCH_SIZE", 5)
 MAX_READY_QUEUE = env_int("MAX_READY_QUEUE", 25)
 MIN_MINUTES_BETWEEN_UPLOADS = env_int("MIN_MINUTES_BETWEEN_UPLOADS", 50)
+# Publish only inside this UTC window (start-end hour). Default 15-03 UTC = 10am-10pm US Eastern,
+# when the biggest English-speaking Shorts audience is online. Set "0-24" to post any time.
+POST_WINDOW_UTC = env("POST_WINDOW_UTC", "15-03")
 SYNTHETIC_DISCLOSURE = env_bool("SYNTHETIC_DISCLOSURE", True)
 RUN_BUDGET_MINUTES = env_int("RUN_BUDGET_MINUTES", 45)
 QUALITY_MIN_SCORE = float(env("QUALITY_MIN_SCORE", "8.0"))
