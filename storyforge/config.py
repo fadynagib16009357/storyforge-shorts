@@ -76,6 +76,9 @@ POST_WINDOW_UTC = env("POST_WINDOW_UTC", "15-03")
 SYNTHETIC_DISCLOSURE = env_bool("SYNTHETIC_DISCLOSURE", True)
 RUN_BUDGET_MINUTES = env_int("RUN_BUDGET_MINUTES", 45)
 QUALITY_MIN_SCORE = float(env("QUALITY_MIN_SCORE", "8.0"))
+# Key images generated per video; other scenes reuse them with a different camera angle.
+# 7 -> about 25 videos/day on Cloudflare's free allowance; 13 -> about 13 videos/day (one image per scene).
+MAX_IMAGES_PER_VIDEO = env_int("MAX_IMAGES_PER_VIDEO", 7)
 
 GITHUB_REPOSITORY = env("GITHUB_REPOSITORY")
 OFFLINE = env_bool("SF_OFFLINE", False)  # local test mode: placeholder images/voice

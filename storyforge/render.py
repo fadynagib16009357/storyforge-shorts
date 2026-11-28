@@ -66,15 +66,18 @@ def plan_shots(story, timing, total):
     shots = []
     starts = [0.0] + [s["start"] for s in timing["scenes"][1:]]
     ends = starts[1:] + [total]
+    img_map = story.get("_img_map") or list(range(len(story["scenes"])))
     for i, (a, b) in enumerate(zip(starts, ends)):
         cam = story["scenes"][i]["camera"]
         dur = b - a
+        reused = i > 0 and img_map[i] == img_map[i - 1]
+        v0, v1 = (2, 1) if reused else (0, 1)  # reused image -> start on a different framing
         if dur > 3.6:
             mid = a + dur * 0.55
-            shots.append({"scene": i, "start": a, "end": mid, "move": cam, "variant": 0})
-            shots.append({"scene": i, "start": mid, "end": b, "move": _second_move(cam), "variant": 1})
+            shots.append({"scene": i, "start": a, "end": mid, "move": cam, "variant": v0})
+            shots.append({"scene": i, "start": mid, "end": b, "move": _second_move(cam), "variant": v1})
         else:
-            shots.append({"scene": i, "start": a, "end": b, "move": cam, "variant": 0})
+            shots.append({"scene": i, "start": a, "end": b, "move": cam, "variant": v0})
     return shots
 
 
@@ -86,6 +89,11 @@ def _second_move(cam):
 
 def _shot_params(shot, t):
     (z0, z1), (x0, x1), (y0, y1) = MOVES.get(shot["move"], MOVES["push_in"])
+    if shot["variant"] == 2:  # wide-to-detail on the opposite side: a third distinct angle of the same image
+        z0, z1 = z0 + 0.38, z1 + 0.30
+        off = -0.12 if (shot["scene"] % 2) else 0.12
+        x0, x1 = x0 + off, x1 + off * 0.6
+        y0, y1 = y0 + 0.06, y1 + 0.03
     if shot["variant"] == 1:  # punch-in on a different part of the frame: reads as a new camera angle
         z0, z1 = z0 + 0.22, z1 + 0.22
         off = 0.08 if (shot["scene"] % 2) else -0.08

@@ -53,6 +53,31 @@ def _wip_dir(story):
     return d
 
 
+def _image_map(story):
+    """Pick key scenes (hook, twist, ending + evenly spaced) to get their own image; others reuse the latest one."""
+    n = len(story["scenes"])
+    k = max(1, min(n, config.MAX_IMAGES_PER_VIDEO))
+    keys = {0, n - 1}
+    twist = next((i for i, s in enumerate(story["scenes"]) if s.get("beat") == "twist"), None)
+    if twist is not None:
+        keys.add(twist)
+    step = n / k
+    i = 0.0
+    while len(keys) < k and i < n:
+        keys.add(int(i))
+        i += step
+    for j in range(n):  # top up if rounding left gaps
+        if len(keys) >= k:
+            break
+        keys.add(j)
+    out, cur = [], 0
+    for j in range(n):
+        if j in keys:
+            cur = j
+        out.append(cur)
+    return out
+
+
 def save_wip(story, wd):
     """Persist partially generated assets so a quota pause never loses work."""
     from . import storage
@@ -81,12 +106,15 @@ def produce_one(story, resumed=False):
     if resumed:
         restore_wip(story, wd)
     log(f"producing '{story['title']}' [{story['category']}] voice={story['voice']}")
+    img_map = _image_map(story)
+    story["_img_map"] = img_map
     paths = []
     try:
         for i in range(len(story["scenes"])):
-            p = wd / f"img_{i:02d}.jpg"
+            k = img_map[i]
+            p = wd / f"img_{k:02d}.jpg"
             if not p.exists():
-                images.generate(story, i, p)
+                images.generate(story, k, p)
             paths.append(p)
     except QuotaExhausted:
         save_wip(story, wd)
