@@ -97,8 +97,8 @@ def produce_one(story, resumed=False):
     for _ in range(6):
         nar = tts.narrate(story, speed)
         total = nar["duration"] + 1.4  # short music tail after the last line
-        if total > 58.0 and speed < 1.18:
-            speed = min(1.18, speed * total / 55.5)
+        if total > 58.0 and speed < 1.22:
+            speed = min(1.22, speed * total / 55.5)
         elif total < 41 and speed > 0.88:
             speed = max(0.88, speed * total / 44)
         else:
