@@ -308,9 +308,8 @@ def maybe_analytics():
 def can_produce():
     if ready_count() >= config.MAX_READY_QUEUE:
         return False, f"queue full ({ready_count()} ready)"
-    for svc in ("cloudflare",) if config.CF_API_TOKEN else ():
-        if state.paused_until(svc):
-            return False, f"{svc} paused until {state.paused_until(svc)}"
+    if not config.LOCAL_IMAGES and state.paused_until("cloudflare"):
+        return False, f"cloudflare paused until {state.paused_until('cloudflare')}"
     return True, ""
 
 

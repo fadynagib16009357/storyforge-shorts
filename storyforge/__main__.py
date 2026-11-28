@@ -25,7 +25,7 @@ def plan():
         last = state.parse(state.load("meta", {}).get("analytics_at"))
         if any(i.get("video_id") for i in q) and (not last or (state.now() - last).total_seconds() > 20 * 3600):
             reasons.append("analytics")
-    if len(ready) < config.MAX_READY_QUEUE and not state.paused_until("cloudflare"):
+    if len(ready) < config.MAX_READY_QUEUE and (config.LOCAL_IMAGES or not state.paused_until("cloudflare")):
         seeds_left = any(json.loads(p.read_text())["id"] not in state.stories()["items"]
                          for p in config.SEEDS_DIR.glob("*.json"))
         if seeds_left or state.load("wip", {}).get("story") or not state.paused_until("gemini"):

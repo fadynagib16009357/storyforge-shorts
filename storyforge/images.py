@@ -6,6 +6,7 @@ prompt where they appear, plus one fixed seed per story and a shared style line.
 import base64
 import io
 import json
+import os
 import zlib
 
 import requests
@@ -36,10 +37,46 @@ def story_seed(story):
 
 
 def generate(story, scene_index, out_path):
+    """Cloudflare FLUX while the free daily allowance lasts, then the built-in local model (unlimited)."""
     scene = story["scenes"][scene_index]
-    prompt = build_prompt(story, scene)
-    if config.OFFLINE or not config.CF_API_TOKEN:
+    if config.OFFLINE:
         return _placeholder(story, scene_index, out_path)
+    if config.CF_API_TOKEN and not state.paused_until("cloudflare"):
+        try:
+            return _cloudflare(story, scene, out_path)
+        except QuotaExhausted:
+            pass  # fall through to the local model
+    if not config.LOCAL_IMAGES:
+        raise QuotaExhausted("cloudflare", state.paused_until("cloudflare"), "local images disabled")
+    return _local(story, scene, scene_index, out_path)
+
+
+_local_pipe = None
+
+
+def _local(story, scene, scene_index, out_path):
+    """SD-Turbo running on the GitHub runner's CPU: free, no quota, ~20-60 s per image."""
+    global _local_pipe
+    import torch
+    from diffusers import AutoPipelineForText2Image
+    if _local_pipe is None:
+        torch.set_num_threads(os.cpu_count() or 4)
+        _local_pipe = AutoPipelineForText2Image.from_pretrained(config.LOCAL_IMAGE_MODEL, torch_dtype=torch.float32)
+        _local_pipe.set_progress_bar_config(disable=True)
+    looks = {c["id"]: c["look"] for c in story.get("characters", [])}
+    people = ", ".join(looks[c] for c in scene.get("chars", []) if c in looks)
+    # CLIP reads ~77 tokens: put the scene first, then people, then style
+    prompt = ", ".join(p for p in [scene["visual"], people, story.get("style", ""), "cinematic, highly detailed"] if p)
+    gen = torch.Generator().manual_seed(story_seed(story) + scene_index)
+    img = _local_pipe(prompt=prompt, negative_prompt=None, num_inference_steps=config.LOCAL_IMAGE_STEPS,
+                      guidance_scale=0.0, width=576, height=1024, generator=gen).images[0]
+    img.convert("RGB").save(out_path, quality=95)
+    state.count_usage("local_images")
+    return out_path
+
+
+def _cloudflare(story, scene, out_path):
+    prompt = build_prompt(story, scene)
     until = state.paused_until("cloudflare")
     if until:
         raise QuotaExhausted("cloudflare", until, "still paused")
