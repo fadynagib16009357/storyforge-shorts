@@ -305,3 +305,20 @@ def test_jobs_wait_for_flux_instead_of_local_images(monkeypatch):
     with pytest.raises(QuotaExhausted):
         images.generate({"scenes": [{"visual": "v"}]}, 0, config.WORK_DIR / "x.jpg", allow_local=False)
     assert not called
+
+
+def test_manual_upload_records_links_and_finishes_job():
+    job = jobs.create({"topic": "The Story of Joseph"})
+    jobs.stage_plan(job, time.time() + 600)
+    job.update({"stage": "publish", "status": "held", "assets": {"long": {"file": "l"}, "shorts": [{"n": 1}, {"n": 2}]}})
+    jobs.save(job)
+    for n, url in [(0, "https://youtu.be/AAAAAAAAAAA"), (1, "https://youtube.com/shorts/BBBBBBBBBBB?feature=share"),
+                   (2, "https://studio.youtube.com/video/CCCCCCCCCCC/edit")]:
+        jobs.write_request("manual_uploaded", {"id": job["id"], "n": n, "url": url})
+        jobs.process_requests()
+    j = jobs.load(job["id"])
+    assert j["youtube"]["long"]["video_id"] == "AAAAAAAAAAA"
+    assert [s["video_id"] for s in j["youtube"]["shorts"]] == ["BBBBBBBBBBB", "CCCCCCCCCCC"]
+    assert j["youtube"]["shorts"][0]["related"]["status"] == "manual_required"
+    assert j["status"] == "done" and j["progress"] == 100
+    assert jobs.video_id_from("not a link") is None

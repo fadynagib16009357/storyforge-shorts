@@ -162,7 +162,7 @@ const STAGES=["plan","images","narrate","render_long","thumbnail","shorts","qa",
 const STAGE_NAMES={plan:"Script",images:"Images",narrate:"Voice-over",render_long:"Long video",thumbnail:"Thumbnail",shorts:"Shorts",qa:"Quality check",publish:"Publish",verify:"Verify",done:"Done"};
 const $=s=>document.querySelector(s);
 const store={get:(k,d="")=>{try{return localStorage.getItem("sf_"+k)??d}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem("sf_"+k,v)}catch(e){}},del:k=>{try{localStorage.removeItem("sf_"+k)}catch(e){}}};
-let S={repo:"",branch:"main",token:"",index:null,current:null,channel:null,flags:{},vars:{}};
+let S={repo:"",branch:"main",token:"",index:null,current:null,channel:null,flags:{},vars:{},kits:{},assets:null};
 
 function guessRepo(){const h=location.hostname,p=location.pathname.split("/").filter(Boolean);
   if(h.endsWith(".github.io")&&p.length)return h.split(".")[0]+"/"+p[0];return ""}
@@ -234,12 +234,40 @@ async function renderCurrent(){
    ${stageChips(job)}${videoLinks(job)}${controlsFor(job)}${errs}
    ${warns?`<details><summary>Warnings</summary><ul class="small">${warns}</ul></details>`:""}
    ${detail?`<details ${job.status==="running"?"open":""}><summary>Production log</summary><div class="log">${esc((detail.log||[]).slice(-40).join("\n"))}</div></details>`:""}
-   ${detail&&detail.upload_kit&&job.status==="held"?kitHtml(detail.upload_kit):""}`;
+   ${["held","done","blocked"].includes(job.status)?kitHtml(job):""}`;
 }
-function kitHtml(k){return `<details class="kit"><summary>Upload kit (titles &amp; descriptions to paste)</summary>
-  <label>Long video title</label><input readonly value="${esc(k.long.title)}"><label>Description</label><textarea readonly>${esc(k.long.description)}</textarea>
-  <label>Tags</label><input readonly value="${esc(k.long.tags)}">
-  ${k.shorts.map(s=>`<label>Short ${s.n} title</label><input readonly value="${esc(s.title)}"><label>Short ${s.n} description</label><textarea readonly>${esc(s.description)}</textarea><p class="small muted">${esc(s.related_video)}</p>`).join("")}</details>`}
+function mb(b){return b?` (${Math.round(b/1e6)} MB)`:""}
+function longIdOf(job){return job.long&&job.long.video_id||""}
+function kitHtml(job){const k=job.upload_kit;if(!k)return"";S.kits[job.id]={kit:k,job};
+  const A=S.assets||{};const longDone=job.long&&job.long.video_id;const done=n=>(job.short_videos||[]).find(x=>x.n===n&&x.video_id);
+  const dl=(file,label)=>A[file]?`<a class="btn small" href="${esc(A[file].url)}" target="_blank" rel="noopener">⬇ ${label}${mb(A[file].size)}</a>`:(file?`<a class="btn small" href="https://github.com/${S.repo}/releases" target="_blank" rel="noopener">⬇ ${label} (Releases page)</a>`:"");
+  const row=(n,label,file,thumb,isDone)=>`<div class="note ${isDone?"ok":""} small" style="border-left-width:3px">
+     <div class="flex"><b>${label}</b>${isDone?`<span class="okc">✓ uploaded: <a href="${esc(isDone)}" target="_blank" rel="noopener">${esc(isDone)}</a></span>`:""}</div>
+     <div class="actions" style="margin-top:8px">${dl(file,"Video")}${thumb?`<a class="btn small" href="${rawUrl(thumb)}" target="_blank" rel="noopener" download>⬇ Thumbnail</a>`:""}
+       <button class="btn small" onclick="copyKit('${job.id}',${n},'title')">Copy title</button>
+       <button class="btn small" onclick="copyKit('${job.id}',${n},'description')">Copy description</button>
+       ${n===0?`<button class="btn small" onclick="copyKit('${job.id}',0,'tags')">Copy tags</button>`:""}</div>
+     ${isDone?"":`<div class="flex" style="margin-top:8px"><input id="u_${job.id}_${n}" placeholder="After uploading, paste the video's YouTube link here" style="flex:1;min-width:220px"><button class="btn small primary" onclick="saveLink('${job.id}',${n})">Save link</button></div>`}
+     ${n>0&&!isDone?`<p class="muted" style="margin:6px 0 0">In Studio's upload screen, under <b>Related video</b>, pick “${esc(k.long.title)}”.</p>`:""}</div>`;
+  return `<details class="kit" ${job.status==="held"?"open":""}><summary><b>Upload to YouTube yourself</b> (until the API audit is approved)</summary>
+   <ol class="small" style="margin:8px 0"><li>Download a video ⬇, then open <a href="https://www.youtube.com/upload" target="_blank" rel="noopener">YouTube upload</a> and drop the file in.</li>
+   <li>Paste the title and description with the copy buttons. Under <b>Altered content</b>, choose <b>Yes</b> (AI-generated). Upload the thumbnail for the long video.</li>
+   <li>Paste the video's link here and press <b>Save link</b>. Do the <b>long video first</b>: the Shorts' descriptions then link to it automatically.</li></ol>
+   ${row(0,"Long video · "+esc(k.long.title),k.long.file,k.long.thumbnail,longDone&&job.long.url)}
+   ${k.shorts.map(x=>row(x.n,"Short "+x.n+" · "+esc(x.title),x.file,null,done(x.n)&&done(x.n).url)).join("")}</details>`}
+async function copyKit(id,n,field){const {kit,job}=S.kits[id];let t;
+  if(n===0)t=field==="tags"?kit.long.tags:kit.long[field];
+  else{const x=kit.shorts.find(s=>s.n===n);t=x[field];if(field==="title"&&!/#shorts/i.test(t))t+=" #Shorts";
+    const lid=longIdOf(job)||((document.querySelector(`#u_${id}_0`)||{}).value||"").match(/([A-Za-z0-9_-]{11})(?:[?&/].*)?$/)?.[1];
+    if(field==="description")t=lid?t.replaceAll("LONG_VIDEO_ID",lid):t.replace(/\n?https:\/\/youtu\.be\/LONG_VIDEO_ID\n?/,"\n")}
+  try{await navigator.clipboard.writeText(t);toast("Copied "+field+".")}catch(e){prompt("Copy this:",t)}}
+async function saveLink(id,n){const v=(document.querySelector(`#u_${id}_${n}`)||{}).value||"";
+  if(!/([A-Za-z0-9_-]{11})/.test(v)){toast("Paste the YouTube link of the video first.");return}
+  try{await request("manual_uploaded",{id,n,url:v.trim()});toast("Saved. It shows here within a minute or two.");setTimeout(refresh,5000)}catch(e){if(e.message!=="no token")toast("Failed: "+e.message)}}
+window.copyKit=copyKit;window.saveLink=saveLink;
+async function loadAssets(){if(!S.token||S.assets)return;try{const rels=await gh(`/repos/${S.repo}/releases?per_page=20`);
+  const r=rels.find(x=>x.name==="StoryForge video queue")||rels.find(x=>x.draft);const m={};
+  ((r&&r.assets)||[]).forEach(a=>m[a.name]={url:a.browser_download_url,size:a.size});S.assets=m}catch(e){S.assets={}}}
 
 function renderHistory(){
   const jobs=(S.index&&S.index.jobs)||[];
@@ -249,7 +277,7 @@ function renderHistory(){
      <div class="small muted">${new Date(j.created).toLocaleString()} · ${esc(j.profile)} · ${j.long_minutes} min + ${j.shorts} Shorts · ${esc(j.detail)}</div>
      ${videoLinks(j)}${(j.errors||[]).length?`<div class="small err">Last error: ${esc(j.errors[j.errors.length-1].message)}</div>`:""}
      ${(j.warnings||[]).length?`<details><summary>${j.warnings.length} warning(s)</summary><ul class="small">${j.warnings.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></details>`:""}
-     ${controlsFor(j)}</div></div>`).join(""):'<p class="muted">No jobs yet.</p>';
+     ${controlsFor(j)}${S.current&&S.current.id===j.id?"":j.upload_kit&&!(j.long&&j.long.video_id&&(j.short_videos||[]).length>=(j.files.shorts||[]).length)?kitHtml(j):""}</div></div>`).join(""):'<p class="muted">No jobs yet.</p>';
 }
 function renderChannel(){
   const c=S.channel;$("#connPill").textContent=c?("● "+c.title):"YouTube: not checked yet";$("#connPill").className="pill "+(c?"done":"");
@@ -260,6 +288,7 @@ async function refresh(){
   if(!S.repo){$("#current").innerHTML='<p class="muted">Set your repository in <a href="#" onclick="showTab(\'settings\');return false">Settings</a>.</p>';return}
   try{S.index=await readJSON("state/jobs/index.json")||{jobs:[]};S.channel=await readJSON("state/channel.json");S.flags=await readJSON("state/flags.json")||{};
     $("#updated").textContent=S.index.updated?"updated "+ago(S.index.updated):"";
+    await loadAssets();
     await renderCurrent();renderHistory();renderChannel();
   }catch(e){$("#updated").textContent="could not load: "+e.message}
 }

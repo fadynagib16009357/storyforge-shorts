@@ -95,6 +95,7 @@ def summary(job):
                   "shorts": [s.get("file") for s in job.get("assets", {}).get("shorts", [])]},
         "errors": job.get("errors", [])[-3:], "warnings": job.get("warnings", [])[-8:],
         "qa": job.get("qa"),
+        "upload_kit": job.get("upload_kit") if job["status"] in ("held", "done", "blocked") else None,
     }
 
 
@@ -166,6 +167,14 @@ def create(opts):
     return job
 
 
+def video_id_from(url):
+    url = (url or "").strip()
+    m = re.search(r"(?:youtu\.be/|/shorts/|[?&]v=|/video/|/live/)([A-Za-z0-9_-]{11})", url)
+    if m:
+        return m.group(1)
+    return url if re.fullmatch(r"[A-Za-z0-9_-]{11}", url) else None
+
+
 def write_request(action, payload):
     d = config.STATE_DIR / "requests"
     d.mkdir(parents=True, exist_ok=True)
@@ -232,6 +241,33 @@ def handle_request(req):
             job["stage"], job["status"], job["detail"] = frm, "queued", f"Re-making from: {STAGE_LABEL[frm]}"
             job["attempts"] = {}
             log(job, f"redo requested from {frm}")
+    elif a == "manual_uploaded":  # you uploaded a video yourself: record its link (no API upload will happen for it)
+        vid = video_id_from(req.get("url", ""))
+        n = int(req.get("n", 0))
+        if not vid:
+            return f"manual_uploaded: no YouTube video id in {req.get('url')!r}"
+        ytj = job.setdefault("youtube", {"shorts": []})
+        if n == 0:
+            ytj["long"] = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": "uploaded by you",
+                           "uploaded_at": state.iso(), "manual": True}
+            log(job, f"long video uploaded by you: https://youtu.be/{vid}")
+        else:
+            from . import related
+            long_id = (ytj.get("long") or {}).get("video_id")
+            sh = next((x for x in (job.get("plan") or {}).get("shorts", []) if x["n"] == n), {})
+            rec = {"n": n, "video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": "uploaded by you",
+                   "uploaded_at": state.iso(), "title": sh.get("yt", {}).get("title", ""), "manual": True}
+            if long_id:
+                rec["related"] = related.link(vid, long_id, job["plan"]["yt"]["title"])
+            ytj["shorts"] = [x for x in ytj.get("shorts", []) if x.get("n") != n] + [rec]
+            log(job, f"Short {n} uploaded by you: {rec['url']}")
+        want = 1 + len(job.get("assets", {}).get("shorts", []))
+        got = (1 if (ytj.get("long") or {}).get("video_id") else 0) + sum(1 for x in ytj.get("shorts", []) if x.get("video_id"))
+        if got >= want:
+            job["status"], job["stage"], job["progress"] = "done", "done", 100
+            job["detail"] = "All videos uploaded by you"
+        else:
+            job["detail"] = f"{got} of {want} videos uploaded by you"
     elif a == "related_done":
         n = int(req.get("n", 0))
         for s in job.get("youtube", {}).get("shorts", []):
@@ -517,7 +553,7 @@ def stage_render_long(job, deadline):
     import numpy as np
     from . import audio, render_long
     wd = work_dir(job)
-    out = wd / "long.mp4"
+    out = wd / f"{job['id']}-long.mp4"  # unique name: release assets are shared by all jobs
     if job["assets"].get("long"):
         return
     timing = json.loads((wd / "long_timing.json").read_text())

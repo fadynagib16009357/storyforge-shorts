@@ -19,7 +19,8 @@ def test_small_job_renders_long_video_shorts_and_thumbnail(fake_llm, monkeypatch
     assert j["status"] == "held", j["detail"]
     assert j["qa"]["passed"] and not j["qa"]["blocked"]
     wd = config.WORK_DIR / f"job-{j['id']}"
-    meta = render.probe(wd / "long.mp4")
+    meta = render.probe(wd / j["assets"]["long"]["file"])
+    assert j["assets"]["long"]["file"] == f"{j['id']}-long.mp4"
     assert (meta["width"], meta["height"], meta["vcodec"], meta["acodec"]) == (1920, 1080, "h264", "aac")
     assert 3 * 60 * 0.7 <= meta["duration"] <= 3 * 60 * 1.35
     s = render.probe(wd / j["assets"]["shorts"][0]["file"])
