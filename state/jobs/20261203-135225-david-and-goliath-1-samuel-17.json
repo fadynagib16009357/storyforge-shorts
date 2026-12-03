@@ -12,25 +12,31 @@
  "use_seed": true,
  "passage": "",
  "created": "2026-12-03T13:52:25+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "plan",
  "progress": 2,
- "detail": "Retrying the failed step",
+ "detail": "'plan' failed; retrying in the next run",
  "attempts": {
-  "plan": 0
+  "plan": 1
  },
  "errors": [
   {
    "at": "2026-12-03T14:04:46+00:00",
    "stage": "plan",
    "message": "plan failed (attempt 1/3): AttributeError(\"'list' object has no attribute 'get'\")"
+  },
+  {
+   "at": "2026-12-03T14:10:10+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 1/3): QualityRejected('long script has 832 words; expected 1080-1950 for 10 min')"
   }
  ],
  "warnings": [],
  "log": [
   "[2026-12-03T13:52:25+00:00] job created: David and Goliath (1 Samuel 17) (bible, 10 min, 3 Shorts, publish=auto)",
   "[2026-12-03T14:04:46+00:00] plan failed (attempt 1/3): AttributeError(\"'list' object has no attribute 'get'\")",
-  "[2026-12-03T14:09:13+00:00] retry requested at stage plan"
+  "[2026-12-03T14:09:13+00:00] retry requested at stage plan",
+  "[2026-12-03T14:10:10+00:00] plan failed (attempt 1/3): QualityRejected('long script has 832 words; expected 1080-1950 for 10 min')"
  ],
  "assets": {
   "shorts": []
@@ -38,7 +44,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-03T14:09:13+00:00",
+ "updated": "2026-12-03T14:10:10+00:00",
  "plan_steps": {
   "research": {
    "text": "(Wikipedia unavailable: research request failed: https://en.wikipedia.org/w/api.php: HTTP 429)",
@@ -194,7 +200,7 @@
     "sfx": "none"
    },
    {
-    "text": "Every morning and every evening, psychological warfare shatters the quiet. A giant steps out.",
+    "text": "Every morning and evening, the towering champion steps forward to issue his arrogant challenge across the valley.",
     "scripture": "",
     "intro": "",
     "visual": "A massive figure in heavy bronze armor standing defiantly on the rocky valley floor, casting a long shadow",
@@ -222,7 +228,7 @@
   ],
   "chapter_1": [
    {
-    "text": "Twice a day, morning and evening, the silence of the valley is broken. A figure steps from the Philistine camp.",
+    "text": "The massive warrior calls out to the Israelite ranks, demanding anyone brave enough to face him in single combat.",
     "scripture": "",
     "intro": "",
     "visual": "A massive warrior in heavy bronze armor emerging from a military tent camp in a rocky valley, low afternoon sun casting long shadows",
@@ -264,7 +270,7 @@
     "sfx": "none"
    },
    {
-    "text": "Across the ravine, King Saul and the Israelite army watch in silence. Terror grips every soldier.",
+    "text": "King Saul and the soldiers watch from the hillside, paralyzed by fear whenever the giant's voice echoes.",
     "scripture": "",
     "intro": "",
     "visual": "A line of Israelite soldiers in leather armor holding bronze shields, their faces pale with fear as they peer over a ridge",
@@ -460,7 +466,7 @@
   ],
   "chapter_4": [
    {
-    "text": "King Saul offers his own heavy bronze armor and sword to the young shepherd. But the gear is far too large and untested.",
+    "text": "The king's heavy bronze armor drags the youth down. He knows he cannot move or fight effectively in it.",
     "scripture": "",
     "intro": "",
     "visual": "David standing inside a royal tent, wearing a massive, oversized bronze breastplate that drags on the dirt floor, looking down with slight amusement",
@@ -641,6 +647,1851 @@
     "delivery": "calm",
     "sfx": "boom"
    }
-  ]
+  ],
+  "chapter_6": [
+   {
+    "text": "The giant falls, and the Philistine line breaks in sudden, absolute terror.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Armored warriors turning in frantic flight across a dusty valley floor, dropping heavy shields and spears",
+    "environment": "Elah Valley, bright afternoon sun, thick dust clouds",
+    "composition": "wide landscape shot",
+    "chars": [],
+    "camera": "pull_out",
+    "delivery": "tense",
+    "sfx": "wind"
+   },
+   {
+    "text": "Israel roars with sudden courage and surges forward across the hills in relentless pursuit.",
+    "scripture": "1 Samuel 17:52",
+    "intro": "The Bible records:",
+    "visual": "A vast crowd of Israelite soldiers charging up a grassy hillside with raised swords",
+    "environment": "Judanean hills, bright daylight, scattered olive trees",
+    "composition": "low angle action shot",
+    "chars": [],
+    "camera": "push_in",
+    "delivery": "urgent",
+    "sfx": "boom"
+   },
+   {
+    "text": "The field is won not by bronze or muscle, but by quiet trust in God.",
+    "scripture": "",
+    "intro": "",
+    "visual": "David standing quietly on a ridge holding his wooden staff, looking out over the quieted valley",
+    "environment": "valley ridge, late afternoon golden light, gentle breeze",
+    "composition": "medium profile shot",
+    "chars": [
+     "david"
+    ],
+    "camera": "drift_left",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Every day brings its own towering obstacles—fear, doubt, or sudden hardship.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A lone figure standing before a steep, shadowy mountain path under a vast grey sky",
+    "environment": "rocky mountain pass, overcast day",
+    "composition": "wide establishing shot",
+    "chars": [],
+    "camera": "drift_right",
+    "delivery": "soft",
+    "sfx": "wind"
+   },
+   {
+    "text": "We face them the same way: stepping forward with what we have, trusting the Lord for the victory.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Close-up of a weathered leather shepherd pouch resting on a weathered stone block",
+    "environment": "quiet hillside, warm sunset light",
+    "composition": "close-up",
+    "chars": [],
+    "camera": "push_in",
+    "delivery": "warm",
+    "sfx": "chime"
+   },
+   {
+    "text": "If this journey encouraged you, subscribe for more stories from scripture brought to life.",
+    "scripture": "",
+    "intro": "",
+    "visual": "An open ancient parchment scroll resting on a wooden table next to a small oil lamp",
+    "environment": "simple stone room, warm interior candle glow",
+    "composition": "medium static shot",
+    "chars": [],
+    "camera": "drift_left",
+    "delivery": "calm",
+    "sfx": "none"
+   }
+  ],
+  "review": {
+   "plan": {
+    "title": "The Shepherd and the Giant",
+    "logline": "Discover how a young shepherd boy faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
+    "source": "1 Samuel 17",
+    "characters": [
+     {
+      "id": "david",
+      "name": "David",
+      "look": "young teenager with tousled brown hair, lean and agile build, wearing a simple rough-spun tunic and leather shepherd's pouch, holding a wooden staff"
+     },
+     {
+      "id": "goliath",
+      "name": "Goliath",
+      "look": "towering giant warrior in heavy bronze scale armor and a bronze helmet, carrying a massive spear and shield, stern hardened face"
+     }
+    ],
+    "style_extra": "cinematic lighting, dramatic shadows, ancient Near East landscape, realistic documentary art style, earthy color palette",
+    "chapters": [
+     {
+      "title": "Two Armies Face to Face",
+      "scenes": [
+       {
+        "text": "Two great hosts gather in the rugged hills of Judah, trapped in a silent, punishing stalemate.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Two opposing mountain ridges separated by a wide green valley, dotted with campfires under a pale sky, Valley of Elah, daytime, clear sky, rocky terrain, wide establishing shot",
+        "environment": "Valley of Elah, daytime, clear sky, rocky terrain",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "tense",
+        "sfx": "wind"
+       },
+       {
+        "text": "On one slope, King Saul and the men of Israel brace themselves. Across the ravine, the Philistines wait.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A line of bronze-shielded Israelite soldiers standing resolute on a rocky ridge, Elah Valley ridge, morning light, dusty ground, medium wide shot",
+        "environment": "Elah Valley ridge, morning light, dusty ground",
+        "composition": "medium wide shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Every morning and evening, the towering champion steps forward to issue his arrogant challenge across the valley.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A massive figure in heavy bronze armor standing defiantly on the rocky valley floor, casting a long shadow, Valley floor, harsh midday sun, low angle medium shot",
+        "environment": "Valley floor, harsh midday sun",
+        "composition": "low angle medium shot",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "tilt_up",
+        "delivery": "tense",
+        "sfx": "boom"
+       },
+       {
+        "text": "For forty days, fear grips the ranks of Israel as the champion issues his daily challenge.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Israelite soldiers peering anxiously from behind boulders, watching the valley below, Hillside camp, late afternoon, dusty haze, over-the-shoulder shot",
+        "environment": "Hillside camp, late afternoon, dusty haze",
+        "composition": "over-the-shoulder shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "urgent",
+        "sfx": "heartbeat"
+       }
+      ]
+     },
+     {
+      "title": "The Champion Steps Forward",
+      "scenes": [
+       {
+        "text": "The massive warrior calls out to the Israelite ranks, demanding anyone brave enough to face him in single combat.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A massive warrior in heavy bronze armor emerging from a military tent camp in a rocky valley, low afternoon sun casting long shadows, Elah Valley, late afternoon, dry and dusty with sparse brush, wide establishing shot",
+        "environment": "Elah Valley, late afternoon, dry and dusty with sparse brush",
+        "composition": "wide establishing shot",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "drift_right",
+        "delivery": "tense",
+        "sfx": "wind"
+       },
+       {
+        "text": "For forty days, this champion issues the same defiant challenge, demanding a man to fight him man-to-man.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Goliath standing alone on a rocky ridge, raising a massive bronze shield and shouting across the valley toward the distant enemy line, Elah Valley ridge, bright midday sun, dusty haze, medium shot",
+        "environment": "Elah Valley ridge, bright midday sun, dusty haze",
+        "composition": "medium shot",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "push_in",
+        "delivery": "tense",
+        "sfx": "none"
+       },
+       {
+        "text": "King Saul and the soldiers watch from the hillside, paralyzed by fear whenever the giant's voice echoes.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A line of Israelite soldiers in leather armor holding bronze shields, their faces pale with fear as they peer over a ridge, Mountain ridge opposite the Philistines, bright daylight, wide shot",
+        "environment": "Mountain ridge opposite the Philistines, bright daylight",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "sad",
+        "sfx": "heartbeat"
+       },
+       {
+        "text": "When the giant roars his challenge, the men retreat in panic. No one dares to step forward.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Israelite soldiers turning and stepping backward in fear behind a protective stone barricade, looking down toward the valley floor, Rocky hillside encampment, afternoon, dusty and tense, over-the-shoulder",
+        "environment": "Rocky hillside encampment, afternoon, dusty and tense",
+        "composition": "over-the-shoulder",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "tense",
+        "sfx": "wind"
+       }
+      ]
+     },
+     {
+      "title": "The Shepherd Boy Arrives",
+      "scenes": [
+       {
+        "text": "Jesse loaded his youngest son with provisions. Bread and cheese for the brothers on the front lines.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A young teenager with tousled brown hair packing loaves of bread into a leather sack inside a rustic tent., interior of a modest shepherd's tent, morning light filtering through woven cloth, simple wooden stools and baskets, medium shot",
+        "environment": "interior of a modest shepherd's tent, morning light filtering through woven cloth, simple wooden stools and baskets",
+        "composition": "medium shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "David reached the Israelite camp just as the men were shouting battle cries and running to their positions.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A chaotic military encampment on a dusty hillside with rows of leather tents and armed soldiers rushing toward a valley., arid mountain valley, bright harsh midday sun, dust clouds kicked up by running feet, wide establishing shot",
+        "environment": "arid mountain valley, bright harsh midday sun, dust clouds kicked up by running feet",
+        "composition": "wide establishing shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "delivery": "urgent",
+        "sfx": "wind"
+       },
+       {
+        "text": "He left his supplies with the baggage keeper and ran to the ranks to find his older brothers.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A young shepherd boy weaving quickly through a crowd of nervous soldiers holding bronze shields and spears., mountain ridge overlooking a deep green valley, bright daylight, over-the-shoulder shot",
+        "environment": "mountain ridge overlooking a deep green valley, bright daylight",
+        "composition": "over-the-shoulder shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "pan_right",
+        "delivery": "tense",
+        "sfx": "footsteps"
+       },
+       {
+        "text": "As he talked with them, behold, the champion, the Philistine of Gath, Goliath by name, came up out of the ranks of the Philistines, and said the same words; and David heard them.",
+        "scripture": "1 Samuel 17:23",
+        "intro": "",
+        "visual": "A towering giant warrior in heavy bronze scale armor standing defiantly on a rocky ridge, raising a massive spear toward the sky., rocky valley floor between two opposing mountain ridges, harsh afternoon sun casting long shadows, low angle medium shot",
+        "environment": "rocky valley floor between two opposing mountain ridges, harsh afternoon sun casting long shadows",
+        "composition": "low angle medium shot",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "tilt_up",
+        "delivery": "tense",
+        "sfx": "boom",
+        "ref": "1 Samuel 17:23",
+        "quote": "As he talked with them, behold, the champion, the Philistine of Gath, Goliath by name, came up out of the ranks of the Philistines, and said the same words; and David heard them."
+       },
+       {
+        "text": "While the veteran soldiers trembled and retreated, David listened with a quiet, burning indignation.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A young teenager standing still amid fleeing, frightened soldiers, staring intently across the valley with a firm expression., dusty hillside camp, scattered armor and dropped spears, tense atmosphere, close-up",
+        "environment": "dusty hillside camp, scattered armor and dropped spears, tense atmosphere",
+        "composition": "close-up",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Faith Tested by Doubt",
+      "scenes": [
+       {
+        "text": "Word of the bold young shepherd reaches the royal tent. King Saul calls for David to stand before him.",
+        "scripture": "",
+        "intro": "",
+        "visual": "young David standing inside a grand royal tent before a troubled king, spacious military tent, dim interior lit by oil lamps, evening, medium wide shot",
+        "environment": "spacious military tent, dim interior lit by oil lamps, evening",
+        "composition": "medium wide shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Saul looks down at the youth, seeing only a boy unaccustomed to the grim realities of war.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a rugged military commander looking down with skepticism at a lean youth, camp interior, flickering torchlight, over-the-shoulder shot",
+        "environment": "camp interior, flickering torchlight",
+        "composition": "over-the-shoulder shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "delivery": "tense",
+        "sfx": "none"
+       },
+       {
+        "text": "David does not shrink from the king's gaze. He speaks of protection, recounting how he defended his father's sheep.",
+        "scripture": "",
+        "intro": "",
+        "visual": "David speaking with an earnest expression, holding his wooden staff firmly, royal tent, warm lamplight, medium close-up",
+        "environment": "royal tent, warm lamplight",
+        "composition": "medium close-up",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "David said to Saul: David said to Saul, “Your servant was keeping his father’s sheep; and when a lion or a bear came, and took a lamb out of the flock, I went out after him, and struck him, and rescued it out of his mouth. When he arose against me, I caught him by his beard, and struck him, and killed him.",
+        "scripture": "1 Samuel 17:34-35",
+        "intro": "David said to Saul:",
+        "visual": "a shepherd standing resolute against a dark wilderness background, rocky hills outside the camp, dusk, wide shot",
+        "environment": "rocky hills outside the camp, dusk",
+        "composition": "wide shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "wind",
+        "ref": "1 Samuel 17:34-35",
+        "quote": "David said to Saul, “Your servant was keeping his father’s sheep; and when a lion or a bear came, and took a lamb out of the flock, I went out after him, and struck him, and rescued it out of his mouth. When he arose against me, I caught him by his beard, and struck him, and killed him."
+       },
+       {
+        "text": "Convinced of his courage, Saul dresses the young shepherd in heavy royal armor and places a bronze helmet upon his head.",
+        "scripture": "",
+        "intro": "",
+        "visual": "polished metal armor pieces resting on a wooden stand inside a tent, armory tent, torchlit, close-up",
+        "environment": "armory tent, torchlit",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "pan_down",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "The iron and bronze weigh heavily on the boy's frame. He tries to walk, but the gear is completely unfamiliar.",
+        "scripture": "",
+        "intro": "",
+        "visual": "David struggling under the weight of oversized metal armor, holding his wooden staff, tent interior, dusty light, full body shot",
+        "environment": "tent interior, dusty light",
+        "composition": "full body shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_left",
+        "delivery": "tense",
+        "sfx": "none"
+       },
+       {
+        "text": "He tells the king the truth. He cannot go with these heavy weapons, because he has never tested them.",
+        "scripture": "",
+        "intro": "",
+        "visual": "David removing the heavy bronze helmet, setting it down on the dirt floor, tent floor, warm light, medium shot",
+        "environment": "tent floor, warm light",
+        "composition": "medium shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Five Smooth Stones",
+      "scenes": [
+       {
+        "text": "The king's heavy bronze armor drags the youth down. He knows he cannot move or fight effectively in it.",
+        "scripture": "",
+        "intro": "",
+        "visual": "David standing inside a royal tent, wearing a massive, oversized bronze breastplate that drags on the dirt floor, looking down with slight amusement, military tent interior, daytime, soft filtered light, medium shot",
+        "environment": "military tent interior, daytime, soft filtered light",
+        "composition": "medium shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "David strips off the royal equipment. He chooses simplicity instead, trusting what he knows best.",
+        "scripture": "",
+        "intro": "",
+        "visual": "David stepping out of a military tent into the bright sunlight, holding his simple wooden staff and leather pouch, army camp, bright midday sun, dusty ground, wide shot",
+        "environment": "army camp, bright midday sun, dusty ground",
+        "composition": "wide shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "pull_out",
+        "delivery": "tense",
+        "sfx": "wind"
+       },
+       {
+        "text": "He walks down to the dry streambed running through the valley floor. The ground is littered with water-worn pebbles.",
+        "scripture": "",
+        "intro": "",
+        "visual": "David kneeling by a shallow, dry brook bed, his fingers sifting through smooth, rounded river stones, dry valley stream, afternoon sun, dusty rocks, close-up",
+        "environment": "dry valley stream, afternoon sun, dusty rocks",
+        "composition": "close-up",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "The Bible records his preparation: He took his staff in his hand, and chose for himself five smooth stones out of the brook, and put them in the pouch of his shepherd’s bag which he had. His sling was in his hand; and he came near to the Philistine.",
+        "scripture": "1 Samuel 17:40",
+        "intro": "The Bible records his preparation:",
+        "visual": "close-up of hands placing a smooth, grey river stone into a weathered leather pouch, stream bank, bright natural light, extreme close-up",
+        "environment": "stream bank, bright natural light",
+        "composition": "extreme close-up",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_left",
+        "delivery": "soft",
+        "sfx": "none",
+        "ref": "1 Samuel 17:40",
+        "quote": "He took his staff in his hand, and chose for himself five smooth stones out of the brook, and put them in the pouch of his shepherd’s bag which he had. His sling was in his hand; and he came near to the Philistine."
+       },
+       {
+        "text": "With his sling in hand and his staff for support, he steps forward to face the champion of Gath.",
+        "scripture": "",
+        "intro": "",
+        "visual": "David walking with quiet determination across the open grass toward the distant valley, holding his wooden staff and leather sling, open valley floor, afternoon, clear sky, wide tracking shot",
+        "environment": "open valley floor, afternoon, clear sky",
+        "composition": "wide tracking shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "pan_right",
+        "delivery": "urgent",
+        "sfx": "footsteps"
+       },
+       {
+        "text": "His confidence does not rest in bronze or iron, but in the living God who protects His people.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Low angle shot of David walking forward with steady resolve against a wide, open horizon, valley battlefield, wide open space, warm sunlight, low angle",
+        "environment": "valley battlefield, wide open space, warm sunlight",
+        "composition": "low angle",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "wind"
+       }
+      ]
+     },
+     {
+      "title": "The Clash in the Valley",
+      "scenes": [
+       {
+        "text": "Goliath looks down at the young shepherd approaching the line. The giant scoffs, seeing only a boy with a staff.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A towering giant warrior in heavy bronze scale armor looking down with scorn, wide low-angle shot, Elah valley floor, dusty earth, harsh midday sunlight, low angle medium shot",
+        "environment": "Elah valley floor, dusty earth, harsh midday sunlight",
+        "composition": "low angle medium shot",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "push_in",
+        "delivery": "tense",
+        "sfx": "wind"
+       },
+       {
+        "text": "The Philistine curses David by his gods, mocking his youth and his simple equipment.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A massive bronze helmet and raised spear against a pale sky, tight framing, dusty battlefield, open air, bright sun, close-up",
+        "environment": "dusty battlefield, open air, bright sun",
+        "composition": "close-up",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "drift_left",
+        "delivery": "urgent",
+        "sfx": "none"
+       },
+       {
+        "text": "David answered the Philistine: Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of Yahweh of Armies, the God of the armies of Israel, whom you have defied.",
+        "scripture": "1 Samuel 17:45",
+        "intro": "David answered the Philistine:",
+        "visual": "A lean teenager in a simple tunic holding a wooden staff, standing tall in an open valley, arid valley floor, scattered stones, clear blue sky, wide shot",
+        "environment": "arid valley floor, scattered stones, clear blue sky",
+        "composition": "wide shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none",
+        "ref": "1 Samuel 17:45",
+        "quote": "Then David said to the Philistine, “You come to me with a sword, with a spear, and with a javelin; but I come to you in the name of Yahweh of Armies, the God of the armies of Israel, whom you have defied."
+       },
+       {
+        "text": "The battle does not belong to bronze armor or towering spears. The victory rests in the hands of the Almighty.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A leather pouch held tightly in a young hand, smooth river stones visible, dusty ground, intense daylight, extreme close-up",
+        "environment": "dusty ground, intense daylight",
+        "composition": "extreme close-up",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "heartbeat"
+       },
+       {
+        "text": "David runs quickly toward the battle line, reaches into his pouch, and pulls out a single smooth stone.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A young shepherd running forward across dusty terrain, leather sling spinning in motion, valley floor, dry grass, midday sun, action shot",
+        "environment": "valley floor, dry grass, midday sun",
+        "composition": "action shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "pan_right",
+        "delivery": "urgent",
+        "sfx": "whoosh"
+       },
+       {
+        "text": "He lets the sling fly. With astonishing force, the stone leaves the leather strap and cuts through the air.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A blur of motion across an open dusty landscape, bright sunlight glinting off dry earth, Elah valley, open air, midday, wide tracking shot",
+        "environment": "Elah valley, open air, midday",
+        "composition": "wide tracking shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "tense",
+        "sfx": "whoosh"
+       },
+       {
+        "text": "The stone strikes true, hitting the giant squarely in the forehead. The champion falls face down upon the earth.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Heavy bronze armor falling into the dust, kicked up dirt settling in the bright light, battlefield floor, dry earth, harsh sun, wide low angle",
+        "environment": "battlefield floor, dry earth, harsh sun",
+        "composition": "wide low angle",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "boom"
+       }
+      ]
+     },
+     {
+      "title": "Victory and Daily Courage",
+      "scenes": [
+       {
+        "text": "The giant falls, and the Philistine line breaks in sudden, absolute terror.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Armored warriors turning in frantic flight across a dusty valley floor, dropping heavy shields and spears, Elah Valley, bright afternoon sun, thick dust clouds, wide landscape shot",
+        "environment": "Elah Valley, bright afternoon sun, thick dust clouds",
+        "composition": "wide landscape shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "tense",
+        "sfx": "wind"
+       },
+       {
+        "text": "The Bible records: The men of Israel and of Judah arose and shouted, and pursued the Philistines as far as Gai and to the gates of Ekron. The wounded of the Philistines fell down by the way to Shaaraim, even to Gath and to Ekron.",
+        "scripture": "1 Samuel 17:52",
+        "intro": "The Bible records:",
+        "visual": "A vast crowd of Israelite soldiers charging up a grassy hillside with raised swords, Judanean hills, bright daylight, scattered olive trees, low angle action shot",
+        "environment": "Judanean hills, bright daylight, scattered olive trees",
+        "composition": "low angle action shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "urgent",
+        "sfx": "boom",
+        "ref": "1 Samuel 17:52",
+        "quote": "The men of Israel and of Judah arose and shouted, and pursued the Philistines as far as Gai and to the gates of Ekron. The wounded of the Philistines fell down by the way to Shaaraim, even to Gath and to Ekron."
+       },
+       {
+        "text": "The field is won not by bronze or muscle, but by quiet trust in God.",
+        "scripture": "",
+        "intro": "",
+        "visual": "David standing quietly on a ridge holding his wooden staff, looking out over the quieted valley, valley ridge, late afternoon golden light, gentle breeze, medium profile shot",
+        "environment": "valley ridge, late afternoon golden light, gentle breeze",
+        "composition": "medium profile shot",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Every day brings its own towering obstacles—fear, doubt, or sudden hardship.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A lone figure standing before a steep, shadowy mountain path under a vast grey sky, rocky mountain pass, overcast day, wide establishing shot",
+        "environment": "rocky mountain pass, overcast day",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "soft",
+        "sfx": "wind"
+       },
+       {
+        "text": "We face them the same way: stepping forward with what we have, trusting the Lord for the victory.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Close-up of a weathered leather shepherd pouch resting on a weathered stone block, quiet hillside, warm sunset light, close-up",
+        "environment": "quiet hillside, warm sunset light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "chime"
+       },
+       {
+        "text": "If this journey encouraged you, subscribe for more stories from scripture brought to life.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An open ancient parchment scroll resting on a wooden table next to a small oil lamp, simple stone room, warm interior candle glow, medium static shot",
+        "environment": "simple stone room, warm interior candle glow",
+        "composition": "medium static shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       }
+      ]
+     }
+    ],
+    "shorts_ideas": [
+     {
+      "angle": "Goliath's intimidating size and armor",
+      "hook": "Just how big was the giant Goliath?"
+     },
+     {
+      "angle": "Why David chose stones instead of armor",
+      "hook": "Why did David take off the king's armor?"
+     },
+     {
+      "angle": "Finding courage in daily struggles",
+      "hook": "How to face your own giants today."
+     }
+    ],
+    "thumbnail": {
+     "visual": "A small young shepherd boy standing bravely facing a towering armored giant in a wide dramatic valley under a stormy sky.",
+     "text": "THE GIANT FALLS",
+     "chars": [
+      "david",
+      "goliath"
+     ]
+    },
+    "sources": [],
+    "review": {
+     "score": 8,
+     "applied": 4,
+     "problems": [
+      "Repetitive and uses modern psychological phrasing.",
+      "Exact duplication of information from scenes 3 and 4.",
+      "Redundant with scenes 1 and 9.",
+      "Redundant with scene 20 and 21."
+     ]
+    },
+    "shorts": [
+     {
+      "angle": "Just how big was the giant Goliath and his terrifying armor?",
+      "scenes": [
+       {
+        "text": "Just how big was the giant Goliath?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 6,
+        "visual": "",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "push_in",
+        "sfx": "boom",
+        "delivery": "intrigue",
+        "beat": "hook",
+        "emphasis": [
+         "big",
+         "Goliath"
+        ]
+       },
+       {
+        "text": "",
+        "scripture": "1 Samuel 17:4-7",
+        "intro": "",
+        "image_from": 6,
+        "visual": "",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "drift_right",
+        "sfx": "drone",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "champion"
+        ]
+       },
+       {
+        "text": "He stood nearly ten feet tall.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 6,
+        "visual": "",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "pan_up",
+        "sfx": "none",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "ten feet tall"
+        ]
+       },
+       {
+        "text": "A mountain of muscle encased in heavy bronze scale armor.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 6,
+        "visual": "",
+        "chars": [
+         "goliath"
+        ],
+        "camera": "push_in",
+        "sfx": "whoosh",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "bronze scale armor"
+        ]
+       },
+       {
+        "text": "His bronze coat alone weighed over one hundred pounds.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A massive pile of heavy bronze fish-scale armor plates resting on the dusty ground, illuminated by harsh sunlight.",
+        "chars": [],
+        "camera": "drift_left",
+        "sfx": "none",
+        "delivery": "intrigue",
+        "beat": "build",
+        "emphasis": [
+         "one hundred pounds"
+        ]
+       },
+       {
+        "text": "The iron head of his spear weighed fifteen pounds by itself.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A thick wooden spear shaft tipped with a massive, gleaming iron spearhead resting against a boulder.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "fifteen pounds"
+        ]
+       },
+       {
+        "text": "No soldier in Israel dared to face this terrifying wall of metal.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 8,
+        "visual": "",
+        "chars": [],
+        "camera": "pull_out",
+        "sfx": "wind",
+        "delivery": "sad",
+        "beat": "twist",
+        "emphasis": [
+         "terrifying wall"
+        ]
+       },
+       {
+        "text": "Yet true courage does not rely on armor.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 27,
+        "visual": "",
+        "chars": [],
+        "camera": "drift_right",
+        "sfx": "chime",
+        "delivery": "calm",
+        "beat": "end",
+        "emphasis": [
+         "true courage"
+        ]
+       },
+       {
+        "text": "The full story is on our channel.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A lone shepherd boy walking toward a wide, sunlit valley holding a simple wooden staff.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "full story"
+        ]
+       }
+      ],
+      "yt": {
+       "title": "Just how big was the giant Goliath?",
+       "hook_line": "Discover the staggering size of the biblical giant Goliath.",
+       "screen_hook": "How Big Was Goliath?",
+       "hashtags": [
+        "#Shorts",
+        "#Bible",
+        "#DavidAndGoliath",
+        "#History"
+       ]
+      }
+     },
+     {
+      "angle": "Why David chose stones over armor",
+      "scenes": [
+       {
+        "text": "Why did David take off the king's armor?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 19,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "sfx": "whoosh",
+        "delivery": "intrigue",
+        "beat": "hook",
+        "emphasis": [
+         "take off",
+         "armor"
+        ]
+       },
+       {
+        "text": "King Saul tried to dress the young shepherd in heavy bronze gear.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 19,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "pan_right",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "heavy bronze gear"
+        ]
+       },
+       {
+        "text": "It was designed for veteran warriors, not a boy.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 20,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_left",
+        "sfx": "none",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "not a boy"
+        ]
+       },
+       {
+        "text": "The iron and bronze weighed him down completely.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 20,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "weighed him down"
+        ]
+       },
+       {
+        "text": "David told Saul he could not walk in them.",
+        "scripture": "1 Samuel 17:39",
+        "intro": "",
+        "image_from": 21,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_right",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "could not walk"
+        ]
+       },
+       {
+        "text": "He had never tested the royal equipment.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 21,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "pan_left",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "never tested"
+        ]
+       },
+       {
+        "text": "So David stripped off the heavy armor.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 23,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "sfx": "whoosh",
+        "delivery": "tense",
+        "beat": "twist",
+        "emphasis": [
+         "stripped off"
+        ]
+       },
+       {
+        "text": "He chose simplicity and what he knew best.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 23,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_left",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "simplicity"
+        ]
+       },
+       {
+        "text": "He gathered five smooth stones from the stream.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 25,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "pan_right",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "five smooth stones"
+        ]
+       },
+       {
+        "text": "True strength isn't found in borrowed weapons.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 27,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "True strength"
+        ]
+       },
+       {
+        "text": "The full story is on our channel.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 37,
+        "visual": "",
+        "chars": [],
+        "camera": "pull_out",
+        "sfx": "chime",
+        "delivery": "calm",
+        "beat": "end",
+        "emphasis": [
+         "full story"
+        ]
+       }
+      ],
+      "yt": {
+       "title": "Why David Rejected the King's Armor",
+       "hook_line": "Why did David take off the king's armor?",
+       "screen_hook": "Why David Dropped the Armor",
+       "hashtags": [
+        "#Shorts",
+        "#DavidAndGoliath",
+        "#Bible",
+        "#Scripture"
+       ]
+      }
+     },
+     {
+      "angle": "How to face your own giants today",
+      "scenes": [
+       {
+        "text": "How do you face the giants standing in your way today?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 38,
+        "visual": "",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "intrigue",
+        "beat": "hook",
+        "emphasis": [
+         "giants",
+         "today"
+        ]
+       },
+       {
+        "text": "Every day brings its own towering obstacles, fear, doubt, or sudden hardship.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 38,
+        "visual": "",
+        "chars": [],
+        "camera": "drift_left",
+        "sfx": "drone",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "towering",
+         "obstacles"
+        ]
+       },
+       {
+        "text": "For forty days, the Philistine champion taunted a terrified Israelite army.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 4,
+        "visual": "",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "forty days",
+         "terrified"
+        ]
+       },
+       {
+        "text": "While veteran soldiers hid, a young shepherd boy stepped forward.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 14,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "pan_right",
+        "sfx": "whoosh",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "shepherd boy",
+         "forward"
+        ]
+       },
+       {
+        "text": "David refused heavy royal armor he had never tested.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 21,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "drift_right",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "royal armor",
+         "tested"
+        ]
+       },
+       {
+        "text": "He chose simplicity instead, trusting what he knew and the God who saved him.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 23,
+        "visual": "",
+        "chars": [
+         "david"
+        ],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "simplicity",
+         "trusting"
+        ]
+       },
+       {
+        "text": "The Bible reminds us where true victory is found.",
+        "scripture": "1 Samuel 17:47",
+        "intro": "",
+        "image_from": null,
+        "visual": "A weathered leather shepherd pouch resting on sunlit stone, soft warm morning light filling the quiet valley.",
+        "chars": [],
+        "camera": "drift_left",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "true victory"
+        ]
+       },
+       {
+        "text": "We face our own daily struggles the same way.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 39,
+        "visual": "",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "daily struggles"
+        ]
+       },
+       {
+        "text": "Stepping forward with what we have, trusting the Lord for the outcome.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 39,
+        "visual": "",
+        "chars": [],
+        "camera": "pull_out",
+        "sfx": "drone",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "trusting",
+         "Lord"
+        ]
+       },
+       {
+        "text": "The full story is on our channel.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 40,
+        "visual": "",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "full story",
+         "channel"
+        ]
+       }
+      ],
+      "yt": {
+       "title": "How to Face Your Own Giants Today",
+       "hook_line": "Confronting daily fear with quiet faith",
+       "screen_hook": "Face Your Giants Today",
+       "hashtags": [
+        "#Shorts",
+        "#Bible",
+        "#Faith",
+        "#Courage",
+        "#DavidAndGoliath"
+       ]
+      }
+     }
+    ],
+    "yt": {
+     "title": "The Shepherd and the Giant: The True Story of David",
+     "description_intro": "Step back into the ancient valley of Elah to witness the true story of David and Goliath. Discover how a young shepherd faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
+     "hashtags": [
+      "#DavidAndGoliath",
+      "#BibleStories",
+      "#Faith"
+     ],
+     "tags": [
+      "David and Goliath",
+      "1 Samuel 17",
+      "Bible story",
+      "David the shepherd",
+      "Goliath the giant",
+      "valley of Elah",
+      "faith and courage",
+      "biblical history",
+      "old testament stories",
+      "story of david"
+     ]
+    },
+    "style": "epic cinematic biblical-era film still, warm golden-hour light, ancient Near East setting, historically plausible clothing and architecture, painterly realism, 35mm, rich earth tones, cinematic lighting, dramatic shadows, ancient Near East landscape, realistic documentary art style, earthy color palette",
+    "voice": "bm_george",
+    "mood": "emotional",
+    "warnings": [
+     "dropped long scripture quote 1 Samuel 17:1-3",
+     "dropped long scripture quote 1 Samuel 17:4-7"
+    ]
+   },
+   "result": {
+    "score": 8,
+    "applied": 4,
+    "problems": [
+     "Repetitive and uses modern psychological phrasing.",
+     "Exact duplication of information from scenes 3 and 4.",
+     "Redundant with scenes 1 and 9.",
+     "Redundant with scene 20 and 21."
+    ]
+   }
+  },
+  "short_0": {
+   "angle": "Just how big was the giant Goliath and his terrifying armor?",
+   "scenes": [
+    {
+     "text": "Just how big was the giant Goliath?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 6,
+     "visual": "",
+     "chars": [
+      "goliath"
+     ],
+     "camera": "push_in",
+     "sfx": "boom",
+     "delivery": "intrigue",
+     "beat": "hook",
+     "emphasis": [
+      "big",
+      "Goliath"
+     ]
+    },
+    {
+     "text": "",
+     "scripture": "1 Samuel 17:4-7",
+     "intro": "",
+     "image_from": 6,
+     "visual": "",
+     "chars": [
+      "goliath"
+     ],
+     "camera": "drift_right",
+     "sfx": "drone",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "champion"
+     ]
+    },
+    {
+     "text": "He stood nearly ten feet tall.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 6,
+     "visual": "",
+     "chars": [
+      "goliath"
+     ],
+     "camera": "pan_up",
+     "sfx": "none",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "ten feet tall"
+     ]
+    },
+    {
+     "text": "A mountain of muscle encased in heavy bronze scale armor.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 6,
+     "visual": "",
+     "chars": [
+      "goliath"
+     ],
+     "camera": "push_in",
+     "sfx": "whoosh",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "bronze scale armor"
+     ]
+    },
+    {
+     "text": "His bronze coat alone weighed over one hundred pounds.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A massive pile of heavy bronze fish-scale armor plates resting on the dusty ground, illuminated by harsh sunlight.",
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "none",
+     "delivery": "intrigue",
+     "beat": "build",
+     "emphasis": [
+      "one hundred pounds"
+     ]
+    },
+    {
+     "text": "The iron head of his spear weighed fifteen pounds by itself.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A thick wooden spear shaft tipped with a massive, gleaming iron spearhead resting against a boulder.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "fifteen pounds"
+     ]
+    },
+    {
+     "text": "No soldier in Israel dared to face this terrifying wall of metal.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 8,
+     "visual": "",
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "wind",
+     "delivery": "sad",
+     "beat": "twist",
+     "emphasis": [
+      "terrifying wall"
+     ]
+    },
+    {
+     "text": "Yet true courage does not rely on armor.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 27,
+     "visual": "",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "chime",
+     "delivery": "calm",
+     "beat": "end",
+     "emphasis": [
+      "true courage"
+     ]
+    },
+    {
+     "text": "The full story is on our channel.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A lone shepherd boy walking toward a wide, sunlit valley holding a simple wooden staff.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "full story"
+     ]
+    }
+   ],
+   "yt": {
+    "title": "Just how big was the giant Goliath?",
+    "hook_line": "Discover the staggering size of the biblical giant Goliath.",
+    "screen_hook": "How Big Was Goliath?",
+    "hashtags": [
+     "#Shorts",
+     "#Bible",
+     "#DavidAndGoliath",
+     "#History"
+    ]
+   }
+  },
+  "short_1": {
+   "angle": "Why David chose stones over armor",
+   "scenes": [
+    {
+     "text": "Why did David take off the king's armor?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 19,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "push_in",
+     "sfx": "whoosh",
+     "delivery": "intrigue",
+     "beat": "hook",
+     "emphasis": [
+      "take off",
+      "armor"
+     ]
+    },
+    {
+     "text": "King Saul tried to dress the young shepherd in heavy bronze gear.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 19,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "pan_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "heavy bronze gear"
+     ]
+    },
+    {
+     "text": "It was designed for veteran warriors, not a boy.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 20,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "drift_left",
+     "sfx": "none",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "not a boy"
+     ]
+    },
+    {
+     "text": "The iron and bronze weighed him down completely.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 20,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "weighed him down"
+     ]
+    },
+    {
+     "text": "David told Saul he could not walk in them.",
+     "scripture": "1 Samuel 17:39",
+     "intro": "",
+     "image_from": 21,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "could not walk"
+     ]
+    },
+    {
+     "text": "He had never tested the royal equipment.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 21,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "pan_left",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "never tested"
+     ]
+    },
+    {
+     "text": "So David stripped off the heavy armor.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 23,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "push_in",
+     "sfx": "whoosh",
+     "delivery": "tense",
+     "beat": "twist",
+     "emphasis": [
+      "stripped off"
+     ]
+    },
+    {
+     "text": "He chose simplicity and what he knew best.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 23,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "drift_left",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "simplicity"
+     ]
+    },
+    {
+     "text": "He gathered five smooth stones from the stream.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 25,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "pan_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "five smooth stones"
+     ]
+    },
+    {
+     "text": "True strength isn't found in borrowed weapons.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 27,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "True strength"
+     ]
+    },
+    {
+     "text": "The full story is on our channel.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 37,
+     "visual": "",
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "chime",
+     "delivery": "calm",
+     "beat": "end",
+     "emphasis": [
+      "full story"
+     ]
+    }
+   ],
+   "yt": {
+    "title": "Why David Rejected the King's Armor",
+    "hook_line": "Why did David take off the king's armor?",
+    "screen_hook": "Why David Dropped the Armor",
+    "hashtags": [
+     "#Shorts",
+     "#DavidAndGoliath",
+     "#Bible",
+     "#Scripture"
+    ]
+   }
+  },
+  "short_2": {
+   "angle": "How to face your own giants today",
+   "scenes": [
+    {
+     "text": "How do you face the giants standing in your way today?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 38,
+     "visual": "",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "intrigue",
+     "beat": "hook",
+     "emphasis": [
+      "giants",
+      "today"
+     ]
+    },
+    {
+     "text": "Every day brings its own towering obstacles, fear, doubt, or sudden hardship.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 38,
+     "visual": "",
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "drone",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "towering",
+      "obstacles"
+     ]
+    },
+    {
+     "text": "For forty days, the Philistine champion taunted a terrified Israelite army.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 4,
+     "visual": "",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "forty days",
+      "terrified"
+     ]
+    },
+    {
+     "text": "While veteran soldiers hid, a young shepherd boy stepped forward.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 14,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "pan_right",
+     "sfx": "whoosh",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "shepherd boy",
+      "forward"
+     ]
+    },
+    {
+     "text": "David refused heavy royal armor he had never tested.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 21,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "royal armor",
+      "tested"
+     ]
+    },
+    {
+     "text": "He chose simplicity instead, trusting what he knew and the God who saved him.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 23,
+     "visual": "",
+     "chars": [
+      "david"
+     ],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "simplicity",
+      "trusting"
+     ]
+    },
+    {
+     "text": "The Bible reminds us where true victory is found.",
+     "scripture": "1 Samuel 17:47",
+     "intro": "",
+     "image_from": null,
+     "visual": "A weathered leather shepherd pouch resting on sunlit stone, soft warm morning light filling the quiet valley.",
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "true victory"
+     ]
+    },
+    {
+     "text": "We face our own daily struggles the same way.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 39,
+     "visual": "",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "daily struggles"
+     ]
+    },
+    {
+     "text": "Stepping forward with what we have, trusting the Lord for the outcome.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 39,
+     "visual": "",
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "drone",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "trusting",
+      "Lord"
+     ]
+    },
+    {
+     "text": "The full story is on our channel.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 40,
+     "visual": "",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "full story",
+      "channel"
+     ]
+    }
+   ],
+   "yt": {
+    "title": "How to Face Your Own Giants Today",
+    "hook_line": "Confronting daily fear with quiet faith",
+    "screen_hook": "Face Your Giants Today",
+    "hashtags": [
+     "#Shorts",
+     "#Bible",
+     "#Faith",
+     "#Courage",
+     "#DavidAndGoliath"
+    ]
+   }
+  },
+  "metadata": {
+   "title": "The Shepherd and the Giant: The True Story of David",
+   "description_intro": "Step back into the ancient valley of Elah to witness the true story of David and Goliath. Discover how a young shepherd faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
+   "hashtags": [
+    "#DavidAndGoliath",
+    "#BibleStories",
+    "#Faith"
+   ],
+   "tags": [
+    "David and Goliath",
+    "1 Samuel 17",
+    "Bible story",
+    "David the shepherd",
+    "Goliath the giant",
+    "valley of Elah",
+    "faith and courage",
+    "biblical history",
+    "old testament stories",
+    "story of david"
+   ]
+  }
  }
 }
