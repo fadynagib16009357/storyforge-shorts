@@ -263,3 +263,24 @@ def test_planner_accepts_other_json_shapes():
     assert planner._obj({"items": [{"text": "c"}]}, "scenes") == [{"text": "c"}]
     assert planner._obj([{"title": "x"}]) == {"title": "x"}
     assert planner._obj("nonsense", "scenes") == [] and planner._obj("nonsense") == {}
+
+
+def test_short_chapters_are_expanded(fake_llm, monkeypatch):
+    from storyforge import llm
+    orig = fake_llm.respond
+    calls = {"expand": 0}
+
+    def respond(prompt, system):
+        if prompt.startswith("Write chapter"):
+            return {"scenes": [fake_llm._scene(i, 20) for i in range(3)]}  # far too short
+        if prompt.startswith("This draft of chapter"):
+            calls["expand"] += 1
+            words = int(prompt.split("must be about ")[1].split()[0])
+            return {"scenes": [fake_llm._scene(i, 21) for i in range(max(3, words // 21))]}
+        return orig(prompt, system)
+    monkeypatch.setitem(llm.OFFLINE_HANDLER, "fn", respond)
+    job = jobs.create({"topic": "Short writer test", "profile": "history", "shorts": 1, "long_minutes": 4, "use_seed": False})
+    plan = planner.make_plan(job, lambda k, v: job["plan_steps"].__setitem__(k, v))
+    assert calls["expand"] == 4
+    words = sum(len(s["text"].split()) for s in planner.all_scenes(plan))
+    assert words >= 4 * 150 * 0.72

@@ -145,7 +145,8 @@ Characters (use these ids; their look is fixed): {json.dumps(ol['characters'], e
 RESEARCH NOTES:
 {brief['text'][:6000]}
 
-Split the narration into scenes of 12-30 words (one image each, about 5-12 seconds).
+Split the narration into scenes of 15-28 words (one image each, about 5-12 seconds).
+Write AT LEAST {max(4, round(ch['words'] / 21))} scenes: the chapter must really reach about {ch['words']} words.
 {scripture_rule}
 Return JSON: {{"scenes": [{{
   "text": "narration for this scene",
@@ -163,7 +164,34 @@ Return JSON: {{"scenes": [{{
     scenes = [x for x in _obj(out, "scenes") if isinstance(x, dict)]
     if len(scenes) < 3:
         raise QualityRejected(f"chapter {idx + 1} returned too few scenes")
+    if scene_words(scenes) < 0.8 * ch["words"]:
+        scenes = expand(job, ol, brief, idx, scenes)
     return scenes
+
+
+def scene_words(scenes):
+    return sum(_words(s.get("text")) + (25 if s.get("scripture") else 0) for s in scenes)
+
+
+def expand(job, ol, brief, idx, scenes):
+    """Models often under-write. Ask once to rewrite the chapter at full length with more scenes."""
+    ch = ol["chapters"][idx]
+    have = scene_words(scenes)
+    need = max(4, round(ch["words"] / 21))
+    prompt = f"""This draft of chapter {idx + 1} ("{ch['title']}") of the video "{ol['title']}" has only {have} words,
+but it must be about {ch['words']} words ({need}+ scenes) to fill the planned running time.
+Rewrite it at full length: keep its order and keep every scripture reference scene, and add the missing events, concrete details,
+context and reflection from the research notes. No filler, no repetition, nothing invented.
+RESEARCH NOTES:
+{brief['text'][:6000]}
+DRAFT: {json.dumps(scenes, ensure_ascii=False)}
+Return JSON {{"scenes": [...]}} with the same scene fields as the draft."""
+    try:
+        out = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.7)
+    except RuntimeError:
+        return scenes
+    longer = [x for x in _obj(out, "scenes") if isinstance(x, dict)]
+    return longer if scene_words(longer) > have else scenes
 
 
 # ---------------------------------------------------------------- step 4: editorial review
@@ -251,6 +279,11 @@ def make_plan(job, save_step):
         key = f"chapter_{i}"
         if key not in steps:
             save_step(key, chapter(job, ol, brief, i))
+        elif scene_words(steps[key]) < 0.8 * ol["chapters"][i]["words"] and f"{key}_x" not in steps:
+            steps[key] = expand(job, ol, brief, i, steps[key])  # chapter saved by an older version: lengthen once
+            for later in [k for k in steps if k == "review" or k.startswith("short_")]:
+                steps.pop(later)  # these depend on the chapter text and scene numbers: redo them
+            save_step(f"{key}_x", True)
     plan = {
         "title": ol.get("title") or job["topic"], "logline": ol.get("logline", ""), "source": ol.get("source", ""),
         "characters": ol["characters"], "style_extra": ol.get("style_extra", ""),
