@@ -12,11 +12,13 @@
  "use_seed": true,
  "passage": "",
  "created": "2026-12-03T13:52:25+00:00",
- "status": "waiting",
+ "status": "running",
  "stage": "images",
  "progress": 40,
- "detail": "Waiting for the free cloudflare quota (resets 2026-12-04 00:05 UTC)",
- "attempts": {},
+ "detail": "Retrying the failed step",
+ "attempts": {
+  "images": 0
+ },
  "errors": [
   {
    "at": "2026-12-03T14:04:46+00:00",
@@ -47,7 +49,10 @@
   "[2026-12-03T14:22:48+00:00] plan ready: 'The Shepherd and the Giant: The True Story of David', 7 chapters, 63 scenes, 1402 words, 3 Shorts",
   "[2026-12-03T14:59:29+00:00] redo requested from images",
   "[2026-12-03T14:59:29+00:00] could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/827530512); missing files will be regenerated",
-  "[2026-12-03T14:59:31+00:00] Waiting for the free cloudflare quota (resets 2026-12-04 00:05 UTC)"
+  "[2026-12-03T14:59:31+00:00] Waiting for the free cloudflare quota (resets 2026-12-04 00:05 UTC)",
+  "[2026-12-03T16:15:34+00:00] backup (on-runner) images allowed for this job",
+  "[2026-12-03T16:15:34+00:00] retry requested at stage images",
+  "[2026-12-03T16:15:35+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [],
@@ -56,7 +61,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-03T14:59:33+00:00",
+ "updated": "2026-12-03T16:15:35+00:00",
  "plan": {
   "title": "The Shepherd and the Giant",
   "logline": "Discover how a young shepherd boy faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
@@ -1558,5 +1563,5 @@
   ]
  },
  "redo_narration": true,
- "retry_after": "2026-12-04T00:05:00+00:00"
+ "allow_local_images": true
 }
