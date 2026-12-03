@@ -29,6 +29,7 @@ on:
 
 permissions:
   contents: write   # commit progress (state/) and store videos on a private draft release
+  actions: write    # start the next run straight away while a topic job still has work
 
 concurrency:
   group: storyforge
@@ -110,4 +111,14 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -q -m "state: update $(date -u +%FT%TZ) [skip ci]"
             for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi
+
+      - name: Continue a topic job in a new run
+        if: always() && steps.plan.outputs.work == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # GitHub runs the hourly schedule only a few times a day, so an unfinished job starts its own next run.
+          if python -m storyforge jobs --has-work; then
+            gh workflow run storyforge.yml --ref "${GITHUB_REF_NAME}" -f action=run && echo "next run started"
           fi

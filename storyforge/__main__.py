@@ -59,7 +59,8 @@ def main():
     rq.add_argument("--mode", default="public")
     rq.add_argument("--n", default="0")
     rq.add_argument("--stage", default="narrate")
-    sub.add_parser("jobs", help="list topic jobs")
+    jl = sub.add_parser("jobs", help="list topic jobs")
+    jl.add_argument("--has-work", action="store_true", help="exit 0 if a job can make progress right now")
     a = ap.parse_args()
     if a.cmd == "request":
         from . import jobs
@@ -76,6 +77,10 @@ def main():
         return
     if a.cmd == "jobs":
         from . import jobs
+        if a.has_work:
+            ok = any(j["status"] in ("queued", "running", "retrying") or
+                     (j["status"] == "waiting" and not j.get("retry_after")) for j in jobs.active_jobs())
+            sys.exit(0 if ok else 1)
         for j in jobs.all_jobs():
             print(f"{j['id']}  {j['status']:9} {j['stage']:12} {j.get('progress', 0):3}%  {j.get('detail', '')}")
         return
