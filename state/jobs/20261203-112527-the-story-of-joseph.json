@@ -13,8 +13,8 @@
  "passage": "Genesis 37-50",
  "created": "2026-12-03T11:25:27+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
+ "stage": "thumbnail",
+ "progress": 70,
  "detail": "Rendering the 11.0-minute video",
  "attempts": {},
  "errors": [],
@@ -24,16 +24,23 @@
   "[2026-12-03T11:25:30+00:00] using the hand-written production plan 'The Story of Joseph: From the Pit to the Palace' (seed)",
   "[2026-12-03T11:25:30+00:00] plan ready: 'The Story of Joseph: From the Pit to the Palace (Genesis 37–50)', 9 chapters, 86 scenes, 1582 words, 3 Shorts",
   "[2026-12-03T11:27:56+00:00] 63 images ready",
-  "[2026-12-03T11:32:15+00:00] narration: 11.0 min at speed 1.00, 1582 timed words, voice bm_george"
+  "[2026-12-03T11:32:15+00:00] narration: 11.0 min at speed 1.00, 1582 timed words, voice bm_george",
+  "[2026-12-03T11:45:27+00:00] long video rendered in 713s: 1920x1080, 11.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "826902482"
+  "work": "826945982",
+  "long": {
+   "file": "long.mp4",
+   "asset": "826943720",
+   "sha256": "8f6708d4ee8daf61b42a6e198c908c45f1b798df6a29c53e61db02b100197046",
+   "duration": 662.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-03T11:33:34+00:00",
+ "updated": "2026-12-03T11:45:30+00:00",
  "plan": {
   "title": "The Story of Joseph: From the Pit to the Palace",
   "logline": "Betrayed by his brothers, sold as a slave and forgotten in prison, Joseph rises to rule Egypt and chooses forgiveness (Genesis 37–50).",
@@ -1628,5 +1635,43 @@
    80,
    85
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "The Favorite Son"
+  ],
+  [
+   78.2,
+   "The Pit at Dothan"
+  ],
+  [
+   153.5,
+   "A Slave in Egypt"
+  ],
+  [
+   209.4,
+   "Forgotten in Prison"
+  ],
+  [
+   277.5,
+   "Pharaoh's Dreams"
+  ],
+  [
+   363.0,
+   "The Brothers Bow"
+  ],
+  [
+   444.9,
+   "The Silver Cup"
+  ],
+  [
+   520.2,
+   "I Am Joseph"
+  ],
+  [
+   582.6,
+   "Meant for Good"
+  ]
+ ]
 }
