@@ -51,13 +51,14 @@ def main():
     rs.add_argument("path")
     sub.add_parser("status")
     rq = sub.add_parser("request", help="queue a job action (used by the workflow form)")
-    rq.add_argument("action", choices=["start", "cancel", "retry", "publish", "related_done"])
+    rq.add_argument("action", choices=["start", "cancel", "retry", "publish", "related_done", "redo"])
     rq.add_argument("--topic", default="")
     rq.add_argument("--shorts", default="")
     rq.add_argument("--options", default="", help="JSON object with job options")
     rq.add_argument("--id", default="")
     rq.add_argument("--mode", default="public")
     rq.add_argument("--n", default="0")
+    rq.add_argument("--stage", default="narrate")
     sub.add_parser("jobs", help="list topic jobs")
     a = ap.parse_args()
     if a.cmd == "request":
@@ -71,7 +72,7 @@ def main():
             jobs.clean_options(opts)  # validate early so the form shows the error
             print(jobs.write_request("start", {"options": opts}))
         else:
-            print(jobs.write_request(a.action, {"id": a.id, "mode": a.mode, "n": a.n}))
+            print(jobs.write_request(a.action, {"id": a.id, "mode": a.mode, "n": a.n, "stage": a.stage}))
         return
     if a.cmd == "jobs":
         from . import jobs

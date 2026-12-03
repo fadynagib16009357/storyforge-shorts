@@ -234,3 +234,24 @@ def test_text_provider_chain(monkeypatch):
     monkeypatch.setattr(llm, "_cloudflare", c)
     assert llm.generate_json("x") == {"ok": 1} and calls == ["gemini", "cf"]
     assert llm.parse_json('Sure! Here it is: {"a": [1, 2]} hope that helps') == {"a": [1, 2]}
+
+
+def test_subtitle_words_keep_punctuation():
+    from storyforge import tts
+    toks = [("They", 0.0, 0.2), ("hated", 0.2, 0.5), ("him", 0.5, 0.7), ("They", 0.9, 1.1), ("could", 1.1, 1.3)]
+    out = tts.align_to_text("They hated him. They could", toks)
+    assert [w for w, *_ in out] == ["They", "hated", "him.", "They", "could"] and out[2][2] == 0.7
+    out = tts.align_to_text("In thirty-seven years, yes.", [("In", 0, .2), ("thirty", .2, .5), ("seven", .5, .8), ("years", .8, 1.1), ("yes", 1.2, 1.4)])
+    assert [w for w, *_ in out] == ["In", "thirty-seven", "years,", "yes."] and out[0][1] == 0 and abs(out[-1][2] - 1.4) < 1e-9
+
+
+def test_redo_request_keeps_script_and_images():
+    job = jobs.create({"topic": "The Story of Joseph"})
+    jobs.stage_plan(job, time.time() + 600)
+    job.update({"stage": "publish", "status": "held", "assets": {"long": {"file": "x"}, "shorts": [{"n": 1}]}, "qa": {"passed": True}})
+    jobs.save(job)
+    jobs.write_request("redo", {"id": job["id"], "stage": "narrate"})
+    jobs.process_requests()
+    j = jobs.load(job["id"])
+    assert (j["stage"], j["status"]) == ("narrate", "queued") and j["plan"] and "long" not in j["assets"]
+    assert j["assets"]["shorts"] == [] and j["redo_narration"] is True

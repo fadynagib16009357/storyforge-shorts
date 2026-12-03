@@ -211,6 +211,20 @@ def handle_request(req):
             job["stage"], job["status"], job["detail"] = "publish", "queued", f"Publishing as {mode}"
             job["attempts"]["publish"] = 0
             log(job, f"publish requested ({mode})")
+    elif a == "redo":  # re-make the videos from a given step (e.g. after an app update), keeping script + images
+        frm = req.get("stage", "narrate")
+        if frm in ("narrate", "render_long", "thumbnail", "shorts") and not (job.get("youtube", {}).get("long") or {}).get("video_id"):
+            if STAGES.index(frm) <= STAGES.index("narrate"):
+                job["redo_narration"] = True
+            if STAGES.index(frm) <= STAGES.index("render_long"):
+                job["assets"].pop("long", None)
+            if STAGES.index(frm) <= STAGES.index("shorts"):
+                job["assets"]["shorts"] = []
+            job.pop("qa", None)
+            job.pop("upload_kit", None)
+            job["stage"], job["status"], job["detail"] = frm, "queued", f"Re-making from: {STAGE_LABEL[frm]}"
+            job["attempts"] = {}
+            log(job, f"redo requested from {frm}")
     elif a == "related_done":
         n = int(req.get("n", 0))
         for s in job.get("youtube", {}).get("shorts", []):
@@ -446,7 +460,7 @@ def _narrate_fit(story, lo, hi, target):
 def stage_narrate(job, deadline):
     import numpy as np
     wd = work_dir(job)
-    if (wd / "long_voice.npz").exists() and (wd / "long_timing.json").exists():
+    if (wd / "long_voice.npz").exists() and (wd / "long_timing.json").exists() and not job.pop("redo_narration", False):
         return
     _need(deadline, 600, "narration")
     plan = job["plan"]
@@ -953,6 +967,7 @@ def run_one(job, deadline):
         nxt = STAGES[STAGES.index(stage) + 1]
         job["stage"] = nxt
         job["progress"] = PROGRESS[nxt]
+        job["detail"] = STAGE_LABEL[nxt]
         job["attempts"].pop(stage, None)
         if stage in ("plan", "images", "narrate", "render_long", "shorts"):
             _checkpoint(job, push=True)

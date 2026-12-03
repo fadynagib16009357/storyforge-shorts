@@ -8,7 +8,7 @@ on:
       action:
         description: "What to do"
         type: choice
-        options: [run, start, cancel, retry, publish]
+        options: [run, start, cancel, retry, publish, redo]
         default: run
       topic:
         description: "start: topic (e.g. The Story of Joseph)"
@@ -23,7 +23,7 @@ on:
         required: false
         default: ""
       job_id:
-        description: "cancel / retry / publish: job id (see the dashboard or state/jobs/index.json)"
+        description: "cancel / retry / publish / redo: job id (see the dashboard or state/jobs/index.json)"
         required: false
         default: ""
 

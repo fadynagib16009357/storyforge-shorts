@@ -59,6 +59,20 @@ def synth_line(text, voice, speed):
     return audio, words
 
 
+def align_to_text(text, words):
+    """Kokoro's timed tokens drop punctuation (and may split numbers or hyphenated words). Re-time the original
+    script words over the same span, so subtitles and captions keep their punctuation and exact wording."""
+    orig = text.split()
+    if not words or not orig:
+        return words
+    if len(orig) == len(words):
+        return [(o, a, b) for o, (_w, a, b) in zip(orig, words)]
+    t0, t1 = words[0][1], words[-1][2]
+    weights = np.array([len(re.sub(r"\W", "", w)) + 1 for w in orig], float)
+    edges = t0 + np.concatenate([[0], np.cumsum(weights)]) / weights.sum() * (t1 - t0)
+    return [(w, float(edges[i]), float(edges[i + 1])) for i, w in enumerate(orig)]
+
+
 def _estimate_words(text, dur):
     ws = text.split()
     weights = np.array([len(w) + 2 for w in ws], float)
@@ -94,7 +108,7 @@ def narrate(story, speed_scale=1.0):
         start = cursor
         pieces.append(audio)
         cursor += len(audio) / SR
-        all_words += [(w, start + a, start + b, i) for (w, a, b) in words]
+        all_words += [(w, start + a, start + b, i) for (w, a, b) in align_to_text(sc["text"], words)]
         p = pause + BEAT_PAUSE.get(sc.get("beat"), 0.0) + float(sc.get("pause_after", 0.0))
         if i + 1 < len(story["scenes"]) and story["scenes"][i + 1].get("beat") == "twist" and sc.get("beat") != "twist":
             p += 0.35  # dramatic beat before the twist
