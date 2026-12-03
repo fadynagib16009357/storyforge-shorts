@@ -203,6 +203,10 @@ def handle_request(req):
         if job["status"] in ("failed", "cancelled", "waiting", "retrying", "blocked"):
             job["attempts"][job["stage"]] = 0
             job["status"], job["detail"] = "queued", "Retrying the failed step"
+            job.pop("retry_after", None)
+            if req.get("local_images"):
+                job["allow_local_images"] = True  # finish now with on-runner images instead of waiting for FLUX
+                log(job, "backup (on-runner) images allowed for this job")
             log(job, f"retry requested at stage {job['stage']}")
     elif a == "publish":
         mode = req.get("mode", "public")
@@ -432,17 +436,17 @@ def stage_images(job, deadline):
             continue
         _need(deadline, 120, "more images")
         if kind == "L":
-            images.generate(story, k, p, allow_local=config.JOB_LOCAL_IMAGES)
+            images.generate(story, k, p, allow_local=config.JOB_LOCAL_IMAGES or job.get("allow_local_images", False))
         elif kind == "T":
             th = job["plan"]["thumbnail"]
             tstory = dict(story, scenes=[{"visual": th["visual"] + ", striking close-up, dramatic high-contrast lighting, "
                                                     "clear central subject on the right side of the frame",
                                           "chars": th.get("chars", [])}])
-            images.generate(tstory, 0, p, allow_local=config.JOB_LOCAL_IMAGES)
+            images.generate(tstory, 0, p, allow_local=config.JOB_LOCAL_IMAGES or job.get("allow_local_images", False))
         else:
             sh = job["plan"]["shorts"][int(kind[1:]) - 1]
             images.generate(pseudo_story(job, sh["scenes"], f"-s{sh['n']}", vertical=True), k, p,
-                            allow_local=config.JOB_LOCAL_IMAGES)
+                            allow_local=config.JOB_LOCAL_IMAGES or job.get("allow_local_images", False))
         done += 1
         job["progress"] = PROGRESS["images"] + int(30 * done / len(todo))
         job["detail"] = f"Generating images: {done}/{len(todo)}"
