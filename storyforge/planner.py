@@ -26,6 +26,26 @@ def _system(profile):
     return SYSTEM.format(rules=p["rules"], common=profiles.COMMON_RULES)
 
 
+def _obj(out, key=None):
+    """Models sometimes wrap the answer differently: {"scenes": [...]}, a bare [...], or [{...}]. Normalize."""
+    if key:
+        if isinstance(out, list):
+            return out
+        if isinstance(out, dict):
+            v = out.get(key)
+            if isinstance(v, list):
+                return v
+            for v in out.values():  # e.g. {"chapter": {"scenes": [...]}} or another key name
+                if isinstance(v, list) and v and isinstance(v[0], dict):
+                    return v
+                if isinstance(v, dict) and isinstance(v.get(key), list):
+                    return v[key]
+        return []
+    if isinstance(out, list):
+        return next((x for x in out if isinstance(x, dict)), {})
+    return out if isinstance(out, dict) else {}
+
+
 def _words(text):
     return len(re.findall(r"[\w']+", text or ""))
 
@@ -81,8 +101,8 @@ Return JSON:
 }}
 Rules: {n_ch} chapters. The first chapter opens with a strong hook; the last one concludes with meaning and a natural call to action.
 The "words" of all chapters must add up to about {total_words}."""
-    out = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.7)
-    chs = [c for c in out.get("chapters", []) if c.get("title")]
+    out = _obj(llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.7))
+    chs = [c for c in _obj(out, "chapters") if isinstance(c, dict) and c.get("title")]
     if len(chs) < 3:
         raise QualityRejected("outline has fewer than 3 chapters")
     tot = sum(int(c.get("words") or 0) for c in chs) or 1
@@ -140,7 +160,7 @@ Return JSON: {{"scenes": [{{
   "sfx": "{'|'.join(SFX)}"
 }}]}}"""
     out = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.8)
-    scenes = out.get("scenes") or []
+    scenes = [x for x in _obj(out, "scenes") if isinstance(x, dict)]
     if len(scenes) < 3:
         raise QualityRejected(f"chapter {idx + 1} returned too few scenes")
     return scenes
@@ -157,18 +177,19 @@ Return JSON: {{"score": 1-10, "fixes": [{{"i": scene index, "problem": "...", "t
 Only include scenes that really need a change (max 15). Keep each corrected text 12-30 words.
 SCENES: {json.dumps(flat, ensure_ascii=False)}"""
     try:
-        r = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.2)
+        r = _obj(llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.2))
     except RuntimeError as e:  # the review is a bonus pass: never block a job on it
         return {"score": None, "applied": 0, "problems": [f"review skipped: {e}"[:200]]}
     scenes = all_scenes(plan)
     applied = 0
-    for f in (r.get("fixes") or [])[:15]:
+    for f in [x for x in _obj(r, "fixes") if isinstance(x, dict)][:15]:
         i = f.get("i")
         if isinstance(i, int) and 0 <= i < len(scenes) and f.get("text") and not scenes[i].get("scripture"):
             if 6 <= _words(f["text"]) <= 45:
                 scenes[i]["text"] = f["text"].strip()
                 applied += 1
-    return {"score": r.get("score"), "applied": applied, "problems": [f.get("problem") for f in r.get("fixes", [])][:15]}
+    return {"score": r.get("score"), "applied": applied,
+            "problems": [f.get("problem") for f in _obj(r, "fixes") if isinstance(f, dict)][:15]}
 
 
 # ---------------------------------------------------------------- step 5: Shorts
@@ -189,8 +210,11 @@ Return JSON: {{"angle": "...", "scenes": [{{"text": "...", "scripture": "", "int
 "camera": "{'|'.join(CAMERAS)}", "sfx": "{'|'.join(SFX)}", "delivery": "{'|'.join(DELIVERY)}",
 "beat": "hook|build|twist|end", "emphasis": ["1-2 key words"]}}],
 "yt": {{"title": "honest curiosity title under 60 characters", "hook_line": "one-line teaser", "screen_hook": "3-7 word headline for the first 3 seconds", "hashtags": ["#Shorts", "3-5 relevant"]}}}}"""
-    out = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.9)
-    if len(out.get("scenes") or []) < 6:
+    raw = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.9)
+    out = _obj(raw)
+    out["scenes"] = [x for x in _obj(raw, "scenes") if isinstance(x, dict)]
+    out["yt"] = out.get("yt") if isinstance(out.get("yt"), dict) else {}
+    if len(out["scenes"]) < 6:
         raise QualityRejected(f"Short {k + 1} has too few scenes")
     out.setdefault("angle", idea.get("angle"))
     return out
@@ -206,7 +230,7 @@ Return JSON: {{"title": "compelling, accurate title, max 70 characters, no ALL C
 "description_intro": "2-3 sentence description: what viewers will see and learn",
 "hashtags": ["3 relevant hashtags"],
 "tags": ["8-15 search keywords and phrases"]}}"""
-    return llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.6)
+    return _obj(llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.6))
 
 
 # ---------------------------------------------------------------- assembly + validation

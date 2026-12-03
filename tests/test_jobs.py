@@ -255,3 +255,11 @@ def test_redo_request_keeps_script_and_images():
     j = jobs.load(job["id"])
     assert (j["stage"], j["status"]) == ("narrate", "queued") and j["plan"] and "long" not in j["assets"]
     assert j["assets"]["shorts"] == [] and j["redo_narration"] is True
+
+
+def test_planner_accepts_other_json_shapes():
+    assert planner._obj([{"text": "a"}], "scenes") == [{"text": "a"}]
+    assert planner._obj({"chapter": {"scenes": [{"text": "b"}]}}, "scenes") == [{"text": "b"}]
+    assert planner._obj({"items": [{"text": "c"}]}, "scenes") == [{"text": "c"}]
+    assert planner._obj([{"title": "x"}]) == {"title": "x"}
+    assert planner._obj("nonsense", "scenes") == [] and planner._obj("nonsense") == {}
