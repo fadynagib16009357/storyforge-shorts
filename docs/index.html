@@ -252,9 +252,9 @@ function renderHistory(){
      ${controlsFor(j)}</div></div>`).join(""):'<p class="muted">No jobs yet.</p>';
 }
 function renderChannel(){
-  const c=S.channel;$("#connPill").textContent=c?("● "+c.title):"YouTube not connected";$("#connPill").className="pill "+(c?"done":"held");
+  const c=S.channel;$("#connPill").textContent=c?("● "+c.title):"YouTube: not checked yet";$("#connPill").className="pill "+(c?"done":"");
   $("#chan").innerHTML=c?`<p class="okc"><b>Connected:</b> ${esc(c.title)} <span class="muted small">(checked ${ago(c.checked)})</span></p><p class="small"><a href="https://studio.youtube.com/channel/${esc(c.id)}" target="_blank" rel="noopener">Open YouTube Studio</a></p>`
-   :`<p class="warnc">No channel confirmed yet. The bot checks the connection the first time it publishes.</p>`;
+   :`<p class="muted">Not checked yet. The bot confirms the channel (using the YT_ secrets) the first time it publishes a topic video.</p>`;
 }
 async function refresh(){
   if(!S.repo){$("#current").innerHTML='<p class="muted">Set your repository in <a href="#" onclick="showTab(\'settings\');return false">Settings</a>.</p>';return}
@@ -289,7 +289,11 @@ $("#saveSettings").onclick=async()=>{const repo=$("#repo").value.trim().replace(
   const tok=$("#token").value.trim();if(!/^[\w.-]+\/[\w.-]+$/.test(repo)){$("#settingsMsg").textContent="Repository must look like owner/name.";return}
   S.repo=repo;store.set("repo",repo);if(tok){S.token=tok;store.set("token",tok)}
   try{const r=await gh(`/repos/${repo}`);S.branch=r.default_branch;store.set("branch",S.branch);
-    $("#settingsMsg").textContent=`Saved. Connected to ${r.full_name} (${r.permissions&&r.permissions.push?"write access ✓":"read only: token can't start jobs"}).`}
+    const p=r.permissions;
+    $("#settingsMsg").textContent=`Saved. Connected to ${r.full_name}. `+(p&&p.push?"Write access ✓":p?"This token looks read-only: give it Contents and Actions “Read and write”.":"");
+    // A fine-grained token's own write access is only visible by trying: read the workflow (needs Actions access)
+    try{await gh(`/repos/${repo}/actions/workflows/storyforge.yml`);$("#settingsMsg").textContent+=" Actions access ✓"}
+    catch(e){$("#settingsMsg").textContent+=" No Actions access: add “Actions: Read and write” to the token."}}
   catch(e){$("#settingsMsg").textContent="Saved, but GitHub said: "+e.message}
   $("#token").value="";refresh()};
 $("#forget").onclick=()=>{store.del("token");S.token="";$("#settingsMsg").textContent="Token removed from this browser."};
