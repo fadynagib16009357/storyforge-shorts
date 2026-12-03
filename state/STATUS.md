@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-03T05:05:44+00:00
+Updated: 2026-12-03T11:52:30+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 1
@@ -13,7 +13,11 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - 412 Days of Silence… Then a Child Answered (58.0s) — `seed-005-still-listening.mp4`
 - He Was Subject Four… There Were No Others (56.9s) — `seed-004b-subject-four.mp4`
 
+## Topic jobs (long video + Shorts)
+
+- **The Story of Joseph** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard. Automatic public publishing starts once AUDIT_PASSED=true.
+
 ## Last run log
 ```
-[2026-12-03T05:05:44+00:00] could not get a new story this run: RuntimeError('Gemini failed after 3 attempts: {\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n')
+[2026-12-03T11:52:30+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
