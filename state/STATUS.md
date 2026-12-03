@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-02T04:32:39+00:00
+Updated: 2026-12-03T05:05:44+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 1
@@ -15,5 +15,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-02T04:32:39+00:00] could not get a new story this run: RuntimeError('Gemini failed after 3 attempts: {\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n')
+[2026-12-03T05:05:44+00:00] could not get a new story this run: RuntimeError('Gemini failed after 3 attempts: {\n  "error": {\n    "code": 503,\n    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",\n    "status": "UNAVAILABLE"\n  }\n}\n')
 ```
