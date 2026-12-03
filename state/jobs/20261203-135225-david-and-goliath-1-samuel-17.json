@@ -13,9 +13,9 @@
  "passage": "",
  "created": "2026-12-03T13:52:25+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -53,16 +53,23 @@
   "[2026-12-03T16:15:35+00:00] restored saved work files from the previous run",
   "[2026-12-03T17:01:46+00:00] restored saved work files from the previous run",
   "[2026-12-03T17:14:28+00:00] 67 images ready",
-  "[2026-12-03T17:18:35+00:00] narration: 9.6 min at speed 1.00, 1402 timed words, voice bm_george"
+  "[2026-12-03T17:18:35+00:00] narration: 9.6 min at speed 1.00, 1402 timed words, voice bm_george",
+  "[2026-12-03T17:29:38+00:00] long video rendered in 587s: 1920x1080, 9.6 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "828213724"
+  "work": "828257040",
+  "long": {
+   "file": "long.mp4",
+   "asset": "828255000",
+   "sha256": "a1015d13d563deab48822f3d2465a0848301c833a5519a69b0c0646f8a68e320",
+   "duration": 577.4
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-03T17:18:39+00:00",
+ "updated": "2026-12-03T17:29:42+00:00",
  "plan": {
   "title": "The Shepherd and the Giant",
   "logline": "Discover how a young shepherd boy faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
@@ -1564,5 +1571,35 @@
   ]
  },
  "redo_narration": true,
- "allow_local_images": true
+ "allow_local_images": true,
+ "chapters": [
+  [
+   0.0,
+   "Two Armies Face to Face"
+  ],
+  [
+   70.3,
+   "The Champion Steps Forward"
+  ],
+  [
+   141.6,
+   "The Shepherd Boy Arrives"
+  ],
+  [
+   231.7,
+   "Faith Tested by Doubt"
+  ],
+  [
+   320.9,
+   "Five Smooth Stones"
+  ],
+  [
+   427.7,
+   "The Clash in the Valley"
+  ],
+  [
+   500.7,
+   "Victory and Daily Courage"
+  ]
+ ]
 }
