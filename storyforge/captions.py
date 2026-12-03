@@ -25,6 +25,10 @@ def _clean(w):
     return w.upper()
 
 
+def _esc(t):
+    return re.sub(r"[{}\\]", "", str(t)).replace("\n", " ")
+
+
 def chunk_words(words, max_words=3, max_chars=16):
     chunks, cur = [], []
     for w in words:
@@ -98,13 +102,19 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     parts.append(t2)
             anim = r"\fscx70\fscy70\alpha&H40&\t(0,110,\fscx100\fscy100\alpha&H00&)" if wi == 0 else ""
             lines.append(f"Dialogue: 0,{_t(start)},{_t(end)},Cap,,0,0,0,,{{{pos}{anim}}}" + " ".join(parts))
-    # Clear fiction label at the start and the end of every video
-    lines.append(f"Dialogue: 1,{_t(0)},{_t(3.2)},Tag,,0,0,0,,{{\\pos(540,200)\\fad(150,400)}}FICTIONAL STORY")
+    # Clear label at the start and the end of every video (fiction label by default)
+    label_start = story.get("label_start", "FICTIONAL STORY")
+    label_end = story.get("label_end", "FICTION • AI-GENERATED VISUALS & VOICE")
+    if label_start:
+        lines.append(f"Dialogue: 1,{_t(0)},{_t(3.2)},Tag,,0,0,0,,{{\\pos(540,200)\\fad(150,400)}}{_esc(label_start).upper()}")
     hook = _screen_hook(story)
     if hook:
         lines.append(f"Dialogue: 2,{_t(0)},{_t(3.0)},Hook,,0,0,0,,{{\\pos(540,290)\\fad(0,300)"
                      f"\\fscx85\\fscy85\\t(0,150,\\fscx100\\fscy100)}}{hook}")
-    lines.append(f"Dialogue: 1,{_t(duration - 2.6)},{_t(duration)},Tag,,0,0,0,,{{\\pos(540,230)\\fad(300,0)}}FICTION • AI-GENERATED VISUALS & VOICE")
+    for (a, b, ref) in story.get("_refs", []):  # scripture reference shown while a verse is read
+        lines.append(f"Dialogue: 1,{_t(a)},{_t(b)},Tag,,0,0,0,,{{\\pos(540,1560)\\fad(200,200)}}{_esc(ref).upper()} (WEB)")
+    if label_end:
+        lines.append(f"Dialogue: 1,{_t(duration - 2.6)},{_t(duration)},Tag,,0,0,0,,{{\\pos(540,230)\\fad(300,0)}}{_esc(label_end).upper()}")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(header + "\n".join(lines) + "\n")
     return out_path

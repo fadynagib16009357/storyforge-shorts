@@ -1,0 +1,1008 @@
+"""Topic jobs: one topic -> one long-form 16:9 video + N related vertical Shorts + thumbnail + metadata,
+then (optionally) immediate publishing to YouTube.
+
+Each job is a small state machine saved in state/jobs/<id>.json after every step. Heavy files live in
+work/job-<id>/ and are backed up to the private draft release between runs, so a job survives quota pauses,
+crashes and the 1-hour GitHub run limit and always resumes from the last finished step.
+
+Stages: plan -> images -> narrate -> render_long -> thumbnail -> shorts -> qa -> publish -> verify -> done
+"""
+import hashlib
+import json
+import re
+import shutil
+import tarfile
+import time
+import traceback
+from pathlib import Path
+
+from . import config, profiles, state
+from .errors import QualityRejected, QuotaExhausted
+
+STAGES = ["plan", "images", "narrate", "render_long", "thumbnail", "shorts", "qa", "publish", "verify", "done"]
+STAGE_LABEL = {"plan": "Researching and writing the script", "images": "Generating images",
+               "narrate": "Recording the narration", "render_long": "Rendering the long video",
+               "thumbnail": "Making the thumbnail", "shorts": "Making the Shorts", "qa": "Checking quality",
+               "publish": "Publishing to YouTube", "verify": "Verifying on YouTube", "done": "Finished"}
+PROGRESS = {"plan": 2, "images": 15, "narrate": 45, "render_long": 55, "thumbnail": 70, "shorts": 73, "qa": 88,
+            "publish": 90, "verify": 97, "done": 100}
+ACTIVE = ("queued", "running", "waiting", "retrying")
+MAX_ATTEMPTS = 3
+SEEDS = config.SEEDS_DIR / "jobs"
+LICENSES = {
+    "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+    "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+    "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+    "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+    "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+    "scripture": "World English Bible — public domain",
+    "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+}
+
+
+class Deadline(Exception):
+    """Not enough time left in this run: continue next run."""
+
+
+# ======================================================================= storage of job records
+def jobs_dir():
+    d = config.STATE_DIR / "jobs"
+    d.mkdir(parents=True, exist_ok=True)
+    return d
+
+
+def job_path(job_id):
+    return jobs_dir() / f"{job_id}.json"
+
+
+def load(job_id):
+    p = job_path(job_id)
+    return json.loads(p.read_text()) if p.exists() else None
+
+
+def save(job, push=False):
+    job["updated"] = state.iso()
+    tmp = job_path(job["id"]).with_suffix(".tmp")
+    tmp.write_text(json.dumps(job, indent=1, ensure_ascii=False))
+    tmp.replace(job_path(job["id"]))
+    write_index()
+    if push:
+        from . import progress
+        progress.push(message=f"job {job['id']} {job['stage']}")
+
+
+def all_jobs():
+    out = []
+    for p in sorted(jobs_dir().glob("*.json")):
+        if p.name == "index.json":
+            continue
+        try:
+            out.append(json.loads(p.read_text()))
+        except json.JSONDecodeError:
+            continue
+    return sorted(out, key=lambda j: j.get("created", ""))
+
+
+def summary(job):
+    yt = job.get("youtube", {})
+    return {
+        "id": job["id"], "topic": job["topic"], "profile": job["profile"], "title": (job.get("plan") or {}).get("yt", {}).get("title"),
+        "status": job["status"], "stage": job["stage"], "progress": job.get("progress", 0),
+        "detail": job.get("detail", ""), "created": job["created"], "updated": job.get("updated"),
+        "publish": job.get("publish"), "shorts": job.get("shorts"), "long_minutes": job.get("long_minutes"),
+        "thumb": job.get("thumb_path"), "long": yt.get("long"), "short_videos": yt.get("shorts", []),
+        "files": {"long": (job.get("assets", {}).get("long") or {}).get("file"),
+                  "shorts": [s.get("file") for s in job.get("assets", {}).get("shorts", [])]},
+        "errors": job.get("errors", [])[-3:], "warnings": job.get("warnings", [])[-8:],
+        "qa": job.get("qa"),
+    }
+
+
+def write_index():
+    jobs = all_jobs()
+    idx = {"updated": state.iso(), "jobs": [summary(j) for j in reversed(jobs)]}
+    (jobs_dir() / "index.json").write_text(json.dumps(idx, indent=1, ensure_ascii=False))
+
+
+def log(job, msg, level="info"):
+    line = f"[{state.iso()}] {msg}"
+    print(f"[job {job['id']}] {msg}", flush=True)
+    job.setdefault("log", []).append(line)
+    job["log"] = job["log"][-80:]
+    if level == "error":
+        job.setdefault("errors", []).append({"at": state.iso(), "stage": job["stage"], "message": msg[:600]})
+        job["errors"] = job["errors"][-20:]
+    elif level == "warn":
+        job.setdefault("warnings", []).append(msg[:400])
+        job["warnings"] = job["warnings"][-40:]
+
+
+# ======================================================================= creating jobs / requests
+DEFAULTS = {"topic": "The Story of Joseph", "profile": "bible", "language": "en-US", "long_minutes": 10,
+            "shorts": 3, "short_seconds": 60, "visual_style": "cinematic", "voice": "", "publish": "auto",
+            "use_seed": True, "passage": ""}
+
+
+def clean_options(opts):
+    o = dict(DEFAULTS)
+    o.update({k: v for k, v in (opts or {}).items() if k in DEFAULTS and v not in (None, "")})
+    o["topic"] = re.sub(r"[\x00-\x1f<>`]", "", str(o["topic"])).strip()[:160]
+    if len(o["topic"]) < 3:
+        raise ValueError("topic is too short")
+    o["profile"] = o["profile"] if o["profile"] in profiles.PROFILES else "storytelling"
+    o["language"] = o["language"] if o["language"] in profiles.LANGUAGES else "en-US"
+    o["long_minutes"] = min(config.LONG_MAX_MINUTES + 3, max(3, int(o["long_minutes"])))
+    o["shorts"] = min(6, max(0, int(o["shorts"])))
+    o["short_seconds"] = min(60, max(30, int(o["short_seconds"])))
+    o["visual_style"] = o["visual_style"] if o["visual_style"] in profiles.VISUAL_STYLES else "cinematic"
+    o["voice"] = o["voice"] if o["voice"] in profiles.VOICES else ""
+    o["publish"] = o["publish"] if o["publish"] in ("auto", "public", "private", "hold") else "auto"
+    o["use_seed"] = str(o["use_seed"]).lower() not in ("false", "0", "no")
+    o["passage"] = re.sub(r"[^\w :–-]", "", str(o.get("passage") or ""))[:40]
+    if o["profile"] == "bible" and not o["passage"]:
+        o["passage"] = guess_passage(o["topic"])
+    return o
+
+
+def guess_passage(topic):
+    m = re.search(r"((?:[1-3]\s)?[A-Z][a-z]+)\s+(\d+)\s*[-–]\s*(\d+)", topic)
+    if m:
+        return f"{m.group(1)} {m.group(2)}-{m.group(3)}"
+    for seed in _seeds():
+        if all(k in topic.lower() for k in seed.get("match", [])):
+            return seed.get("passage", "")
+    return ""
+
+
+def create(opts):
+    o = clean_options(opts)
+    slug = re.sub(r"[^a-z0-9]+", "-", o["topic"].lower()).strip("-")[:36]
+    jid = f"{state.now().strftime('%Y%m%d-%H%M%S')}-{slug}"
+    job = {"id": jid, **o, "created": state.iso(), "status": "queued", "stage": "plan", "progress": 0,
+           "detail": "Waiting to start", "attempts": {}, "errors": [], "warnings": [], "log": [],
+           "assets": {"shorts": []}, "youtube": {"shorts": []}}
+    log(job, f"job created: {o['topic']} ({o['profile']}, {o['long_minutes']} min, {o['shorts']} Shorts, publish={o['publish']})")
+    save(job)
+    return job
+
+
+def write_request(action, payload):
+    d = config.STATE_DIR / "requests"
+    d.mkdir(parents=True, exist_ok=True)
+    name = f"{int(time.time() * 1000)}-{action}.json"
+    (d / name).write_text(json.dumps({"action": action, **payload}, ensure_ascii=False))
+    return d / name
+
+
+def process_requests():
+    """Requests are files in state/requests/ written by the dashboard (GitHub API) or the workflow form."""
+    d = config.STATE_DIR / "requests"
+    handled = []
+    for p in sorted(d.glob("*.json")) if d.exists() else []:
+        try:
+            req = json.loads(p.read_text())
+            handled.append(handle_request(req))
+        except Exception as e:
+            handled.append(f"bad request {p.name}: {e}")
+        p.unlink()
+    return handled
+
+
+def handle_request(req):
+    a = req.get("action")
+    if a == "start":
+        job = create(req.get("options") or req)
+        return f"started {job['id']}"
+    job = load(str(req.get("id", "")))
+    if not job:
+        return f"{a}: unknown job {req.get('id')}"
+    if a == "cancel":
+        job["status"], job["detail"] = "cancelled", "Cancelled by you"
+        log(job, "cancelled by request")
+    elif a == "retry":
+        if job["status"] in ("failed", "cancelled", "waiting", "retrying", "blocked"):
+            job["attempts"][job["stage"]] = 0
+            job["status"], job["detail"] = "queued", "Retrying the failed step"
+            log(job, f"retry requested at stage {job['stage']}")
+    elif a == "publish":
+        mode = req.get("mode", "public")
+        if mode in ("public", "private") and job["stage"] in ("publish", "verify", "done"):
+            job["publish"] = mode
+            job["stage"], job["status"], job["detail"] = "publish", "queued", f"Publishing as {mode}"
+            job["attempts"]["publish"] = 0
+            log(job, f"publish requested ({mode})")
+    elif a == "related_done":
+        n = int(req.get("n", 0))
+        for s in job.get("youtube", {}).get("shorts", []):
+            if s.get("n") == n and s.get("related"):
+                from . import related
+                s["related"] = related.mark_done(s["related"])
+                log(job, f"Short {n}: related video marked as linked in Studio")
+    else:
+        return f"unknown action {a}"
+    save(job)
+    return f"{a} {job['id']}"
+
+
+# ======================================================================= work files (persisted between runs)
+def work_dir(job):
+    d = config.WORK_DIR / f"job-{job['id']}"
+    (d / "img").mkdir(parents=True, exist_ok=True)
+    return d
+
+
+def backup_work(job):
+    """Tar the work dir (without the large final MP4s, which are stored separately) to the draft release."""
+    from . import storage
+    wd = work_dir(job)
+    tar = config.WORK_DIR / f"job-{job['id']}-work.tar"
+    with tarfile.open(tar, "w") as t:
+        for f in wd.rglob("*"):
+            if f.is_file() and f.suffix != ".mp4":
+                t.add(f, arcname=str(f.relative_to(wd)))
+    job["assets"]["work"] = storage.put(tar)
+    tar.unlink(missing_ok=True)
+
+
+def restore_work(job):
+    from . import storage
+    wd = work_dir(job)
+    marker = wd / ".restored"
+    if marker.exists() or not job.get("assets", {}).get("work"):
+        return
+    tar = config.WORK_DIR / f"job-{job['id']}-work.tar"
+    try:
+        storage.get(job["assets"]["work"], tar)
+        with tarfile.open(tar) as t:
+            t.extractall(wd, filter="data")
+        log(job, "restored saved work files from the previous run")
+    except Exception as e:
+        log(job, f"could not restore saved work ({e}); missing files will be regenerated", "warn")
+    finally:
+        tar.unlink(missing_ok=True)
+    marker.write_text(state.iso())
+
+
+def fetch_video(job, info):
+    from . import storage
+    p = work_dir(job) / info["file"]
+    if not p.exists():
+        storage.get(info["asset"], p)
+    if hashlib.sha256(p.read_bytes()).hexdigest() != info["sha256"]:
+        p.unlink(missing_ok=True)
+        raise RuntimeError(f"checksum mismatch for {info['file']}")
+    return p
+
+
+def store_video(job, path):
+    from . import storage
+    sha = hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    return {"file": Path(path).name, "asset": storage.put(path), "sha256": sha}
+
+
+# ======================================================================= helpers
+def _seeds():
+    out = []
+    for p in sorted(SEEDS.glob("*.json")) if SEEDS.exists() else []:
+        try:
+            out.append(json.loads(p.read_text()))
+        except json.JSONDecodeError:
+            continue
+    return out
+
+
+def find_seed(job):
+    t = job["topic"].lower()
+    for s in _seeds():
+        if s.get("profile") == job["profile"] and s.get("match") and all(k in t for k in s["match"]):
+            return s
+    return None
+
+
+def long_scenes(job):
+    from . import planner
+    return planner.all_scenes(job["plan"])
+
+
+def image_map(n, k, must=()):
+    """Which scenes get their own image (k of n); the rest reuse the latest one."""
+    k = max(1, min(n, k))
+    keys = set(must) | {0, n - 1}
+    step = n / k
+    i = 0.0
+    while len(keys) < k and i < n:
+        keys.add(int(i))
+        i += step
+    for j in range(n):
+        if len(keys) >= k:
+            break
+        keys.add(j)
+    out, cur = [], 0
+    for j in range(n):
+        if j in keys:
+            cur = j
+        out.append(cur)
+    return out
+
+
+def pseudo_story(job, scenes, suffix="", vertical=False):
+    plan = job["plan"]
+    return {"id": job["id"] + suffix, "scenes": scenes, "characters": plan["characters"], "style": plan["style"],
+            "framing": ("single coherent scene, main subject centered with headroom, vertical-friendly composition"
+                        if vertical else "cinematic widescreen composition, clear main subject, lower third uncluttered"),
+            "local_size": (512, 896) if vertical else (768, 768)}
+
+
+def _time_left(deadline):
+    return deadline - time.time()
+
+
+def _need(deadline, seconds, what):
+    if _time_left(deadline) < seconds:
+        raise Deadline(f"not enough time left in this run for {what}")
+
+
+def _set(job, stage, detail, pct=None):
+    job["stage"], job["detail"] = stage, detail
+    if pct is not None:
+        job["progress"] = int(pct)
+
+
+# ======================================================================= stages
+def stage_plan(job, deadline):
+    from . import planner
+    if job.get("plan"):
+        return
+    seed = find_seed(job) if job.get("use_seed") else None
+    if seed:
+        log(job, f"using the hand-written production plan '{seed['plan']['title']}' (seed)")
+        plan = json.loads(json.dumps(seed["plan"]))
+        job["passage"] = job.get("passage") or seed.get("passage", "")
+        steps = job.setdefault("plan_steps", {})
+        for k in range(len(plan.get("shorts", [])), job["shorts"]):  # more Shorts than the seed has: write them
+            key = f"short_{k}"
+            if key not in steps:
+                _need(deadline, 240, "writing a Short")
+                steps[key] = planner.short(job, plan, k)
+                save(job)
+            plan["shorts"].append(steps[key])
+        plan["shorts"] = plan["shorts"][: job["shorts"]]
+        plan["sources"] = plan.get("sources") or seed.get("sources", [])
+    else:
+        def save_step(name, value):
+            job["plan_steps"][name] = value
+            job["detail"] = f"Writing: {name.replace('_', ' ')}"
+            save(job, push=True)
+            _need(deadline, 150, "the next writing step")
+        plan = planner.make_plan(job, save_step)
+    plan = planner.finalize(job, plan)
+    prof = profiles.get(job["profile"])
+    src = plan.get("source") or job.get("passage") or job["topic"]
+    plan["label_start"] = prof["label_start"].format(source=src) if prof["label_start"] else ""
+    plan["label_end"] = prof["label_end"]
+    for w in plan.get("warnings", []):
+        log(job, w, "warn")
+    job["plan"] = plan
+    job.pop("plan_steps", None)
+    words = sum(len(s["text"].split()) for s in long_scenes(job))
+    log(job, f"plan ready: '{plan['yt']['title']}', {len(plan['chapters'])} chapters, {len(long_scenes(job))} scenes, "
+             f"{words} words, {len(plan['shorts'])} Shorts")
+
+
+def stage_images(job, deadline):
+    from . import images
+    scenes = long_scenes(job)
+    wd = work_dir(job)
+    must = [i for i, s in enumerate(scenes) if s.get("ref")]
+    job["plan"]["img_map"] = imap = job["plan"].get("img_map") or image_map(len(scenes), config.MAX_IMAGES_LONG, must[:10])
+    story = pseudo_story(job, scenes)
+    # Shorts: scenes that don't reuse a long-video image get their own vertical image (max 6 per Short)
+    todo = [("L", k, wd / "img" / f"long_{k:03d}.jpg") for k in sorted(set(imap))]
+    for sh in job["plan"]["shorts"]:
+        own = [i for i, s in enumerate(sh["scenes"]) if s.get("image_from") is None]
+        keys = own[:: max(1, -(-len(own) // 6))][:6] if own else []
+        sh["img_keys"] = keys
+        todo += [(f"S{sh['n']}", i, wd / "img" / f"short{sh['n']}_{i:02d}.jpg") for i in keys]
+    todo.append(("T", 0, wd / "img" / "thumb_src.jpg"))
+    done = sum(1 for *_x, p in todo if p.exists())
+    for kind, k, p in todo:
+        if p.exists():
+            continue
+        _need(deadline, 120, "more images")
+        if kind == "L":
+            images.generate(story, k, p)
+        elif kind == "T":
+            th = job["plan"]["thumbnail"]
+            tstory = dict(story, scenes=[{"visual": th["visual"] + ", striking close-up, dramatic high-contrast lighting, "
+                                                    "clear central subject on the right side of the frame",
+                                          "chars": th.get("chars", [])}])
+            images.generate(tstory, 0, p)
+        else:
+            sh = job["plan"]["shorts"][int(kind[1:]) - 1]
+            images.generate(pseudo_story(job, sh["scenes"], f"-s{sh['n']}", vertical=True), k, p)
+        done += 1
+        job["progress"] = PROGRESS["images"] + int(30 * done / len(todo))
+        job["detail"] = f"Generating images: {done}/{len(todo)}"
+        if done % 8 == 0:
+            save(job, push=True)
+    log(job, f"{len(todo)} images ready")
+
+
+def _narrate_fit(story, lo, hi, target):
+    from . import tts
+    speed, nar, total = 1.0, None, 0.0
+    for _ in range(5):
+        nar = tts.narrate(story, speed)
+        total = nar["duration"] + 1.6
+        if total > hi and speed < 1.15:
+            speed = min(1.15, speed * total / target)
+        elif total < lo and speed > 0.9:
+            speed = max(0.9, speed * total / target)
+        else:
+            break
+    return nar, total, speed
+
+
+def stage_narrate(job, deadline):
+    import numpy as np
+    wd = work_dir(job)
+    if (wd / "long_voice.npz").exists() and (wd / "long_timing.json").exists():
+        return
+    _need(deadline, 600, "narration")
+    plan = job["plan"]
+    scenes = []
+    for ch in plan["chapters"]:
+        for j, s in enumerate(ch["scenes"]):
+            s2 = dict(s)
+            if j == len(ch["scenes"]) - 1:
+                s2["pause_after"] = 0.9  # breath between chapters
+            scenes.append(s2)
+    story = {"scenes": scenes, "voice": plan["voice"]}
+    tmin = job["long_minutes"] * 60
+    nar, total, speed = _narrate_fit(story, tmin * 0.75, tmin * 1.25, tmin)
+    words_expected = sum(len(re.findall(r"[\w']+", s["text"])) for s in scenes)
+    np.savez_compressed(wd / "long_voice.npz", audio=(np.clip(nar["audio"], -1, 1) * 32767).astype(np.int16))
+    (wd / "long_timing.json").write_text(json.dumps({
+        "sr": nar["sr"], "scenes": nar["scenes"], "words": nar["words"], "duration": nar["duration"],
+        "total": total, "speed": speed, "words_expected": words_expected}))
+    log(job, f"narration: {total / 60:.1f} min at speed {speed:.2f}, {len(nar['words'])} timed words, voice {plan['voice']}")
+
+
+def chapter_marks(job, timing):
+    marks, idx = [], 0
+    for ch in job["plan"]["chapters"]:
+        marks.append((0.0 if idx == 0 else timing["scenes"][idx]["start"], ch["title"]))
+        idx += len(ch["scenes"])
+    merged = []  # YouTube: first at 0:00, each chapter >= 10 s
+    for t, title in marks:
+        if merged and t - merged[-1][0] < 12:
+            continue
+        merged.append((t, title))
+    return merged
+
+
+def ref_marks(scenes, timing, offset=0.0):
+    return [(timing["scenes"][i]["start"] + offset, timing["scenes"][i]["speech_end"] + 0.4, s["ref"])
+            for i, s in enumerate(scenes) if s.get("ref")]
+
+
+def stage_render_long(job, deadline):
+    import numpy as np
+    from . import audio, render_long
+    wd = work_dir(job)
+    out = wd / "long.mp4"
+    if job["assets"].get("long"):
+        return
+    timing = json.loads((wd / "long_timing.json").read_text())
+    total = timing["total"]
+    est = total * (1.1 if config.LONG_MOTION else 0.5) + 120
+    _need(deadline, est, f"rendering the {total / 60:.0f}-minute video (~{est / 60:.0f} min)")
+    _disk_check(4)
+    scenes = long_scenes(job)
+    voice = np.load(wd / "long_voice.npz")["audio"].astype(np.float32) / 32767
+    mix = audio.mix(voice, timing["sr"], job["plan"]["mood"], timing["scenes"], [s["sfx"] for s in scenes], total)
+    audio.write_wav(wd / "long.wav", mix)
+    marks = chapter_marks(job, timing)
+    render_long.build_ass(job["plan"], timing["words"], marks, ref_marks(scenes, timing), total, wd / "long.ass")
+    render_long.srt(timing["words"], wd / "long.srt")
+    imap = job["plan"]["img_map"]
+    paths = [wd / "img" / f"long_{imap[i]:03d}.jpg" for i in range(len(scenes))]
+    t0 = time.time()
+    job["detail"] = f"Rendering the {total / 60:.1f}-minute video"
+    save(job, push=True)
+    render_long.render_long(job["plan"], paths, timing, wd / "long.wav", wd / "long.ass", out, total)
+    (wd / "long.wav").unlink(missing_ok=True)
+    job["chapters"] = [[round(t, 1), title] for t, title in marks]
+    info = store_video(job, out)
+    from . import render
+    meta = render.probe(out)
+    info["duration"] = round(meta["duration"], 1)
+    job["assets"]["long"] = info
+    _preview(job, out, "long", meta["duration"])
+    log(job, f"long video rendered in {time.time() - t0:.0f}s: {meta['width']}x{meta['height']}, {meta['duration'] / 60:.1f} min")
+
+
+def thumb_file(job):
+    return jobs_dir() / job["id"] / "thumb.jpg"
+
+
+def stage_thumbnail(job, deadline):
+    from . import thumbnail
+    wd = work_dir(job)
+    out = jobs_dir() / job["id"] / "thumb.jpg"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    thumbnail.make(wd / "img" / "thumb_src.jpg", job["plan"]["thumbnail"]["text"], out)
+    job["thumb_path"] = f"state/jobs/{job['id']}/thumb.jpg"
+    log(job, "thumbnail ready")
+
+
+def stage_shorts(job, deadline):
+    from . import audio, captions, render
+    wd = work_dir(job)
+    plan = job["plan"]
+    imap = plan["img_map"]
+    done = {s["n"] for s in job["assets"]["shorts"]}
+    lmax = float(job.get("short_seconds", 60))
+    for sh in plan["shorts"]:
+        if sh["n"] in done:
+            continue
+        _need(deadline, 420, f"Short {sh['n']}")
+        _set(job, "shorts", f"Rendering Short {sh['n']} of {len(plan['shorts'])}",
+             PROGRESS["shorts"] + 15 * (sh["n"] - 1) / max(1, len(plan["shorts"])))
+        save(job, push=True)
+        paths, last = [], None
+        for i, sc in enumerate(sh["scenes"]):
+            if sc.get("image_from") is not None:
+                p = wd / "img" / f"long_{imap[sc['image_from']]:03d}.jpg"
+            elif i in sh.get("img_keys", []):
+                p = wd / "img" / f"short{sh['n']}_{i:02d}.jpg"
+            else:
+                p = last or wd / "img" / f"long_{imap[0]:03d}.jpg"
+            paths.append(p)
+            last = p
+        uniq = {str(p): k for k, p in enumerate(dict.fromkeys(str(p) for p in paths))}
+        story = {"id": f"{job['id']}-s{sh['n']}", "scenes": sh["scenes"], "voice": job.get("voice") or profiles.get(job["profile"])["short_voice"],
+                 "mood": plan["mood"], "yt": sh["yt"], "label_start": "",  # top of a Short shows the hook headline
+                 "label_end": plan.get("label_end", "")}
+        story["_img_map"] = [uniq[str(p)] for p in paths]
+        nar, total, _speed = _narrate_fit(story, config.SHORT_MIN_SECONDS + 3, lmax - 2, min(lmax - 5, 52.0))
+        total = max(total, config.SHORT_MIN_SECONDS + 0.5)
+        if total > lmax - 0.3:
+            raise QualityRejected(f"Short {sh['n']} narration too long ({total:.1f}s)")
+        story["_refs"] = ref_marks(sh["scenes"], nar)
+        mixdown = audio.mix(nar["audio"], nar["sr"], plan["mood"], nar["scenes"], [s["sfx"] for s in sh["scenes"]], total)
+        wav = wd / f"short{sh['n']}.wav"
+        audio.write_wav(wav, mixdown)
+        ass = captions.build_ass(story, nar["words"], total, wd / f"short{sh['n']}.ass")
+        out = wd / f"{job['id']}-short{sh['n']}.mp4"
+        render.render_video(story, paths, nar, wav, ass, out, total)
+        wav.unlink(missing_ok=True)
+        meta, problems = render.validate(out, (config.WIDTH, config.HEIGHT), config.SHORT_MIN_SECONDS, lmax)
+        if problems:
+            raise QualityRejected(f"Short {sh['n']} failed checks: {'; '.join(problems)}")
+        info = store_video(job, out)
+        info.update({"n": sh["n"], "duration": round(meta["duration"], 1), "title": sh["yt"]["title"]})
+        job["assets"]["shorts"].append(info)
+        _preview(job, out, f"short{sh['n']}", meta["duration"])
+        log(job, f"Short {sh['n']} rendered: {meta['duration']:.1f}s — {sh['yt']['title']}")
+        save(job, push=True)
+
+
+def stage_qa(job, deadline):
+    from . import render, thumbnail
+    wd = work_dir(job)
+    plan = job["plan"]
+    qa = {"checked": state.iso(), "long": [], "shorts": {}, "thumbnail": [], "metadata": [], "blocked": []}
+    timing = json.loads((wd / "long_timing.json").read_text())
+    tmin = job["long_minutes"] * 60
+    long_info = job["assets"]["long"]
+    lp = fetch_video(job, long_info)
+    meta, problems = render.validate(lp, (config.LONG_W, config.LONG_H), tmin * 0.7, tmin * 1.35)
+    qa["long"] += problems
+    got = len(timing["words"])
+    if got < 0.9 * timing["words_expected"]:
+        qa["long"].append(f"narration incomplete: {got}/{timing['words_expected']} words timed")
+    if timing["words"] and timing["words"][-1][2] > meta["duration"] + 0.5:
+        qa["long"].append("subtitles run past the end of the video")
+    if len(chapter_marks(job, timing)) < 3:
+        log(job, "fewer than 3 chapters of 10 s+: chapter timestamps will be left out of the description", "warn")
+    qa["thumbnail"] = thumbnail.validate(thumb_file(job))
+    for s in job["assets"]["shorts"]:
+        p = fetch_video(job, s)
+        _m, prob = render.validate(p, (config.WIDTH, config.HEIGHT), config.SHORT_MIN_SECONDS, float(job["short_seconds"]))
+        qa["shorts"][str(s["n"])] = prob
+        if prob:
+            qa["blocked"].append(f"Short {s['n']}: " + "; ".join(prob))
+    yt = plan["yt"]
+    if not yt.get("title") or not yt.get("description_intro"):
+        qa["metadata"].append("missing long title/description")
+    for sh in plan["shorts"]:
+        if not sh["yt"].get("title"):
+            qa["metadata"].append(f"Short {sh['n']} has no title")
+    imgs = list((wd / "img").glob("long_*.jpg"))
+    if len(imgs) < min(len(set(plan["img_map"])), 3):
+        qa["long"].append("images missing")
+    job["licenses"] = {k: v for k, v in LICENSES.items()
+                       if k != "scripture" or job["profile"] == "bible"}
+    job["licenses"]["images"] = (LICENSES["images_cloudflare"] + "; fallback: " + LICENSES["images_local"])
+    qa["passed"] = not (qa["long"] or qa["thumbnail"] or qa["metadata"])
+    job["qa"] = qa
+    if not qa["passed"]:
+        fix = qa["long"] and job["attempts"].get("qa_fix", 0) < 1
+        if fix:  # one automatic fix attempt: re-narrate and re-render the long video
+            job["attempts"]["qa_fix"] = 1
+            for f in ("long_voice.npz", "long_timing.json"):
+                (wd / f).unlink(missing_ok=True)
+            job["assets"].pop("long", None)
+            log(job, "QA failed on the long video; re-narrating and re-rendering once: " + "; ".join(qa["long"]), "warn")
+            job["stage"] = "narrate"
+            raise _Restart()
+        raise QualityRejected("QA failed: " + "; ".join(qa["long"] + qa["thumbnail"] + qa["metadata"]))
+    log(job, "quality checks passed" + (f" ({len(qa['blocked'])} Short(s) blocked)" if qa["blocked"] else ""))
+    job["upload_kit"] = upload_kit(job)
+
+
+class _Restart(Exception):
+    pass
+
+
+# ---------------------------------------------------------------- publishing
+def publish_mode(job):
+    mode = job.get("publish", "auto")
+    if mode == "auto":
+        mode = "public" if config.AUDIT_PASSED else "hold"
+    return mode
+
+
+def fmt_ts(sec):
+    sec = int(sec)
+    h, rem = divmod(sec, 3600)
+    m, s = divmod(rem, 60)
+    return f"{h}:{m:02d}:{s:02d}" if h else f"{m:02d}:{s:02d}"
+
+
+def long_description(job):
+    plan = job["plan"]
+    yt = plan["yt"]
+    parts = [yt.get("description_intro", "").strip()]
+    marks = job.get("chapters") or []
+    if len(marks) >= 3:
+        parts.append("Chapters\n" + "\n".join(f"{fmt_ts(t)} {title}" for t, title in marks))
+    if plan.get("sources"):
+        parts.append("Sources\n" + "\n".join(f"• {s['title']}" + (f" — {s['url']}" if s.get("url") else "")
+                                             for s in plan["sources"][:8]))
+    about = ["About this video: narration and images are AI-generated (Kokoro text-to-speech, FLUX image model); "
+             "the script was written with AI assistance and checked against the sources above. Music is original."]
+    if job["profile"] == "bible":
+        about.append("Scripture quotations are from the World English Bible (public domain). Imagined details in the "
+                     "visuals and narration are illustrations of the biblical account, not additions to it.")
+    parts.append(" ".join(about))
+    parts.append(" ".join(yt.get("hashtags", [])))
+    return "\n\n".join(p for p in parts if p)
+
+
+def short_description(job, sh, long_id):
+    plan = job["plan"]
+    parts = [sh["yt"].get("hook_line", "").strip()]
+    if long_id:
+        parts.append(f"▶ Full video: {plan['yt']['title']}\nhttps://youtu.be/{long_id}\n"
+                     "(Tap the related video link on this Short, or find it on our channel.)")
+    note = "AI-generated narration and images. Original music."
+    if job["profile"] == "bible":
+        note += " Scripture: World English Bible (public domain)."
+    parts.append(note)
+    parts.append(" ".join(sh["yt"].get("hashtags", [])))
+    return "\n\n".join(p for p in parts if p)
+
+
+def ref_tag(job, what):
+    return "sf" + hashlib.sha1(f"{job['id']}:{what}".encode()).hexdigest()[:12]
+
+
+def stage_publish(job, deadline):
+    from . import related, youtube
+    mode = publish_mode(job)
+    if mode == "hold":
+        job["status"] = "held"
+        job["detail"] = ("Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft "
+                         "release, or press Publish on the dashboard.")
+        if not config.AUDIT_PASSED and job.get("publish") == "auto":
+            job["detail"] += " Automatic public publishing starts once AUDIT_PASSED=true."
+        raise _Hold()
+    if config.UPLOADS_PAUSED:
+        job["status"], job["detail"] = "waiting", "Uploads are paused (UPLOADS_PAUSED=true)"
+        raise _Hold()
+    if not (config.YT_CLIENT_ID and config.YT_REFRESH_TOKEN):
+        raise QualityRejected("YouTube is not connected (missing YT_CLIENT_ID / YT_REFRESH_TOKEN secrets)")
+    flags = state.load("flags", {})
+    if mode == "public" and flags.get("audit_lock") and not config.AUDIT_PASSED:
+        job["status"] = "blocked"
+        job["detail"] = ("YouTube locked an earlier API upload to private: public uploads need the YouTube API audit. "
+                         "Set AUDIT_PASSED=true after approval, then press Retry.")
+        raise _Hold()
+    chan = youtube.channel_info()
+    if not chan:
+        raise QualityRejected("the connected Google account has no YouTube channel")
+    state.save("channel", {**chan, "checked": state.iso()})
+    ytj = job.setdefault("youtube", {"shorts": []})
+    plan = job["plan"]
+    prof = profiles.get(job["profile"])
+    lang = "en" if job.get("language", "en-US").startswith("en") else job["language"]
+
+    def upload_one(what, info, title, desc, tags, cat):
+        tag = ref_tag(job, what)
+        existing = youtube.find_by_ref(tag, chan["uploads"])
+        if existing:
+            log(job, f"{what}: already uploaded earlier as {existing} (duplicate prevented)")
+            return existing, None
+        _need(deadline, 300, f"uploading {what}")
+        p = fetch_video(job, info)
+        body = youtube.job_body(title, desc, tags, cat, tag, config.SYNTHETIC_DISCLOSURE, lang)
+
+        def prog(x):
+            job["detail"] = f"Uploading {what}: {int(x * 100)}%"
+        vid, privacy = youtube.upload(p, None, mode, body=body, progress=prog)
+        return vid, privacy
+
+    # 1) long-form video first, so every Short can point to it
+    if not (ytj.get("long") or {}).get("video_id"):
+        _set(job, "publish", "Uploading the long video", PROGRESS["publish"])
+        save(job, push=True)
+        vid, privacy = upload_one("long", job["assets"]["long"], plan["yt"]["title"], long_description(job),
+                                  plan["yt"].get("tags", []), prof["category_id"])
+        ytj["long"] = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": privacy, "requested": mode,
+                       "uploaded_at": state.iso()}
+        log(job, f"long video uploaded: https://youtu.be/{vid} ({privacy or 'existing'})")
+        if mode == "public" and privacy and privacy != "public":
+            flags["audit_lock"] = True
+            state.save("flags", flags)
+            log(job, "YouTube returned the upload as PRIVATE: the API project isn't audited yet, so YouTube locks "
+                     "API uploads. Shorts were not uploaded to avoid locking them too.", "error")
+            job["status"] = "blocked"
+            job["detail"] = "YouTube locked the upload to private (API audit needed). See README."
+            save(job, push=True)
+            raise _Hold()
+        ok, msg = youtube.set_thumbnail(vid, thumb_file(job))
+        ytj["long"]["thumbnail"] = "set" if ok else f"not set: {msg}"
+        if not ok:
+            log(job, f"custom thumbnail not set ({msg}). Custom thumbnails need a phone-verified channel: "
+                     "https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.", "warn")
+        save(job, push=True)
+    long_id = ytj["long"]["video_id"]
+
+    # 2) Shorts, each published as soon as it's uploaded, linked to the long video where possible
+    blocked = {b.split(":")[0] for b in (job.get("qa") or {}).get("blocked", [])}
+    have = {s["n"]: s for s in ytj.get("shorts", [])}
+    for info in job["assets"]["shorts"]:
+        n = info["n"]
+        if n in have and have[n].get("video_id"):
+            continue
+        if f"Short {n}" in blocked:
+            log(job, f"Short {n} not uploaded: it failed quality checks", "warn")
+            continue
+        sh = next(s for s in plan["shorts"] if s["n"] == n)
+        _set(job, "publish", f"Uploading Short {n}", PROGRESS["publish"] + 2 * n)
+        title = sh["yt"]["title"]
+        if "#shorts" not in title.lower() and len(title) + 8 <= 100:
+            title += " #Shorts"
+        vid, privacy = upload_one(f"short{n}", info, title, short_description(job, sh, long_id),
+                                  [h.lstrip("#") for h in sh["yt"]["hashtags"]] + plan["yt"].get("tags", [])[:6],
+                                  prof["category_id"])
+        rec = {"n": n, "video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": privacy,
+               "uploaded_at": state.iso(), "title": sh["yt"]["title"],
+               "related": related.link(vid, long_id, plan["yt"]["title"])}
+        ytj["shorts"] = [s for s in ytj.get("shorts", []) if s["n"] != n] + [rec]
+        log(job, f"Short {n} uploaded: {rec['url']} ({privacy or 'existing'}). Related video: {rec['related']['status']}")
+        if rec["related"]["status"] == "manual_required":
+            log(job, f"ACTION NEEDED for Short {n}: {rec['related']['instructions']}", "warn")
+        save(job, push=True)
+
+
+class _Hold(Exception):
+    pass
+
+
+def stage_verify(job, deadline):
+    from . import youtube
+    ytj = job.get("youtube", {})
+    ids = [x["video_id"] for x in [ytj.get("long") or {}] + ytj.get("shorts", []) if x.get("video_id")]
+    if not ids:
+        return
+    st = youtube.video_status(ids)
+    pending = []
+    for rec in [ytj.get("long")] + ytj.get("shorts", []):
+        if not rec or not rec.get("video_id"):
+            continue
+        v = st.get(rec["video_id"])
+        if not v:
+            rec["status"] = "not found (deleted?)"
+            continue
+        s = v.get("status", {})
+        rec.update({"privacy": s.get("privacyStatus"), "upload_status": s.get("uploadStatus"),
+                    "views": int(v.get("statistics", {}).get("viewCount", 0) or 0)})
+        if s.get("uploadStatus") not in ("processed",):
+            pending.append(rec["video_id"])
+        if "n" in rec and s.get("privacyStatus") == "public":
+            rec["is_short"] = youtube.is_short(rec["video_id"])
+    job["verify_tries"] = job.get("verify_tries", 0) + 1
+    if pending and job["verify_tries"] < 4:
+        job["status"], job["detail"] = "waiting", f"YouTube is still processing {len(pending)} video(s)"
+        raise _Hold()
+    log(job, "publishing verified: " + ", ".join(f"{r.get('video_id')}={r.get('privacy')}" for r in
+                                                 [ytj.get("long")] + ytj.get("shorts", []) if r))
+
+
+RUNNERS = {"plan": stage_plan, "images": stage_images, "narrate": stage_narrate, "render_long": stage_render_long,
+           "thumbnail": stage_thumbnail, "shorts": stage_shorts, "qa": stage_qa, "publish": stage_publish,
+           "verify": stage_verify}
+
+
+# ======================================================================= previews / checks
+def _preview(job, video, name, duration):
+    import subprocess
+    d = jobs_dir() / job["id"]
+    d.mkdir(parents=True, exist_ok=True)
+    w = 320 if name == "long" else 180
+    n = 6
+    step = max(0.5, duration / (n + 1))
+    try:
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-vf",
+                        f"fps=1/{step:.2f},scale={w}:-2,tile={n}x1", "-frames:v", "1", "-q:v", "5",
+                        str(d / f"{name}.jpg")], check=True, timeout=300)
+    except Exception as e:
+        log(job, f"preview failed: {e}", "warn")
+
+
+def _disk_check(min_gb):
+    config.WORK_DIR.mkdir(parents=True, exist_ok=True)
+    free = shutil.disk_usage(config.WORK_DIR).free / 1e9
+    if free < min_gb:
+        raise RuntimeError(f"only {free:.1f} GB disk free; need {min_gb} GB")
+
+
+def check_dependencies():
+    missing = [t for t in ("ffmpeg", "ffprobe") if not shutil.which(t)]
+    return missing
+
+
+# ======================================================================= main loop
+def active_jobs():
+    return [j for j in all_jobs() if j["status"] in ACTIVE]
+
+
+def has_work():
+    reqs = config.STATE_DIR / "requests"
+    if reqs.exists() and any(reqs.glob("*.json")):
+        return True
+    for j in active_jobs():
+        if j["status"] == "waiting" and j.get("retry_after") and state.parse(j["retry_after"]) > state.now():
+            continue
+        return True
+    return False
+
+
+def run_jobs(deadline):
+    """Work on active jobs (oldest first) until the deadline. Returns True if any job used this run."""
+    for r in process_requests():
+        print(f"request: {r}", flush=True)
+    used = False
+    missing = check_dependencies()
+    for job in active_jobs():
+        if time.time() > deadline - 60:
+            break
+        if job["status"] == "waiting" and job.get("retry_after") and state.parse(job["retry_after"]) > state.now():
+            continue
+        used = True
+        if missing:
+            job["status"], job["detail"] = "failed", f"Missing tools on this machine: {', '.join(missing)}"
+            save(job)
+            continue
+        run_one(job, deadline)
+        if job["status"] in ACTIVE and job["status"] != "queued":
+            break  # out of time or waiting on a quota: don't start another job this run
+    write_index()
+    return used
+
+
+def run_one(job, deadline):
+    job["status"] = "running"
+    job.pop("retry_after", None)
+    if job["stage"] != "plan" and job["stage"] != "done":
+        restore_work(job)
+    save(job, push=True)
+    while job["stage"] != "done":
+        if _cancel_requested(job):
+            return
+        stage = job["stage"]
+        if stage not in ("publish", "verify"):
+            job["progress"] = max(job.get("progress", 0), PROGRESS[stage])
+        job["detail"] = STAGE_LABEL[stage]
+        try:
+            RUNNERS[stage](job, deadline)
+        except _Restart:
+            save(job, push=True)
+            continue
+        except _Hold:
+            save(job, push=True)
+            return
+        except Deadline as e:
+            job["status"], job["detail"] = "waiting", f"Paused: {e}. Continues automatically in the next run."
+            _checkpoint(job)
+            return
+        except QuotaExhausted as e:
+            job["status"] = "waiting"
+            job["retry_after"] = state.iso(e.reset_at)
+            job["detail"] = f"Waiting for the free {e.service} quota (resets {e.reset_at:%Y-%m-%d %H:%M} UTC)"
+            log(job, job["detail"])
+            _checkpoint(job)
+            return
+        except Exception as e:
+            n = job["attempts"].get(stage, 0) + 1
+            job["attempts"][stage] = n
+            log(job, f"{stage} failed (attempt {n}/{MAX_ATTEMPTS}): {e!r}"[:600], "error")
+            traceback.print_exc()
+            if isinstance(e, QualityRejected) and stage in ("publish",):
+                n = MAX_ATTEMPTS
+            if n >= MAX_ATTEMPTS:
+                job["status"] = "failed"
+                job["detail"] = f"Stopped at '{stage}': {str(e)[:200]}. Fix the cause and press Retry."
+            else:
+                job["status"], job["detail"] = "retrying", f"'{stage}' failed; retrying in the next run"
+            _checkpoint(job)
+            return
+        nxt = STAGES[STAGES.index(stage) + 1]
+        job["stage"] = nxt
+        job["progress"] = PROGRESS[nxt]
+        job["attempts"].pop(stage, None)
+        if stage in ("plan", "images", "narrate", "render_long", "shorts"):
+            _checkpoint(job, push=True)
+        else:
+            save(job, push=True)
+    job["status"], job["progress"] = "done", 100
+    job["detail"] = "Finished" + (" — see the related-video step for each Short" if any(
+        (s.get("related") or {}).get("status") == "manual_required" for s in job.get("youtube", {}).get("shorts", [])) else "")
+    log(job, "job finished")
+    save(job, push=True)
+    shutil.rmtree(config.WORK_DIR / f"job-{job['id']}", ignore_errors=True)
+
+
+def _cancel_requested(job):
+    """A Cancel pressed on the dashboard arrives as a request file (pulled in by the progress pushes)."""
+    d = config.STATE_DIR / "requests"
+    for p in sorted(d.glob("*-cancel.json")) if d.exists() else []:
+        try:
+            req = json.loads(p.read_text())
+        except json.JSONDecodeError:
+            continue
+        if req.get("id") == job["id"]:
+            p.unlink()
+            job["status"], job["detail"] = "cancelled", "Cancelled by you"
+            log(job, "cancelled by request (during a run)")
+            _checkpoint(job)
+            return True
+    return False
+
+
+def upload_kit(job):
+    """Copy-ready titles/descriptions/tags for uploading by hand in the YouTube app or Studio."""
+    plan = job["plan"]
+    kit = {"long": {"file": (job["assets"].get("long") or {}).get("file"), "title": plan["yt"]["title"],
+                    "description": long_description(job), "tags": ", ".join(plan["yt"].get("tags", [])),
+                    "thumbnail": job.get("thumb_path")}, "shorts": []}
+    long_id = (job.get("youtube", {}).get("long") or {}).get("video_id")
+    for info in job["assets"].get("shorts", []):
+        sh = next(x for x in plan["shorts"] if x["n"] == info["n"])
+        desc = short_description(job, sh, long_id or "LONG_VIDEO_ID")
+        kit["shorts"].append({"n": info["n"], "file": info["file"], "title": sh["yt"]["title"], "description": desc,
+                              "related_video": "After uploading, open the Short in YouTube Studio → Related video → "
+                                               f"choose “{plan['yt']['title']}”."})
+    return kit
+
+
+def _checkpoint(job, push=True):
+    if job["stage"] not in ("plan",):
+        try:
+            backup_work(job)
+        except Exception as e:
+            log(job, f"could not back up work files: {e}", "warn")
+    save(job, push=push)

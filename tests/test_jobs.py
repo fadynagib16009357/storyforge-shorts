@@ -1,0 +1,236 @@
+import json
+import time
+
+import pytest
+
+from storyforge import config, jobs, planner, related, research
+from storyforge.errors import QuotaExhausted
+
+
+def test_defaults_and_validation():
+    o = jobs.clean_options({"topic": "  The Story of Joseph <script> "})
+    assert o["topic"] == "The Story of Joseph script"
+    assert (o["profile"], o["long_minutes"], o["shorts"], o["language"]) == ("bible", 10, 3, "en-US")
+    assert o["passage"] == "Genesis 37-50"  # from the Joseph seed
+    o = jobs.clean_options({"topic": "Roman Empire", "profile": "nope", "shorts": "99", "long_minutes": "1", "publish": "x"})
+    assert (o["profile"], o["shorts"], o["long_minutes"], o["publish"]) == ("storytelling", 6, 3, "auto")
+    with pytest.raises(ValueError):
+        jobs.clean_options({"topic": "a"})
+
+
+def test_requests_create_cancel_retry():
+    jobs.write_request("start", {"options": {"topic": "History of Rome", "profile": "history"}})
+    out = jobs.process_requests()
+    assert out[0].startswith("started")
+    job = jobs.all_jobs()[0]
+    assert job["status"] == "queued" and job["stage"] == "plan"
+    jobs.write_request("cancel", {"id": job["id"]})
+    jobs.process_requests()
+    assert jobs.load(job["id"])["status"] == "cancelled"
+    jobs.write_request("retry", {"id": job["id"]})
+    jobs.process_requests()
+    assert jobs.load(job["id"])["status"] == "queued"
+    idx = json.loads((config.STATE_DIR / "jobs" / "index.json").read_text())
+    assert idx["jobs"][0]["id"] == job["id"]
+    assert not list((config.STATE_DIR / "requests").glob("*.json"))
+
+
+def test_scripture_is_never_invented():
+    assert research.normalize_ref("genesis 45:4 - 5") == "Genesis 45:4-5"
+    assert research.normalize_ref("not a ref") is None
+    w = []
+    s = planner._clean_scene({"scripture": "Genesis 50:20", "intro": "He said:", "text": "INVENTED"}, set(), w)
+    assert s["text"].startswith("He said: As for you, you meant evil against me") and "INVENTED" not in s["text"]
+    assert s["ref"] == "Genesis 50:20"
+    assert planner._clean_scene({"scripture": "Genesis 99:99", "text": ""}, set(), w) is None
+    assert any("could not fetch" in x for x in w)
+
+
+def test_ai_plan_steps_and_resume(fake_llm):
+    job = jobs.create({"topic": "Joseph in Egypt test", "profile": "bible", "shorts": 2, "long_minutes": 4,
+                       "use_seed": False, "passage": "Genesis 37-50"})
+    saved = []
+
+    def save_step(name, value):
+        job["plan_steps"][name] = value
+        saved.append(name)
+    plan = planner.make_plan(job, save_step)
+    assert saved[:2] == ["research", "outline"] and "metadata" in saved
+    assert len(plan["shorts"]) == 2 and plan["yt"]["title"] == "Long Video Title"
+    sc = planner.all_scenes(plan)
+    assert sc[0]["text"].startswith("A better opening line")  # editorial fix applied
+    assert sum(1 for s in sc if s.get("ref") == "Genesis 50:20") == 4  # one valid quote per chapter, exact text
+    assert not any("99:99" in (s.get("ref") or "") for s in sc)
+    # resuming re-uses the saved steps and makes no new model calls
+    n = len(fake_llm.CALLS)
+    planner.make_plan(job, save_step)
+    assert len(fake_llm.CALLS) == n
+
+
+def test_joseph_seed_plan():
+    job = jobs.create({"topic": "The Story of Joseph"})
+    jobs.stage_plan(job, time.time() + 600)
+    plan = job["plan"]
+    words = sum(len(s["text"].split()) for s in planner.all_scenes(plan))
+    assert 1300 <= words <= 1900
+    assert [s["n"] for s in plan["shorts"]] == [1, 2, 3]
+    refs = [s["ref"] for s in planner.all_scenes(plan) if s.get("ref")]
+    assert refs == ["Genesis 37:3", "Genesis 39:2", "Genesis 41:16", "Genesis 45:4-5", "Genesis 50:20"]
+    titles = {s["yt"]["title"] for s in plan["shorts"]}
+    assert len(titles) == 3  # distinct Shorts
+    assert plan["label_start"].startswith("A dramatized retelling of Genesis")
+
+
+def test_related_video_is_reported_honestly():
+    cap = related.capability()
+    assert cap["api_supported"] is False
+    rec = related.link("SHORT123", "LONG456", "My Video")
+    assert rec["status"] == "manual_required"
+    assert "SHORT123" in rec["instructions"] and "LONG456" in rec["instructions"]
+    assert related.mark_done(rec)["status"] == "linked_manually"
+
+
+def _ready_job(tmp_path):
+    """A job that is ready to publish, with tiny local files standing in for the rendered videos."""
+    job = jobs.create({"topic": "The Story of Joseph", "publish": "public"})
+    jobs.stage_plan(job, time.time() + 600)
+    from storyforge import storage
+    long_f = config.WORK_DIR / "long.mp4"
+    long_f.write_bytes(b"long")
+    job["assets"]["long"] = {**jobs.store_video(job, long_f), "duration": 600}
+    for n in (1, 2, 3):
+        f = config.WORK_DIR / f"s{n}.mp4"
+        f.write_bytes(f"s{n}".encode())
+        job["assets"]["shorts"].append({**jobs.store_video(job, f), "n": n, "duration": 50})
+    th = config.STATE_DIR / "jobs" / job["id"] / "thumb.jpg"
+    th.parent.mkdir(parents=True, exist_ok=True)
+    th.write_bytes(b"jpg")
+    job["thumb_path"] = f"state/jobs/{job['id']}/thumb.jpg"
+    job["chapters"] = [[0, "One"], [30, "Two"], [90, "Three"]]
+    job["stage"] = "publish"
+    assert storage.enabled() is False
+    return job
+
+
+class FakeYT:
+    def __init__(self, privacy="public", existing=None):
+        self.privacy, self.existing, self.uploads = privacy, existing or {}, []
+
+    def install(self, mp):
+        from storyforge import youtube
+        mp.setattr(config, "YT_CLIENT_ID", "x")
+        mp.setattr(config, "YT_REFRESH_TOKEN", "y")
+        mp.setattr(youtube, "channel_info", lambda: {"id": "UC1", "title": "My Channel", "uploads": "UU1"})
+        mp.setattr(youtube, "find_by_ref", lambda tag, pl: self.existing.get(tag))
+        mp.setattr(youtube, "set_thumbnail", lambda vid, p: (True, "set"))
+
+        def upload(path, story, privacy, body=None, progress=None):
+            vid = f"VID{len(self.uploads) + 1}"
+            self.uploads.append((vid, body))
+            return vid, self.privacy
+        mp.setattr(youtube, "upload", upload)
+
+
+def test_publish_links_shorts_and_prevents_duplicates(monkeypatch, tmp_path):
+    monkeypatch.setattr(config, "ROOT", config.STATE_DIR.parent)
+    job = _ready_job(tmp_path)
+    yt = FakeYT(existing={jobs.ref_tag(job, "long"): "OLDLONG"})  # long video was uploaded by a killed run
+    yt.install(monkeypatch)
+    jobs.stage_publish(job, time.time() + 3600)
+    assert job["youtube"]["long"]["video_id"] == "OLDLONG"
+    assert len(yt.uploads) == 3  # only the Shorts were uploaded
+    for vid, body in yt.uploads:
+        assert "https://youtu.be/OLDLONG" in body["snippet"]["description"]
+        assert body["status"]["containsSyntheticMedia"] is True
+        assert body["snippet"]["tags"][0].startswith("sf")  # hidden duplicate-detection tag
+    assert all(s["related"]["status"] == "manual_required" for s in job["youtube"]["shorts"])
+    # running publish again uploads nothing new
+    jobs.stage_publish(job, time.time() + 3600)
+    assert len(yt.uploads) == 3
+
+
+def test_audit_lock_stops_shorts(monkeypatch, tmp_path):
+    monkeypatch.setattr(config, "ROOT", config.STATE_DIR.parent)
+    job = _ready_job(tmp_path)
+    yt = FakeYT(privacy="private")
+    yt.install(monkeypatch)
+    with pytest.raises(jobs._Hold):
+        jobs.stage_publish(job, time.time() + 3600)
+    assert job["status"] == "blocked" and len(yt.uploads) == 1
+    from storyforge import state
+    assert state.load("flags", {}).get("audit_lock") is True
+
+
+def test_hold_mode_and_auto_mode(monkeypatch, tmp_path):
+    monkeypatch.setattr(config, "ROOT", config.STATE_DIR.parent)
+    job = _ready_job(tmp_path)
+    job["publish"] = "auto"
+    monkeypatch.setattr(config, "AUDIT_PASSED", False)
+    assert jobs.publish_mode(job) == "hold"
+    with pytest.raises(jobs._Hold):
+        jobs.stage_publish(job, time.time() + 3600)
+    assert job["status"] == "held"
+    monkeypatch.setattr(config, "AUDIT_PASSED", True)
+    assert jobs.publish_mode(job) == "public"
+
+
+def test_long_description_has_chapters_sources_disclosure():
+    job = jobs.create({"topic": "The Story of Joseph"})
+    jobs.stage_plan(job, time.time() + 600)
+    job["chapters"] = [[0, "The Favorite Son"], [65.2, "The Pit"], [3700, "Late"]]
+    d = jobs.long_description(job)
+    assert "00:00 The Favorite Son" in d and "01:05 The Pit" in d and "1:01:40 Late" in d
+    assert "World English Bible" in d and "AI-generated" in d
+
+
+def test_quota_pause_resumes_from_same_step(monkeypatch):
+    job = jobs.create({"topic": "The Story of Joseph", "publish": "hold"})
+
+    def boom(j, d):
+        raise QuotaExhausted("cloudflare", jobs.state.now(), "test")
+    monkeypatch.setitem(jobs.RUNNERS, "images", boom)
+    jobs.run_one(job, time.time() + 3600)
+    j = jobs.load(job["id"])
+    assert j["status"] == "waiting" and j["stage"] == "images" and j["plan"]  # plan kept, resumes at images
+    assert "quota" in j["detail"]
+
+
+def test_failures_retry_then_fail(monkeypatch):
+    job = jobs.create({"topic": "The Story of Joseph", "publish": "hold"})
+
+    def bad(j, d):
+        raise RuntimeError("disk exploded")
+    monkeypatch.setitem(jobs.RUNNERS, "images", bad)
+    for _ in range(3):
+        job = jobs.load(job["id"])
+        jobs.run_one(job, time.time() + 3600)
+    j = jobs.load(job["id"])
+    assert j["status"] == "failed" and j["attempts"]["images"] == 3 and "Retry" in j["detail"]
+    jobs.write_request("retry", {"id": j["id"]})
+    jobs.process_requests()
+    assert jobs.load(j["id"])["status"] == "queued"
+
+
+def test_deadline_saves_and_continues(monkeypatch):
+    job = jobs.create({"topic": "The Story of Joseph", "publish": "hold"})
+    jobs.run_one(job, time.time() + 100)  # too little time for images: plan finishes, then pauses
+    j = jobs.load(job["id"])
+    assert j["stage"] == "images" and j["status"] == "waiting" and "next run" in j["detail"]
+
+
+def test_text_provider_chain(monkeypatch):
+    from storyforge import llm
+    monkeypatch.setattr(config, "OFFLINE", False)
+    calls = []
+
+    def g(*a):
+        calls.append("gemini")
+        raise llm.ProviderUnavailable("503 high demand")
+
+    def c(*a):
+        calls.append("cf")
+        return {"ok": 1}
+    monkeypatch.setattr(llm, "_gemini", g)
+    monkeypatch.setattr(llm, "_cloudflare", c)
+    assert llm.generate_json("x") == {"ok": 1} and calls == ["gemini", "cf"]
+    assert llm.parse_json('Sure! Here it is: {"a": [1, 2]} hope that helps') == {"a": [1, 2]}

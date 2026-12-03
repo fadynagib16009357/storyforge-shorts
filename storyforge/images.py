@@ -25,7 +25,7 @@ def build_prompt(story, scene):
         story.get("style", "cinematic film still, dramatic lighting, 35mm"),
         scene["visual"],
         f"Characters — {people}" if people else "",
-        "single coherent scene, main subject centered in frame with headroom, vertical-friendly composition",
+        story.get("framing", "single coherent scene, main subject centered in frame with headroom, vertical-friendly composition"),
         "photorealistic, highly detailed, cinematic color grading",
         NEGATIVE_HINT,
     ]
@@ -69,7 +69,8 @@ def _local(story, scene, scene_index, out_path):
     prompt = ", ".join(p for p in [scene["visual"], people, story.get("style", ""), "cinematic, highly detailed"] if p)
     gen = torch.Generator().manual_seed(story_seed(story) + scene_index)
     img = _local_pipe(prompt=prompt, negative_prompt=None, num_inference_steps=config.LOCAL_IMAGE_STEPS,
-                      guidance_scale=0.0, width=512, height=896, generator=gen).images[0]
+                      guidance_scale=0.0, width=story.get("local_size", (512, 896))[0],
+                      height=story.get("local_size", (512, 896))[1], generator=gen).images[0]
     img.convert("RGB").save(out_path, quality=95)
     state.count_usage("local_images")
     return out_path

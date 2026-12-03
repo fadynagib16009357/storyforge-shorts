@@ -85,6 +85,28 @@ LOCAL_IMAGES = env_bool("LOCAL_IMAGES", True)
 LOCAL_IMAGE_MODEL = env("LOCAL_IMAGE_MODEL", "stabilityai/sd-turbo")
 LOCAL_IMAGE_STEPS = env_int("LOCAL_IMAGE_STEPS", 1)
 
+# ---------- text generation fallbacks (all free) ----------
+# Order tried for every script request: Gemini models -> Cloudflare Workers AI text model -> local model on the runner.
+GEMINI_FALLBACK_MODELS = [m.strip() for m in env("GEMINI_FALLBACK_MODELS", "gemini-flash-latest,gemini-flash-lite-latest").split(",") if m.strip()]
+CF_TEXT_MODEL = env("CF_TEXT_MODEL", "@cf/meta/llama-3.3-70b-instruct-fp8-fast")
+LOCAL_LLM = env_bool("LOCAL_LLM", True)
+# Llama 3.2 3B Instruct (Llama 3.2 Community License: commercial use allowed). Runs on the runner's CPU.
+LOCAL_LLM_REPO = env("LOCAL_LLM_REPO", "bartowski/Llama-3.2-3B-Instruct-GGUF")
+LOCAL_LLM_FILE = env("LOCAL_LLM_FILE", "Llama-3.2-3B-Instruct-Q4_K_M.gguf")
+
+# ---------- topic jobs: one long-form video + related Shorts ----------
+LONG_W, LONG_H = 1920, 1080
+LONG_FPS = env_int("LONG_FPS", 30)
+LONG_MOTION = env_bool("LONG_MOTION", True)  # gentle slow zoom on each still image
+LONG_MIN_MINUTES, LONG_MAX_MINUTES = 8, 12
+MAX_IMAGES_LONG = env_int("MAX_IMAGES_LONG", 60)
+SHORT_MIN_SECONDS, SHORT_MAX_SECONDS = 30.0, 60.0
+NARRATION_WPM = 150  # Kokoro's natural pace with pauses, used to size scripts
+# Keep making the original fiction Shorts when no topic job is running.
+FICTION_SHORTS = env_bool("FICTION_SHORTS", True)
+UPLOADS_PAUSED = env_bool("UPLOADS_PAUSED", False)  # emergency stop for every upload
+REPO_SLUG = env("GITHUB_REPOSITORY", "")
+
 GITHUB_REPOSITORY = env("GITHUB_REPOSITORY")
 OFFLINE = env_bool("SF_OFFLINE", False)  # local test mode: placeholder images/voice
 

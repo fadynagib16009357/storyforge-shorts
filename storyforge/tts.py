@@ -95,7 +95,7 @@ def narrate(story, speed_scale=1.0):
         pieces.append(audio)
         cursor += len(audio) / SR
         all_words += [(w, start + a, start + b, i) for (w, a, b) in words]
-        p = pause + BEAT_PAUSE.get(sc.get("beat"), 0.0)
+        p = pause + BEAT_PAUSE.get(sc.get("beat"), 0.0) + float(sc.get("pause_after", 0.0))
         if i + 1 < len(story["scenes"]) and story["scenes"][i + 1].get("beat") == "twist" and sc.get("beat") != "twist":
             p += 0.35  # dramatic beat before the twist
         p /= speed_scale

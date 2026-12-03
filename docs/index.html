@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StoryForge Studio</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1d1f;--muted:#6b6b70;--line:#e4e2dc;--accent:#c2410c;--accent-ink:#fff;--ok:#15803d;--warn:#b45309;--bad:#b91c1c;--soft:#f1efe9;--radius:14px}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--card:#1e1e1f;--ink:#f2f2f2;--muted:#a1a1a6;--line:#303033;--soft:#262628;--accent:#f97316;--accent-ink:#1a1a1a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{display:flex;align-items:center;gap:16px;padding:16px 24px;border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header h1{font-size:18px;margin:0;letter-spacing:.2px}header h1 span{color:var(--accent)}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}nav button{background:none;border:0;padding:8px 12px;border-radius:9px;color:var(--muted);font:inherit;cursor:pointer}
+nav button.on{background:var(--soft);color:var(--ink);font-weight:600}
+main{max-width:1180px;margin:0 auto;padding:24px}
+.grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px}@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.card h2{font-size:15px;margin:0 0 14px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
+label{display:block;font-size:13px;color:var(--muted);margin:12px 0 5px}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 14px;border-radius:10px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn.small{padding:5px 10px;font-size:13px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;background:var(--soft);color:var(--muted)}
+.pill.running,.pill.queued{background:#dbeafe;color:#1e40af}.pill.done{background:#dcfce7;color:#166534}.pill.failed,.pill.blocked{background:#fee2e2;color:#991b1b}
+.pill.waiting,.pill.retrying,.pill.held{background:#fef3c7;color:#92400e}.pill.cancelled{background:var(--soft)}
+@media (prefers-color-scheme:dark){.pill.running,.pill.queued{background:#1e3a8a;color:#dbeafe}.pill.done{background:#14532d;color:#dcfce7}.pill.failed,.pill.blocked{background:#7f1d1d;color:#fee2e2}.pill.waiting,.pill.retrying,.pill.held{background:#78350f;color:#fef3c7}}
+.bar{height:10px;background:var(--soft);border-radius:99px;overflow:hidden;margin:10px 0}.bar>i{display:block;height:100%;background:var(--accent);transition:width .6s}
+.stages{display:flex;gap:4px;flex-wrap:wrap;margin:8px 0 4px}.stages span{font-size:11px;padding:3px 7px;border-radius:6px;background:var(--soft);color:var(--muted)}
+.stages span.done{background:#dcfce7;color:#166534}.stages span.now{background:var(--accent);color:var(--accent-ink)}
+@media (prefers-color-scheme:dark){.stages span.done{background:#14532d;color:#dcfce7}}
+.log{background:#0f0f10;color:#d4d4d8;border-radius:10px;padding:12px;font:12px/1.5 ui-monospace,Menlo,monospace;max-height:260px;overflow:auto;white-space:pre-wrap}
+.muted{color:var(--muted)}.small{font-size:13px}.err{color:var(--bad)}.okc{color:var(--ok)}.warnc{color:var(--warn)}
+.note{border-left:3px solid var(--warn);background:var(--soft);padding:10px 12px;border-radius:8px;font-size:13px;margin:10px 0}
+.note.bad{border-color:var(--bad)}.note.ok{border-color:var(--ok)}
+.job{display:grid;grid-template-columns:200px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}.job:first-child{border-top:0}
+@media(max-width:640px){.job{grid-template-columns:1fr}}
+.job img.thumb{width:100%;border-radius:10px;aspect-ratio:16/9;object-fit:cover;background:var(--soft)}
+.vids{display:grid;gap:6px;margin-top:8px}.vid{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px}
+a{color:var(--accent)}details summary{cursor:pointer;color:var(--muted);font-size:13px;margin-top:8px}
+.toast{position:fixed;right:20px;bottom:20px;max-width:420px;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,.25);display:none;z-index:9}
+.kit textarea{min-height:110px;font:12px/1.45 ui-monospace,Menlo,monospace}
+.hidden{display:none}.flex{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.spacer{flex:1}
+</style>
+</head>
+<body>
+<header>
+  <h1>Story<span>Forge</span> Studio</h1>
+  <span class="pill" id="connPill">…</span>
+  <nav>
+    <button data-tab="dash" class="on">Dashboard</button>
+    <button data-tab="history">Video history</button>
+    <button data-tab="youtube">YouTube</button>
+    <button data-tab="settings">Settings</button>
+  </nav>
+</header>
+<main>
+<!-- ============================ DASHBOARD ============================ -->
+<section id="tab-dash">
+  <div class="grid">
+    <div class="card">
+      <h2>New video</h2>
+      <label for="topic">Topic</label>
+      <input id="topic" value="The Story of Joseph" maxlength="160" placeholder="e.g. The Story of Joseph">
+      <div class="row">
+        <div><label for="profile">Content niche</label><select id="profile">
+          <option value="bible" selected>Bible Stories</option><option value="history">History</option>
+          <option value="science">Science</option><option value="education">Educational</option>
+          <option value="book_summary">Book Summaries</option><option value="biography">Biographies</option>
+          <option value="technology">Technology</option><option value="philosophy">Philosophy</option>
+          <option value="storytelling">General Storytelling</option></select></div>
+        <div><label for="language">Language</label><select id="language">
+          <option value="en-US" selected>English (US)</option><option value="en-GB">English (UK)</option></select></div>
+      </div>
+      <div class="row">
+        <div><label for="long_minutes">Long video length</label><select id="long_minutes">
+          <option value="8">About 8 min</option><option value="10" selected>About 10 min</option><option value="12">About 12 min</option></select></div>
+        <div><label for="shorts">Number of Shorts</label><select id="shorts">
+          <option>0</option><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></div>
+      </div>
+      <div class="row">
+        <div><label for="short_seconds">Shorts length (max)</label><select id="short_seconds">
+          <option value="45">Up to 45 s</option><option value="60" selected>Up to 60 s</option></select></div>
+        <div><label for="visual_style">Visual style</label><select id="visual_style">
+          <option value="cinematic" selected>Cinematic</option><option value="painterly">Oil painting</option>
+          <option value="storybook">Watercolor storybook</option><option value="dramatic">Dramatic chiaroscuro</option>
+          <option value="anime">Anime background art</option></select></div>
+      </div>
+      <div class="row">
+        <div><label for="voice">Narrator voice</label><select id="voice">
+          <option value="">Best for the niche</option><option value="bm_george">George · British male, deep</option>
+          <option value="bm_fable">Fable · British male, warm</option><option value="am_michael">Michael · American male</option>
+          <option value="am_fenrir">Fenrir · American male, dramatic</option><option value="af_heart">Heart · American female, warm</option>
+          <option value="af_bella">Bella · American female</option><option value="af_nicole">Nicole · American female, soft</option>
+          <option value="bf_emma">Emma · British female</option></select></div>
+        <div><label for="publish">Publishing</label><select id="publish">
+          <option value="auto" selected>Automatic (public once audit passes)</option>
+          <option value="public">Public, immediately</option><option value="private">Private (test)</option>
+          <option value="hold">Don't upload: I'll review first</option></select></div>
+      </div>
+      <details><summary>Advanced</summary>
+        <label for="passage">Bible passage (optional)</label><input id="passage" placeholder="e.g. Genesis 37-50">
+        <label class="flex"><input type="checkbox" id="use_seed" checked style="width:auto"> Use the ready-made script when one exists for this topic (Joseph)</label>
+      </details>
+      <div id="publishNote" class="note hidden"></div>
+      <div class="actions">
+        <button class="btn primary" id="startBtn">▶ Start automation</button>
+        <button class="btn" id="cancelBtn" disabled>Cancel</button>
+        <button class="btn" id="retryBtn" disabled>Retry failed step</button>
+      </div>
+      <p class="small muted" id="startHelp"></p>
+    </div>
+
+    <div class="card">
+      <div class="flex"><h2 style="margin:0">Current production</h2><span class="spacer"></span><span class="small muted" id="updated"></span></div>
+      <div id="current"><p class="muted">No job yet. Enter a topic and press Start.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ HISTORY ============================ -->
+<section id="tab-history" class="hidden"><div class="card"><h2>Video history</h2><div id="history"></div></div></section>
+
+<!-- ============================ YOUTUBE ============================ -->
+<section id="tab-youtube" class="hidden">
+  <div class="card">
+    <h2>YouTube channel</h2>
+    <div id="chan"></div>
+    <h3>Connect a channel</h3>
+    <ol class="small">
+      <li>Follow README → <b>“YouTube API + OAuth”</b> to create the free Google OAuth client and get a refresh token for the channel's Google account (pick the channel on Google's consent screen; Brand Accounts are listed there).</li>
+      <li>Save it as GitHub secrets <code>YT_CLIENT_ID</code>, <code>YT_CLIENT_SECRET</code>, <code>YT_REFRESH_TOKEN</code> (repo → Settings → Secrets and variables → Actions).</li>
+      <li>Next run, this page shows the connected channel's name.</li>
+    </ol>
+    <h3>Disconnect</h3>
+    <p class="small">Remove access at <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a> and delete the <code>YT_REFRESH_TOKEN</code> secret. Nothing else stores your Google login: passwords are never used.</p>
+    <h3>Switching channels</h3>
+    <p class="small">One refresh token = one channel. To use a different channel, create a new refresh token while choosing that channel and replace the secret.</p>
+    <div class="note">Public uploads made through the API are locked to private until YouTube approves your project in the free <a href="https://support.google.com/youtube/contact/yt_api_form" target="_blank" rel="noopener">API audit</a>. Set the repo variable <code>AUDIT_PASSED=true</code> once approved.</div>
+  </div>
+</section>
+
+<!-- ============================ SETTINGS ============================ -->
+<section id="tab-settings" class="hidden">
+  <div class="card">
+    <h2>Dashboard settings</h2>
+    <p class="small">This page runs entirely in your browser. To start or control jobs it needs a GitHub <b>fine-grained token</b> for this one repository, with <b>Contents: Read and write</b> and <b>Actions: Read and write</b>. It is stored only in this browser (localStorage) and sent only to api.github.com.</p>
+    <p class="small"><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a token</a> → Repository access: <i>Only select repositories</i> → your StoryForge repo → the two permissions above.</p>
+    <label for="repo">Repository (owner/name)</label><input id="repo" placeholder="owner/storyforge-shorts">
+    <label for="token">GitHub token</label><input id="token" type="password" placeholder="github_pat_…" autocomplete="off">
+    <div class="actions"><button class="btn primary" id="saveSettings">Save</button><button class="btn" id="forget">Forget token</button></div>
+    <p class="small muted" id="settingsMsg"></p>
+  </div>
+</section>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+const STAGES=["plan","images","narrate","render_long","thumbnail","shorts","qa","publish","verify","done"];
+const STAGE_NAMES={plan:"Script",images:"Images",narrate:"Voice-over",render_long:"Long video",thumbnail:"Thumbnail",shorts:"Shorts",qa:"Quality check",publish:"Publish",verify:"Verify",done:"Done"};
+const $=s=>document.querySelector(s);
+const store={get:(k,d="")=>{try{return localStorage.getItem("sf_"+k)??d}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem("sf_"+k,v)}catch(e){}},del:k=>{try{localStorage.removeItem("sf_"+k)}catch(e){}}};
+let S={repo:"",branch:"main",token:"",index:null,current:null,channel:null,flags:{},vars:{}};
+
+function guessRepo(){const h=location.hostname,p=location.pathname.split("/").filter(Boolean);
+  if(h.endsWith(".github.io")&&p.length)return h.split(".")[0]+"/"+p[0];return ""}
+function toast(msg,ms=4500){const t=$("#toast");t.textContent=msg;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(()=>t.style.display="none",ms)}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function ago(iso){if(!iso)return"";const s=(Date.now()-new Date(iso))/1000;if(s<90)return"just now";if(s<3600)return Math.round(s/60)+" min ago";if(s<86400)return Math.round(s/3600)+" h ago";return new Date(iso).toLocaleString()}
+
+async function gh(path,opt={}){
+  const h={"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28",...(opt.headers||{})};
+  if(S.token)h.Authorization="Bearer "+S.token;
+  const r=await fetch("https://api.github.com"+path,{...opt,headers:h});
+  if(!r.ok&&r.status!==204){let m=r.status+" "+r.statusText;try{m=(await r.json()).message||m}catch(e){}throw new Error(m)}
+  return r.status===204?null:r.json();
+}
+async function readJSON(path){
+  if(S.token){ // live (no cache)
+    const r=await fetch(`https://api.github.com/repos/${S.repo}/contents/${path}?ref=${S.branch}&t=${Date.now()}`,{headers:{Authorization:"Bearer "+S.token,Accept:"application/vnd.github.raw+json"}});
+    if(r.status===404)return null;if(!r.ok)throw new Error("GitHub "+r.status);return r.json();
+  }
+  const r=await fetch(`https://raw.githubusercontent.com/${S.repo}/${S.branch}/${path}?t=${Date.now()}`);
+  if(r.status===404)return null;if(!r.ok)throw new Error("raw "+r.status);return r.json();
+}
+function rawUrl(path){return `https://raw.githubusercontent.com/${S.repo}/${S.branch}/${path}`}
+
+async function request(action,payload){
+  if(!S.token){toast("Add a GitHub token in Settings first.");showTab("settings");throw new Error("no token")}
+  const name=`state/requests/${Date.now()}-${action}.json`;
+  const body=JSON.stringify({action,...payload},null,1);
+  await gh(`/repos/${S.repo}/contents/${name}`,{method:"PUT",body:JSON.stringify({message:`request: ${action} [skip ci]`,branch:S.branch,content:btoa(unescape(encodeURIComponent(body)))})});
+  try{await gh(`/repos/${S.repo}/actions/workflows/storyforge.yml/dispatches`,{method:"POST",body:JSON.stringify({ref:S.branch,inputs:{action:"run"}})})}
+  catch(e){toast("Request saved. It will be picked up by the next hourly run ("+e.message+")",7000)}
+}
+
+function opts(){const o={};["topic","profile","language","long_minutes","shorts","short_seconds","visual_style","voice","publish","passage"].forEach(k=>o[k]=$("#"+k).value.trim());o.use_seed=$("#use_seed").checked;return o}
+
+function stageChips(job){const i=STAGES.indexOf(job.stage);return `<div class="stages">${STAGES.slice(0,9).map((s,k)=>`<span class="${k<i||job.status==="done"?"done":k===i&&job.status!=="done"?"now":""}">${STAGE_NAMES[s]}</span>`).join("")}</div>`}
+function eta(job){const left={plan:50,images:45,narrate:35,render_long:30,thumbnail:20,shorts:18,qa:8,publish:6,verify:2,done:0}[job.stage]||0;
+  if(job.status==="done")return"";if(job.status==="waiting"&&job.detail.includes("quota"))return"(waiting for a free quota reset)";return `· about ${left} min of work left (runs are hourly; long jobs span 1–3 runs)`}
+function relatedBlock(job,s){const r=s.related||{};
+  if(r.status==="manual_required")return `<div class="note small">Related video: <b>do this once in YouTube Studio</b>. ${esc(r.instructions)} <button class="btn small" onclick="markLinked('${job.id}',${s.n})">I linked it</button></div>`;
+  if(r.status==="linked_manually")return `<span class="okc small">✓ related video linked</span>`;return ""}
+function videoLinks(job){
+  const out=[];const L=job.long;
+  if(L&&L.video_id)out.push(`<div class="vid">🎬 <a href="${esc(L.url)}" target="_blank" rel="noopener">Long video</a><span class="pill ${L.privacy==="public"?"done":"held"}">${esc(L.privacy||"uploaded")}</span><span class="muted">thumbnail: ${esc(L.thumbnail||"")}</span></div>`);
+  else if(job.files&&job.files.long)out.push(`<div class="vid">🎬 Long video rendered: <code>${esc(job.files.long)}</code></div>`);
+  (job.short_videos||[]).forEach(s=>out.push(`<div class="vid">📱 <a href="${esc(s.url)}" target="_blank" rel="noopener">Short ${s.n}: ${esc(s.title||"")}</a><span class="pill ${s.privacy==="public"?"done":"held"}">${esc(s.privacy||"")}</span></div>${relatedBlock(job,s)}`));
+  if(!(job.short_videos||[]).length&&job.files&&job.files.shorts&&job.files.shorts.length)out.push(`<div class="vid">📱 ${job.files.shorts.length} Shorts rendered</div>`);
+  return out.length?`<div class="vids">${out.join("")}</div>`:"";
+}
+function controlsFor(job){const b=[];
+  if(["queued","running","waiting","retrying"].includes(job.status))b.push(`<button class="btn small" onclick="act('cancel','${job.id}')">Cancel</button>`);
+  if(["failed","blocked","retrying","waiting","cancelled"].includes(job.status))b.push(`<button class="btn small" onclick="act('retry','${job.id}')">Retry failed step</button>`);
+  if(job.status==="held")b.push(`<button class="btn small primary" onclick="act('publish','${job.id}','public')">Publish now (public)</button><button class="btn small" onclick="act('publish','${job.id}','private')">Upload as private</button><a class="btn small" href="https://github.com/${S.repo}/releases" target="_blank" rel="noopener">Download files</a>`);
+  return b.length?`<div class="actions">${b.join("")}</div>`:""}
+
+async function renderCurrent(){
+  const jobs=(S.index&&S.index.jobs)||[];const job=jobs.find(j=>["queued","running","waiting","retrying"].includes(j.status))||jobs[0];
+  S.current=job;$("#cancelBtn").disabled=!(job&&["queued","running","waiting","retrying"].includes(job.status));
+  $("#retryBtn").disabled=!(job&&["failed","blocked","retrying","waiting","cancelled"].includes(job.status));
+  if(!job){$("#current").innerHTML='<p class="muted">No job yet. Enter a topic and press Start.</p>';return}
+  let detail=null;try{detail=await readJSON(`state/jobs/${job.id}.json`)}catch(e){}
+  const errs=(job.errors||[]).map(e=>`<div class="note bad small">⚠ ${esc(e.stage)}: ${esc(e.message)}</div>`).join("");
+  const warns=(job.warnings||[]).slice(-4).map(w=>`<li>${esc(w)}</li>`).join("");
+  $("#current").innerHTML=`
+   <div class="flex"><b style="font-size:17px">${esc(job.title||job.topic)}</b><span class="pill ${job.status}">${esc(job.status)}</span></div>
+   <div class="small muted">${esc(job.profile)} · ${job.long_minutes} min + ${job.shorts} Shorts · publishing: ${esc(job.publish)}</div>
+   <div class="bar"><i style="width:${job.progress||0}%"></i></div>
+   <div class="small"><b>${job.progress||0}%</b> — ${esc(job.detail)} <span class="muted">${eta(job)}</span></div>
+   ${stageChips(job)}${videoLinks(job)}${controlsFor(job)}${errs}
+   ${warns?`<details><summary>Warnings</summary><ul class="small">${warns}</ul></details>`:""}
+   ${detail?`<details ${job.status==="running"?"open":""}><summary>Production log</summary><div class="log">${esc((detail.log||[]).slice(-40).join("\n"))}</div></details>`:""}
+   ${detail&&detail.upload_kit&&job.status==="held"?kitHtml(detail.upload_kit):""}`;
+}
+function kitHtml(k){return `<details class="kit"><summary>Upload kit (titles &amp; descriptions to paste)</summary>
+  <label>Long video title</label><input readonly value="${esc(k.long.title)}"><label>Description</label><textarea readonly>${esc(k.long.description)}</textarea>
+  <label>Tags</label><input readonly value="${esc(k.long.tags)}">
+  ${k.shorts.map(s=>`<label>Short ${s.n} title</label><input readonly value="${esc(s.title)}"><label>Short ${s.n} description</label><textarea readonly>${esc(s.description)}</textarea><p class="small muted">${esc(s.related_video)}</p>`).join("")}</details>`}
+
+function renderHistory(){
+  const jobs=(S.index&&S.index.jobs)||[];
+  $("#history").innerHTML=jobs.length?jobs.map(j=>`<div class="job">
+     <div>${j.thumb?`<img class="thumb" src="${rawUrl(j.thumb)}" alt="Thumbnail for ${esc(j.title||j.topic)}" loading="lazy">`:`<div class="thumb" style="aspect-ratio:16/9;background:var(--soft);border-radius:10px"></div>`}</div>
+     <div><div class="flex"><b>${esc(j.title||j.topic)}</b><span class="pill ${j.status}">${esc(j.status)}</span></div>
+     <div class="small muted">${new Date(j.created).toLocaleString()} · ${esc(j.profile)} · ${j.long_minutes} min + ${j.shorts} Shorts · ${esc(j.detail)}</div>
+     ${videoLinks(j)}${(j.errors||[]).length?`<div class="small err">Last error: ${esc(j.errors[j.errors.length-1].message)}</div>`:""}
+     ${(j.warnings||[]).length?`<details><summary>${j.warnings.length} warning(s)</summary><ul class="small">${j.warnings.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></details>`:""}
+     ${controlsFor(j)}</div></div>`).join(""):'<p class="muted">No jobs yet.</p>';
+}
+function renderChannel(){
+  const c=S.channel;$("#connPill").textContent=c?("● "+c.title):"YouTube not connected";$("#connPill").className="pill "+(c?"done":"held");
+  $("#chan").innerHTML=c?`<p class="okc"><b>Connected:</b> ${esc(c.title)} <span class="muted small">(checked ${ago(c.checked)})</span></p><p class="small"><a href="https://studio.youtube.com/channel/${esc(c.id)}" target="_blank" rel="noopener">Open YouTube Studio</a></p>`
+   :`<p class="warnc">No channel confirmed yet. The bot checks the connection the first time it publishes.</p>`;
+}
+async function refresh(){
+  if(!S.repo){$("#current").innerHTML='<p class="muted">Set your repository in <a href="#" onclick="showTab(\'settings\');return false">Settings</a>.</p>';return}
+  try{S.index=await readJSON("state/jobs/index.json")||{jobs:[]};S.channel=await readJSON("state/channel.json");S.flags=await readJSON("state/flags.json")||{};
+    $("#updated").textContent=S.index.updated?"updated "+ago(S.index.updated):"";
+    await renderCurrent();renderHistory();renderChannel();
+  }catch(e){$("#updated").textContent="could not load: "+e.message}
+}
+async function act(action,id,mode){try{await request(action,{id,mode});toast(`${action} sent. The bot picks it up within a minute or two.`);setTimeout(refresh,4000)}catch(e){if(e.message!=="no token")toast("Failed: "+e.message)}}
+async function markLinked(id,n){try{await request("related_done",{id,n});toast("Saved.")}catch(e){if(e.message!=="no token")toast("Failed: "+e.message)}}
+window.act=act;window.markLinked=markLinked;window.showTab=showTab;
+
+function showTab(t){document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===t));
+  ["dash","history","youtube","settings"].forEach(x=>$("#tab-"+x).classList.toggle("hidden",x!==t))}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+
+function publishNote(){const v=$("#publish").value,n=$("#publishNote");
+  const m={auto:"Uploads go public automatically only after you set AUDIT_PASSED=true. Until then the videos are rendered and kept for you to review (YouTube locks API uploads from unaudited projects to private).",
+    public:"YouTube locks public API uploads to private until your project passes the free API audit. If it locks the long video, the Shorts are held back automatically.",
+    private:"Uploads as private, for testing the connection.",hold:"Nothing is uploaded. Download the files and paste the titles/descriptions from the upload kit."}[v];
+  n.textContent=m;n.classList.remove("hidden")}
+$("#publish").onchange=publishNote;
+
+$("#startBtn").onclick=async()=>{const o=opts();if(o.topic.length<3){toast("Enter a topic first.");return}
+  $("#startBtn").disabled=true;try{await request("start",{options:o});toast("Started! First progress appears within a few minutes.");setTimeout(refresh,5000)}
+  catch(e){if(e.message!=="no token")toast("Could not start: "+e.message)}finally{$("#startBtn").disabled=false}};
+$("#cancelBtn").onclick=async()=>{if(!S.current)return;await act("cancel",S.current.id);
+  try{const runs=await gh(`/repos/${S.repo}/actions/runs?status=in_progress&per_page=5`);for(const r of runs.workflow_runs||[])await gh(`/repos/${S.repo}/actions/runs/${r.id}/cancel`,{method:"POST"})}catch(e){}};
+$("#retryBtn").onclick=()=>S.current&&act("retry",S.current.id);
+
+$("#saveSettings").onclick=async()=>{const repo=$("#repo").value.trim().replace(/^https?:\/\/github.com\//,"").replace(/\/$/,"");
+  const tok=$("#token").value.trim();if(!/^[\w.-]+\/[\w.-]+$/.test(repo)){$("#settingsMsg").textContent="Repository must look like owner/name.";return}
+  S.repo=repo;store.set("repo",repo);if(tok){S.token=tok;store.set("token",tok)}
+  try{const r=await gh(`/repos/${repo}`);S.branch=r.default_branch;store.set("branch",S.branch);
+    $("#settingsMsg").textContent=`Saved. Connected to ${r.full_name} (${r.permissions&&r.permissions.push?"write access ✓":"read only: token can't start jobs"}).`}
+  catch(e){$("#settingsMsg").textContent="Saved, but GitHub said: "+e.message}
+  $("#token").value="";refresh()};
+$("#forget").onclick=()=>{store.del("token");S.token="";$("#settingsMsg").textContent="Token removed from this browser."};
+
+S.repo=store.get("repo")||guessRepo();S.branch=store.get("branch","main");S.token=store.get("token");$("#repo").value=S.repo;
+$("#startHelp").textContent=S.token?"":"First time: add a GitHub token in Settings so this page can start jobs. Or use the repo's Actions tab → Run workflow.";
+publishNote();refresh();setInterval(refresh,20000);
+</script>
+</body>
+</html>

@@ -1,0 +1,345 @@
+"""Turns a topic into a full production plan: research brief, long-form script split into scenes,
+N distinct Shorts scripts, thumbnail concept and YouTube metadata.
+
+Work is split into several small requests (outline, one per chapter, review, one per Short, metadata) so it also
+works with the smaller fallback models and so a quota pause loses at most one step: each finished step is saved
+in job["plan_steps"] and skipped when the job resumes.
+"""
+import json
+import random
+import re
+
+from . import config, llm, profiles, research
+from .errors import QualityRejected
+from .writer import CAMERAS, DELIVERY, SFX
+
+SYSTEM = """You are an award-winning documentary and storytelling scriptwriter for YouTube.
+You write narration that is read aloud by a single narrator over a sequence of cinematic AI-generated still images.
+{rules}
+{common}
+Visual rules for every "visual" field: describe one concrete still image (subject, action, setting, framing, light).
+Never ask for text, letters, captions, logos or watermarks in an image. Never describe a real living person's face."""
+
+
+def _system(profile):
+    p = profiles.get(profile)
+    return SYSTEM.format(rules=p["rules"], common=profiles.COMMON_RULES)
+
+
+def _words(text):
+    return len(re.findall(r"[\w']+", text or ""))
+
+
+# ---------------------------------------------------------------- step 1: research
+def do_research(job):
+    p = profiles.get(job["profile"])
+    brief, sources = [], []
+    if "wikipedia" in p["research"]:
+        try:
+            w = research.wikipedia(job["topic"])
+            if w["text"]:
+                brief.append(w["text"])
+                sources += w["sources"]
+        except RuntimeError as e:
+            brief.append(f"(Wikipedia unavailable: {e})")
+    if "bible" in p["research"] and job.get("passage"):
+        try:
+            ov = research.bible_overview(job["passage"])
+            if ov:
+                brief.append("World English Bible, opening verses of each chapter:\n" + ov)
+                sources.append({"title": f"{job['passage']} (World English Bible, public domain)",
+                                "url": "https://ebible.org/web/"})
+        except RuntimeError:
+            pass
+    return {"text": "\n\n".join(brief)[:14000], "sources": sources}
+
+
+# ---------------------------------------------------------------- step 2: outline
+def outline(job, brief):
+    minutes = job["long_minutes"]
+    total_words = int(minutes * config.NARRATION_WPM)
+    n_ch = max(4, min(9, round(minutes * 0.7)))
+    prompt = f"""Plan a long-form YouTube video.
+Topic: {job['topic']}
+Niche: {profiles.get(job['profile'])['label']}
+Target length: about {minutes} minutes of narration = about {total_words} words in total.
+Number of related Shorts to plan: {job['shorts']} (each must cover a DIFFERENT event, question, lesson or moment, with its own hook).
+
+RESEARCH NOTES (use these facts; do not invent others):
+{brief['text'][:12000] or '(none - rely only on well-established facts)'}
+
+Return JSON:
+{{
+ "title": "working title",
+ "logline": "one sentence: what the video is about and why it matters",
+ "source": "primary source in a few words, e.g. 'Genesis 37-50' or 'Wikipedia and historical sources'",
+ "characters": [{{"id": "lowercase_id", "name": "Name", "look": "fixed visual description reused in every image: age, build, hair, face, clothing, colours"}}],
+ "style_extra": "optional extra visual style words for consistency (palette, era)",
+ "chapters": [{{"title": "chapter title (2-5 words)", "summary": "what happens/what is explained", "key_points": ["..."], "words": 0}}],
+ "shorts": [{{"angle": "the distinct moment/question/lesson", "hook": "first line idea"}}],
+ "thumbnail": {{"visual": "one striking image idea with a clear central subject", "text": "2-4 word thumbnail text", "chars": ["ids"]}}
+}}
+Rules: {n_ch} chapters. The first chapter opens with a strong hook; the last one concludes with meaning and a natural call to action.
+The "words" of all chapters must add up to about {total_words}."""
+    out = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.7)
+    chs = [c for c in out.get("chapters", []) if c.get("title")]
+    if len(chs) < 3:
+        raise QualityRejected("outline has fewer than 3 chapters")
+    tot = sum(int(c.get("words") or 0) for c in chs) or 1
+    for c in chs:  # rescale chapter word targets to the requested duration
+        c["words"] = max(90, int((int(c.get("words") or tot / len(chs)) / tot) * total_words))
+    out["chapters"] = chs
+    out["characters"] = _clean_chars(out.get("characters", []))
+    out["shorts"] = (out.get("shorts") or [])[: job["shorts"]]
+    while len(out["shorts"]) < job["shorts"]:
+        out["shorts"].append({"angle": f"another key moment of {job['topic']}", "hook": ""})
+    return out
+
+
+def _clean_chars(chars):
+    seen, out = set(), []
+    for c in chars or []:
+        cid = re.sub(r"[^a-z0-9_]", "", (c.get("id") or c.get("name", "")).lower().replace(" ", "_"))
+        if cid and cid not in seen and c.get("look"):
+            seen.add(cid)
+            out.append({"id": cid, "name": c.get("name", cid), "look": c["look"][:300]})
+    return out
+
+
+# ---------------------------------------------------------------- step 3: chapters
+def chapter(job, ol, brief, idx):
+    ch = ol["chapters"][idx]
+    prev = ol["chapters"][idx - 1]["title"] if idx else None
+    nxt = ol["chapters"][idx + 1]["title"] if idx + 1 < len(ol["chapters"]) else None
+    scripture_rule = ('Scripture: use a scene with "scripture": "Book C:V" (max 3 verses), optional short "intro" '
+                      '(e.g. "Joseph answered:") and EMPTY "text". Never write verse text yourself.'
+                      if job["profile"] == "bible" else 'Do not use the "scripture" field.')
+    prompt = f"""Write chapter {idx + 1} of {len(ol['chapters'])} of the narration for the video "{ol['title']}".
+Chapter: {ch['title']} — {ch.get('summary', '')}
+Key points: {json.dumps(ch.get('key_points', []), ensure_ascii=False)}
+Previous chapter: {prev or '(this is the opening: start with a hook in the first sentence, no greeting)'}
+Next chapter: {nxt or '(this is the final chapter: conclude meaningfully and end with one natural call to action)'}
+Length: about {ch['words']} words of narration.
+Characters (use these ids; their look is fixed): {json.dumps(ol['characters'], ensure_ascii=False)}
+
+RESEARCH NOTES:
+{brief['text'][:6000]}
+
+Split the narration into scenes of 12-30 words (one image each, about 5-12 seconds).
+{scripture_rule}
+Return JSON: {{"scenes": [{{
+  "text": "narration for this scene",
+  "scripture": "",
+  "intro": "",
+  "visual": "the still image: subject + action + framing",
+  "environment": "place, time of day, weather, props",
+  "composition": "e.g. wide establishing shot / close-up / over-the-shoulder / low angle",
+  "chars": ["ids of characters visible"],
+  "camera": "{'|'.join(CAMERAS)}",
+  "delivery": "{'|'.join(DELIVERY)}",
+  "sfx": "{'|'.join(SFX)}"
+}}]}}"""
+    out = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.8)
+    scenes = out.get("scenes") or []
+    if len(scenes) < 3:
+        raise QualityRejected(f"chapter {idx + 1} returned too few scenes")
+    return scenes
+
+
+# ---------------------------------------------------------------- step 4: editorial review
+def review(job, plan):
+    flat = [{"i": i, "text": s.get("text") or f"[scripture {s.get('scripture')}]"}
+            for i, s in enumerate(all_scenes(plan))]
+    prompt = f"""You are a strict fact-checking editor. Review this narration for the video "{plan['title']}" ({job['topic']}).
+Check: factual accuracy against well-established knowledge, invented facts or quotes, coherence and flow between scenes,
+repetition, filler or generic AI phrasing, and pacing of the opening hook.
+Return JSON: {{"score": 1-10, "fixes": [{{"i": scene index, "problem": "...", "text": "full corrected narration for that scene"}}]}}
+Only include scenes that really need a change (max 15). Keep each corrected text 12-30 words.
+SCENES: {json.dumps(flat, ensure_ascii=False)}"""
+    try:
+        r = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.2)
+    except RuntimeError as e:  # the review is a bonus pass: never block a job on it
+        return {"score": None, "applied": 0, "problems": [f"review skipped: {e}"[:200]]}
+    scenes = all_scenes(plan)
+    applied = 0
+    for f in (r.get("fixes") or [])[:15]:
+        i = f.get("i")
+        if isinstance(i, int) and 0 <= i < len(scenes) and f.get("text") and not scenes[i].get("scripture"):
+            if 6 <= _words(f["text"]) <= 45:
+                scenes[i]["text"] = f["text"].strip()
+                applied += 1
+    return {"score": r.get("score"), "applied": applied, "problems": [f.get("problem") for f in r.get("fixes", [])][:15]}
+
+
+# ---------------------------------------------------------------- step 5: Shorts
+def short(job, plan, k):
+    idea = plan["shorts_ideas"][k]
+    others = [s.get("angle") for j, s in enumerate(plan["shorts_ideas"]) if j != k]
+    index = [{"i": i, "text": (s.get("text") or s.get("scripture"))[:90]} for i, s in enumerate(all_scenes(plan))]
+    prompt = f"""Write a standalone YouTube Short (vertical, 35-55 seconds) related to the long video "{plan['title']}".
+Its focus: {idea.get('angle')}. Suggested hook idea: {idea.get('hook', '')}
+It must NOT overlap with the other Shorts: {json.dumps(others, ensure_ascii=False)}
+Rules: 90-125 words in 9-13 scenes of 4-16 words. Scene 1 is the hook: under 14 words, creates a question in 2 seconds,
+no greetings. Give real standalone value (a moment, a lesson or a surprising fact), then end with a line that makes viewers
+want the full story (e.g. "The full story is on our channel."). Accurate to the source; no invented facts{'; quote scripture only via "scripture" refs with empty text' if job['profile'] == 'bible' else ''}.
+Images: reuse a long-video image when it fits by giving its scene number in "image_from"; otherwise describe a new "visual".
+Long-video scenes: {json.dumps(index, ensure_ascii=False)[:9000]}
+Characters: {json.dumps(plan['characters'], ensure_ascii=False)}
+Return JSON: {{"angle": "...", "scenes": [{{"text": "...", "scripture": "", "intro": "", "image_from": null, "visual": "...", "chars": [],
+"camera": "{'|'.join(CAMERAS)}", "sfx": "{'|'.join(SFX)}", "delivery": "{'|'.join(DELIVERY)}",
+"beat": "hook|build|twist|end", "emphasis": ["1-2 key words"]}}],
+"yt": {{"title": "honest curiosity title under 60 characters", "hook_line": "one-line teaser", "screen_hook": "3-7 word headline for the first 3 seconds", "hashtags": ["#Shorts", "3-5 relevant"]}}}}"""
+    out = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.9)
+    if len(out.get("scenes") or []) < 6:
+        raise QualityRejected(f"Short {k + 1} has too few scenes")
+    out.setdefault("angle", idea.get("angle"))
+    return out
+
+
+# ---------------------------------------------------------------- step 6: metadata
+def metadata(job, plan):
+    chapters = [c["title"] for c in plan["chapters"]]
+    prompt = f"""Write YouTube metadata for the long video "{plan['title']}" about: {job['topic']}.
+Logline: {plan.get('logline', '')}
+Chapters: {json.dumps(chapters, ensure_ascii=False)}
+Return JSON: {{"title": "compelling, accurate title, max 70 characters, no ALL CAPS, no misleading clickbait",
+"description_intro": "2-3 sentence description: what viewers will see and learn",
+"hashtags": ["3 relevant hashtags"],
+"tags": ["8-15 search keywords and phrases"]}}"""
+    return llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.6)
+
+
+# ---------------------------------------------------------------- assembly + validation
+def all_scenes(plan):
+    return [s for ch in plan["chapters"] for s in ch["scenes"]]
+
+
+def make_plan(job, save_step):
+    """Runs (or resumes) every planning step. save_step(name, value) persists each finished step."""
+    steps = job.setdefault("plan_steps", {})
+    if "research" not in steps:
+        save_step("research", do_research(job))
+    brief = steps["research"]
+    if "outline" not in steps:
+        save_step("outline", outline(job, brief))
+    ol = steps["outline"]
+    for i in range(len(ol["chapters"])):
+        key = f"chapter_{i}"
+        if key not in steps:
+            save_step(key, chapter(job, ol, brief, i))
+    plan = {
+        "title": ol.get("title") or job["topic"], "logline": ol.get("logline", ""), "source": ol.get("source", ""),
+        "characters": ol["characters"], "style_extra": ol.get("style_extra", ""),
+        "chapters": [{"title": c["title"], "scenes": steps[f"chapter_{i}"]} for i, c in enumerate(ol["chapters"])],
+        "shorts_ideas": ol["shorts"], "thumbnail": ol.get("thumbnail") or {}, "sources": brief["sources"],
+    }
+    if "review" not in steps:
+        save_step("review", {"plan": plan, "result": review(job, plan)})
+    plan = steps["review"]["plan"]
+    plan["review"] = steps["review"]["result"]
+    for k in range(job["shorts"]):
+        key = f"short_{k}"
+        if key not in steps:
+            save_step(key, short(job, plan, k))
+    plan["shorts"] = [steps[f"short_{k}"] for k in range(job["shorts"])]
+    if "metadata" not in steps:
+        save_step("metadata", metadata(job, plan))
+    plan["yt"] = steps["metadata"]
+    return finalize(job, plan)
+
+
+def finalize(job, plan):
+    """Validate + clean a plan (AI-written or a hand-written seed). Resolves scripture to exact WEB text."""
+    prof = profiles.get(job["profile"])
+    plan["characters"] = _clean_chars(plan.get("characters", []))
+    ids = {c["id"] for c in plan["characters"]}
+    plan["style"] = profiles.style_for(job["profile"], job.get("visual_style")) + (
+        f", {plan['style_extra']}" if plan.get("style_extra") else "")
+    plan["voice"] = job.get("voice") or prof["voice"]
+    plan["mood"] = prof["mood"]
+    warnings = plan.setdefault("warnings", [])
+    for ch in plan["chapters"]:
+        ch["scenes"] = [s for s in (_clean_scene(s, ids, warnings) for s in ch["scenes"]) if s]
+    plan["chapters"] = [c for c in plan["chapters"] if c["scenes"]]
+    words = sum(_words(s["text"]) for s in all_scenes(plan))
+    lo = job["long_minutes"] * config.NARRATION_WPM * 0.72
+    hi = job["long_minutes"] * config.NARRATION_WPM * 1.3
+    if not lo <= words <= hi:
+        raise QualityRejected(f"long script has {words} words; expected {int(lo)}-{int(hi)} for {job['long_minutes']} min")
+    if len(plan["chapters"]) < 3:
+        raise QualityRejected("fewer than 3 chapters")
+    n_long = len(all_scenes(plan))
+    shorts = []
+    for k, sh in enumerate(plan.get("shorts", [])):
+        sc = [x for x in (_clean_scene(s, ids, warnings, short=True, n_long=n_long) for s in sh.get("scenes", [])) if x]
+        w = sum(_words(s["text"]) for s in sc)
+        if not 70 <= w <= 150 or len(sc) < 6:
+            warnings.append(f"Short {k + 1} skipped: {w} words / {len(sc)} scenes")
+            continue
+        sc[0]["beat"] = "hook"
+        sc[-1]["beat"] = sc[-1].get("beat") if sc[-1].get("beat") in ("end", "twist") else "end"
+        yt = sh.get("yt") or {}
+        tags = [t if str(t).startswith("#") else "#" + str(t) for t in yt.get("hashtags", []) if t]
+        tags = [re.sub(r"[^#\w]", "", t) for t in tags]
+        if "#Shorts" not in tags:
+            tags.insert(0, "#Shorts")
+        yt["hashtags"] = list(dict.fromkeys(tags))[:6]
+        yt["title"] = (yt.get("title") or sh.get("angle") or plan["title"]).strip()[:90]
+        shorts.append({"n": len(shorts) + 1, "angle": sh.get("angle", ""), "scenes": sc, "yt": yt})
+    plan["shorts"] = shorts
+    if not shorts and job["shorts"]:
+        raise QualityRejected("no valid Shorts scripts")
+    yt = plan.setdefault("yt", {})
+    yt["title"] = (yt.get("title") or plan["title"]).strip()[:100]
+    yt["hashtags"] = [h if h.startswith("#") else "#" + h for h in (yt.get("hashtags") or [])][:3]
+    yt["tags"] = list(dict.fromkeys((yt.get("tags") or []) + prof["tags"]))
+    th = plan.setdefault("thumbnail", {})
+    th.setdefault("visual", all_scenes(plan)[0]["visual"])
+    th["text"] = " ".join((th.get("text") or plan["title"]).split()[:4]).upper()
+    th["chars"] = [c for c in th.get("chars", []) if c in ids]
+    return plan
+
+
+def _clean_scene(s, ids, warnings, short=False, n_long=0):
+    s = dict(s)
+    ref = (s.get("scripture") or "").strip()
+    if ref:
+        got = None
+        try:
+            got = research.scripture(ref)
+        except RuntimeError as e:
+            warnings.append(f"scripture lookup failed for {ref}: {e}")
+        if not got:
+            warnings.append(f"dropped scripture scene '{ref}' (could not fetch exact WEB text)")
+            return None
+        reference, verse = got
+        if _words(verse) > 75:
+            warnings.append(f"dropped long scripture quote {reference}")
+            return None
+        intro = (s.get("intro") or "").strip()
+        s["text"] = f"{intro} {verse}".strip() if intro else verse
+        s["ref"] = reference
+        s["quote"] = verse
+    s["text"] = re.sub(r"\s+", " ", str(s.get("text") or "")).strip()
+    if not s["text"]:
+        return None
+    vis = s.get("visual") or ""
+    vis = " ".join(map(str, vis)) if isinstance(vis, list) else str(vis)
+    s["visual"] = re.sub(r"\b(text|caption|words|letters|sign that says|watermark|logo)\b", "", vis).strip()
+    if not s["visual"] and s.get("image_from") is None:
+        s["visual"] = s["text"]
+    for extra in ("environment", "composition"):
+        if s.get(extra) and s[extra] not in s["visual"]:
+            s["visual"] = f"{s['visual']}, {s[extra]}"
+    s["chars"] = [c for c in (s.get("chars") or []) if c in ids]
+    s["camera"] = s.get("camera") if s.get("camera") in CAMERAS else random.choice(CAMERAS)
+    s["sfx"] = s.get("sfx") if s.get("sfx") in SFX else "none"
+    s["delivery"] = s.get("delivery") if s.get("delivery") in DELIVERY else ("calm" if not ref else "soft")
+    if short:
+        f = s.get("image_from")
+        s["image_from"] = f if isinstance(f, int) and 0 <= f < n_long else None
+        s["beat"] = s.get("beat") if s.get("beat") in ("hook", "build", "twist", "end") else "build"
+        s["emphasis"] = [e for e in (s.get("emphasis") or []) if isinstance(e, str)][:2]
+    else:
+        s.pop("image_from", None)
+    return s
