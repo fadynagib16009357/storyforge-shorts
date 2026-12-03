@@ -12,15 +12,24 @@
  "use_seed": true,
  "passage": "",
  "created": "2026-12-03T13:52:25+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "plan",
  "progress": 2,
- "detail": "Writing: chapter 3",
- "attempts": {},
- "errors": [],
+ "detail": "'plan' failed; retrying in the next run",
+ "attempts": {
+  "plan": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-03T14:04:46+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 1/3): AttributeError(\"'list' object has no attribute 'get'\")"
+  }
+ ],
  "warnings": [],
  "log": [
-  "[2026-12-03T13:52:25+00:00] job created: David and Goliath (1 Samuel 17) (bible, 10 min, 3 Shorts, publish=auto)"
+  "[2026-12-03T13:52:25+00:00] job created: David and Goliath (1 Samuel 17) (bible, 10 min, 3 Shorts, publish=auto)",
+  "[2026-12-03T14:04:46+00:00] plan failed (attempt 1/3): AttributeError(\"'list' object has no attribute 'get'\")"
  ],
  "assets": {
   "shorts": []
@@ -28,7 +37,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-03T14:04:34+00:00",
+ "updated": "2026-12-03T14:04:46+00:00",
  "plan_steps": {
   "research": {
    "text": "(Wikipedia unavailable: research request failed: https://en.wikipedia.org/w/api.php: HTTP 429)",
@@ -446,6 +455,190 @@
     "camera": "push_in",
     "delivery": "calm",
     "sfx": "none"
+   }
+  ],
+  "chapter_4": [
+   {
+    "text": "King Saul offers his own heavy bronze armor and sword to the young shepherd. But the gear is far too large and untested.",
+    "scripture": "",
+    "intro": "",
+    "visual": "David standing inside a royal tent, wearing a massive, oversized bronze breastplate that drags on the dirt floor, looking down with slight amusement",
+    "environment": "military tent interior, daytime, soft filtered light",
+    "composition": "medium shot",
+    "chars": [
+     "david"
+    ],
+    "camera": "drift_right",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "David strips off the royal equipment. He chooses simplicity instead, trusting what he knows best.",
+    "scripture": "",
+    "intro": "",
+    "visual": "David stepping out of a military tent into the bright sunlight, holding his simple wooden staff and leather pouch",
+    "environment": "army camp, bright midday sun, dusty ground",
+    "composition": "wide shot",
+    "chars": [
+     "david"
+    ],
+    "camera": "pull_out",
+    "delivery": "tense",
+    "sfx": "wind"
+   },
+   {
+    "text": "He walks down to the dry streambed running through the valley floor. The ground is littered with water-worn pebbles.",
+    "scripture": "",
+    "intro": "",
+    "visual": "David kneeling by a shallow, dry brook bed, his fingers sifting through smooth, rounded river stones",
+    "environment": "dry valley stream, afternoon sun, dusty rocks",
+    "composition": "close-up",
+    "chars": [
+     "david"
+    ],
+    "camera": "push_in",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "One by one, he selects five smooth stones, sliding them carefully into his leather shepherd's pouch.",
+    "scripture": "1 Samuel 17:40",
+    "intro": "The Bible records his preparation:",
+    "visual": "close-up of hands placing a smooth, grey river stone into a weathered leather pouch",
+    "environment": "stream bank, bright natural light",
+    "composition": "extreme close-up",
+    "chars": [
+     "david"
+    ],
+    "camera": "drift_left",
+    "delivery": "soft",
+    "sfx": "none"
+   },
+   {
+    "text": "With his sling in hand and his staff for support, he steps forward to face the champion of Gath.",
+    "scripture": "",
+    "intro": "",
+    "visual": "David walking with quiet determination across the open grass toward the distant valley, holding his wooden staff and leather sling",
+    "environment": "open valley floor, afternoon, clear sky",
+    "composition": "wide tracking shot",
+    "chars": [
+     "david"
+    ],
+    "camera": "pan_right",
+    "delivery": "urgent",
+    "sfx": "footsteps"
+   },
+   {
+    "text": "His confidence does not rest in bronze or iron, but in the living God who protects His people.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Low angle shot of David walking forward with steady resolve against a wide, open horizon",
+    "environment": "valley battlefield, wide open space, warm sunlight",
+    "composition": "low angle",
+    "chars": [
+     "david"
+    ],
+    "camera": "push_in",
+    "delivery": "warm",
+    "sfx": "wind"
+   }
+  ],
+  "chapter_5": [
+   {
+    "text": "Goliath looks down at the young shepherd approaching the line. The giant scoffs, seeing only a boy with a staff.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A towering giant warrior in heavy bronze scale armor looking down with scorn, wide low-angle shot",
+    "environment": "Elah valley floor, dusty earth, harsh midday sunlight",
+    "composition": "low angle medium shot",
+    "chars": [
+     "goliath"
+    ],
+    "camera": "push_in",
+    "delivery": "tense",
+    "sfx": "wind"
+   },
+   {
+    "text": "The Philistine curses David by his gods, mocking his youth and his simple equipment.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A massive bronze helmet and raised spear against a pale sky, tight framing",
+    "environment": "dusty battlefield, open air, bright sun",
+    "composition": "close-up",
+    "chars": [
+     "goliath"
+    ],
+    "camera": "drift_left",
+    "delivery": "urgent",
+    "sfx": "none"
+   },
+   {
+    "text": "David stands firm against the towering threat, offering a declaration that reaches far beyond the battlefield.",
+    "scripture": "1 Samuel 17:45",
+    "intro": "David answered the Philistine:",
+    "visual": "A lean teenager in a simple tunic holding a wooden staff, standing tall in an open valley",
+    "environment": "arid valley floor, scattered stones, clear blue sky",
+    "composition": "wide shot",
+    "chars": [
+     "david"
+    ],
+    "camera": "drift_right",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "The battle does not belong to bronze armor or towering spears. The victory rests in the hands of the Almighty.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A leather pouch held tightly in a young hand, smooth river stones visible",
+    "environment": "dusty ground, intense daylight",
+    "composition": "extreme close-up",
+    "chars": [
+     "david"
+    ],
+    "camera": "push_in",
+    "delivery": "warm",
+    "sfx": "heartbeat"
+   },
+   {
+    "text": "David runs quickly toward the battle line, reaches into his pouch, and pulls out a single smooth stone.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A young shepherd running forward across dusty terrain, leather sling spinning in motion",
+    "environment": "valley floor, dry grass, midday sun",
+    "composition": "action shot",
+    "chars": [
+     "david"
+    ],
+    "camera": "pan_right",
+    "delivery": "urgent",
+    "sfx": "whoosh"
+   },
+   {
+    "text": "He lets the sling fly. With astonishing force, the stone leaves the leather strap and cuts through the air.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A blur of motion across an open dusty landscape, bright sunlight glinting off dry earth",
+    "environment": "Elah valley, open air, midday",
+    "composition": "wide tracking shot",
+    "chars": [],
+    "camera": "pan_left",
+    "delivery": "tense",
+    "sfx": "whoosh"
+   },
+   {
+    "text": "The stone strikes true, hitting the giant squarely in the forehead. The champion falls face down upon the earth.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Heavy bronze armor falling into the dust, kicked up dirt settling in the bright light",
+    "environment": "battlefield floor, dry earth, harsh sun",
+    "composition": "wide low angle",
+    "chars": [
+     "goliath"
+    ],
+    "camera": "pull_out",
+    "delivery": "calm",
+    "sfx": "boom"
    }
   ]
  }
