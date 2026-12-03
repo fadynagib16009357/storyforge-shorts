@@ -186,6 +186,8 @@ def _cloudflare(prompt, system, temperature, retries, max_tokens):
     paused = state.paused_until("cloudflare")
     if paused:
         raise QuotaExhausted("cloudflare", paused, "free neurons used")
+    if state.usage_today("cloudflare_text") >= config.CF_TEXT_MAX_CALLS:
+        raise QuotaExhausted("cloudflare_text", next_midnight_utc(), "daily text cap reached (saving neurons for images)")
     url = f"https://api.cloudflare.com/client/v4/accounts/{config.CF_ACCOUNT_ID}/ai/run/{config.CF_TEXT_MODEL}"
     msgs = ([{"role": "system", "content": system}] if system else []) + [
         {"role": "user", "content": prompt + "\n\nAnswer with one valid JSON object only, no other text."}]

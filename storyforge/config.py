@@ -90,6 +90,8 @@ LOCAL_IMAGE_STEPS = env_int("LOCAL_IMAGE_STEPS", 1)
 GEMINI_FALLBACK_MODELS = [m.strip() for m in env("GEMINI_FALLBACK_MODELS", "gemini-flash-latest,gemini-flash-lite-latest").split(",") if m.strip()]
 CF_TEXT_MODEL = env("CF_TEXT_MODEL", "@cf/meta/llama-3.3-70b-instruct-fp8-fast")
 LOCAL_LLM = env_bool("LOCAL_LLM", True)
+# Cloudflare's free 10,000 neurons/day are shared with the images: cap the text calls so scripts can't use them all.
+CF_TEXT_MAX_CALLS = env_int("CF_TEXT_MAX_CALLS", 8)
 # Llama 3.2 3B Instruct (Llama 3.2 Community License: commercial use allowed). Runs on the runner's CPU.
 LOCAL_LLM_REPO = env("LOCAL_LLM_REPO", "bartowski/Llama-3.2-3B-Instruct-GGUF")
 LOCAL_LLM_FILE = env("LOCAL_LLM_FILE", "Llama-3.2-3B-Instruct-Q4_K_M.gguf")
@@ -100,6 +102,8 @@ LONG_FPS = env_int("LONG_FPS", 30)
 LONG_MOTION = env_bool("LONG_MOTION", True)  # gentle slow zoom on each still image
 LONG_MIN_MINUTES, LONG_MAX_MINUTES = 8, 12
 MAX_IMAGES_LONG = env_int("MAX_IMAGES_LONG", 60)
+# Topic videos wait for the next free FLUX allowance instead of mixing in the weaker on-runner images.
+JOB_LOCAL_IMAGES = env_bool("JOB_LOCAL_IMAGES", False)
 SHORT_MIN_SECONDS, SHORT_MAX_SECONDS = 30.0, 60.0
 NARRATION_WPM = 150  # Kokoro's natural pace with pauses, used to size scripts
 # Keep making the original fiction Shorts when no topic job is running.

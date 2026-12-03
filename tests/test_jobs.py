@@ -284,3 +284,24 @@ def test_short_chapters_are_expanded(fake_llm, monkeypatch):
     assert calls["expand"] == 4
     words = sum(len(s["text"].split()) for s in planner.all_scenes(plan))
     assert words >= 4 * 150 * 0.72
+
+
+def test_cloudflare_text_cap_protects_image_budget(monkeypatch):
+    from storyforge import llm, state
+    monkeypatch.setattr(config, "CF_API_TOKEN", "t")
+    monkeypatch.setattr(config, "CF_ACCOUNT_ID", "a")
+    state.count_usage("cloudflare_text", config.CF_TEXT_MAX_CALLS)
+    with pytest.raises(QuotaExhausted):
+        llm._cloudflare("x", None, 0.5, 1, 100)
+
+
+def test_jobs_wait_for_flux_instead_of_local_images(monkeypatch):
+    from storyforge import images, state
+    monkeypatch.setattr(config, "OFFLINE", False)
+    monkeypatch.setattr(config, "CF_API_TOKEN", "t")
+    state.pause("cloudflare", state.now().replace(year=2099), "used")
+    called = []
+    monkeypatch.setattr(images, "_local", lambda *a: called.append(1))
+    with pytest.raises(QuotaExhausted):
+        images.generate({"scenes": [{"visual": "v"}]}, 0, config.WORK_DIR / "x.jpg", allow_local=False)
+    assert not called

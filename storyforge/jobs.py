@@ -213,7 +213,10 @@ def handle_request(req):
             log(job, f"publish requested ({mode})")
     elif a == "redo":  # re-make the videos from a given step (e.g. after an app update), keeping script + images
         frm = req.get("stage", "narrate")
-        if frm in ("narrate", "render_long", "thumbnail", "shorts") and not (job.get("youtube", {}).get("long") or {}).get("video_id"):
+        if frm == "images":
+            job["wipe_images"] = True
+            job["plan"].pop("img_map", None)
+        if frm in ("images", "narrate", "render_long", "thumbnail", "shorts") and not (job.get("youtube", {}).get("long") or {}).get("video_id"):
             if STAGES.index(frm) <= STAGES.index("narrate"):
                 job["redo_narration"] = True
             if STAGES.index(frm) <= STAGES.index("render_long"):
@@ -407,6 +410,11 @@ def stage_images(job, deadline):
     from . import images
     scenes = long_scenes(job)
     wd = work_dir(job)
+    if job.pop("wipe_images", False):
+        shutil.rmtree(wd / "img", ignore_errors=True)
+        (wd / "img").mkdir(parents=True, exist_ok=True)
+        for f in ("long_voice.npz", "long_timing.json"):
+            (wd / f).unlink(missing_ok=True)
     must = [i for i, s in enumerate(scenes) if s.get("ref")]
     job["plan"]["img_map"] = imap = job["plan"].get("img_map") or image_map(len(scenes), config.MAX_IMAGES_LONG, must[:10])
     story = pseudo_story(job, scenes)
@@ -424,16 +432,17 @@ def stage_images(job, deadline):
             continue
         _need(deadline, 120, "more images")
         if kind == "L":
-            images.generate(story, k, p)
+            images.generate(story, k, p, allow_local=config.JOB_LOCAL_IMAGES)
         elif kind == "T":
             th = job["plan"]["thumbnail"]
             tstory = dict(story, scenes=[{"visual": th["visual"] + ", striking close-up, dramatic high-contrast lighting, "
                                                     "clear central subject on the right side of the frame",
                                           "chars": th.get("chars", [])}])
-            images.generate(tstory, 0, p)
+            images.generate(tstory, 0, p, allow_local=config.JOB_LOCAL_IMAGES)
         else:
             sh = job["plan"]["shorts"][int(kind[1:]) - 1]
-            images.generate(pseudo_story(job, sh["scenes"], f"-s{sh['n']}", vertical=True), k, p)
+            images.generate(pseudo_story(job, sh["scenes"], f"-s{sh['n']}", vertical=True), k, p,
+                            allow_local=config.JOB_LOCAL_IMAGES)
         done += 1
         job["progress"] = PROGRESS["images"] + int(30 * done / len(todo))
         job["detail"] = f"Generating images: {done}/{len(todo)}"

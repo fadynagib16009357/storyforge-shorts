@@ -60,6 +60,10 @@ def clear_pause(service):
         save("quota", q)
 
 
+def usage_today(service):
+    return load("usage", {}).get(now().strftime("%Y-%m-%d"), {}).get(service, 0)
+
+
 def count_usage(service, n=1):
     """Daily usage counters (for the status report)."""
     u = load("usage", {})

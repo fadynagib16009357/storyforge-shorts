@@ -36,9 +36,10 @@ def story_seed(story):
     return zlib.crc32(story["id"].encode()) % 2_000_000_000
 
 
-def generate(story, scene_index, out_path):
+def generate(story, scene_index, out_path, allow_local=None):
     """Cloudflare FLUX while the free daily allowance lasts, then the built-in local model (unlimited)."""
     scene = story["scenes"][scene_index]
+    allow_local = config.LOCAL_IMAGES if allow_local is None else allow_local
     if config.OFFLINE:
         return _placeholder(story, scene_index, out_path)
     if config.CF_API_TOKEN and not state.paused_until("cloudflare"):
@@ -46,7 +47,7 @@ def generate(story, scene_index, out_path):
             return _cloudflare(story, scene, out_path)
         except QuotaExhausted:
             pass  # fall through to the local model
-    if not config.LOCAL_IMAGES:
+    if not allow_local:
         raise QuotaExhausted("cloudflare", state.paused_until("cloudflare"), "local images disabled")
     return _local(story, scene, scene_index, out_path)
 
