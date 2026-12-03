@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · StoryForge Studio</title>
+<style>body{max-width:760px;margin:40px auto;padding:0 20px;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1d1d1f}
+h1{font-size:28px}h2{font-size:19px;margin-top:30px}a{color:#c2410c}.muted{color:#6b6b70;font-size:14px}code{background:#f1efe9;padding:1px 5px;border-radius:4px}</style></head>
+<body>
+<p><a href="./">← StoryForge Studio</a></p>
+<h1>Privacy Policy</h1>
+<p class="muted">Last updated: 3 December 2026</p>
+
+<p>StoryForge Studio ("StoryForge", "the app") is a personal automation tool, operated by its owner, Fady (contact: <a href="mailto:mfady950@gmail.com">mfady950@gmail.com</a>), to produce original videos and publish them to the owner's own YouTube channel. It has no other users: no one else can sign in to it or connect an account to it.</p>
+
+<h2>1. YouTube API Services</h2>
+<p>StoryForge uses the <b>YouTube API Services</b> (YouTube Data API v3 and YouTube Analytics API). By using StoryForge you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Information obtained through the YouTube API Services is also handled under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> (http://www.google.com/policies/privacy).</p>
+
+<h2>2. What information the app accesses and why</h2>
+<p>With the channel owner's permission (Google OAuth), the app:</p>
+<ul>
+<li><b>uploads videos</b> it produced to the owner's channel and sets their title, description, tags, thumbnail and privacy status (scope <code>youtube.upload</code>);</li>
+<li><b>reads the owner's channel name and the status and view counts of its own uploaded videos</b>, to confirm uploads finished processing and to show results on its dashboard (scope <code>youtube.readonly</code>);</li>
+<li><b>reads aggregate YouTube Analytics</b> for the owner's videos (for example average view duration), to improve future scripts (scope <code>yt-analytics.readonly</code>).</li>
+</ul>
+<p>It does not access, collect or process information about any other YouTube user, and it does not read comments, subscribers' identities, messages or any personal data of viewers.</p>
+
+<h2>3. How information is used, stored and shared</h2>
+<ul>
+<li>The OAuth refresh token is stored only as an encrypted GitHub Actions secret in the owner's repository. It is never shown, logged or shared.</li>
+<li>Video IDs, upload status, view counts and analytics summaries for the owner's own videos are stored in the owner's repository (<code>state/</code> folder) to run the app. Video files are stored on the repository's private draft release until published.</li>
+<li>No information obtained from YouTube API Services is sold, shared with third parties, used for advertising, or combined with other data.</li>
+<li>The app does not use cookies. The dashboard stores only the owner's GitHub token and repository name in the owner's own browser (localStorage); it is sent only to api.github.com.</li>
+<li>Use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+</ul>
+
+<h2>4. Retention and deletion</h2>
+<ul>
+<li>Stored YouTube API data (video IDs, statuses, statistics) is refreshed when the app runs and is deleted or refreshed within 30 days, in line with the YouTube API Services Developer Policies. Analytics summaries older than 30 days are not kept.</li>
+<li>The owner can delete all stored data at any time by deleting the <code>state/</code> folder and the draft release in the repository, and the OAuth token by deleting the <code>YT_REFRESH_TOKEN</code> secret.</li>
+<li>To request deletion or ask a question, email <a href="mailto:mfady950@gmail.com">mfady950@gmail.com</a>; requests are handled within 7 days.</li>
+</ul>
+
+<h2>5. Revoking access</h2>
+<p>Access to the YouTube account can be revoked at any time on the Google security settings page: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. After revocation, the app can no longer upload or read anything, and the stored token becomes useless.</p>
+
+<h2>6. Content</h2>
+<p>Videos are original: scripts, AI-generated images, AI narration and procedurally generated music made by the app. Every upload is marked as altered/synthetic content, and its description says that narration and images are AI-generated.</p>
+
+<h2>7. Changes and contact</h2>
+<p>Changes to this policy are published on this page with a new date. Contact: <a href="mailto:mfady950@gmail.com">mfady950@gmail.com</a>.</p>
+<p class="muted"><a href="terms.html">Terms of Service</a> · <a href="./">Dashboard</a></p>
+</body></html>
