@@ -1,8 +1,8 @@
 # StoryForge status
-Updated: 2026-12-03T14:59:33+00:00
+Updated: 2026-12-03T16:13:17+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
-- Queue: awaiting_approval: 5, ready: 1
+- Queue: awaiting_approval: 5, ready: 2
 - cloudflare paused until 2026-12-04T00:05:00+00:00 ({"errors":[{"message":"AiError: AiError: you have used up your daily free alloca)
 - gemini:gemini-flash-latest paused until 2026-12-04T08:05:00+00:00 ({
   "error": {
@@ -29,5 +29,11 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-03T14:59:33+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-03T16:01:53+00:00] producing 'The Static Room' [lesson] voice=bm_fable
+[2026-12-03T16:09:25+00:00] rendered 20261203-160153-the-static-room.mp4: 45.3s 1080x1920 h264/aac in 95s
+[2026-12-03T16:10:34+00:00] story rejected by quality gate: scene count 7
+[2026-12-03T16:11:09+00:00] story rejected by quality gate: word count 73
+[2026-12-03T16:12:16+00:00] story rejected by quality gate: word count 88
+[2026-12-03T16:13:17+00:00] story rejected by quality gate: word count 92
+[2026-12-03T16:13:17+00:00] could not get a new story this run: QualityRejected('could not produce a story that passed quality + originality checks')
 ```
