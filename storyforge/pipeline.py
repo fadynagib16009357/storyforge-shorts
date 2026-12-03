@@ -321,15 +321,29 @@ def run(budget_minutes=None, max_videos=None):
 
 
 def _run(budget_minutes=None, max_videos=None):
+    from . import jobs
     budget = (budget_minutes or config.RUN_BUDGET_MINUTES) * 60
     t_start = time.time()
     produced = 0
+    # 1) topic jobs (long video + Shorts) come first
+    jobs_used = False
+    try:
+        jobs_used = jobs.run_jobs(t_start + budget)
+    except Exception as e:
+        log(f"topic jobs failed: {e!r}")
+        traceback.print_exc()
+    # 2) the fiction Shorts channel routine
     for step in (verify_uploads, publish_due, maybe_analytics):
         try:
             step()
         except Exception as e:
             log(f"{step.__name__} failed: {e}")
             traceback.print_exc()
+    if jobs_used:
+        log("this run was used by a topic job; fiction Shorts production resumes when no job is active")
+        return 0
+    if not config.FICTION_SHORTS:
+        return 0
     avg = state.load("meta", {}).get("avg_render_sec", 600)
     while time.time() - t_start + avg * 1.2 < budget:
         if max_videos is not None and produced >= max_videos:
@@ -415,6 +429,15 @@ def write_status():
         lines += ["", "## Recent uploads", ""]
         lines += [f"- [{i['title']}](https://youtube.com/shorts/{i['video_id']}) — {i.get('privacy')} — "
                   f"Short: {i.get('is_short')}" for i in uploaded]
+    try:
+        from . import jobs
+        js = jobs.all_jobs()[-8:]
+        if js:
+            lines += ["", "## Topic jobs (long video + Shorts)", ""]
+            for j in reversed(js):
+                lines.append(f"- **{j['topic']}** — {j['status']} · {j['stage']} · {j.get('progress', 0)}% — {j.get('detail', '')}")
+    except Exception:
+        pass
     lines += ["", "## Last run log", "```"] + LOG[-40:] + ["```"]
     text = "\n".join(lines) + "\n"
     (config.STATE_DIR / "STATUS.md").write_text(text)

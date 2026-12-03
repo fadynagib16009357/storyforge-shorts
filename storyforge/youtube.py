@@ -71,13 +71,14 @@ def build_metadata(story):
     }
 
 
-def upload(path, story, privacy):
+def upload(path, story, privacy, body=None, progress=None):
+    """Resumable upload. `body` overrides the fiction-Short metadata (used by topic jobs)."""
     from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
     until = state.paused_until("youtube")
     if until:
         raise QuotaExhausted("youtube", until, "still paused")
-    body = build_metadata(story)
+    body = body or build_metadata(story)
     body["status"]["privacyStatus"] = privacy
     yt = client()
     media = MediaFileUpload(str(path), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
@@ -86,6 +87,8 @@ def upload(path, story, privacy):
     while resp is None:
         try:
             _status, resp = req.next_chunk()
+            if _status is not None and progress:
+                progress(_status.progress())
         except HttpError as e:
             if e.resp.status in (500, 502, 503, 504) and tries < 5:
                 tries += 1
@@ -122,3 +125,71 @@ def is_short(video_id):
     except requests.RequestException:
         pass
     return None  # unknown (e.g. still processing / private)
+
+
+# ---------------------------------------------------------------- topic jobs
+def job_body(title, description, tags, category_id, ref_tag, synthetic=True, language="en"):
+    """Metadata for a topic-job video. `ref_tag` is a hidden tag used to detect an upload that already
+    happened (e.g. the run was killed after uploading), so a retry never publishes a duplicate."""
+    clean, total = [], 0
+    for t in [ref_tag] + list(tags):
+        t = str(t).replace("<", "").replace(">", "").replace(",", " ").strip()
+        if t and t not in clean and total + len(t) + 3 <= 480:
+            clean.append(t)
+            total += len(t) + 3
+    return {
+        "snippet": {"title": title[:100], "description": description[:4900], "tags": clean, "categoryId": str(category_id),
+                    "defaultLanguage": language, "defaultAudioLanguage": language},
+        "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True,
+                   "containsSyntheticMedia": bool(synthetic)},
+    }
+
+
+def channel_info():
+    """The channel the refresh token belongs to (name shown on the dashboard)."""
+    from googleapiclient.errors import HttpError
+    try:
+        r = client().channels().list(part="snippet,contentDetails", mine=True).execute()
+    except HttpError as e:
+        handle_http_error(e)
+    items = r.get("items", [])
+    if not items:
+        return None
+    c = items[0]
+    return {"id": c["id"], "title": c["snippet"]["title"],
+            "uploads": c["contentDetails"]["relatedPlaylists"]["uploads"],
+            "thumbnail": c["snippet"].get("thumbnails", {}).get("default", {}).get("url")}
+
+
+def find_by_ref(ref_tag, uploads_playlist, look_back=50):
+    """Video id of an earlier upload that carries `ref_tag`, else None (about 2 quota units)."""
+    from googleapiclient.errors import HttpError
+    yt = client()
+    try:
+        r = yt.playlistItems().list(part="contentDetails", playlistId=uploads_playlist, maxResults=look_back).execute()
+        ids = [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+        if not ids:
+            return None
+        v = yt.videos().list(part="snippet", id=",".join(ids)).execute()
+    except HttpError as e:
+        if getattr(e.resp, "status", 0) == 404:
+            return None
+        handle_http_error(e)
+    for item in v.get("items", []):
+        if ref_tag in (item["snippet"].get("tags") or []):
+            return item["id"]
+    return None
+
+
+def set_thumbnail(video_id, path):
+    """Custom thumbnail (needs a phone-verified channel). Returns (ok, message)."""
+    from googleapiclient.errors import HttpError
+    from googleapiclient.http import MediaFileUpload
+    try:
+        client().thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(path), mimetype="image/jpeg")).execute()
+        return True, "set"
+    except HttpError as e:
+        reason, msg = _reason(e)
+        if reason in ("quotaExceeded", "dailyLimitExceeded", "rateLimitExceeded", "userRateLimitExceeded"):
+            handle_http_error(e)
+        return False, f"{reason or e.resp.status}: {msg}"[:300]

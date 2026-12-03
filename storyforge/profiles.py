@@ -1,0 +1,125 @@
+"""Content profiles: niche-specific writing rules, research sources, look, sound and YouTube settings.
+
+Add a new niche by adding an entry here; nothing else is hard-coded to a niche.
+mood -> keys of audio.MOODS / render.GRADES (mystery, horror, emotional, psychological, scifi, lesson).
+YouTube categories: 22 People & Blogs, 24 Entertainment, 27 Education, 28 Science & Technology.
+"""
+
+COMMON_RULES = """- Write original narration in your own words. Never copy text from books, articles, films or other videos.
+- Plain, vivid spoken English for listening: short sentences, concrete details, no filler, no generic AI phrases
+  ("delve", "tapestry", "in today's fast-paced world", "buckle up", "let's dive in").
+- Never invent facts, quotes, statistics, dates or sources. If something is uncertain or legendary, say so.
+- No graphic violence or gore, sexual content, slurs, or profanity. Advertiser-friendly.
+- Do not tell viewers to like/subscribe more than once; end with one natural call to action."""
+
+PROFILES = {
+    "bible": {
+        "label": "Bible Stories",
+        "rules": """- Retell the biblical account faithfully. Keep the events, people and order of the text.
+- Clearly separate what the Bible says from historical background or interpretation ("Historians think...",
+  "Many readers see...") and from dramatization (imagined sensory details are fine; invented events or words are not).
+- Scripture quotations: NEVER write scripture text yourself. Put a scene with "scripture": "Book C:V" or
+  "Book C:V-V" (a real reference) and leave "text" empty; the system inserts the exact World English Bible wording.
+  Use 2-6 short quotations in a long video, at key moments.
+- Respectful toward faith; avoid denominational controversy. Draw honest lessons and reflections for daily life.""",
+        "research": ["bible", "wikipedia"],
+        "style": "epic cinematic biblical-era film still, warm golden-hour light, ancient Near East setting, "
+                 "historically plausible clothing and architecture, painterly realism, 35mm, rich earth tones",
+        "voice": "bm_george", "short_voice": "bm_george", "mood": "emotional", "category_id": "27",
+        "tags": ["bible stories", "bible", "christian", "faith", "old testament"],
+        "label_start": "A dramatized retelling of {source}", "label_end": "AI-generated images and narration",
+    },
+    "history": {
+        "label": "History",
+        "rules": """- Accurate dates, names and places. Distinguish established facts from debated interpretations.
+- Give context: why it happened, why it mattered, what changed.""",
+        "research": ["wikipedia"], "style": "cinematic historical film still, period-accurate costume and setting, natural light, 35mm",
+        "voice": "bm_fable", "short_voice": "bm_fable", "mood": "mystery", "category_id": "27",
+        "tags": ["history", "history documentary"],
+        "label_start": "Historical retelling · illustrated with AI images", "label_end": "AI-generated images and narration",
+    },
+    "science": {
+        "label": "Science",
+        "rules": """- Scientifically correct and up to date. Explain with everyday analogies. Mark open questions as open.""",
+        "research": ["wikipedia"], "style": "cinematic science documentary still, clean dramatic lighting, high detail",
+        "voice": "af_heart", "short_voice": "af_heart", "mood": "scifi", "category_id": "28",
+        "tags": ["science", "science explained"],
+        "label_start": "", "label_end": "AI-generated images and narration",
+    },
+    "education": {
+        "label": "Educational",
+        "rules": """- Teach one clear idea at a time, building from basics. Recap key points at the end.""",
+        "research": ["wikipedia"], "style": "clean cinematic illustrative still, soft light, uncluttered composition",
+        "voice": "af_heart", "short_voice": "af_heart", "mood": "lesson", "category_id": "27",
+        "tags": ["education", "explained"],
+        "label_start": "", "label_end": "AI-generated images and narration",
+    },
+    "book_summary": {
+        "label": "Book Summaries",
+        "rules": """- Summarize the book's key ideas in your own words; never reproduce passages. Name the author and title.
+- Add takeaways the viewer can apply. Note that the video is a summary, not a substitute for the book.""",
+        "research": ["wikipedia"], "style": "cinematic conceptual still life and scenes, warm library light, painterly",
+        "voice": "bm_fable", "short_voice": "bm_fable", "mood": "lesson", "category_id": "27",
+        "tags": ["book summary", "books"],
+        "label_start": "Book summary · not affiliated with the author or publisher", "label_end": "AI-generated images and narration",
+    },
+    "biography": {
+        "label": "Biographies",
+        "rules": """- Accurate life events in order. Never invent quotes. For living people, stick to well-documented public facts.""",
+        "research": ["wikipedia"], "style": "cinematic biographical film still, period-appropriate setting, natural light (no realistic likeness of real faces)",
+        "voice": "am_michael", "short_voice": "am_michael", "mood": "emotional", "category_id": "27",
+        "tags": ["biography", "life story"],
+        "label_start": "Illustrations are AI-generated, not real photos", "label_end": "AI-generated images and narration",
+    },
+    "technology": {
+        "label": "Technology",
+        "rules": """- Accurate, current, no hype. Explain how things work and trade-offs.""",
+        "research": ["wikipedia"], "style": "sleek cinematic tech still, cool tones, shallow depth of field",
+        "voice": "am_michael", "short_voice": "am_michael", "mood": "scifi", "category_id": "28",
+        "tags": ["technology", "tech explained"],
+        "label_start": "", "label_end": "AI-generated images and narration",
+    },
+    "philosophy": {
+        "label": "Philosophy",
+        "rules": """- Present ideas fairly with their strongest arguments and main objections. Attribute ideas correctly.""",
+        "research": ["wikipedia"], "style": "contemplative cinematic still, classical architecture, chiaroscuro light, painterly",
+        "voice": "bm_george", "short_voice": "bm_george", "mood": "psychological", "category_id": "27",
+        "tags": ["philosophy", "stoicism", "wisdom"],
+        "label_start": "", "label_end": "AI-generated images and narration",
+    },
+    "storytelling": {
+        "label": "General Storytelling",
+        "rules": """- Original fiction unless the topic is a real event. If fiction, never present it as true.""",
+        "research": [], "style": "cinematic film still, dramatic lighting, 35mm, rich color grade",
+        "voice": "af_heart", "short_voice": "af_heart", "mood": "mystery", "category_id": "24",
+        "tags": ["story", "storytime"],
+        "label_start": "", "label_end": "AI-generated images and narration",
+    },
+}
+
+VISUAL_STYLES = {
+    "cinematic": "",  # profile default
+    "painterly": "oil painting, visible brush strokes, classical composition, museum-quality fine art",
+    "storybook": "soft watercolor storybook illustration, gentle palette, hand-painted texture",
+    "dramatic": "high-contrast chiaroscuro, deep shadows, single strong light source, moody",
+    "anime": "detailed anime film background art style, cinematic lighting, original characters",
+}
+
+# Kokoro-82M voices (Apache-2.0). Only English voices are offered for now.
+VOICES = {
+    "bm_george": "George · British male, deep", "bm_fable": "Fable · British male, warm",
+    "am_michael": "Michael · American male", "am_fenrir": "Fenrir · American male, dramatic",
+    "af_heart": "Heart · American female, warm", "af_bella": "Bella · American female",
+    "af_nicole": "Nicole · American female, soft", "bf_emma": "Emma · British female",
+}
+LANGUAGES = {"en-US": "English (US)", "en-GB": "English (UK)"}
+
+
+def get(name):
+    return PROFILES.get(name) or PROFILES["storytelling"]
+
+
+def style_for(profile, visual_style):
+    extra = VISUAL_STYLES.get(visual_style or "cinematic", "")
+    base = get(profile)["style"]
+    return f"{extra}, {base}" if extra else base

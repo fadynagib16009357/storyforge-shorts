@@ -186,12 +186,14 @@ def probe(path):
             "vcodec": v["codec_name"], "acodec": a and a["codec_name"]}
 
 
-def validate(path):
+def validate(path, size=(W, H), min_s=None, max_s=None):
     p = probe(path)
     problems = []
-    if (p["width"], p["height"]) != (W, H):
+    min_s = config.MIN_SECONDS if min_s is None else min_s
+    max_s = config.MAX_SECONDS if max_s is None else max_s
+    if (p["width"], p["height"]) != tuple(size):
         problems.append(f"resolution {p['width']}x{p['height']}")
-    if not (config.MIN_SECONDS <= p["duration"] <= config.MAX_SECONDS):
+    if not (min_s <= p["duration"] <= max_s):
         problems.append(f"duration {p['duration']:.1f}s")
     if p["vcodec"] != "h264" or p["acodec"] != "aac":
         problems.append(f"codecs {p['vcodec']}/{p['acodec']}")

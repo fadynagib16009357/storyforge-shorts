@@ -25,10 +25,13 @@ def plan():
         last = state.parse(state.load("meta", {}).get("analytics_at"))
         if any(i.get("video_id") for i in q) and (not last or (state.now() - last).total_seconds() > 20 * 3600):
             reasons.append("analytics")
-    if len(ready) < config.MAX_READY_QUEUE and (config.LOCAL_IMAGES or not state.paused_until("cloudflare")):
+    from . import jobs
+    if jobs.has_work():
+        reasons.append("jobs")
+    if config.FICTION_SHORTS and len(ready) < config.MAX_READY_QUEUE and (config.LOCAL_IMAGES or not state.paused_until("cloudflare")):
         seeds_left = any(json.loads(p.read_text())["id"] not in state.stories()["items"]
                          for p in config.SEEDS_DIR.glob("*.json"))
-        if seeds_left or state.load("wip", {}).get("story") or not state.paused_until("gemini"):
+        if seeds_left or state.load("wip", {}).get("story") or not state.paused_until("gemini") or config.LOCAL_LLM:
             reasons.append("produce")
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
@@ -47,7 +50,34 @@ def main():
     rs = sub.add_parser("render-seed")
     rs.add_argument("path")
     sub.add_parser("status")
+    rq = sub.add_parser("request", help="queue a job action (used by the workflow form)")
+    rq.add_argument("action", choices=["start", "cancel", "retry", "publish", "related_done"])
+    rq.add_argument("--topic", default="")
+    rq.add_argument("--shorts", default="")
+    rq.add_argument("--options", default="", help="JSON object with job options")
+    rq.add_argument("--id", default="")
+    rq.add_argument("--mode", default="public")
+    rq.add_argument("--n", default="0")
+    sub.add_parser("jobs", help="list topic jobs")
     a = ap.parse_args()
+    if a.cmd == "request":
+        from . import jobs
+        if a.action == "start":
+            opts = json.loads(a.options) if a.options.strip() else {}
+            if a.topic.strip():
+                opts["topic"] = a.topic.strip()
+            if a.shorts.strip():
+                opts["shorts"] = a.shorts.strip()
+            jobs.clean_options(opts)  # validate early so the form shows the error
+            print(jobs.write_request("start", {"options": opts}))
+        else:
+            print(jobs.write_request(a.action, {"id": a.id, "mode": a.mode, "n": a.n}))
+        return
+    if a.cmd == "jobs":
+        from . import jobs
+        for j in jobs.all_jobs():
+            print(f"{j['id']}  {j['status']:9} {j['stage']:12} {j.get('progress', 0):3}%  {j.get('detail', '')}")
+        return
     if a.cmd == "plan":
         return plan()
     if a.cmd == "status":

@@ -1,17 +1,24 @@
-# StoryForge Shorts
+# StoryForge
 
-Fully automated, original, animated storytelling YouTube Shorts. Runs 24/7 on GitHub Actions
-(free for public repositories) — your computer does not need to stay on.
+Two automations for one YouTube channel, running 24/7 on GitHub Actions (free for public repositories), so your
+computer does not need to stay on:
 
-**Pipeline per video:** original script (Gemini, free tier) → self-critique & revision → duplicate check →
+1. **StoryForge Studio — topic videos.** Type a topic (default: *The Story of Joseph*), pick how many Shorts, press
+   **Start**. It researches the topic, writes the script, generates the images, records the narration, renders a
+   **long-form 16:9 video (8–12 min)** with subtitles and chapters, makes **N related vertical Shorts**, a thumbnail
+   and all the metadata, checks quality, then publishes: long video first, then each Short pointing to it.
+   → see **[Topic videos (StoryForge Studio)](#topic-videos-storyforge-studio)** below.
+2. **Fiction Shorts.** Original 40–60 s animated fiction Shorts, made hourly whenever no topic job is running.
+
+**Fiction Shorts pipeline:** original script (free AI text) → self-critique & revision → duplicate check →
 cinematic scene images with consistent characters (Cloudflare Workers AI, FLUX.1 schnell, free daily allowance) →
 expressive narration with word timings (Kokoro-82M, open-source, runs on the runner) →
 original procedurally generated music + sound effects → animated word-by-word captions →
 camera moves, cuts every 2–3 s, crossfades, twist flash, colour grade, grain →
 1080×1920 H.264/AAC MP4, 40–60 s → queue → YouTube upload as a Short → verification → analytics → better next scripts.
 
-Every video is labelled as fiction on screen and in the description, and is uploaded with YouTube's
-altered/synthetic content flag (`containsSyntheticMedia`).
+Every video is uploaded with YouTube's altered/synthetic content flag (`containsSyntheticMedia`) and says in its
+description that narration and images are AI-generated. Fiction Shorts are also labelled as fiction on screen.
 
 ## Costs
 
@@ -20,7 +27,10 @@ Everything below is free. Nothing in this system will spend money.
 | Service | What it does | Free allowance (as of Nov 2026) |
 |---|---|---|
 | GitHub Actions | Runs everything hourly | Unlimited minutes for **public** repos; ~2,000 min/month for private repos |
-| Google Gemini API | Writes & critiques scripts | Free tier (daily request limits; resets midnight Pacific) |
+| Google Gemini API | Writes & critiques scripts | Free tier (daily request limits; resets midnight Pacific). If a model is overloaded (503) or out of quota, the next free model is tried |
+| Cloudflare Workers AI (text) | Backup script writer (Llama 3.3 70B) | Same free 10,000 neurons/day as the images |
+| Llama 3.2 3B on the runner | Last-resort script writer (llama.cpp, CPU) | Unlimited, slow; downloaded on first use (~2 GB). Llama 3.2 Community License |
+| Wikipedia, bible-api.com | Research facts; exact World English Bible text | Free public APIs |
 | Cloudflare Workers AI | Scene images (FLUX.1 schnell, commercial use OK) | 10,000 neurons/day ≈ 150–175 images ≈ 12–14 videos/day; resets 00:00 UTC |
 | Kokoro-82M | Narration (Apache-2.0) | Runs locally on the runner |
 | YouTube Data API | Uploads + analytics | ~100 uploads/day bucket + 10,000 units/day |
@@ -95,7 +105,6 @@ If you switch to `public` before the audit passes, the system detects the lock o
    4. **Authorize APIs** → sign in with the account that owns the channel → pick the channel →
       "Google hasn't verified this app" → **Advanced → Go to StoryForge (unsafe)** → Allow. (It's your own app.)
    5. **Exchange authorization code for tokens** → copy the **Refresh token** → secret `YT_REFRESH_TOKEN`.
-   (Alternative: `python scripts/get_refresh_token.py` on any computer with Python.)
 
 The refresh token is stored only as an encrypted GitHub Secret. Each run exchanges it for a fresh 1-hour access
 token, so you never log in again unless you revoke access or change your Google password.
@@ -135,12 +144,122 @@ upload (YouTube Analytics data lags 1–3 days). It scores each video (retention
 - YouTube's monetization policies penalize mass-produced, repetitive content. Production is high by default;
   if you want to favour quality further, lower `MAX_READY_QUEUE` or raise `MIN_MINUTES_BETWEEN_UPLOADS`.
 
+## Topic videos (StoryForge Studio)
+
+### What one job makes
+| Output | Details |
+|---|---|
+| Research | Wikipedia articles for the topic (sources are listed in the description). Bible niche: exact World English Bible text from bible-api.com |
+| Script | Outline → chapters → fact-checking editor pass → fixes. Sized to the length you pick (~150 words/min) |
+| Scenes | Every 5–12 s of narration gets a scene: narration, image prompt, characters with fixed looks, setting, composition |
+| Images | Up to `MAX_IMAGES_LONG` (60) FLUX images for the long video + a few new vertical ones per Short + one for the thumbnail |
+| Long video | 1920×1080 H.264/AAC, 30 fps, slow zoom on each still, soft crossfades, burned-in subtitles, chapter titles, scripture references on screen, original music, loudness-normalized |
+| Shorts | 1080×1920, 30–60 s each, each about a *different* moment with its own hook, word-by-word captions, ending pointing to the full video |
+| Thumbnail | 1280×720, dedicated image + 2–4 words of text |
+| Metadata | Titles, descriptions with chapters (00:00 …) and sources, hashtags, tags, synthetic-media disclosure, licence record |
+| Extras | `.srt` subtitle file and an "upload kit" (copy-ready titles and descriptions) for manual uploads |
+
+**Bible niche rules:** scripture is never written by the AI. A scene holds a reference (e.g. `Genesis 50:20`) and the
+exact World English Bible wording (public domain) is fetched and read verbatim; if it can't be fetched, the scene is dropped.
+Narration separates the text from interpretation ("Many readers see this as…").
+**The first job, The Story of Joseph (Genesis 37–50),** uses a hand-written plan in `seeds/jobs/joseph.json`
+(9 chapters, ~10–11 min, 3 Shorts: the betrayal, the two forgotten years, "I am Joseph"), so it doesn't depend on the AI writer.
+Other topics are written by the AI pipeline. Niches: Bible, history, science, education, book summaries,
+biographies, technology, philosophy, general storytelling (`storyforge/profiles.py`, add more there).
+
+### Set up the dashboard (5 minutes, once)
+1. Repo → **Settings → Pages** → Source: *Deploy from a branch* → Branch `main`, folder **`/docs`** → Save.
+   After a minute the dashboard is at `https://<your-user>.github.io/<repo>/`.
+2. Create a **fine-grained token**: https://github.com/settings/personal-access-tokens/new → *Only select repositories* →
+   this repo → Permissions: **Contents: Read and write**, **Actions: Read and write** → Generate.
+3. Open the dashboard → **Settings** → paste the token → Save. It's stored only in that browser.
+
+The dashboard shows: the start form (topic, niche, language, length, number and length of Shorts, visual style,
+voice, publishing), live progress with the current stage, log, errors and warnings, Cancel / Retry / Publish buttons,
+video links, the related-video checklist, video history with thumbnails, and the connected channel.
+No token? Use repo → **Actions → StoryForge Shorts → Run workflow** → action `start` and a topic.
+
+### Publishing
+| Setting | What happens |
+|---|---|
+| Automatic (default) | Public as soon as each video is ready, **once you set `AUDIT_PASSED=true`**. Before that, videos are rendered and kept for review |
+| Public, immediately | Uploads public right away. If YouTube locks the long video to private (unaudited API project), the Shorts are held back automatically |
+| Private | Upload as private (connection test) |
+| Review first | Never uploads; press **Publish** on the dashboard later, or download from the draft release and use the upload kit |
+
+Order: the long video is uploaded and published first, its thumbnail is set, then each Short is uploaded with a link
+to the long video in its description. Before every upload the bot looks for a hidden reference tag on your recent
+uploads, so a retry after a crash can never publish a duplicate.
+
+### The "Related video" link on Shorts: one manual click per Short
+YouTube only lets you set a Short's **Related video** in YouTube Studio; the YouTube Data API has no way to do it
+(checked December 2026, [YouTube Help](https://support.google.com/youtube/answer/14075157)). So the app doesn't pretend:
+for every uploaded Short the dashboard shows "do this once in YouTube Studio" with a direct link to that Short's edit page and
+the video to choose, plus an **I linked it** button. Each Short's description also names and links the full video as a fallback
+(YouTube doesn't make links in Shorts descriptions clickable, so the Related-video link is still worth the click).
+If YouTube adds API support, only `storyforge/related.py` needs to change.
+
+### Timing
+A 10-minute job needs roughly: script 2–10 min (seconds for Joseph), 60+ images 5–10 min on Cloudflare,
+narration 3–6 min, long render 8–14 min, three Shorts 6–10 min, upload 2–5 min. Each GitHub run has a 45-minute budget,
+so a job usually finishes in 1–2 runs; it saves after every step and continues automatically in the next run
+(started hourly, or immediately when you press Start). While a topic job is active, fiction Shorts production pauses.
+
+### Extra settings (repo → Settings → Secrets and variables → Actions → Variables)
+| Variable | Default | Meaning |
+|---|---|---|
+| `AUDIT_PASSED` | `false` | Set `true` after YouTube approves your API audit: enables automatic public publishing |
+| `UPLOADS_PAUSED` | `false` | Emergency stop for all uploads |
+| `FICTION_SHORTS` | `true` | Set `false` to stop the hourly fiction Shorts and use the channel only for topic videos |
+| `LONG_MOTION` | `true` | `false` = completely still images (renders about twice as fast) |
+| `LOCAL_LLM` | `true` | Allow the slow on-runner Llama model when Gemini and Cloudflare are unavailable |
+
+### Architecture
+```
+docs/index.html            dashboard (GitHub Pages, talks to the GitHub API with your token)
+state/requests/*.json      start / cancel / retry / publish requests from the dashboard or the Actions form
+.github/workflows/...      hourly + on-demand runner (45-min budget, commits state/ back to the repo)
+storyforge/jobs.py         job state machine: plan → images → narrate → render_long → thumbnail → shorts → qa → publish → verify
+storyforge/planner.py      research brief, outline, chapters, editor review, Shorts, metadata (each step saved)
+storyforge/research.py     Wikipedia + World English Bible lookups
+storyforge/llm.py          free text providers in order: Gemini models → Cloudflare Llama → local Llama (local_llm.py)
+storyforge/images.py       Cloudflare FLUX, fallback SD-Turbo on the runner
+storyforge/tts.py          Kokoro narration with word timings      storyforge/audio.py  original music + mix
+storyforge/render_long.py  16:9 renderer + subtitles               storyforge/render.py 9:16 renderer (Shorts)
+storyforge/thumbnail.py    thumbnail                                storyforge/related.py Related-video capability
+storyforge/youtube.py      OAuth uploads, thumbnails, duplicate lookup, status
+state/jobs/<id>.json       the job "database": every stage, log, error, video id, related-video status
+state/jobs/index.json      summary the dashboard reads             draft release "StoryForge video queue": video files + work backups
+```
+Persistence is JSON files committed to the repo plus files on the private draft release, instead of SQLite, because the
+app runs on a fresh GitHub runner every hour; this keeps every job resumable with nothing to host.
+
+### Tests
+```
+pip install numpy pillow requests pytest
+python -m pytest -q tests
+```
+Publishing is mocked in tests; nothing is uploaded. `SF_OFFLINE=1` uses placeholder images and voice.
+
+### Troubleshooting
+- **Job "waiting for the free … quota":** a free daily allowance is used up; it resumes after the reset time shown.
+- **"YouTube locked the upload to private":** apply for the API audit (above); set `AUDIT_PASSED=true` after approval, then Retry.
+- **Thumbnail "not set":** custom thumbnails need a phone-verified channel (https://www.youtube.com/verify); upload `state/jobs/<id>/thumb.jpg` in Studio.
+- **Failed 3 times:** the dashboard shows the error; fix the cause and press **Retry failed step** (it resumes from that step).
+- **Dashboard shows old data without a token:** raw GitHub files are cached for up to 5 minutes; with a token it reads live.
+
+
 ## Known limits (honest)
 - Character consistency comes from fixed descriptions + a fixed seed per story. Faces stay similar, not identical.
 - FLUX schnell on Cloudflare returns square 1024 px images; the renderer crops and pans them for 9:16, which is a
   little softer than native 1080p. Fine on phones.
 - Kokoro is expressive but not an actor; delivery is shaped through pacing, pauses and level per line.
 - "Is it a Short?" verification uses YouTube's public /shorts/ URL behaviour (no official API exists for this).
+- Topic videos: the AI script writer can still get facts wrong; the editor pass reduces this but doesn't replace your own
+  review. "Review first" publishing lets you check before anything goes live.
+- English only for now (Kokoro voices are English in this app). The language selector offers US and UK English.
+- Subtitles are burned in (and saved as .srt). Uploading caption tracks via the API needs an extra Google permission, so it isn't done.
+- The on-runner fallback models (SD-Turbo images, Llama 3B text) are noticeably weaker than FLUX and Gemini.
 
 ## Local test (no API keys)
 ```
