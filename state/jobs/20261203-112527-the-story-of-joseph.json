@@ -12,15 +12,17 @@
  "use_seed": true,
  "passage": "Genesis 37-50",
  "created": "2026-12-03T11:25:27+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "Publishing as public",
- "attempts": {
-  "publish": 0
- },
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
+ "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/KWVjNybNDUc/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vwXe_g4coQE/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/r0fZIDHwYug/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save."
+ ],
  "log": [
   "[2026-12-03T11:25:27+00:00] job created: The Story of Joseph (bible, 10 min, 3 Shorts, publish=auto)",
   "[2026-12-03T11:25:30+00:00] using the hand-written production plan 'The Story of Joseph: From the Pit to the Palace' (seed)",
@@ -51,7 +53,14 @@
   "[2026-12-03T19:57:22+00:00] Short 3 rendered: 57.0s — He Sent Everyone Out… Then Said “I Am Joseph”",
   "[2026-12-03T19:57:28+00:00] quality checks passed",
   "[2026-12-04T16:07:13+00:00] publish requested (public)",
-  "[2026-12-04T16:07:14+00:00] restored saved work files from the previous run"
+  "[2026-12-04T16:07:14+00:00] restored saved work files from the previous run",
+  "[2026-12-04T16:07:26+00:00] long video uploaded: https://youtu.be/ZN8xKuDx-hQ (public)",
+  "[2026-12-04T16:07:34+00:00] Short 1 uploaded: https://youtube.com/shorts/KWVjNybNDUc (public). Related video: manual_required",
+  "[2026-12-04T16:07:34+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/KWVjNybNDUc/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
+  "[2026-12-04T16:07:38+00:00] Short 2 uploaded: https://youtube.com/shorts/vwXe_g4coQE (public). Related video: manual_required",
+  "[2026-12-04T16:07:38+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vwXe_g4coQE/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
+  "[2026-12-04T16:07:42+00:00] Short 3 uploaded: https://youtube.com/shorts/r0fZIDHwYug (public). Related video: manual_required",
+  "[2026-12-04T16:07:42+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/r0fZIDHwYug/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save."
  ],
  "assets": {
   "shorts": [
@@ -89,9 +98,74 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "KWVjNybNDUc",
+    "url": "https://youtube.com/shorts/KWVjNybNDUc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T16:07:34+00:00",
+    "title": "Sold by His Own Brothers for 20 Pieces of Silver",
+    "related": {
+     "status": "manual_required",
+     "short_id": "KWVjNybNDUc",
+     "long_id": "ZN8xKuDx-hQ",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/KWVjNybNDUc/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "vwXe_g4coQE",
+    "url": "https://youtube.com/shorts/vwXe_g4coQE",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T16:07:38+00:00",
+    "title": "Forgotten in Prison for 2 Years… Then Pharaoh Dreamed",
+    "related": {
+     "status": "manual_required",
+     "short_id": "vwXe_g4coQE",
+     "long_id": "ZN8xKuDx-hQ",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vwXe_g4coQE/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "r0fZIDHwYug",
+    "url": "https://youtube.com/shorts/r0fZIDHwYug",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T16:07:42+00:00",
+    "title": "He Sent Everyone Out… Then Said “I Am Joseph”",
+    "related": {
+     "status": "manual_required",
+     "short_id": "r0fZIDHwYug",
+     "long_id": "ZN8xKuDx-hQ",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/r0fZIDHwYug/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "ZN8xKuDx-hQ",
+   "url": "https://youtu.be/ZN8xKuDx-hQ",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-04T16:07:26+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-04T16:07:14+00:00",
+ "updated": "2026-12-04T16:07:43+00:00",
  "plan": {
   "title": "The Story of Joseph: From the Pit to the Palace",
   "logline": "Betrayed by his brothers, sold as a slave and forgotten in prison, Joseph rises to rule Egypt and chooses forgiveness (Genesis 37–50).",
@@ -1780,5 +1854,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
