@@ -407,10 +407,10 @@ def test_schedule_creates_business_jobs(monkeypatch):
     discover.set_schedule("money-mechanics", auto=True)
     assert discover.any_due(monday)
     due = discover.due_jobs(monday)
-    assert due[0][1]["long_minutes"] == 10 and due[0][1]["shorts"] == 7
+    assert due[0][1]["long_minutes"] == 10 and due[0][1]["shorts"] == 3
     assert discover.due_jobs(monday) == []  # once per day
-    tue = datetime(2026, 12, 8, 9, tzinfo=timezone.utc)
-    assert discover.due_jobs(tue)[0][1]["long_minutes"] == 0
+    sat = datetime(2026, 12, 12, 9, tzinfo=timezone.utc)
+    assert discover.due_jobs(sat)[0][1]["long_minutes"] == 0
     discover.set_schedule("money-mechanics", paused=True)
     assert discover.due_jobs(datetime(2026, 12, 9, 9, tzinfo=timezone.utc)) == []
 

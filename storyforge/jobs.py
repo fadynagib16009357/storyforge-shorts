@@ -410,7 +410,7 @@ def take_ready_scripts():
             job = create({"channel": key, "profile": sc.get("profile") or channels.get(key)["default_profile"],
                           "topic": sc.get("topic") or plan.get("title"), "long_minutes": sc.get("long_minutes", 10),
                           "shorts": len(plan.get("shorts", [])) or 3, "passage": sc.get("passage", ""),
-                          "publish": sc.get("publish", "auto"), "spread": sc.get("spread", False),
+                          "publish": sc.get("publish", "auto"), "spread": sc.get("spread", True),
                           "script": f"used/{used.name}"})
             created.append(job)
         except Exception as e:

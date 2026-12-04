@@ -1,5 +1,9 @@
 # Script writer guide (for the daily Claude script-writing task)
 
+Each run (Monday-Friday) writes **one ready script per channel**: a 10-minute video with 3 Shorts.
+The app publishes the long video right away and spreads the Shorts at **2 per day per channel**
+(so they also cover the weekend).
+
 Each run writes **one ready script per channel** and saves it to
 `state/scripts/queue/<channel>/<short-slug>.json`. The video app turns every file in that
 folder into a job on its next run (pictures, voice, editing, QA, upload) and moves the file

@@ -20,7 +20,8 @@ CHANNELS = {
         "state_suffix": "", "default_profile": "bible",
         "profiles": ["bible", "history", "science", "education", "book_summary", "biography", "technology",
                      "philosophy", "storytelling"],
-        "schedule": None,  # topic videos only when you start them
+        # auto stays off for this channel (the daily script writer feeds it); shorts_per_day spreads its Shorts
+        "schedule": {"long_weekdays": [0, 1, 2, 3, 4], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 2},
         "playlists": False, "post_pinned_comment": False,
     },
     "money-mechanics": {
@@ -28,7 +29,7 @@ CHANNELS = {
         "release_tag": "money-mechanics-queue", "release_name": "Money Mechanics video queue (draft, private)",
         "state_suffix": "_money-mechanics", "default_profile": "business", "profiles": ["business"],
         # 3 long documentaries a week (Mon/Wed/Fri, UTC) with 7 Shorts each, Shorts released 3 a day
-        "schedule": {"long_weekdays": [0, 2, 4], "long_minutes": 10, "shorts_per_long": 7, "shorts_per_day": 3},
+        "schedule": {"long_weekdays": [0, 1, 2, 3, 4], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 2},
         "playlists": True, "post_pinned_comment": True,
     },
 }
