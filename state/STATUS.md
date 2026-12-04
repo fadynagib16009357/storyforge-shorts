@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-04T20:30:50+00:00
+Updated: 2026-12-04T22:12:20+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 4
@@ -23,6 +23,9 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **What Happens to Your Body If You Plank Every Day for 30 Days?** — blocked · publish · 90% — Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.
+- **What Happens If You Take Creatine for 30 Days?** — blocked · publish · 90% — Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.
+- **What Happens If You Do 100 Push-Ups Every Day?** — blocked · publish · 90% — Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.
 - **The Rise and Fall of Blockbuster Video** — done · done · 100% — Finished — see the related-video step for each Short
 - **The Story of Joseph** — waiting · images · 15% — Waiting for the free cloudflare quota (resets 2026-12-05 00:05 UTC)
 - **David and Goliath (1 Samuel 17)** — done · done · 100% — Finished — see the related-video step for each Short
@@ -30,5 +33,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-04T20:30:50+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-04T22:12:20+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
