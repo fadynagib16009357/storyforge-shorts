@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "blocked",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -32,7 +32,8 @@
   "[2026-12-04T22:15:20+00:00] redo requested from plan: new research and script",
   "[2026-12-04T22:52:19+00:00] plan ready: 'Fitness Science Shorts', 0 chapters, 0 scenes, 0 words, 1 Shorts",
   "[2026-12-04T22:52:30+00:00] 4 images ready",
-  "[2026-12-04T22:54:37+00:00] Short 1 rendered: 53.4s — How Much Weight Do You Actually Lift During a Push-Up?"
+  "[2026-12-04T22:54:37+00:00] Short 1 rendered: 53.4s — How Much Weight Do You Actually Lift During a Push-Up?",
+  "[2026-12-04T22:54:41+00:00] quality checks passed"
  ],
  "assets": {
   "shorts": [
@@ -45,12 +46,12 @@
     "title": "How Much Weight Do You Actually Lift During a Push-Up?"
    }
   ],
-  "work": "834310982"
+  "work": "834317289"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T22:54:37+00:00",
+ "updated": "2026-12-04T22:54:41+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -299,5 +300,33 @@
   "label_start": "",
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "img_map": []
+ },
+ "qa": {
+  "checked": "2026-12-04T22:54:41+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": null,
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261204-214511-bo-what-happens-if-you-do-100-push-ups--short1.mp4",
+    "title": "How Much Weight Do You Actually Lift During a Push-Up?",
+    "description": "Discover how much body weight you actually press in a push-up.\n\nAI-generated narration and images. Original music.\n\n#Shorts #FitnessScience #PushUps #WorkoutTips #Biomechanics",
+    "titles": [
+     "How Much Weight Do You Actually Lift During a Push-Up?",
+     "The Physics of a Push-Up: Weight Actually Lifted",
+     "Ever Wonder How Heavy a Push-Up Really Is?"
+    ],
+    "related_video": ""
+   }
+  ]
  }
 }
