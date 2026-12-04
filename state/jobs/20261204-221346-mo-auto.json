@@ -16,13 +16,17 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T22:13:46+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ScfNXdj53MY/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Zaqe3M_9ZqM/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WjXFHixGQyA/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save."
+ ],
  "log": [
   "[2026-12-04T22:13:46+00:00] job created for money-mechanics: auto (business, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-04T22:15:24+00:00] topic chosen automatically: How Tupperware Conquered the American Kitchen",
@@ -33,7 +37,16 @@
   "[2026-12-04T22:42:29+00:00] thumbnail ready",
   "[2026-12-04T22:45:13+00:00] Short 1 rendered: 54.1s — Tupperware's Retail Disaster",
   "[2026-12-04T22:47:39+00:00] Short 2 rendered: 54.9s — The Genius of the Tupperware Burping Seal",
-  "[2026-12-04T22:49:55+00:00] Short 3 rendered: 52.3s — How Tupperware Erased Its Mastermind"
+  "[2026-12-04T22:49:55+00:00] Short 3 rendered: 52.3s — How Tupperware Erased Its Mastermind",
+  "[2026-12-04T22:50:00+00:00] quality checks passed",
+  "[2026-12-04T22:50:06+00:00] long video uploaded: https://youtu.be/1BLdHGhyE-A (public)",
+  "[2026-12-04T22:50:11+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-04T22:50:15+00:00] Short 1 uploaded: https://youtube.com/shorts/ScfNXdj53MY (public). Related video: manual_required",
+  "[2026-12-04T22:50:15+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ScfNXdj53MY/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save.",
+  "[2026-12-04T22:50:19+00:00] Short 2 uploaded: https://youtube.com/shorts/Zaqe3M_9ZqM (public). Related video: manual_required",
+  "[2026-12-04T22:50:19+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Zaqe3M_9ZqM/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save.",
+  "[2026-12-04T22:50:23+00:00] Short 3 uploaded: https://youtube.com/shorts/WjXFHixGQyA (public). Related video: manual_required",
+  "[2026-12-04T22:50:23+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WjXFHixGQyA/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save."
  ],
  "assets": {
   "shorts": [
@@ -62,7 +75,7 @@
     "title": "How Tupperware Erased Its Mastermind"
    }
   ],
-  "work": "834280391",
+  "work": "834303347",
   "long": {
    "file": "20261204-221346-mo-auto-long.mp4",
    "asset": "834278418",
@@ -71,9 +84,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "ScfNXdj53MY",
+    "url": "https://youtube.com/shorts/ScfNXdj53MY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T22:50:14+00:00",
+    "title": "Tupperware's Retail Disaster",
+    "related": {
+     "status": "manual_required",
+     "short_id": "ScfNXdj53MY",
+     "long_id": "1BLdHGhyE-A",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ScfNXdj53MY/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Company Origins",
+    "comment_id": "UgyyDA0uqeWIUopPKEp4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "Zaqe3M_9ZqM",
+    "url": "https://youtube.com/shorts/Zaqe3M_9ZqM",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T22:50:18+00:00",
+    "title": "The Genius of the Tupperware Burping Seal",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Zaqe3M_9ZqM",
+     "long_id": "1BLdHGhyE-A",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Zaqe3M_9ZqM/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Company Origins",
+    "comment_id": "Ugy3OOa7-sK_Xmh0UvN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "WjXFHixGQyA",
+    "url": "https://youtube.com/shorts/WjXFHixGQyA",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T22:50:22+00:00",
+    "title": "How Tupperware Erased Its Mastermind",
+    "related": {
+     "status": "manual_required",
+     "short_id": "WjXFHixGQyA",
+     "long_id": "1BLdHGhyE-A",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WjXFHixGQyA/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Company Origins",
+    "comment_id": "UgzYIqRWQEOztlB3bfJ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "1BLdHGhyE-A",
+   "url": "https://youtu.be/1BLdHGhyE-A",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-04T22:50:06+00:00",
+   "thumbnail": "set",
+   "playlist": "Company Origins",
+   "comment_id": "UgwF300RZrhQrphOF8J4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-04T22:49:55+00:00",
+ "updated": "2026-12-04T22:50:23+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Tupperware Conquered the American Kitchen",
@@ -1793,5 +1884,82 @@
    "The Ultimate Legacy"
   ]
  ],
- "thumb_path": "state/jobs/20261204-221346-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261204-221346-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-04T22:49:59+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261204-221346-mo-auto-long.mp4",
+   "title": "How Tupperware Conquered the American Kitchen",
+   "description": "Discover how a clever chemical engineer and a pioneering saleswoman turned simple plastic bowls into a massive cultural phenomenon. Explore the rise of the iconic party sales model and how it transformed home economics forever.\n\nChapters\n00:00 The Wonder Seal\n01:49 The Party Revolution\n03:41 Empowering Women\n05:04 The Corporate Split\n06:41 Global Household Staple\n08:14 Changing Times\n09:56 The Ultimate Legacy\n\nAbout this video: narration and images are AI-generated (Kokoro text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#BusinessHistory #Documentary #Tupperware",
+   "tags": "Tupperware history, business documentary, company origins, Earl Tupper, Brownie Wise, home economics, plastic containers, marketing strategy, direct sales, American business, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261204-221346-mo-auto/thumb.jpg",
+   "titles": [
+    "How Tupperware Conquered the American Kitchen",
+    "The Plastic Bowl That Changed American Homes",
+    "How a Chemist and a Saleswoman Built an Empire"
+   ],
+   "pinned_comment": "Did your family host or attend Tupperware parties back in the day? Share your favorite memories with these iconic bowls in the comments below!",
+   "playlist": "Company Origins"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261204-221346-mo-auto-short1.mp4",
+    "title": "Tupperware's Retail Disaster",
+    "description": "Why did Tupperware flop on ordinary store shelves?\n\n▶ Full video: How Tupperware Conquered the American Kitchen\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice.\n\n#Shorts #BusinessHistory #Tupperware #Retail",
+    "titles": [
+     "Tupperware's Retail Disaster",
+     "Why Stores Rejected Tupperware",
+     "The Shelf Failure That Changed Sales"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Tupperware Conquered the American Kitchen”."
+   },
+   {
+    "n": 2,
+    "file": "20261204-221346-mo-auto-short2.mp4",
+    "title": "The Genius of the Tupperware Burping Seal",
+    "description": "This simple plastic lid changed how families stored food forever.\n\n▶ Full video: How Tupperware Conquered the American Kitchen\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice.\n\n#Shorts #Tupperware #BusinessHistory #Design",
+    "titles": [
+     "The Genius of the Tupperware Burping Seal",
+     "How One Plastic Lid Changed Food Storage",
+     "The Secret Behind Tupperware's Famous Seal"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Tupperware Conquered the American Kitchen”."
+   },
+   {
+    "n": 3,
+    "file": "20261204-221346-mo-auto-short3.mp4",
+    "title": "How Tupperware Erased Its Mastermind",
+    "description": "The mastermind behind Tupperware was erased from history by the founder.\n\n▶ Full video: How Tupperware Conquered the American Kitchen\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice.\n\n#Shorts #Tupperware #BusinessHistory #Documentary",
+    "titles": [
+     "How Tupperware Erased Its Mastermind",
+     "The Bitter Fallout Behind Tupperware",
+     "Why Tupperware Fired Brownie Wise"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Tupperware Conquered the American Kitchen”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
