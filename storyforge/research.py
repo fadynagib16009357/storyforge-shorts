@@ -71,18 +71,27 @@ def search_terms(topic):
     return " ".join(words) if words else topic
 
 
-def papers(query, max_papers=6, max_chars=7000):
-    """Abstracts of reviews/meta-analyses/trials from Europe PMC (free, no key)."""
+def papers(query, max_papers=6, max_chars=7000, context="(exercise OR training OR muscle OR fitness OR nutrition OR sleep OR supplementation)"):
+    """Abstracts of reviews/trials from Europe PMC (free, no key). Searches titles+abstracts only and keeps a paper
+    only if every topic word appears in its title or abstract, so unrelated papers never become sources."""
     if config.OFFLINE:
         return {"text": "", "sources": []}
-    q = (f'({query}) AND (PUB_TYPE:"review" OR PUB_TYPE:"systematic-review" OR PUB_TYPE:"meta-analysis" '
-         f'OR PUB_TYPE:"randomized controlled trial") AND HAS_ABSTRACT:y')
+    words = [w.lower() for w in re.findall(r"[A-Za-z][A-Za-z-]+", query) if len(w) > 2]
+    if not words:
+        return {"text": "", "sources": []}
+    terms = " AND ".join(f'(TITLE:"{w}" OR ABSTRACT:"{w}")' for w in words)
+    q = (f'{terms} AND {context} AND (PUB_TYPE:"review" OR PUB_TYPE:"systematic-review" OR PUB_TYPE:"meta-analysis" '
+         f'OR PUB_TYPE:"randomized controlled trial" OR PUB_TYPE:"clinical trial") AND HAS_ABSTRACT:y')
     d = _get("https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-             {"query": q, "format": "json", "resultType": "core", "pageSize": max_papers, "sort": "CITED desc"})
+             {"query": q, "format": "json", "resultType": "core", "pageSize": 25})
     text, sources, budget = [], [], max_chars
+
+    def stem(w):
+        return re.sub(r"(s|es|ing)$", "", w.replace("-", ""))
     for r in ((d or {}).get("resultList") or {}).get("result", []):
         ab = re.sub(r"<[^>]+>", "", r.get("abstractText") or "")
-        if not ab:
+        hay = (r.get("title", "") + " " + ab).lower().replace("-", "")
+        if not ab or not all(stem(w) in hay for w in words):
             continue
         cite = f"{r.get('authorString', '').split(',')[0]} et al., {r.get('journalTitle', '')} ({r.get('pubYear', '')})"
         chunk = f"### {r.get('title', '')}\n{cite}\n{ab}"[:min(budget, 1600)]
@@ -90,7 +99,7 @@ def papers(query, max_papers=6, max_chars=7000):
         budget -= len(chunk)
         url = f"https://doi.org/{r['doi']}" if r.get("doi") else f"https://europepmc.org/article/{r.get('source')}/{r.get('id')}"
         sources.append({"title": f"{r.get('title', '')[:110]} ({cite})", "url": url})
-        if budget < 400:
+        if budget < 400 or len(sources) >= max_papers:
             break
     return {"text": "\n\n".join(text), "sources": sources}
 

@@ -287,6 +287,19 @@ def handle_request(req):
             log(job, "earlier uploads were deleted on YouTube; this redo will publish new videos")
         if req.get("publish") in ("auto", "public", "private", "hold"):
             job["publish"] = req["publish"]
+        if frm == "plan" and not (job.get("youtube", {}).get("long") or {}).get("video_id") \
+                and not job.get("youtube", {}).get("shorts"):  # write a new script (e.g. research was wrong)
+            job.pop("plan", None)
+            job["plan_steps"] = {}
+            job["wipe_images"] = True
+            for f in ("long_voice.npz", "long_timing.json"):
+                (work_dir(job) / f).unlink(missing_ok=True)
+            job["assets"] = {"shorts": []}
+            for k in ("qa", "upload_kit", "thumb_path", "chapters"):
+                job.pop(k, None)
+            job["stage"], job["status"], job["detail"] = "plan", "queued", "Re-writing the script from fresh research"
+            job["attempts"] = {}
+            log(job, "redo requested from plan: new research and script")
         if frm == "images":
             job["wipe_images"] = True
             job["plan"].pop("img_map", None)
