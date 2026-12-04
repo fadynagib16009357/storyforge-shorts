@@ -16,9 +16,9 @@
  "auto": false,
  "created": "2026-12-04T19:39:35+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [
   {
@@ -43,10 +43,21 @@
   "[2026-12-04T19:59:08+00:00] restored saved work files from the previous run",
   "[2026-12-04T20:00:11+00:00] 72 images ready",
   "[2026-12-04T20:06:06+00:00] narration: 11.3 min at speed 1.00, 1310 timed words, voice am_michael",
-  "[2026-12-04T20:21:48+00:00] long video rendered in 832s: 1920x1080, 11.3 min"
+  "[2026-12-04T20:21:48+00:00] long video rendered in 832s: 1920x1080, 11.3 min",
+  "[2026-12-04T20:21:53+00:00] thumbnail ready",
+  "[2026-12-04T20:24:04+00:00] Short 1 rendered: 50.1s — When Nintendo Tried to Ban Blockbuster"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261204-193935-mo-auto-short1.mp4",
+    "asset": "833819862",
+    "sha256": "220efd80d5f3a084acf8655591653dfe87ea982a586c16d038fcf6ff302de3c2",
+    "n": 1,
+    "duration": 50.1,
+    "title": "When Nintendo Tried to Ban Blockbuster"
+   }
+  ],
   "work": "833813257",
   "long": {
    "file": "20261204-193935-mo-auto-long.mp4",
@@ -58,7 +69,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T20:21:51+00:00",
+ "updated": "2026-12-04T20:24:04+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Rise and Fall of Blockbuster Video",
@@ -1596,5 +1607,6 @@
    575.5,
    "The End of an Era"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261204-193935-mo-auto/thumb.jpg"
 }
