@@ -101,7 +101,8 @@ PROFILES = {
 - Do not show or describe real people's faces; use silhouettes, products, buildings, places and symbols.""",
         "research": ["wikipedia"],
         "style": "cinematic corporate documentary still, dramatic lighting, shallow depth of field, rich teal and amber "
-                 "grade, premium editorial look, no real people's faces, no logos or brand marks",
+                 "grade, premium editorial look, people only as silhouettes or from behind, no faces, no logos, no "
+                 "brand marks, no signs, no readable text or letters anywhere",
         "voice": "am_michael", "short_voice": "am_michael", "mood": "mystery", "category_id": "27",
         "tags": ["business", "business stories", "company history", "how companies make money", "entrepreneurship"],
         "label_start": "", "label_end": "AI-generated images and narration · not financial advice",
