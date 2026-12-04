@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "blocked",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -27,7 +27,8 @@
   "[2026-12-04T21:45:11+00:00] job created for body-decoded: What Happens If You Do 100 Push-Ups Every Day? (fitness, no long min, 1 Shorts, publish=auto)",
   "[2026-12-04T21:46:31+00:00] plan ready: 'Fitness Science Shorts', 0 chapters, 0 scenes, 0 words, 1 Shorts",
   "[2026-12-04T21:46:40+00:00] 5 images ready",
-  "[2026-12-04T21:48:49+00:00] Short 1 rendered: 54.9s — What Happens If You Do 100 Push-Ups Every Day?"
+  "[2026-12-04T21:48:49+00:00] Short 1 rendered: 54.9s — What Happens If You Do 100 Push-Ups Every Day?",
+  "[2026-12-04T21:48:53+00:00] quality checks passed"
  ],
  "assets": {
   "shorts": [
@@ -40,12 +41,12 @@
     "title": "What Happens If You Do 100 Push-Ups Every Day?"
    }
   ],
-  "work": "834098868"
+  "work": "834104949"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T21:48:49+00:00",
+ "updated": "2026-12-04T21:48:53+00:00",
  "plan": {
   "title": "Fitness Science Shorts",
   "logline": "",
@@ -292,5 +293,42 @@
   "label_start": "",
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "img_map": []
+ },
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-04T21:48:53+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": null,
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261204-214511-bo-what-happens-if-you-do-100-push-ups--short1.mp4",
+    "title": "What Happens If You Do 100 Push-Ups Every Day?",
+    "description": "Can doing daily push-ups transform your cardiovascular health?\n\nAI-generated narration and images. Original music.\n\n#Shorts #FitnessScience #PushUps #Health",
+    "titles": [
+     "What Happens If You Do 100 Push-Ups Every Day?",
+     "Can Daily Push-Ups Improve Your Heart Health?",
+     "The Science of Doing 100 Push-Ups Daily"
+    ],
+    "related_video": ""
+   }
+  ]
  }
 }
