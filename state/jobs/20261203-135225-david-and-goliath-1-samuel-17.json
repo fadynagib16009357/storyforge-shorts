@@ -8,15 +8,17 @@
  "short_seconds": 60,
  "visual_style": "cinematic",
  "voice": "",
- "publish": "hold",
+ "publish": "public",
  "use_seed": true,
  "passage": "",
  "created": "2026-12-03T13:52:25+00:00",
- "status": "held",
+ "status": "running",
  "stage": "publish",
  "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
- "attempts": {},
+ "detail": "Publishing as public",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [
   {
    "at": "2026-12-03T14:04:46+00:00",
@@ -88,7 +90,9 @@
   "[2026-12-04T17:26:19+00:00] Short 1 rendered: 41.9s — Just How Big Was Goliath?",
   "[2026-12-04T17:28:08+00:00] Short 2 rendered: 41.2s — Why David Rejected the King's Armor",
   "[2026-12-04T17:30:26+00:00] Short 3 rendered: 51.8s — How to Face Your Giants Today",
-  "[2026-12-04T17:30:34+00:00] quality checks passed"
+  "[2026-12-04T17:30:34+00:00] quality checks passed",
+  "[2026-12-04T18:22:22+00:00] publish requested (public)",
+  "[2026-12-04T18:22:24+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [
@@ -128,7 +132,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T17:30:34+00:00",
+ "updated": "2026-12-04T18:22:24+00:00",
  "plan": {
   "title": "The Shepherd and the Giant",
   "logline": "Discover how a young shepherd boy faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
