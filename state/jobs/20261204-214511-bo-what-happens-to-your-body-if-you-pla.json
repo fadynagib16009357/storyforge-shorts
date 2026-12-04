@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [
   {
@@ -46,10 +46,21 @@
   "[2026-12-04T23:03:42+00:00] plan ready: 'What Happens to Your Body When You Plank for 30 Days', 7 chapters, 73 scenes, 1433 words, 1 Shorts",
   "[2026-12-04T23:07:13+00:00] 63 images ready",
   "[2026-12-04T23:11:52+00:00] narration: 11.7 min at speed 1.00, 1433 timed words, voice am_fenrir",
-  "[2026-12-04T23:24:15+00:00] long video rendered in 660s: 1920x1080, 11.7 min"
+  "[2026-12-04T23:24:15+00:00] long video rendered in 660s: 1920x1080, 11.7 min",
+  "[2026-12-04T23:24:19+00:00] thumbnail ready",
+  "[2026-12-04T23:26:12+00:00] Short 1 rendered: 53.7s — Why Planks Feel Like Forever"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261204-214511-bo-what-happens-to-your-body-if-you-pla-short1.mp4",
+    "asset": "834413460",
+    "sha256": "2053a1b00f90839daffb876bbe3bc2184f249f8767779192aa8e8406046dbc90",
+    "n": 1,
+    "duration": 53.7,
+    "title": "Why Planks Feel Like Forever"
+   }
+  ],
   "work": "834408671",
   "long": {
    "file": "20261204-214511-bo-what-happens-to-your-body-if-you-pla-long.mp4",
@@ -61,7 +72,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T23:24:18+00:00",
+ "updated": "2026-12-04T23:26:12+00:00",
  "plan": {
   "title": "What Happens to Your Body If You Plank Every Day for 30 Days?",
   "logline": "Discover the science-backed muscular and endurance adaptations of performing a daily plank routine for a month.",
@@ -1465,5 +1476,6 @@
    611.1,
    "Beyond the Plank"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261204-214511-bo-what-happens-to-your-body-if-you-pla/thumb.jpg"
 }
