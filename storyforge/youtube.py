@@ -217,6 +217,25 @@ def set_thumbnail(video_id, path):
 
 
 # ---------------------------------------------------------------- extras (need the youtube.force-ssl scope)
+def upload_captions(video_id, srt_path, language="en", name="English"):
+    """Adds an SRT subtitle track (CC) to a video. Returns (ok, message). Costs 400 quota units."""
+    from googleapiclient.errors import HttpError
+    from googleapiclient.http import MediaFileUpload
+    try:
+        existing = client().captions().list(part="snippet", videoId=video_id).execute().get("items", [])
+        if any(c["snippet"].get("language") == language and c["snippet"].get("trackKind") != "asr" for c in existing):
+            return True, "already has captions"
+        client().captions().insert(
+            part="snippet", body={"snippet": {"videoId": video_id, "language": language, "name": name, "isDraft": False}},
+            media_body=MediaFileUpload(str(srt_path), mimetype="application/octet-stream")).execute()
+        return True, "uploaded"
+    except HttpError as e:
+        reason, msg = _reason(e)
+        if reason in ("quotaExceeded", "dailyLimitExceeded"):
+            handle_http_error(e)
+        return False, f"{reason or e.resp.status}: {msg}"[:300]
+
+
 def ensure_playlist(title, description=""):
     """Playlist id for `title` on the active channel, creating it if needed. Returns None without permission."""
     from googleapiclient.errors import HttpError

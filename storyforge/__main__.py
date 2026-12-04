@@ -55,7 +55,7 @@ def main():
     sub.add_parser("status")
     rq = sub.add_parser("request", help="queue a job action (used by the workflow form)")
     rq.add_argument("action", choices=["start", "cancel", "retry", "publish", "related_done", "redo",
-                                         "schedule", "analytics"])
+                                         "schedule", "analytics", "captions"])
     rq.add_argument("--topic", default="")
     rq.add_argument("--shorts", default="")
     rq.add_argument("--options", default="", help="JSON object with job options")

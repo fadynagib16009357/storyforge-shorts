@@ -235,6 +235,23 @@ def handle_request(req):
         kw = {k: bool(req[k]) for k in ("auto", "paused") if k in req}
         discover.set_schedule(key, **kw)
         return f"schedule {key}: {kw}"
+    if a == "captions":  # add CC subtitles to an already-published long video
+        from . import channels, storage, youtube
+        job = load(str(req.get("id", "")))
+        if not job:
+            return f"captions: unknown job {req.get('id')}"
+        ck = job.get("channel") or channels.DEFAULT
+        youtube.use_channel(ck)
+        storage.use_channel(ck)
+        try:
+            (work_dir(job) / ".restored").unlink(missing_ok=True)
+            restore_work(job)
+            add_captions(job, channels.get(ck))
+            save(job)
+            return f"captions {job['id']}: {(job['youtube'].get('long') or {}).get('captions')}"
+        finally:
+            youtube.use_channel(None)
+            storage.use_channel(None)
     if a == "analytics":
         from . import discover
         discover.refresh_analytics(req.get("channel"))
@@ -976,6 +993,7 @@ def stage_publish(job, deadline):
             log(job, f"custom thumbnail not set ({msg}). Custom thumbnails need a phone-verified channel: "
                      "https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.", "warn")
         extras(vid, plan["yt"], ytj["long"])
+        add_captions(job, cconf)
         save(job, push=True)
     long_id = (ytj.get("long") or {}).get("video_id")
 
@@ -1014,6 +1032,21 @@ def stage_publish(job, deadline):
         if rec["related"]["status"] == "manual_required":
             log(job, f"ACTION NEEDED for Short {n}: {rec['related']['instructions']}", "warn")
         save(job, push=True)
+
+
+def add_captions(job, cconf):
+    """Upload the long video's SRT as a real CC track (channels whose token has the youtube.force-ssl scope)."""
+    from . import youtube
+    rec = (job.get("youtube") or {}).get("long") or {}
+    srt = work_dir(job) / "long.srt"
+    if not cconf.get("playlists") or not rec.get("video_id") or rec.get("captions") == "uploaded":
+        return
+    if not srt.exists():
+        rec["captions"] = "no subtitle file"
+        return
+    ok, msg = youtube.upload_captions(rec["video_id"], srt)
+    rec["captions"] = "uploaded" if ok else f"failed: {msg}"
+    log(job, f"subtitles (CC) for the long video: {rec['captions']}", "info" if ok else "warn")
 
 
 class _Hold(Exception):
