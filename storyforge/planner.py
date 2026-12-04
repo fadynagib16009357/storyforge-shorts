@@ -134,6 +134,11 @@ def chapter(job, ol, brief, idx):
     scripture_rule = ('Scripture: use a scene with "scripture": "Book C:V" (max 3 verses), optional short "intro" '
                       '(e.g. "Joseph answered:") and EMPTY "text". Never write verse text yourself.'
                       if job["profile"] == "bible" else 'Do not use the "scripture" field.')
+    if profiles.get(job["profile"]).get("charts"):
+        scripture_rule += ('\nCharts (max 2 in this chapter, only if the research notes contain the numbers): add to a scene '
+                           '"chart": {"kind": "bar|line", "title": "short title with unit", "unit": "$B|M|%|...", '
+                           '"labels": ["2019", "2020", ...], "values": [numbers exactly as in the notes], "source": '
+                           '"where in the notes"}. The scene text then narrates what the chart shows.')
     prompt = f"""Write chapter {idx + 1} of {len(ol['chapters'])} of the narration for the video "{ol['title']}".
 Chapter: {ch['title']} — {ch.get('summary', '')}
 Key points: {json.dumps(ch.get('key_points', []), ensure_ascii=False)}
@@ -225,23 +230,35 @@ def short(job, plan, k):
     idea = plan["shorts_ideas"][k]
     others = [s.get("angle") for j, s in enumerate(plan["shorts_ideas"]) if j != k]
     index = [{"i": i, "text": (s.get("text") or s.get("scripture"))[:90]} for i, s in enumerate(all_scenes(plan))]
-    prompt = f"""Write a standalone YouTube Short (vertical, 35-55 seconds) related to the long video "{plan['title']}".
+    if index:
+        about = f'related to the long video "{plan["title"]}"'
+        ending = 'want the full story (e.g. "The full story is on our channel.")'
+        context = f"Long-video scenes: {json.dumps(index, ensure_ascii=False)[:9000]}"
+    else:  # Shorts-only job: no long video to point to
+        about = f'about: {job["topic"]}'
+        ending = 'want more (a question, or "Follow for more stories like this.")'
+        context = f"RESEARCH NOTES (use only these facts and numbers):\n{plan.get('research_text', '')[:7000]}"
+    prompt = f"""Write a standalone YouTube Short (vertical, 35-55 seconds) {about}.
 Its focus: {idea.get('angle')}. Suggested hook idea: {idea.get('hook', '')}
 It must NOT overlap with the other Shorts: {json.dumps(others, ensure_ascii=False)}
 Rules: 90-125 words in 9-13 scenes of 4-16 words. Scene 1 is the hook: under 14 words, creates a question in 2 seconds,
 no greetings. Give real standalone value (a moment, a lesson or a surprising fact), then end with a line that makes viewers
-want the full story (e.g. "The full story is on our channel."). Accurate to the source; no invented facts{'; quote scripture only via "scripture" refs with empty text' if job['profile'] == 'bible' else ''}.
+{ending}. Accurate to the source; no invented facts{'; quote scripture only via "scripture" refs with empty text' if job['profile'] == 'bible' else ''}.
 Images: reuse a long-video image when it fits by giving its scene number in "image_from"; otherwise describe a new "visual".
-Long-video scenes: {json.dumps(index, ensure_ascii=False)[:9000]}
+{context}
 Characters: {json.dumps(plan['characters'], ensure_ascii=False)}
 Return JSON: {{"angle": "...", "scenes": [{{"text": "...", "scripture": "", "intro": "", "image_from": null, "visual": "...", "chars": [],
 "camera": "{'|'.join(CAMERAS)}", "sfx": "{'|'.join(SFX)}", "delivery": "{'|'.join(DELIVERY)}",
 "beat": "hook|build|twist|end", "emphasis": ["1-2 key words"]}}],
-"yt": {{"title": "honest curiosity title under 60 characters", "hook_line": "one-line teaser", "screen_hook": "3-7 word headline for the first 3 seconds", "hashtags": ["#Shorts", "3-5 relevant"]}}}}"""
+"yt": {{"titles": ["3 different honest curiosity titles under 60 characters"], "best": 0, "hook_line": "one-line teaser", "screen_hook": "3-7 word headline for the first 3 seconds", "hashtags": ["#Shorts", "3-5 relevant"]}}}}"""
     raw = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.9)
     out = _obj(raw)
     out["scenes"] = [x for x in _obj(raw, "scenes") if isinstance(x, dict)]
     out["yt"] = out.get("yt") if isinstance(out.get("yt"), dict) else {}
+    titles = [t for t in (out["yt"].get("titles") or []) if isinstance(t, str) and t.strip()]
+    if titles and not out["yt"].get("title"):
+        b = out["yt"].get("best") if isinstance(out["yt"].get("best"), int) and 0 <= out["yt"]["best"] < len(titles) else 0
+        out["yt"]["title"] = titles[b]
     if len(out["scenes"]) < 6:
         raise QualityRejected(f"Short {k + 1} has too few scenes")
     out.setdefault("angle", idea.get("angle"))
@@ -254,11 +271,21 @@ def metadata(job, plan):
     prompt = f"""Write YouTube metadata for the long video "{plan['title']}" about: {job['topic']}.
 Logline: {plan.get('logline', '')}
 Chapters: {json.dumps(chapters, ensure_ascii=False)}
-Return JSON: {{"title": "compelling, accurate title, max 70 characters, no ALL CAPS, no misleading clickbait",
+Playlists to choose from: {json.dumps(profiles.get(job['profile']).get('playlists', []))}
+Return JSON: {{"titles": ["3 different compelling, accurate titles, max 70 characters, no ALL CAPS, no misleading clickbait"],
+"best": 0,
+"why_best": "one sentence",
 "description_intro": "2-3 sentence description: what viewers will see and learn",
 "hashtags": ["3 relevant hashtags"],
-"tags": ["8-15 search keywords and phrases"]}}"""
-    return _obj(llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.6))
+"tags": ["8-15 search keywords and phrases"],
+"pinned_comment": "a friendly question to start discussion in the comments (1-2 sentences, no links)",
+"playlist": "one playlist name from the list above, or empty"}}"""
+    out = _obj(llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.6))
+    titles = [t for t in (out.get("titles") or []) if isinstance(t, str) and t.strip()]
+    if titles:
+        b = out.get("best") if isinstance(out.get("best"), int) and 0 <= out.get("best") < len(titles) else 0
+        out["title"] = titles[b]
+    return out
 
 
 # ---------------------------------------------------------------- assembly + validation
@@ -272,6 +299,8 @@ def make_plan(job, save_step):
     if "research" not in steps:
         save_step("research", do_research(job))
     brief = steps["research"]
+    if not job.get("long_minutes"):
+        return _shorts_only_plan(job, brief, steps, save_step)
     if "outline" not in steps:
         save_step("outline", outline(job, brief))
     ol = steps["outline"]
@@ -289,6 +318,7 @@ def make_plan(job, save_step):
         "characters": ol["characters"], "style_extra": ol.get("style_extra", ""),
         "chapters": [{"title": c["title"], "scenes": steps[f"chapter_{i}"]} for i, c in enumerate(ol["chapters"])],
         "shorts_ideas": ol["shorts"], "thumbnail": ol.get("thumbnail") or {}, "sources": brief["sources"],
+        "research_text": brief.get("text", ""),
     }
     if "review" not in steps:
         save_step("review", {"plan": plan, "result": review(job, plan)})
@@ -305,6 +335,70 @@ def make_plan(job, save_step):
     return finalize(job, plan)
 
 
+def _shorts_only_plan(job, brief, steps, save_step):
+    """Standalone Shorts (no long video): one idea list, then one script per Short."""
+    if "ideas" not in steps:
+        prompt = f"""Plan {job['shorts']} standalone YouTube Shorts about: {job['topic']}.
+Each must cover a DIFFERENT fact, moment, question or lesson, with its own hook, and stand on its own.
+RESEARCH NOTES (use only these facts):
+{brief['text'][:9000] or '(none - rely only on well-established facts)'}
+Return JSON: {{"title": "series title", "characters": [{{"id": "lowercase_id", "name": "Name", "look": "fixed visual description"}}],
+"style_extra": "", "shorts": [{{"angle": "...", "hook": "..."}}]}}"""
+        out = _obj(llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.8))
+        out["shorts"] = [x for x in _obj(out, "shorts") if isinstance(x, dict)][: job["shorts"]]
+        while len(out["shorts"]) < job["shorts"]:
+            out["shorts"].append({"angle": f"another surprising fact about {job['topic']}", "hook": ""})
+        save_step("ideas", out)
+    ideas = steps["ideas"]
+    plan = {"title": ideas.get("title") or job["topic"], "logline": "", "source": "", "chapters": [],
+            "characters": _clean_chars(ideas.get("characters", [])), "style_extra": ideas.get("style_extra", ""),
+            "shorts_ideas": ideas["shorts"], "thumbnail": {}, "sources": brief["sources"],
+            "research_text": brief.get("text", "")}
+    for k in range(job["shorts"]):
+        key = f"short_{k}"
+        if key not in steps:
+            save_step(key, short(job, plan, k))
+    plan["shorts"] = [steps[f"short_{k}"] for k in range(job["shorts"])]
+    plan["yt"] = {"title": plan["title"], "description_intro": "", "hashtags": [], "tags": []}
+    return finalize(job, plan)
+
+
+def _num_variants(v):
+    """Ways a number can appear in text: 11.06 -> 11.06, 11.1, 11; 1200 -> 1200, 1,200, 1.2 (thousand)."""
+    out = set()
+    try:
+        f = float(v)
+    except (TypeError, ValueError):
+        return out
+    for d in (0, 1, 2, 3):
+        t = f"{f:.{d}f}"
+        out |= {t, f"{f:,.{d}f}"}
+    for scale in (1e3, 1e6, 1e9):
+        if abs(f) >= scale:
+            for d in (0, 1, 2):
+                out.add(f"{f / scale:.{d}f}")
+    return {x.rstrip("0").rstrip(".") if "." in x else x for x in out} | out
+
+
+def _verify_chart(chart, research_text):
+    """Keep a chart only if it is well-formed and every value appears in the research notes."""
+    try:
+        labels = [str(x) for x in chart.get("labels", [])]
+        values = [float(v) for v in chart.get("values", [])]
+    except (TypeError, ValueError, AttributeError):
+        return None, "chart values are not numbers"
+    if not 2 <= len(values) <= 8 or len(labels) != len(values):
+        return None, "chart needs 2-8 labelled values"
+    text = research_text or ""
+    for v in values:
+        if not any(re.search(r"(?<![\d.])" + re.escape(x) + r"(?![\d])", text) for x in _num_variants(v)):
+            return None, f"value {v} not found in the research notes"
+    clean = {"kind": "line" if chart.get("kind") == "line" else "bar", "labels": labels, "values": values,
+             "title": str(chart.get("title", ""))[:70], "unit": str(chart.get("unit", ""))[:6],
+             "source": str(chart.get("source", ""))[:90]}
+    return clean, None
+
+
 def finalize(job, plan):
     """Validate + clean a plan (AI-written or a hand-written seed). Resolves scripture to exact WEB text."""
     prof = profiles.get(job["profile"])
@@ -317,14 +411,23 @@ def finalize(job, plan):
     warnings = plan.setdefault("warnings", [])
     for ch in plan["chapters"]:
         ch["scenes"] = [s for s in (_clean_scene(s, ids, warnings) for s in ch["scenes"]) if s]
+        for sc in ch["scenes"]:  # charts: keep only when every number is in the research notes
+            if sc.get("chart") is not None:
+                clean, why = _verify_chart(sc["chart"], plan.get("research_text", "")) if prof.get("charts") else (None, "charts off")
+                if clean:
+                    sc["chart"] = clean
+                else:
+                    sc.pop("chart")
+                    warnings.append(f"chart dropped ({why}): {str(sc.get('text'))[:60]}")
     plan["chapters"] = [c for c in plan["chapters"] if c["scenes"]]
-    words = sum(_words(s["text"]) for s in all_scenes(plan))
-    lo = job["long_minutes"] * config.NARRATION_WPM * 0.72
-    hi = job["long_minutes"] * config.NARRATION_WPM * 1.3
-    if not lo <= words <= hi:
-        raise QualityRejected(f"long script has {words} words; expected {int(lo)}-{int(hi)} for {job['long_minutes']} min")
-    if len(plan["chapters"]) < 3:
-        raise QualityRejected("fewer than 3 chapters")
+    if job.get("long_minutes"):
+        words = sum(_words(s["text"]) for s in all_scenes(plan))
+        lo = job["long_minutes"] * config.NARRATION_WPM * 0.72
+        hi = job["long_minutes"] * config.NARRATION_WPM * 1.3
+        if not lo <= words <= hi:
+            raise QualityRejected(f"long script has {words} words; expected {int(lo)}-{int(hi)} for {job['long_minutes']} min")
+        if len(plan["chapters"]) < 3:
+            raise QualityRejected("fewer than 3 chapters")
     n_long = len(all_scenes(plan))
     shorts = []
     for k, sh in enumerate(plan.get("shorts", [])):
@@ -351,7 +454,8 @@ def finalize(job, plan):
     yt["hashtags"] = [h if h.startswith("#") else "#" + h for h in (yt.get("hashtags") or [])][:3]
     yt["tags"] = list(dict.fromkeys((yt.get("tags") or []) + prof["tags"]))
     th = plan.setdefault("thumbnail", {})
-    th.setdefault("visual", all_scenes(plan)[0]["visual"])
+    if all_scenes(plan):
+        th.setdefault("visual", all_scenes(plan)[0]["visual"])
     th["text"] = " ".join((th.get("text") or plan["title"]).split()[:4]).upper()
     th["chars"] = [c for c in th.get("chars", []) if c in ids]
     return plan

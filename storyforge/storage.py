@@ -22,19 +22,29 @@ def enabled():
     return bool(os.environ.get("GITHUB_TOKEN") and config.GITHUB_REPOSITORY)
 
 
+ACTIVE = {"channel": None}  # each channel keeps its files on its own draft release
+
+
+def use_channel(key):
+    ACTIVE["channel"] = key
+
+
 def _release_id():
-    meta = state.load("storage", {})
+    from . import channels
+    ch = channels.get(ACTIVE["channel"])
+    skey = "storage" + ch["state_suffix"]
+    meta = state.load(skey, {})
     rid = meta.get("release_id")
     if rid:
         r = requests.get(f"{API}/repos/{config.GITHUB_REPOSITORY}/releases/{rid}", headers=_headers(), timeout=30)
         if r.ok:
             return rid
     r = requests.post(f"{API}/repos/{config.GITHUB_REPOSITORY}/releases", headers=_headers(), timeout=30, json={
-        "tag_name": TAG, "name": "StoryForge video queue (draft, private)", "draft": True,
-        "body": "Rendered Shorts waiting to be published. Managed automatically - do not publish this release."})
+        "tag_name": ch["release_tag"] if ch["state_suffix"] else TAG, "name": ch["release_name"], "draft": True,
+        "body": "Rendered videos waiting to be published. Managed automatically - do not publish this release."})
     r.raise_for_status()
     rid = r.json()["id"]
-    state.save("storage", {"release_id": rid})
+    state.save(skey, {"release_id": rid})
     return rid
 
 

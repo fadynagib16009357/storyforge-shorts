@@ -10,19 +10,40 @@ from .errors import QuotaExhausted, in_hours, next_midnight_pacific
 TOKEN_URI = "https://oauth2.googleapis.com/token"
 
 
-def credentials():
+ACTIVE = {"channel": None}  # which of our channels the calls below act on (see channels.py)
+_cache = {}
+
+
+def use_channel(key):
+    """Switch every following call to this channel's credentials."""
+    ACTIVE["channel"] = key
+
+
+def credentials(channel=None):
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
-    creds = Credentials(None, refresh_token=config.YT_REFRESH_TOKEN, token_uri=TOKEN_URI,
-                        client_id=config.YT_CLIENT_ID, client_secret=config.YT_CLIENT_SECRET,
-                        scopes=config.YT_SCOPES)
+    from . import channels
+    key = channel or ACTIVE["channel"]
+    if key in (None, channels.DEFAULT):
+        rt, cid, cs, scopes = config.YT_REFRESH_TOKEN, config.YT_CLIENT_ID, config.YT_CLIENT_SECRET, config.YT_SCOPES
+    else:
+        rt, cid, cs = (channels.secret(key, n) for n in ("YT_REFRESH_TOKEN", "YT_CLIENT_ID", "YT_CLIENT_SECRET"))
+        scopes = channels.scopes(key) or config.YT_SCOPES
+        if not rt:
+            raise RuntimeError(f"channel '{key}' is not connected (missing YT_REFRESH_TOKEN{channels.get(key)['secret_suffix']})")
+    creds = Credentials(None, refresh_token=rt, token_uri=TOKEN_URI, client_id=cid, client_secret=cs, scopes=scopes)
     creds.refresh(Request())  # a fresh 1-hour access token every run; the refresh token never leaves Secrets
     return creds
 
 
 def client(creds=None):
     from googleapiclient.discovery import build
-    return build("youtube", "v3", credentials=creds or credentials(), cache_discovery=False)
+    if creds is not None:
+        return build("youtube", "v3", credentials=creds, cache_discovery=False)
+    key = ACTIVE["channel"] or "default"
+    if key not in _cache:
+        _cache[key] = build("youtube", "v3", credentials=credentials(), cache_discovery=False)
+    return _cache[key]
 
 
 def _reason(err):
@@ -105,7 +126,7 @@ def video_status(ids):
     yt = client()
     for i in range(0, len(ids), 50):
         try:
-            r = yt.videos().list(part="status,statistics,contentDetails", id=",".join(ids[i:i + 50])).execute()
+            r = yt.videos().list(part="snippet,status,statistics,contentDetails", id=",".join(ids[i:i + 50])).execute()
         except HttpError as e:
             handle_http_error(e)
         for v in r.get("items", []):
@@ -193,3 +214,103 @@ def set_thumbnail(video_id, path):
         if reason in ("quotaExceeded", "dailyLimitExceeded", "rateLimitExceeded", "userRateLimitExceeded"):
             handle_http_error(e)
         return False, f"{reason or e.resp.status}: {msg}"[:300]
+
+
+# ---------------------------------------------------------------- extras (need the youtube.force-ssl scope)
+def ensure_playlist(title, description=""):
+    """Playlist id for `title` on the active channel, creating it if needed. Returns None without permission."""
+    from googleapiclient.errors import HttpError
+    cache = state.load("playlists", {})
+    key = f"{ACTIVE['channel']}:{title}"
+    if key in cache:
+        return cache[key]
+    yt = client()
+    try:
+        page = None
+        while True:
+            r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=page).execute()
+            for p in r.get("items", []):
+                if p["snippet"]["title"].strip().lower() == title.strip().lower():
+                    cache[key] = p["id"]
+                    state.save("playlists", cache)
+                    return p["id"]
+            page = r.get("nextPageToken")
+            if not page:
+                break
+        r = yt.playlists().insert(part="snippet,status", body={
+            "snippet": {"title": title[:150], "description": description[:5000]},
+            "status": {"privacyStatus": "public"}}).execute()
+    except HttpError as e:
+        if getattr(e.resp, "status", 0) in (401, 403):
+            return None
+        raise
+    cache[key] = r["id"]
+    state.save("playlists", cache)
+    return r["id"]
+
+
+def add_to_playlist(playlist_id, video_id):
+    from googleapiclient.errors import HttpError
+    try:
+        client().playlistItems().insert(part="snippet", body={"snippet": {
+            "playlistId": playlist_id, "resourceId": {"kind": "youtube#video", "videoId": video_id}}}).execute()
+        return True
+    except HttpError:
+        return False
+
+
+def post_comment(video_id, text):
+    """Posts a top-level comment as the channel (pinning it is only possible in YouTube Studio)."""
+    from googleapiclient.errors import HttpError
+    try:
+        r = client().commentThreads().insert(part="snippet", body={"snippet": {
+            "videoId": video_id, "topLevelComment": {"snippet": {"textOriginal": text[:9000]}}}}).execute()
+        return r["id"]
+    except HttpError:
+        return None
+
+
+def recent_upload_ids(uploads_playlist, n=50):
+    from googleapiclient.errors import HttpError
+    try:
+        r = client().playlistItems().list(part="contentDetails", playlistId=uploads_playlist, maxResults=n).execute()
+    except HttpError as e:
+        if getattr(e.resp, "status", 0) == 404:
+            return []
+        handle_http_error(e)
+    return [i["contentDetails"]["videoId"] for i in r.get("items", [])]
+
+
+def _analytics():
+    from googleapiclient.discovery import build
+    from . import channels
+    key = ACTIVE["channel"] or channels.DEFAULT
+    return build("youtubeAnalytics", "v2", credentials=credentials(key), cache_discovery=False)
+
+
+_METRICS = "views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained"
+
+
+def analytics_by_video(channel_id, start, end):
+    """{video_id: {metric: value}} for the date range; None if the token lacks the analytics scope."""
+    try:
+        r = _analytics().reports().query(ids=f"channel=={channel_id}", startDate=start, endDate=end,
+                                         metrics=_METRICS, dimensions="video", sort="-views",
+                                         maxResults=200).execute()
+    except Exception as e:
+        print(f"analytics unavailable: {str(e)[:200]}", flush=True)
+        return None
+    cols = [h["name"] for h in r.get("columnHeaders", [])]
+    return {row[0]: dict(zip(cols[1:], row[1:])) for row in r.get("rows", [])}
+
+
+def analytics_totals(channel_id, start, end):
+    try:
+        r = _analytics().reports().query(ids=f"channel=={channel_id}", startDate=start, endDate=end,
+                                         metrics=_METRICS + ",subscribersLost").execute()
+    except Exception as e:
+        print(f"analytics unavailable: {str(e)[:200]}", flush=True)
+        return None
+    cols = [h["name"] for h in r.get("columnHeaders", [])]
+    rows = r.get("rows") or [[0] * len(cols)]
+    return dict(zip(cols, rows[0]))

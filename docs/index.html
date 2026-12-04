@@ -62,7 +62,9 @@ a{color:var(--accent)}details summary{cursor:pointer;color:var(--muted);font-siz
   <div class="grid">
     <div class="card">
       <h2>New video</h2>
-      <label for="topic">Topic</label>
+      <label for="channelSel">Channel</label><select id="channelSel">
+        <option value="bible-chronicles" selected>Bible Chronicles</option><option value="money-mechanics">Money Mechanics (business)</option></select>
+      <label for="topic">Topic <span class="muted small">(type <b>auto</b> to let the bot pick a new one)</span></label>
       <input id="topic" value="The Story of Joseph" maxlength="160" placeholder="e.g. The Story of Joseph">
       <div class="row">
         <div><label for="profile">Content niche</label><select id="profile">
@@ -70,15 +72,15 @@ a{color:var(--accent)}details summary{cursor:pointer;color:var(--muted);font-siz
           <option value="science">Science</option><option value="education">Educational</option>
           <option value="book_summary">Book Summaries</option><option value="biography">Biographies</option>
           <option value="technology">Technology</option><option value="philosophy">Philosophy</option>
-          <option value="storytelling">General Storytelling</option></select></div>
+          <option value="storytelling">General Storytelling</option><option value="business">Business &amp; Money</option></select></div>
         <div><label for="language">Language</label><select id="language">
           <option value="en-US" selected>English (US)</option><option value="en-GB">English (UK)</option></select></div>
       </div>
       <div class="row">
         <div><label for="long_minutes">Long video length</label><select id="long_minutes">
-          <option value="8">About 8 min</option><option value="10" selected>About 10 min</option><option value="12">About 12 min</option></select></div>
+          <option value="0">No long video (Shorts only)</option><option value="8">About 8 min</option><option value="10" selected>About 10 min</option><option value="12">About 12 min</option></select></div>
         <div><label for="shorts">Number of Shorts</label><select id="shorts">
-          <option>0</option><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></div>
+          <option>0</option><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
       </div>
       <div class="row">
         <div><label for="short_seconds">Shorts length (max)</label><select id="short_seconds">
@@ -103,6 +105,7 @@ a{color:var(--accent)}details summary{cursor:pointer;color:var(--muted);font-siz
       <details><summary>Advanced</summary>
         <label for="passage">Bible passage (optional)</label><input id="passage" placeholder="e.g. Genesis 37-50">
         <label class="flex"><input type="checkbox" id="use_seed" checked style="width:auto"> Use the ready-made script when one exists for this topic (Joseph)</label>
+        <label class="flex"><input type="checkbox" id="spread" style="width:auto"> Spread the Shorts out (max 3 per day on Money Mechanics) instead of publishing them all at once</label>
       </details>
       <div id="publishNote" class="note hidden"></div>
       <div class="actions">
@@ -126,8 +129,9 @@ a{color:var(--accent)}details summary{cursor:pointer;color:var(--muted);font-siz
 <!-- ============================ YOUTUBE ============================ -->
 <section id="tab-youtube" class="hidden">
   <div class="card">
-    <h2>YouTube channel</h2>
+    <h2>YouTube channels</h2>
     <div id="chan"></div>
+    <div id="channels"></div>
     <h3>Connect a channel</h3>
     <ol class="small">
       <li>Follow README → <b>“YouTube API + OAuth”</b> to create the free Google OAuth client and get a refresh token for the channel's Google account (pick the channel on Google's consent screen; Brand Accounts are listed there).</li>
@@ -197,7 +201,16 @@ async function request(action,payload){
   catch(e){toast("Request saved. It will be picked up by the next hourly run ("+e.message+")",7000)}
 }
 
-function opts(){const o={};["topic","profile","language","long_minutes","shorts","short_seconds","visual_style","voice","publish","passage"].forEach(k=>o[k]=$("#"+k).value.trim());o.use_seed=$("#use_seed").checked;return o}
+function opts(){const o={};["topic","profile","language","long_minutes","shorts","short_seconds","visual_style","voice","publish","passage"].forEach(k=>o[k]=$("#"+k).value.trim());o.use_seed=$("#use_seed").checked;o.spread=$("#spread").checked;o.channel=$("#channelSel").value;return o}
+const CH_NAME={"bible-chronicles":"Bible Chronicles","money-mechanics":"Money Mechanics"};
+function chName(j){return CH_NAME[j.channel||"bible-chronicles"]||j.channel}
+function lenText(j){return (j.long_minutes?j.long_minutes+" min + ":"Shorts only: ")+j.shorts+" Shorts"}
+function onChannel(){const c=$("#channelSel").value,biz=c==="money-mechanics";
+  [...$("#profile").options].forEach(o=>o.disabled=biz?o.value!=="business":o.value==="business");
+  $("#profile").value=biz?"business":"bible";
+  if(biz&&/joseph/i.test($("#topic").value))$("#topic").value="auto";
+  if(!biz&&$("#topic").value==="auto")$("#topic").value="The Story of Joseph";
+  $("#spread").checked=biz;$("#voice").value=biz?"am_michael":"";publishNote()}
 
 function stageChips(job){const i=STAGES.indexOf(job.stage);return `<div class="stages">${STAGES.slice(0,9).map((s,k)=>`<span class="${k<i||job.status==="done"?"done":k===i&&job.status!=="done"?"now":""}">${STAGE_NAMES[s]}</span>`).join("")}</div>`}
 function eta(job){const left={plan:50,images:45,narrate:35,render_long:30,thumbnail:20,shorts:18,qa:8,publish:6,verify:2,done:0}[job.stage]||0;
@@ -229,7 +242,7 @@ async function renderCurrent(){
   const warns=(job.warnings||[]).slice(-4).map(w=>`<li>${esc(w)}</li>`).join("");
   $("#current").innerHTML=`
    <div class="flex"><b style="font-size:17px">${esc(job.title||job.topic)}</b><span class="pill ${job.status}">${esc(job.status)}</span></div>
-   <div class="small muted">${esc(job.profile)} · ${job.long_minutes} min + ${job.shorts} Shorts · publishing: ${esc(job.publish)}</div>
+   <div class="small muted">${esc(chName(job))} · ${esc(job.profile)} · ${lenText(job)} · publishing: ${esc(job.publish)}</div>
    <div class="bar"><i style="width:${job.progress||0}%"></i></div>
    <div class="small"><b>${job.progress||0}%</b> — ${esc(job.detail)} <span class="muted">${eta(job)}</span></div>
    ${stageChips(job)}${videoLinks(job)}${controlsFor(job)}${errs}
@@ -275,7 +288,7 @@ function renderHistory(){
   $("#history").innerHTML=jobs.length?jobs.map(j=>`<div class="job">
      <div>${j.thumb?`<img class="thumb" src="${rawUrl(j.thumb)}" alt="Thumbnail for ${esc(j.title||j.topic)}" loading="lazy">`:`<div class="thumb" style="aspect-ratio:16/9;background:var(--soft);border-radius:10px"></div>`}</div>
      <div><div class="flex"><b>${esc(j.title||j.topic)}</b><span class="pill ${j.status}">${esc(j.status)}</span></div>
-     <div class="small muted">${new Date(j.created).toLocaleString()} · ${esc(j.profile)} · ${j.long_minutes} min + ${j.shorts} Shorts · ${esc(j.detail)}</div>
+     <div class="small muted">${new Date(j.created).toLocaleString()} · ${esc(chName(j))} · ${lenText(j)} · ${esc(j.detail)}</div>
      ${videoLinks(j)}${(j.errors||[]).length?`<div class="small err">Last error: ${esc(j.errors[j.errors.length-1].message)}</div>`:""}
      ${(j.warnings||[]).length?`<details><summary>${j.warnings.length} warning(s)</summary><ul class="small">${j.warnings.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></details>`:""}
      ${controlsFor(j)}${S.current&&S.current.id===j.id?"":j.upload_kit&&!(j.long&&j.long.video_id&&(j.short_videos||[]).length>=(j.files.shorts||[]).length)?kitHtml(j):""}</div></div>`).join(""):'<p class="muted">No jobs yet.</p>';
@@ -285,12 +298,37 @@ function renderChannel(){
   $("#chan").innerHTML=c?`<p class="okc"><b>Connected:</b> ${esc(c.title)} <span class="muted small">(checked ${ago(c.checked)})</span></p><p class="small"><a href="https://studio.youtube.com/channel/${esc(c.id)}" target="_blank" rel="noopener">Open YouTube Studio</a></p>`
    :`<p class="muted">Not checked yet. The bot confirms the channel (using the YT_ secrets) the first time it publishes a topic video.</p>`;
 }
+async function renderChannels(){const C=(S.index&&S.index.channels)||{};let h="";
+  for(const [k,c] of Object.entries(C)){let info=null,an=null;
+    try{info=await readJSON(`state/channel${c.state_suffix}.json`)}catch(e){}
+    try{an=c.schedule?await readJSON(`state/analytics${c.state_suffix}.json`):null}catch(e){}
+    const ok=info&&info.id===c.channel_id;const st=c.settings||{};
+    h+=`<div class="card" style="margin-top:12px"><div class="flex"><b>${esc(c.name)}</b>
+      <span class="pill ${c.connected?"done":"failed"}">${c.connected?"token saved":"not connected"}</span>
+      ${info?`<span class="pill ${ok?"done":"failed"}">${ok?"verified channel":"WRONG channel: "+esc(info.title)}</span>`:""}</div>
+      <div class="small muted">Channel ID ${esc(c.channel_id)} · <a href="https://studio.youtube.com/channel/${esc(c.channel_id)}" target="_blank" rel="noopener">Studio</a></div>`;
+    if(c.schedule){const s=c.schedule;
+      h+=`<p class="small">Schedule: a ${s.long_minutes}-min video on Mon/Wed/Fri with ${s.shorts_per_long} Shorts, up to ${s.shorts_per_day} Shorts a day.
+        Automatic: <b>${st.auto?"on":"off"}</b>${st.paused?" · <b>paused</b>":""}</p>
+        <div class="actions"><button class="btn small ${st.auto?"":"primary"}" onclick="sched('${k}',{auto:${!st.auto}})">${st.auto?"Turn automatic off":"Turn automatic on"}</button>
+        <button class="btn small" onclick="sched('${k}',{paused:${!st.paused}})">${st.paused?"Resume":"Pause"}</button>
+        <button class="btn small" onclick="act2('analytics',{channel:'${k}'})">Refresh analytics</button></div>`;
+      if(an&&an.videos){const t=an.totals||{};
+        h+=`<p class="small">Last 28 days: <b>${t.views??"–"}</b> views · <b>${Math.round(t.estimatedMinutesWatched||0)}</b> min watched · avg view ${Math.round(t.averageViewDuration||0)} s · avg ${Math.round(t.averageViewPercentage||0)}% viewed · +${t.subscribersGained??0}/−${t.subscribersLost??0} subs <span class="muted">(updated ${ago(an.updated)})</span></p>
+        <div style="overflow:auto"><table class="small" style="width:100%;border-collapse:collapse"><tr><th align="left">Video</th><th>Views</th><th>Avg view</th><th>% viewed</th><th>Subs</th></tr>
+        ${an.videos.slice(0,25).map(v=>`<tr><td><a href="https://youtu.be/${esc(v.id)}" target="_blank" rel="noopener">${esc(v.title)}</a></td><td align="center">${v.views}</td><td align="center">${v.avg_view_s!=null?Math.round(v.avg_view_s)+" s":"–"}</td><td align="center">${v.avg_pct!=null?Math.round(v.avg_pct)+"%":"–"}</td><td align="center">${v.subs??"–"}</td></tr>`).join("")}</table></div>
+        <p class="small muted">${esc(an.note||"")}</p>`}}
+    h+=`</div>`}
+  $("#channels").innerHTML=h}
+async function sched(channel,kw){await act2("schedule",{channel,...kw})}
+async function act2(action,payload){try{await request(action,payload);toast(`${action} sent.`);setTimeout(refresh,5000)}catch(e){if(e.message!=="no token")toast("Failed: "+e.message)}}
+window.sched=sched;window.act2=act2;
 async function refresh(){
   if(!S.repo){$("#current").innerHTML='<p class="muted">Set your repository in <a href="#" onclick="showTab(\'settings\');return false">Settings</a>.</p>';return}
   try{S.index=await readJSON("state/jobs/index.json")||{jobs:[]};S.channel=await readJSON("state/channel.json");S.flags=await readJSON("state/flags.json")||{};
     $("#updated").textContent=S.index.updated?"updated "+ago(S.index.updated):"";
     await loadAssets();
-    await renderCurrent();renderHistory();renderChannel();
+    await renderCurrent();renderHistory();renderChannel();renderChannels();
   }catch(e){$("#updated").textContent="could not load: "+e.message}
 }
 async function act(action,id,mode){try{await request(action,{id,mode});toast(`${action} sent. The bot picks it up within a minute or two.`);setTimeout(refresh,4000)}catch(e){if(e.message!=="no token")toast("Failed: "+e.message)}}
@@ -302,13 +340,15 @@ function showTab(t){document.querySelectorAll("nav button").forEach(b=>b.classLi
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
 
 function publishNote(){const v=$("#publish").value,n=$("#publishNote");
+  if(v==="auto"&&$("#channelSel").value==="money-mechanics"){n.textContent="Uploads go public on Money Mechanics as soon as quality checks pass (after the app confirms it is uploading to the Money Mechanics channel).";n.classList.remove("hidden");return}
   const m={auto:"Uploads go public automatically only after you set AUDIT_PASSED=true. Until then the videos are rendered and kept for you to review (YouTube locks API uploads from unaudited projects to private).",
     public:"YouTube locks public API uploads to private until your project passes the free API audit. If it locks the long video, the Shorts are held back automatically.",
     private:"Uploads as private, for testing the connection.",hold:"Nothing is uploaded. Download the files and paste the titles/descriptions from the upload kit."}[v];
   n.textContent=m;n.classList.remove("hidden")}
-$("#publish").onchange=publishNote;
+$("#publish").onchange=publishNote;$("#channelSel").onchange=onChannel;
 
-$("#startBtn").onclick=async()=>{const o=opts();if(o.topic.length<3){toast("Enter a topic first.");return}
+$("#startBtn").onclick=async()=>{const o=opts();if(o.topic.length<3&&o.topic!=="auto"){toast("Enter a topic first.");return}
+  if(o.long_minutes==="0"&&o.shorts==="0"){toast("Pick at least 1 Short for a Shorts-only job.");return}
   $("#startBtn").disabled=true;try{await request("start",{options:o});toast("Started! First progress appears within a few minutes.");setTimeout(refresh,5000)}
   catch(e){if(e.message!=="no token")toast("Could not start: "+e.message)}finally{$("#startBtn").disabled=false}};
 $("#cancelBtn").onclick=async()=>{if(!S.current)return;await act("cancel",S.current.id);

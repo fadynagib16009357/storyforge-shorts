@@ -13,7 +13,7 @@ def test_defaults_and_validation():
     assert (o["profile"], o["long_minutes"], o["shorts"], o["language"]) == ("bible", 10, 3, "en-US")
     assert o["passage"] == "Genesis 37-50"  # from the Joseph seed
     o = jobs.clean_options({"topic": "Roman Empire", "profile": "nope", "shorts": "99", "long_minutes": "1", "publish": "x"})
-    assert (o["profile"], o["shorts"], o["long_minutes"], o["publish"]) == ("storytelling", 6, 3, "auto")
+    assert (o["profile"], o["shorts"], o["long_minutes"], o["publish"]) == ("bible", 10, 3, "auto")
     with pytest.raises(ValueError):
         jobs.clean_options({"topic": "a"})
 
@@ -113,14 +113,20 @@ def _ready_job(tmp_path):
 
 
 class FakeYT:
-    def __init__(self, privacy="public", existing=None):
+    def __init__(self, privacy="public", existing=None, channel_id="UCtiIRJT_o16Gx9X5DYckWfw"):
         self.privacy, self.existing, self.uploads = privacy, existing or {}, []
+        self.channel_id, self.comments, self.playlist_adds = channel_id, [], []
 
-    def install(self, mp):
+    def install(self, mp, suffix=""):
         from storyforge import youtube
         mp.setattr(config, "YT_CLIENT_ID", "x")
         mp.setattr(config, "YT_REFRESH_TOKEN", "y")
-        mp.setattr(youtube, "channel_info", lambda: {"id": "UC1", "title": "My Channel", "uploads": "UU1"})
+        for k, v in (("YT_CLIENT_ID", "x"), ("YT_CLIENT_SECRET", "z"), ("YT_REFRESH_TOKEN", "y")):
+            mp.setenv(k + suffix, v)
+        mp.setattr(youtube, "channel_info", lambda: {"id": self.channel_id, "title": "My Channel", "uploads": "UU1"})
+        mp.setattr(youtube, "ensure_playlist", lambda title, desc="": "PL1")
+        mp.setattr(youtube, "add_to_playlist", lambda pid, vid: self.playlist_adds.append((pid, vid)) or True)
+        mp.setattr(youtube, "post_comment", lambda vid, text: self.comments.append((vid, text)) or f"C{vid}")
         mp.setattr(youtube, "find_by_ref", lambda tag, pl: self.existing.get(tag))
         mp.setattr(youtube, "set_thumbnail", lambda vid, p: (True, "set"))
 
@@ -336,3 +342,82 @@ def test_redo_after_videos_deleted_on_youtube():
     j = jobs.load(job["id"])
     assert (j["stage"], j["status"]) == ("images", "queued") and j["youtube"] == {"shorts": []}
     assert j.get("wipe_images") and "allow_local_images" not in j and "long" not in j["assets"]
+
+
+def test_wrong_channel_never_uploads(monkeypatch, tmp_path):
+    monkeypatch.setattr(config, "ROOT", config.STATE_DIR.parent)
+    job = _ready_job(tmp_path)
+    job["publish"] = "public"
+    yt = FakeYT(channel_id="UCsomeoneelse")
+    yt.install(monkeypatch)
+    with pytest.raises(jobs._Hold):
+        jobs.stage_publish(job, time.time() + 3600)
+    assert job["status"] == "blocked" and "Wrong channel" in job["detail"] and yt.uploads == []
+
+
+def test_business_job_needs_its_own_token(monkeypatch, tmp_path):
+    monkeypatch.setattr(config, "ROOT", config.STATE_DIR.parent)
+    job = _ready_job(tmp_path)
+    job["channel"], job["profile"] = "money-mechanics", "business"
+    yt = FakeYT(channel_id="UCqzlj0m_r7MSnxF4XdxbqmQ")
+    yt.install(monkeypatch)  # only the Bible Chronicles token is set
+    with pytest.raises(jobs._Hold):
+        jobs.stage_publish(job, time.time() + 3600)
+    assert "not connected" in job["detail"] and yt.uploads == []
+
+
+def test_business_publish_adds_playlist_and_comment(monkeypatch, tmp_path):
+    monkeypatch.setattr(config, "ROOT", config.STATE_DIR.parent)
+    job = _ready_job(tmp_path)
+    job["channel"], job["profile"], job["publish"] = "money-mechanics", "business", "auto"
+    job["plan"]["yt"].update({"playlist": "Company Stories", "pinned_comment": "Which company next?"})
+    yt = FakeYT(channel_id="UCqzlj0m_r7MSnxF4XdxbqmQ")
+    yt.install(monkeypatch, suffix="_MM")
+    jobs.stage_publish(job, time.time() + 3600)
+    assert len(yt.uploads) == 4  # auto = public right after QA on this channel
+    assert job["youtube"]["long"]["playlist"] == "Company Stories"
+    assert yt.comments and yt.comments[0][1] == "Which company next?"
+
+
+def test_channel_options():
+    o = jobs.clean_options({"channel": "money-mechanics", "long_minutes": 0, "shorts": 3})
+    assert (o["profile"], o["topic"], o["long_minutes"], o["shorts"]) == ("business", "auto", 0, 3)
+    o = jobs.clean_options({"channel": "money-mechanics", "profile": "bible", "topic": "Nike"})
+    assert o["profile"] == "business"  # a niche never leaks into the other channel
+    o = jobs.clean_options({"topic": "Ruth"})
+    assert o["channel"] == "bible-chronicles" and o["profile"] == "bible"
+
+
+def test_chart_values_must_come_from_research():
+    from storyforge import planner
+    notes = "Revenue fell from $11.06 billion in 1995 to $7.1 billion in 1997, after $9.8 billion in 1996."
+    ok, why = planner._verify_chart({"kind": "bar", "labels": ["1995", "1996", "1997"], "values": [11.06, 9.8, 7.1]}, notes)
+    assert ok and why is None
+    bad, why = planner._verify_chart({"labels": ["1995", "1996"], "values": [11.06, 12.5]}, notes)
+    assert bad is None and "12.5" in why
+
+
+def test_schedule_creates_business_jobs(monkeypatch):
+    from datetime import datetime, timezone
+    from storyforge import discover
+    for k, v in (("YT_CLIENT_ID", "x"), ("YT_CLIENT_SECRET", "z"), ("YT_REFRESH_TOKEN", "y")):
+        monkeypatch.setenv(k + "_MM", v)
+    monday = datetime(2026, 12, 7, 9, tzinfo=timezone.utc)
+    assert discover.due_jobs(monday) == []  # auto is off until turned on
+    discover.set_schedule("money-mechanics", auto=True)
+    assert discover.any_due(monday)
+    due = discover.due_jobs(monday)
+    assert due[0][1]["long_minutes"] == 10 and due[0][1]["shorts"] == 7
+    assert discover.due_jobs(monday) == []  # once per day
+    tue = datetime(2026, 12, 8, 9, tzinfo=timezone.utc)
+    assert discover.due_jobs(tue)[0][1]["long_minutes"] == 0
+    discover.set_schedule("money-mechanics", paused=True)
+    assert discover.due_jobs(datetime(2026, 12, 9, 9, tzinfo=timezone.utc)) == []
+
+
+def test_topic_discovery_avoids_repeats(monkeypatch):
+    from storyforge import discover, llm
+    monkeypatch.setattr(discover, "past_topics", lambda ch: ["How Netflix went from DVDs by mail to streaming giant"])
+    monkeypatch.setattr(llm, "generate_json", lambda *a, **k: {"topics": [
+        {"topic": "How Netflix went from DVDs to streaming"}, {"topic": "How Costco profits from membership fees"}]})
+    assert discover.pick_topic("money-mechanics") == "How Costco profits from membership fees"

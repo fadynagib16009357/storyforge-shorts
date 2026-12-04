@@ -249,6 +249,37 @@ Publishing is mocked in tests; nothing is uploaded. `SF_OFFLINE=1` uses placehol
 - **Dashboard shows old data without a token:** raw GitHub files are cached for up to 5 minutes; with a token it reads live.
 
 
+## Second channel: Money Mechanics (business)
+
+The same app runs a separate, faceless business-storytelling channel. Everything is kept apart from Bible Chronicles:
+
+| | Bible Chronicles | Money Mechanics |
+|---|---|---|
+| YouTube token secret | `YT_REFRESH_TOKEN` | `YT_REFRESH_TOKEN_MM` (its own sign-in; never falls back) |
+| Video storage | draft release `storyforge-queue` | draft release `money-mechanics-queue` |
+| State files | `state/channel.json`, … | `state/channel_money-mechanics.json`, `state/analytics_money-mechanics.json`, `state/schedule_money-mechanics.json` |
+| Niche | bible (and the other story niches) | business only |
+
+**Never the wrong channel:** before every upload the app asks YouTube which channel the token belongs to and compares the ID
+with the one saved in `storyforge/channels.py`. If they differ, nothing is uploaded and the job is marked *blocked*.
+
+**What it makes:** 8–12 min 16:9 documentaries with data charts (every number in a chart must appear in the research
+notes, otherwise the chart is dropped), 30–60 s Shorts with their own scripts, 3 title options with the strongest chosen,
+description with sources and a "not financial advice" note, tags, hashtags, thumbnail, a playlist (created if missing),
+and a pinned-comment suggestion that is posted as a comment (pin it in Studio; the API can't pin).
+
+**Schedule (off until you turn it on in the dashboard → YouTube tab):** Mon/Wed/Fri a 10-minute video + 7 Shorts;
+other days Shorts-only jobs if fewer than 3 are waiting; at most 3 Shorts are published per day. Topics are picked
+automatically (type `auto` as the topic), never repeating earlier ones and leaning toward what performed best.
+Requested batches (dashboard → Start, without "spread") are published as soon as quality checks pass.
+
+**Analytics:** views, watch time, average view duration, average % viewed (retention) and subscribers per video,
+refreshed daily into `state/analytics_money-mechanics.json`. CTR and swipe-away rate are only in YouTube Studio.
+
+**Connect it (once):** OAuth Playground (section 4 below) with scopes
+`https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/yt-analytics.readonly`, sign in and
+choose **Money Mechanics** on Google's account picker, then save the refresh token as the repo secret `YT_REFRESH_TOKEN_MM`.
+
 ## Known limits (honest)
 - Character consistency comes from fixed descriptions + a fixed seed per story. Faces stay similar, not identical.
 - FLUX schnell on Cloudflare returns square 1024 px images; the renderer crops and pans them for 9:16, which is a

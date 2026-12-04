@@ -1,0 +1,66 @@
+"""YouTube channels this app publishes to, kept strictly apart.
+
+Each channel has its own OAuth refresh token (and optionally its own OAuth client), its own draft release for
+video files, its own analytics file and its own publishing schedule. Before every upload the app asks YouTube which
+channel the token belongs to and refuses to upload if it isn't the expected channel ID, so a mix-up of secrets can
+never put a video on the wrong channel.
+
+Secrets per channel (GitHub → Settings → Secrets → Actions), with the channel's `secret_suffix`:
+    YT_REFRESH_TOKEN<suffix>   (required)
+    YT_CLIENT_ID<suffix>, YT_CLIENT_SECRET<suffix>   (optional; default to YT_CLIENT_ID / YT_CLIENT_SECRET)
+"""
+import os
+
+DEFAULT = "bible-chronicles"
+
+CHANNELS = {
+    "bible-chronicles": {
+        "name": "Bible Chronicles", "channel_id": "UCtiIRJT_o16Gx9X5DYckWfw", "secret_suffix": "",
+        "release_tag": "storyforge-queue", "release_name": "StoryForge video queue (draft, private)",
+        "state_suffix": "", "default_profile": "bible",
+        "profiles": ["bible", "history", "science", "education", "book_summary", "biography", "technology",
+                     "philosophy", "storytelling"],
+        "schedule": None,  # topic videos only when you start them
+        "playlists": False, "post_pinned_comment": False,
+    },
+    "money-mechanics": {
+        "name": "Money Mechanics", "channel_id": "UCqzlj0m_r7MSnxF4XdxbqmQ", "secret_suffix": "_MM",
+        "release_tag": "money-mechanics-queue", "release_name": "Money Mechanics video queue (draft, private)",
+        "state_suffix": "_money-mechanics", "default_profile": "business", "profiles": ["business"],
+        # 3 long documentaries a week (Mon/Wed/Fri, UTC) with 7 Shorts each, Shorts released 3 a day
+        "schedule": {"long_weekdays": [0, 2, 4], "long_minutes": 10, "shorts_per_long": 7, "shorts_per_day": 3},
+        "playlists": True, "post_pinned_comment": True,
+    },
+}
+
+
+def get(key):
+    return CHANNELS.get(key or DEFAULT) or CHANNELS[DEFAULT]
+
+
+def key_for_profile(profile):
+    for k, c in CHANNELS.items():
+        if c["default_profile"] == profile:
+            return k
+    return DEFAULT
+
+
+def secret(key, name):
+    """YT_REFRESH_TOKEN etc. for a channel. The refresh token never falls back to another channel's."""
+    suffix = get(key)["secret_suffix"]
+    val = os.environ.get(f"{name}{suffix}", "")
+    if not val and name != "YT_REFRESH_TOKEN":
+        val = os.environ.get(name, "")
+    return val
+
+
+def connected(key):
+    return bool(secret(key, "YT_REFRESH_TOKEN") and secret(key, "YT_CLIENT_ID") and secret(key, "YT_CLIENT_SECRET"))
+
+
+def scopes(key):
+    # The business channel's token also allows playlists and comments (youtube.force-ssl includes uploads).
+    if key == "money-mechanics":
+        return ["https://www.googleapis.com/auth/youtube.force-ssl",
+                "https://www.googleapis.com/auth/yt-analytics.readonly"]
+    return None  # default: config.YT_SCOPES
