@@ -12,11 +12,13 @@
  "use_seed": true,
  "passage": "",
  "created": "2026-12-03T13:52:25+00:00",
- "status": "waiting",
+ "status": "running",
  "stage": "images",
  "progress": 100,
- "detail": "Waiting for the free cloudflare quota (resets 2026-12-05 00:05 UTC)",
- "attempts": {},
+ "detail": "Retrying the failed step",
+ "attempts": {
+  "images": 0
+ },
  "errors": [
   {
    "at": "2026-12-03T14:04:46+00:00",
@@ -78,7 +80,9 @@
   "[2026-12-04T16:42:03+00:00] earlier uploads were deleted on YouTube; this redo will publish new videos",
   "[2026-12-04T16:42:03+00:00] redo requested from images",
   "[2026-12-04T16:42:04+00:00] restored saved work files from the previous run",
-  "[2026-12-04T16:42:06+00:00] Waiting for the free cloudflare quota (resets 2026-12-05 00:05 UTC)"
+  "[2026-12-04T16:42:06+00:00] Waiting for the free cloudflare quota (resets 2026-12-05 00:05 UTC)",
+  "[2026-12-04T17:03:37+00:00] retry requested at stage images",
+  "[2026-12-04T17:03:38+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [],
@@ -87,7 +91,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T16:42:07+00:00",
+ "updated": "2026-12-04T17:03:38+00:00",
  "plan": {
   "title": "The Shepherd and the Giant",
   "logline": "Discover how a young shepherd boy faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
@@ -1629,6 +1633,5 @@
   "scripture": "World English Bible — public domain",
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
- },
- "retry_after": "2026-12-05T00:05:00+00:00"
+ }
 }
