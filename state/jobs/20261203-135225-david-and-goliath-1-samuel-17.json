@@ -12,10 +12,10 @@
  "use_seed": true,
  "passage": "",
  "created": "2026-12-03T13:52:25+00:00",
- "status": "running",
+ "status": "waiting",
  "stage": "images",
  "progress": 100,
- "detail": "Re-making from: Generating images",
+ "detail": "Waiting for the free cloudflare quota (resets 2026-12-05 00:05 UTC)",
  "attempts": {},
  "errors": [
   {
@@ -77,16 +77,17 @@
   "[2026-12-04T16:27:14+00:00] job finished",
   "[2026-12-04T16:42:03+00:00] earlier uploads were deleted on YouTube; this redo will publish new videos",
   "[2026-12-04T16:42:03+00:00] redo requested from images",
-  "[2026-12-04T16:42:04+00:00] restored saved work files from the previous run"
+  "[2026-12-04T16:42:04+00:00] restored saved work files from the previous run",
+  "[2026-12-04T16:42:06+00:00] Waiting for the free cloudflare quota (resets 2026-12-05 00:05 UTC)"
  ],
  "assets": {
   "shorts": [],
-  "work": "828277791"
+  "work": "833031339"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T16:42:04+00:00",
+ "updated": "2026-12-04T16:42:07+00:00",
  "plan": {
   "title": "The Shepherd and the Giant",
   "logline": "Discover how a young shepherd boy faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
@@ -1520,7 +1521,72 @@
    "dropped long scripture quote 1 Samuel 17:4-7"
   ],
   "label_start": "A dramatized retelling of 1 Samuel 17",
-  "label_end": "AI-generated images and narration"
+  "label_end": "AI-generated images and narration",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   19,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   59,
+   59,
+   62
+  ]
  },
  "redo_narration": true,
  "chapters": [
@@ -1564,5 +1630,5 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "wipe_images": true
+ "retry_after": "2026-12-05T00:05:00+00:00"
 }
