@@ -1,12 +1,27 @@
 {
- "updated": "2026-12-04T20:30:50+00:00",
+ "updated": "2026-12-04T21:45:11+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
    "channel_id": "UCtiIRJT_o16Gx9X5DYckWfw",
    "connected": true,
-   "schedule": null,
-   "settings": null,
+   "schedule": {
+    "long_weekdays": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "long_minutes": 10,
+    "shorts_per_long": 3,
+    "shorts_per_day": 2
+   },
+   "settings": {
+    "auto": false,
+    "paused": false,
+    "last": {}
+   },
    "profiles": [
     "bible",
     "history",
@@ -27,12 +42,14 @@
    "schedule": {
     "long_weekdays": [
      0,
+     1,
      2,
+     3,
      4
     ],
     "long_minutes": 10,
-    "shorts_per_long": 7,
-    "shorts_per_day": 3
+    "shorts_per_long": 3,
+    "shorts_per_day": 2
    },
    "settings": {
     "auto": false,
@@ -43,9 +60,114 @@
     "business"
    ],
    "state_suffix": "_money-mechanics"
+  },
+  "body-decoded": {
+   "name": "Body Decoded",
+   "channel_id": "",
+   "connected": false,
+   "schedule": {
+    "long_weekdays": [
+     0,
+     2,
+     4
+    ],
+    "long_minutes": 10,
+    "shorts_per_long": 3,
+    "shorts_per_day": 3
+   },
+   "settings": {
+    "auto": false,
+    "paused": false,
+    "last": {}
+   },
+   "profiles": [
+    "fitness"
+   ],
+   "state_suffix": "_body-decoded"
   }
  },
  "jobs": [
+  {
+   "id": "20261204-214511-bo-what-happens-to-your-body-if-you-pla",
+   "topic": "What Happens to Your Body If You Plank Every Day for 30 Days?",
+   "profile": "fitness",
+   "channel": "body-decoded",
+   "title": null,
+   "status": "queued",
+   "stage": "plan",
+   "progress": 0,
+   "detail": "Waiting to start",
+   "created": "2026-12-04T21:45:11+00:00",
+   "updated": "2026-12-04T21:45:11+00:00",
+   "publish": "auto",
+   "shorts": 1,
+   "long_minutes": 10,
+   "thumb": null,
+   "long": null,
+   "short_videos": [],
+   "files": {
+    "long": null,
+    "shorts": []
+   },
+   "errors": [],
+   "warnings": [],
+   "qa": null,
+   "upload_kit": null
+  },
+  {
+   "id": "20261204-214511-bo-what-happens-if-you-take-creatine-fo",
+   "topic": "What Happens If You Take Creatine for 30 Days?",
+   "profile": "fitness",
+   "channel": "body-decoded",
+   "title": null,
+   "status": "queued",
+   "stage": "plan",
+   "progress": 0,
+   "detail": "Waiting to start",
+   "created": "2026-12-04T21:45:11+00:00",
+   "updated": "2026-12-04T21:45:11+00:00",
+   "publish": "auto",
+   "shorts": 1,
+   "long_minutes": 0,
+   "thumb": null,
+   "long": null,
+   "short_videos": [],
+   "files": {
+    "long": null,
+    "shorts": []
+   },
+   "errors": [],
+   "warnings": [],
+   "qa": null,
+   "upload_kit": null
+  },
+  {
+   "id": "20261204-214511-bo-what-happens-if-you-do-100-push-ups-",
+   "topic": "What Happens If You Do 100 Push-Ups Every Day?",
+   "profile": "fitness",
+   "channel": "body-decoded",
+   "title": null,
+   "status": "running",
+   "stage": "plan",
+   "progress": 0,
+   "detail": "Waiting to start",
+   "created": "2026-12-04T21:45:11+00:00",
+   "updated": "2026-12-04T21:45:11+00:00",
+   "publish": "auto",
+   "shorts": 1,
+   "long_minutes": 0,
+   "thumb": null,
+   "long": null,
+   "short_videos": [],
+   "files": {
+    "long": null,
+    "shorts": []
+   },
+   "errors": [],
+   "warnings": [],
+   "qa": null,
+   "upload_kit": null
+  },
   {
    "id": "20261204-193935-mo-auto",
    "topic": "The Rise and Fall of Blockbuster Video",
