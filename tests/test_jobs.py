@@ -421,3 +421,11 @@ def test_topic_discovery_avoids_repeats(monkeypatch):
     monkeypatch.setattr(llm, "generate_json", lambda *a, **k: {"topics": [
         {"topic": "How Netflix went from DVDs to streaming"}, {"topic": "How Costco profits from membership fees"}]})
     assert discover.pick_topic("money-mechanics") == "How Costco profits from membership fees"
+
+
+def test_cloudflare_response_shapes():
+    from storyforge import llm
+    assert llm._cf_text({"response": '{"a": 1}'}) == '{"a": 1}'
+    assert llm._cf_text({"choices": [{"message": {"content": "x"}}]}) == "x"
+    assert llm._cf_text({"output": [{"type": "reasoning", "content": [{"text": "think"}]},
+                                     {"type": "message", "content": [{"type": "output_text", "text": "y"}]}]}) == "y"

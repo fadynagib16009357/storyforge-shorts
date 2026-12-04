@@ -89,6 +89,8 @@ LOCAL_IMAGE_STEPS = env_int("LOCAL_IMAGE_STEPS", 1)
 # Order tried for every script request: Gemini models -> Cloudflare Workers AI text model -> local model on the runner.
 GEMINI_FALLBACK_MODELS = [m.strip() for m in env("GEMINI_FALLBACK_MODELS", "gemini-flash-latest,gemini-flash-lite-latest").split(",") if m.strip()]
 CF_TEXT_MODEL = env("CF_TEXT_MODEL", "@cf/meta/llama-3.3-70b-instruct-fp8-fast")
+# gpt-oss-120b: stronger writer and cheaper ($0.35/$0.75 per M tokens) than Llama 3.3 70B, which stays as backup
+CF_TEXT_MODELS = [m for m in env("CF_TEXT_MODELS", "@cf/openai/gpt-oss-120b," + CF_TEXT_MODEL).split(",") if m.strip()]
 LOCAL_LLM = env_bool("LOCAL_LLM", True)
 # Cloudflare Workers Paid plan: extra neurons are billed (~$0.011 per 1k), so scripts may use the 70B model freely when Gemini is out.
 CF_TEXT_MAX_CALLS = env_int("CF_TEXT_MAX_CALLS", 150)

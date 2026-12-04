@@ -188,9 +188,36 @@ def _cloudflare(prompt, system, temperature, retries, max_tokens):
         raise QuotaExhausted("cloudflare", paused, "free neurons used")
     if state.usage_today("cloudflare_text") >= config.CF_TEXT_MAX_CALLS:
         raise QuotaExhausted("cloudflare_text", next_midnight_utc(), "daily text cap reached (saving neurons for images)")
-    url = f"https://api.cloudflare.com/client/v4/accounts/{config.CF_ACCOUNT_ID}/ai/run/{config.CF_TEXT_MODEL}"
     msgs = ([{"role": "system", "content": system}] if system else []) + [
         {"role": "user", "content": prompt + "\n\nAnswer with one valid JSON object only, no other text."}]
+    errors = []
+    for model in config.CF_TEXT_MODELS:  # strongest first; the next one if a model fails or is unavailable
+        try:
+            return _cloudflare_model(model, msgs, temperature, retries, max_tokens)
+        except ProviderUnavailable as e:
+            errors.append(f"{model}: {e}")
+    raise ProviderUnavailable("Cloudflare text: " + " | ".join(errors)[:400])
+
+
+def _cf_text(result):
+    """Text from a Workers AI response: classic {response}, chat-completions {choices} or responses-API {output}."""
+    if not isinstance(result, dict):
+        return result
+    if result.get("response") is not None:
+        return result["response"]
+    ch = result.get("choices") or []
+    if ch and isinstance(ch[0], dict):
+        return (ch[0].get("message") or {}).get("content") or ch[0].get("text")
+    for item in reversed(result.get("output") or []):
+        if isinstance(item, dict) and item.get("type") == "message":
+            parts = [c.get("text", "") for c in item.get("content") or [] if isinstance(c, dict)]
+            if any(parts):
+                return "".join(parts)
+    return None
+
+
+def _cloudflare_model(model, msgs, temperature, retries, max_tokens):
+    url = f"https://api.cloudflare.com/client/v4/accounts/{config.CF_ACCOUNT_ID}/ai/run/{model}"
     last = None
     for attempt in range(retries):
         try:
@@ -211,7 +238,7 @@ def _cloudflare(prompt, system, temperature, retries, max_tokens):
             continue
         if r.status_code >= 400:
             raise ProviderUnavailable(f"HTTP {r.status_code}: {body[:200]}")
-        res = (r.json().get("result") or {}).get("response")
+        res = _cf_text(r.json().get("result") or {})
         state.count_usage("cloudflare_text")
         if isinstance(res, (dict, list)):
             return res
@@ -219,7 +246,7 @@ def _cloudflare(prompt, system, temperature, retries, max_tokens):
             return parse_json(res or "")
         except ValueError as e:
             last = f"bad json: {e}"
-    raise ProviderUnavailable(f"Cloudflare text: {last}")
+    raise ProviderUnavailable(f"{last}")
 
 
 # ---------------------------------------------------------------- 3. local model on the runner
