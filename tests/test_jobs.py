@@ -429,3 +429,17 @@ def test_cloudflare_response_shapes():
     assert llm._cf_text({"choices": [{"message": {"content": "x"}}]}) == "x"
     assert llm._cf_text({"output": [{"type": "reasoning", "content": [{"text": "think"}]},
                                      {"type": "message", "content": [{"type": "output_text", "text": "y"}]}]}) == "y"
+
+
+def test_ready_script_becomes_a_job(monkeypatch):
+    import json as _j
+    q = config.STATE_DIR / "scripts" / "queue" / "money-mechanics"
+    q.mkdir(parents=True, exist_ok=True)
+    (q / "costco.json").write_text(_j.dumps({"topic": "How Costco makes money", "long_minutes": 10,
+                                            "plan": {"title": "Costco", "shorts": [{}, {}, {}]}}))
+    (q / "broken.json").write_text("{not json")
+    made = jobs.take_ready_scripts()
+    assert len(made) == 1 and made[0]["channel"] == "money-mechanics" and made[0]["script"].startswith("used/")
+    assert made[0]["shorts"] == 3 and jobs.find_seed(made[0])["topic"] == "How Costco makes money"
+    assert (config.STATE_DIR / "scripts" / "rejected" / "broken.json").exists()
+    assert not list(q.glob("*.json"))

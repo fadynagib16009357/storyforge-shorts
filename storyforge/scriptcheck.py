@@ -1,0 +1,72 @@
+"""Validate a ready script (state/scripts/queue/<channel>/*.json) exactly as the video pipeline will."""
+import json
+from pathlib import Path
+
+from . import channels, jobs, planner
+from .errors import QualityRejected
+
+
+def check(path):
+    p = Path(path)
+    try:
+        sc = json.loads(p.read_text())
+    except (OSError, json.JSONDecodeError) as e:
+        print(f"FAIL: not readable JSON: {e}")
+        return False
+    key = p.parent.name
+    if key not in channels.CHANNELS:
+        print(f"FAIL: folder must be one of {list(channels.CHANNELS)} (got '{key}')")
+        return False
+    plan = sc.get("plan")
+    if not isinstance(plan, dict):
+        print("FAIL: missing 'plan' object")
+        return False
+    problems = []
+    for k in ("title", "characters", "chapters", "shorts", "yt", "thumbnail", "sources"):
+        if k not in plan:
+            problems.append(f"plan.{k} is missing")
+    yt = plan.get("yt") or {}
+    for k in ("title", "description_intro", "tags", "hashtags"):
+        if not yt.get(k):
+            problems.append(f"plan.yt.{k} is missing")
+    if key != channels.DEFAULT:
+        for k in ("titles", "pinned_comment", "playlist"):
+            if not yt.get(k):
+                problems.append(f"plan.yt.{k} is missing (needed for {key})")
+        if not plan.get("research_text"):
+            problems.append("plan.research_text is missing (chart numbers are checked against it)")
+    for i, sh in enumerate(plan.get("shorts", [])):
+        if not (sh.get("yt") or {}).get("title"):
+            problems.append(f"shorts[{i}].yt.title is missing")
+        if len(sh.get("scenes", [])) < 6:
+            problems.append(f"shorts[{i}] has fewer than 6 scenes")
+    if problems:
+        print("FAIL:\n- " + "\n- ".join(problems))
+        return False
+    job = jobs.clean_options({"channel": key, "profile": sc.get("profile") or channels.get(key)["default_profile"],
+                              "topic": sc.get("topic") or plan["title"], "long_minutes": sc.get("long_minutes", 10),
+                              "shorts": len(plan["shorts"]), "passage": sc.get("passage", "")})
+    job["id"] = "check"
+    from . import research
+    real = research.scripture
+
+    def scripture(ref):  # this machine may not reach bible-api.com: stand in a typical verse length
+        try:
+            return real(ref)
+        except Exception:
+            return ref, " ".join(["word"] * 30)
+    research.scripture = scripture
+    try:
+        out = planner.finalize(job, json.loads(json.dumps(plan)))
+    except QualityRejected as e:
+        print(f"FAIL: {e}")
+        return False
+    finally:
+        research.scripture = real
+    words = sum(planner._words(s["text"]) for s in planner.all_scenes(out))
+    charts = sum(1 for s in planner.all_scenes(out) if s.get("chart"))
+    print(f"OK: '{out['title']}': {len(out['chapters'])} chapters, {len(planner.all_scenes(out))} scenes, "
+          f"{words} words, {charts} charts, {len(out['shorts'])} Shorts")
+    for w in out.get("warnings", []):
+        print(f"warning: {w}")
+    return True

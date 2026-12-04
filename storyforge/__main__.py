@@ -63,6 +63,8 @@ def main():
     rq.add_argument("--mode", default="public")
     rq.add_argument("--n", default="0")
     rq.add_argument("--stage", default="narrate")
+    cs = sub.add_parser("check-script", help="validate a ready script before queueing it")
+    cs.add_argument("path")
     jl = sub.add_parser("jobs", help="list topic jobs")
     jl.add_argument("--has-work", action="store_true", help="exit 0 if a job can make progress right now")
     a = ap.parse_args()
@@ -80,6 +82,10 @@ def main():
             extra = json.loads(a.options) if a.options.strip() else {}
             print(jobs.write_request(a.action, {**extra, "id": a.id, "mode": a.mode, "n": a.n, "stage": a.stage}))
         return
+    if a.cmd == "check-script":
+        from . import scriptcheck
+        ok = scriptcheck.check(a.path)
+        sys.exit(0 if ok else 1)
     if a.cmd == "jobs":
         from . import jobs
         if a.has_work:

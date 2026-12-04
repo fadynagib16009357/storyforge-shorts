@@ -1,0 +1,83 @@
+# Script writer guide (for the daily Claude script-writing task)
+
+Each run writes **one ready script per channel** and saves it to
+`state/scripts/queue/<channel>/<short-slug>.json`. The video app turns every file in that
+folder into a job on its next run (pictures, voice, editing, QA, upload) and moves the file
+to `state/scripts/used/`. Files it cannot read go to `state/scripts/rejected/` with an
+`.error.txt` next to them.
+
+Channels (folder names): `bible-chronicles`, `money-mechanics`.
+
+## Before writing
+1. `git pull` the repo.
+2. Avoid repeats: read the `topic`/`title` of every job in `state/jobs/index.json` and every
+   file in `state/scripts/queue/` and `state/scripts/used/` for that channel.
+3. Read `state/analytics_money-mechanics.json` (if present) and lean toward the kinds of
+   topics with the most views and highest average % viewed.
+4. Do not add a script for a channel that already has an unused file in its queue folder.
+
+## File format
+```json
+{
+  "topic": "short topic name",
+  "profile": "bible | business",
+  "long_minutes": 10,
+  "passage": "Bible only, e.g. 1 Samuel 17",
+  "plan": { ...see below... }
+}
+```
+`plan` uses exactly the format of `seeds/jobs/joseph.json` → `plan` (open it and copy the
+structure):
+
+- `title`, `logline`, `source`, `style_extra`
+- `characters`: `[{"id": "lowercase_id", "name": "...", "look": "fixed, detailed visual description"}]`.
+  Business: only generic, unnamed people (no real faces or real people's likeness), e.g.
+  "store_manager"; or none.
+- `chapters`: 5-8 chapters, each `{"title": "...", "scenes": [...]}`.
+  - Scene: `{"text": "narration, 8-30 words", "visual": "what the picture shows (no text, signs,
+    logos or words in the image)", "chars": [ids], "camera": "push_in|pull_out|drift_left|drift_right|static",
+    "delivery": "calm|intrigue|tense|soft|warm", "sfx": "none|wind|chime|drone|crowd|..."}`
+    (copy the allowed values from joseph.json and storyforge/planner.py `CAMERAS`, `SFX`, `DELIVERY`).
+  - Total narration for a 10-minute video: **1,250-1,650 words**, about **70-90 scenes**.
+  - Bible: quote scripture only as a scene with `"scripture": "Book C:V"` (max 3 verses),
+    optional short `"intro"` and **empty `text`**. Never type verse text yourself.
+  - Business: up to 2 chart scenes per chapter, max ~8 per video:
+    `"chart": {"kind": "bar|line", "title": "Blockbuster stores", "unit": "", "labels": ["1989", "1994", "2004"],
+    "values": [1079, 3700, 9094], "source": "Wikipedia: Blockbuster LLC"}`.
+    **Every value must appear verbatim in `research_text`**, or the chart is dropped.
+- `research_text`: (business, required) your research notes as plain text, including every
+  number you use, with where it came from.
+- `sources`: `[{"title": "...", "url": "..."}]`, the pages you actually used.
+- `thumbnail`: `{"visual": "...", "text": "2-4 WORDS", "chars": [ids]}`
+- `shorts_ideas`: `[{"angle": "...", "hook": "..."}]`, one per Short.
+- `shorts`: exactly 3, each `{"angle": "...", "scenes": [9-13 scenes], "yt": {...}}`.
+  - Scene: as above plus `"beat": "hook|build|twist|end"`, `"emphasis": ["1-2 WORDS"]`,
+    `"image_from": <index of a long-video scene to reuse its picture>` or `null` with its own `visual`.
+    Long-video scene indexes count across all chapters from 0.
+  - 90-125 words, 35-55 seconds. Scene 1 is the hook (under 14 words, no greeting).
+    Its own script, not a cut of the long video; one clear fact/moment/lesson;
+    last line points to the full video ("The full story is on our channel.").
+  - `yt`: `{"title": "best of the 3, under 60 chars", "titles": [3 options], "best": 0,
+    "hook_line": "...", "screen_hook": "3-7 word headline", "hashtags": ["#Shorts", ...]}`
+- `yt` (long video): `{"title": "...", "titles": [3 options, max 70 chars], "best": 0,
+  "description_intro": "2-3 sentences", "tags": [8-15], "hashtags": [3],
+  "pinned_comment": "a question for viewers (Money Mechanics)", "playlist": "one of the channel's playlists"}`.
+  Money Mechanics playlists: see `storyforge/profiles.py` → `business` → `playlists`.
+
+## Quality and policy
+- Accurate and sourced. Clearly separate facts from opinion/speculation.
+- Business: education and entertainment only. No investment advice, no stock picks, no
+  predictions, no "get rich" promises. Don't impersonate or put words in real people's mouths.
+- Bible: faithful to the text; dramatized details are illustrative, never contradict scripture.
+- Honest titles (curiosity is fine, misleading clickbait is not). No ALL CAPS titles.
+
+## Validate, then save
+```bash
+pip install -q -r requirements.txt   # once per session (matplotlib, requests, ...)
+python -m storyforge check-script state/scripts/queue/<channel>/<file>.json
+```
+Fix every FAIL and re-run until it prints `OK`. Then:
+```bash
+git add state/scripts/queue && git commit -m "script: <channel>: <title> [skip ci]" && git push
+gh workflow run storyforge.yml --ref main -f action=run   # start production now
+```

@@ -127,7 +127,7 @@ def log(job, msg, level="info"):
 # ======================================================================= creating jobs / requests
 DEFAULTS = {"topic": "The Story of Joseph", "profile": "bible", "language": "en-US", "long_minutes": 10,
             "shorts": 3, "short_seconds": 60, "visual_style": "cinematic", "voice": "", "publish": "auto",
-            "use_seed": True, "passage": "", "channel": "", "spread": False, "auto": False}
+            "use_seed": True, "passage": "", "channel": "", "spread": False, "auto": False, "script": ""}
 
 
 def clean_options(opts):
@@ -155,6 +155,7 @@ def clean_options(opts):
     o["shorts"] = min(10, max(0 if o["long_minutes"] else 1, int(o["shorts"])))
     o["spread"] = str(o["spread"]).lower() in ("true", "1", "yes")
     o["auto"] = str(o["auto"]).lower() in ("true", "1", "yes")
+    o["script"] = o["script"] if re.fullmatch(r"used/[\w.-]+\.json", str(o["script"])) else ""
     o["short_seconds"] = min(60, max(30, int(o["short_seconds"])))
     o["visual_style"] = o["visual_style"] if o["visual_style"] in profiles.VISUAL_STYLES else "cinematic"
     o["voice"] = o["voice"] if o["voice"] in profiles.VOICES else ""
@@ -391,7 +392,39 @@ def _seeds():
     return out
 
 
+def take_ready_scripts():
+    """state/scripts/queue/<channel>/*.json (written by the script-writer agent) -> one job each."""
+    from . import channels
+    created = []
+    root = config.STATE_DIR / "scripts"
+    for f in sorted((root / "queue").glob("*/*.json")) if (root / "queue").exists() else []:
+        key = f.parent.name
+        try:
+            sc = json.loads(f.read_text())
+            if key not in channels.CHANNELS or not isinstance(sc.get("plan"), dict):
+                raise ValueError("unknown channel folder or no plan")
+            used = root / "used" / f"{state.now():%Y%m%d-%H%M%S}-{f.name}"
+            used.parent.mkdir(parents=True, exist_ok=True)
+            f.rename(used)
+            plan = sc["plan"]
+            job = create({"channel": key, "profile": sc.get("profile") or channels.get(key)["default_profile"],
+                          "topic": sc.get("topic") or plan.get("title"), "long_minutes": sc.get("long_minutes", 10),
+                          "shorts": len(plan.get("shorts", [])) or 3, "passage": sc.get("passage", ""),
+                          "publish": sc.get("publish", "auto"), "spread": sc.get("spread", False),
+                          "script": f"used/{used.name}"})
+            created.append(job)
+        except Exception as e:
+            bad = root / "rejected" / f.name
+            bad.parent.mkdir(parents=True, exist_ok=True)
+            f.rename(bad)
+            (bad.with_suffix(".error.txt")).write_text(str(e)[:2000])
+    return created
+
+
 def find_seed(job):
+    if job.get("script"):  # a ready script written by the script-writer agent
+        p = config.STATE_DIR / "scripts" / job["script"]
+        return json.loads(p.read_text()) if p.exists() else None
     t = job["topic"].lower()
     for s in _seeds():
         if s.get("profile") == job["profile"] and s.get("match") and all(k in t for k in s["match"]):
@@ -1063,6 +1096,11 @@ def run_jobs(deadline):
     """Work on active jobs (oldest first) until the deadline. Returns True if any job used this run."""
     for r in process_requests():
         print(f"request: {r}", flush=True)
+    try:
+        for j in take_ready_scripts():
+            print(f"script queue: created {j['id']} ({j['channel']}: {j['topic']})", flush=True)
+    except Exception as e:
+        print(f"script queue skipped: {e!r}"[:300], flush=True)
     try:
         from . import discover
         for key, opts in discover.due_jobs():
