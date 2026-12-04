@@ -90,8 +90,8 @@ LOCAL_IMAGE_STEPS = env_int("LOCAL_IMAGE_STEPS", 1)
 GEMINI_FALLBACK_MODELS = [m.strip() for m in env("GEMINI_FALLBACK_MODELS", "gemini-flash-latest,gemini-flash-lite-latest").split(",") if m.strip()]
 CF_TEXT_MODEL = env("CF_TEXT_MODEL", "@cf/meta/llama-3.3-70b-instruct-fp8-fast")
 LOCAL_LLM = env_bool("LOCAL_LLM", True)
-# Cloudflare's free 10,000 neurons/day are shared with the images: cap the text calls so scripts can't use them all.
-CF_TEXT_MAX_CALLS = env_int("CF_TEXT_MAX_CALLS", 8)
+# Cloudflare Workers Paid plan: extra neurons are billed (~$0.011 per 1k), so scripts may use the 70B model freely when Gemini is out.
+CF_TEXT_MAX_CALLS = env_int("CF_TEXT_MAX_CALLS", 150)
 # Llama 3.2 3B Instruct (Llama 3.2 Community License: commercial use allowed). Runs on the runner's CPU.
 LOCAL_LLM_REPO = env("LOCAL_LLM_REPO", "bartowski/Llama-3.2-3B-Instruct-GGUF")
 LOCAL_LLM_FILE = env("LOCAL_LLM_FILE", "Llama-3.2-3B-Instruct-Q4_K_M.gguf")
