@@ -20,6 +20,7 @@ Channels (folder names): `bible-chronicles`, `money-mechanics`.
 ```json
 {
   "topic": "short topic name",
+  "format": "documentary | investigation | countdown | myth_vs_fact | versus | lesson",
   "profile": "bible | business",
   "long_minutes": 10,
   "passage": "Bible only, e.g. 1 Samuel 17",
@@ -63,6 +64,30 @@ structure):
   "description_intro": "2-3 sentences", "tags": [8-15], "hashtags": [3],
   "pinned_comment": "a question for viewers (Money Mechanics)", "playlist": "one of the channel's playlists"}`.
   Money Mechanics playlists: see `storyforge/profiles.py` → `business` → `playlists`.
+
+## Make every video feel made by a person (YouTube "inauthentic content" rule)
+YouTube does not monetize channels whose videos look mass-produced from one template. So:
+
+1. **Rotate the format.** Pick a different format from the last 3 videos on that channel
+   (check `state/scripts/used/`, the `format` field):
+   - `documentary`: rise-and-fall or full story, chronological
+   - `investigation`: open with the mystery or question, reveal the answer step by step
+   - `countdown`: "5 decisions that ..." / "4 moments that ...", each a mini-story
+   - `myth_vs_fact`: common beliefs, then what the sources actually say
+   - `versus`: two companies, people or choices side by side
+   - `lesson`: one idea (Bible: one virtue; business: one money or strategy principle) through 2-3 stories
+   Write `"format": "<name>"` at the top level of the file.
+2. **Have a point of view.** Every script states one clear, original thesis in the first
+   30 seconds and argues it with evidence ("Blockbuster didn't lose to Netflix; it lost to its own
+   late fees"), and ends with a takeaway the viewer can use. It must not be a retelling of Wikipedia.
+3. **Add something viewers can't get in 10 seconds of searching**: a surprising connection,
+   a comparison with today, a counter-intuitive number, a "what most people miss" section.
+4. **Vary the hook and the shape.** No fixed opening line, no fixed chapter count (5-8),
+   different chapter lengths, different Short hooks (question, number, quote, contradiction).
+5. **Narrator voice:** a narrator, not a fake person. Never invent personal experiences
+   ("when I worked at ...") and never pose as an expert, a real person or a financial advisor.
+6. If the owner left notes in `state/scripts/notes/<channel>.md` (topics, opinions, personal
+   stories, things to avoid), use them: they are the channel's human input and matter most.
 
 ## Quality and policy
 - Accurate and sourced. Clearly separate facts from opinion/speculation.
