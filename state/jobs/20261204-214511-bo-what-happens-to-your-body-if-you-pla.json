@@ -22,16 +22,15 @@
  "detail": "Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/834137694); missing files will be regenerated"
+ ],
  "log": [
   "[2026-12-04T21:45:11+00:00] job created for body-decoded: What Happens to Your Body If You Plank Every Day for 30 Days? (fitness, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-04T21:54:01+00:00] plan ready: 'What Happens to Your Body If You Plank Every Day for 30 Days?', 7 chapters, 68 scenes, 1272 words, 1 Shorts",
   "[2026-12-04T21:55:44+00:00] 63 images ready",
   "[2026-12-04T21:59:42+00:00] narration: 10.2 min at speed 1.00, 1272 timed words, voice am_fenrir",
-  "[2026-12-04T22:10:49+00:00] long video rendered in 606s: 1920x1080, 10.2 min",
-  "[2026-12-04T22:10:54+00:00] thumbnail ready",
-  "[2026-12-04T22:12:16+00:00] Short 1 rendered: 39.5s — Why Your Core Shakes During A Plank",
-  "[2026-12-04T22:12:20+00:00] quality checks passed"
+  "[2026-12-04T22:13:46+00:00] could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/834137694); missing files will be regenerated"
  ],
  "assets": {
   "shorts": [
@@ -55,7 +54,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T22:12:20+00:00",
+ "updated": "2026-12-04T22:13:46+00:00",
  "plan": {
   "title": "What Happens to Your Body If You Plank Every Day for 30 Days?",
   "logline": "Discover what modern science actually reveals about daily core training through a 30-day progressive plank journey.",
