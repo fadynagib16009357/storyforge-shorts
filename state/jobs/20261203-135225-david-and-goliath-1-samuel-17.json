@@ -8,14 +8,14 @@
  "short_seconds": 60,
  "visual_style": "cinematic",
  "voice": "",
- "publish": "public",
+ "publish": "hold",
  "use_seed": true,
  "passage": "",
  "created": "2026-12-03T13:52:25+00:00",
- "status": "done",
- "stage": "done",
+ "status": "running",
+ "stage": "images",
  "progress": 100,
- "detail": "Finished — see the related-video step for each Short",
+ "detail": "Re-making from: Generating images",
  "attempts": {},
  "errors": [
   {
@@ -74,112 +74,19 @@
   "[2026-12-04T16:23:45+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dMjQsTz8ihQ/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/jJ_ZDf5KRw0) → Save.",
   "[2026-12-04T16:27:07+00:00] restored saved work files from the previous run",
   "[2026-12-04T16:27:14+00:00] publishing verified: jJ_ZDf5KRw0=public, Z_JXj__lZho=public, UHtWKu3nN6w=public, dMjQsTz8ihQ=public",
-  "[2026-12-04T16:27:14+00:00] job finished"
+  "[2026-12-04T16:27:14+00:00] job finished",
+  "[2026-12-04T16:42:03+00:00] earlier uploads were deleted on YouTube; this redo will publish new videos",
+  "[2026-12-04T16:42:03+00:00] redo requested from images",
+  "[2026-12-04T16:42:04+00:00] restored saved work files from the previous run"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261203-135225-david-and-goliath-1-samuel-17-short1.mp4",
-    "asset": "828262352",
-    "sha256": "a3549a30f6b1778de7c151d0a690cbd0aae0f633276187d9e13f4452473a2a9e",
-    "n": 1,
-    "duration": 41.9,
-    "title": "Just How Big Was Goliath?"
-   },
-   {
-    "file": "20261203-135225-david-and-goliath-1-samuel-17-short2.mp4",
-    "asset": "828269278",
-    "sha256": "e7622f5ab3d5050fa477ba38ff5454a6128b90b9871a2de9c8c1fdf4377f4803",
-    "n": 2,
-    "duration": 41.2,
-    "title": "Why David Rejected the King's Armor"
-   },
-   {
-    "file": "20261203-135225-david-and-goliath-1-samuel-17-short3.mp4",
-    "asset": "828277144",
-    "sha256": "fec709dbc7c14c4086e2a0021deb421198f8eeba71f746d6f431a3e0f70d5386",
-    "n": 3,
-    "duration": 51.8,
-    "title": "How to Face Your Giants Today"
-   }
-  ],
-  "work": "828277791",
-  "long": {
-   "file": "long.mp4",
-   "asset": "828255000",
-   "sha256": "a1015d13d563deab48822f3d2465a0848301c833a5519a69b0c0646f8a68e320",
-   "duration": 577.4
-  }
+  "shorts": [],
+  "work": "828277791"
  },
  "youtube": {
-  "shorts": [
-   {
-    "n": 1,
-    "video_id": "Z_JXj__lZho",
-    "url": "https://youtube.com/shorts/Z_JXj__lZho",
-    "privacy": "public",
-    "uploaded_at": "2026-12-04T16:23:33+00:00",
-    "title": "Just How Big Was Goliath?",
-    "related": {
-     "status": "manual_required",
-     "short_id": "Z_JXj__lZho",
-     "long_id": "jJ_ZDf5KRw0",
-     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Z_JXj__lZho/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/jJ_ZDf5KRw0) → Save.",
-     "doc": "https://support.google.com/youtube/answer/14075157"
-    },
-    "upload_status": "processed",
-    "views": 0,
-    "is_short": true
-   },
-   {
-    "n": 2,
-    "video_id": "UHtWKu3nN6w",
-    "url": "https://youtube.com/shorts/UHtWKu3nN6w",
-    "privacy": "public",
-    "uploaded_at": "2026-12-04T16:23:39+00:00",
-    "title": "Why David Rejected the King's Armor",
-    "related": {
-     "status": "manual_required",
-     "short_id": "UHtWKu3nN6w",
-     "long_id": "jJ_ZDf5KRw0",
-     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/UHtWKu3nN6w/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/jJ_ZDf5KRw0) → Save.",
-     "doc": "https://support.google.com/youtube/answer/14075157"
-    },
-    "upload_status": "processed",
-    "views": 0,
-    "is_short": true
-   },
-   {
-    "n": 3,
-    "video_id": "dMjQsTz8ihQ",
-    "url": "https://youtube.com/shorts/dMjQsTz8ihQ",
-    "privacy": "public",
-    "uploaded_at": "2026-12-04T16:23:45+00:00",
-    "title": "How to Face Your Giants Today",
-    "related": {
-     "status": "manual_required",
-     "short_id": "dMjQsTz8ihQ",
-     "long_id": "jJ_ZDf5KRw0",
-     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dMjQsTz8ihQ/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/jJ_ZDf5KRw0) → Save.",
-     "doc": "https://support.google.com/youtube/answer/14075157"
-    },
-    "upload_status": "processed",
-    "views": 0,
-    "is_short": true
-   }
-  ],
-  "long": {
-   "video_id": "jJ_ZDf5KRw0",
-   "url": "https://youtu.be/jJ_ZDf5KRw0",
-   "privacy": "public",
-   "requested": "public",
-   "uploaded_at": "2026-12-04T16:23:25+00:00",
-   "thumbnail": "set",
-   "upload_status": "processed",
-   "views": 0
-  }
+  "shorts": []
  },
- "updated": "2026-12-04T16:27:14+00:00",
+ "updated": "2026-12-04T16:42:04+00:00",
  "plan": {
   "title": "The Shepherd and the Giant",
   "logline": "Discover how a young shepherd boy faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
@@ -1613,75 +1520,9 @@
    "dropped long scripture quote 1 Samuel 17:4-7"
   ],
   "label_start": "A dramatized retelling of 1 Samuel 17",
-  "label_end": "AI-generated images and narration",
-  "img_map": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8,
-   9,
-   10,
-   11,
-   12,
-   13,
-   14,
-   15,
-   16,
-   17,
-   18,
-   19,
-   19,
-   21,
-   22,
-   23,
-   24,
-   25,
-   26,
-   27,
-   28,
-   29,
-   30,
-   31,
-   32,
-   33,
-   34,
-   35,
-   36,
-   37,
-   38,
-   39,
-   40,
-   41,
-   42,
-   43,
-   44,
-   45,
-   46,
-   47,
-   48,
-   49,
-   50,
-   51,
-   52,
-   53,
-   54,
-   55,
-   56,
-   57,
-   58,
-   59,
-   59,
-   59,
-   62
-  ]
+  "label_end": "AI-generated images and narration"
  },
  "redo_narration": true,
- "allow_local_images": true,
  "chapters": [
   [
    0.0,
@@ -1723,50 +1564,5 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "qa": {
-  "checked": "2026-12-03T17:34:46+00:00",
-  "long": [],
-  "shorts": {
-   "1": [],
-   "2": [],
-   "3": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "long.mp4",
-   "title": "The Shepherd and the Giant: The True Story of David",
-   "description": "Step back into the ancient valley of Elah to witness the true story of David and Goliath. Discover how a young shepherd faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.\n\nChapters\n00:00 Two Armies Face to Face\n01:10 The Champion Steps Forward\n02:21 The Shepherd Boy Arrives\n03:51 Faith Tested by Doubt\n05:20 Five Smooth Stones\n07:07 The Clash in the Valley\n08:20 Victory and Daily Courage\n\nAbout this video: narration and images are AI-generated (Kokoro text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Scripture quotations are from the World English Bible (public domain). Imagined details in the visuals and narration are illustrations of the biblical account, not additions to it.\n\n#DavidAndGoliath #BibleStories #Faith",
-   "tags": "David and Goliath, 1 Samuel 17, Bible story, David the shepherd, Goliath the giant, valley of Elah, faith and courage, biblical history, old testament stories, story of david, bible stories, bible, christian, faith, old testament",
-   "thumbnail": "state/jobs/20261203-135225-david-and-goliath-1-samuel-17/thumb.jpg"
-  },
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261203-135225-david-and-goliath-1-samuel-17-short1.mp4",
-    "title": "Just How Big Was Goliath?",
-    "description": "Discover the staggering size of the biblical giant.\n\n▶ Full video: The Shepherd and the Giant: The True Story of David\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #Goliath #History",
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Shepherd and the Giant: The True Story of David”."
-   },
-   {
-    "n": 2,
-    "file": "20261203-135225-david-and-goliath-1-samuel-17-short2.mp4",
-    "title": "Why David Rejected the King's Armor",
-    "description": "Why did David take off the king's armor?\n\n▶ Full video: The Shepherd and the Giant: The True Story of David\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #DavidAndGoliath #History",
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Shepherd and the Giant: The True Story of David”."
-   },
-   {
-    "n": 3,
-    "file": "20261203-135225-david-and-goliath-1-samuel-17-short3.mp4",
-    "title": "How to Face Your Giants Today",
-    "description": "Find courage in daily struggles like David did.\n\n▶ Full video: The Shepherd and the Giant: The True Story of David\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #Courage #DavidAndGoliath",
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Shepherd and the Giant: The True Story of David”."
-   }
-  ]
- },
- "verify_tries": 2
+ "wipe_images": true
 }
