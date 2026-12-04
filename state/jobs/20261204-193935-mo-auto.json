@@ -16,9 +16,9 @@
  "auto": false,
  "created": "2026-12-04T19:39:35+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.3-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -42,16 +42,23 @@
   "[2026-12-04T19:45:04+00:00] images failed (attempt 2/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (be5aa767-b1b5-4652-aa78-fa0766f4c465)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')",
   "[2026-12-04T19:59:08+00:00] restored saved work files from the previous run",
   "[2026-12-04T20:00:11+00:00] 72 images ready",
-  "[2026-12-04T20:06:06+00:00] narration: 11.3 min at speed 1.00, 1310 timed words, voice am_michael"
+  "[2026-12-04T20:06:06+00:00] narration: 11.3 min at speed 1.00, 1310 timed words, voice am_michael",
+  "[2026-12-04T20:21:48+00:00] long video rendered in 832s: 1920x1080, 11.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "833758644"
+  "work": "833813257",
+  "long": {
+   "file": "20261204-193935-mo-auto-long.mp4",
+   "asset": "833811727",
+   "sha256": "512584e4248e4bb657443cbe33c3f69c51d1aee5c4be30f6882154d8f659e09b",
+   "duration": 678.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T20:07:56+00:00",
+ "updated": "2026-12-04T20:21:51+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Rise and Fall of Blockbuster Video",
@@ -1559,5 +1566,35 @@
    67,
    69
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "The Last Store Standing"
+  ],
+  [
+   87.7,
+   "From Oil to VHS"
+  ],
+  [
+   196.9,
+   "The Logistics Machine"
+  ],
+  [
+   277.0,
+   "Crushing the Competition"
+  ],
+  [
+   374.1,
+   "The Viacom Merger"
+  ],
+  [
+   468.3,
+   "The Digital Blindspot"
+  ],
+  [
+   575.5,
+   "The End of an Era"
+  ]
+ ]
 }
