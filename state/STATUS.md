@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-04T17:30:35+00:00
+Updated: 2026-12-04T18:22:46+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 4
@@ -24,10 +24,10 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 ## Topic jobs (long video + Shorts)
 
 - **The Story of Joseph** — waiting · images · 15% — Waiting for the free cloudflare quota (resets 2026-12-05 00:05 UTC)
-- **David and Goliath (1 Samuel 17)** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
+- **David and Goliath (1 Samuel 17)** — waiting · verify · 97% — YouTube is still processing 4 video(s)
 - **The Story of Joseph** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-04T17:30:35+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-04T18:22:46+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

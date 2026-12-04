@@ -12,13 +12,11 @@
  "use_seed": true,
  "passage": "",
  "created": "2026-12-03T13:52:25+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "Publishing as public",
- "attempts": {
-  "publish": 0
- },
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-03T14:04:46+00:00",
@@ -38,7 +36,10 @@
   "could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/827530512); missing files will be regenerated",
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Z_JXj__lZho/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/jJ_ZDf5KRw0) → Save.",
   "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/UHtWKu3nN6w/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/jJ_ZDf5KRw0) → Save.",
-  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dMjQsTz8ihQ/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/jJ_ZDf5KRw0) → Save."
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dMjQsTz8ihQ/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/jJ_ZDf5KRw0) → Save.",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/tErMEpPugmc/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8d5qwwJOrMc/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0QlU-o3rw5o/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save."
  ],
  "log": [
   "[2026-12-03T13:52:25+00:00] job created: David and Goliath (1 Samuel 17) (bible, 10 min, 3 Shorts, publish=auto)",
@@ -92,7 +93,14 @@
   "[2026-12-04T17:30:26+00:00] Short 3 rendered: 51.8s — How to Face Your Giants Today",
   "[2026-12-04T17:30:34+00:00] quality checks passed",
   "[2026-12-04T18:22:22+00:00] publish requested (public)",
-  "[2026-12-04T18:22:24+00:00] restored saved work files from the previous run"
+  "[2026-12-04T18:22:24+00:00] restored saved work files from the previous run",
+  "[2026-12-04T18:22:33+00:00] long video uploaded: https://youtu.be/mN6CSP8f_u4 (public)",
+  "[2026-12-04T18:22:39+00:00] Short 1 uploaded: https://youtube.com/shorts/tErMEpPugmc (public). Related video: manual_required",
+  "[2026-12-04T18:22:39+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/tErMEpPugmc/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
+  "[2026-12-04T18:22:42+00:00] Short 2 uploaded: https://youtube.com/shorts/8d5qwwJOrMc (public). Related video: manual_required",
+  "[2026-12-04T18:22:42+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8d5qwwJOrMc/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
+  "[2026-12-04T18:22:46+00:00] Short 3 uploaded: https://youtube.com/shorts/0QlU-o3rw5o (public). Related video: manual_required",
+  "[2026-12-04T18:22:46+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0QlU-o3rw5o/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save."
  ],
  "assets": {
   "shorts": [
@@ -130,9 +138,74 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "tErMEpPugmc",
+    "url": "https://youtube.com/shorts/tErMEpPugmc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T18:22:39+00:00",
+    "title": "Just How Big Was Goliath?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "tErMEpPugmc",
+     "long_id": "mN6CSP8f_u4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/tErMEpPugmc/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "8d5qwwJOrMc",
+    "url": "https://youtube.com/shorts/8d5qwwJOrMc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T18:22:42+00:00",
+    "title": "Why David Rejected the King's Armor",
+    "related": {
+     "status": "manual_required",
+     "short_id": "8d5qwwJOrMc",
+     "long_id": "mN6CSP8f_u4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8d5qwwJOrMc/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "0QlU-o3rw5o",
+    "url": "https://youtube.com/shorts/0QlU-o3rw5o",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T18:22:46+00:00",
+    "title": "How to Face Your Giants Today",
+    "related": {
+     "status": "manual_required",
+     "short_id": "0QlU-o3rw5o",
+     "long_id": "mN6CSP8f_u4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0QlU-o3rw5o/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "mN6CSP8f_u4",
+   "url": "https://youtu.be/mN6CSP8f_u4",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-04T18:22:33+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-04T18:22:24+00:00",
+ "updated": "2026-12-04T18:22:46+00:00",
  "plan": {
   "title": "The Shepherd and the Giant",
   "logline": "Discover how a young shepherd boy faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
@@ -1719,5 +1792,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Shepherd and the Giant: The True Story of David”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
