@@ -7,7 +7,7 @@ import json
 import re
 from datetime import timedelta
 
-from . import channels, llm, state
+from . import channels, state  # stdlib-only at import time: the workflow's planning step has no packages
 
 SEED_TOPICS = [
     "How Netflix went from DVDs by mail to streaming giant",
@@ -62,6 +62,7 @@ def _too_close(t, used):
 
 def pick_topic(channel, kind="long"):
     """One new topic for the channel. Falls back to the seed list if no model is available."""
+    from . import llm
     used = past_topics(channel)
     best = best_kinds(channel)
     prompt = f"""Suggest 8 topics for a faceless English business-storytelling YouTube channel ({kind} videos).
