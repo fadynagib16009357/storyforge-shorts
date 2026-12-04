@@ -1,9 +1,8 @@
 # StoryForge status
-Updated: 2026-12-04T16:42:07+00:00
+Updated: 2026-12-04T17:30:35+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 4
-- cloudflare paused until 2026-12-05T00:05:00+00:00 ({"errors":[{"message":"AiError: AiError: you have used up your daily free alloca)
 - gemini:gemini-flash-latest paused until 2026-12-05T08:05:00+00:00 ({
   "error": {
     "code": 429,
@@ -25,10 +24,10 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 ## Topic jobs (long video + Shorts)
 
 - **The Story of Joseph** — waiting · images · 15% — Waiting for the free cloudflare quota (resets 2026-12-05 00:05 UTC)
-- **David and Goliath (1 Samuel 17)** — waiting · images · 100% — Waiting for the free cloudflare quota (resets 2026-12-05 00:05 UTC)
+- **David and Goliath (1 Samuel 17)** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **The Story of Joseph** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-04T16:42:07+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-04T17:30:35+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
