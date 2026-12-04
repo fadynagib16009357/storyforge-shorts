@@ -1117,8 +1117,12 @@ def check_dependencies():
 
 
 # ======================================================================= main loop
+PRIORITY = ["money-mechanics"]  # channels to work on first (owner's current focus)
+
+
 def active_jobs():
-    return [j for j in all_jobs() if j["status"] in ACTIVE]
+    act = [j for j in all_jobs() if j["status"] in ACTIVE]
+    return sorted(act, key=lambda j: 0 if (j.get("channel") or "bible-chronicles") in PRIORITY else 1)  # stable
 
 
 def has_work():
