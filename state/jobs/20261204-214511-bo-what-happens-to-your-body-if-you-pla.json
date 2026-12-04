@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.7-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -45,16 +45,23 @@
   "[2026-12-04T23:03:42+00:00] chart dropped (chart needs 2-8 labelled values): However, science reminds us that a single plank has a modest",
   "[2026-12-04T23:03:42+00:00] plan ready: 'What Happens to Your Body When You Plank for 30 Days', 7 chapters, 73 scenes, 1433 words, 1 Shorts",
   "[2026-12-04T23:07:13+00:00] 63 images ready",
-  "[2026-12-04T23:11:52+00:00] narration: 11.7 min at speed 1.00, 1433 timed words, voice am_fenrir"
+  "[2026-12-04T23:11:52+00:00] narration: 11.7 min at speed 1.00, 1433 timed words, voice am_fenrir",
+  "[2026-12-04T23:24:15+00:00] long video rendered in 660s: 1920x1080, 11.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "834372121"
+  "work": "834408671",
+  "long": {
+   "file": "20261204-214511-bo-what-happens-to-your-body-if-you-pla-long.mp4",
+   "asset": "834407219",
+   "sha256": "d2302dbc5de05cb632928729975b7ad9f0cd2d7e89b166c91c963b88e0ec29eb",
+   "duration": 702.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T23:13:15+00:00",
+ "updated": "2026-12-04T23:24:18+00:00",
  "plan": {
   "title": "What Happens to Your Body If You Plank Every Day for 30 Days?",
   "logline": "Discover the science-backed muscular and endurance adaptations of performing a daily plank routine for a month.",
@@ -1428,5 +1435,35 @@
    "long_025.jpg",
    "long_058.jpg"
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "The First Day"
+  ],
+  [
+   98.0,
+   "Week One Adaptations"
+  ],
+  [
+   197.3,
+   "Week Two Endurance"
+  ],
+  [
+   298.4,
+   "Week Three Synergy"
+  ],
+  [
+   400.4,
+   "Day Thirty Results"
+  ],
+  [
+   500.9,
+   "Limits and Safety"
+  ],
+  [
+   611.1,
+   "Beyond the Plank"
+  ]
+ ]
 }
