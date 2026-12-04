@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-04T22:13:46+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.4-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -28,16 +28,23 @@
   "[2026-12-04T22:15:24+00:00] topic chosen automatically: How Tupperware Conquered the American Kitchen",
   "[2026-12-04T22:20:02+00:00] plan ready: 'How Tupperware Conquered the American Kitchen', 7 chapters, 74 scenes, 1338 words, 3 Shorts",
   "[2026-12-04T22:22:04+00:00] 67 images ready",
-  "[2026-12-04T22:27:55+00:00] narration: 11.4 min at speed 1.00, 1338 timed words, voice am_michael"
+  "[2026-12-04T22:27:55+00:00] narration: 11.4 min at speed 1.00, 1338 timed words, voice am_michael",
+  "[2026-12-04T22:42:25+00:00] long video rendered in 784s: 1920x1080, 11.4 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "834232217"
+  "work": "834280391",
+  "long": {
+   "file": "20261204-221346-mo-auto-long.mp4",
+   "asset": "834278418",
+   "sha256": "ee689c7baf29e6733f962905b96440978ba83e8b40ec72dc88a8118157bd1848",
+   "duration": 684.6
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T22:29:21+00:00",
+ "updated": "2026-12-04T22:42:28+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Tupperware Conquered the American Kitchen",
@@ -1726,5 +1733,35 @@
    71,
    73
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "The Wonder Seal"
+  ],
+  [
+   109.7,
+   "The Party Revolution"
+  ],
+  [
+   221.6,
+   "Empowering Women"
+  ],
+  [
+   304.7,
+   "The Corporate Split"
+  ],
+  [
+   401.0,
+   "Global Household Staple"
+  ],
+  [
+   494.0,
+   "Changing Times"
+  ],
+  [
+   596.5,
+   "The Ultimate Legacy"
+  ]
+ ]
 }
