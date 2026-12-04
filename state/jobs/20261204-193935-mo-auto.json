@@ -15,10 +15,10 @@
  "spread": false,
  "auto": false,
  "created": "2026-12-04T19:39:35+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [
   {
@@ -32,7 +32,12 @@
    "message": "images failed (attempt 2/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (be5aa767-b1b5-4652-aa78-fa0766f4c465)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/njrQCfpLWeM/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/C-DjzASlTRU/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8b_V-cWdesk/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save."
+ ],
  "log": [
   "[2026-12-04T19:39:35+00:00] job created for money-mechanics: auto (business, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-04T19:39:40+00:00] topic chosen automatically: The Rise and Fall of Blockbuster Video",
@@ -47,7 +52,16 @@
   "[2026-12-04T20:21:53+00:00] thumbnail ready",
   "[2026-12-04T20:24:04+00:00] Short 1 rendered: 50.1s — When Nintendo Tried to Ban Blockbuster",
   "[2026-12-04T20:26:24+00:00] Short 2 rendered: 52.8s — How Blockbuster Opened A Store Every Day",
-  "[2026-12-04T20:28:49+00:00] Short 3 rendered: 56.0s — The Day Blockbuster Rejected Netflix"
+  "[2026-12-04T20:28:49+00:00] Short 3 rendered: 56.0s — The Day Blockbuster Rejected Netflix",
+  "[2026-12-04T20:28:55+00:00] quality checks passed",
+  "[2026-12-04T20:29:04+00:00] long video uploaded: https://youtu.be/F0IucU_Qf-Q (public)",
+  "[2026-12-04T20:29:04+00:00] custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+  "[2026-12-04T20:29:09+00:00] Short 1 uploaded: https://youtube.com/shorts/njrQCfpLWeM (public). Related video: manual_required",
+  "[2026-12-04T20:29:09+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/njrQCfpLWeM/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+  "[2026-12-04T20:29:14+00:00] Short 2 uploaded: https://youtube.com/shorts/C-DjzASlTRU (public). Related video: manual_required",
+  "[2026-12-04T20:29:14+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/C-DjzASlTRU/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+  "[2026-12-04T20:29:19+00:00] Short 3 uploaded: https://youtube.com/shorts/8b_V-cWdesk (public). Related video: manual_required",
+  "[2026-12-04T20:29:19+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8b_V-cWdesk/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save."
  ],
  "assets": {
   "shorts": [
@@ -76,7 +90,7 @@
     "title": "The Day Blockbuster Rejected Netflix"
    }
   ],
-  "work": "833813257",
+  "work": "833836364",
   "long": {
    "file": "20261204-193935-mo-auto-long.mp4",
    "asset": "833811727",
@@ -85,9 +99,85 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "njrQCfpLWeM",
+    "url": "https://youtube.com/shorts/njrQCfpLWeM",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T20:29:09+00:00",
+    "title": "When Nintendo Tried to Ban Blockbuster",
+    "related": {
+     "status": "manual_required",
+     "short_id": "njrQCfpLWeM",
+     "long_id": "F0IucU_Qf-Q",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/njrQCfpLWeM/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Company Origins",
+    "comment_id": "UgzXu3JHQLhjN9emazd4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "C-DjzASlTRU",
+    "url": "https://youtube.com/shorts/C-DjzASlTRU",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T20:29:13+00:00",
+    "title": "How Blockbuster Opened A Store Every Day",
+    "related": {
+     "status": "manual_required",
+     "short_id": "C-DjzASlTRU",
+     "long_id": "F0IucU_Qf-Q",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/C-DjzASlTRU/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Company Origins",
+    "comment_id": "UgyOAbgN9Afu8_CDbrN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "8b_V-cWdesk",
+    "url": "https://youtube.com/shorts/8b_V-cWdesk",
+    "privacy": "public",
+    "uploaded_at": "2026-12-04T20:29:18+00:00",
+    "title": "The Day Blockbuster Rejected Netflix",
+    "related": {
+     "status": "manual_required",
+     "short_id": "8b_V-cWdesk",
+     "long_id": "F0IucU_Qf-Q",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8b_V-cWdesk/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Company Origins",
+    "comment_id": "UgwnityblwM0VVuJCQ94AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "F0IucU_Qf-Q",
+   "url": "https://youtu.be/F0IucU_Qf-Q",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-04T20:29:04+00:00",
+   "thumbnail": "not set: forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+   "comment_id": "Ugyojwagvm77_dDTWJN4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-04T20:28:49+00:00",
+ "updated": "2026-12-04T20:29:19+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Rise and Fall of Blockbuster Video",
@@ -1626,5 +1716,82 @@
    "The End of an Era"
   ]
  ],
- "thumb_path": "state/jobs/20261204-193935-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261204-193935-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-04T20:28:54+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261204-193935-mo-auto-long.mp4",
+   "title": "The Rise and Fall of Blockbuster Video",
+   "description": "Discover the story of how Blockbuster Video grew into a global rental giant before collapsing under bad management and digital disruption. Learn how a data-driven approach built the empire and how missing the digital shift led to its downfall, leaving just one store left in Bend, Oregon.\n\nChapters\n00:00 The Last Store Standing\n01:27 From Oil to VHS\n03:16 The Logistics Machine\n04:37 Crushing the Competition\n06:14 The Viacom Merger\n07:48 The Digital Blindspot\n09:35 The End of an Era\n\nSources\n• Wikipedia: The Last Blockbuster — https://en.wikipedia.org/wiki/The_Last_Blockbuster\n• Wikipedia: Blockbuster (retailer) — https://en.wikipedia.org/wiki/Blockbuster_(retailer)\n\nAbout this video: narration and images are AI-generated (Kokoro text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#Blockbuster #BusinessHistory #Documentary",
+   "tags": "Blockbuster Video, Rise and Fall of Blockbuster, business history, video rental, business documentary, corporate failure, Netflix vs Blockbuster, retail history, business strategy, company origins, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261204-193935-mo-auto/thumb.jpg",
+   "titles": [
+    "The Rise and Fall of Blockbuster Video",
+    "How Blockbuster Conquered and Lost the Rental Empire",
+    "Inside the Story of Blockbuster's Collapse"
+   ],
+   "pinned_comment": "Did you ever rent a movie from Blockbuster on a Friday night? What is your favorite memory from the store?",
+   "playlist": "Company Origins"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261204-193935-mo-auto-short1.mp4",
+    "title": "When Nintendo Tried to Ban Blockbuster",
+    "description": "How Nintendo tried to ban video game rentals and lost.\n\n▶ Full video: The Rise and Fall of Blockbuster Video\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: The Last Blockbuster\n\n#Shorts #Nintendo #Blockbuster #BusinessHistory",
+    "titles": [
+     "When Nintendo Tried to Ban Blockbuster",
+     "The Nintendo Lawsuit That Built Blockbuster",
+     "How Blockbuster Beat Nintendo in Court"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Rise and Fall of Blockbuster Video”."
+   },
+   {
+    "n": 2,
+    "file": "20261204-193935-mo-auto-short2.mp4",
+    "title": "How Blockbuster Opened A Store Every Day",
+    "description": "How Blockbuster opened a new store every single day.\n\n▶ Full video: The Rise and Fall of Blockbuster Video\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: The Last Blockbuster\n\n#Shorts #Blockbuster #Business #History",
+    "titles": [
+     "How Blockbuster Opened A Store Every Day",
+     "The Strategy That Built Blockbuster",
+     "When Blockbuster Grew Every 24 Hours"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Rise and Fall of Blockbuster Video”."
+   },
+   {
+    "n": 3,
+    "file": "20261204-193935-mo-auto-short3.mp4",
+    "title": "The Day Blockbuster Rejected Netflix",
+    "description": "The fateful meeting that changed entertainment history forever.\n\n▶ Full video: The Rise and Fall of Blockbuster Video\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: The Last Blockbuster\n\n#Shorts #Netflix #Blockbuster #BusinessHistory",
+    "titles": [
+     "The Day Blockbuster Rejected Netflix",
+     385025732296092,
+     "Why Blockbuster Said No to Netflix"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Rise and Fall of Blockbuster Video”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }

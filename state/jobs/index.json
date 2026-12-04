@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:28:49+00:00",
+ "updated": "2026-12-04T20:29:19+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -52,18 +52,93 @@
    "profile": "business",
    "channel": "money-mechanics",
    "title": "The Rise and Fall of Blockbuster Video",
-   "status": "running",
-   "stage": "shorts",
-   "progress": 83,
-   "detail": "Rendering Short 3 of 3",
+   "status": "waiting",
+   "stage": "verify",
+   "progress": 97,
+   "detail": "YouTube is still processing 4 video(s)",
    "created": "2026-12-04T19:39:35+00:00",
-   "updated": "2026-12-04T20:28:49+00:00",
+   "updated": "2026-12-04T20:29:19+00:00",
    "publish": "auto",
    "shorts": 3,
    "long_minutes": 10,
    "thumb": "state/jobs/20261204-193935-mo-auto/thumb.jpg",
-   "long": null,
-   "short_videos": [],
+   "long": {
+    "video_id": "F0IucU_Qf-Q",
+    "url": "https://youtu.be/F0IucU_Qf-Q",
+    "privacy": "public",
+    "requested": "public",
+    "uploaded_at": "2026-12-04T20:29:04+00:00",
+    "thumbnail": "not set: forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "comment_id": "Ugyojwagvm77_dDTWJN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0
+   },
+   "short_videos": [
+    {
+     "n": 1,
+     "video_id": "njrQCfpLWeM",
+     "url": "https://youtube.com/shorts/njrQCfpLWeM",
+     "privacy": "public",
+     "uploaded_at": "2026-12-04T20:29:09+00:00",
+     "title": "When Nintendo Tried to Ban Blockbuster",
+     "related": {
+      "status": "manual_required",
+      "short_id": "njrQCfpLWeM",
+      "long_id": "F0IucU_Qf-Q",
+      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/njrQCfpLWeM/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+      "doc": "https://support.google.com/youtube/answer/14075157"
+     },
+     "playlist": "Company Origins",
+     "comment_id": "UgzXu3JHQLhjN9emazd4AaABAg",
+     "pin": "posted; pin it in Studio (the API can't pin)",
+     "upload_status": "uploaded",
+     "views": 0,
+     "is_short": false
+    },
+    {
+     "n": 2,
+     "video_id": "C-DjzASlTRU",
+     "url": "https://youtube.com/shorts/C-DjzASlTRU",
+     "privacy": "public",
+     "uploaded_at": "2026-12-04T20:29:13+00:00",
+     "title": "How Blockbuster Opened A Store Every Day",
+     "related": {
+      "status": "manual_required",
+      "short_id": "C-DjzASlTRU",
+      "long_id": "F0IucU_Qf-Q",
+      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/C-DjzASlTRU/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+      "doc": "https://support.google.com/youtube/answer/14075157"
+     },
+     "playlist": "Company Origins",
+     "comment_id": "UgyOAbgN9Afu8_CDbrN4AaABAg",
+     "pin": "posted; pin it in Studio (the API can't pin)",
+     "upload_status": "uploaded",
+     "views": 0,
+     "is_short": false
+    },
+    {
+     "n": 3,
+     "video_id": "8b_V-cWdesk",
+     "url": "https://youtube.com/shorts/8b_V-cWdesk",
+     "privacy": "public",
+     "uploaded_at": "2026-12-04T20:29:18+00:00",
+     "title": "The Day Blockbuster Rejected Netflix",
+     "related": {
+      "status": "manual_required",
+      "short_id": "8b_V-cWdesk",
+      "long_id": "F0IucU_Qf-Q",
+      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8b_V-cWdesk/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+      "doc": "https://support.google.com/youtube/answer/14075157"
+     },
+     "playlist": "Company Origins",
+     "comment_id": "UgwnityblwM0VVuJCQ94AaABAg",
+     "pin": "posted; pin it in Studio (the API can't pin)",
+     "upload_status": "uploaded",
+     "views": 0,
+     "is_short": false
+    }
+   ],
    "files": {
     "long": "20261204-193935-mo-auto-long.mp4",
     "shorts": [
@@ -84,8 +159,25 @@
      "message": "images failed (attempt 2/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (be5aa767-b1b5-4652-aa78-fa0766f4c465)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
     }
    ],
-   "warnings": [],
-   "qa": null,
+   "warnings": [
+    "custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+    "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/njrQCfpLWeM/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+    "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/C-DjzASlTRU/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
+    "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8b_V-cWdesk/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save."
+   ],
+   "qa": {
+    "checked": "2026-12-04T20:28:54+00:00",
+    "long": [],
+    "shorts": {
+     "1": [],
+     "2": [],
+     "3": []
+    },
+    "thumbnail": [],
+    "metadata": [],
+    "blocked": [],
+    "passed": true
+   },
    "upload_kit": null
   },
   {
