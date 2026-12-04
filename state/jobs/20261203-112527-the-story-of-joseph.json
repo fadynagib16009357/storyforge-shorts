@@ -12,10 +12,10 @@
  "use_seed": true,
  "passage": "Genesis 37-50",
  "created": "2026-12-03T11:25:27+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -61,7 +61,9 @@
   "[2026-12-04T16:07:38+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vwXe_g4coQE/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
   "[2026-12-04T16:07:42+00:00] Short 3 uploaded: https://youtube.com/shorts/r0fZIDHwYug (public). Related video: manual_required",
   "[2026-12-04T16:07:42+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/r0fZIDHwYug/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
-  "[2026-12-04T16:23:00+00:00] restored saved work files from the previous run"
+  "[2026-12-04T16:23:00+00:00] restored saved work files from the previous run",
+  "[2026-12-04T16:23:06+00:00] publishing verified: ZN8xKuDx-hQ=public, KWVjNybNDUc=public, vwXe_g4coQE=public, r0fZIDHwYug=public",
+  "[2026-12-04T16:23:06+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -114,9 +116,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/KWVjNybNDUc/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
-    "views": 0,
-    "is_short": false
+    "upload_status": "processed",
+    "views": 2,
+    "is_short": true
    },
    {
     "n": 2,
@@ -132,9 +134,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vwXe_g4coQE/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
-    "views": 0,
-    "is_short": false
+    "upload_status": "processed",
+    "views": 1,
+    "is_short": true
    },
    {
     "n": 3,
@@ -150,9 +152,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/r0fZIDHwYug/edit → 'Related video' → choose “The Story of Joseph: From the Pit to the Palace (Genesis 37–50)” (https://youtu.be/ZN8xKuDx-hQ) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
-    "views": 0,
-    "is_short": false
+    "upload_status": "processed",
+    "views": 2,
+    "is_short": true
    }
   ],
   "long": {
@@ -162,11 +164,11 @@
    "requested": "public",
    "uploaded_at": "2026-12-04T16:07:26+00:00",
    "thumbnail": "set",
-   "upload_status": "uploaded",
-   "views": 0
+   "upload_status": "processed",
+   "views": 1
   }
  },
- "updated": "2026-12-04T16:23:00+00:00",
+ "updated": "2026-12-04T16:23:06+00:00",
  "plan": {
   "title": "The Story of Joseph: From the Pit to the Palace",
   "logline": "Betrayed by his brothers, sold as a slave and forgotten in prison, Joseph rises to rule Egypt and chooses forgiveness (Genesis 37–50).",
@@ -1856,5 +1858,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
