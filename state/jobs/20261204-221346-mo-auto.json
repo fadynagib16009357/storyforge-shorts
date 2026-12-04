@@ -17,2258 +17,1712 @@
  "script": "",
  "created": "2026-12-04T22:13:46+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 2,
- "detail": "Writing: short 0",
+ "stage": "images",
+ "progress": 25,
+ "detail": "Generating images: 24/67",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-04T22:13:46+00:00] job created for money-mechanics: auto (business, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-04T22:15:24+00:00] topic chosen automatically: How Tupperware Conquered the American Kitchen"
+  "[2026-12-04T22:15:24+00:00] topic chosen automatically: How Tupperware Conquered the American Kitchen",
+  "[2026-12-04T22:20:02+00:00] plan ready: 'How Tupperware Conquered the American Kitchen', 7 chapters, 74 scenes, 1338 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "834208885"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T22:19:19+00:00",
+ "updated": "2026-12-04T22:20:45+00:00",
  "topic_auto": true,
- "plan_steps": {
-  "research": {
-   "text": "(Wikipedia unavailable: research request failed: https://en.wikipedia.org/w/api.php: HTTP 429)",
-   "sources": []
-  },
-  "outline": {
-   "title": "How Tupperware Conquered the American Kitchen",
-   "logline": "Discover how a clever chemical engineer and a pioneering saleswoman turned plastic bowls into a cultural phenomenon.",
-   "source": "Historical business archives and biographical records",
-   "characters": [
-    {
-     "id": "earl_tupper",
-     "name": "Earl Tupper",
-     "look": "A middle-aged man with a slicked-back dark hair, wearing a sharp 1940s business suit, holding a plastic container in a brightly lit workshop."
-    },
-    {
-     "id": "brownie_wise",
-     "name": "Brownie Wise",
-     "look": "A charismatic woman in a 1950s colorful dress with styled blonde hair, smiling while speaking to a group of women in a living room."
-    }
-   ],
-   "style_extra": "Mid-century modern aesthetic, warm interior lighting, vibrant pastel colors, cinematic film grain, 1950s promotional photography style.",
-   "chapters": [
-    {
-     "title": "The Wonder Seal",
-     "summary": "Earl Tupper invents a flexible plastic seal inspired by paint cans, but initially fails to sell it in stores.",
-     "key_points": [
-      "Earl Tupper extracts a purified form of polyethylene from crude oil waste.",
-      "He creates the 'wonder seal' inspired by paint can lids, making plastic airtight and watertight.",
-      "Department store shoppers ignore the strange plastic bowls sitting lifelessly on shelves."
-     ],
-     "words": 220
-    },
-    {
-     "title": "The Party Revolution",
-     "summary": "Brownie Wise introduces the home party method, demonstrating the burping seal directly to housewives.",
-     "key_points": [
-      "Brownie Wise successfully sells Tupperware through direct home demonstrations in Florida.",
-      "She invites women into homes to see, touch, and test the leak-proof seal themselves.",
-      "Tupper notices her incredible sales figures and brings her on to lead the company's sales division."
-     ],
-     "words": 220
-    },
-    {
-     "title": "Empowering Women",
-     "summary": "Tupperware parties become a rare avenue for mid-century women to earn independent income and build communities.",
-     "key_points": [
-      "Thousands of housewives become dealers and managers, gaining financial independence.",
-      "The home party model fosters deep social connections and product trust.",
-      "Sales skyrocket as word of mouth spreads across American suburbs."
-     ],
-     "words": 215
-    },
-    {
-     "title": "The Corporate Split",
-     "summary": "Tensions rise between the inventorEarl Tupper and the marketing mastermind Brownie Wise, leading to a dramatic falling out.",
-     "key_points": [
-      "Earl Tupper prefers quiet manufacturing and resents Brownie Wise's rising public fame.",
-      "Wise appears on magazine covers and builds an independent cult of personality around her sales force.",
-      "Tupper fires Wise and abruptly sells the company, cutting her out entirely."
-     ],
-     "words": 215
-    },
-    {
-     "title": "Global Household Staple",
-     "summary": "Under new corporate ownership, Tupperware expands internationally, cementing its place in global pop culture.",
-     "key_points": [
-      "The brand removes its products from retail stores entirely, relying solely on the party plan.",
-      "Tupperware becomes a household synonym for food storage across multiple continents.",
-      "The iconic pastel designs fill kitchen cabinets worldwide."
-     ],
-     "words": 215
-    },
-    {
-     "title": "Changing Times",
-     "summary": "As more women enter the traditional workforce, the classic home party model faces declining attendance.",
-     "key_points": [
-      "Dual-income households mean fewer homemakers are available to host daytime parties.",
-      "Competitors introduce cheaper plastic containers in retail supermarkets.",
-      "Tupperware struggles to adapt its distribution model to modern consumer habits."
-     ],
-     "words": 215
-    },
-    {
-     "title": "The Ultimate Legacy",
-     "summary": "Tupperware's rise and fall offers a timeless lesson on the power of experiential marketing and community building.",
-     "key_points": [
-      "The brand proves that experiential marketing often outperforms traditional retail advertising.",
-      "Earl Tupper provided the innovation, but Brownie Wise unlocked human connection.",
-      "Subscribe for more untold business stories that shaped our modern world."
-     ],
-     "words": 200
-    }
-   ],
-   "shorts": [
-    {
-     "angle": "Why department stores failed to sell Tupperware",
-     "hook": "Why did a revolutionary invention completely fail when placed on standard store shelves?"
-    },
-    {
-     "angle": "The genius of the burping seal",
-     "hook": "This simple plastic lid changed how families stored food forever."
-    },
-    {
-     "angle": "The bitter fallout between Tupper and Wise",
-     "hook": "The mastermind behind Tupperware's success was erased from history by the founder."
-    }
-   ],
-   "thumbnail": {
-    "visual": "A vintage pastel-colored plastic container opening with a glowing light emerging from inside, set on a warm retro kitchen counter.",
-    "text": "The Plastic Empire",
-    "chars": [
-     "earl_tupper",
-     "brownie_wise"
+ "plan": {
+  "title": "How Tupperware Conquered the American Kitchen",
+  "logline": "Discover how a clever chemical engineer and a pioneering saleswoman turned plastic bowls into a cultural phenomenon.",
+  "source": "Historical business archives and biographical records",
+  "characters": [
+   {
+    "id": "earl_tupper",
+    "name": "Earl Tupper",
+    "look": "A middle-aged man with a slicked-back dark hair, wearing a sharp 1940s business suit, holding a plastic container in a brightly lit workshop."
+   },
+   {
+    "id": "brownie_wise",
+    "name": "Brownie Wise",
+    "look": "A charismatic woman in a 1950s colorful dress with styled blonde hair, smiling while speaking to a group of women in a living room."
+   }
+  ],
+  "style_extra": "Mid-century modern aesthetic, warm interior lighting, vibrant pastel colors, cinematic film grain, 1950s promotional photography style.",
+  "chapters": [
+   {
+    "title": "The Wonder Seal",
+    "scenes": [
+     {
+      "text": "In a cramped Detroit lab, a spark of curiosity turned crude oil waste into the promise of a kitchen breakthrough.",
+      "scripture": "",
+      "intro": "",
+      "visual": "a dimly lit Detroit workshop, Earl standing beside a metal table, holding a translucent plastic container, bright overhead lamp, Detroit workshop, 1940s, late afternoon, industrial ambience, wide establishing shot",
+      "environment": "Detroit workshop, 1940s, late afternoon, industrial ambience",
+      "composition": "wide establishing shot",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Earl Tupper isolates a purified form of polyethylene, extracting it from the oily residue left by refineries.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Earl adjusting a glass distillation apparatus, amber liquid swirling, vapor rising, scientific instruments on the bench, workshop interior, harsh white light, 1940s equipment, medium shot over the shoulder",
+      "environment": "workshop interior, harsh white light, 1940s equipment",
+      "composition": "medium shot over the shoulder",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "He melts the polymer, pours it into thin sheets, and watches the material harden into a clear, flexible film.",
+      "scripture": "",
+      "intro": "",
+      "visual": "close‑up of molten polymer flowing into a flat mold, glowing orange, hands guiding the pour, factory floor, bright overhead lights, heat haze",
+      "environment": "factory floor, bright overhead lights, heat haze",
+      "composition": "close‑up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "A rusted paint can lid catches his eye, its rubbery rim snapping shut—an idea for an airtight seal.",
+      "scripture": "",
+      "intro": "",
+      "visual": "rusted metal paint can on a workbench, lid lifted to reveal a rubbery sealing edge, Earl’s hand reaching, workbench area, midday sun through a window, dust motes, over‑the‑shoulder",
+      "environment": "workbench area, midday sun through a window, dust motes",
+      "composition": "over‑the‑shoulder",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Earl engineers a matching lip on his plastic bowl, letting it flex and lock, keeping air and water out.",
+      "scripture": "",
+      "intro": "",
+      "visual": "prototype bowl with a flexible lip, being pressed to demonstrate the snap‑tight seal, side view, bench with tools, soft daylight, shadows, medium shot",
+      "environment": "bench with tools, soft daylight, shadows",
+      "composition": "medium shot",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "The first 'wonder seal' bowls roll off the assembly line, their glossy surfaces gleaming under fluorescent lights.",
+      "scripture": "",
+      "intro": "",
+      "visual": "assembly line in a factory, rows of bowls moving on a conveyor, overhead fluorescent lighting reflecting off surfaces, industrial factory, late afternoon, humming machinery, wide establishing shot",
+      "environment": "industrial factory, late afternoon, humming machinery",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Earl delivers the bowls to a downtown department store, arranging them in a polished glass display.",
+      "scripture": "",
+      "intro": "",
+      "visual": "store window display, polished glass case holding a stack of the new bowls, elegant lighting highlighting their sheen, downtown department store, early evening, street lights outside, wide shot",
+      "environment": "downtown department store, early evening, street lights outside",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Shoppers pause, stare at the strange plastic, then move on—no one sees a reason to buy them.",
+      "scripture": "",
+      "intro": "",
+      "visual": "mid‑century shoppers in modest attire walking past the display, heads turned away, indistinct silhouettes, store interior, ambient chatter, soft lighting, medium shot",
+      "environment": "store interior, ambient chatter, soft lighting",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "sad",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "A sales clerk sighs, noting the half‑empty shelves, while the bowls sit untouched throughout the day.",
+      "scripture": "",
+      "intro": "",
+      "visual": "sales clerk at a wooden counter, checking inventory notebook, shelves with a few empty spots where bowls should be, store backroom, fluorescent light, quiet ambience, over‑the‑shoulder",
+      "environment": "store backroom, fluorescent light, quiet ambience",
+      "composition": "over‑the‑shoulder",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Undeterred, Earl returns to his workshop, convinced the seal itself could convince consumers to embrace the new container.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Earl back in his workshop, focused expression, blueprint sketches scattered, a lone bowl on the table, workshop, late night, lone desk lamp casting shadows, close‑up on face and bowl",
+      "environment": "workshop, late night, lone desk lamp casting shadows",
+      "composition": "close‑up on face and bowl",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Earl refines the polymer blend, making the seal softer, so it clicks firmly yet releases with a gentle press.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Earl testing a bowl, pressing the seal, it clicks softly, close‑up of his hands, workbench, daylight through window, occasional spark from equipment",
+      "environment": "workbench, daylight through window, occasional spark from equipment",
+      "composition": "close‑up",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "He prints a simple label—'Airtight Plastic Bowl'—hoping a clear promise would catch a shopper’s eye.",
+      "scripture": "",
+      "intro": "",
+      "visual": "simple paper label with black  'Airtight Plastic Bowl' being affixed to a bowl, sunlight through window, workshop table, morning light, printing press in background, medium shot",
+      "environment": "workshop table, morning light, printing press in background",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "The bowls remain unsold, but the sealed design proves that plastic can keep food fresh longer than glass.",
+      "scripture": "",
+      "intro": "",
+      "visual": "bowl filled with fresh fruit, steam rising, sealed lid showing no condensation, contrasted with a glass bowl nearby, kitchen countertop, bright daylight, steam effect, side‑by‑side comparison shot",
+      "environment": "kitchen countertop, bright daylight, steam effect",
+      "composition": "side‑by‑side comparison shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "The Party Revolution",
+    "scenes": [
+     {
+      "text": "Earl Tupper had a revolutionary plastic bowl. But traditional stores failed to sell it because customers did not understand the flexible, airtight lid.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A sleek plastic bowl resting on a dusty wooden shelf inside a quiet, empty hardware store., Dimly lit retail interior, daytime, quiet., close-up",
+      "environment": "Dimly lit retail interior, daytime, quiet.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The turning point arrived from an unexpected place in Florida. A single mother named Brownie Wise discovered a brilliant way to demonstrate the product.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouette of a woman looking out a sunlit suburban window toward a palm tree., Florida home interior, bright afternoon sunlight., medium shot",
+      "environment": "Florida home interior, bright afternoon sunlight.",
+      "composition": "medium shot",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Instead of shelves, Brownie used living rooms. She invited neighborhood women over for coffee, conversation, and a hands-on look at the plastic containers.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A brightly colored plastic container sitting on a polished wooden coffee table surrounded by empty chairs., Cozy 1950s living room, warm indoor lighting., wide establishing shot",
+      "environment": "Cozy 1950s living room, warm indoor lighting.",
+      "composition": "wide establishing shot",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Guests could touch the material and test the flexibility themselves. They learned how the unique seal locked in freshness and kept food from spilling.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Hands holding a translucent plastic bowl, pressing down firmly on the center of the lid., Bright living room, daytime., close-up",
+      "environment": "Bright living room, daytime.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Brownie showed them the signature burping sound. When pressed, the lid released air with a soft pop that proved the container was completely airtight.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A stylized close-up of a plastic lid edge sealing tightly against the rim of a bowl., Bright kitchen counter, daytime.",
+      "environment": "Bright kitchen counter, daytime.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Housewives were captivated. The gathering was part social event and part product showcase, turning ordinary household chores into an engaging group activity.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Several colorful plastic tumblers and bowls arranged neatly on a lace tablecloth., Sunlit dining room table, afternoon., medium shot",
+      "environment": "Sunlit dining room table, afternoon.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Sales skyrocketed. Brownie's home demonstration method moved more inventory in a single party than standard hardware stores sold in months.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An open order pad resting on a desk next to a fountain pen and a stack of coins., Home office, daytime., close-up",
+      "environment": "Home office, daytime.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Reports of these incredible sales figures reached Earl Tupper's headquarters. He realized his product had finally found its true voice.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A middle-aged man in a sharp suit examining financial papers under a warm desk lamp., Corporate office, late afternoon., over-the-shoulder",
+      "environment": "Corporate office, late afternoon.",
+      "composition": "over-the-shoulder",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Tupper made a bold decision. He pulled the plastic wonders off store shelves entirely, committing his entire business to the home party model.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A wooden sign reading closed hanging on a glass storefront door., City street, overcast day., medium shot",
+      "environment": "City street, overcast day.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "He brought Brownie Wise directly to the executive offices, putting her in charge of the entire sales division to spread her parties nationwide.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouette of a woman walking down a long, polished corporate hallway toward a bright doorway., Modern office building interior, bright daylight., wide shot",
+      "environment": "Modern office building interior, bright daylight.",
+      "composition": "wide shot",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Empowering Women",
+    "scenes": [
+     {
+      "text": "Across American suburbs, a quiet revolution bloomed in suburban living rooms, far away from traditional corporate offices.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A suburban house exterior during a sunny afternoon with mid-century sedans parked on the driveway., Sunny suburban street, daytime, clear sky., wide establishing shot",
+      "environment": "Sunny suburban street, daytime, clear sky.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Brownie Wise unlocked a rare avenue for mid-century women to earn independent income and build powerful communities.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouette of a woman holding a stack of colorful plastic bowls near a brightly lit window., Mid-century suburban living room, warm afternoon light., medium shot",
+      "environment": "Mid-century suburban living room, warm afternoon light.",
+      "composition": "medium shot",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Thousands of housewives stepped up to become dealers and managers, gaining unprecedented financial independence.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A close-up of a woman's hands counting paper dollar bills on a polished wooden kitchen table., Bright kitchen interior, daytime, domestic props.",
+      "environment": "Bright kitchen interior, daytime, domestic props.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "The home party model fostered deep social connections. Neighbors gathered not just to shop, but to share lives.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Silhouettes of women sitting in a circle on living room armchairs, engaged in conversation., Living room interior, warm lamp lighting, evening., wide shot",
+      "environment": "Living room interior, warm lamp lighting, evening.",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Product trust grew naturally. Women saw the airtight seals demonstrated live, right before their very eyes.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A pair of hands snapping a plastic lid onto a bright pastel container on a coffee table., Cozy living room, soft indoor lighting., close-up",
+      "environment": "Cozy living room, soft indoor lighting.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "Sales skyrocketed as word of mouth spread rapidly from street to street across the growing American suburbs.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A stack of colorful plastic bowls sitting on a polished countertop reflecting afternoon sunlight., Mid-century kitchen, bright natural light., medium shot",
+      "environment": "Mid-century kitchen, bright natural light.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Managers built their own local teams, creating small business empires from their own kitchen tables.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An open notebook filled with handwritten sales figures and lists of names next to a pen., Wooden desk, indoor lighting, daytime., over-the-shoulder",
+      "environment": "Wooden desk, indoor lighting, daytime.",
+      "composition": "over-the-shoulder",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "For many women, this was their very first taste of earning money entirely on their own terms.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A woman's silhouette walking toward a suburban front door holding a catalog case., Front porch, golden hour sunlight., wide shot",
+      "environment": "Front porch, golden hour sunlight.",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Brownie proved that women understood the product best, because they were the ones running the American kitchen.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A collection of colorful pastel containers neatly organized on wooden kitchen shelves., Mid-century kitchen pantry, bright and clean., medium shot",
+      "environment": "Mid-century kitchen pantry, bright and clean.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The Tupperware party transformed from a clever sales trick into a massive cultural movement.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A vintage suburban home lit warmly from within as twilight falls across the neighborhood., Suburban street, dusk, glowing windows., wide establishing shot",
+      "environment": "Suburban street, dusk, glowing windows.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "The Corporate Split",
+    "scenes": [
+     {
+      "text": "Inside a quiet manufacturing plant, Earl Tupper watched the profits climb, but resentment grew just as fast.",
+      "visual": "A silhouette of a man in a business suit standing before rows of heavy industrial plastic molding machinery., Dimly lit industrial factory floor at dusk, heavy machinery and plastic molds., Wide establishing shot",
+      "environment": "Dimly lit industrial factory floor at dusk, heavy machinery and plastic molds.",
+      "composition": "Wide establishing shot",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "He preferred the solitary mechanics of molding plastic. He deeply resented the rising public fame of his top executive.",
+      "visual": "A close-up of a hand turning a steel valve on a large industrial machine, surrounded by shadows., Industrial factory floor, evening, metallic textures and shadows., Close-up",
+      "environment": "Industrial factory floor, evening, metallic textures and shadows.",
+      "composition": "Close-up",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Brownie Wise was everywhere. She beamed from the glossy covers of national magazines, captivating millions of American homemakers.",
+      "visual": "A stack of vintage 1950s lifestyle magazines resting on a polished wooden mid-century coffee table., Bright suburban living room, afternoon sunlight streaming through venetian blinds., Medium shot",
+      "environment": "Bright suburban living room, afternoon sunlight streaming through venetian blinds.",
+      "composition": "Medium shot",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "She built an independent cult of personality around her vast sales force, making herself the true face of the brand.",
+      "visual": "A charismatic woman in a colorful 1950s dress speaking passionately to an enthusiastic audience of women., Bright suburban living room filled with cheerful attendees, daytime., Medium establishing shot",
+      "environment": "Bright suburban living room filled with cheerful attendees, daytime.",
+      "composition": "Medium establishing shot",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "To Tupper, the company was his invention. He could not tolerate sharing the spotlight with a subordinate he had hired.",
+      "visual": "A silhouette of a man staring intensely out of a large factory office window overlooking the production yard., Private executive office, late afternoon, heavy wooden blinds casting striped shadows., Over-the-shoulder shot",
+      "environment": "Private executive office, late afternoon, heavy wooden blinds casting striped shadows.",
+      "composition": "Over-the-shoulder shot",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "The ideological collision reached its breaking point. Tensions escalated from quiet friction into open hostility between the two founders.",
+      "visual": "A closed heavy wooden office door with frosted glass, illuminated by a harsh hallway light., Corporate office corridor, evening, quiet and desolate., Low angle shot",
+      "environment": "Corporate office corridor, evening, quiet and desolate.",
+      "composition": "Low angle shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "urgent",
+      "sfx": "creak"
+     },
+     {
+      "text": "Without warning, Earl Tupper took decisive action. He fired Brownie Wise, abruptly severing her from the empire she helped build.",
+      "visual": "A fountain pen resting on top of a typed formal termination document on a dark mahogany desk., Executive office desk, indoor lighting, tense atmosphere., Close-up",
+      "environment": "Executive office desk, indoor lighting, tense atmosphere.",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "Her name was erased from executive records, and she received no share of the immense wealth she had single-handedly generated.",
+      "visual": "An empty modern corporate boardroom table reflecting the sterile fluorescent ceiling lights above., Corporate boardroom, night, cold and impersonal., Wide shot",
+      "environment": "Corporate boardroom, night, cold and impersonal.",
+      "composition": "Wide shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "sad",
+      "sfx": "none"
+     },
+     {
+      "text": "Having purged his greatest asset, Tupper made one final, shocking move. He sold the entire company to Rexall for a fortune.",
+      "visual": "A heavy corporate handshake depicted only through the silhouette of two suited arms meeting in a boardroom., Corporate office, bright fluorescent lighting, high-stakes atmosphere., Medium shot",
+      "environment": "Corporate office, bright fluorescent lighting, high-stakes atmosphere.",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Tupper walked away a multi-millionaire, leaving his brilliant marketing mastermind entirely cut out of the historic corporate buyout.",
+      "visual": "A vintage luxury car driving away down a long suburban road, disappearing into the distance at dusk., Suburban highway, late afternoon, open road., Wide establishing shot",
+      "environment": "Suburban highway, late afternoon, open road.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "drone"
+     }
+    ]
+   },
+   {
+    "title": "Global Household Staple",
+    "scenes": [
+     {
+      "text": "Under new corporate ownership, the company expanded its reach, leaning heavily into the direct sales model that Brownie Wise built.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouette of a store manager locking glass double doors of a brightly lit retail shop at dusk., Modern storefront exterior, evening, streetlights beginning to glow., wide establishing shot",
+      "environment": "Modern storefront exterior, evening, streetlights beginning to glow.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "door"
+     },
+     {
+      "text": "Every single bowl and container vanishes from traditional stores. Retail is out, and direct selling stands completely alone.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Empty wooden store shelves with soft warm light casting long shadows across the aisle., Interior of a closed retail shop, quiet and still., medium shot",
+      "environment": "Interior of a closed retail shop, quiet and still.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Relying solely on the proven party plan, the business model bypasses traditional middlemen to reach buyers directly.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A woman's hands arranging colorful plastic bowls on a polished wooden dining table., A warm suburban dining room, afternoon sunlight streaming through sheer curtains., close-up",
+      "environment": "A warm suburban dining room, afternoon sunlight streaming through sheer curtains.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "This person-to-person method sparks an extraordinary wave of momentum across the American market and beyond.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Silhouettes of cheerful people gathered around a living room table, talking and laughing., Cozy mid-century living room, warm lamp lighting., wide shot",
+      "environment": "Cozy mid-century living room, warm lamp lighting.",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "International expansion soon follows. The brand crosses oceans, entering households in Europe, Asia, and Latin America.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An old-fashioned metal globe spinning slowly on a wooden desk near a window., A study room, afternoon light filtering through blinds., medium close-up",
+      "environment": "A study room, afternoon light filtering through blinds.",
+      "composition": "medium close-up",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Language barriers matter little when the demonstration is universal. Snap the lid, burp the air, and seal the freshness.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A pair of hands pressing down on a bright pastel lid, sealing a round plastic container., A clean kitchen countertop, bright daylight., close-up",
+      "environment": "A clean kitchen countertop, bright daylight.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Tupperware quickly transforms into a universal household synonym for food storage across multiple continents.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A tall stack of colorful plastic bowls sitting neatly on a pristine kitchen counter., Bright modern kitchen, morning light., medium shot",
+      "environment": "Bright modern kitchen, morning light.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "The iconic pastel designs begin to fill kitchen cabinets worldwide, creating a unified global aesthetic for home cooks.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Open wooden kitchen cabinet shelves lined with neat rows of mint green, soft pink, and pale yellow containers., Bright kitchen interior, indoor lighting., straight-on medium shot",
+      "environment": "Bright kitchen interior, indoor lighting.",
+      "composition": "straight-on medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Sales soar as millions of hosts and dealers champion the lightweight, virtually unbreakable seal in their local communities.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouette of a person holding up a clear plastic bowl toward a bright window., Sunlit suburban kitchen, afternoon., low angle shot",
+      "environment": "Sunlit suburban kitchen, afternoon.",
+      "composition": "low angle shot",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Cementing its place in global pop culture, the brand proves that a simple plastic container can conquer the world.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A bright pastel container resting on a sleek table, glowing under a soft spotlight in an exhibition space., Clean minimalist studio, dark background, dramatic warm lighting., wide shot",
+      "environment": "Clean minimalist studio, dark background, dramatic warm lighting.",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Changing Times",
+    "scenes": [
+     {
+      "text": "The American workforce is changing rapidly. More women step into traditional careers outside the home, altering the rhythm of daily life.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouette of a woman walking past a modern office building exterior., Urban street, bright morning daylight, glass and steel architecture., Wide establishing shot",
+      "environment": "Urban street, bright morning daylight, glass and steel architecture.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "This shift hits the classic home party model directly. Fewer homemakers are available to host daytime gatherings across neighborhoods.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An empty suburban living room with chairs arranged in a circle, bathed in soft afternoon light., Suburban home interior, daylight, quiet atmosphere., Medium shot",
+      "environment": "Suburban home interior, daylight, quiet atmosphere.",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "Attendance drops steadily year after year. The social engine that built the brand begins to stall out.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A calendar hanging on a kitchen wall with many canceled dates marked in red ink., Quiet kitchen, indoor lighting., Close-up",
+      "environment": "Quiet kitchen, indoor lighting.",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "sad",
+      "sfx": "tick"
+     },
+     {
+      "text": "At the same time, new competitors emerge. They bypass the home party entirely and head straight to retail stores.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Rows of colorful plastic containers stacked neatly on bright supermarket shelves., Grocery store aisle, fluorescent lighting., Medium shot",
+      "environment": "Grocery store aisle, fluorescent lighting.",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Supermarket competitors introduce cheaper plastic containers. Shoppers find them easily during routine grocery trips without any sales pitch.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A shopping cart filled with plastic goods near a checkout counter., Supermarket interior, bright retail lighting., Over-the-shoulder",
+      "environment": "Supermarket interior, bright retail lighting.",
+      "composition": "Over-the-shoulder",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Tupperware struggles to adapt its distribution model. Management holds tightly to the direct sales approach that worked in the past.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A vintage telephone resting on a wooden desk next to unopened corporate mail., Office interior, dim lighting, mid-century decor., Close-up",
+      "environment": "Office interior, dim lighting, mid-century decor.",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "phone"
+     },
+     {
+      "text": "Modern consumer habits favor convenience and retail availability. The iconic brand finds itself reacting too slowly to the new market.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A blurred silhouette of a person walking past a storefront window display at dusk., City sidewalk, evening light, street lamps glowing., Wide shot",
+      "environment": "City sidewalk, evening light, street lamps glowing.",
+      "composition": "Wide shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "soft",
+      "sfx": "wind"
+     },
+     {
+      "text": "Exclusive party hosts face shrinking guest lists. The community network that once guaranteed massive sales encounters serious friction.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A stack of invitation cards resting on a polished wooden table., Living room, soft indoor lighting., Close-up",
+      "environment": "Living room, soft indoor lighting.",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "sad",
+      "sfx": "none"
+     },
+     {
+      "text": "Retail store shelves become crowded with alternative brands. Consumers now expect plasticware to be an everyday, disposable grocery item.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Transparent plastic storage bins stacked high in a brightly lit warehouse., Industrial warehouse, cool overhead lighting., Wide establishing shot",
+      "environment": "Industrial warehouse, cool overhead lighting.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The company faces a defining crossroads. Clinging to tradition no longer guarantees survival in a rapidly modernizing retail landscape.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A crossroads signpost silhouetted against a cloudy evening sky., Rural roadside, overcast dusk, open field., Low angle",
+      "environment": "Rural roadside, overcast dusk, open field.",
+      "composition": "Low angle",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "boom"
+     }
+    ]
+   },
+   {
+    "title": "The Ultimate Legacy",
+    "scenes": [
+     {
+      "text": "The story of Tupperware leaves behind a permanent mark on how the modern world sells everyday goods.",
+      "intro": "",
+      "scripture": "",
+      "visual": "A silhouette of a vintage plastic container resting on a polished wooden table in a dimly lit room., A quiet room, afternoon light, dust motes in the air., Close-up shot focused on the container.",
+      "environment": "A quiet room, afternoon light, dust motes in the air.",
+      "composition": "Close-up shot focused on the container.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Earl Tupper brought the brilliant scientific innovation of airtight, flexible plastic to American households.",
+      "intro": "",
+      "scripture": "",
+      "visual": "A pair of hands holding a pristine plastic container in a brightly lit workshop filled with tools., A clean workshop with metal shelves and equipment, daytime., Medium shot focusing on the product demonstration.",
+      "environment": "A clean workshop with metal shelves and equipment, daytime.",
+      "composition": "Medium shot focusing on the product demonstration.",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "His clever engineering created the famous burping seal that kept food fresh far longer than before.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Hands pressing down on the lid of a colorful plastic bowl on a wooden kitchen counter., A tidy mid-century kitchen, warm interior lighting., Over-the-shoulder shot.",
+      "environment": "A tidy mid-century kitchen, warm interior lighting.",
+      "composition": "Over-the-shoulder shot.",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Yet the ingenious invention alone sat on store shelves, completely ignored by traditional retail buyers.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Empty wooden shelves in a classic 1950s storefront, viewed from a distance., A quiet dusty store interior, afternoon light., Wide establishing shot.",
+      "environment": "A quiet dusty store interior, afternoon light.",
+      "composition": "Wide establishing shot.",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Without Brownie Wise, the wonder bowls might have faded away as a failed commercial experiment.",
+      "intro": "",
+      "scripture": "",
+      "visual": "A vintage suburban home exterior surrounded by trimmed hedges under a clear blue sky., A quiet residential street, bright daylight., Wide exterior shot.",
+      "environment": "A quiet residential street, bright daylight.",
+      "composition": "Wide exterior shot.",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "She saw past the retail deadlock and pulled the product from stores entirely to pioneer direct selling.",
+      "intro": "",
+      "scripture": "",
+      "visual": "A wooden display table featuring various vintage plastic kitchen items in an empty showroom., A sunlit room with hardwood floors., Medium shot.",
+      "environment": "A sunlit room with hardwood floors.",
+      "composition": "Medium shot.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Brownie unlocked the profound power of human connection through the home party business model.",
+      "intro": "",
+      "scripture": "",
+      "visual": "A silhouette of a woman speaking to a group of seated guests in a living room., A cozy living room filled with mid-century furniture and lamps., Medium shot.",
+      "environment": "A cozy living room filled with mid-century furniture and lamps.",
+      "composition": "Medium shot.",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "She proved that experiential marketing often outperforms expensive traditional retail advertising every single time.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Hands passing a bright plastic bowl from person to person around a crowded coffee table., A brightly lit living room, afternoon., Close-up action shot.",
+      "environment": "A brightly lit living room, afternoon.",
+      "composition": "Close-up action shot.",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Customers did not just buy a container; they bought an experience, a community, and shared purpose.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Silhouettes of people gathered closely together in conversation inside a warmly lit home., An inviting suburban living room, evening light., Wide silhouette shot.",
+      "environment": "An inviting suburban living room, evening light.",
+      "composition": "Wide silhouette shot.",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "The legacy of Tupperware teaches us that building a passionate community remains the ultimate business advantage.",
+      "intro": "",
+      "scripture": "",
+      "visual": "A collection of colorful vintage plastic bowls stacked neatly on a clean kitchen counter., A bright modern kitchen with wooden cabinets., Medium shot.",
+      "environment": "A bright modern kitchen with wooden cabinets.",
+      "composition": "Medium shot.",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Subscribe for more untold business stories that shaped our modern world.",
+      "intro": "",
+      "scripture": "",
+      "visual": "A classic old wooden desk with an open notebook and a vintage fountain pen resting on top., A quiet study room, soft warm lighting., Close-up shot.",
+      "environment": "A quiet study room, soft warm lighting.",
+      "composition": "Close-up shot.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
     ]
    }
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "Why department stores failed to sell Tupperware",
+    "hook": "Why did a revolutionary invention completely fail when placed on standard store shelves?"
+   },
+   {
+    "angle": "The genius of the burping seal",
+    "hook": "This simple plastic lid changed how families stored food forever."
+   },
+   {
+    "angle": "The bitter fallout between Tupper and Wise",
+    "hook": "The mastermind behind Tupperware's success was erased from history by the founder."
+   }
+  ],
+  "thumbnail": {
+   "visual": "A vintage pastel-colored plastic container opening with a glowing light emerging from inside, set on a warm retro kitchen counter.",
+   "text": "THE PLASTIC EMPIRE",
+   "chars": [
+    "earl_tupper",
+    "brownie_wise"
+   ]
   },
-  "chapter_0": [
-   {
-    "text": "In a cramped Detroit lab, a spark of curiosity turned crude oil waste into the promise of a kitchen breakthrough.",
-    "scripture": "",
-    "intro": "",
-    "visual": "a dimly lit Detroit workshop, Earl standing beside a metal table, holding a translucent plastic container, bright overhead lamp",
-    "environment": "Detroit workshop, 1940s, late afternoon, industrial ambience",
-    "composition": "wide establishing shot",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "pan_right",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Earl Tupper isolates a purified form of polyethylene, extracting it from the oily residue left by refineries.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Earl adjusting a glass distillation apparatus, amber liquid swirling, vapor rising, scientific instruments on the bench",
-    "environment": "workshop interior, harsh white light, 1940s equipment",
-    "composition": "medium shot over the shoulder",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "He melts the polymer, pours it into thin sheets, and watches the material harden into a clear, flexible film.",
-    "scripture": "",
-    "intro": "",
-    "visual": "close‑up of molten polymer flowing into a flat mold, glowing orange, hands guiding the pour",
-    "environment": "factory floor, bright overhead lights, heat haze",
-    "composition": "close‑up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "A rusted paint can lid catches his eye, its rubbery rim snapping shut—an idea for an airtight seal.",
-    "scripture": "",
-    "intro": "",
-    "visual": "rusted metal paint can on a workbench, lid lifted to reveal a rubbery sealing edge, Earl’s hand reaching",
-    "environment": "workbench area, midday sun through a window, dust motes",
-    "composition": "over‑the‑shoulder",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "tilt_up",
-    "delivery": "intrigue",
-    "sfx": "click"
-   },
-   {
-    "text": "Earl engineers a matching lip on his plastic bowl, letting it flex and lock, keeping air and water out.",
-    "scripture": "",
-    "intro": "",
-    "visual": "prototype bowl with a flexible lip, being pressed to demonstrate the snap‑tight seal, side view",
-    "environment": "bench with tools, soft daylight, shadows",
-    "composition": "medium shot",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "snap"
-   },
-   {
-    "text": "The first 'wonder seal' bowls roll off the assembly line, their glossy surfaces gleaming under fluorescent lights.",
-    "scripture": "",
-    "intro": "",
-    "visual": "assembly line in a factory, rows of bowls moving on a conveyor, overhead fluorescent lighting reflecting off surfaces",
-    "environment": "industrial factory, late afternoon, humming machinery",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "hum"
-   },
-   {
-    "text": "Earl delivers the bowls to a downtown department store, arranging them in a polished glass display.",
-    "scripture": "",
-    "intro": "",
-    "visual": "store window display, polished glass case holding a stack of the new bowls, elegant lighting highlighting their sheen",
-    "environment": "downtown department store, early evening, street lights outside",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Shoppers pause, stare at the strange plastic, then move on—no one sees a reason to buy them.",
-    "scripture": "",
-    "intro": "",
-    "visual": "mid‑century shoppers in modest attire walking past the display, heads turned away, indistinct silhouettes",
-    "environment": "store interior, ambient chatter, soft lighting",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "sad",
-    "sfx": "footsteps"
-   },
-   {
-    "text": "A sales clerk sighs, noting the half‑empty shelves, while the bowls sit untouched throughout the day.",
-    "scripture": "",
-    "intro": "",
-    "visual": "sales clerk at a wooden counter, checking inventory notebook, shelves with a few empty spots where bowls should be",
-    "environment": "store backroom, fluorescent light, quiet ambience",
-    "composition": "over‑the‑shoulder",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "quiet",
-    "sfx": "none"
-   },
-   {
-    "text": "Undeterred, Earl returns to his workshop, convinced the seal itself could convince consumers to embrace the new container.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Earl back in his workshop, focused expression, blueprint sketches scattered, a lone bowl on the table",
-    "environment": "workshop, late night, lone desk lamp casting shadows",
-    "composition": "close‑up on face and bowl",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "push_in",
-    "delivery": "determined",
-    "sfx": "none"
-   },
-   {
-    "text": "Earl refines the polymer blend, making the seal softer, so it clicks firmly yet releases with a gentle press.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Earl testing a bowl, pressing the seal, it clicks softly, close‑up of his hands",
-    "environment": "workbench, daylight through window, occasional spark from equipment",
-    "composition": "close‑up",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "drift_left",
-    "delivery": "soft",
-    "sfx": "click"
-   },
-   {
-    "text": "He prints a simple label—'Airtight Plastic Bowl'—hoping a clear promise would catch a shopper’s eye.",
-    "scripture": "",
-    "intro": "",
-    "visual": "simple paper label with black text 'Airtight Plastic Bowl' being affixed to a bowl, sunlight through window",
-    "environment": "workshop table, morning light, printing press in background",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "rustle"
-   },
-   {
-    "text": "The bowls remain unsold, but the sealed design proves that plastic can keep food fresh longer than glass.",
-    "scripture": "",
-    "intro": "",
-    "visual": "bowl filled with fresh fruit, steam rising, sealed lid showing no condensation, contrasted with a glass bowl nearby",
-    "environment": "kitchen countertop, bright daylight, steam effect",
-    "composition": "side‑by‑side comparison shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "optimistic",
-    "sfx": "none"
-   }
-  ],
-  "chapter_1": [
-   {
-    "text": "Earl Tupper had a revolutionary plastic bowl. But traditional stores failed to sell it because customers did not understand the flexible, airtight lid.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A sleek plastic bowl resting on a dusty wooden shelf inside a quiet, empty hardware store.",
-    "environment": "Dimly lit retail interior, daytime, quiet.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "The turning point arrived from an unexpected place in Florida. A single mother named Brownie Wise discovered a brilliant way to demonstrate the product.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A silhouette of a woman looking out a sunlit suburban window toward a palm tree.",
-    "environment": "Florida home interior, bright afternoon sunlight.",
-    "composition": "medium shot",
-    "chars": [
-     "brownie_wise"
-    ],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Instead of shelves, Brownie used living rooms. She invited neighborhood women over for coffee, conversation, and a hands-on look at the plastic containers.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A brightly colored plastic container sitting on a polished wooden coffee table surrounded by empty chairs.",
-    "environment": "Cozy 1950s living room, warm indoor lighting.",
-    "composition": "wide establishing shot",
-    "chars": [
-     "brownie_wise"
-    ],
-    "camera": "pan_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Guests could touch the material and test the flexibility themselves. They learned how the unique seal locked in freshness and kept food from spilling.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Hands holding a translucent plastic bowl, pressing down firmly on the center of the lid.",
-    "environment": "Bright living room, daytime.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Brownie showed them the signature burping sound. When pressed, the lid released air with a soft pop that proved the container was completely airtight.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A stylized close-up of a plastic lid edge sealing tightly against the rim of a bowl.",
-    "environment": "Bright kitchen counter, daytime.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Housewives were captivated. The gathering was part social event and part product showcase, turning ordinary household chores into an engaging group activity.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Several colorful plastic tumblers and bowls arranged neatly on a lace tablecloth.",
-    "environment": "Sunlit dining room table, afternoon.",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Sales skyrocketed. Brownie's home demonstration method moved more inventory in a single party than standard hardware stores sold in months.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An open order pad resting on a desk next to a fountain pen and a stack of coins.",
-    "environment": "Home office, daytime.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Reports of these incredible sales figures reached Earl Tupper's headquarters. He realized his product had finally found its true voice.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A middle-aged man in a sharp suit examining financial papers under a warm desk lamp.",
-    "environment": "Corporate office, late afternoon.",
-    "composition": "over-the-shoulder",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Tupper made a bold decision. He pulled the plastic wonders off store shelves entirely, committing his entire business to the home party model.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A wooden sign reading closed hanging on a glass storefront door.",
-    "environment": "City street, overcast day.",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "tense",
-    "sfx": "none"
-   },
-   {
-    "text": "He brought Brownie Wise directly to the executive offices, putting her in charge of the entire sales division to spread her parties nationwide.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A silhouette of a woman walking down a long, polished corporate hallway toward a bright doorway.",
-    "environment": "Modern office building interior, bright daylight.",
-    "composition": "wide shot",
-    "chars": [
-     "brownie_wise"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   }
-  ],
-  "chapter_2": [
-   {
-    "text": "Across American suburbs, a quiet revolution bloomed in suburban living rooms, far away from traditional corporate offices.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A suburban house exterior during a sunny afternoon with mid-century sedans parked on the driveway.",
-    "environment": "Sunny suburban street, daytime, clear sky.",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Brownie Wise unlocked a rare avenue for mid-century women to earn independent income and build powerful communities.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A silhouette of a woman holding a stack of colorful plastic bowls near a brightly lit window.",
-    "environment": "Mid-century suburban living room, warm afternoon light.",
-    "composition": "medium shot",
-    "chars": [
-     "brownie_wise"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Thousands of housewives stepped up to become dealers and managers, gaining unprecedented financial independence.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A close-up of a woman's hands counting paper dollar bills on a polished wooden kitchen table.",
-    "environment": "Bright kitchen interior, daytime, domestic props.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "The home party model fostered deep social connections. Neighbors gathered not just to shop, but to share lives.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Silhouettes of women sitting in a circle on living room armchairs, engaged in conversation.",
-    "environment": "Living room interior, warm lamp lighting, evening.",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Product trust grew naturally. Women saw the airtight seals demonstrated live, right before their very eyes.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A pair of hands snapping a plastic lid onto a bright pastel container on a coffee table.",
-    "environment": "Cozy living room, soft indoor lighting.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "chime"
-   },
-   {
-    "text": "Sales skyrocketed as word of mouth spread rapidly from street to street across the growing American suburbs.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A stack of colorful plastic bowls sitting on a polished countertop reflecting afternoon sunlight.",
-    "environment": "Mid-century kitchen, bright natural light.",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Managers built their own local teams, creating small business empires from their own kitchen tables.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An open notebook filled with handwritten sales figures and lists of names next to a pen.",
-    "environment": "Wooden desk, indoor lighting, daytime.",
-    "composition": "over-the-shoulder",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "For many women, this was their very first taste of earning money entirely on their own terms.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A woman's silhouette walking toward a suburban front door holding a catalog case.",
-    "environment": "Front porch, golden hour sunlight.",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Brownie proved that women understood the product best, because they were the ones running the American kitchen.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A collection of colorful pastel containers neatly organized on wooden kitchen shelves.",
-    "environment": "Mid-century kitchen pantry, bright and clean.",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "The Tupperware party transformed from a clever sales trick into a massive cultural movement.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A vintage suburban home lit warmly from within as twilight falls across the neighborhood.",
-    "environment": "Suburban street, dusk, glowing windows.",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   }
-  ],
-  "chapter_3": [
-   {
-    "text": "Inside a quiet manufacturing plant, Earl Tupper watched the profits climb, but resentment grew just as fast.",
-    "visual": "A silhouette of a man in a business suit standing before rows of heavy industrial plastic molding machinery.",
-    "environment": "Dimly lit industrial factory floor at dusk, heavy machinery and plastic molds.",
-    "composition": "Wide establishing shot",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "drift_left",
-    "delivery": "tense",
-    "sfx": "drone"
-   },
-   {
-    "text": "He preferred the solitary mechanics of molding plastic. He deeply resented the rising public fame of his top executive.",
-    "visual": "A close-up of a hand turning a steel valve on a large industrial machine, surrounded by shadows.",
-    "environment": "Industrial factory floor, evening, metallic textures and shadows.",
-    "composition": "Close-up",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "metal_clank"
-   },
-   {
-    "text": "Brownie Wise was everywhere. She beamed from the glossy covers of national magazines, captivating millions of American homemakers.",
-    "visual": "A stack of vintage 1950s lifestyle magazines resting on a polished wooden mid-century coffee table.",
-    "environment": "Bright suburban living room, afternoon sunlight streaming through venetian blinds.",
-    "composition": "Medium shot",
-    "chars": [
-     "brownie_wise"
-    ],
-    "camera": "drift_right",
-    "delivery": "intrigue",
-    "sfx": "chime"
-   },
-   {
-    "text": "She built an independent cult of personality around her vast sales force, making herself the true face of the brand.",
-    "visual": "A charismatic woman in a colorful 1950s dress speaking passionately to an enthusiastic audience of women.",
-    "environment": "Bright suburban living room filled with cheerful attendees, daytime.",
-    "composition": "Medium establishing shot",
-    "chars": [
-     "brownie_wise"
-    ],
-    "camera": "pan_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "To Tupper, the company was his invention. He could not tolerate sharing the spotlight with a subordinate he had hired.",
-    "visual": "A silhouette of a man staring intensely out of a large factory office window overlooking the production yard.",
-    "environment": "Private executive office, late afternoon, heavy wooden blinds casting striped shadows.",
-    "composition": "Over-the-shoulder shot",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "drone"
-   },
-   {
-    "text": "The ideological collision reached its breaking point. Tensions escalated from quiet friction into open hostility between the two founders.",
-    "visual": "A closed heavy wooden office door with frosted glass, illuminated by a harsh hallway light.",
-    "environment": "Corporate office corridor, evening, quiet and desolate.",
-    "composition": "Low angle shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "urgent",
-    "sfx": "creak"
-   },
-   {
-    "text": "Without warning, Earl Tupper took decisive action. He fired Brownie Wise, abruptly severing her from the empire she helped build.",
-    "visual": "A fountain pen resting on top of a typed formal termination document on a dark mahogany desk.",
-    "environment": "Executive office desk, indoor lighting, tense atmosphere.",
-    "composition": "Close-up",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "tense",
-    "sfx": "boom"
-   },
-   {
-    "text": "Her name was erased from executive records, and she received no share of the immense wealth she had single-handedly generated.",
-    "visual": "An empty modern corporate boardroom table reflecting the sterile fluorescent ceiling lights above.",
-    "environment": "Corporate boardroom, night, cold and impersonal.",
-    "composition": "Wide shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "sad",
-    "sfx": "none"
-   },
-   {
-    "text": "Having purged his greatest asset, Tupper made one final, shocking move. He sold the entire company to Rexall for a fortune.",
-    "visual": "A heavy corporate handshake depicted only through the silhouette of two suited arms meeting in a boardroom.",
-    "environment": "Corporate office, bright fluorescent lighting, high-stakes atmosphere.",
-    "composition": "Medium shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "urgent",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Tupper walked away a multi-millionaire, leaving his brilliant marketing mastermind entirely cut out of the historic corporate buyout.",
-    "visual": "A vintage luxury car driving away down a long suburban road, disappearing into the distance at dusk.",
-    "environment": "Suburban highway, late afternoon, open road.",
-    "composition": "Wide establishing shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "drone"
-   }
-  ],
-  "chapter_4": [
-   {
-    "text": "Under new corporate ownership, the company expanded its reach, leaning heavily into the direct sales model that Brownie Wise built.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A silhouette of a store manager locking glass double doors of a brightly lit retail shop at dusk.",
-    "environment": "Modern storefront exterior, evening, streetlights beginning to glow.",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "door"
-   },
-   {
-    "text": "Every single bowl and container vanishes from traditional stores. Retail is out, and direct selling stands completely alone.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Empty wooden store shelves with soft warm light casting long shadows across the aisle.",
-    "environment": "Interior of a closed retail shop, quiet and still.",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Relying solely on the proven party plan, the business model bypasses traditional middlemen to reach buyers directly.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A woman's hands arranging colorful plastic bowls on a polished wooden dining table.",
-    "environment": "A warm suburban dining room, afternoon sunlight streaming through sheer curtains.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "This person-to-person method sparks an extraordinary wave of momentum across the American market and beyond.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Silhouettes of cheerful people gathered around a living room table, talking and laughing.",
-    "environment": "Cozy mid-century living room, warm lamp lighting.",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "International expansion soon follows. The brand crosses oceans, entering households in Europe, Asia, and Latin America.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An old-fashioned metal globe spinning slowly on a wooden desk near a window.",
-    "environment": "A study room, afternoon light filtering through blinds.",
-    "composition": "medium close-up",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Language barriers matter little when the demonstration is universal. Snap the lid, burp the air, and seal the freshness.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A pair of hands pressing down on a bright pastel lid, sealing a round plastic container.",
-    "environment": "A clean kitchen countertop, bright daylight.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Tupperware quickly transforms into a universal household synonym for food storage across multiple continents.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A tall stack of colorful plastic bowls sitting neatly on a pristine kitchen counter.",
-    "environment": "Bright modern kitchen, morning light.",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "The iconic pastel designs begin to fill kitchen cabinets worldwide, creating a unified global aesthetic for home cooks.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Open wooden kitchen cabinet shelves lined with neat rows of mint green, soft pink, and pale yellow containers.",
-    "environment": "Bright kitchen interior, indoor lighting.",
-    "composition": "straight-on medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Sales soar as millions of hosts and dealers champion the lightweight, virtually unbreakable seal in their local communities.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A silhouette of a person holding up a clear plastic bowl toward a bright window.",
-    "environment": "Sunlit suburban kitchen, afternoon.",
-    "composition": "low angle shot",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Cementing its place in global pop culture, the brand proves that a simple plastic container can conquer the world.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A bright pastel container resting on a sleek table, glowing under a soft spotlight in an exhibition space.",
-    "environment": "Clean minimalist studio, dark background, dramatic warm lighting.",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "chime"
-   }
-  ],
-  "chapter_5": [
-   {
-    "text": "The American workforce is changing rapidly. More women step into traditional careers outside the home, altering the rhythm of daily life.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A silhouette of a woman walking past a modern office building exterior.",
-    "environment": "Urban street, bright morning daylight, glass and steel architecture.",
-    "composition": "Wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "This shift hits the classic home party model directly. Fewer homemakers are available to host daytime gatherings across neighborhoods.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An empty suburban living room with chairs arranged in a circle, bathed in soft afternoon light.",
-    "environment": "Suburban home interior, daylight, quiet atmosphere.",
-    "composition": "Medium shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "tense",
-    "sfx": "drone"
-   },
-   {
-    "text": "Attendance drops steadily year after year. The social engine that built the brand begins to stall out.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A calendar hanging on a kitchen wall with many canceled dates marked in red ink.",
-    "environment": "Quiet kitchen, indoor lighting.",
-    "composition": "Close-up",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "sad",
-    "sfx": "tick"
-   },
-   {
-    "text": "At the same time, new competitors emerge. They bypass the home party entirely and head straight to retail stores.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Rows of colorful plastic containers stacked neatly on bright supermarket shelves.",
-    "environment": "Grocery store aisle, fluorescent lighting.",
-    "composition": "Medium shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Supermarket competitors introduce cheaper plastic containers. Shoppers find them easily during routine grocery trips without any sales pitch.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A shopping cart filled with plastic goods near a checkout counter.",
-    "environment": "Supermarket interior, bright retail lighting.",
-    "composition": "Over-the-shoulder",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Tupperware struggles to adapt its distribution model. Management holds tightly to the direct sales approach that worked in the past.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A vintage telephone resting on a wooden desk next to unopened corporate mail.",
-    "environment": "Office interior, dim lighting, mid-century decor.",
-    "composition": "Close-up",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "tense",
-    "sfx": "phone"
-   },
-   {
-    "text": "Modern consumer habits favor convenience and retail availability. The iconic brand finds itself reacting too slowly to the new market.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A blurred silhouette of a person walking past a storefront window display at dusk.",
-    "environment": "City sidewalk, evening light, street lamps glowing.",
-    "composition": "Wide shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "soft",
-    "sfx": "wind"
-   },
-   {
-    "text": "Exclusive party hosts face shrinking guest lists. The community network that once guaranteed massive sales encounters serious friction.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A stack of invitation cards resting on a polished wooden table.",
-    "environment": "Living room, soft indoor lighting.",
-    "composition": "Close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "sad",
-    "sfx": "none"
-   },
-   {
-    "text": "Retail store shelves become crowded with alternative brands. Consumers now expect plasticware to be an everyday, disposable grocery item.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Transparent plastic storage bins stacked high in a brightly lit warehouse.",
-    "environment": "Industrial warehouse, cool overhead lighting.",
-    "composition": "Wide establishing shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "The company faces a defining crossroads. Clinging to tradition no longer guarantees survival in a rapidly modernizing retail landscape.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A crossroads signpost silhouetted against a cloudy evening sky.",
-    "environment": "Rural roadside, overcast dusk, open field.",
-    "composition": "Low angle",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "urgent",
-    "sfx": "boom"
-   }
-  ],
-  "chapter_6": [
-   {
-    "text": "The story of Tupperware leaves behind a permanent mark on how the modern world sells everyday goods.",
-    "intro": "",
-    "scripture": "",
-    "visual": "A silhouette of a vintage plastic container resting on a polished wooden table in a dimly lit room.",
-    "environment": "A quiet room, afternoon light, dust motes in the air.",
-    "composition": "Close-up shot focused on the container.",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Earl Tupper brought the brilliant scientific innovation of airtight, flexible plastic to American households.",
-    "intro": "",
-    "scripture": "",
-    "visual": "A pair of hands holding a pristine plastic container in a brightly lit workshop filled with tools.",
-    "environment": "A clean workshop with metal shelves and equipment, daytime.",
-    "composition": "Medium shot focusing on the product demonstration.",
-    "chars": [
-     "earl_tupper"
-    ],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "His clever engineering created the famous burping seal that kept food fresh far longer than before.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Hands pressing down on the lid of a colorful plastic bowl on a wooden kitchen counter.",
-    "environment": "A tidy mid-century kitchen, warm interior lighting.",
-    "composition": "Over-the-shoulder shot.",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Yet the ingenious invention alone sat on store shelves, completely ignored by traditional retail buyers.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Empty wooden shelves in a classic 1950s storefront, viewed from a distance.",
-    "environment": "A quiet dusty store interior, afternoon light.",
-    "composition": "Wide establishing shot.",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "tense",
-    "sfx": "none"
-   },
-   {
-    "text": "Without Brownie Wise, the wonder bowls might have faded away as a failed commercial experiment.",
-    "intro": "",
-    "scripture": "",
-    "visual": "A vintage suburban home exterior surrounded by trimmed hedges under a clear blue sky.",
-    "environment": "A quiet residential street, bright daylight.",
-    "composition": "Wide exterior shot.",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "intrigued",
-    "sfx": "none"
-   },
-   {
-    "text": "She saw past the retail deadlock and pulled the product from stores entirely to pioneer direct selling.",
-    "intro": "",
-    "scripture": "",
-    "visual": "A wooden display table featuring various vintage plastic kitchen items in an empty showroom.",
-    "environment": "A sunlit room with hardwood floors.",
-    "composition": "Medium shot.",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Brownie unlocked the profound power of human connection through the home party business model.",
-    "intro": "",
-    "scripture": "",
-    "visual": "A silhouette of a woman speaking to a group of seated guests in a living room.",
-    "environment": "A cozy living room filled with mid-century furniture and lamps.",
-    "composition": "Medium shot.",
-    "chars": [
-     "brownie_wise"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "She proved that experiential marketing often outperforms expensive traditional retail advertising every single time.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Hands passing a bright plastic bowl from person to person around a crowded coffee table.",
-    "environment": "A brightly lit living room, afternoon.",
-    "composition": "Close-up action shot.",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Customers did not just buy a container; they bought an experience, a community, and shared purpose.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Silhouettes of people gathered closely together in conversation inside a warmly lit home.",
-    "environment": "An inviting suburban living room, evening light.",
-    "composition": "Wide silhouette shot.",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "The legacy of Tupperware teaches us that building a passionate community remains the ultimate business advantage.",
-    "intro": "",
-    "scripture": "",
-    "visual": "A collection of colorful vintage plastic bowls stacked neatly on a clean kitchen counter.",
-    "environment": "A bright modern kitchen with wooden cabinets.",
-    "composition": "Medium shot.",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Subscribe for more untold business stories that shaped our modern world.",
-    "intro": "",
-    "scripture": "",
-    "visual": "A classic old wooden desk with an open notebook and a vintage fountain pen resting on top.",
-    "environment": "A quiet study room, soft warm lighting.",
-    "composition": "Close-up shot.",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "chime"
-   }
-  ],
+  "sources": [],
+  "research_text": "(Wikipedia unavailable: research request failed: https://en.wikipedia.org/w/api.php: HTTP 429)",
   "review": {
-   "plan": {
-    "title": "How Tupperware Conquered the American Kitchen",
-    "logline": "Discover how a clever chemical engineer and a pioneering saleswoman turned plastic bowls into a cultural phenomenon.",
-    "source": "Historical business archives and biographical records",
-    "characters": [
+   "score": 8,
+   "applied": 2,
+   "problems": [
+    "Timeline error: Tupper pulled products from stores earlier in the story, not at the end during the sale to Rexall.",
+    "Redundancy with earlier scenes showing Tupper pulled products from stores years prior."
+   ]
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Explaining why traditional department stores couldn't move Tupperware and how that failure reshaped its sales strategy.",
+    "scenes": [
      {
-      "id": "earl_tupper",
-      "name": "Earl Tupper",
-      "look": "A middle-aged man with a slicked-back dark hair, wearing a sharp 1940s business suit, holding a plastic container in a brightly lit workshop."
-     },
-     {
-      "id": "brownie_wise",
-      "name": "Brownie Wise",
-      "look": "A charismatic woman in a 1950s colorful dress with styled blonde hair, smiling while speaking to a group of women in a living room."
-     }
-    ],
-    "style_extra": "Mid-century modern aesthetic, warm interior lighting, vibrant pastel colors, cinematic film grain, 1950s promotional photography style.",
-    "chapters": [
-     {
-      "title": "The Wonder Seal",
-      "scenes": [
-       {
-        "text": "In a cramped Detroit lab, a spark of curiosity turned crude oil waste into the promise of a kitchen breakthrough.",
-        "scripture": "",
-        "intro": "",
-        "visual": "a dimly lit Detroit workshop, Earl standing beside a metal table, holding a translucent plastic container, bright overhead lamp",
-        "environment": "Detroit workshop, 1940s, late afternoon, industrial ambience",
-        "composition": "wide establishing shot",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "pan_right",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Earl Tupper isolates a purified form of polyethylene, extracting it from the oily residue left by refineries.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Earl adjusting a glass distillation apparatus, amber liquid swirling, vapor rising, scientific instruments on the bench",
-        "environment": "workshop interior, harsh white light, 1940s equipment",
-        "composition": "medium shot over the shoulder",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "He melts the polymer, pours it into thin sheets, and watches the material harden into a clear, flexible film.",
-        "scripture": "",
-        "intro": "",
-        "visual": "close‑up of molten polymer flowing into a flat mold, glowing orange, hands guiding the pour",
-        "environment": "factory floor, bright overhead lights, heat haze",
-        "composition": "close‑up",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "A rusted paint can lid catches his eye, its rubbery rim snapping shut—an idea for an airtight seal.",
-        "scripture": "",
-        "intro": "",
-        "visual": "rusted metal paint can on a workbench, lid lifted to reveal a rubbery sealing edge, Earl’s hand reaching",
-        "environment": "workbench area, midday sun through a window, dust motes",
-        "composition": "over‑the‑shoulder",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "tilt_up",
-        "delivery": "intrigue",
-        "sfx": "click"
-       },
-       {
-        "text": "Earl engineers a matching lip on his plastic bowl, letting it flex and lock, keeping air and water out.",
-        "scripture": "",
-        "intro": "",
-        "visual": "prototype bowl with a flexible lip, being pressed to demonstrate the snap‑tight seal, side view",
-        "environment": "bench with tools, soft daylight, shadows",
-        "composition": "medium shot",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "snap"
-       },
-       {
-        "text": "The first 'wonder seal' bowls roll off the assembly line, their glossy surfaces gleaming under fluorescent lights.",
-        "scripture": "",
-        "intro": "",
-        "visual": "assembly line in a factory, rows of bowls moving on a conveyor, overhead fluorescent lighting reflecting off surfaces",
-        "environment": "industrial factory, late afternoon, humming machinery",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "calm",
-        "sfx": "hum"
-       },
-       {
-        "text": "Earl delivers the bowls to a downtown department store, arranging them in a polished glass display.",
-        "scripture": "",
-        "intro": "",
-        "visual": "store window display, polished glass case holding a stack of the new bowls, elegant lighting highlighting their sheen",
-        "environment": "downtown department store, early evening, street lights outside",
-        "composition": "wide shot",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Shoppers pause, stare at the strange plastic, then move on—no one sees a reason to buy them.",
-        "scripture": "",
-        "intro": "",
-        "visual": "mid‑century shoppers in modest attire walking past the display, heads turned away, indistinct silhouettes",
-        "environment": "store interior, ambient chatter, soft lighting",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "sad",
-        "sfx": "footsteps"
-       },
-       {
-        "text": "A sales clerk sighs, noting the half‑empty shelves, while the bowls sit untouched throughout the day.",
-        "scripture": "",
-        "intro": "",
-        "visual": "sales clerk at a wooden counter, checking inventory notebook, shelves with a few empty spots where bowls should be",
-        "environment": "store backroom, fluorescent light, quiet ambience",
-        "composition": "over‑the‑shoulder",
-        "chars": [],
-        "camera": "tilt_up",
-        "delivery": "quiet",
-        "sfx": "none"
-       },
-       {
-        "text": "Undeterred, Earl returns to his workshop, convinced the seal itself could convince consumers to embrace the new container.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Earl back in his workshop, focused expression, blueprint sketches scattered, a lone bowl on the table",
-        "environment": "workshop, late night, lone desk lamp casting shadows",
-        "composition": "close‑up on face and bowl",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "push_in",
-        "delivery": "determined",
-        "sfx": "none"
-       },
-       {
-        "text": "Earl refines the polymer blend, making the seal softer, so it clicks firmly yet releases with a gentle press.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Earl testing a bowl, pressing the seal, it clicks softly, close‑up of his hands",
-        "environment": "workbench, daylight through window, occasional spark from equipment",
-        "composition": "close‑up",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "drift_left",
-        "delivery": "soft",
-        "sfx": "click"
-       },
-       {
-        "text": "He prints a simple label—'Airtight Plastic Bowl'—hoping a clear promise would catch a shopper’s eye.",
-        "scripture": "",
-        "intro": "",
-        "visual": "simple paper label with black text 'Airtight Plastic Bowl' being affixed to a bowl, sunlight through window",
-        "environment": "workshop table, morning light, printing press in background",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "rustle"
-       },
-       {
-        "text": "The bowls remain unsold, but the sealed design proves that plastic can keep food fresh longer than glass.",
-        "scripture": "",
-        "intro": "",
-        "visual": "bowl filled with fresh fruit, steam rising, sealed lid showing no condensation, contrasted with a glass bowl nearby",
-        "environment": "kitchen countertop, bright daylight, steam effect",
-        "composition": "side‑by‑side comparison shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "optimistic",
-        "sfx": "none"
-       }
+      "text": "Why did Tupperware flop on ordinary store shelves?",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "silhouette of a bright department‑store aisle with empty shelves",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "flop",
+       "store shelves"
       ]
      },
      {
-      "title": "The Party Revolution",
-      "scenes": [
-       {
-        "text": "Earl Tupper had a revolutionary plastic bowl. But traditional stores failed to sell it because customers did not understand the flexible, airtight lid.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A sleek plastic bowl resting on a dusty wooden shelf inside a quiet, empty hardware store.",
-        "environment": "Dimly lit retail interior, daytime, quiet.",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "The turning point arrived from an unexpected place in Florida. A single mother named Brownie Wise discovered a brilliant way to demonstrate the product.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A silhouette of a woman looking out a sunlit suburban window toward a palm tree.",
-        "environment": "Florida home interior, bright afternoon sunlight.",
-        "composition": "medium shot",
-        "chars": [
-         "brownie_wise"
-        ],
-        "camera": "drift_left",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Instead of shelves, Brownie used living rooms. She invited neighborhood women over for coffee, conversation, and a hands-on look at the plastic containers.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A brightly colored plastic container sitting on a polished wooden coffee table surrounded by empty chairs.",
-        "environment": "Cozy 1950s living room, warm indoor lighting.",
-        "composition": "wide establishing shot",
-        "chars": [
-         "brownie_wise"
-        ],
-        "camera": "pan_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Guests could touch the material and test the flexibility themselves. They learned how the unique seal locked in freshness and kept food from spilling.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Hands holding a translucent plastic bowl, pressing down firmly on the center of the lid.",
-        "environment": "Bright living room, daytime.",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Brownie showed them the signature burping sound. When pressed, the lid released air with a soft pop that proved the container was completely airtight.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A stylized close-up of a plastic lid edge sealing tightly against the rim of a bowl.",
-        "environment": "Bright kitchen counter, daytime.",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Housewives were captivated. The gathering was part social event and part product showcase, turning ordinary household chores into an engaging group activity.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Several colorful plastic tumblers and bowls arranged neatly on a lace tablecloth.",
-        "environment": "Sunlit dining room table, afternoon.",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Sales skyrocketed. Brownie's home demonstration method moved more inventory in a single party than standard hardware stores sold in months.",
-        "scripture": "",
-        "intro": "",
-        "visual": "An open order pad resting on a desk next to a fountain pen and a stack of coins.",
-        "environment": "Home office, daytime.",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Reports of these incredible sales figures reached Earl Tupper's headquarters. He realized his product had finally found its true voice.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A middle-aged man in a sharp suit examining financial papers under a warm desk lamp.",
-        "environment": "Corporate office, late afternoon.",
-        "composition": "over-the-shoulder",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Tupper made a bold decision. He pulled the plastic wonders off store shelves entirely, committing his entire business to the home party model.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A wooden sign reading closed hanging on a glass storefront door.",
-        "environment": "City street, overcast day.",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "tense",
-        "sfx": "none"
-       },
-       {
-        "text": "He brought Brownie Wise directly to the executive offices, putting her in charge of the entire sales division to spread her parties nationwide.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A silhouette of a woman walking down a long, polished corporate hallway toward a bright doorway.",
-        "environment": "Modern office building interior, bright daylight.",
-        "composition": "wide shot",
-        "chars": [
-         "brownie_wise"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       }
+      "text": "Earl Tupper shipped the first airtight bowls to a downtown department store.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 6,
+      "visual": "",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "Earl",
+       "downtown"
       ]
      },
      {
-      "title": "Empowering Women",
-      "scenes": [
-       {
-        "text": "Across American suburbs, a quiet revolution bloomed in suburban living rooms, far away from traditional corporate offices.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A suburban house exterior during a sunny afternoon with mid-century sedans parked on the driveway.",
-        "environment": "Sunny suburban street, daytime, clear sky.",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Brownie Wise unlocked a rare avenue for mid-century women to earn independent income and build powerful communities.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A silhouette of a woman holding a stack of colorful plastic bowls near a brightly lit window.",
-        "environment": "Mid-century suburban living room, warm afternoon light.",
-        "composition": "medium shot",
-        "chars": [
-         "brownie_wise"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Thousands of housewives stepped up to become dealers and managers, gaining unprecedented financial independence.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A close-up of a woman's hands counting paper dollar bills on a polished wooden kitchen table.",
-        "environment": "Bright kitchen interior, daytime, domestic props.",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "The home party model fostered deep social connections. Neighbors gathered not just to shop, but to share lives.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Silhouettes of women sitting in a circle on living room armchairs, engaged in conversation.",
-        "environment": "Living room interior, warm lamp lighting, evening.",
-        "composition": "wide shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Product trust grew naturally. Women saw the airtight seals demonstrated live, right before their very eyes.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A pair of hands snapping a plastic lid onto a bright pastel container on a coffee table.",
-        "environment": "Cozy living room, soft indoor lighting.",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "chime"
-       },
-       {
-        "text": "Sales skyrocketed as word of mouth spread rapidly from street to street across the growing American suburbs.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A stack of colorful plastic bowls sitting on a polished countertop reflecting afternoon sunlight.",
-        "environment": "Mid-century kitchen, bright natural light.",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Managers built their own local teams, creating small business empires from their own kitchen tables.",
-        "scripture": "",
-        "intro": "",
-        "visual": "An open notebook filled with handwritten sales figures and lists of names next to a pen.",
-        "environment": "Wooden desk, indoor lighting, daytime.",
-        "composition": "over-the-shoulder",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "For many women, this was their very first taste of earning money entirely on their own terms.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A woman's silhouette walking toward a suburban front door holding a catalog case.",
-        "environment": "Front porch, golden hour sunlight.",
-        "composition": "wide shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Brownie proved that women understood the product best, because they were the ones running the American kitchen.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A collection of colorful pastel containers neatly organized on wooden kitchen shelves.",
-        "environment": "Mid-century kitchen pantry, bright and clean.",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "The Tupperware party transformed from a clever sales trick into a massive cultural movement.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A vintage suburban home lit warmly from within as twilight falls across the neighborhood.",
-        "environment": "Suburban street, dusk, glowing windows.",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "none"
-       }
+      "text": "He displayed them in polished glass cases, hoping shoppers would notice.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 7,
+      "visual": "",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "shoppers",
+       "notice"
       ]
      },
      {
-      "title": "The Corporate Split",
-      "scenes": [
-       {
-        "text": "Inside a quiet manufacturing plant, Earl Tupper watched the profits climb, but resentment grew just as fast.",
-        "visual": "A silhouette of a man in a business suit standing before rows of heavy industrial plastic molding machinery.",
-        "environment": "Dimly lit industrial factory floor at dusk, heavy machinery and plastic molds.",
-        "composition": "Wide establishing shot",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "drift_left",
-        "delivery": "tense",
-        "sfx": "drone"
-       },
-       {
-        "text": "He preferred the solitary mechanics of molding plastic. He deeply resented the rising public fame of his top executive.",
-        "visual": "A close-up of a hand turning a steel valve on a large industrial machine, surrounded by shadows.",
-        "environment": "Industrial factory floor, evening, metallic textures and shadows.",
-        "composition": "Close-up",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "push_in",
-        "delivery": "tense",
-        "sfx": "metal_clank"
-       },
-       {
-        "text": "Brownie Wise was everywhere. She beamed from the glossy covers of national magazines, captivating millions of American homemakers.",
-        "visual": "A stack of vintage 1950s lifestyle magazines resting on a polished wooden mid-century coffee table.",
-        "environment": "Bright suburban living room, afternoon sunlight streaming through venetian blinds.",
-        "composition": "Medium shot",
-        "chars": [
-         "brownie_wise"
-        ],
-        "camera": "drift_right",
-        "delivery": "intrigue",
-        "sfx": "chime"
-       },
-       {
-        "text": "She built an independent cult of personality around her vast sales force, making herself the true face of the brand.",
-        "visual": "A charismatic woman in a colorful 1950s dress speaking passionately to an enthusiastic audience of women.",
-        "environment": "Bright suburban living room filled with cheerful attendees, daytime.",
-        "composition": "Medium establishing shot",
-        "chars": [
-         "brownie_wise"
-        ],
-        "camera": "pan_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "To Tupper, the company was his invention. He could not tolerate sharing the spotlight with a subordinate he had hired.",
-        "visual": "A silhouette of a man staring intensely out of a large factory office window overlooking the production yard.",
-        "environment": "Private executive office, late afternoon, heavy wooden blinds casting striped shadows.",
-        "composition": "Over-the-shoulder shot",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "push_in",
-        "delivery": "tense",
-        "sfx": "drone"
-       },
-       {
-        "text": "The ideological collision reached its breaking point. Tensions escalated from quiet friction into open hostility between the two founders.",
-        "visual": "A closed heavy wooden office door with frosted glass, illuminated by a harsh hallway light.",
-        "environment": "Corporate office corridor, evening, quiet and desolate.",
-        "composition": "Low angle shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "urgent",
-        "sfx": "creak"
-       },
-       {
-        "text": "Without warning, Earl Tupper took decisive action. He fired Brownie Wise, abruptly severing her from the empire she helped build.",
-        "visual": "A fountain pen resting on top of a typed formal termination document on a dark mahogany desk.",
-        "environment": "Executive office desk, indoor lighting, tense atmosphere.",
-        "composition": "Close-up",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "tense",
-        "sfx": "boom"
-       },
-       {
-        "text": "Her name was erased from executive records, and she received no share of the immense wealth she had single-handedly generated.",
-        "visual": "An empty modern corporate boardroom table reflecting the sterile fluorescent ceiling lights above.",
-        "environment": "Corporate boardroom, night, cold and impersonal.",
-        "composition": "Wide shot",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "sad",
-        "sfx": "none"
-       },
-       {
-        "text": "Having purged his greatest asset, Tupper made one final, shocking move. He sold the entire company to Rexall for a fortune.",
-        "visual": "A heavy corporate handshake depicted only through the silhouette of two suited arms meeting in a boardroom.",
-        "environment": "Corporate office, bright fluorescent lighting, high-stakes atmosphere.",
-        "composition": "Medium shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "urgent",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "Tupper walked away a multi-millionaire, leaving his brilliant marketing mastermind entirely cut out of the historic corporate buyout.",
-        "visual": "A vintage luxury car driving away down a long suburban road, disappearing into the distance at dusk.",
-        "environment": "Suburban highway, late afternoon, open road.",
-        "composition": "Wide establishing shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "drone"
-       }
+      "text": "Customers stared, then walked away—no one understood the plastic's purpose.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "silhouette of a woman walking past a display of glossy plastic bowls in a bright store",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "walked away",
+       "invisible"
       ]
      },
      {
-      "title": "Global Household Staple",
-      "scenes": [
-       {
-        "text": "Under new corporate ownership, the company expanded its reach, leaning heavily into the direct sales model that Brownie Wise built.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A silhouette of a store manager locking glass double doors of a brightly lit retail shop at dusk.",
-        "environment": "Modern storefront exterior, evening, streetlights beginning to glow.",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "door"
-       },
-       {
-        "text": "Every single bowl and container vanishes from traditional stores. Retail is out, and direct selling stands completely alone.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Empty wooden store shelves with soft warm light casting long shadows across the aisle.",
-        "environment": "Interior of a closed retail shop, quiet and still.",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Relying solely on the proven party plan, the business model bypasses traditional middlemen to reach buyers directly.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A woman's hands arranging colorful plastic bowls on a polished wooden dining table.",
-        "environment": "A warm suburban dining room, afternoon sunlight streaming through sheer curtains.",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "This person-to-person method sparks an extraordinary wave of momentum across the American market and beyond.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Silhouettes of cheerful people gathered around a living room table, talking and laughing.",
-        "environment": "Cozy mid-century living room, warm lamp lighting.",
-        "composition": "wide shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "International expansion soon follows. The brand crosses oceans, entering households in Europe, Asia, and Latin America.",
-        "scripture": "",
-        "intro": "",
-        "visual": "An old-fashioned metal globe spinning slowly on a wooden desk near a window.",
-        "environment": "A study room, afternoon light filtering through blinds.",
-        "composition": "medium close-up",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Language barriers matter little when the demonstration is universal. Snap the lid, burp the air, and seal the freshness.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A pair of hands pressing down on a bright pastel lid, sealing a round plastic container.",
-        "environment": "A clean kitchen countertop, bright daylight.",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Tupperware quickly transforms into a universal household synonym for food storage across multiple continents.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A tall stack of colorful plastic bowls sitting neatly on a pristine kitchen counter.",
-        "environment": "Bright modern kitchen, morning light.",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "The iconic pastel designs begin to fill kitchen cabinets worldwide, creating a unified global aesthetic for home cooks.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Open wooden kitchen cabinet shelves lined with neat rows of mint green, soft pink, and pale yellow containers.",
-        "environment": "Bright kitchen interior, indoor lighting.",
-        "composition": "straight-on medium shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Sales soar as millions of hosts and dealers champion the lightweight, virtually unbreakable seal in their local communities.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A silhouette of a person holding up a clear plastic bowl toward a bright window.",
-        "environment": "Sunlit suburban kitchen, afternoon.",
-        "composition": "low angle shot",
-        "chars": [],
-        "camera": "tilt_up",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Cementing its place in global pop culture, the brand proves that a simple plastic container can conquer the world.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A bright pastel container resting on a sleek table, glowing under a soft spotlight in an exhibition space.",
-        "environment": "Clean minimalist studio, dark background, dramatic warm lighting.",
-        "composition": "wide shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "chime"
-       }
+      "text": "The clerk marked the shelves half‑empty, calling the product ‘novelty’.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "store clerk with a red pen ticking a half‑filled shelf label",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "half‑empty",
+       "novelty"
       ]
      },
      {
-      "title": "Changing Times",
-      "scenes": [
-       {
-        "text": "The American workforce is changing rapidly. More women step into traditional careers outside the home, altering the rhythm of daily life.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A silhouette of a woman walking past a modern office building exterior.",
-        "environment": "Urban street, bright morning daylight, glass and steel architecture.",
-        "composition": "Wide establishing shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "This shift hits the classic home party model directly. Fewer homemakers are available to host daytime gatherings across neighborhoods.",
-        "scripture": "",
-        "intro": "",
-        "visual": "An empty suburban living room with chairs arranged in a circle, bathed in soft afternoon light.",
-        "environment": "Suburban home interior, daylight, quiet atmosphere.",
-        "composition": "Medium shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "tense",
-        "sfx": "drone"
-       },
-       {
-        "text": "Attendance drops steadily year after year. The social engine that built the brand begins to stall out.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A calendar hanging on a kitchen wall with many canceled dates marked in red ink.",
-        "environment": "Quiet kitchen, indoor lighting.",
-        "composition": "Close-up",
-        "chars": [],
-        "camera": "tilt_up",
-        "delivery": "sad",
-        "sfx": "tick"
-       },
-       {
-        "text": "At the same time, new competitors emerge. They bypass the home party entirely and head straight to retail stores.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Rows of colorful plastic containers stacked neatly on bright supermarket shelves.",
-        "environment": "Grocery store aisle, fluorescent lighting.",
-        "composition": "Medium shot",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Supermarket competitors introduce cheaper plastic containers. Shoppers find them easily during routine grocery trips without any sales pitch.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A shopping cart filled with plastic goods near a checkout counter.",
-        "environment": "Supermarket interior, bright retail lighting.",
-        "composition": "Over-the-shoulder",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Tupperware struggles to adapt its distribution model. Management holds tightly to the direct sales approach that worked in the past.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A vintage telephone resting on a wooden desk next to unopened corporate mail.",
-        "environment": "Office interior, dim lighting, mid-century decor.",
-        "composition": "Close-up",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "tense",
-        "sfx": "phone"
-       },
-       {
-        "text": "Modern consumer habits favor convenience and retail availability. The iconic brand finds itself reacting too slowly to the new market.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A blurred silhouette of a person walking past a storefront window display at dusk.",
-        "environment": "City sidewalk, evening light, street lamps glowing.",
-        "composition": "Wide shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "soft",
-        "sfx": "wind"
-       },
-       {
-        "text": "Exclusive party hosts face shrinking guest lists. The community network that once guaranteed massive sales encounters serious friction.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A stack of invitation cards resting on a polished wooden table.",
-        "environment": "Living room, soft indoor lighting.",
-        "composition": "Close-up",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "sad",
-        "sfx": "none"
-       },
-       {
-        "text": "Retail store shelves become crowded with alternative brands. Consumers now expect plasticware to be an everyday, disposable grocery item.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Transparent plastic storage bins stacked high in a brightly lit warehouse.",
-        "environment": "Industrial warehouse, cool overhead lighting.",
-        "composition": "Wide establishing shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "The company faces a defining crossroads. Clinging to tradition no longer guarantees survival in a rapidly modernizing retail landscape.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A crossroads signpost silhouetted against a cloudy evening sky.",
-        "environment": "Rural roadside, overcast dusk, open field.",
-        "composition": "Low angle",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "urgent",
-        "sfx": "boom"
-       }
+      "text": "Without a demo, the seal’s ‘burp’ was invisible to buyers.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "close‑up of a sealed bowl lid, no sound visualized",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "burp",
+       "invisible"
       ]
      },
      {
-      "title": "The Ultimate Legacy",
-      "scenes": [
-       {
-        "text": "The story of Tupperware leaves behind a permanent mark on how the modern world sells everyday goods.",
-        "intro": "",
-        "scripture": "",
-        "visual": "A silhouette of a vintage plastic container resting on a polished wooden table in a dimly lit room.",
-        "environment": "A quiet room, afternoon light, dust motes in the air.",
-        "composition": "Close-up shot focused on the container.",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Earl Tupper brought the brilliant scientific innovation of airtight, flexible plastic to American households.",
-        "intro": "",
-        "scripture": "",
-        "visual": "A pair of hands holding a pristine plastic container in a brightly lit workshop filled with tools.",
-        "environment": "A clean workshop with metal shelves and equipment, daytime.",
-        "composition": "Medium shot focusing on the product demonstration.",
-        "chars": [
-         "earl_tupper"
-        ],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "His clever engineering created the famous burping seal that kept food fresh far longer than before.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Hands pressing down on the lid of a colorful plastic bowl on a wooden kitchen counter.",
-        "environment": "A tidy mid-century kitchen, warm interior lighting.",
-        "composition": "Over-the-shoulder shot.",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Yet the ingenious invention alone sat on store shelves, completely ignored by traditional retail buyers.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Empty wooden shelves in a classic 1950s storefront, viewed from a distance.",
-        "environment": "A quiet dusty store interior, afternoon light.",
-        "composition": "Wide establishing shot.",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "tense",
-        "sfx": "none"
-       },
-       {
-        "text": "Without Brownie Wise, the wonder bowls might have faded away as a failed commercial experiment.",
-        "intro": "",
-        "scripture": "",
-        "visual": "A vintage suburban home exterior surrounded by trimmed hedges under a clear blue sky.",
-        "environment": "A quiet residential street, bright daylight.",
-        "composition": "Wide exterior shot.",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "intrigued",
-        "sfx": "none"
-       },
-       {
-        "text": "She saw past the retail deadlock and pulled the product from stores entirely to pioneer direct selling.",
-        "intro": "",
-        "scripture": "",
-        "visual": "A wooden display table featuring various vintage plastic kitchen items in an empty showroom.",
-        "environment": "A sunlit room with hardwood floors.",
-        "composition": "Medium shot.",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Brownie unlocked the profound power of human connection through the home party business model.",
-        "intro": "",
-        "scripture": "",
-        "visual": "A silhouette of a woman speaking to a group of seated guests in a living room.",
-        "environment": "A cozy living room filled with mid-century furniture and lamps.",
-        "composition": "Medium shot.",
-        "chars": [
-         "brownie_wise"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "She proved that experiential marketing often outperforms expensive traditional retail advertising every single time.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Hands passing a bright plastic bowl from person to person around a crowded coffee table.",
-        "environment": "A brightly lit living room, afternoon.",
-        "composition": "Close-up action shot.",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Customers did not just buy a container; they bought an experience, a community, and shared purpose.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Silhouettes of people gathered closely together in conversation inside a warmly lit home.",
-        "environment": "An inviting suburban living room, evening light.",
-        "composition": "Wide silhouette shot.",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "The legacy of Tupperware teaches us that building a passionate community remains the ultimate business advantage.",
-        "intro": "",
-        "scripture": "",
-        "visual": "A collection of colorful vintage plastic bowls stacked neatly on a clean kitchen counter.",
-        "environment": "A bright modern kitchen with wooden cabinets.",
-        "composition": "Medium shot.",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Subscribe for more untold business stories that shaped our modern world.",
-        "intro": "",
-        "scripture": "",
-        "visual": "A classic old wooden desk with an open notebook and a vintage fountain pen resting on top.",
-        "environment": "A quiet study room, soft warm lighting.",
-        "composition": "Close-up shot.",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "chime"
-       }
+      "text": "Retail pricing also eclipsed the cheap, reusable promise Tupper offered.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "price tag with a high number beside a modest plastic bowl",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "price",
+       "cheap"
+      ]
+     },
+     {
+      "text": "Store managers prioritized fast‑turning goods, not untested kitchen tech.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "manager reviewing inventory sheets while other shelves stock popular items",
+      "chars": [],
+      "camera": "pan_down",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "fast‑turning",
+       "tech"
+      ]
+     },
+     {
+      "text": "Result: months of unsold inventory sat untouched on the floor.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "piles of glossy plastic bowls gathering dust on a store floor",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "unsold",
+       "floor"
+      ]
+     },
+     {
+      "text": "The failure taught Tupper that people needed to feel the seal.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "hand squeezing a bowl lid, a tiny puff of air illustrated",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "feel",
+       "seal"
+      ]
+     },
+     {
+      "text": "The full story is on our channel.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "simple play‑button icon with a channel silhouette in the background",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "full story"
       ]
      }
     ],
-    "shorts_ideas": [
-     {
-      "angle": "Why department stores failed to sell Tupperware",
-      "hook": "Why did a revolutionary invention completely fail when placed on standard store shelves?"
-     },
-     {
-      "angle": "The genius of the burping seal",
-      "hook": "This simple plastic lid changed how families stored food forever."
-     },
-     {
-      "angle": "The bitter fallout between Tupper and Wise",
-      "hook": "The mastermind behind Tupperware's success was erased from history by the founder."
-     }
-    ],
-    "thumbnail": {
-     "visual": "A vintage pastel-colored plastic container opening with a glowing light emerging from inside, set on a warm retro kitchen counter.",
-     "text": "The Plastic Empire",
-     "chars": [
-      "earl_tupper",
-      "brownie_wise"
-     ]
+    "yt": {
+     "titles": [
+      "Tupperware's Retail Disaster",
+      "Why Stores Rejected Tupperware",
+      "The Shelf Failure That Changed Sales"
+     ],
+     "best": 0,
+     "hook_line": "Why did Tupperware flop on ordinary store shelves?",
+     "screen_hook": "Tupperware's Shelf Failure",
+     "hashtags": [
+      "#Shorts",
+      "#BusinessHistory",
+      "#Tupperware",
+      "#Retail"
+     ],
+     "title": "Tupperware's Retail Disaster"
     },
-    "sources": [],
-    "research_text": "(Wikipedia unavailable: research request failed: https://en.wikipedia.org/w/api.php: HTTP 429)",
-    "review": {
-     "score": 8,
-     "applied": 2,
-     "problems": [
-      "Timeline error: Tupper pulled products from stores earlier in the story, not at the end during the sale to Rexall.",
-      "Redundancy with earlier scenes showing Tupper pulled products from stores years prior."
-     ]
-    }
+    "img_keys": [
+     0,
+     4,
+     6,
+     8,
+     10
+    ]
    },
-   "result": {
-    "score": 8,
-    "applied": 2,
-    "problems": [
-     "Timeline error: Tupper pulled products from stores earlier in the story, not at the end during the sale to Rexall.",
-     "Redundancy with earlier scenes showing Tupper pulled products from stores years prior."
+   {
+    "n": 2,
+    "angle": "The genius of the burping seal that changed food storage forever.",
+    "scenes": [
+     {
+      "text": "This simple plastic lid changed how families stored food forever.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 4,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "plastic lid",
+       "forever"
+      ]
+     },
+     {
+      "text": "Earl Tupper engineered a flexible lip inspired by paint can lids.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 3,
+      "visual": "",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "flexible lip",
+       "paint can lids"
+      ]
+     },
+     {
+      "text": "He designed it to grip the rim and lock air out completely.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 4,
+      "visual": "",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "grip the rim",
+       "lock air out"
+      ]
+     },
+     {
+      "text": "Pressing the center released trapped air with a distinct sound.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 17,
+      "visual": "",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "released trapped air",
+       "distinct sound"
+      ]
+     },
+     {
+      "text": "That signature burping seal kept food fresh far longer than before.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 65,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "burping seal",
+       "kept food fresh"
+      ]
+     },
+     {
+      "text": "Yet traditional stores failed to sell the strange plastic bowls.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 7,
+      "visual": "",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "static",
+      "delivery": "tense",
+      "beat": "twist",
+      "emphasis": [
+       "failed to sell",
+       "strange plastic"
+      ]
+     },
+     {
+      "text": "Brownie Wise brought the demonstration directly into suburban living rooms.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 15,
+      "visual": "",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "demonstration",
+       "living rooms"
+      ]
+     },
+     {
+      "text": "Customers tested the flexibility and heard the burp themselves.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 16,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "tested flexibility",
+       "heard the burp"
+      ]
+     },
+     {
+      "text": "Sales skyrocketed as the clever seal transformed kitchen storage worldwide.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 50,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "Sales skyrocketed",
+       "transformed kitchen storage"
+      ]
+     },
+     {
+      "text": "The full story is on our channel.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 73,
+      "visual": "",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "full story",
+       "our channel"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "The Genius of the Tupperware Burping Seal",
+      "How One Plastic Lid Changed Food Storage",
+      "The Secret Behind Tupperware's Famous Seal"
+     ],
+     "best": 0,
+     "hook_line": "This simple plastic lid changed how families stored food forever.",
+     "screen_hook": "The Secret Plastic Lid",
+     "hashtags": [
+      "#Shorts",
+      "#Tupperware",
+      "#BusinessHistory",
+      "#Design"
+     ],
+     "title": "The Genius of the Tupperware Burping Seal"
+    },
+    "img_keys": []
+   },
+   {
+    "n": 3,
+    "angle": "The bitter fallout and erasure of Brownie Wise by Earl Tupper",
+    "scenes": [
+     {
+      "text": "The mastermind behind Tupperware was completely erased from history by the founder.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A vintage portrait of a woman with her face obscured by shadow, hanging on a wood-paneled office wall.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "completely erased",
+       "founder"
+      ]
+     },
+     {
+      "text": "While Earl Tupper invented the plastic bowl, Brownie Wise built the empire.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 35,
+      "visual": "A magazine cover from the 1950s featuring a silhouette of a woman holding a plastic container.",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "invented",
+       "built the empire"
+      ]
+     },
+     {
+      "text": "She pioneered the home party model, turning Tupperware into a household name.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 15,
+      "visual": "Silhouettes of women gathered around a living room table holding pastel plastic bowls.",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "home party model"
+      ]
+     },
+     {
+      "text": "Sales skyrocketed, and Brownie beamed from the covers of national magazines.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 35,
+      "visual": "Stacks of vintage glossy magazines resting on a mid-century wooden table under warm light.",
+      "chars": [
+       "brownie_wise"
+      ],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "skyrocketed",
+       "national magazines"
+      ]
+     },
+     {
+      "text": "But Tupper grew deeply resentful of her rising public fame.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 33,
+      "visual": "A man in a sharp suit standing in a dim, quiet manufacturing plant staring at plastic molds.",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "tense",
+      "beat": "twist",
+      "emphasis": [
+       "deeply resentful",
+       "public fame"
+      ]
+     },
+     {
+      "text": "He could not tolerate sharing the spotlight with his greatest asset.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 37,
+      "visual": "A solitary desk with a single bright desk lamp casting long shadows across an empty office.",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "tense",
+      "beat": "twist",
+      "emphasis": [
+       "not tolerate",
+       "greatest asset"
+      ]
+     },
+     {
+      "text": "Without warning, Earl Tupper fired her and completely erased her name.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 39,
+      "visual": "A hand pulling a document folder out of a filing cabinet in a dark corporate archive.",
+      "chars": [
+       "earl_tupper"
+      ],
+      "camera": "push_in",
+      "sfx": "boom",
+      "delivery": "urgent",
+      "beat": "twist",
+      "emphasis": [
+       "fired her",
+       "erased her name"
+      ]
+     },
+     {
+      "text": "She received zero share of the immense wealth she helped create.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 40,
+      "visual": "An empty wooden boardroom table reflecting the harsh light from a solitary window.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "drone",
+      "delivery": "sad",
+      "beat": "twist",
+      "emphasis": [
+       "zero share",
+       "immense wealth"
+      ]
+     },
+     {
+      "text": "The full story of Tupperware is on our channel.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 52,
+      "visual": "A neat row of colorful vintage plastic containers lined up on a retro kitchen shelf.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "full story",
+       "our channel"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "How Tupperware Erased Its Mastermind",
+      "The Bitter Fallout Behind Tupperware",
+      "Why Tupperware Fired Brownie Wise"
+     ],
+     "best": 0,
+     "hook_line": "The mastermind behind Tupperware was erased from history by the founder.",
+     "screen_hook": "Erased from Tupperware History",
+     "hashtags": [
+      "#Shorts",
+      "#Tupperware",
+      "#BusinessHistory",
+      "#Documentary"
+     ],
+     "title": "How Tupperware Erased Its Mastermind"
+    },
+    "img_keys": [
+     0
     ]
    }
-  },
-  "short_0": {
-   "angle": "Explaining why traditional department stores couldn't move Tupperware and how that failure reshaped its sales strategy.",
-   "scenes": [
-    {
-     "text": "Why did Tupperware flop on ordinary store shelves?",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "silhouette of a bright department‑store aisle with empty shelves",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "none",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "flop",
-      "store shelves"
-     ]
-    },
-    {
-     "text": "Earl Tupper shipped the first airtight bowls to a downtown department store.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 6,
-     "visual": null,
-     "chars": [
-      "earl_tupper"
-     ],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "Earl",
-      "downtown"
-     ]
-    },
-    {
-     "text": "He displayed them in polished glass cases, hoping shoppers would notice.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 7,
-     "visual": null,
-     "chars": [],
-     "camera": "pan_left",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "shoppers",
-      "notice"
-     ]
-    },
-    {
-     "text": "Customers stared, then walked away—no one understood the plastic's purpose.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "silhouette of a woman walking past a display of glossy plastic bowls in a bright store",
-     "chars": [],
-     "camera": "drift_left",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "walked away",
-      "invisible"
-     ]
-    },
-    {
-     "text": "The clerk marked the shelves half‑empty, calling the product ‘novelty’.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "store clerk with a red pen ticking a half‑filled shelf label",
-     "chars": [],
-     "camera": "pan_right",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "half‑empty",
-      "novelty"
-     ]
-    },
-    {
-     "text": "Without a demo, the seal’s ‘burp’ was invisible to buyers.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "close‑up of a sealed bowl lid, no sound visualized",
-     "chars": [],
-     "camera": "zoom_in",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "burp",
-      "invisible"
-     ]
-    },
-    {
-     "text": "Retail pricing also eclipsed the cheap, reusable promise Tupper offered.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "price tag with a high number beside a modest plastic bowl",
-     "chars": [],
-     "camera": "tilt_up",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "price",
-      "cheap"
-     ]
-    },
-    {
-     "text": "Store managers prioritized fast‑turning goods, not untested kitchen tech.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "manager reviewing inventory sheets while other shelves stock popular items",
-     "chars": [],
-     "camera": "pan_down",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "fast‑turning",
-      "tech"
-     ]
-    },
-    {
-     "text": "Result: months of unsold inventory sat untouched on the floor.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "piles of glossy plastic bowls gathering dust on a store floor",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "unsold",
-      "floor"
-     ]
-    },
-    {
-     "text": "The failure taught Tupper that people needed to feel the seal.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "hand squeezing a bowl lid, a tiny puff of air illustrated",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "feel",
-      "seal"
-     ]
-    },
-    {
-     "text": "The full story is on our channel.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "simple play‑button icon with a channel silhouette in the background",
-     "chars": [],
-     "camera": "none",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "full story"
-     ]
-    }
+  ],
+  "yt": {
+   "titles": [
+    "How Tupperware Conquered the American Kitchen",
+    "The Plastic Bowl That Changed American Homes",
+    "How a Chemist and a Saleswoman Built an Empire"
    ],
-   "yt": {
-    "titles": [
-     "Tupperware's Retail Disaster",
-     "Why Stores Rejected Tupperware",
-     "The Shelf Failure That Changed Sales"
-    ],
-    "best": 0,
-    "hook_line": "Why did Tupperware flop on ordinary store shelves?",
-    "screen_hook": "Tupperware's Shelf Failure",
-    "hashtags": [
-     "#Shorts",
-     "#BusinessHistory",
-     "#Tupperware",
-     "#Retail"
-    ],
-    "title": "Tupperware's Retail Disaster"
-   }
-  }
+   "best": 0,
+   "why_best": "It clearly states the core topic accurately without relying on clickbait or exaggeration.",
+   "description_intro": "Discover how a clever chemical engineer and a pioneering saleswoman turned simple plastic bowls into a massive cultural phenomenon. Explore the rise of the iconic party sales model and how it transformed home economics forever.",
+   "hashtags": [
+    "#BusinessHistory",
+    "#Documentary",
+    "#Tupperware"
+   ],
+   "tags": [
+    "Tupperware history",
+    "business documentary",
+    "company origins",
+    "Earl Tupper",
+    "Brownie Wise",
+    "home economics",
+    "plastic containers",
+    "marketing strategy",
+    "direct sales",
+    "American business",
+    "business",
+    "business stories",
+    "company history",
+    "how companies make money",
+    "entrepreneurship"
+   ],
+   "pinned_comment": "Did your family host or attend Tupperware parties back in the day? Share your favorite memories with these iconic bowls in the comments below!",
+   "playlist": "Company Origins",
+   "title": "How Tupperware Conquered the American Kitchen"
+  },
+  "style": "cinematic corporate documentary still, dramatic lighting, shallow depth of field, rich teal and amber grade, premium editorial look, people only as silhouettes or from behind, no faces, no logos, no brand marks, no signs, no readable text or letters anywhere, Mid-century modern aesthetic, warm interior lighting, vibrant pastel colors, cinematic film grain, 1950s promotional photography style.",
+  "voice": "am_michael",
+  "mood": "mystery",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated images and narration · not financial advice",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   4,
+   6,
+   7,
+   8,
+   9,
+   9,
+   11,
+   12,
+   13,
+   14,
+   14,
+   16,
+   17,
+   18,
+   19,
+   20,
+   20,
+   22,
+   23,
+   24,
+   25,
+   25,
+   27,
+   28,
+   29,
+   30,
+   30,
+   32,
+   33,
+   34,
+   35,
+   35,
+   37,
+   38,
+   39,
+   40,
+   41,
+   41,
+   43,
+   44,
+   45,
+   46,
+   46,
+   48,
+   49,
+   50,
+   51,
+   51,
+   53,
+   54,
+   55,
+   56,
+   57,
+   57,
+   59,
+   60,
+   61,
+   62,
+   62,
+   64,
+   65,
+   66,
+   67,
+   67,
+   69,
+   70,
+   71,
+   71,
+   73
+  ]
  }
 }
