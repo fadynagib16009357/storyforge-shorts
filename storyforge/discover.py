@@ -38,6 +38,27 @@ SEED_TOPICS = [
 ]
 
 
+FITNESS_SEEDS = [
+    "What Happens If You Plank Every Day for 30 Days?", "What Happens If You Do 100 Push-Ups Every Day?",
+    "What Happens If You Do Pull-Ups Every Day for a Month?", "What Happens If You Take Creatine for 30 Days?",
+    "What Happens If You Stop Eating Added Sugar?", "What Happens If You Walk 10,000 Steps Every Day?",
+    "What Happens If You Train Until Failure?", "What Happens If You Stop Working Out for 30 Days?",
+    "What Happens If You Eat 5 Eggs Every Day?", "What Happens If You Do 100 Squats Every Day?",
+    "What Happens If You Sleep 5 Hours Every Night?", "What Happens If You Run Every Morning?",
+    "What Happens If You Train Abs Every Day?", "What Happens If You Drink Coffee Before Every Workout?",
+]
+BRIEFS = {
+    "money-mechanics": ("a faceless English business-storytelling YouTube channel",
+                        "company rise/fall stories, business strategy, marketing psychology, money lessons, economic "
+                        "events, startup case studies, personal-finance basics. Factual, well documented (on Wikipedia), "
+                        "evergreen, never investment advice or predictions about specific stocks", SEED_TOPICS),
+    "body-decoded": ("a faceless English fitness-science YouTube channel (Body Decoded)",
+                     "'What happens if you ... every day / for 30 days' about exercises, habits, sleep, nutrition and "
+                     "supplements, backed by scientific studies; safe, no dangerous challenges, no steroids, no "
+                     "supplement hype", FITNESS_SEEDS),
+}
+
+
 def past_topics(channel):
     from . import jobs
     return [j["topic"] for j in jobs.all_jobs() if j.get("channel") == channel and j.get("topic") != "auto"]
@@ -52,7 +73,9 @@ def best_kinds(channel, n=5):
 
 
 def _norm(t):
-    return set(re.findall(r"[a-z0-9]+", t.lower())) - {"the", "a", "how", "why", "what", "of", "and", "to", "in"}
+    return set(re.findall(r"[a-z0-9]+", t.lower())) - {
+        "the", "a", "how", "why", "what", "of", "and", "to", "in", "happens", "if", "you", "your", "body", "every",
+        "day", "days", "for", "do", "30", "week", "weeks", "month", "when", "it", "is"}
 
 
 def _too_close(t, used):
@@ -65,10 +88,9 @@ def pick_topic(channel, kind="long"):
     from . import llm
     used = past_topics(channel)
     best = best_kinds(channel)
-    prompt = f"""Suggest 8 topics for a faceless English business-storytelling YouTube channel ({kind} videos).
-Good topics: company rise/fall stories, business strategy, marketing psychology, money lessons,
-economic events, startup case studies, personal-finance basics. Topics must be factual, well documented
-(on Wikipedia), evergreen, and not investment advice or predictions about specific stocks.
+    what, good, seeds = BRIEFS.get(channel, BRIEFS["money-mechanics"])
+    prompt = f"""Suggest 8 topics for {what} ({kind} videos).
+Good topics: {good}.
 Already covered (do NOT repeat or overlap): {json.dumps(used[-40:])}
 Our best-performing videos so far (lean toward similar angles): {json.dumps(best)}
 Return JSON: {{"topics": [{{"topic": "specific topic in under 12 words", "wiki": "main Wikipedia article title"}}]}}"""
@@ -78,10 +100,10 @@ Return JSON: {{"topics": [{{"topic": "specific topic in under 12 words", "wiki":
                  if isinstance(t, dict) and t.get("topic")]
     except Exception:
         cands = []
-    for t in cands + SEED_TOPICS:
+    for t in cands + seeds:
         if not _too_close(t, used):
             return t[:160]
-    return SEED_TOPICS[len(used) % len(SEED_TOPICS)]
+    return seeds[len(used) % len(seeds)]
 
 
 # ------------------------------------------------------------------ schedule

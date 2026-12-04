@@ -10,7 +10,22 @@ folder into a job on its next run (pictures, voice, editing, QA, upload) and mov
 to `state/scripts/used/`. Files it cannot read go to `state/scripts/rejected/` with an
 `.error.txt` next to them.
 
-Channels (folder names): `bible-chronicles`, `money-mechanics`.
+Channels (folder names): `bible-chronicles`, `money-mechanics`, `body-decoded`.
+
+**body-decoded** (fitness science, profile `fitness`) has its own rhythm:
+- Monday, Wednesday, Friday: a 10-minute video + 3 Shorts (as above).
+- Tuesday, Thursday: a **Shorts-only** script: `"long_minutes": 0`, `"chapters": []`, 6 Shorts on 6
+  different topics (each Short's scenes use `"image_from": null` and their own `visual`), `"topic"` = a short
+  theme such as "Fitness myths, week 50". The app publishes 3 Shorts a day for this channel.
+- Research with scientific sources (systematic reviews, meta-analyses, sports-science and medical
+  organisations; PubMed / Europe PMC) and list them in `sources`. Never invent studies, numbers or timelines;
+  use broad stages ("first days", "after a few weeks") when evidence doesn't give exact timing.
+- Timeline structure where it fits: chapter titles like "Day 1", "Week 1", "Week 2", "Day 30" (shown on screen).
+- Character: one `"anatomy_model"` (3D anatomical muscular figure); in each scene describe the exercise position
+  and which muscles glow red-orange.
+- No guaranteed results, no spot fat loss, no dangerous challenges, no steroid or supplement hype; say results
+  depend on training history, nutrition, intensity, genetics, sleep and recovery; educational, not medical advice.
+- Playlists: see `storyforge/profiles.py` → `fitness` → `playlists`.
 
 ## Before writing
 1. `git pull` the repo.

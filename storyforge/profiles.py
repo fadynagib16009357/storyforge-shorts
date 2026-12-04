@@ -109,6 +109,31 @@ PROFILES = {
         "playlists": ["Company Origins", "How They Make Money", "Billion-Dollar Failures", "Business Rivalries",
                       "Billionaire Stories", "Marketing & Pricing", "Corporate Scandals", "Everyday Economics"],
     },
+    "fitness": {
+        "label": "Fitness & the Human Body",
+        "rules": """- Curiosity-driven fitness science: what happens to the body with a habit, exercise or routine. When the
+  science supports it, tell it as a progressive timeline (Day 1, Week 1, Week 2..., Day 30) and use those as chapter
+  titles; if evidence doesn't support exact timing, use broader stages ("first days", "after a few weeks").
+- Explain the anatomy involved, what the body does, realistic adaptations, benefits, limits, common mistakes,
+  recovery and safe practical advice. End with what the habit cannot do alone and a question for viewers.
+- Use only facts from the research notes (scientific abstracts and Wikipedia). Never invent studies, numbers,
+  percentages or timelines. Say "studies suggest" / "in one trial" and keep claims as strong as the evidence.
+- Never promise guaranteed muscle growth, fat loss or transformations; never claim spot fat reduction; no dangerous
+  challenges, steroids or supplement hype. Say results depend on training history, nutrition, intensity, genetics,
+  sleep and recovery. Educational only, not medical advice; suggest seeing a professional for health conditions.
+- Visuals: one consistent 3D anatomical figure (character id "anatomy_model") shown in the exercise position with the
+  working muscles highlighted; cross-sections, muscle fibres, nerves and recovery visuals; correct technique.
+- Charts: only when the notes contain comparable numbers (e.g. results of a study), with the source.""",
+        "research": ["papers", "wikipedia"], "clean_query": True,
+        "style": "photorealistic 3D anatomical render, muscular ecorche human figure, active muscles glowing red-orange, "
+                 "pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos",
+        "voice": "am_fenrir", "short_voice": "am_fenrir", "mood": "energy", "category_id": "27",
+        "tags": ["fitness", "workout", "human body", "exercise science", "muscle", "anatomy", "health"],
+        "label_start": "", "label_end": "AI-generated visuals and narration · educational, not medical advice",
+        "charts": True,
+        "playlists": ["30-Day Challenges", "What Happens If...", "Muscle Science", "Nutrition & Supplements",
+                      "Recovery & Sleep", "Myths Busted"],
+    },
     "storytelling": {
         "label": "General Storytelling",
         "rules": """- Original fiction unless the topic is a real event. If fiction, never present it as true.""",

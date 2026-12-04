@@ -54,9 +54,18 @@ def _words(text):
 def do_research(job):
     p = profiles.get(job["profile"])
     brief, sources = [], []
+    query = research.search_terms(job["topic"]) if p.get("clean_query") else job["topic"]
+    if "papers" in p["research"]:
+        try:
+            w = research.papers(query)
+            if w["text"]:
+                brief.append("SCIENTIFIC LITERATURE (abstracts):\n" + w["text"])
+                sources += w["sources"]
+        except RuntimeError as e:
+            brief.append(f"(paper search unavailable: {e})")
     if "wikipedia" in p["research"]:
         try:
-            w = research.wikipedia(job["topic"])
+            w = research.wikipedia(query)
             if w["text"]:
                 brief.append(w["text"])
                 sources += w["sources"]
@@ -399,8 +408,24 @@ def _verify_chart(chart, research_text):
     return clean, None
 
 
+def _pick_title(yt):
+    """Fill yt['title'] from yt['titles'][yt['best']] when only the 3 options were given."""
+    if isinstance(yt, dict) and not yt.get("title"):
+        titles = [t for t in (yt.get("titles") or []) if isinstance(t, str) and t.strip()]
+        if titles:
+            b = yt.get("best") if isinstance(yt.get("best"), int) and 0 <= yt["best"] < len(titles) else 0
+            yt["title"] = titles[b]
+    return yt
+
+
 def finalize(job, plan):
     """Validate + clean a plan (AI-written or a hand-written seed). Resolves scripture to exact WEB text."""
+    plan.setdefault("chapters", [])
+    plan["yt"] = _pick_title(plan.get("yt") if isinstance(plan.get("yt"), dict) else
+                             {"title": plan.get("title") or job["topic"], "description_intro": "", "hashtags": [], "tags": []})
+    for _sh in plan.get("shorts") or []:
+        if isinstance(_sh, dict):
+            _pick_title(_sh.setdefault("yt", {}))
     prof = profiles.get(job["profile"])
     plan["characters"] = _clean_chars(plan.get("characters", []))
     ids = {c["id"] for c in plan["characters"]}

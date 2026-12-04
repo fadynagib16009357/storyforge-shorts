@@ -50,6 +50,10 @@ jobs:
       YT_REFRESH_TOKEN_MM: ${{ secrets.YT_REFRESH_TOKEN_MM }}
       YT_CLIENT_ID_MM: ${{ secrets.YT_CLIENT_ID_MM }}
       YT_CLIENT_SECRET_MM: ${{ secrets.YT_CLIENT_SECRET_MM }}
+      # Body Decoded: its own token
+      YT_REFRESH_TOKEN_BD: ${{ secrets.YT_REFRESH_TOKEN_BD }}
+      YT_CLIENT_ID_BD: ${{ secrets.YT_CLIENT_ID_BD }}
+      YT_CLIENT_SECRET_BD: ${{ secrets.YT_CLIENT_SECRET_BD }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       UPLOAD_MODE: ${{ vars.UPLOAD_MODE }}
       FIRST_BATCH_APPROVED: ${{ vars.FIRST_BATCH_APPROVED }}

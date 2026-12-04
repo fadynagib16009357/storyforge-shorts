@@ -63,7 +63,7 @@ a{color:var(--accent)}details summary{cursor:pointer;color:var(--muted);font-siz
     <div class="card">
       <h2>New video</h2>
       <label for="channelSel">Channel</label><select id="channelSel">
-        <option value="bible-chronicles" selected>Bible Chronicles</option><option value="money-mechanics">Money Mechanics (business)</option></select>
+        <option value="bible-chronicles" selected>Bible Chronicles</option><option value="money-mechanics">Money Mechanics (business)</option><option value="body-decoded">Body Decoded (fitness)</option></select>
       <label for="topic">Topic <span class="muted small">(type <b>auto</b> to let the bot pick a new one)</span></label>
       <input id="topic" value="The Story of Joseph" maxlength="160" placeholder="e.g. The Story of Joseph">
       <div class="row">
@@ -72,7 +72,7 @@ a{color:var(--accent)}details summary{cursor:pointer;color:var(--muted);font-siz
           <option value="science">Science</option><option value="education">Educational</option>
           <option value="book_summary">Book Summaries</option><option value="biography">Biographies</option>
           <option value="technology">Technology</option><option value="philosophy">Philosophy</option>
-          <option value="storytelling">General Storytelling</option><option value="business">Business &amp; Money</option></select></div>
+          <option value="storytelling">General Storytelling</option><option value="business">Business &amp; Money</option><option value="fitness">Fitness &amp; Body</option></select></div>
         <div><label for="language">Language</label><select id="language">
           <option value="en-US" selected>English (US)</option><option value="en-GB">English (UK)</option></select></div>
       </div>
@@ -202,15 +202,16 @@ async function request(action,payload){
 }
 
 function opts(){const o={};["topic","profile","language","long_minutes","shorts","short_seconds","visual_style","voice","publish","passage"].forEach(k=>o[k]=$("#"+k).value.trim());o.use_seed=$("#use_seed").checked;o.spread=$("#spread").checked;o.channel=$("#channelSel").value;return o}
-const CH_NAME={"bible-chronicles":"Bible Chronicles","money-mechanics":"Money Mechanics"};
+const CH_NAME={"bible-chronicles":"Bible Chronicles","money-mechanics":"Money Mechanics","body-decoded":"Body Decoded"};
+const CH_PROFILE={"bible-chronicles":"bible","money-mechanics":"business","body-decoded":"fitness"};
 function chName(j){return CH_NAME[j.channel||"bible-chronicles"]||j.channel}
 function lenText(j){return (j.long_minutes?j.long_minutes+" min + ":"Shorts only: ")+j.shorts+" Shorts"}
-function onChannel(){const c=$("#channelSel").value,biz=c==="money-mechanics";
-  [...$("#profile").options].forEach(o=>o.disabled=biz?o.value!=="business":o.value==="business");
-  $("#profile").value=biz?"business":"bible";
-  if(biz&&/joseph/i.test($("#topic").value))$("#topic").value="auto";
-  if(!biz&&$("#topic").value==="auto")$("#topic").value="The Story of Joseph";
-  $("#spread").checked=biz;$("#voice").value=biz?"am_michael":"";publishNote()}
+function onChannel(){const c=$("#channelSel").value,own=c!=="bible-chronicles",pr=CH_PROFILE[c];
+  [...$("#profile").options].forEach(o=>o.disabled=own?o.value!==pr:["business","fitness"].includes(o.value));
+  $("#profile").value=pr;
+  if(own&&/joseph/i.test($("#topic").value))$("#topic").value="auto";
+  if(!own&&$("#topic").value==="auto")$("#topic").value="The Story of Joseph";
+  $("#spread").checked=false;$("#voice").value="";publishNote()}
 
 function stageChips(job){const i=STAGES.indexOf(job.stage);return `<div class="stages">${STAGES.slice(0,9).map((s,k)=>`<span class="${k<i||job.status==="done"?"done":k===i&&job.status!=="done"?"now":""}">${STAGE_NAMES[s]}</span>`).join("")}</div>`}
 function eta(job){const left={plan:50,images:45,narrate:35,render_long:30,thumbnail:20,shorts:18,qa:8,publish:6,verify:2,done:0}[job.stage]||0;
@@ -340,7 +341,7 @@ function showTab(t){document.querySelectorAll("nav button").forEach(b=>b.classLi
 document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
 
 function publishNote(){const v=$("#publish").value,n=$("#publishNote");
-  if(v==="auto"&&$("#channelSel").value==="money-mechanics"){n.textContent="Uploads go public on Money Mechanics as soon as quality checks pass (after the app confirms it is uploading to the Money Mechanics channel).";n.classList.remove("hidden");return}
+  if(v==="auto"&&$("#channelSel").value!=="bible-chronicles"){n.textContent="Uploads go public as soon as quality checks pass (after the app confirms it is uploading to the right channel).";n.classList.remove("hidden");return}
   const m={auto:"Uploads go public automatically only after you set AUDIT_PASSED=true. Until then the videos are rendered and kept for you to review (YouTube locks API uploads from unaudited projects to private).",
     public:"YouTube locks public API uploads to private until your project passes the free API audit. If it locks the long video, the Shorts are held back automatically.",
     private:"Uploads as private, for testing the connection.",hold:"Nothing is uploaded. Download the files and paste the titles/descriptions from the upload kit."}[v];

@@ -32,6 +32,14 @@ CHANNELS = {
         "schedule": {"long_weekdays": [0, 1, 2, 3, 4], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 2},
         "playlists": True, "post_pinned_comment": True,
     },
+    "body-decoded": {
+        "name": "Body Decoded", "channel_id": "",  # filled in once the channel exists; uploads stay blocked until then
+        "secret_suffix": "_BD", "release_tag": "body-decoded-queue",
+        "release_name": "Body Decoded video queue (draft, private)", "state_suffix": "_body-decoded",
+        "default_profile": "fitness", "profiles": ["fitness"],
+        "schedule": {"long_weekdays": [0, 2, 4], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 3},
+        "playlists": True, "post_pinned_comment": True,
+    }
 }
 
 
@@ -61,7 +69,7 @@ def connected(key):
 
 def scopes(key):
     # The business channel's token also allows playlists and comments (youtube.force-ssl includes uploads).
-    if key == "money-mechanics":
+    if key in ("money-mechanics", "body-decoded"):
         return ["https://www.googleapis.com/auth/youtube.force-ssl",
                 "https://www.googleapis.com/auth/yt-analytics.readonly"]
     return None  # default: config.YT_SCOPES

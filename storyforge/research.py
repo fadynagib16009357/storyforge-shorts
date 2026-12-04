@@ -61,6 +61,40 @@ def wikipedia(topic, max_articles=3, max_chars=9000):
     return {"text": "\n\n".join(text), "sources": sources}
 
 
+def search_terms(topic):
+    """'What Happens If You Plank Every Day for 30 Days?' -> 'plank every day 30 days' (better search hits)."""
+    t = re.sub(r"(?i)\b(what happens( to your body)?( if| when)?|if you|you|your|body|really|every single)\b", " ", topic)
+    stop = {"every", "day", "days", "daily", "week", "weeks", "month", "months", "for", "do", "does", "take", "takes",
+            "eat", "eating", "drink", "a", "an", "the", "of", "to", "and", "in", "on", "each", "single", "stop",
+            "start", "happen", "happens"}
+    words = [w for w in re.sub(r"[^\w\s-]", " ", t).split() if w.lower() not in stop and not w.isdigit()]
+    return " ".join(words) if words else topic
+
+
+def papers(query, max_papers=6, max_chars=7000):
+    """Abstracts of reviews/meta-analyses/trials from Europe PMC (free, no key)."""
+    if config.OFFLINE:
+        return {"text": "", "sources": []}
+    q = (f'({query}) AND (PUB_TYPE:"review" OR PUB_TYPE:"systematic-review" OR PUB_TYPE:"meta-analysis" '
+         f'OR PUB_TYPE:"randomized controlled trial") AND HAS_ABSTRACT:y')
+    d = _get("https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+             {"query": q, "format": "json", "resultType": "core", "pageSize": max_papers, "sort": "CITED desc"})
+    text, sources, budget = [], [], max_chars
+    for r in ((d or {}).get("resultList") or {}).get("result", []):
+        ab = re.sub(r"<[^>]+>", "", r.get("abstractText") or "")
+        if not ab:
+            continue
+        cite = f"{r.get('authorString', '').split(',')[0]} et al., {r.get('journalTitle', '')} ({r.get('pubYear', '')})"
+        chunk = f"### {r.get('title', '')}\n{cite}\n{ab}"[:min(budget, 1600)]
+        text.append(chunk)
+        budget -= len(chunk)
+        url = f"https://doi.org/{r['doi']}" if r.get("doi") else f"https://europepmc.org/article/{r.get('source')}/{r.get('id')}"
+        sources.append({"title": f"{r.get('title', '')[:110]} ({cite})", "url": url})
+        if budget < 400:
+            break
+    return {"text": "\n\n".join(text), "sources": sources}
+
+
 # ---------------------------------------------------------------- Bible (World English Bible)
 REF_RE = re.compile(r"^\s*((?:[1-3]\s*)?[A-Za-z][A-Za-z ]+?)\s+(\d+):(\d+)(?:\s*[-–]\s*(\d+))?\s*$")
 

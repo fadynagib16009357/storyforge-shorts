@@ -22,20 +22,24 @@ def check(path):
         print("FAIL: missing 'plan' object")
         return False
     problems = []
-    for k in ("title", "characters", "chapters", "shorts", "yt", "thumbnail", "sources"):
+    shorts_only = not sc.get("long_minutes", 10)
+    for k in (("title", "characters", "shorts", "sources") if shorts_only else
+              ("title", "characters", "chapters", "shorts", "yt", "thumbnail", "sources")):
         if k not in plan:
             problems.append(f"plan.{k} is missing")
-    yt = plan.get("yt") or {}
-    for k in ("title", "description_intro", "tags", "hashtags"):
+    yt = planner._pick_title(plan.get("yt") or {})
+    for k in (() if shorts_only else ("title", "description_intro", "tags", "hashtags")):
         if not yt.get(k):
             problems.append(f"plan.yt.{k} is missing")
-    if key != channels.DEFAULT:
+    plan.setdefault("chapters", [])
+    if key != channels.DEFAULT and not shorts_only:
         for k in ("titles", "pinned_comment", "playlist"):
             if not yt.get(k):
                 problems.append(f"plan.yt.{k} is missing (needed for {key})")
         if not plan.get("research_text"):
             problems.append("plan.research_text is missing (chart numbers are checked against it)")
     for i, sh in enumerate(plan.get("shorts", [])):
+        planner._pick_title(sh.get("yt") or {})
         if not (sh.get("yt") or {}).get("title"):
             problems.append(f"shorts[{i}].yt.title is missing")
         if len(sh.get("scenes", [])) < 6:

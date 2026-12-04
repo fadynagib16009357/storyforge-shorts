@@ -19,6 +19,7 @@ GRADES = {  # (r, g, b) gain, saturation, contrast, lift
     "psychological": ((0.95, 1.02, 1.04), 0.75, 1.12, 0.02),
     "scifi": ((0.92, 1.02, 1.08), 1.05, 1.10, 0.01),
     "lesson": ((1.05, 1.02, 0.95), 1.05, 1.04, 0.03),
+    "energy": ((1.04, 1.0, 0.97), 1.08, 1.10, 0.00),
 }
 
 MOVES = {  # zoom start/end, centre x start/end, centre y start/end (normalised 0..1)

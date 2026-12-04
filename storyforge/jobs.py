@@ -904,6 +904,13 @@ def stage_publish(job, deadline):
     chan = youtube.channel_info()
     if not chan:
         raise QualityRejected("the connected Google account has no YouTube channel")
+    if not cconf.get("channel_id") and ckey != channels.DEFAULT:
+        job["status"] = "blocked"
+        job["detail"] = (f"{cconf['name']}'s YouTube channel ID isn't set in storyforge/channels.py yet, so the app "
+                         f"can't confirm the token belongs to it (it belongs to '{chan['title']}' {chan['id']}). "
+                         "Nothing was uploaded.")
+        log(job, job["detail"], "error")
+        raise _Hold()
     if cconf.get("channel_id") and chan["id"] != cconf["channel_id"]:
         # never upload to the wrong channel
         job["status"] = "blocked"

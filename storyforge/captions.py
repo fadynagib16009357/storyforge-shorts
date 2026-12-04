@@ -6,6 +6,7 @@ from . import config
 ACCENT = {  # ASS colours are &HBBGGRR
     "horror": "&H3C3CFF&", "mystery": "&H3CC8FF&", "emotional": "&H7FD4FF&",
     "psychological": "&HFFD65C&", "scifi": "&HFFE15A&", "lesson": "&H5CE6A0&",
+    "energy": "&H2A6BFF&",
 }
 ACTIVE = "&H00F0FF&"  # bright yellow for the word being spoken
 
