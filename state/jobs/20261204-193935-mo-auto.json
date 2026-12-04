@@ -15,10 +15,10 @@
  "spread": false,
  "auto": false,
  "created": "2026-12-04T19:39:35+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -62,7 +62,9 @@
   "[2026-12-04T20:29:14+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/C-DjzASlTRU/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
   "[2026-12-04T20:29:19+00:00] Short 3 uploaded: https://youtube.com/shorts/8b_V-cWdesk (public). Related video: manual_required",
   "[2026-12-04T20:29:19+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8b_V-cWdesk/edit → 'Related video' → choose “The Rise and Fall of Blockbuster Video” (https://youtu.be/F0IucU_Qf-Q) → Save.",
-  "[2026-12-04T20:30:43+00:00] restored saved work files from the previous run"
+  "[2026-12-04T20:30:43+00:00] restored saved work files from the previous run",
+  "[2026-12-04T20:30:50+00:00] publishing verified: F0IucU_Qf-Q=public, njrQCfpLWeM=public, C-DjzASlTRU=public, 8b_V-cWdesk=public",
+  "[2026-12-04T20:30:50+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -118,9 +120,9 @@
     "playlist": "Company Origins",
     "comment_id": "UgzXu3JHQLhjN9emazd4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -139,9 +141,9 @@
     "playlist": "Company Origins",
     "comment_id": "UgyOAbgN9Afu8_CDbrN4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -160,9 +162,9 @@
     "playlist": "Company Origins",
     "comment_id": "UgwnityblwM0VVuJCQ94AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -174,11 +176,11 @@
    "thumbnail": "not set: forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
    "comment_id": "Ugyojwagvm77_dDTWJN4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-04T20:30:43+00:00",
+ "updated": "2026-12-04T20:30:50+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Rise and Fall of Blockbuster Video",
@@ -1794,5 +1796,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
