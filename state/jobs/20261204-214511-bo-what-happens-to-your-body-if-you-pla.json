@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -27,16 +27,23 @@
   "[2026-12-04T21:45:11+00:00] job created for body-decoded: What Happens to Your Body If You Plank Every Day for 30 Days? (fitness, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-04T21:54:01+00:00] plan ready: 'What Happens to Your Body If You Plank Every Day for 30 Days?', 7 chapters, 68 scenes, 1272 words, 1 Shorts",
   "[2026-12-04T21:55:44+00:00] 63 images ready",
-  "[2026-12-04T21:59:42+00:00] narration: 10.2 min at speed 1.00, 1272 timed words, voice am_fenrir"
+  "[2026-12-04T21:59:42+00:00] narration: 10.2 min at speed 1.00, 1272 timed words, voice am_fenrir",
+  "[2026-12-04T22:10:49+00:00] long video rendered in 606s: 1920x1080, 10.2 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "834137694"
+  "work": "834177274",
+  "long": {
+   "file": "20261204-214511-bo-what-happens-to-your-body-if-you-pla-long.mp4",
+   "asset": "834176097",
+   "sha256": "065f6b4d8e9458a10bb2cfe34efc6a5588d8653baf3e743706ed13f2219490d2",
+   "duration": 610.4
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T21:59:45+00:00",
+ "updated": "2026-12-04T22:10:53+00:00",
  "plan": {
   "title": "What Happens to Your Body If You Plank Every Day for 30 Days?",
   "logline": "Discover what modern science actually reveals about daily core training through a 30-day progressive plank journey.",
@@ -1250,5 +1257,35 @@
    65,
    67
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "The First Day"
+  ],
+  [
+   72.6,
+   "First Week Adaptation"
+  ],
+  [
+   158.2,
+   "Day Ten Milestones"
+  ],
+  [
+   243.8,
+   "Week Three Progress"
+  ],
+  [
+   330.5,
+   "Day Twenty-Five"
+  ],
+  [
+   425.8,
+   "The Thirty Day Mark"
+  ],
+  [
+   514.8,
+   "Beyond the Plank"
+  ]
+ ]
 }
