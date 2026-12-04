@@ -12,10 +12,10 @@
  "use_seed": true,
  "passage": "",
  "created": "2026-12-03T13:52:25+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -101,7 +101,9 @@
   "[2026-12-04T18:22:42+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8d5qwwJOrMc/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
   "[2026-12-04T18:22:46+00:00] Short 3 uploaded: https://youtube.com/shorts/0QlU-o3rw5o (public). Related video: manual_required",
   "[2026-12-04T18:22:46+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0QlU-o3rw5o/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
-  "[2026-12-04T18:27:00+00:00] restored saved work files from the previous run"
+  "[2026-12-04T18:27:00+00:00] restored saved work files from the previous run",
+  "[2026-12-04T18:27:06+00:00] publishing verified: mN6CSP8f_u4=public, tErMEpPugmc=public, 8d5qwwJOrMc=public, 0QlU-o3rw5o=public",
+  "[2026-12-04T18:27:06+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -154,9 +156,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/tErMEpPugmc/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -172,9 +174,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8d5qwwJOrMc/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -190,9 +192,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0QlU-o3rw5o/edit → 'Related video' → choose “The Shepherd and the Giant: The True Story of David” (https://youtu.be/mN6CSP8f_u4) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -202,11 +204,11 @@
    "requested": "public",
    "uploaded_at": "2026-12-04T18:22:33+00:00",
    "thumbnail": "set",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-04T18:27:00+00:00",
+ "updated": "2026-12-04T18:27:06+00:00",
  "plan": {
   "title": "The Shepherd and the Giant",
   "logline": "Discover how a young shepherd boy faced an intimidating giant with unwavering faith, and what this timeless confrontation means for the battles we face today.",
@@ -1794,5 +1796,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
