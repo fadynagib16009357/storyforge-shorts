@@ -13,6 +13,7 @@ import re
 import shutil
 import tarfile
 import time
+from datetime import timedelta
 import traceback
 from pathlib import Path
 
@@ -86,7 +87,7 @@ def all_jobs():
 def summary(job):
     yt = job.get("youtube", {})
     return {
-        "id": job["id"], "topic": job["topic"], "profile": job["profile"], "title": (job.get("plan") or {}).get("yt", {}).get("title"),
+        "id": job["id"], "topic": job["topic"], "profile": job["profile"], "channel": job.get("channel") or "bible-chronicles", "title": (job.get("plan") or {}).get("yt", {}).get("title"),
         "status": job["status"], "stage": job["stage"], "progress": job.get("progress", 0),
         "detail": job.get("detail", ""), "created": job["created"], "updated": job.get("updated"),
         "publish": job.get("publish"), "shorts": job.get("shorts"), "long_minutes": job.get("long_minutes"),
@@ -101,7 +102,12 @@ def summary(job):
 
 def write_index():
     jobs = all_jobs()
-    idx = {"updated": state.iso(), "jobs": [summary(j) for j in reversed(jobs)]}
+    from . import channels, discover
+    chans = {k: {"name": c["name"], "channel_id": c["channel_id"], "connected": channels.connected(k),
+                 "schedule": c.get("schedule"), "settings": discover.schedule_settings(k) if c.get("schedule") else None,
+                 "profiles": c["profiles"], "state_suffix": c["state_suffix"]}
+             for k, c in channels.CHANNELS.items()}
+    idx = {"updated": state.iso(), "channels": chans, "jobs": [summary(j) for j in reversed(jobs)]}
     (jobs_dir() / "index.json").write_text(json.dumps(idx, indent=1, ensure_ascii=False))
 
 
@@ -121,19 +127,34 @@ def log(job, msg, level="info"):
 # ======================================================================= creating jobs / requests
 DEFAULTS = {"topic": "The Story of Joseph", "profile": "bible", "language": "en-US", "long_minutes": 10,
             "shorts": 3, "short_seconds": 60, "visual_style": "cinematic", "voice": "", "publish": "auto",
-            "use_seed": True, "passage": ""}
+            "use_seed": True, "passage": "", "channel": "", "spread": False, "auto": False}
 
 
 def clean_options(opts):
     o = dict(DEFAULTS)
-    o.update({k: v for k, v in (opts or {}).items() if k in DEFAULTS and v not in (None, "")})
+    from . import channels
+    given = {k: v for k, v in (opts or {}).items() if k in DEFAULTS and v not in (None, "")}
+    o.update(given)
+    # channel first: it decides the default niche, and a niche can only go to its own channel
+    if o["channel"] not in channels.CHANNELS:
+        o["channel"] = channels.key_for_profile(o["profile"]) if "profile" in given else channels.DEFAULT
+    ch = channels.get(o["channel"])
+    if "profile" not in given or o["profile"] not in ch["profiles"]:
+        o["profile"] = ch["default_profile"]
+    if "topic" not in given and o["channel"] != channels.DEFAULT:
+        o["topic"] = "auto"
     o["topic"] = re.sub(r"[\x00-\x1f<>`]", "", str(o["topic"])).strip()[:160]
-    if len(o["topic"]) < 3:
+    if o["topic"].lower() in ("", "auto", "discover"):
+        o["topic"] = "auto"
+    elif len(o["topic"]) < 3:
         raise ValueError("topic is too short")
     o["profile"] = o["profile"] if o["profile"] in profiles.PROFILES else "storytelling"
     o["language"] = o["language"] if o["language"] in profiles.LANGUAGES else "en-US"
-    o["long_minutes"] = min(config.LONG_MAX_MINUTES + 3, max(3, int(o["long_minutes"])))
-    o["shorts"] = min(6, max(0, int(o["shorts"])))
+    lm = int(o["long_minutes"])
+    o["long_minutes"] = 0 if lm <= 0 else min(config.LONG_MAX_MINUTES + 3, max(3, lm))  # 0 = Shorts only
+    o["shorts"] = min(10, max(0 if o["long_minutes"] else 1, int(o["shorts"])))
+    o["spread"] = str(o["spread"]).lower() in ("true", "1", "yes")
+    o["auto"] = str(o["auto"]).lower() in ("true", "1", "yes")
     o["short_seconds"] = min(60, max(30, int(o["short_seconds"])))
     o["visual_style"] = o["visual_style"] if o["visual_style"] in profiles.VISUAL_STYLES else "cinematic"
     o["voice"] = o["voice"] if o["voice"] in profiles.VOICES else ""
@@ -158,11 +179,14 @@ def guess_passage(topic):
 def create(opts):
     o = clean_options(opts)
     slug = re.sub(r"[^a-z0-9]+", "-", o["topic"].lower()).strip("-")[:36]
+    if o["channel"] != "bible-chronicles":
+        slug = f"{o['channel'][:2]}-{slug}"[:40]
     jid = f"{state.now().strftime('%Y%m%d-%H%M%S')}-{slug}"
     job = {"id": jid, **o, "created": state.iso(), "status": "queued", "stage": "plan", "progress": 0,
            "detail": "Waiting to start", "attempts": {}, "errors": [], "warnings": [], "log": [],
            "assets": {"shorts": []}, "youtube": {"shorts": []}}
-    log(job, f"job created: {o['topic']} ({o['profile']}, {o['long_minutes']} min, {o['shorts']} Shorts, publish={o['publish']})")
+    log(job, f"job created for {o['channel']}: {o['topic']} ({o['profile']}, "
+             f"{o['long_minutes'] or 'no'} long min, {o['shorts']} Shorts, publish={o['publish']})")
     save(job)
     return job
 
@@ -202,6 +226,18 @@ def handle_request(req):
     if a == "start":
         job = create(req.get("options") or req)
         return f"started {job['id']}"
+    if a == "schedule":  # dashboard: auto-publishing on/off, pause/resume for one channel
+        from . import channels, discover
+        key = req.get("channel")
+        if key not in channels.CHANNELS:
+            return f"schedule: unknown channel {key}"
+        kw = {k: bool(req[k]) for k in ("auto", "paused") if k in req}
+        discover.set_schedule(key, **kw)
+        return f"schedule {key}: {kw}"
+    if a == "analytics":
+        from . import discover
+        discover.refresh_analytics(req.get("channel"))
+        return f"analytics refreshed for {req.get('channel')}"
     job = load(str(req.get("id", "")))
     if not job:
         return f"{a}: unknown job {req.get('id')}"
@@ -417,6 +453,12 @@ def stage_plan(job, deadline):
     from . import planner
     if job.get("plan"):
         return
+    if job.get("topic") == "auto":
+        from . import discover
+        job["topic"] = discover.pick_topic(job.get("channel"), "long" if job.get("long_minutes") else "shorts")
+        job["topic_auto"] = True
+        log(job, f"topic chosen automatically: {job['topic']}")
+        save(job, push=True)
     seed = find_seed(job) if job.get("use_seed") else None
     if seed:
         log(job, f"using the hand-written production plan '{seed['plan']['title']}' (seed)")
@@ -462,23 +504,31 @@ def stage_images(job, deadline):
         (wd / "img").mkdir(parents=True, exist_ok=True)
         for f in ("long_voice.npz", "long_timing.json"):
             (wd / f).unlink(missing_ok=True)
-    must = [i for i, s in enumerate(scenes) if s.get("ref")]
-    job["plan"]["img_map"] = imap = job["plan"].get("img_map") or image_map(len(scenes), config.MAX_IMAGES_LONG, must[:10])
+    must = [i for i, s in enumerate(scenes) if s.get("ref") or s.get("chart")]
+    if scenes:
+        job["plan"]["img_map"] = imap = job["plan"].get("img_map") or image_map(len(scenes), config.MAX_IMAGES_LONG, must[:16])
+    else:
+        job["plan"]["img_map"] = imap = []
     story = pseudo_story(job, scenes)
     # Shorts: scenes that don't reuse a long-video image get their own vertical image (max 6 per Short)
-    todo = [("L", k, wd / "img" / f"long_{k:03d}.jpg") for k in sorted(set(imap))]
+    todo = [("C" if scenes[k].get("chart") else "L", k, wd / "img" / f"long_{k:03d}.jpg") for k in sorted(set(imap))]
     for sh in job["plan"]["shorts"]:
         own = [i for i, s in enumerate(sh["scenes"]) if s.get("image_from") is None]
         keys = own[:: max(1, -(-len(own) // 6))][:6] if own else []
         sh["img_keys"] = keys
         todo += [(f"S{sh['n']}", i, wd / "img" / f"short{sh['n']}_{i:02d}.jpg") for i in keys]
-    todo.append(("T", 0, wd / "img" / "thumb_src.jpg"))
+    if job.get("long_minutes"):
+        todo.append(("T", 0, wd / "img" / "thumb_src.jpg"))
     done = sum(1 for *_x, p in todo if p.exists())
     for kind, k, p in todo:
         if p.exists():
             continue
         _need(deadline, 120, "more images")
-        if kind == "L":
+        if kind == "C":  # data chart drawn locally from verified numbers
+            from . import charts
+            charts.render(scenes[k]["chart"], p)
+            job["plan"].setdefault("chart_imgs", []).append(p.name)
+        elif kind == "L":
             images.generate(story, k, p, allow_local=config.JOB_LOCAL_IMAGES or job.get("allow_local_images", False))
         elif kind == "T":
             th = job["plan"]["thumbnail"]
@@ -516,6 +566,8 @@ def _narrate_fit(story, lo, hi, target):
 def stage_narrate(job, deadline):
     import numpy as np
     wd = work_dir(job)
+    if not job.get("long_minutes"):
+        return  # Shorts-only job: each Short is narrated when it is rendered
     if (wd / "long_voice.npz").exists() and (wd / "long_timing.json").exists() and not job.pop("redo_narration", False):
         return
     _need(deadline, 600, "narration")
@@ -561,7 +613,7 @@ def stage_render_long(job, deadline):
     from . import audio, render_long
     wd = work_dir(job)
     out = wd / f"{job['id']}-long.mp4"  # unique name: release assets are shared by all jobs
-    if job["assets"].get("long"):
+    if job["assets"].get("long") or not job.get("long_minutes"):
         return
     timing = json.loads((wd / "long_timing.json").read_text())
     total = timing["total"]
@@ -598,6 +650,8 @@ def thumb_file(job):
 
 def stage_thumbnail(job, deadline):
     from . import thumbnail
+    if not job.get("long_minutes"):
+        return  # Shorts use a frame from the video
     wd = work_dir(job)
     out = jobs_dir() / job["id"] / "thumb.jpg"
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -627,7 +681,8 @@ def stage_shorts(job, deadline):
             elif i in sh.get("img_keys", []):
                 p = wd / "img" / f"short{sh['n']}_{i:02d}.jpg"
             else:
-                p = last or wd / "img" / f"long_{imap[0]:03d}.jpg"
+                p = last or (wd / "img" / f"long_{imap[0]:03d}.jpg" if imap
+                             else wd / "img" / f"short{sh['n']}_{sh['img_keys'][0]:02d}.jpg")
             paths.append(p)
             last = p
         uniq = {str(p): k for k, p in enumerate(dict.fromkeys(str(p) for p in paths))}
@@ -663,20 +718,24 @@ def stage_qa(job, deadline):
     wd = work_dir(job)
     plan = job["plan"]
     qa = {"checked": state.iso(), "long": [], "shorts": {}, "thumbnail": [], "metadata": [], "blocked": []}
-    timing = json.loads((wd / "long_timing.json").read_text())
-    tmin = job["long_minutes"] * 60
-    long_info = job["assets"]["long"]
-    lp = fetch_video(job, long_info)
-    meta, problems = render.validate(lp, (config.LONG_W, config.LONG_H), tmin * 0.7, tmin * 1.35)
-    qa["long"] += problems
-    got = len(timing["words"])
-    if got < 0.9 * timing["words_expected"]:
-        qa["long"].append(f"narration incomplete: {got}/{timing['words_expected']} words timed")
-    if timing["words"] and timing["words"][-1][2] > meta["duration"] + 0.5:
-        qa["long"].append("subtitles run past the end of the video")
-    if len(chapter_marks(job, timing)) < 3:
-        log(job, "fewer than 3 chapters of 10 s+: chapter timestamps will be left out of the description", "warn")
-    qa["thumbnail"] = thumbnail.validate(thumb_file(job))
+    has_long = bool(job.get("long_minutes"))
+    if has_long:
+        timing = json.loads((wd / "long_timing.json").read_text())
+        tmin = job["long_minutes"] * 60
+        long_info = job["assets"]["long"]
+        lp = fetch_video(job, long_info)
+        meta, problems = render.validate(lp, (config.LONG_W, config.LONG_H), tmin * 0.7, tmin * 1.35)
+        qa["long"] += problems
+        got = len(timing["words"])
+        if got < 0.9 * timing["words_expected"]:
+            qa["long"].append(f"narration incomplete: {got}/{timing['words_expected']} words timed")
+        if timing["words"] and timing["words"][-1][2] > meta["duration"] + 0.5:
+            qa["long"].append("subtitles run past the end of the video")
+        if len(chapter_marks(job, timing)) < 3:
+            log(job, "fewer than 3 chapters of 10 s+: chapter timestamps will be left out of the description", "warn")
+        qa["thumbnail"] = thumbnail.validate(thumb_file(job))
+    elif not job["assets"]["shorts"]:
+        qa["metadata"].append("no Shorts were rendered")
     for s in job["assets"]["shorts"]:
         p = fetch_video(job, s)
         _m, prob = render.validate(p, (config.WIDTH, config.HEIGHT), config.SHORT_MIN_SECONDS, float(job["short_seconds"]))
@@ -684,13 +743,13 @@ def stage_qa(job, deadline):
         if prob:
             qa["blocked"].append(f"Short {s['n']}: " + "; ".join(prob))
     yt = plan["yt"]
-    if not yt.get("title") or not yt.get("description_intro"):
+    if has_long and (not yt.get("title") or not yt.get("description_intro")):
         qa["metadata"].append("missing long title/description")
     for sh in plan["shorts"]:
         if not sh["yt"].get("title"):
             qa["metadata"].append(f"Short {sh['n']} has no title")
     imgs = list((wd / "img").glob("long_*.jpg"))
-    if len(imgs) < min(len(set(plan["img_map"])), 3):
+    if has_long and len(imgs) < min(len(set(plan["img_map"])), 3):
         qa["long"].append("images missing")
     job["licenses"] = {k: v for k, v in LICENSES.items()
                        if k != "scripture" or job["profile"] == "bible"}
@@ -718,9 +777,13 @@ class _Restart(Exception):
 
 # ---------------------------------------------------------------- publishing
 def publish_mode(job):
+    from . import channels
     mode = job.get("publish", "auto")
     if mode == "auto":
-        mode = "public" if config.AUDIT_PASSED else "hold"
+        if job.get("channel", channels.DEFAULT) != channels.DEFAULT:
+            mode = "public"  # business channel: upload as soon as QA passes (owner's instruction)
+        else:
+            mode = "public" if config.AUDIT_PASSED else "hold"
     return mode
 
 
@@ -746,6 +809,9 @@ def long_description(job):
     if job["profile"] == "bible":
         about.append("Scripture quotations are from the World English Bible (public domain). Imagined details in the "
                      "visuals and narration are illustrations of the biblical account, not additions to it.")
+    if job["profile"] == "business":
+        about.append("Charts are drawn from the figures in the sources listed. This video is for education and "
+                     "entertainment only and is not financial or investment advice.")
     parts.append(" ".join(about))
     parts.append(" ".join(yt.get("hashtags", [])))
     return "\n\n".join(p for p in parts if p)
@@ -760,6 +826,10 @@ def short_description(job, sh, long_id):
     note = "AI-generated narration and images. Original music."
     if job["profile"] == "bible":
         note += " Scripture: World English Bible (public domain)."
+    if job["profile"] == "business":
+        note += " Educational only, not financial advice."
+        if plan.get("sources"):
+            note += " Source: " + plan["sources"][0]["title"]
     parts.append(note)
     parts.append(" ".join(sh["yt"].get("hashtags", [])))
     return "\n\n".join(p for p in parts if p)
@@ -782,8 +852,16 @@ def stage_publish(job, deadline):
     if config.UPLOADS_PAUSED:
         job["status"], job["detail"] = "waiting", "Uploads are paused (UPLOADS_PAUSED=true)"
         raise _Hold()
-    if not (config.YT_CLIENT_ID and config.YT_REFRESH_TOKEN):
-        raise QualityRejected("YouTube is not connected (missing YT_CLIENT_ID / YT_REFRESH_TOKEN secrets)")
+    from . import channels
+    ckey = job.get("channel") or channels.DEFAULT
+    cconf = channels.get(ckey)
+    if not channels.connected(ckey):
+        sfx = cconf["secret_suffix"]
+        job["status"] = "blocked"
+        job["detail"] = (f"{cconf['name']} is not connected to YouTube yet (missing YT_REFRESH_TOKEN{sfx} secret). "
+                         "Videos are ready; press Retry after connecting.")
+        raise _Hold()
+    youtube.use_channel(ckey)
     flags = state.load("flags", {})
     if mode == "public" and flags.get("audit_lock") and not config.AUDIT_PASSED:
         job["status"] = "blocked"
@@ -793,7 +871,14 @@ def stage_publish(job, deadline):
     chan = youtube.channel_info()
     if not chan:
         raise QualityRejected("the connected Google account has no YouTube channel")
-    state.save("channel", {**chan, "checked": state.iso()})
+    if cconf.get("channel_id") and chan["id"] != cconf["channel_id"]:
+        # never upload to the wrong channel
+        job["status"] = "blocked"
+        job["detail"] = (f"Wrong channel: this job is for {cconf['name']} ({cconf['channel_id']}) but the token "
+                         f"belongs to '{chan['title']}' ({chan['id']}). Nothing was uploaded.")
+        log(job, job["detail"], "error")
+        raise _Hold()
+    state.save("channel" + cconf["state_suffix"], {**chan, "checked": state.iso()})
     ytj = job.setdefault("youtube", {"shorts": []})
     plan = job["plan"]
     prof = profiles.get(job["profile"])
@@ -812,10 +897,23 @@ def stage_publish(job, deadline):
         def prog(x):
             job["detail"] = f"Uploading {what}: {int(x * 100)}%"
         vid, privacy = youtube.upload(p, None, mode, body=body, progress=prog)
+        state.count_usage("uploads" + cconf["state_suffix"])
         return vid, privacy
 
+    def extras(vid, meta, rec):
+        """Business channel: add to its playlist and post the pinned-comment suggestion (pinning is manual)."""
+        if cconf.get("playlists") and meta.get("playlist") and not rec.get("playlist"):
+            pid = youtube.ensure_playlist(meta["playlist"], f"{meta['playlist']} — {cconf['name']}")
+            if pid and youtube.add_to_playlist(pid, vid):
+                rec["playlist"] = meta["playlist"]
+        if cconf.get("post_pinned_comment") and meta.get("pinned_comment") and not rec.get("comment_id"):
+            cid = youtube.post_comment(vid, meta["pinned_comment"])
+            if cid:
+                rec["comment_id"] = cid
+                rec["pin"] = "posted; pin it in Studio (the API can't pin)"
+
     # 1) long-form video first, so every Short can point to it
-    if not (ytj.get("long") or {}).get("video_id"):
+    if job.get("long_minutes") and not (ytj.get("long") or {}).get("video_id"):
         _set(job, "publish", "Uploading the long video", PROGRESS["publish"])
         save(job, push=True)
         vid, privacy = upload_one("long", job["assets"]["long"], plan["yt"]["title"], long_description(job),
@@ -837,8 +935,9 @@ def stage_publish(job, deadline):
         if not ok:
             log(job, f"custom thumbnail not set ({msg}). Custom thumbnails need a phone-verified channel: "
                      "https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.", "warn")
+        extras(vid, plan["yt"], ytj["long"])
         save(job, push=True)
-    long_id = ytj["long"]["video_id"]
+    long_id = (ytj.get("long") or {}).get("video_id")
 
     # 2) Shorts, each published as soon as it's uploaded, linked to the long video where possible
     blocked = {b.split(":")[0] for b in (job.get("qa") or {}).get("blocked", [])}
@@ -851,6 +950,12 @@ def stage_publish(job, deadline):
             log(job, f"Short {n} not uploaded: it failed quality checks", "warn")
             continue
         sh = next(s for s in plan["shorts"] if s["n"] == n)
+        cap = (cconf.get("schedule") or {}).get("shorts_per_day")
+        if job.get("spread") and cap and state.usage_today("short_uploads" + cconf["state_suffix"]) >= cap:
+            tomorrow = (state.now() + timedelta(days=1)).replace(hour=14, minute=0, second=0, microsecond=0)
+            job["status"], job["retry_after"] = "waiting", state.iso(tomorrow)
+            job["detail"] = f"{cap} Shorts already published today; the next one goes out {tomorrow:%a %H:%M} UTC"
+            raise _Hold()
         _set(job, "publish", f"Uploading Short {n}", PROGRESS["publish"] + 2 * n)
         title = sh["yt"]["title"]
         if "#shorts" not in title.lower() and len(title) + 8 <= 100:
@@ -860,7 +965,10 @@ def stage_publish(job, deadline):
                                   prof["category_id"])
         rec = {"n": n, "video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": privacy,
                "uploaded_at": state.iso(), "title": sh["yt"]["title"],
-               "related": related.link(vid, long_id, plan["yt"]["title"])}
+               "related": related.link(vid, long_id, plan["yt"]["title"]) if long_id else {"status": "none"}}
+        if privacy:
+            state.count_usage("short_uploads" + cconf["state_suffix"])
+        extras(vid, {**plan["yt"], **sh["yt"], "playlist": sh["yt"].get("playlist") or plan["yt"].get("playlist")}, rec)
         ytj["shorts"] = [s for s in ytj.get("shorts", []) if s["n"] != n] + [rec]
         log(job, f"Short {n} uploaded: {rec['url']} ({privacy or 'existing'}). Related video: {rec['related']['status']}")
         if rec["related"]["status"] == "manual_required":
@@ -955,6 +1063,18 @@ def run_jobs(deadline):
     """Work on active jobs (oldest first) until the deadline. Returns True if any job used this run."""
     for r in process_requests():
         print(f"request: {r}", flush=True)
+    try:
+        from . import discover
+        for key, opts in discover.due_jobs():
+            j = create(opts)
+            print(f"schedule: created {j['id']} for {key}", flush=True)
+        from . import channels
+        for key in [k for k in channels.CHANNELS if k != channels.DEFAULT]:
+            a = state.load("analytics" + channels.get(key)["state_suffix"], {})
+            if not a.get("updated") or state.parse(a["updated"]) < state.now() - timedelta(hours=20):
+                discover.refresh_analytics(key)
+    except Exception as e:
+        print(f"schedule/analytics skipped: {e!r}"[:300], flush=True)
     used = False
     missing = check_dependencies()
     for job in active_jobs():
@@ -975,6 +1095,17 @@ def run_jobs(deadline):
 
 
 def run_one(job, deadline):
+    from . import storage, youtube
+    youtube.use_channel(job.get("channel"))
+    storage.use_channel(job.get("channel"))
+    try:
+        _run_one(job, deadline)
+    finally:
+        youtube.use_channel(None)
+        storage.use_channel(None)
+
+
+def _run_one(job, deadline):
     job["status"] = "running"
     job.pop("retry_after", None)
     if job["stage"] != "plan" and job["stage"] != "done":
@@ -1059,14 +1190,17 @@ def upload_kit(job):
     plan = job["plan"]
     kit = {"long": {"file": (job["assets"].get("long") or {}).get("file"), "title": plan["yt"]["title"],
                     "description": long_description(job), "tags": ", ".join(plan["yt"].get("tags", [])),
-                    "thumbnail": job.get("thumb_path")}, "shorts": []}
+                    "thumbnail": job.get("thumb_path"), "titles": plan["yt"].get("titles", []),
+                    "pinned_comment": plan["yt"].get("pinned_comment", ""), "playlist": plan["yt"].get("playlist", "")}
+           if job.get("long_minutes") else None, "shorts": []}
     long_id = (job.get("youtube", {}).get("long") or {}).get("video_id")
     for info in job["assets"].get("shorts", []):
         sh = next(x for x in plan["shorts"] if x["n"] == info["n"])
-        desc = short_description(job, sh, long_id or "LONG_VIDEO_ID")
+        desc = short_description(job, sh, long_id or ("LONG_VIDEO_ID" if job.get("long_minutes") else None))
         kit["shorts"].append({"n": info["n"], "file": info["file"], "title": sh["yt"]["title"], "description": desc,
-                              "related_video": "After uploading, open the Short in YouTube Studio → Related video → "
-                                               f"choose “{plan['yt']['title']}”."})
+                              "titles": sh["yt"].get("titles", []),
+                              "related_video": ("After uploading, open the Short in YouTube Studio → Related video → "
+                                                f"choose “{plan['yt']['title']}”.") if job.get("long_minutes") else ""})
     return kit
 
 

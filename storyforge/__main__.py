@@ -28,6 +28,9 @@ def plan():
     from . import jobs
     if jobs.has_work():
         reasons.append("jobs")
+    from . import discover
+    if discover.any_due():
+        reasons.append("schedule")
     if config.FICTION_SHORTS and len(ready) < config.MAX_READY_QUEUE and (config.LOCAL_IMAGES or not state.paused_until("cloudflare")):
         seeds_left = any(json.loads(p.read_text())["id"] not in state.stories()["items"]
                          for p in config.SEEDS_DIR.glob("*.json"))
@@ -51,7 +54,8 @@ def main():
     rs.add_argument("path")
     sub.add_parser("status")
     rq = sub.add_parser("request", help="queue a job action (used by the workflow form)")
-    rq.add_argument("action", choices=["start", "cancel", "retry", "publish", "related_done", "redo"])
+    rq.add_argument("action", choices=["start", "cancel", "retry", "publish", "related_done", "redo",
+                                         "schedule", "analytics"])
     rq.add_argument("--topic", default="")
     rq.add_argument("--shorts", default="")
     rq.add_argument("--options", default="", help="JSON object with job options")
@@ -73,7 +77,8 @@ def main():
             jobs.clean_options(opts)  # validate early so the form shows the error
             print(jobs.write_request("start", {"options": opts}))
         else:
-            print(jobs.write_request(a.action, {"id": a.id, "mode": a.mode, "n": a.n, "stage": a.stage}))
+            extra = json.loads(a.options) if a.options.strip() else {}
+            print(jobs.write_request(a.action, {**extra, "id": a.id, "mode": a.mode, "n": a.n, "stage": a.stage}))
         return
     if a.cmd == "jobs":
         from . import jobs

@@ -87,6 +87,28 @@ PROFILES = {
         "tags": ["philosophy", "stoicism", "wisdom"],
         "label_start": "", "label_end": "AI-generated images and narration",
     },
+    "business": {
+        "label": "Business Stories",
+        "rules": """- Business storytelling: how companies started, made money, competed, failed or recovered. Hook with the
+  turning point, then tell it as a story with real people, decisions, conflicts and consequences; end with one clear
+  business lesson.
+- Every number (revenue, price, valuation, market share, dates) must come from the research notes. If a figure is
+  not in the notes, describe it without a number. Never invent statistics, quotes, scandals or financial results.
+- Clearly separate facts from interpretation or speculation ("Analysts argued...", "One explanation is...").
+- Not financial advice: never tell viewers to buy, sell or invest in anything.
+- Charts: when the notes contain 3-8 comparable figures (e.g. yearly revenue), add a scene with a "chart" object
+  instead of an image (see the format). Use only numbers that appear in the notes, with the source in "source".
+- Do not show or describe real people's faces; use silhouettes, products, buildings, places and symbols.""",
+        "research": ["wikipedia"],
+        "style": "cinematic corporate documentary still, dramatic lighting, shallow depth of field, rich teal and amber "
+                 "grade, premium editorial look, no real people's faces, no logos or brand marks",
+        "voice": "am_michael", "short_voice": "am_michael", "mood": "mystery", "category_id": "27",
+        "tags": ["business", "business stories", "company history", "how companies make money", "entrepreneurship"],
+        "label_start": "", "label_end": "AI-generated images and narration · not financial advice",
+        "charts": True,
+        "playlists": ["Company Origins", "How They Make Money", "Billion-Dollar Failures", "Business Rivalries",
+                      "Billionaire Stories", "Marketing & Pricing", "Corporate Scandals", "Everyday Economics"],
+    },
     "storytelling": {
         "label": "General Storytelling",
         "rules": """- Original fiction unless the topic is a real event. If fiction, never present it as true.""",

@@ -8,7 +8,7 @@ on:
       action:
         description: "What to do"
         type: choice
-        options: [run, start, cancel, retry, publish, redo]
+        options: [run, start, cancel, retry, publish, redo, schedule, analytics]
         default: run
       topic:
         description: "start: topic (e.g. The Story of Joseph)"
@@ -46,6 +46,10 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      # Money Mechanics: its own token (client id/secret fall back to the shared OAuth app)
+      YT_REFRESH_TOKEN_MM: ${{ secrets.YT_REFRESH_TOKEN_MM }}
+      YT_CLIENT_ID_MM: ${{ secrets.YT_CLIENT_ID_MM }}
+      YT_CLIENT_SECRET_MM: ${{ secrets.YT_CLIENT_SECRET_MM }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       UPLOAD_MODE: ${{ vars.UPLOAD_MODE }}
       FIRST_BATCH_APPROVED: ${{ vars.FIRST_BATCH_APPROVED }}

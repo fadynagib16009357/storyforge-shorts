@@ -7,6 +7,7 @@ Fast by design: grading and vignette are baked into each image once; each frame 
 import math
 import re
 import subprocess
+from pathlib import Path
 
 import numpy as np
 from PIL import Image
@@ -31,8 +32,10 @@ def _vignette(w, h):
     return np.clip(1.0 - 0.45 * np.clip(d - 0.55, 0, 1) ** 1.6, 0, 1)[..., None]
 
 
-def prepare(path, mood, motion):
+def prepare(path, mood, motion, raw=False):
     sw, sh = (int(W * (1 + ZOOM)) + 2, int(H * (1 + ZOOM)) + 2) if motion else (W, H)
+    if raw:  # charts: no colour grade or vignette, so numbers stay crisp
+        return _cover(Image.open(path).convert("RGB"), sw, sh)
     img = _cover(render.prepare_image(path, mood), sw, sh)
     a = np.asarray(img, dtype=np.float32) * _vignette(sw, sh)
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
@@ -65,7 +68,7 @@ def render_long(plan, scene_images, timing, wav_path, ass_path, out_path, total,
         if k not in cache:
             if len(cache) > 6:  # keep memory small on long videos
                 cache.pop(next(iter(cache)))
-            cache[k] = prepare(shot["path"], mood, motion)
+            cache[k] = prepare(shot["path"], mood, motion, raw=Path(shot["path"]).name in plan.get("chart_imgs", []))
         return cache[k]
 
     def frame_of(shot, t):
