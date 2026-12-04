@@ -226,6 +226,13 @@ def handle_request(req):
             log(job, f"publish requested ({mode})")
     elif a == "redo":  # re-make the videos from a given step (e.g. after an app update), keeping script + images
         frm = req.get("stage", "narrate")
+        if req.get("forget_uploads"):  # the uploaded videos were deleted from YouTube: start publishing afresh
+            job["youtube"] = {"shorts": []}
+            job.pop("verify_tries", None)
+            job.pop("allow_local_images", None)
+            log(job, "earlier uploads were deleted on YouTube; this redo will publish new videos")
+        if req.get("publish") in ("auto", "public", "private", "hold"):
+            job["publish"] = req["publish"]
         if frm == "images":
             job["wipe_images"] = True
             job["plan"].pop("img_map", None)

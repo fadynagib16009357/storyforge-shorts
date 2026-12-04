@@ -322,3 +322,17 @@ def test_manual_upload_records_links_and_finishes_job():
     assert j["youtube"]["shorts"][0]["related"]["status"] == "manual_required"
     assert j["status"] == "done" and j["progress"] == 100
     assert jobs.video_id_from("not a link") is None
+
+
+def test_redo_after_videos_deleted_on_youtube():
+    job = jobs.create({"topic": "The Story of Joseph"})
+    jobs.stage_plan(job, time.time() + 600)
+    job.update({"stage": "done", "status": "done", "allow_local_images": True,
+                "assets": {"long": {"file": "x"}, "shorts": [{"n": 1}]},
+                "youtube": {"long": {"video_id": "AAAAAAAAAAA"}, "shorts": [{"n": 1, "video_id": "BBBBBBBBBBB"}]}})
+    jobs.save(job)
+    jobs.write_request("redo", {"id": job["id"], "stage": "images", "forget_uploads": True})
+    jobs.process_requests()
+    j = jobs.load(job["id"])
+    assert (j["stage"], j["status"]) == ("images", "queued") and j["youtube"] == {"shorts": []}
+    assert j.get("wipe_images") and "allow_local_images" not in j and "long" not in j["assets"]
