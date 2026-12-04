@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T22:13:46+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -47,7 +47,9 @@
   "[2026-12-04T22:50:19+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Zaqe3M_9ZqM/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save.",
   "[2026-12-04T22:50:23+00:00] Short 3 uploaded: https://youtube.com/shorts/WjXFHixGQyA (public). Related video: manual_required",
   "[2026-12-04T22:50:23+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WjXFHixGQyA/edit → 'Related video' → choose “How Tupperware Conquered the American Kitchen” (https://youtu.be/1BLdHGhyE-A) → Save.",
-  "[2026-12-04T22:51:46+00:00] restored saved work files from the previous run"
+  "[2026-12-04T22:51:46+00:00] restored saved work files from the previous run",
+  "[2026-12-04T22:51:52+00:00] publishing verified: 1BLdHGhyE-A=public, ScfNXdj53MY=public, Zaqe3M_9ZqM=public, WjXFHixGQyA=public",
+  "[2026-12-04T22:51:52+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -103,9 +105,9 @@
     "playlist": "Company Origins",
     "comment_id": "UgyyDA0uqeWIUopPKEp4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -124,9 +126,9 @@
     "playlist": "Company Origins",
     "comment_id": "Ugy3OOa7-sK_Xmh0UvN4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -145,9 +147,9 @@
     "playlist": "Company Origins",
     "comment_id": "UgzYIqRWQEOztlB3bfJ4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -161,11 +163,11 @@
    "comment_id": "UgwF300RZrhQrphOF8J4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "uploaded",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-04T22:51:46+00:00",
+ "updated": "2026-12-04T22:51:52+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Tupperware Conquered the American Kitchen",
@@ -1962,5 +1964,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }

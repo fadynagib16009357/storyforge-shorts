@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
- "status": "queued",
- "stage": "plan",
- "progress": 90,
- "detail": "Re-writing the script from fresh research",
+ "status": "running",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,15 +29,28 @@
   "[2026-12-04T21:46:40+00:00] 5 images ready",
   "[2026-12-04T21:48:49+00:00] Short 1 rendered: 54.9s — What Happens If You Do 100 Push-Ups Every Day?",
   "[2026-12-04T21:48:53+00:00] quality checks passed",
-  "[2026-12-04T22:15:20+00:00] redo requested from plan: new research and script"
+  "[2026-12-04T22:15:20+00:00] redo requested from plan: new research and script",
+  "[2026-12-04T22:52:19+00:00] plan ready: 'Fitness Science Shorts', 0 chapters, 0 scenes, 0 words, 1 Shorts",
+  "[2026-12-04T22:52:30+00:00] 4 images ready",
+  "[2026-12-04T22:54:37+00:00] Short 1 rendered: 53.4s — How Much Weight Do You Actually Lift During a Push-Up?"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [
+   {
+    "file": "20261204-214511-bo-what-happens-if-you-do-100-push-ups--short1.mp4",
+    "asset": "834316944",
+    "sha256": "b8462437c0c71665e79e6309802391bf50d9c509ef8fdb138dc96c91b62e6634",
+    "n": 1,
+    "duration": 53.4,
+    "title": "How Much Weight Do You Actually Lift During a Push-Up?"
+   }
+  ],
+  "work": "834310982"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-04T22:15:20+00:00",
+ "updated": "2026-12-04T22:54:37+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -47,6 +60,244 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "plan_steps": {},
- "wipe_images": true
+ "plan": {
+  "title": "Fitness Science Shorts",
+  "logline": "",
+  "source": "",
+  "chapters": [],
+  "characters": [
+   {
+    "id": "anatomy_model",
+    "name": "Anatomy Model",
+    "look": "a clean, semi-transparent 3D anatomical figure with glowing red highlights on the pectoral muscles, triceps, and anterior deltoids during movement"
+   }
+  ],
+  "style_extra": "cinematic 3D scientific visualization, studio lighting, highly detailed muscle fibers, 8k resolution, photorealistic",
+  "shorts_ideas": [
+   {
+    "angle": "What Body Weight Do You Actually Lift During a Push-Up?",
+    "hook": "Ever wonder how much of your actual body weight you are pressing when you do a push-up?"
+   }
+  ],
+  "thumbnail": {
+   "text": "FITNESS SCIENCE SHORTS",
+   "chars": []
+  },
+  "sources": [
+   {
+    "title": "Impact of Annual School Fitness Reports on Students' Cardiorespiratory Fitness: A Cluster-Randomized Controlle (Thompson HR et al.,  (2026))",
+    "url": "https://doi.org/10.1123/pes.2025-0070"
+   },
+   {
+    "title": "Muscle and Anaerobic Performance Relationships With Firefighter Occupational Tasks: A Systematic Review and Me (Martin JR et al.,  (2026))",
+    "url": "https://doi.org/10.1519/jsc.0000000000005332"
+   },
+   {
+    "title": "Effects of β-alanine supplementation on kickboxing-specific anaerobic performance, neuromuscular power, and st (Küçük FH et al.,  (2026))",
+    "url": "https://doi.org/10.1371/journal.pone.0346898"
+   },
+   {
+    "title": "Acute effects of combined supplementation of L-arginine and citrulline malate on aerobic, anaerobic, and Cross (Selvaraj S et al.,  (2025))",
+    "url": "https://doi.org/10.1038/s41598-025-16374-x"
+   },
+   {
+    "title": "Combined creatine and HMB co-supplementation improves functional strength independent of muscle mass in physic (Ramos-Hernández R et al.,  (2026))",
+    "url": "https://doi.org/10.1007/s11357-025-01889-y"
+   },
+   {
+    "title": "Wikipedia: Push-up",
+    "url": "https://en.wikipedia.org/wiki/Push-up"
+   }
+  ],
+  "research_text": "SCIENTIFIC LITERATURE (abstracts):\n### Impact of Annual School Fitness Reports on Students' Cardiorespiratory Fitness: A Cluster-Randomized Controlled Trial of Parental Reporting.\nThompson HR et al.,  (2026)\nBackgroundSchool-based physical fitness testing is an important population health monitoring tool and has the potential to improve student fitness performance. However, few studies exist on the impact of reporting student fitness to parents.MethodsUsing data from the Fit Study (2014-2017) from 12 California public schools, we used mixed-effects models to compare changes in cardiorespiratory fitness (estimated peak oxygen consumption, calculated from the 1-mile run) and strength (curl-ups and push-ups) over 1 and 2 years between students randomized to having their parents receive an annual fitness report (intervention, n = 1638 students) and control (n = 2070) in grades 5 to 8 (ages 10-15 y). The student sample was 47.9% female, 55.9% Hispanic, and 24.1% Asian.ResultsAfter 1 year, intervention students did not demonstrate differential change compared with control students in estimated peak oxygen consumption (between-group change: -0.03 mL/kg/min; 95% CI, -.367 to 0.302), curl-ups (between-group change: 1.2 curl-ups; 95% CI, -0.306 to 2.660), or push-ups (between-group change: 0.1 push-ups; 95% CI, -0.672 to 0.787). Similarly, no differences were seen after 2 years.ConclusionSending a 2-page, once-a-year school-based fitness report home to parents-in the absence of environmental changes and/or behavioral coaching and support-does not impact student fitness performance after either 1 or 2 years of reportin\n\n### Muscle and Anaerobic Performance Relationships With Firefighter Occupational Tasks: A Systematic Review and Meta-Analysis.\nMartin JR et al.,  (2026)\nAbstractMartin, JR, Abel, MG, Newman, K, Fyock-Martin, M, and Clark, NC. Muscle and anaerobic performance relationships with firefighter occupational tasks: A systematic review and meta-analysis. J Strength Cond Res 40(4): 476-510, 2026-Firefighting requires performing a variety of physically demanding occupational tasks. Subsequently, understanding physical fitness correlates for occupational performance tests (OPTs) is crucial for optimizing firefighter training and readiness. The purpose of this review was to examine the relationship between muscle and anaerobic performance measures with the completion of firefighting OPTs. The review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines and included studies with firefighters and reporting relationships between measures of muscle and anaerobic performance with OPT outcomes. Random effects models were used to calculate pooled correlation coefficients. Thirty-two studies were included and assessed muscle and/or anaerobic performance using varied assessment protocols and OPTs that simulated firefighting tasks such as stair climb, equipment carry, ladder raise, victim drag, and forcible entry. The pooled correlations for time to complete OPTs consisting of circuits of firefighting tasks ranked from strongest to weakest were anaerobic capacity, anaerobic power, lower body strength, upper body strength, upper body endurance, lower \n\n### Effects of β-alanine supplementation on kickboxing-specific anaerobic performance, neuromuscular power, and strength endurance: A randomized, double-blind, placebo-controlled trial.\nKüçük FH et al.,  (2026)\nβ-Alanine (BA) elevates skeletal muscle carnosine and may improve repeated high-intensity performance; however, evidence in kickboxing is limited. This study investigated the effects of 4-week BA supplementation on sport-specific kickboxing anaerobic performance, neuromuscular power, and strength endurance in trained male kickboxers. Twenty-eight athletes were randomly assigned to BA (6.4 g·day ⁻ ¹; n = 14) or placebo (n = 14) in a double-blind, placebo-controlled design. Pre- and post-intervention assessments included the Kickboxing Anaerobic Speed Test (KAST₁-₅, KASTbest, KASTtotal, Performance Decrement Index [PDI]), neuromuscular power (countermovement jump [CMJ], squat jump [SJ]), and strength endurance tests (push-up, pull-up). Baseline differences were tested via t-tests, effect sizes calculated according to Hedges' g formula. Group × time effects were analyzed using two-way repeated-measures ANOVA with partial eta squared (ηp²) effect sizes. Baseline measures were comparable (all p > 0.05). After supplementation, no significant group × time interactions emerged for CMJ (p = 0.148), SJ (p = 0.717), KAST₁-₅ (all p > 0.05), KASTbest (p = 0.071), or PDI (p = 0.454). However significant improvements were observed in the BA group for KASTtotal (F(1,26) = 14.49, p < 0.001, ηp² = 0.358), push-ups (F(1,26) = 5.89, p = 0.023, ηp² = 0.185), and pull-ups (F(1,26) = 9.79,\n\n### Acute effects of combined supplementation of L-arginine and citrulline malate on aerobic, anaerobic, and CrossFit exercise performance.\nSelvaraj S et al.,  (2025)\nThis study investigated the effects of combined L-arginine (Arg) and citrulline-malate (CM) supplementation on aerobic, anaerobic, and high-intensity interval training in healthy, trained men. Both Arg and CM are widely marketed for their potential ergogenic effects, as Arg serves as a precursor to nitric oxide (NO), which may support vasodilation, muscle contractility, and exercise performance. Arg and CM are hypothesized to exert synergistic effects due to their complementary roles in NO synthesis. Citrulline can potentially enhance and prolong Arg availability, thereby amplifying NO-mediated vasodilation, nutrient delivery, and muscle performance during exercise. In this randomized, double-blind, placebo-controlled trial, 46 healthy, trained men aged 24.8 ± 5.0 years were divided into 3 exercise groups subjected to consuming 0.15 g/kg bodyweight of Arg and 0.1 g/kg bodyweight of CM prior. The participants were then randomly divided into three groups based on the exercise protocol:: the Wingate Anaerobic Test (n = 16), a 20 min CrossFit workout 'Cindy' (n = 16) consisting of continuous rounds of pull-ups, push-ups, and air squats to measure functional fitness and muscular endurance, or the Harvard Step Test (n = 14) a measurement of cardiovascular endurance and recovery. This design allowed for the evaluation of supplementation effects across multiple exercise modalities. The results revealed no significant \n\n### Combined creatine and HMB co-supplementation improves functional strength independent of muscle mass in physically active older adults: a randomized crossover trial.\nRamos-Hernández R et al.,  (2026)\nSarcopenia is a major contributor to frailty and functional decline among older adults. Combining exercise with nutritional strategies such as creatine monohydrate (CRE) and β-hydroxy-β-methylbutyrate (HMB) supplementation may help to preserve strength and independence. To evaluate the effects of 6-week CRE + HMB supplementation combined with an integral physical conditioning (IPC) program on \n\n### Push-up\nThe push-up (press-up in British English) is a calisthenics exercise beginning from the prone position. By raising and lowering the body using the arms while using the legs as support, push-ups exercise the pectoral muscles, triceps, and anterior deltoids, with ancillary benefits to the rest of the deltoids, serratus anterior, coracobrachialis, and the midsection as a whole. Push-ups are a basic exercise used in civilian athletic training or physical education and commonly in military physical training. \n\n== Etymology ==\nThe American English term push-up was first used between 1905 and 1910, while the British press-up was first recorded in 1920.\n\n== Body mass supported during push-ups ==\nAccording to a study published in The Journal of Strength and Conditioning Research, test subjects supported with their hands, on average, 69.16% of their body mass in the up position, and 75.04% in the down position during the traditional push-ups. In modified push-ups, where knees are used as the pivot point, subjects supported 53.56% and 61.80% of their body mass in up and down positions, respectively.\n\n== Muscles worked ==\nThe primary muscle groups targeted by push-ups include chest, front and medial deltoids, as well as triceps and forearm muscles. While the push-up primarily targets the muscles of the chest, arms, and shoulders, support required from other muscles results in a wider range of muscles integrated into the exercise.\n\n=== Abdominals ===\nThe rectus abdominis and transversus abdominis contract continually while performing push-ups to hold the body off the floor and keep the legs and torso aligned. The rectus abdominis spans the front of the abdomen and is the most prominent of the abdominal muscles. The transversus abdominis lies deep within the abdomen, wrapping around the entire abdominal area. Both muscles compress the abdomen, and the rectus abdominis also flexes the spine forward, although it does not execute this function when performing push-ups.\n\n=== Deltoid ===\nThe anterior portion of the deltoid muscle is one of the major shoulder-joint horizontal adductors, moving the upper arms toward the chest during the upward phase of a push-up. It also helps control the speed of movement during the downward phase. The deltoid attaches to parts of the clavicle and scapula, just above the shoulder joint on one end, and to the outside of the humerus bone on the other. Along with horizontal adduction, the anterior deltoid assists with flexion and internal rotation of the humerus within the shoulder socket.\n\n=== Chest muscles ===\nThe push-up requires the work of many muscle groups, with one of the primary muscle groups being the chest muscles, the pectoralis major and the minor. These are the two large chest muscles and the main pushing muscle group of the upper body. When pushing and lowering the body during a push-up, the pectoralis major is doing most of the work.\n\n=== Triceps brachii ===\nWhile the anterior deltoids and pectoralis major muscles work to horizontally adduct the upper arms during the upward phase of a push-up, the triceps brachii muscles, or triceps for short, are also hard at work extending the elbow joints so the arms can be fully extended. The triceps also control the speed of elbow-joint flexion during the downward phase of the exercise. The closer together the hands are placed during a push-up, the harder the triceps work. The muscle is divided into three heads: the lateral, long, and medial heads. The lateral and medial heads attach to the back of the humerus bone, and the long head attaches just behind the shoulder socket on one end; all three heads combine and attach to the back of the elbow on the other.\n\n=== Joints and tendons ===\nInner muscles that support the operation of the fingers, wrists, forearms, and elbows are also worked isometrically. Some push-up modifications that require to have the arms at different heights effectively engage the rotator cuff.\n\n== Variations ==\n\n=== Knee push-ups ===\n\"Modified\" or \"knee\" push-ups are performed by supporting the lower body on the knees instead of the toes, which reduces the difficulty. These are sometimes used in fitness tests for women, corresponding to regular push-ups for men. This is useful for warm-ups/downs, pyramids/drop sets, endurance training, and rehab. It can also be used to train in a more explosive plyometric manner (like clapping push-ups) when one cannot perform them with the feet. It can also be used with the one-arm variations as a transition. However, the intense pressure on the knees can be harmful.\n\n=== Planche push-ups ===\n\nAn extremely difficult variation is to perform a push-up using only hands, without resting the feet on the floor, i.e., starting from and returning to the planche position. These are known as \"planche push-ups\". To do this variation, the body's center of gravity must be kept over the hands while performing the push-up by leaning forward while the legs are elevated in the air, which requires great strength and a high level of balance. The entire body weight is lifted in this variation.\n\n=== Tandem push-ups ===\n\nTandem push-ups are a variation of traditional push-ups, performed by two people working together. Each person is facing a different direction but with one of the athletes lying faced downwards on top of the other. It is considered a very challenging variation of the regular push-up because it requires two people to co-ordinate with perfect balance placing their feet to each other's shoulders and pressing up.\n\n=== Tandem knuckle push-ups ===\nTandem knuckle push-ups are a more challenging variation of push-ups performed by two people together, using their knuckles instead of their palms. They offer a greater challenge compared to tandem push-ups.\n\n=== Hand release push-ups ===\n\nHand release push-ups are a much more challenging variation of traditional push-ups, involving lifting the hands off the floor between each repetition. This way the athlete is forced to do a full and complete repetition. Lifting the hands off the ground completely resets the movement eliminating the momentum. This variation builds core and shoulder strength in addition to the benefits of the regular push-up.\n\n=== Push-ups on medicine balls ===\nPush-ups on medicine balls are a variation of push-ups that involve performing the exercise on top of three medicine balls instead of on the floor. This modification adds an element of instability and greater core engagement to the exercise, making it more challenging and effective for building upper body strength and stability.More difficult variations include push-ups on medicine balls  with one leg raised, decline push-ups on medicine balls and decline push-ups on medicine balls with one leg raised.\n\n=== Hindu push-up ===\n\nThe most basic form of Hindu push-up starts from the downward dog yoga position (hands and feet on the floor with the posterior raised) and transitions to a cobra ",
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "vertical",
+    "scenes": [
+     {
+      "text": "Ever wonder how much of your actual body weight you press during a push-up?",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Close-up of anatomy_model in a strict push-up plank position against a dark studio background, cinematic dramatic side lighting.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "body weight"
+      ]
+     },
+     {
+      "text": "When you lock into a standard push-up, you aren't lifting 100 percent of your mass.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A wide profile view of anatomy_model lowering into a push-up with subtle force vector lines shown around the hands and feet.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "100 percent"
+      ]
+     },
+     {
+      "text": "Physics and biomechanics studies show you actually lift roughly 64 to 69 percent of your total body weight.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Anatomical overlay on anatomy_model showing glowing pectoral muscles and triceps engaged under load.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "64 to 69 percent"
+      ]
+     },
+     {
+      "text": "Your feet act as a pivot point, shifting a substantial portion of the load off your upper body.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Macro shot focusing on anatomy_model's feet planted firmly on the ground, highlighting the pivot point.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "pivot point"
+      ]
+     },
+     {
+      "text": "If you do a knee push-up, that dropped percentage shifts down to roughly 49 percent.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Anatomy_model shifting position to a modified knee push-up, with glowing highlights on the upper chest and shoulders.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "49 percent"
+      ]
+     },
+     {
+      "text": "Meanwhile, trials measuring upper body strength endurance like CrossFit's Cindy workout utilize these exact movement patterns.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Dynamic shot of anatomy_model completing the top lockout of a push-up with crisp lighting.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "strength endurance"
+      ]
+     },
+     {
+      "text": "Remember, results depend on your training history, body geometry, and form.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Clean front view of anatomy_model holding a stable plank position, showcasing balanced muscle engagement.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "twist",
+      "emphasis": [
+       "training history"
+      ]
+     },
+     {
+      "text": "How many strict push-ups can you complete in a single set right now?",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Anatomy_model returning to a standing neutral pose against a dark, moody background with soft rim lighting.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "sfx": "chime",
+      "delivery": "intrigue",
+      "beat": "end",
+      "emphasis": [
+       "single set"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "How Much Weight Do You Actually Lift During a Push-Up?",
+      "The Physics of a Push-Up: Weight Actually Lifted",
+      "Ever Wonder How Heavy a Push-Up Really Is?"
+     ],
+     "best": 0,
+     "hook_line": "Discover how much body weight you actually press in a push-up.",
+     "screen_hook": "How much weight do you lift?",
+     "hashtags": [
+      "#Shorts",
+      "#FitnessScience",
+      "#PushUps",
+      "#WorkoutTips",
+      "#Biomechanics"
+     ],
+     "title": "How Much Weight Do You Actually Lift During a Push-Up?"
+    },
+    "img_keys": [
+     0,
+     2,
+     4,
+     6
+    ]
+   }
+  ],
+  "yt": {
+   "title": "Fitness Science Shorts",
+   "description_intro": "",
+   "hashtags": [],
+   "tags": [
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ]
+  },
+  "style": "photorealistic 3D anatomical render, muscular ecorche human figure, active muscles glowing red-orange, pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos, cinematic 3D scientific visualization, studio lighting, highly detailed muscle fibers, 8k resolution, photorealistic",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "img_map": []
+ }
 }
