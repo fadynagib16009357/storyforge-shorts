@@ -1,13 +1,13 @@
 # StoryForge status
-Updated: 2026-12-05T04:41:06+00:00
+Updated: 2026-12-05T14:20:03+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
-- Queue: awaiting_approval: 5, ready: 4
-- gemini:gemini-flash-latest paused until 2026-12-05T08:05:00+00:00 ({
+- Queue: awaiting_approval: 5, ready: 7
+- gemini:gemini-flash-latest paused until 2026-12-06T08:05:00+00:00 ({
   "error": {
     "code": 429,
     "message": "You exceeded your current quota,)
-- gemini:gemini-3.8-flash paused until 2026-12-05T08:05:00+00:00 ({
+- gemini:gemini-3.8-flash paused until 2026-12-06T08:05:00+00:00 ({
   "error": {
     "code": 429,
     "message": "You exceeded your current quota,)
@@ -34,5 +34,16 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-05T04:41:06+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-05T13:50:04+00:00] story rejected by quality gate: quality 7.4 below bar
+[2026-12-05T13:57:19+00:00] producing 'The Taxidermist's Reflection' [horror] voice=am_michael
+[2026-12-05T13:59:42+00:00] rendered 20261205-135719-the-taxidermist-s-reflection.mp4: 54.7s 1080x1920 h264/aac in 98s
+[2026-12-05T14:04:00+00:00] producing 'The Projectionist's Splice' [horror] voice=am_fenrir
+[2026-12-05T14:06:07+00:00] rendered 20261205-140400-the-projectionist-s-splice.mp4: 53.3s 1080x1920 h264/aac in 95s
+[2026-12-05T14:16:26+00:00] producing 'The Eighty-Ninth Key' [psychological] voice=bm_george
+[2026-12-05T14:19:12+00:00] rendered 20261205-141626-the-eighty-ninth-key.mp4: 57.5s 1080x1920 h264/aac in 103s
+[2026-12-05T14:19:33+00:00] story rejected by quality gate: word count 72
+[2026-12-05T14:19:40+00:00] story rejected by quality gate: word count 70
+[2026-12-05T14:19:47+00:00] story rejected by quality gate: word count 84
+[2026-12-05T14:20:03+00:00] story rejected by quality gate: word count 78
+[2026-12-05T14:20:03+00:00] could not get a new story this run: QualityRejected('could not produce a story that passed quality + originality checks')
 ```
