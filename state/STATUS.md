@@ -1,8 +1,8 @@
 # StoryForge status
-Updated: 2026-12-05T14:27:18+00:00
+Updated: 2026-12-05T22:24:03+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
-- Queue: awaiting_approval: 5, ready: 8
+- Queue: awaiting_approval: 5, ready: 9
 - gemini:gemini-flash-latest paused until 2026-12-06T08:05:00+00:00 ({
   "error": {
     "code": 429,
@@ -34,12 +34,12 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-05T14:24:04+00:00] story rejected by quality gate: word count 81
-[2026-12-05T14:24:19+00:00] producing 'The Last Weight' [lesson] voice=am_michael
-[2026-12-05T14:26:28+00:00] rendered 20261205-142418-the-last-weight.mp4: 51.4s 1080x1920 h264/aac in 79s
-[2026-12-05T14:26:42+00:00] story rejected by quality gate: word count 89
-[2026-12-05T14:27:05+00:00] story rejected by quality gate: word count 87
-[2026-12-05T14:27:10+00:00] story rejected by quality gate: word count 80
-[2026-12-05T14:27:18+00:00] story rejected by quality gate: word count 93
-[2026-12-05T14:27:18+00:00] could not get a new story this run: QualityRejected('could not produce a story that passed quality + originality checks')
+[2026-12-05T22:21:10+00:00] story rejected by quality gate: word count 73
+[2026-12-05T22:21:24+00:00] producing 'The Eighth Floor' [horror] voice=am_michael
+[2026-12-05T22:23:24+00:00] rendered 20261205-222124-the-eighth-floor.mp4: 49.1s 1080x1920 h264/aac in 76s
+[2026-12-05T22:23:35+00:00] story rejected by quality gate: word count 93
+[2026-12-05T22:23:49+00:00] story rejected by quality gate: quality 7.4 below bar
+[2026-12-05T22:23:57+00:00] story rejected by quality gate: word count 75
+[2026-12-05T22:24:03+00:00] story rejected by quality gate: word count 90
+[2026-12-05T22:24:03+00:00] could not get a new story this run: QualityRejected('could not produce a story that passed quality + originality checks')
 ```
