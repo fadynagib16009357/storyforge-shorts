@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:42:26+00:00",
+ "updated": "2026-12-06T17:56:16+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -93,12 +93,12 @@
    "profile": "bible",
    "channel": "bible-chronicles",
    "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
-   "status": "running",
+   "status": "retrying",
    "stage": "narrate",
    "progress": 45,
    "detail": "'narrate' failed; retrying in the next run",
    "created": "2026-12-06T17:32:43+00:00",
-   "updated": "2026-12-06T17:42:26+00:00",
+   "updated": "2026-12-06T17:56:16+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -114,6 +114,11 @@
      "at": "2026-12-06T17:40:59+00:00",
      "stage": "narrate",
      "message": "narrate failed (attempt 1/3): RuntimeError('Edge TTS failed for voice ar-EG-ShakirNeural: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md')"
+    },
+    {
+     "at": "2026-12-06T17:56:13+00:00",
+     "stage": "narrate",
+     "message": "narrate failed (attempt 2/3): RuntimeError('Edge TTS failed for voice ar-EG-ShakirNeural: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md')"
     }
    ],
    "warnings": [
