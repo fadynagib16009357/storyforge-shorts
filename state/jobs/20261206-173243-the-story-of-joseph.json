@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 45,
- "detail": "Re-writing the script from fresh research",
+ "stage": "images",
+ "progress": 15,
+ "detail": "Generating images",
  "attempts": {},
  "errors": [
   {
@@ -61,15 +61,1447 @@
   "[2026-12-06T17:56:13+00:00] narrate failed (attempt 2/3): RuntimeError('Edge TTS failed for voice ar-EG-ShakirNeural: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md')",
   "[2026-12-06T17:57:51+00:00] restored saved work files from the previous run",
   "[2026-12-06T18:00:25+00:00] narrate failed (attempt 3/3): RuntimeError('Edge TTS failed for voice ar-EG-ShakirNeural: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md')",
-  "[2026-12-06T18:27:38+00:00] redo requested from plan: new research and script"
+  "[2026-12-06T18:27:38+00:00] redo requested from plan: new research and script",
+  "[2026-12-06T18:28:57+00:00] plan ready: 'قصة يوسف: من قاع الجب إلى عرش مصر', 7 chapters, 59 scenes, 1145 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "842067005"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T18:27:38+00:00",
- "plan_steps": {},
- "wipe_images": true
+ "updated": "2026-12-06T18:28:59+00:00",
+ "wipe_images": true,
+ "plan": {
+  "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
+  "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
+  "source": "سفر التكوين الأصحاحات 37-50",
+  "characters": [
+   {
+    "id": "joseph",
+    "name": "يوسف",
+    "look": "شاب في أوائل العشرينيات، ذو بنية متناسقة، شعر أسود قصير ومرتب، ملامح وجه هادئة ووقورة، يرتدي ملابس بسيطة ونظيفة بألوان ترابية."
+   },
+   {
+    "id": "jacob",
+    "name": "يعقوب",
+    "look": "رجل مسن ذو لحية بيضاء طويلة، تجاعيد الوجه تظهر الحكمة والصبر، يرتدي ثياباً تقليدية فضفاضة وعباءة داكنة."
+   }
+  ],
+  "style_extra": "سينمائي واقعي، إضاءة درامية دافئة تعكس غروب الشمس وشروقها في الصحراء وداخل قصور مصر القديمة، درجات ألوان ترابية وذهبية.",
+  "chapters": [
+   {
+    "title": "القميص الملون والحلم البعيد",
+    "scenes": [
+     {
+      "text": "حين تصبح المحبة سبباً للعداوة، تبدأ الفصول الأكثر قسوة في الذاكرة البشرية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Wide landscape of the hills of Canaan under a golden sunset, dry rolling terrain with sparse olive trees., Land of Canaan, late afternoon, warm dusty sunlight, scattered rocks and dry grass., wide establishing shot",
+      "environment": "Land of Canaan, late afternoon, warm dusty sunlight, scattered rocks and dry grass.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "wind"
+     },
+     {
+      "text": "Book of Genesis chapter thirty-seven, verse three: وَأَمَّا إِسْرَائِيلُ فَأَحَبَّ يُوسُفَ أَكْثَرَ مِنْ سَائِرِ بَنِيهِ لِأَنَّهُ ٱبْنُ شَيْخُوخَتِهِ، فَصَنَعَ لَهُ قَمِيصًا مُلَوَّنًا.",
+      "scripture": "Genesis 37:3",
+      "intro": "Book of Genesis chapter thirty-seven, verse three:",
+      "visual": "Jacob sitting outside a stone tent, looking warmly at a youth standing nearby., Canaan nomad camp, late afternoon, rustic textiles and clay pots., medium shot",
+      "environment": "Canaan nomad camp, late afternoon, rustic textiles and clay pots.",
+      "composition": "medium shot",
+      "chars": [
+       "jacob",
+       "joseph"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none",
+      "ref": "تكوين 37: 3",
+      "quote": "وَأَمَّا إِسْرَائِيلُ فَأَحَبَّ يُوسُفَ أَكْثَرَ مِنْ سَائِرِ بَنِيهِ لِأَنَّهُ ٱبْنُ شَيْخُوخَتِهِ، فَصَنَعَ لَهُ قَمِيصًا مُلَوَّنًا."
+     },
+     {
+      "text": "صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخاصة والمكانة التي أغضبت الإخوة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of hands holding a finely woven fabric with rich earthy and vibrant colors., Tent interior, soft diffused light filtering through woven cloth., close-up",
+      "environment": "Tent interior, soft diffused light filtering through woven cloth.",
+      "composition": "close-up",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "لم تكن الغيرة وليدة الفراغ، بل تغذت على تفضيل واضح أشعل صدور الإخوة بالحقد.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Silhouette of several men standing on a ridge, looking down into a valley with stern postures., Canaan hills, dusk, heavy shadows and cooling air., low angle shot",
+      "environment": "Canaan hills, dusk, heavy shadows and cooling air.",
+      "composition": "low angle shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "wind"
+     },
+     {
+      "text": "ثم جاءت الأحلام لتزيد النار وقوداً، حين رأى يوسف حزمه ساجدة لحزمته في الحقل.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Joseph resting his head on a harvested wheat sheaf in a quiet field under a starry night sky., Open wheat field, night, bright stars overhead., medium shot",
+      "environment": "Open wheat field, night, bright stars overhead.",
+      "composition": "medium shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "drone"
+     },
+     {
+      "text": "أما الحلم الثاني فحمل الشمس والقمر وأحد عشر كوكباً ساجدين له أمام الجميع.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A young man looking up at the night sky where constellations appear unusually bright., Open field, deep night, dark blue atmosphere with subtle celestial glow., wide shot",
+      "environment": "Open field, deep night, dark blue atmosphere with subtle celestial glow.",
+      "composition": "wide shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "تذمر الإخوة وتساءلوا بغضب عن ملك يزعمون أنه يحلم به على حسابهم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A group of older brothers gathered tightly together conversing with aggressive gestures., Canaan pasture, harsh midday sun, dry dirt ground., over-the-shoulder shot",
+      "environment": "Canaan pasture, harsh midday sun, dry dirt ground.",
+      "composition": "over-the-shoulder shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "وفي يوم هادئ، بعث الأب ابنه للاطمئنان على الإخوة الراعيين في أعماق البرية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Joseph walking alone along a dusty desert path carrying a simple wooden staff and a small water pouch., Wilderness of Dothan, sunny day, arid hills and dry shrubs., wide tracking shot",
+      "environment": "Wilderness of Dothan, sunny day, arid hills and dry shrubs.",
+      "composition": "wide tracking shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "sad",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "هناك، بعيداً عن عين الأب الحاني، بدأت خيوط المؤامرة الأولى تكتمل في صمت البرية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Distant figures of men watching a solitary approaching traveler from behind rocky boulders., Rocky canyon edge, harsh bright sunlight casting sharp shadows., wide establishing shot",
+      "environment": "Rocky canyon edge, harsh bright sunlight casting sharp shadows.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "riser"
+     }
+    ]
+   },
+   {
+    "title": "من حفرة البئر إلى عبودية مصر",
+    "scenes": [
+     {
+      "text": "في البداية، نزع الإخوة القميص الملون عن يوسف. ثم ألقوا به في بئر قاحلة مظلمة لا قطرة ماء فيها.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A dark deep dry pit with rough stone walls, a young man looking up from the bottom., Dry desert pit, midday, harsh sunlight at the top, high angle looking straight down into the pit",
+      "environment": "Dry desert pit, midday, harsh sunlight at the top",
+      "composition": "high angle looking straight down into the pit",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "sad",
+      "sfx": "wind"
+     },
+     {
+      "text": "جلس الإخوة بالقرب من البئر يتناولون طعامهم، غير آبهين بصرخات الاستغاثة التي خنقتها جدران الحفرة الصخرية القاسية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A group of men sitting on the ground eating near a rocky opening in the earth, dusty ground., Canaan desert, afternoon, hot sun, wide establishing shot",
+      "environment": "Canaan desert, afternoon, hot sun",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "مرت قافلة تجارية من الإسماعيليين قادمة من جلعاد، محملة بالطيب والبخور والبلسم في طريقها إلى مصر.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A caravan of camels carrying loaded packs walking slowly across a dusty desert trail., Open desert landscape, dust rising from camel feet, wide shot",
+      "environment": "Open desert landscape, dust rising from camel feet",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "نادَى يهوذا إخوته مقترحاً بيع يوسف بدلاً من قتله، لكي تبتعد أيديهم عن دمه ويكون لهم سلعاً تُباع.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A middle-aged man speaking earnestly to a group of men standing near him in the desert., Desert camp, late afternoon, medium shot",
+      "environment": "Desert camp, late afternoon",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "أخرج الإخوة يوسف من البئر المعتمة، وباعوه للتجار بثمن بخس، عشرين من الفضة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A young man with simple clean clothes being handed over by men with rough robes to foreign merchants., Desert trading post, bright daylight, medium close-up",
+      "environment": "Desert trading post, bright daylight",
+      "composition": "medium close-up",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_left",
+      "delivery": "sad",
+      "sfx": "none"
+     },
+     {
+      "text": "سارت القافلة بيوسف أسابيع طويلة عبر الصحراء الممتدة حتى ظهرت أمامه معالم مصر الواسعة ونهرها العظيم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A caravan moving along a path overlooking a wide green river valley with distant mud-brick settlements., Border of Egypt, lush river banks, clear sky, wide establishing shot",
+      "environment": "Border of Egypt, lush river banks, clear sky",
+      "composition": "wide establishing shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "drone"
+     },
+     {
+      "text": "وفي سوق العبيد المزدحم بمصر، اشتراه رجل مصري بارز يدعى فوطيفار، وهو رئيس الحرس الملكي لفرعون.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An Egyptian official in fine linen garments inspecting a young man in a bustling marketplace., Egyptian city market, stone walls, sunny day, over-the-shoulder shot",
+      "environment": "Egyptian city market, stone walls, sunny day",
+      "composition": "over-the-shoulder shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "وينص الكتاب: وَأَمَّا يُوسُفُ فَأُنْزِلَ إِلَى مِصْرَ، وَٱشْتَرَاهُ فُوطِيفَارُ خَصِيُّ فِرْعَوْنَ رَئِيسُ ٱلشُّرَطِ، رَجُلٌ مِصْرِيٌّ، مِنْ يَدِ ٱلْإِسْمَاعِيلِيِّينَ ٱلَّذِينَ أَنْزَلُوهُ إِلَى هُنَاكَ. وَكَانَ ٱلرَّبُّ مَعَ يُوسُفَ فَكَانَ رَجُلًا نَاجِحًا، وَكَانَ فِي بَيْتِ سَيِّدِهِ ٱلْمِصْرِيِّ. وَرَأَى سَيِّدُهُ أَنَّ ٱلرَّبَّ مَعَهُ، وَأَنَّ كُلَّ مَا يَصْنَعُ كَانَ ٱلرَّبُّ يُنْجِحُهُ بِيَدِهِ.",
+      "scripture": "Genesis 39:1-3",
+      "intro": "وينص الكتاب:",
+      "visual": "A young man entering a grand courtyard with tall pillars and manicured gardens in an Egyptian estate., Luxurious Egyptian courtyard, bright daylight, wide shot",
+      "environment": "Luxurious Egyptian courtyard, bright daylight",
+      "composition": "wide shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "chime",
+      "ref": "تكوين 39: 1-3",
+      "quote": "وَأَمَّا يُوسُفُ فَأُنْزِلَ إِلَى مِصْرَ، وَٱشْتَرَاهُ فُوطِيفَارُ خَصِيُّ فِرْعَوْنَ رَئِيسُ ٱلشُّرَطِ، رَجُلٌ مِصْرِيٌّ، مِنْ يَدِ ٱلْإِسْمَاعِيلِيِّينَ ٱلَّذِينَ أَنْزَلُوهُ إِلَى هُنَاكَ. وَكَانَ ٱلرَّبُّ مَعَ يُوسُفَ فَكَانَ رَجُلًا نَاجِحًا، وَكَانَ فِي بَيْتِ سَيِّدِهِ ٱلْمِصْرِيِّ. وَرَأَى سَيِّدُهُ أَنَّ ٱلرَّبَّ مَعَهُ، وَأَنَّ كُلَّ مَا يَصْنَعُ كَانَ ٱلرَّبُّ يُنْجِحُهُ بِيَدِهِ."
+     }
+    ]
+   },
+   {
+    "title": "الامتحان الصعب في بيت فوطيفار",
+    "scenes": [
+     {
+      "text": "يشهد الكتاب المقدس: وَأَمَّا يُوسُفُ فَأُنْزِلَ إِلَى مِصْرَ، وَٱشْتَرَاهُ فُوطِيفَارُ خَصِيُّ فِرْعَوْنَ رَئِيسُ ٱلشُّرَطِ، رَجُلٌ مِصْرِيٌّ، مِنْ يَدِ ٱلْإِسْمَاعِيلِيِّينَ ٱلَّذِينَ أَنْزَلُوهُ إِلَى هُنَاكَ. وَكَانَ ٱلرَّبُّ مَعَ يُوسُفَ فَكَانَ رَجُلًا نَاجِحًا، وَكَانَ فِي بَيْتِ سَيِّدِهِ ٱلْمِصْرِيِّ. وَرَأَى سَيِّدُهُ أَنَّ ٱلرَّبَّ مَعَهُ، وَأَنَّ كُلَّ مَا يَصْنَعُ كَانَ ٱلرَّبُّ يُنْجِحُهُ بِيَدِهِ.",
+      "scripture": "Genesis 39:1-3",
+      "intro": "يشهد الكتاب المقدس:",
+      "visual": "A wide angle shot of a grand Egyptian estate courtyard under bright sunlight, with stone pillars and green gardens., Ancient Egypt, sunny afternoon, outdoor courtyard with palm trees and stone architecture., wide establishing shot",
+      "environment": "Ancient Egypt, sunny afternoon, outdoor courtyard with palm trees and stone architecture.",
+      "composition": "wide establishing shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "wind",
+      "ref": "تكوين 39: 1-3",
+      "quote": "وَأَمَّا يُوسُفُ فَأُنْزِلَ إِلَى مِصْرَ، وَٱشْتَرَاهُ فُوطِيفَارُ خَصِيُّ فِرْعَوْنَ رَئِيسُ ٱلشُّرَطِ، رَجُلٌ مِصْرِيٌّ، مِنْ يَدِ ٱلْإِسْمَاعِيلِيِّينَ ٱلَّذِينَ أَنْزَلُوهُ إِلَى هُنَاكَ. وَكَانَ ٱلرَّبُّ مَعَ يُوسُفَ فَكَانَ رَجُلًا نَاجِحًا، وَكَانَ فِي بَيْتِ سَيِّدِهِ ٱلْمِصْرِيِّ. وَرَأَى سَيِّدُهُ أَنَّ ٱلرَّبَّ مَعَهُ، وَأَنَّ كُلَّ مَا يَصْنَعُ كَانَ ٱلرَّبُّ يُنْجِحُهُ بِيَدِهِ."
+     },
+     {
+      "text": "انتقل الشاب العبراني من قسوة الرق إلى قصر أحد كبار رجال فرعون، قائد الشرطة فوطيفار، ليبدأ فصلاً جديداً مليئاً بالتحديات.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Medium establishing shot of Joseph walking through the massive gates of an Egyptian noble's estate, carrying bundles., Large estate entrance, bright daylight, stone walls and guards in the background., medium shot",
+      "environment": "Large estate entrance, bright daylight, stone walls and guards in the background.",
+      "composition": "medium shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "بين أروقة بيت فوطيفار، كسب يوسف ثقة سيده المطلقة بفضل أمانته وإخلاصه العجيب في كل عمل أُسند إليه.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Medium shot of Joseph organizing ledgers and scrolls on a wooden table inside a cool stone hall., Egyptian manor interior, warm interior light filtering through high windows., medium shot",
+      "environment": "Egyptian manor interior, warm interior light filtering through high windows.",
+      "composition": "medium shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "سلمه فوطيفار إدارة بيته وكل ما يملك، فلم يكن يشغل باله بشيء سوى الطعام الذي يأكله، لبركة الرب التي حلت على البيت.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of Joseph holding a set of keys and looking forward with a steady, responsible expression., An ornate hallway with Egyptian wall carvings and golden vessels., close-up",
+      "environment": "An ornate hallway with Egyptian wall carvings and golden vessels.",
+      "composition": "close-up",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "لكن النجاح الظاهر يخفي أحياناً امتحانات خفية للقلب، ووقف يوسف فجأة أمام اختبار أخلاقي قاسٍ وصعب.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Low angle shot of Joseph standing near a heavy wooden doorway, shadows stretching across the floor., Dimly lit corridor inside the master's house, late afternoon., low angle",
+      "environment": "Dimly lit corridor inside the master's house, late afternoon.",
+      "composition": "low angle",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "tilt_up",
+      "delivery": "tense",
+      "sfx": "riser"
+     },
+     {
+      "text": "أمام الإغواء المستمر، تذكر يوسف مخافة الله ورفض بحزم، مفضلاً دفع الثمن غالياً على أن يخطئ بحق خالقه وسيده.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Over-the-shoulder shot of Joseph turning away decisively with a resolute posture., A private chamber with rich fabrics and stone columns., over-the-shoulder",
+      "environment": "A private chamber with rich fabrics and stone columns.",
+      "composition": "over-the-shoulder",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "تحولت لغة الإغواء سريعاً إلى اتهام باطل وغضب أعمى، حين انقلبت سيدة البيت وارتدت عليه بالبهتان.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Medium shot of Joseph standing calmly while holding a torn piece of cloth, facing an accusing gesture., An inner courtyard with harsh lighting casting stark shadows., medium shot",
+      "environment": "An inner courtyard with harsh lighting casting stark shadows.",
+      "composition": "medium shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "اشتعل غضب فوطيفار بناءً على الوشاية الكاذبة، وأمر بزج الشاب الأمين في السجن حيث تُوضع قيود الملك.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Wide shot of heavy iron-bound wooden prison doors closing shut in front of Joseph., Dark stone fortress exterior, dusty and oppressive atmosphere., wide shot",
+      "environment": "Dark stone fortress exterior, dusty and oppressive atmosphere.",
+      "composition": "wide shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "sad",
+      "sfx": "door"
+     },
+     {
+      "text": "في قاع الزنزانة المظلمة، لم يترك الرب يوسف، بل بقيت نعمة الله تحيط به وتكسبه نعمة في عيون رئيس السجن.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Medium close-up of Joseph sitting quietly on a stone bench inside a dim cell, a ray of light touching his face., Underground stone prison cell, cool blue shadows with a single beam of warm light., medium close-up",
+      "environment": "Underground stone prison cell, cool blue shadows with a single beam of warm light.",
+      "composition": "medium close-up",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "drone"
+     }
+    ]
+   },
+   {
+    "title": "تفسير الأحلام في السجن المظلم",
+    "scenes": [
+     {
+      "text": "حدث في ذلك الوقت أن... وَحَدَثَ بَعْدَ هَذِهِ ٱلْأُمُورِ أَنَّ سَاقِيَ مَلِكِ مِصْرَ وَٱلْخَبَّازَ أَذْنَبَا إِلَى سَيِّدِهِمَا مَلِكِ مِصْرَ. فَسَخَطَ فِرْعَوْنُ عَلَى خَصِيَّيْهِ: رَئِيسِ ٱلسُّقَاةِ وَرَئِيسِ ٱلْخَبَّازِينَ، فَوَضَعَهُمَا فِي حَبْسِ بَيْتِ رَئِيسِ ٱلشُّرَطِ، فِي بَيْتِ ٱلسِّجْنِ، ٱلْمَكَانِ ٱلَّذِي كَانَ يُوسُفُ مَحْبُوسًا فِيهِ.",
+      "scripture": "Genesis 40:1-3",
+      "intro": "حدث في ذلك الوقت أن...",
+      "visual": "A dark stone prison cell with a small barred window letting in a single beam of light, Joseph sitting quietly on a straw mat., Egyptian prison, interior, dim lighting, stone walls, wide establishing shot",
+      "environment": "Egyptian prison, interior, dim lighting, stone walls",
+      "composition": "wide establishing shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "drone",
+      "ref": "تكوين 40: 1-3",
+      "quote": "وَحَدَثَ بَعْدَ هَذِهِ ٱلْأُمُورِ أَنَّ سَاقِيَ مَلِكِ مِصْرَ وَٱلْخَبَّازَ أَذْنَبَا إِلَى سَيِّدِهِمَا مَلِكِ مِصْرَ. فَسَخَطَ فِرْعَوْنُ عَلَى خَصِيَّيْهِ: رَئِيسِ ٱلسُّقَاةِ وَرَئِيسِ ٱلْخَبَّازِينَ، فَوَضَعَهُمَا فِي حَبْسِ بَيْتِ رَئِيسِ ٱلشُّرَطِ، فِي بَيْتِ ٱلسِّجْنِ، ٱلْمَكَانِ ٱلَّذِي كَانَ يُوسُفُ مَحْبُوسًا فِيهِ."
+     },
+     {
+      "text": "دخل الساقي والخباز إلى الحبس، وبدات على وجوههما علامات الحيرة والقلق الشديد.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Two royal officials, one a cupbearer and the other a baker, looking distressed and anxious while sitting on stone benches., prison cell, gloomy atmosphere, medium shot",
+      "environment": "prison cell, gloomy atmosphere",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "في الصباح التالي، لاحظ يوسف الحزن العميق في عيونهما فسألهما عن سبب الهم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Joseph standing attentively and speaking gently to the two troubled men, showing genuine compassion., prison cell, morning light beam, over-the-shoulder",
+      "environment": "prison cell, morning light beam",
+      "composition": "over-the-shoulder",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "أجاب الساقي قائلاً إنه رأى في المنام كرمة عنب ذات ثلاثة أغصان تثمر أمام عينيه.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The cupbearer gesturing with his hands while describing his vivid dream to Joseph., prison cell, close-up on expressions",
+      "environment": "prison cell, close-up on expressions",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "أعطى الساقي كأس فرعون للملك بعد عصر العنب، فكانت الرؤيا تحمل له خبراً ساراً.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A symbolic mental image of a golden cup being filled with pressed grape juice., conceptual visualization, warm golden light, macro shot",
+      "environment": "conceptual visualization, warm golden light",
+      "composition": "macro shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "أما الخباز فتحدث عن رؤيا أخرى حمل فيها ثلاثة سلال خبز على رأسه لتأكلها الطيور.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The baker looking terrified as he recalls his own grim dream about baskets of bread., prison cell, shadows lengthening, medium shot",
+      "environment": "prison cell, shadows lengthening",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "tense",
+      "sfx": "wind"
+     },
+     {
+      "text": "أكد يوسف لهما أن التأويل لله وحده، وطلب منهما قص ما رأيناه بصدق.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Joseph pointing upward with a calm and faithful demeanor, reassuring the two prisoners., prison cell, shaft of light illuminating Joseph, medium close-up",
+      "environment": "prison cell, shaft of light illuminating Joseph",
+      "composition": "medium close-up",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "drone"
+     },
+     {
+      "text": "تحققت نبوة يوسف بدقة تامة، فعاد الساقي لمنصبه بينما نسي تماماً أمر الشاب المظلوم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An Egyptian royal court scene in the background, out of focus, while Joseph remains alone in the quiet cell., contrast between opulent palace and dark prison, wide shot",
+      "environment": "contrast between opulent palace and dark prison",
+      "composition": "wide shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pull_out",
+      "delivery": "sad",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "من السجن إلى عرش الرجل الثاني",
+    "scenes": [
+     {
+      "text": "تمر سنون صامتة داخل السجن المظلم، حتى يرى فرعون مصر حلماً مرعباً يعجز حكماء القصر عن تفسيره.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A grand royal hall with massive stone pillars, where Egyptian wise men and magicians stand in bewilderment, casting anxious glances toward an empty throne., Ancient Egyptian palace, grand hall, dim atmospheric lighting with pillars casting long shadows., Wide establishing shot",
+      "environment": "Ancient Egyptian palace, grand hall, dim atmospheric lighting with pillars casting long shadows.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "في تلك اللحظة الحاسمة، يتذكر ساقي الملك الشاب العبراني المنسي في السجن وقدرته العجيبة على قراءة الرؤى.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The royal cupbearer standing before Pharaoh, pointing a hand toward the direction of the prison with a look of sudden realization., Palace throne room, bright daylight streaming through high windows., Medium shot",
+      "environment": "Palace throne room, bright daylight streaming through high windows.",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "يصدر أمر ملكي فوري بإخراج يوسف من قاع السجن العتيق، ليقف أمام الملك الشامخ ويستمع لحلمه الغامض.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Joseph, dressed in clean, simple garments, stepping out from a dark corridor into the brilliant sunlight of the palace courtyard., Palace exterior, bright morning light, stone stairs., Medium long shot",
+      "environment": "Palace exterior, bright morning light, stone stairs.",
+      "composition": "Medium long shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "وقال فرعون: وَحَدَثَ مِنْ بَعْدِ سَنَتَيْنِ مِنَ ٱلزَّمَانِ أَنَّ فِرْعَوْنَ رَأَى حُلْمًا: وَإِذَا هُوَ وَاقِفٌ عِنْدَ ٱلنَّهْرِ، وَهُوَذَا سَبْعُ بَقَرَاتٍ طَالِعَةٍ مِنَ ٱلنَّهْرِ حَسَنَةِ ٱلْمَنْظَرِ وَسَمِينَةِ ٱللَّحْمِ، فَٱرْتَعَتْ فِي رَوْضَةٍ. ثُمَّ هُوَذَا سَبْعُ بَقَرَاتٍ أُخْرَى طَالِعَةٍ وَرَاءَهَا مِنَ ٱلنَّهْرِ قَبِيحَةِ ٱلْمَنْظَرِ وَرَقِيقَةِ ٱللَّحْمِ، فَوَقَفَتْ بِجَانِبِ ٱلْبَقَرَاتِ ٱلْأُولَى عَلَى شَاطِئِ ٱلنَّهْرِ،",
+      "scripture": "Genesis 41:1-3",
+      "intro": "وقال فرعون:",
+      "visual": "Joseph standing respectfully before Pharaoh, speaking with steady hands and a calm, wise expression., Royal throne room, ornate golden decorations, soft sunlight., Over-the-shoulder shot",
+      "environment": "Royal throne room, ornate golden decorations, soft sunlight.",
+      "composition": "Over-the-shoulder shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "ref": "تكوين 41: 1-3",
+      "quote": "وَحَدَثَ مِنْ بَعْدِ سَنَتَيْنِ مِنَ ٱلزَّمَانِ أَنَّ فِرْعَوْنَ رَأَى حُلْمًا: وَإِذَا هُوَ وَاقِفٌ عِنْدَ ٱلنَّهْرِ، وَهُوَذَا سَبْعُ بَقَرَاتٍ طَالِعَةٍ مِنَ ٱلنَّهْرِ حَسَنَةِ ٱلْمَنْظَرِ وَسَمِينَةِ ٱللَّحْمِ، فَٱرْتَعَتْ فِي رَوْضَةٍ. ثُمَّ هُوَذَا سَبْعُ بَقَرَاتٍ أُخْرَى طَالِعَةٍ وَرَاءَهَا مِنَ ٱلنَّهْرِ قَبِيحَةِ ٱلْمَنْظَرِ وَرَقِيقَةِ ٱللَّحْمِ، فَوَقَفَتْ بِجَانِبِ ٱلْبَقَرَاتِ ٱلْأُولَى عَلَى شَاطِئِ ٱلنَّهْرِ،"
+     },
+     {
+      "text": "يخبر يوسف الملك عن سبع سنوات خير وخصب، تتبعها سبع سنوات عجاف تقحط فيها الأرض من كل بركة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A symbolic view of golden wheat fields transitioning into cracked, dry earth under a glaring sun., An open rural landscape showing the contrast of abundance and drought., Wide shot",
+      "environment": "An open rural landscape showing the contrast of abundance and drought.",
+      "composition": "Wide shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "wind"
+     },
+     {
+      "text": "لا يقف يوسف عند حدود الإنذار، بل يقدم بحكمته خطة دقيقة وحكيمة لإنقاذ مصر وشعبها من الهلاك.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Joseph gesturing calmly while explaining grain storage plans, while royal scribes eagerly record his  on papyrus., Palace chamber, wooden tables with papyrus scrolls, warm indoor lighting., Medium shot",
+      "environment": "Palace chamber, wooden tables with papyrus scrolls, warm indoor lighting.",
+      "composition": "Medium shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "يندهش فرعون من رجاحة عقل الشاب وحكمته الإلهية، فيقرر تعيينه وزيراً ثانياً يحكم البلاد بيد أمينة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Pharaoh placing a golden signet ring upon Joseph's hand in a grand ceremony before the royal court., Royal hall, golden ornaments, bright majestic light., Close-up",
+      "environment": "Royal hall, golden ornaments, bright majestic light.",
+      "composition": "Close-up",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "من قاع السجن المظلم إلى عرش مصر، ترتفع أمانة يوسف وتصبره، ليكتب التاريخ صفحة جديدة من العناية الإلهية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Joseph standing on a high palace balcony, overlooking the vast and bustling city of Egypt under a golden sunset., Balcony of the royal palace, sunset sky, panoramic view of the Nile river and city., Wide establishing shot",
+      "environment": "Balcony of the royal palace, sunset sky, panoramic view of the Nile river and city.",
+      "composition": "Wide establishing shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "drone"
+     }
+    ]
+   },
+   {
+    "title": "اللقاء الأول واختبار الإخوة",
+    "scenes": [
+     {
+      "text": "في سفر التكوين: فَلَمَّا رَأَى يَعْقُوبُ أَنَّهُ يُوجَدُ قَمْحٌ فِي مِصْرَ، قَالَ يَعْقُوبُ لِبَنِيهِ: «لِمَاذَا تَنْظُرُونَ بَعْضُكُمْ إِلَى بَعْضٍ؟» وَقَالَ «إِنِّي قَدْ سَمِعْتُ أَنَّهُ يُوجَدُ قَمْحٌ فِي مِصْرَ. ٱنْزِلُوا إِلَى هُنَاكَ وَٱشْتَرُوا لَنَا مِنْ هُنَاكَ لِنَحْيَا وَلَا نَمُوتَ».",
+      "scripture": "Genesis 42:1-2",
+      "intro": "في سفر التكوين:",
+      "visual": "A wide desert landscape under a harsh sun, ten weary men traveling with donkeys along a dusty path., Canaan, harsh daytime sunlight, dry earth and sparse vegetation., wide establishing shot",
+      "environment": "Canaan, harsh daytime sunlight, dry earth and sparse vegetation.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "wind",
+      "ref": "تكوين 42: 1-2",
+      "quote": "فَلَمَّا رَأَى يَعْقُوبُ أَنَّهُ يُوجَدُ قَمْحٌ فِي مِصْرَ، قَالَ يَعْقُوبُ لِبَنِيهِ: «لِمَاذَا تَنْظُرُونَ بَعْضُكُمْ إِلَى بَعْضٍ؟» وَقَالَ «إِنِّي قَدْ سَمِعْتُ أَنَّهُ يُوجَدُ قَمْحٌ فِي مِصْرَ. ٱنْزِلُوا إِلَى هُنَاكَ وَٱشْتَرُوا لَنَا مِنْ هُنَاكَ لِنَحْيَا وَلَا نَمُوتَ»."
+     },
+     {
+      "text": "وصل إخوة يوسف إلى مصر مع الوافدين، فانحنى الجميع أمامه بإجلال وهم لا يدرون أن الوزير العظيم هو أخوهم الذي باعوه.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Several men bowing deeply in a grand Egyptian hall with massive stone pillars and golden ornaments., Memphis, royal granary hall, bright shafts of light cutting through dusty air., over-the-shoulder",
+      "environment": "Memphis, royal granary hall, bright shafts of light cutting through dusty air.",
+      "composition": "over-the-shoulder",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "تذكر يوسف الأحلام التي رآها صغيراً، وعرف إخوته فوراً، لكنه اختار أن يتحدث إليهم بخشونة ويخفي هويته عنهم في البداية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A stern official standing on a raised platform, looking down at kneeling foreigners with a guarded expression., Egyptian court, midday, detailed stone carvings on the walls., medium shot",
+      "environment": "Egyptian court, midday, detailed stone carvings on the walls.",
+      "composition": "medium shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "اتهمهم يوسف بأنهم جواسيس جاءوا لاستكشاف مواضع الضعف في البلاد، فوقع الخوف في قلوبهم وردوا بأنهم صادقون.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Brothers standing together with worried faces, looking up anxiously during a tense interrogation., Stone chamber in the palace, tense atmosphere, muted light., medium close-up",
+      "environment": "Stone chamber in the palace, tense atmosphere, muted light.",
+      "composition": "medium close-up",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "أكد الإخوة أنهم أبناء رجل واحد في كنعان، وأن أخاهم الأصغر بقي مع أبيهم، بينما فقدوا أخاً آخر ولم يعد موجوداً بينهم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An older man among the group speaking earnestly with gestures of explanation and appeal., Egyptian hall, dusty light, simple garments contrasting with grand surroundings., medium shot",
+      "environment": "Egyptian hall, dusty light, simple garments contrasting with grand surroundings.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "sad",
+      "sfx": "none"
+     },
+     {
+      "text": "وضعهم يوسف في الحبس ثلاثة أيام لاختبار قلوبهم ومدى تغير نفوسهم، ثم أراد أن يرى أخاه الأصغر بنيامين بعينيه.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Guards leading men toward a guarded stone enclosure as the sun begins to set outside., Prison courtyard, late afternoon, long shadows on the stone walls., wide shot",
+      "environment": "Prison courtyard, late afternoon, long shadows on the stone walls.",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "اشترط عليهم إحضار أخيهم الأصغر في المرة القادمة ليثبتوا صدق كلامهم، وأمر بحبس شمعون رهينة حتى يعودوا إليه.",
+      "scripture": "",
+      "intro": "",
+      "visual": "One brother being led away by guards while the others look back with heavy hearts and sorrow., Palace doorway, shadowed interior, bright desert light outside., over-the-shoulder",
+      "environment": "Palace doorway, shadowed interior, bright desert light outside.",
+      "composition": "over-the-shoulder",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "ملأ يوسف أوعيتهم بالقمح، وأمر برد أموال كل واحد منهم إلى داخل رحاله، فانطلقوا عائدين إلى أبيهم بحيرة وخوف كبيرين.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Donkeys carrying sacks of grain walking away from a massive Egyptian gateway into the desert horizon., Egyptian border, dusty trail, fading daylight., wide establishing shot",
+      "environment": "Egyptian border, dusty trail, fading daylight.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "wind"
+     }
+    ]
+   },
+   {
+    "title": "الدموع والاجتماع والعبرة الخالدة",
+    "scenes": [
+     {
+      "text": "لم يعد يوسف قادراً على كتمان مشاعره العميقة أمام كل الواقفين حوله، فأمر بإخراج الجميع ليبقى وحده مع إخوته.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A man standing alone in a grand hall, turning his face away with emotional intensity, soft sunlight streaming through tall windows., An Egyptian palace hall, daytime, quiet and spacious., Medium shot focusing on upper body and expression",
+      "environment": "An Egyptian palace hall, daytime, quiet and spacious.",
+      "composition": "Medium shot focusing on upper body and expression",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "حين كشف هويته لهم وارتفعت أصوات بكائه، قال لهم يوسف: وَقَالَ يُوسُفُ لِإِخْوَتِهِ: «أَنَا يُوسُفُ. أَحَيٌّ أَبِي بَعْدُ؟» فَلَمْ يَسْتَطِعْ إِخْوَتُهُ أَنْ يُجِيبُوهُ، لِأَنَّهُمُ ٱرْتَاعُوا مِنْهُ. فَقَالَ يُوسُفُ لِإِخْوَتِهِ: «تَقَدَّمُوا إِلَيَّ». فَتَقَدَّمُوا. فَقَالَ: «أَنَا يُوسُفُ أَخُوكُمُ ٱلَّذِي بِعْتُمُوهُ إِلَى مِصْرَ.",
+      "scripture": "Genesis 45:3-4",
+      "intro": "حين كشف هويته لهم وارتفعت أصوات بكائه، قال لهم يوسف:",
+      "visual": "Joseph standing before his astonished brothers in a grand hall, hands outstretched in a gesture of reconciliation., Egyptian palace hall, daytime, majestic pillars., Medium wide shot",
+      "environment": "Egyptian palace hall, daytime, majestic pillars.",
+      "composition": "Medium wide shot",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "ref": "تكوين 45: 3-4",
+      "quote": "وَقَالَ يُوسُفُ لِإِخْوَتِهِ: «أَنَا يُوسُفُ. أَحَيٌّ أَبِي بَعْدُ؟» فَلَمْ يَسْتَطِعْ إِخْوَتُهُ أَنْ يُجِيبُوهُ، لِأَنَّهُمُ ٱرْتَاعُوا مِنْهُ. فَقَالَ يُوسُفُ لِإِخْوَتِهِ: «تَقَدَّمُوا إِلَيَّ». فَتَقَدَّمُوا. فَقَالَ: «أَنَا يُوسُفُ أَخُوكُمُ ٱلَّذِي بِعْتُمُوهُ إِلَى مِصْرَ."
+     },
+     {
+      "text": "دموع الغفران غسلت جراح الماضي، وطلب منهم الاقتراب بلا خوف مبدداً كل شك ورهبة في نفوسهم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Brothers embracing with tears in a palace corridor, expressions of shock turning into profound relief., Palace hallway, warm daylight, stone architecture., Close-up on hands and embracing figures",
+      "environment": "Palace hallway, warm daylight, stone architecture.",
+      "composition": "Close-up on hands and embracing figures",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "انتقلت عائلة يعقوب بأكملها مع مواشيهم وكل ما يملكون للعيش في أرض جوشن بأمر فرعون ورعاية يوسف.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A caravan of camels and people traveling through a lush green valley beside a river., Green fertile valley of Goshen, daytime, bright sun., Wide establishing shot",
+      "environment": "Green fertile valley of Goshen, daytime, bright sun.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "wind"
+     },
+     {
+      "text": "التقى الأب العجوز ابنه الضال بعد سنوات طويلة من الفراق والدموع، وسقط على عنقه يبكي طويلاً.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An elderly man embracing a younger man with deep emotion, staff on the ground nearby., Tent entrance in a verdant field, afternoon light., Medium shot",
+      "environment": "Tent entrance in a verdant field, afternoon light.",
+      "composition": "Medium shot",
+      "chars": [
+       "joseph",
+       "jacob"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "حينها تمكن الأب من رؤية ابنه حياً، وقال يعقوب ليوسف: فَقَالَ إِسْرَائِيلُ لِيُوسُفَ: «أَمُوتُ ٱلْآنَ بَعْدَ مَا رَأَيْتُ وَجْهَكَ أَنَّكَ حَيٌّ بَعْدُ».",
+      "scripture": "Genesis 46:30",
+      "intro": "حينها تمكن الأب من رؤية ابنه حياً، وقال يعقوب ليوسف:",
+      "visual": "An elderly man sitting on a wooden stool, looking upward with a peaceful and grateful expression., Simple dwelling in Goshen, soft indoor lighting., Close-up shot",
+      "environment": "Simple dwelling in Goshen, soft indoor lighting.",
+      "composition": "Close-up shot",
+      "chars": [
+       "jacob"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none",
+      "ref": "تكوين 46: 30",
+      "quote": "فَقَالَ إِسْرَائِيلُ لِيُوسُفَ: «أَمُوتُ ٱلْآنَ بَعْدَ مَا رَأَيْتُ وَجْهَكَ أَنَّكَ حَيٌّ بَعْدُ»."
+     },
+     {
+      "text": "رأى يعقوب كيف تحول الألم والظلم إلى تدبير إلهي عظيم أنقذ شعباً بأكمله وجلب خيراً وسلاماً وفيراً.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An elderly man and a younger man walking together through fertile fields at sunset., Open fields of Goshen, golden hour light., Wide shot from behind",
+      "environment": "Open fields of Goshen, golden hour light.",
+      "composition": "Wide shot from behind",
+      "chars": [
+       "joseph",
+       "jacob"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "تعلمنا قصة يوسف أن الله لا ينسى عباده، بل يكتب وسط العواصف أجمل النهايات لمن صبر وتوكل.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A vast peaceful landscape under a clear sky with soft golden clouds., Open horizon, calm day, gentle light., Wide cinematic view",
+      "environment": "Open horizon, calm day, gentle light.",
+      "composition": "Wide cinematic view",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "شاركنا برأيك في التعليقات، واشترك في القناة لمتابعة المزيد من القصص الملهمة والعميقة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A quiet path leading toward a bright horizon, symbolizing new beginnings., Open countryside, morning light, serene atmosphere., Center framing wide shot",
+      "environment": "Open countryside, morning light, serene atmosphere.",
+      "composition": "Center framing wide shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   }
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "لماذا كره الإخوة يوسف وما قصة القميص الملون؟",
+    "hook": "هل يمكن لقطعة قماش أن تشعل نار الحقد في العائلة؟"
+   },
+   {
+    "angle": "كيف تحول سجين مظلوم إلى وزير يحكم مصر؟",
+    "hook": "من قاع السجن المظلم إلى عرش الفراعنة في ليلة واحدة."
+   },
+   {
+    "angle": "لحظة لقاء يوسف بإخوته بعد سنوات من الخيانة",
+    "hook": "عندما وقف الإخوة وجهاً لوجه أمام الأخ الذي باعوه."
+   }
+  ],
+  "thumbnail": {
+   "visual": "شاب يرتدي ملابس نظيفة يقف بثقة أمام بوابة قصر مصري قديم وقت غروب الشمس.",
+   "text": "من البئر للعرش",
+   "chars": [
+    "joseph"
+   ]
+  },
+  "sources": [
+   {
+    "title": "Genesis 37-50 (ترجمة سميث وفاندايك، ملكية عامة)",
+    "url": "https://www.getbible.net/arabicsv"
+   }
+  ],
+  "research_text": "(Wikipedia unavailable: research request failed: https://en.wikipedia.org/w/api.php: HTTP 429)\n\nWorld English Bible, opening verses of each chapter:\nGenesis 37:1-3: Jacob lived in the land of his father’s travels, in the land of Canaan. This is the history of the generations of Jacob. Joseph, being seventeen years old, was feeding the flock with his brothers. He was a boy with the sons of Bilhah and Zilpah, his father’s wives. Joseph brought an evil report of them to their father. Now Israel loved Joseph more than all his children, because he was the son of his old age, and he made him a coat of many colors.\nGenesis 38:1-3: At that time, Judah went down from his brothers, and visited a certain Adullamite, whose name was Hirah. Judah saw there a certain Canaanite man named Shua’s daughter. He took her, and went in to her. She conceived, and bore a son; and he named him Er.\nGenesis 39:1-3: Joseph was brought down to Egypt. Potiphar, an officer of Pharaoh’s, the captain of the guard, an Egyptian, bought him from the hand of the Ishmaelites that had brought him down there. Yahweh was with Joseph, and he was a prosperous man. He was in the house of his master the Egyptian. His master saw that Yahweh was with him, and that Yahweh made all that he did prosper in his hand.\nGenesis 40:1-3: After these things, the butler of the king of Egypt and his baker offended their lord, the king of Egypt. Pharaoh was angry with his two officers, the chief cup bearer and the chief baker. He put them in custody in the house of the captain of the guard, into the prison, the place where Joseph was bound.\nGenesis 41:1-3: At the end of two full years, Pharaoh dreamed: and behold, he stood by the river. Behold, there came up out of the river seven cattle, sleek and fat, and they fed in the marsh grass. Behold, seven other cattle came up after them out of the river, ugly and thin, and stood by the other cattle on the brink of the river.\nGenesis 42:1-3: Now Jacob saw that there was grain in Egypt, and Jacob said to his sons, “Why do you look at one another?” He said, “Behold, I have heard that there is grain in Egypt. Go down there, and buy for us from there, so that we may live, and not die.” Joseph’s ten brothers went down to buy grain from Egypt.\nGenesis 43:1-3: The famine was severe in the land. When they had eaten up the grain which they had brought out of Egypt, their father said to them, “Go again, buy us a little more food.” Judah spoke to him, saying, “The man solemnly warned us, saying, ‘You shall not see my face, unless your brother is with you.’\nGenesis 44:1-3: He commanded the steward of his house, saying, “Fill the men’s sacks with food, as much as they can carry, and put each man’s money in his sack’s mouth. Put my cup, the silver cup, in the sack’s mouth of the youngest, with his grain money.” He did according to the word that Joseph had spoken. As soon as the morning was light, the men were sent away, they and their donkeys.\nGenesis 45:1-3: Then Joseph couldn’t control himself before all those who stood before him, and he cried, “Cause everyone to go out from me!” No one else stood with him, while Joseph made himself known to his brothers. He wept aloud. The Egyptians heard, and the house of Pharaoh heard. Joseph said to his brothers, “I am Joseph! Does my father still live?” His brothers couldn’t answer him; for they were terrified at his presence.\nGenesis 46:1-3: Israel traveled with all that he had, and came to Beersheba, and offered sacrifices to the God of his father, Isaac. God spoke to Israel in the visions of the night, and said, “Jacob, Jacob!” He said, “Here I am.” He said, “I am God, the God of your father. Don’t be afraid to go down into Egypt, for there I will make of you a great nation.\nGenesis 47:1-3: Then Joseph went in and told Pharaoh, and said, “My father and my brothers, with their flocks, their herds, and all that they own, have come out of the land of Canaan; and behold, they are in the land of Goshen.” From among his brothers he took five men, and presented them to Pharaoh. Pharaoh said to his brothers, “What is your occupation?” They said to Pharaoh, “Your servants are shepherds, both we, and our fathers.”\nGenesis 48:1-3: After these things, someone said to Joseph, “Behold, your father is sick.” He took with him his two sons, Manasseh and Ephraim. Someone told Jacob, and said, “Behold, your son Joseph comes to you,” and Israel strengthened himself, and sat on the bed. Jacob said to Joseph, “God Almighty appeared to me at Luz in the land of Canaan, and blessed me,\nGenesis 49:1-3: Jacob called to his sons, and said: “Gather yourselves together, that I may tell you that which will happen to you in the days to come. Assemble yourselves, and hear, you sons of Jacob. Listen to Israel, your father. “Reuben, you are my firstborn, my might, and the beginning of my strength; excelling in dignity, and excelling in power.\nGenesis 50:1-3: Joseph fell on his father’s face, wept on him, and kissed him. Joseph commanded his servants, the physicians, to embalm his father; and the physicians embalmed Israel. Forty days were fulfilled for him, for that is how many the days it takes to embalm. The Egyptians wept for him for seventy days.",
+  "review": {
+   "score": 9,
+   "applied": 2,
+   "problems": [
+    "Used a non-Arabic word 'близко' inside the Arabic text.",
+    "Typo in the word 'النبراني' instead of 'العبراني'."
+   ]
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "لماذا كره الإخوة يوسف وما قصة القميص الملون؟",
+    "scenes": [
+     {
+      "text": "هل يمكن لقطعة قماش أن تشعل نار الحقد في العائلة؟",
+      "scripture": "",
+      "intro": "",
+      "image_from": 2,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "قطعة قماش",
+       "نار الحقد"
+      ]
+     },
+     {
+      "text": "في أرض كنعان، عاش يعقوب محاطاً بأبنائه، لكن قلبه انحاز لصغيره يوسف.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 1,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "wind",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "قلبه انحاز",
+       "يوسف"
+      ]
+     },
+     {
+      "text": "صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخاصة التي أغضبت الإخوة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 2,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "قميصاً ملوناً",
+       "أغضبت الإخوة"
+      ]
+     },
+     {
+      "text": "لم تكن الغيرة وليدة الفراغ، بل تغذت على تفضيل واضح أشعل صدور الإخوة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 3,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "riser",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "الغيرة",
+       "تفضيل واضح"
+      ]
+     },
+     {
+      "text": "ثم جاءت الأحلام لتزيد النار وقوداً، حين رأى يوسف حزمه ساجدة لحزمته.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 4,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "boom",
+      "delivery": "urgent",
+      "beat": "twist",
+      "emphasis": [
+       "الأحلام",
+       "ساجدة"
+      ]
+     },
+     {
+      "text": "تذمر الإخوة وتساءلوا بغضب عن ملك يزعمون أنه يحلم به على حسابهم.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 6,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "tense",
+      "beat": "twist",
+      "emphasis": [
+       "تذمر الإخوة",
+       "بغضب"
+      ]
+     },
+     {
+      "text": "هناك، بعيداً عن عين الأب، بدأت خيوط المؤامرة الأولى تكتمل في صمت البرية.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 8,
+      "visual": "",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "wind",
+      "delivery": "sad",
+      "beat": "twist",
+      "emphasis": [
+       "المؤامرة",
+       "صمت البرية"
+      ]
+     },
+     {
+      "text": "نزعوا القميص الملون وألقوا به في بئر قاحلة مظلمة لا قطرة ماء فيها.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 9,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "boom",
+      "delivery": "sad",
+      "beat": "end",
+      "emphasis": [
+       "القميص الملون",
+       "بئر قاحلة"
+      ]
+     },
+     {
+      "text": "القصة الكاملة تنتظركم على قناتنا، فتابعونا للمزيد.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "شاشة إرشادية بسيطة توضح عنوان القناة ورابط متابعة قصة يوسف كاملة بإضاءة هادئة.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "القصة الكاملة",
+       "على قناتنا"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "لماذا كره الإخوة يوسف حقاً؟",
+      "سر القميص الملون في قصة يوسف",
+      "القصة الحقيقية وراء حقد إخوة يوسف"
+     ],
+     "best": 0,
+     "hook_line": "هل يمكن لقطعة قماش أن تشعل نار الحقد في العائلة؟",
+     "screen_hook": "سر القميص الملون وحقد الإخوة",
+     "hashtags": [
+      "#Shorts",
+      "#قصة_يوسف",
+      "#قصص_الانبياء",
+      "#عبر_وعظات"
+     ],
+     "title": "لماذا كره الإخوة يوسف حقاً؟"
+    }
+   },
+   {
+    "n": 2,
+    "angle": "كيف تحول سجين مظلوم إلى وزير يحكم مصر؟",
+    "scenes": [
+     {
+      "text": "من قاع السجن المظلم إلى عرش الفراعنة في ليلة واحدة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 36,
+      "visual": "زنزانة حجرية مظلمة يدخلها شعاع ضوء ساطع من نافذة عالية، مع قيود حديدية فارغة على الأرض.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "riser",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "قاع السجن",
+       "عرش الفراعنة"
+      ]
+     },
+     {
+      "text": "تخيل أن تقضي سنوات في أظلم السجون ظلماً، ثم تتغير حياتك تماماً.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 24,
+      "visual": "شاب جالس وحيداً في زنازين السجن الحجرية المعتمة، ينظر بعينين مليئتين بالصبر نحو الأعلى.",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_left",
+      "sfx": "drone",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "أظلم السجون",
+       "ظلماً"
+      ]
+     },
+     {
+      "text": "حين استيقظ فرعون على حلم مرعب عجز حكماء مصر عن تفسيره.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 34,
+      "visual": "الملك فرعون يجلس على عرشه الفخم بملامح وجه تحيطها الحيرة والقلق الشديد.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "tick",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "حلم مرعب",
+       "حكماء مصر"
+      ]
+     },
+     {
+      "text": "تذكر ساقي الملك الشاب العبراني المنسي في قاع الجب.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 35,
+      "visual": "ساقي الملك يقف في قصر فرعون ملوحاً بيده كأنه تذكر شيئاً هاماً وفجأة.",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "whoosh",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "الشاب العبراني",
+       "المنسي"
+      ]
+     },
+     {
+      "text": "صدر أمر ملكي فوري بإخراج يوسف ليقف أمام الملك الشامخ.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 36,
+      "visual": "حراس القصر يفتحون الأبواب الثقيلة للشاب يوسف ليخرج إلى النور.",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "pull_out",
+      "sfx": "boom",
+      "delivery": "urgent",
+      "beat": "build",
+      "emphasis": [
+       "أمر ملكي",
+       "يوسف"
+      ]
+     },
+     {
+      "text": "استمع يوسف للحلم وقدم خطة حكيمة لإنقاذ مصر من المجاعة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 39,
+      "visual": "يوسف يقف أمام فرعون واضعاً يداً على صدره بثقة ووقار تام.",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "drift_right",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "خطة حكيمة",
+       "إنقاذ مصر"
+      ]
+     },
+     {
+      "text": "لم يتردد فرعون في تعيينه وزيراً يحكم البلاد بيد واحدة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 40,
+      "visual": "الملك فرعون يضع قلادة ذهبية ثقيلة حول عُنق يوسف إعلاناً لتعيينه وزيراً.",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "sfx": "boom",
+      "delivery": "warm",
+      "beat": "twist",
+      "emphasis": [
+       "وزيراً",
+       "يحكم البلاد"
+      ]
+     },
+     {
+      "text": "الله لا ينسى عباده، والصبر الصادق يفتح أبواب المستحيل.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 41,
+      "visual": "شمس ساطعة تضيء أهرامات مصر ومعابدها القديمة بضوء ذهبي دافئ.",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "drone",
+      "delivery": "soft",
+      "beat": "end",
+      "emphasis": [
+       "لا ينسى",
+       "الصبر"
+      ]
+     },
+     {
+      "text": "القصة الكاملة متوفرة الآن على قناتنا، لا تفوتها.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 58,
+      "visual": "شاشة ختامية نظيفة وهادئة تظهر عليها أيقونة القناة مع شعار لقصص الأنبياء.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "القصة الكاملة",
+       "قناتنا"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "من السجن إلى العرش في ليلة واحدة",
+      "كيف تحول سجين مظلوم إلى حاكم مصر؟",
+      "معجزة صعود يوسف على عرش الفراعنة"
+     ],
+     "best": 1,
+     "hook_line": "من قاع السجن المظلم إلى عرش الفراعنة في ليلة واحدة.",
+     "screen_hook": "من سجين إلى وزير مصر!",
+     "hashtags": [
+      "#Shorts",
+      "#قصة_يوسف",
+      "#قصص_الأنبياء",
+      "#عبر_وإبر"
+     ],
+     "title": "كيف تحول سجين مظلوم إلى حاكم مصر؟"
+    }
+   },
+   {
+    "n": 3,
+    "angle": "لقاء يوسف بإخوته بعد سنوات من الخيانة والغفران",
+    "scenes": [
+     {
+      "text": "عندما وقف الإخوة وجهاً لوجه أمام الأخ الذي باعوه.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 43,
+      "visual": "مشهد واسع لقاعة عرش مصر الفخمة، الإخوة واقفون ورؤوسهم منحنية بخشوع أمام شخصية مهيبة.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "وجهاً لوجه",
+       "باعوه"
+      ]
+     },
+     {
+      "text": "سنوات طويلة مرت على تلك الجريمة في البئر.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 9,
+      "visual": "لقطة قريبة لفوهة بئر مظلمة ومعتمة في قلب الصحراء القاحلة.",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "wind",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "سنوات طويلة",
+       "البئر"
+      ]
+     },
+     {
+      "text": "واليوم يقفون دونه، لا يعلمون أنه الوزير الذي يحكم مصر.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 43,
+      "visual": "صورة جانبية لإخوة يوسف بملابس السفر البسيطة والغبار يكسر هيئتهم.",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "الوزير",
+       "يحكم مصر"
+      ]
+     },
+     {
+      "text": "لم يعد يوسف قادراً على كتمان مشاعره.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 50,
+      "visual": "شاب بملابس مصرية فاخرة ينظر بتأثر شديد ودموع تكاد تفر من عينيه.",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "push_in",
+      "sfx": "heartbeat",
+      "delivery": "sad",
+      "beat": "build",
+      "emphasis": [
+       "كتمان مشاعره"
+      ]
+     },
+     {
+      "text": "فأمر بإخراج الجميع ليبقى وحده مع إخوته.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 50,
+      "visual": "أعمدة قصر مصري ضخم بينما ينسحب الحراس في خورس بطيء وهادئ.",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "soft",
+      "beat": "build",
+      "emphasis": [
+       "وحده مع إخوته"
+      ]
+     },
+     {
+      "text": "وَقَالَ يُوسُفُ لِإِخْوَتِهِ: «أَنَا يُوسُفُ. أَحَيٌّ أَبِي بَعْدُ؟» فَلَمْ يَسْتَطِعْ إِخْوَتُهُ أَنْ يُجِيبُوهُ، لِأَنَّهُمُ ٱرْتَاعُوا مِنْهُ. فَقَالَ يُوسُفُ لِإِخْوَتِهِ: «تَقَدَّمُوا إِلَيَّ». فَتَقَدَّمُوا. فَقَالَ: «أَنَا يُوسُفُ أَخُوكُمُ ٱلَّذِي بِعْتُمُوهُ إِلَى مِصْرَ.",
+      "scripture": "Genesis 45:3-4",
+      "intro": "",
+      "image_from": 51,
+      "visual": "نور دافئ يتدفق من نافذة عالية ليسلط أضوائه على وجه يوسف المبتسم بالغفران.",
+      "chars": [
+       "joseph"
+      ],
+      "camera": "tilt_up",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "twist",
+      "emphasis": [
+       "الكلمات",
+       "غيرت كل شيء"
+      ],
+      "ref": "تكوين 45: 3-4",
+      "quote": "وَقَالَ يُوسُفُ لِإِخْوَتِهِ: «أَنَا يُوسُفُ. أَحَيٌّ أَبِي بَعْدُ؟» فَلَمْ يَسْتَطِعْ إِخْوَتُهُ أَنْ يُجِيبُوهُ، لِأَنَّهُمُ ٱرْتَاعُوا مِنْهُ. فَقَالَ يُوسُفُ لِإِخْوَتِهِ: «تَقَدَّمُوا إِلَيَّ». فَتَقَدَّمُوا. فَقَالَ: «أَنَا يُوسُفُ أَخُوكُمُ ٱلَّذِي بِعْتُمُوهُ إِلَى مِصْرَ."
+     },
+     {
+      "text": "دموع الغفران غسلت جراح الماضي الأليمة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 52,
+      "visual": "أيدي متشابكة تعبر عن التسامح والصلح بعد سنوات الفرقة والعداوة.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "دموع الغفران",
+       "جراح الماضي"
+      ]
+     },
+     {
+      "text": "القصة الكاملة متوفرة الآن على قناتنا.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 57,
+      "visual": "لقطة جمالية هادئة لشروق الشمس فوق أهرامات مصر والنيل الخالد.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "القصة الكاملة",
+       "على قناتنا"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "لحظة لقاء يوسف بإخوته بعد سنوات الخيانة",
+      "عندما اعترف يوسف لإخوته وجه لوجه",
+      "قصة يوسف: حين تحول الانتقام إلى غفران"
+     ],
+     "best": 0,
+     "hook_line": "عندما وقف الإخوة وجهاً لوجه أمام الأخ الذي باعوه.",
+     "screen_hook": "اللقاء الذي غير التاريخ",
+     "hashtags": [
+      "#Shorts",
+      "#قصة_يوسف",
+      "#قصص_الأنبياء",
+      "#عبر_وعظات",
+      "#تاريخ"
+     ],
+     "title": "لحظة لقاء يوسف بإخوته بعد سنوات الخيانة"
+    }
+   }
+  ],
+  "yt": {
+   "titles": [
+    "قصة يوسف: من قاع الجب إلى عرش مصر",
+    "رحلة يوسف الصديق من الظلمات إلى النور",
+    "عبر ودروس من قصة النبي يوسف عليه السلام"
+   ],
+   "best": 0,
+   "why_best": "العنوان يلخص بدقة رحلة النبي يوسف الكاملة ويجذب المشاهدين بأسلوب مشوق ومعبر.",
+   "description_intro": "نأخذكم في رحلة بصريّة وتاريخيّة عبر قصة يوسف الصديق، لنكتشف كيف تدبر العناية الإلهية خيوط الحياة وسط الابتلاءات والخيانة، وصولاً إلى العفو والغفران.",
+   "hashtags": [
+    "#قصص_الأنبياء",
+    "#يوسف_الصديق",
+    "#Shorts"
+   ],
+   "tags": [
+    "قصة يوسف",
+    "يوسف الصديق",
+    "قصص القرآن",
+    "الأنبياء في الإسلام",
+    "قصص وعبر",
+    "التدبير الإلهي",
+    "سورة يوسف",
+    "من الجب إلى العرش",
+    "bible stories",
+    "bible",
+    "christian",
+    "faith",
+    "old testament"
+   ],
+   "pinned_comment": "ما هي أكثر محطة أثرت فيك خلال رحلة النبي يوسف عليه السلام؟ شاركنا رأيك في التعليقات.",
+   "playlist": "",
+   "title": "قصة يوسف: من قاع الجب إلى عرش مصر"
+  },
+  "style": "epic cinematic biblical-era film still, warm golden-hour light, ancient Near East setting, historically plausible clothing and architecture, painterly realism, 35mm, rich earth tones, سينمائي واقعي، إضاءة درامية دافئة تعكس غروب الشمس وشروقها في الصحراء وداخل قصور مصر القديمة، درجات ألوان ترابية وذهبية.",
+  "voice": "ar-EG-ShakirNeural",
+  "mood": "emotional",
+  "warnings": [],
+  "label_start": "إعادة سرد درامية لـ سفر التكوين الأصحاحات 37-50",
+  "label_end": "صور وتعليق صوتي مولّدة بالذكاء الاصطناعي",
+  "language": "ar",
+  "scripture_tag": "ترجمة فاندايك"
+ }
 }
