@@ -63,7 +63,7 @@ def s(job_or_lang, key):
 
 def wpm(job_or_lang):
     """Spoken words per minute used to size scripts. Arabic words carry more syllables (attached particles)."""
-    return 112 if is_ar(job_or_lang) else config.NARRATION_WPM
+    return 92 if is_ar(job_or_lang) else config.NARRATION_WPM  # measured: Arabic TTS reads ~90 words/min
 
 
 def font(job_or_lang):

@@ -263,7 +263,7 @@ def short(job, plan, k):
     quick = profiles.get(job["profile"]).get("quick_shorts")
     secs, words, nsc = ("32-42", "80-100", "8-11") if quick else ("35-55", "90-125", "9-13")
     if lang.is_ar(job):  # Arabic is read more slowly per word
-        words = "62-78" if quick else "70-95"
+        words = "48-60" if quick else "52-68"
     hook_rule = ("Scene 1 is the most surprising fact or twist of the story, stated straight away (e.g. 'Nintendo once tried "
                  "to shut Blockbuster down.'), under 12 words; change the picture every 2-3 seconds" if quick else
                  "Scene 1 is the hook: under 14 words, creates a question in 2 seconds")
@@ -478,7 +478,7 @@ def finalize(job, plan):
     for k, sh in enumerate(plan.get("shorts", [])):
         sc = [x for x in (_clean_scene(s, ids, warnings, short=True, n_long=n_long, language=lang.code(job)) for s in sh.get("scenes", [])) if x]
         w = sum(_words(s["text"]) for s in sc)
-        wlo, whi = (52, 130) if lang.is_ar(job) else (70, 150)
+        wlo, whi = (40, 130) if lang.is_ar(job) else (70, 150)
         if not wlo <= w <= whi or len(sc) < 6:
             warnings.append(f"Short {k + 1} skipped: {w} words / {len(sc)} scenes")
             continue

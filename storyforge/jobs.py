@@ -621,7 +621,7 @@ def stage_images(job, deadline):
     log(job, f"{len(todo)} images ready")
 
 
-def _narrate_fit(story, lo, hi, target):
+def _narrate_fit(story, lo, hi, target, max_speed=1.15):
     from . import tts
     speed, nar, total = 1.0, None, 0.0
     for _ in range(5):
@@ -629,8 +629,8 @@ def _narrate_fit(story, lo, hi, target):
         if nar.get("engine") == "piper":
             story["engine"] = "piper"  # Edge was unreachable: don't try it again for the next speed attempt
         total = nar["duration"] + 1.6
-        if total > hi and speed < 1.15:
-            speed = min(1.15, speed * total / target)
+        if total > hi and speed < max_speed:
+            speed = min(max_speed, speed * total / target)
         elif total < lo and speed > 0.9:
             speed = max(0.9, speed * total / target)
         else:
@@ -771,14 +771,26 @@ def stage_shorts(job, deadline):
         story["_img_map"] = [uniq[str(p)] for p in paths]
         if job.get("tts_engine") == "piper":  # same voice as the long video
             story["engine"] = "piper"
-        nar, total, _speed = _narrate_fit(story, config.SHORT_MIN_SECONDS + 3, lmax - 2, min(lmax - 5, 52.0))
-        if nar.get("engine") == "piper":
-            job["tts_engine"] = "piper"  # keep every Short of this job on the same voice
+        max_speed = 1.3 if lang.is_ar(job) else 1.15  # Arabic voices read slowly; a little faster still sounds natural
+        while True:
+            nar, total, _speed = _narrate_fit(story, config.SHORT_MIN_SECONDS + 3, lmax - 2, min(lmax - 5, 52.0), max_speed)
+            if nar.get("engine") == "piper":
+                job["tts_engine"] = story["engine"] = "piper"  # keep every Short of this job on the same voice
+            if total <= lmax - 0.3:
+                break
+            # still too long: drop one middle "build" scene (never the hook, the twist or the ending) and try again
+            builds = [i for i, s in enumerate(story["scenes"]) if s.get("beat") == "build" and 0 < i < len(story["scenes"]) - 1]
+            if len(story["scenes"]) <= 6 or not builds:
+                raise QualityRejected(f"Short {sh['n']} narration too long ({total:.1f}s)")
+            drop = max(builds, key=lambda i: len(story["scenes"][i]["text"]))
+            log(job, f"Short {sh['n']} was {total:.1f}s: dropped a middle scene to fit ({story['scenes'][drop]['text'][:50]}...)", "warn")
+            story["scenes"] = [s for i, s in enumerate(story["scenes"]) if i != drop]
+            paths = [p for i, p in enumerate(paths) if i != drop]
+            uniq = {str(p): k for k, p in enumerate(dict.fromkeys(str(p) for p in paths))}
+            story["_img_map"] = [uniq[str(p)] for p in paths]
         total = max(total, config.SHORT_MIN_SECONDS + 0.5)
-        if total > lmax - 0.3:
-            raise QualityRejected(f"Short {sh['n']} narration too long ({total:.1f}s)")
-        story["_refs"] = ref_marks(sh["scenes"], nar)
-        mixdown = audio.mix(nar["audio"], nar["sr"], plan["mood"], nar["scenes"], [s["sfx"] for s in sh["scenes"]], total)
+        story["_refs"] = ref_marks(story["scenes"], nar)
+        mixdown = audio.mix(nar["audio"], nar["sr"], plan["mood"], nar["scenes"], [s["sfx"] for s in story["scenes"]], total)
         wav = wd / f"short{sh['n']}.wav"
         audio.write_wav(wav, mixdown)
         ass = captions.build_ass(story, nar["words"], total, wd / f"short{sh['n']}.ass")
