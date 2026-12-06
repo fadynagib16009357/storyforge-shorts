@@ -1,8 +1,16 @@
 # StoryForge status
-Updated: 2026-12-06T08:59:54+00:00
+Updated: 2026-12-06T13:38:56+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 10
+- gemini:gemini-flash-latest paused until 2026-12-07T08:05:00+00:00 ({
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,)
+- gemini:gemini-3.8-flash paused until 2026-12-07T08:05:00+00:00 ({
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -26,5 +34,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-06T08:59:54+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-06T13:38:36+00:00] story rejected by quality gate: word count 90
+[2026-12-06T13:38:46+00:00] producing 'The Glass Mirror' [horror] voice=am_fenrir
+[2026-12-06T13:38:54+00:00] error producing 'The Glass Mirror': RuntimeError('Cloudflare 400: {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (509531a8-a741-4ade-9a57-3b5924aa01e3)","code":8007}],"success":false,"result":{},"messages":[]}')
+[2026-12-06T13:38:56+00:00] saved unfinished work for 'The Glass Mirror' (4 images)
 ```
