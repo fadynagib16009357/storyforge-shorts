@@ -1,7 +1,7 @@
 """Animated word-by-word captions (ASS subtitles burned in by ffmpeg/libass)."""
 import re
 
-from . import config
+from . import config, lang
 
 ACCENT = {  # ASS colours are &HBBGGRR
     "horror": "&H3C3CFF&", "mystery": "&H3CC8FF&", "emotional": "&H7FD4FF&",
@@ -20,7 +20,7 @@ def _t(sec):
 
 def _clean(w):
     w = re.sub(r"[{}\\]", "", w).replace('"', "").replace("“", "").replace("”", "")
-    w = w.strip().rstrip(",;:").replace("—", "")
+    w = w.strip().rstrip(",;:،؛").replace("—", "")
     if w.endswith(".") and not w.endswith("..."):
         w = w[:-1]
     return w.upper()
@@ -38,7 +38,7 @@ def chunk_words(words, max_words=3, max_chars=16):
             continue
         cur.append((text, w[1], w[2], w[0]))
         joined = " ".join(c[0] for c in cur)
-        if len(cur) >= max_words or len(joined) >= max_chars or re.search(r"[.!?…,—]$", w[0].strip('"”')):
+        if len(cur) >= max_words or len(joined) >= max_chars or re.search(r"[.!?…,—،؟؛]$", w[0].strip('"”')):
             chunks.append(cur)
             cur = []
     if cur:
@@ -64,6 +64,9 @@ def _screen_hook(story):
 
 def build_ass(story, words, duration, out_path):
     accent = ACCENT.get(story.get("mood"), "&H3CC8FF&")
+    font = lang.font(story)
+    bold = "-1" if lang.is_ar(story) else "0"
+    rtl = lang.is_ar(story)
     emph = set()
     for sc in story["scenes"]:
         for e in sc.get("emphasis", []):
@@ -77,13 +80,15 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,{config.CAPTION_FONT},96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,4,5,60,60,0,1
-Style: Hook,{config.CAPTION_FONT},70,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,1,0,3,14,0,8,80,80,0,1
-Style: Tag,{config.CAPTION_FONT},34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,4,0,3,10,0,8,60,60,0,1
+Style: Cap,{font},96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,{bold},0,0,0,100,100,1,0,1,7,4,5,60,60,0,1
+Style: Hook,{font},70,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,{bold},0,0,0,100,100,1,0,3,14,0,8,80,80,0,1
+Style: Tag,{font},34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,4,0,3,10,0,8,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
+    if lang.is_ar(story):  # letter spacing would break Arabic's joined letters apart
+        header = re.sub(r"(,100,100,)[\d.]+(,0,)", r"\g<1>0\g<2>", header)
     lines = []
     chunks = chunk_words([(w, a, b) for (w, a, b, _i) in words])
     pos = r"\pos(540,1300)"
@@ -99,8 +104,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     parts.append(r"{\c" + ACTIVE + r"\fscx108\fscy108}" + t2 + r"{\r}")
                 elif t2 in emph:
                     parts.append(r"{\c" + accent + "}" + t2 + r"{\r}")
+                elif rtl:  # a slightly different white per word keeps every word its own run (see below)
+                    parts.append(r"{\c&HFFFF%02X&}" % (0xFF - wj % 8) + t2 + r"{\r}")
                 else:
                     parts.append(t2)
+            if rtl:  # libass lays styled runs out left-to-right, so Arabic words go in reverse order
+                parts.reverse()
             anim = r"\fscx70\fscy70\alpha&H40&\t(0,110,\fscx100\fscy100\alpha&H00&)" if wi == 0 else ""
             lines.append(f"Dialogue: 0,{_t(start)},{_t(end)},Cap,,0,0,0,,{{{pos}{anim}}}" + " ".join(parts))
     # Clear label at the start and the end of every video (fiction label by default)
@@ -113,7 +122,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         lines.append(f"Dialogue: 2,{_t(0)},{_t(3.0)},Hook,,0,0,0,,{{\\pos(540,290)\\fad(0,300)"
                      f"\\fscx85\\fscy85\\t(0,150,\\fscx100\\fscy100)}}{hook}")
     for (a, b, ref) in story.get("_refs", []):  # scripture reference shown while a verse is read
-        lines.append(f"Dialogue: 1,{_t(a)},{_t(b)},Tag,,0,0,0,,{{\\pos(540,1560)\\fad(200,200)}}{_esc(ref).upper()} (WEB)")
+        lines.append(f"Dialogue: 1,{_t(a)},{_t(b)},Tag,,0,0,0,,{{\\pos(540,1560)\\fad(200,200)}}{_esc(ref).upper()} ({_esc(story.get('scripture_tag', 'WEB'))})")
     if label_end:
         lines.append(f"Dialogue: 1,{_t(duration - 2.6)},{_t(duration)},Tag,,0,0,0,,{{\\pos(540,230)\\fad(300,0)}}{_esc(label_end).upper()}")
     with open(out_path, "w", encoding="utf-8") as f:

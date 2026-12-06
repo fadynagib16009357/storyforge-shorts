@@ -9,7 +9,7 @@ import json
 import random
 import re
 
-from . import config, llm, profiles, research
+from . import config, lang, llm, profiles, research
 from .errors import QualityRejected
 from .writer import CAMERAS, DELIVERY, SFX
 
@@ -21,9 +21,16 @@ Visual rules for every "visual" field: describe one concrete still image (subjec
 Never ask for text, letters, captions, logos or watermarks in an image. Never describe a real living person's face."""
 
 
-def _system(profile):
+def _system(job):
+    """System prompt for a job (or a bare profile name). Arabic jobs get the Arabic language rule."""
+    profile = job["profile"] if isinstance(job, dict) else job
     p = profiles.get(profile)
-    return SYSTEM.format(rules=p["rules"], common=profiles.COMMON_RULES)
+    text = SYSTEM.format(rules=p["rules"], common=profiles.COMMON_RULES)
+    if isinstance(job, dict) and lang.is_ar(job):
+        text = text.replace("Plain, vivid spoken English", "Plain, vivid spoken language").replace(
+            "the exact World English Bible wording", "the exact Smith & Van Dyke Arabic Bible wording")
+        text += "\n" + lang.AR_RULE
+    return text
 
 
 def _obj(out, key=None):
@@ -76,8 +83,12 @@ def do_research(job):
             ov = research.bible_overview(job["passage"])
             if ov:
                 brief.append("World English Bible, opening verses of each chapter:\n" + ov)
-                sources.append({"title": f"{job['passage']} (World English Bible, public domain)",
-                                "url": "https://ebible.org/web/"})
+                if lang.is_ar(job):
+                    sources.append({"title": f"{job['passage']} (ترجمة سميث وفاندايك، ملكية عامة)",
+                                    "url": "https://www.getbible.net/arabicsv"})
+                else:
+                    sources.append({"title": f"{job['passage']} (World English Bible, public domain)",
+                                    "url": "https://ebible.org/web/"})
         except RuntimeError:
             pass
     return {"text": "\n\n".join(brief)[:14000], "sources": sources}
@@ -86,7 +97,7 @@ def do_research(job):
 # ---------------------------------------------------------------- step 2: outline
 def outline(job, brief):
     minutes = job["long_minutes"]
-    total_words = int(minutes * config.NARRATION_WPM)
+    total_words = int(minutes * lang.wpm(job))
     n_ch = max(4, min(9, round(minutes * 0.7)))
     prompt = f"""Plan a long-form YouTube video.
 Topic: {job['topic']}
@@ -110,7 +121,7 @@ Return JSON:
 }}
 Rules: {n_ch} chapters. The first chapter opens with a strong hook; the last one concludes with meaning and a natural call to action.
 The "words" of all chapters must add up to about {total_words}."""
-    out = _obj(llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.7))
+    out = _obj(llm.generate_json(prompt, system=_system(job), temperature=0.7))
     chs = [c for c in _obj(out, "chapters") if isinstance(c, dict) and c.get("title")]
     if len(chs) < 3:
         raise QualityRejected("outline has fewer than 3 chapters")
@@ -174,7 +185,7 @@ Return JSON: {{"scenes": [{{
   "delivery": "{'|'.join(DELIVERY)}",
   "sfx": "{'|'.join(SFX)}"
 }}]}}"""
-    out = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.8)
+    out = llm.generate_json(prompt, system=_system(job), temperature=0.8)
     scenes = [x for x in _obj(out, "scenes") if isinstance(x, dict)]
     if len(scenes) < 3:
         raise QualityRejected(f"chapter {idx + 1} returned too few scenes")
@@ -201,7 +212,7 @@ RESEARCH NOTES:
 DRAFT: {json.dumps(scenes, ensure_ascii=False)}
 Return JSON {{"scenes": [...]}} with the same scene fields as the draft."""
     try:
-        out = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.7)
+        out = llm.generate_json(prompt, system=_system(job), temperature=0.7)
     except RuntimeError:
         return scenes
     longer = [x for x in _obj(out, "scenes") if isinstance(x, dict)]
@@ -219,7 +230,7 @@ Return JSON: {{"score": 1-10, "fixes": [{{"i": scene index, "problem": "...", "t
 Only include scenes that really need a change (max 15). Keep each corrected text 12-30 words.
 SCENES: {json.dumps(flat, ensure_ascii=False)}"""
     try:
-        r = _obj(llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.2))
+        r = _obj(llm.generate_json(prompt, system=_system(job), temperature=0.2))
     except RuntimeError as e:  # the review is a bonus pass: never block a job on it
         return {"score": None, "applied": 0, "problems": [f"review skipped: {e}"[:200]]}
     scenes = all_scenes(plan)
@@ -249,6 +260,8 @@ def short(job, plan, k):
         context = f"RESEARCH NOTES (use only these facts and numbers):\n{plan.get('research_text', '')[:7000]}"
     quick = profiles.get(job["profile"]).get("quick_shorts")
     secs, words, nsc = ("32-42", "80-100", "8-11") if quick else ("35-55", "90-125", "9-13")
+    if lang.is_ar(job):  # Arabic is read more slowly per word
+        words = "62-78" if quick else "70-95"
     hook_rule = ("Scene 1 is the most surprising fact or twist of the story, stated straight away (e.g. 'Nintendo once tried "
                  "to shut Blockbuster down.'), under 12 words; change the picture every 2-3 seconds" if quick else
                  "Scene 1 is the hook: under 14 words, creates a question in 2 seconds")
@@ -265,7 +278,7 @@ Return JSON: {{"angle": "...", "scenes": [{{"text": "...", "scripture": "", "int
 "camera": "{'|'.join(CAMERAS)}", "sfx": "{'|'.join(SFX)}", "delivery": "{'|'.join(DELIVERY)}",
 "beat": "hook|build|twist|end", "emphasis": ["1-2 key words"]}}],
 "yt": {{"titles": ["3 different honest curiosity titles under 60 characters"], "best": 0, "hook_line": "one-line teaser", "screen_hook": "3-7 word headline for the first 3 seconds", "hashtags": ["#Shorts", "3-5 relevant"]}}}}"""
-    raw = llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.9)
+    raw = llm.generate_json(prompt, system=_system(job), temperature=0.9)
     out = _obj(raw)
     out["scenes"] = [x for x in _obj(raw, "scenes") if isinstance(x, dict)]
     out["yt"] = out.get("yt") if isinstance(out.get("yt"), dict) else {}
@@ -294,7 +307,7 @@ Return JSON: {{"titles": ["3 different compelling, accurate titles, max 70 chara
 "tags": ["8-15 search keywords and phrases"],
 "pinned_comment": "a friendly question to start discussion in the comments (1-2 sentences, no links)",
 "playlist": "one playlist name from the list above, or empty"}}"""
-    out = _obj(llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.6))
+    out = _obj(llm.generate_json(prompt, system=_system(job), temperature=0.6))
     titles = [t for t in (out.get("titles") or []) if isinstance(t, str) and t.strip()]
     if titles:
         b = out.get("best") if isinstance(out.get("best"), int) and 0 <= out.get("best") < len(titles) else 0
@@ -358,7 +371,7 @@ RESEARCH NOTES (use only these facts):
 {brief['text'][:9000] or '(none - rely only on well-established facts)'}
 Return JSON: {{"title": "series title", "characters": [{{"id": "lowercase_id", "name": "Name", "look": "fixed visual description"}}],
 "style_extra": "", "shorts": [{{"angle": "...", "hook": "..."}}]}}"""
-        out = _obj(llm.generate_json(prompt, system=_system(job["profile"]), temperature=0.8))
+        out = _obj(llm.generate_json(prompt, system=_system(job), temperature=0.8))
         out["shorts"] = [x for x in _obj(out, "shorts") if isinstance(x, dict)][: job["shorts"]]
         while len(out["shorts"]) < job["shorts"]:
             out["shorts"].append({"angle": f"another surprising fact about {job['topic']}", "hook": ""})
@@ -440,7 +453,7 @@ def finalize(job, plan):
     plan["mood"] = prof["mood"]
     warnings = plan.setdefault("warnings", [])
     for ch in plan["chapters"]:
-        ch["scenes"] = [s for s in (_clean_scene(s, ids, warnings) for s in ch["scenes"]) if s]
+        ch["scenes"] = [s for s in (_clean_scene(s, ids, warnings, language=lang.code(job)) for s in ch["scenes"]) if s]
         for sc in ch["scenes"]:  # charts: keep only when every number is in the research notes
             if sc.get("chart") is not None:
                 clean, why = _verify_chart(sc["chart"], plan.get("research_text", "")) if prof.get("charts") else (None, "charts off")
@@ -452,8 +465,8 @@ def finalize(job, plan):
     plan["chapters"] = [c for c in plan["chapters"] if c["scenes"]]
     if job.get("long_minutes"):
         words = sum(_words(s["text"]) for s in all_scenes(plan))
-        lo = job["long_minutes"] * config.NARRATION_WPM * 0.72
-        hi = job["long_minutes"] * config.NARRATION_WPM * 1.3
+        lo = job["long_minutes"] * lang.wpm(job) * 0.72
+        hi = job["long_minutes"] * lang.wpm(job) * 1.3
         if not lo <= words <= hi:
             raise QualityRejected(f"long script has {words} words; expected {int(lo)}-{int(hi)} for {job['long_minutes']} min")
         if len(plan["chapters"]) < 3:
@@ -461,9 +474,10 @@ def finalize(job, plan):
     n_long = len(all_scenes(plan))
     shorts = []
     for k, sh in enumerate(plan.get("shorts", [])):
-        sc = [x for x in (_clean_scene(s, ids, warnings, short=True, n_long=n_long) for s in sh.get("scenes", [])) if x]
+        sc = [x for x in (_clean_scene(s, ids, warnings, short=True, n_long=n_long, language=lang.code(job)) for s in sh.get("scenes", [])) if x]
         w = sum(_words(s["text"]) for s in sc)
-        if not 70 <= w <= 150 or len(sc) < 6:
+        wlo, whi = (52, 120) if lang.is_ar(job) else (70, 150)
+        if not wlo <= w <= whi or len(sc) < 6:
             warnings.append(f"Short {k + 1} skipped: {w} words / {len(sc)} scenes")
             continue
         sc[0]["beat"] = "hook"
@@ -491,17 +505,17 @@ def finalize(job, plan):
     return plan
 
 
-def _clean_scene(s, ids, warnings, short=False, n_long=0):
+def _clean_scene(s, ids, warnings, short=False, n_long=0, language="en"):
     s = dict(s)
     ref = (s.get("scripture") or "").strip()
     if ref:
         got = None
         try:
-            got = research.scripture(ref)
+            got = research.scripture(ref, language=language)
         except RuntimeError as e:
             warnings.append(f"scripture lookup failed for {ref}: {e}")
         if not got:
-            warnings.append(f"dropped scripture scene '{ref}' (could not fetch exact WEB text)")
+            warnings.append(f"dropped scripture scene '{ref}' (could not fetch the exact verse text)")
             return None
         reference, verse = got
         if _words(verse) > 75:

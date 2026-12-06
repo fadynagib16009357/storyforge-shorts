@@ -1,4 +1,5 @@
-"""Narration with Kokoro-82M (Apache-2.0, runs free on CPU) + word-level timestamps for captions.
+"""Narration with Kokoro-82M (Apache-2.0, runs free on CPU; English) or Microsoft Edge neural voices (edge-tts; Arabic)
++ word-level timestamps for captions.
 
 Emotional delivery is approximated per line: speaking rate, pause length and level change
 with each scene's `delivery` tag (whisper / tense / sad / warm ...).
@@ -37,10 +38,50 @@ def _speakable(text):
     return re.sub(r"\s+", " ", t).strip()
 
 
+def _edge(text, voice, speed):
+    """Arabic (and other non-Kokoro) narration with Microsoft Edge's free neural voices (edge-tts).
+    Word timings come from the service's WordBoundary events. Returns (audio float32 @24k, words)."""
+    import asyncio
+    import subprocess
+    import time
+
+    import edge_tts
+
+    rate = f"{round((speed - 1.0) * 100):+d}%"
+
+    async def run():
+        audio, words = bytearray(), []
+        com = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+        async for chunk in com.stream():
+            if chunk["type"] == "audio":
+                audio += chunk["data"]
+            elif chunk["type"] == "WordBoundary":
+                a = chunk["offset"] / 1e7
+                words.append((chunk["text"], a, a + chunk["duration"] / 1e7))
+        return bytes(audio), words
+
+    last = None
+    for attempt in range(4):
+        try:
+            mp3, words = asyncio.run(run())
+            if not mp3:
+                raise RuntimeError("no audio returned")
+            pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ac", "1", "-ar", str(SR), "pipe:1"],
+                                 input=mp3, capture_output=True, check=True).stdout
+            audio = np.frombuffer(pcm, np.float32).copy()
+            return audio, (words or _estimate_words(text, len(audio) / SR))
+        except Exception as e:  # network hiccup or service throttling: wait and retry
+            last = e
+            time.sleep(4 * (attempt + 1))
+    raise RuntimeError(f"Edge TTS failed for voice {voice}: {last}")
+
+
 def synth_line(text, voice, speed):
     """Returns (audio float32 @24k, [(word, start, end), ...])."""
     if config.OFFLINE:
         return _placeholder(text, speed)
+    if "-" in voice and "Neural" in voice:  # e.g. ar-EG-ShakirNeural
+        return _edge(_speakable(text), voice, speed)
     pipe = _pipe(voice)
     chunks, words, offset = [], [], 0.0
     for res in pipe(_speakable(text), voice=voice, speed=speed, split_pattern=None):

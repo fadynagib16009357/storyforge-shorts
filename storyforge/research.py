@@ -117,11 +117,54 @@ def normalize_ref(ref):
     return f"{book} {ch}:{v1}" + (f"-{v2}" if v2 and v2 != v1 else "")
 
 
-def scripture(ref):
-    """Exact WEB text for a reference like 'Genesis 45:4-5'. Returns (reference, text) or None if not found."""
+BOOKS = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Joshua", "Judges", "Ruth", "1 Samuel",
+         "2 Samuel", "1 Kings", "2 Kings", "1 Chronicles", "2 Chronicles", "Ezra", "Nehemiah", "Esther", "Job", "Psalms",
+         "Proverbs", "Ecclesiastes", "Song Of Solomon", "Isaiah", "Jeremiah", "Lamentations", "Ezekiel", "Daniel", "Hosea",
+         "Joel", "Amos", "Obadiah", "Jonah", "Micah", "Nahum", "Habakkuk", "Zephaniah", "Haggai", "Zechariah", "Malachi",
+         "Matthew", "Mark", "Luke", "John", "Acts", "Romans", "1 Corinthians", "2 Corinthians", "Galatians", "Ephesians",
+         "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians", "1 Timothy", "2 Timothy", "Titus", "Philemon",
+         "Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude", "Revelation"]
+BOOK_ALIASES = {"Psalm": "Psalms", "Song Of Songs": "Song Of Solomon", "Songs": "Song Of Solomon",
+                "Revelations": "Revelation", "Acts Of The Apostles": "Acts", "Qoheleth": "Ecclesiastes"}
+GETBIBLE = "https://api.getbible.net/v2/arabicsv"
+
+
+def book_number(name):
+    name = BOOK_ALIASES.get(name, name)
+    return BOOKS.index(name) + 1 if name in BOOKS else None
+
+
+def scripture_ar(norm):
+    """Exact Smith & Van Dyke Arabic text (1865, public domain) from getbible.net. Returns (Arabic reference, text)."""
+    m = REF_RE.match(norm)
+    book, ch, v1, v2 = m.group(1).strip().title(), int(m.group(2)), int(m.group(3)), int(m.group(4) or m.group(3))
+    nr = book_number(book)
+    if not nr or v2 < v1:
+        return None
+    d = _get(f"{GETBIBLE}/{nr}/{ch}.json", {})
+    if not d or (d.get("abbreviation") or "").lower() != "arabicsv":
+        return None
+    verses = [v for v in d.get("verses", []) if v1 <= int(v.get("verse", 0)) <= v2]
+    if len(verses) != v2 - v1 + 1:
+        return None
+    text = re.sub(r"\s+", " ", " ".join(v["text"].strip() for v in verses)).strip()
+    ref_ar = f"{d.get('book_name', book)} {ch}: {v1}" + (f"-{v2}" if v2 != v1 else "")
+    return ref_ar, text
+
+
+def scripture(ref, language="en"):
+    """Exact text for a reference like 'Genesis 45:4-5': World English Bible (en) or Smith & Van Dyke (ar).
+    Returns (reference, text) or None if not found."""
     norm = normalize_ref(ref)
     if not norm:
         return None
+    if language == "ar":
+        key = "ar:" + norm
+        if key not in _cache:
+            if config.OFFLINE:
+                return None
+            _cache[key] = scripture_ar(norm)
+        return _cache[key]
     if norm in _cache:
         return _cache[norm]
     if config.OFFLINE:

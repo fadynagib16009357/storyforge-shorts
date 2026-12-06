@@ -168,6 +168,8 @@ def subtitle_cues(words, max_chars=84):
 
 
 def build_ass(plan, words, chapter_marks, refs, duration, out_path):
+    from . import lang
+    font = lang.font(plan)
     header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -177,14 +179,16 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,{config.CAPTION_FONT},54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,4,2,2,160,160,64,1
-Style: Chapter,{config.CAPTION_FONT},46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,3,0,3,16,0,7,80,80,80,1
-Style: Tag,{config.CAPTION_FONT},30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,3,0,3,10,0,9,70,70,60,1
-Style: Ref,{config.CAPTION_FONT},34,&H0099E6FF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,12,0,9,70,70,60,1
+Style: Sub,{font},54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0.5,0,1,4,2,2,160,160,64,1
+Style: Chapter,{font},46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,3,0,3,16,0,7,80,80,80,1
+Style: Tag,{font},30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H78000000,0,0,0,0,100,100,3,0,3,10,0,9,70,70,60,1
+Style: Ref,{font},34,&H0099E6FF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,3,12,0,9,70,70,60,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
+    if lang.is_ar(plan):  # letter spacing would break Arabic's joined letters apart
+        header = re.sub(r"(,100,100,)[\d.]+(,0,)", r"\g<1>0\g<2>", header)
     lines = [f"Dialogue: 0,{_t(a)},{_t(b)},Sub,,0,0,0,," + "\\N".join(_esc(r) for r in rows)
              for a, b, rows in subtitle_cues(words)]
     for k, (t, title) in enumerate(chapter_marks):
@@ -193,7 +197,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         lines.append(f"Dialogue: 1,{_t(t + 0.2)},{_t(t + 4.2)},Chapter,,0,0,0,,{{\\fad(300,400)}}"
                      f"{k + 1:02d}  ·  {_esc(title).upper()}")
     for a, b, ref in refs:
-        lines.append(f"Dialogue: 1,{_t(a)},{_t(b)},Ref,,0,0,0,,{{\\fad(250,250)}}{_esc(ref)} · WEB")
+        lines.append(f"Dialogue: 1,{_t(a)},{_t(b)},Ref,,0,0,0,,{{\\fad(250,250)}}{_esc(ref)} · {_esc(plan.get('scripture_tag', 'WEB'))}")
     if plan.get("label_start"):
         lines.append(f"Dialogue: 2,{_t(0.4)},{_t(6.0)},Tag,,0,0,0,,{{\\fad(400,500)}}{_esc(plan['label_start']).upper()}")
     if plan.get("label_end"):

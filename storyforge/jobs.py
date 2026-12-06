@@ -17,7 +17,7 @@ from datetime import timedelta
 import traceback
 from pathlib import Path
 
-from . import config, profiles, state
+from . import config, lang, profiles, state
 from .errors import QualityRejected, QuotaExhausted
 
 STAGES = ["plan", "images", "narrate", "render_long", "thumbnail", "shorts", "qa", "publish", "verify", "done"]
@@ -159,8 +159,13 @@ def clean_options(opts):
     o["short_seconds"] = min(60, max(30, int(o["short_seconds"])))
     o["visual_style"] = o["visual_style"] if o["visual_style"] in profiles.VISUAL_STYLES else "cinematic"
     o["voice"] = o["voice"] if o["voice"] in profiles.VOICES else ""
+    if lang.is_ar(o["language"]):  # Arabic: an Arabic voice, and no hand-written (English) seed plans
+        o["voice"] = o["voice"] if o["voice"].startswith("ar-") else lang.AR_VOICE
+        o["use_seed"] = False
+    elif o["voice"].startswith("ar-"):
+        o["voice"] = ""
     o["publish"] = o["publish"] if o["publish"] in ("auto", "public", "private", "hold") else "auto"
-    o["use_seed"] = str(o["use_seed"]).lower() not in ("false", "0", "no")
+    o["use_seed"] = str(o["use_seed"]).lower() not in ("false", "0", "no") and not lang.is_ar(o["language"])
     o["passage"] = re.sub(r"[^\w :–-]", "", str(o.get("passage") or ""))[:40]
     if o["profile"] == "bible" and not o["passage"]:
         o["passage"] = guess_passage(o["topic"])
@@ -549,6 +554,11 @@ def stage_plan(job, deadline):
     src = plan.get("source") or job.get("passage") or job["topic"]
     plan["label_start"] = prof["label_start"].format(source=src) if prof["label_start"] else ""
     plan["label_end"] = prof["label_end"]
+    plan["language"] = lang.code(job)
+    plan["scripture_tag"] = lang.s(job, "scripture_tag")
+    if lang.is_ar(job):
+        plan["label_start"] = lang.s(job, "label_start_bible").format(source=src) if job["profile"] == "bible" else ""
+        plan["label_end"] = lang.s(job, "label_end")
     for w in plan.get("warnings", []):
         log(job, w, "warn")
     job["plan"] = plan
@@ -751,7 +761,8 @@ def stage_shorts(job, deadline):
         uniq = {str(p): k for k, p in enumerate(dict.fromkeys(str(p) for p in paths))}
         story = {"id": f"{job['id']}-s{sh['n']}", "scenes": sh["scenes"], "voice": job.get("voice") or profiles.get(job["profile"])["short_voice"],
                  "mood": plan["mood"], "yt": sh["yt"], "label_start": "",  # top of a Short shows the hook headline
-                 "label_end": plan.get("label_end", "")}
+                 "label_end": plan.get("label_end", ""), "language": plan.get("language", "en"),
+                 "scripture_tag": plan.get("scripture_tag", "WEB")}
         story["_img_map"] = [uniq[str(p)] for p in paths]
         nar, total, _speed = _narrate_fit(story, config.SHORT_MIN_SECONDS + 3, lmax - 2, min(lmax - 5, 52.0))
         total = max(total, config.SHORT_MIN_SECONDS + 0.5)
@@ -863,15 +874,13 @@ def long_description(job):
     parts = [yt.get("description_intro", "").strip()]
     marks = job.get("chapters") or []
     if len(marks) >= 3:
-        parts.append("Chapters\n" + "\n".join(f"{fmt_ts(t)} {title}" for t, title in marks))
+        parts.append(lang.s(job, "chapters") + "\n" + "\n".join(f"{fmt_ts(t)} {title}" for t, title in marks))
     if plan.get("sources"):
-        parts.append("Sources\n" + "\n".join(f"• {s['title']}" + (f" — {s['url']}" if s.get("url") else "")
-                                             for s in plan["sources"][:8]))
-    about = ["About this video: narration and images are AI-generated (Kokoro text-to-speech, FLUX image model); "
-             "the script was written with AI assistance and checked against the sources above. Music is original."]
+        parts.append(lang.s(job, "sources") + "\n" + "\n".join(f"• {s['title']}" + (f" — {s['url']}" if s.get("url") else "")
+                                                         for s in plan["sources"][:8]))
+    about = [lang.s(job, "about")]
     if job["profile"] == "bible":
-        about.append("Scripture quotations are from the World English Bible (public domain). Imagined details in the "
-                     "visuals and narration are illustrations of the biblical account, not additions to it.")
+        about.append(lang.s(job, "about_bible"))
     if job["profile"] == "business":
         about.append("Charts are drawn from the figures in the sources listed. This video is for education and "
                      "entertainment only and is not financial or investment advice.")
@@ -884,11 +893,10 @@ def short_description(job, sh, long_id):
     plan = job["plan"]
     parts = [sh["yt"].get("hook_line", "").strip()]
     if long_id:
-        parts.append(f"▶ Full video: {plan['yt']['title']}\nhttps://youtu.be/{long_id}\n"
-                     "(Tap the related video link on this Short, or find it on our channel.)")
-    note = "AI-generated narration and images. Original music."
+        parts.append(lang.s(job, "full_video").format(title=plan['yt']['title'], id=long_id))
+    note = lang.s(job, "short_note")
     if job["profile"] == "bible":
-        note += " Scripture: World English Bible (public domain)."
+        note += lang.s(job, "short_note_bible")
     if job["profile"] == "business":
         note += " Educational only, not financial advice."
         if plan.get("sources"):
@@ -952,7 +960,7 @@ def stage_publish(job, deadline):
     ytj = job.setdefault("youtube", {"shorts": []})
     plan = job["plan"]
     prof = profiles.get(job["profile"])
-    lang = "en" if job.get("language", "en-US").startswith("en") else job["language"]
+    lcode = lang.code(job)
 
     def upload_one(what, info, title, desc, tags, cat):
         tag = ref_tag(job, what)
@@ -962,7 +970,7 @@ def stage_publish(job, deadline):
             return existing, None
         _need(deadline, 300, f"uploading {what}")
         p = fetch_video(job, info)
-        body = youtube.job_body(title, desc, tags, cat, tag, config.SYNTHETIC_DISCLOSURE, lang)
+        body = youtube.job_body(title, desc, tags, cat, tag, config.SYNTHETIC_DISCLOSURE, lcode)
 
         def prog(x):
             job["detail"] = f"Uploading {what}: {int(x * 100)}%"
@@ -1057,7 +1065,7 @@ def add_captions(job, cconf):
     if not srt.exists():
         rec["captions"] = "no subtitle file"
         return
-    ok, msg = youtube.upload_captions(rec["video_id"], srt)
+    ok, msg = youtube.upload_captions(rec["video_id"], srt, language=lang.code(job), name=lang.s(job, "caption_name"))
     rec["captions"] = "uploaded" if ok else f"failed: {msg}"
     log(job, f"subtitles (CC) for the long video: {rec['captions']}", "info" if ok else "warn")
 

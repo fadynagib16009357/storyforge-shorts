@@ -1,4 +1,5 @@
 """1280x720 thumbnail: a dedicated AI image of the video's central subject, punchy grade, 2-4 words of text."""
+import re
 from pathlib import Path
 
 import numpy as np
@@ -9,7 +10,30 @@ from . import config
 TW, TH = 1280, 720
 
 
-def _font(size):
+ARABIC = re.compile(r"[\u0600-\u06FF]")
+AR_FONTS = ["/usr/share/fonts/truetype/noto/NotoSansArabic-Black.ttf",
+            "/usr/share/fonts/truetype/noto/NotoSansArabic-ExtraBold.ttf",
+            "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf",
+            "/usr/share/fonts/truetype/noto/NotoNaskhArabic-Bold.ttf"]
+
+
+def _shape(line):
+    """Arabic letters must be joined and laid out right-to-left before Pillow draws them (unless Pillow has raqm)."""
+    if not ARABIC.search(line):
+        return line
+    from PIL import features
+    if features.check("raqm"):
+        return line
+    import arabic_reshaper
+    from bidi.algorithm import get_display
+    return get_display(arabic_reshaper.reshape(line))
+
+
+def _font(size, arabic=False):
+    if arabic:
+        for f in AR_FONTS:
+            if Path(f).exists():
+                return ImageFont.truetype(f, size)
     for f in sorted(Path(config.FONTS_DIR).glob("*.ttf")):
         try:
             return ImageFont.truetype(str(f), size)
@@ -22,7 +46,7 @@ def _wrap(draw, text, font, max_w):
     words, lines, cur = text.split(), [], ""
     for w in words:
         test = (cur + " " + w).strip()
-        if draw.textlength(test, font=font) <= max_w or not cur:
+        if draw.textlength(_shape(test), font=font) <= max_w or not cur:
             cur = test
         else:
             lines.append(cur)
@@ -51,8 +75,9 @@ def make(image_path, text, out_path, accent=(255, 200, 60)):
     if text:
         d = ImageDraw.Draw(img)
         size = 118
+        arabic = bool(ARABIC.search(text))
         while size > 60:
-            font = _font(size)
+            font = _font(size, arabic)
             lines = _wrap(d, text, font, TW * 0.52)
             if len(lines) <= 3:
                 break
@@ -61,7 +86,9 @@ def make(image_path, text, out_path, accent=(255, 200, 60)):
         y = (TH - lh * len(lines)) // 2
         for i, line in enumerate(lines):
             fill = accent if i == len(lines) - 1 and len(lines) > 1 else (255, 255, 255)
-            d.text((64, y), line, font=font, fill=fill, stroke_width=max(6, size // 14), stroke_fill=(0, 0, 0))
+            from PIL import features
+            kw = {"direction": "rtl"} if arabic and ARABIC.search(line) and features.check("raqm") else {}
+            d.text((64, y), _shape(line), font=font, fill=fill, stroke_width=max(6, size // 14), stroke_fill=(0, 0, 0), **kw)
             y += lh
     img.save(out_path, "JPEG", quality=90, optimize=True)
     if Path(out_path).stat().st_size > 1_900_000:  # YouTube limit is 2 MB

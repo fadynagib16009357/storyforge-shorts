@@ -29,7 +29,7 @@ def clean_state(monkeypatch):
         shutil.rmtree(d, ignore_errors=True)
         d.mkdir(parents=True, exist_ok=True)
     monkeypatch.setattr(research, "scripture",
-                        lambda ref: (research.normalize_ref(ref), WEB[research.normalize_ref(ref)])
+                        lambda ref, language="en": (research.normalize_ref(ref), WEB[research.normalize_ref(ref)])
                         if research.normalize_ref(ref) in WEB else None)
     yield
 

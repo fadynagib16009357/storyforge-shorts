@@ -159,8 +159,10 @@ VOICES = {
     "am_michael": "Michael · American male", "am_fenrir": "Fenrir · American male, dramatic",
     "af_heart": "Heart · American female, warm", "af_bella": "Bella · American female",
     "af_nicole": "Nicole · American female, soft", "bf_emma": "Emma · British female",
+    "ar-EG-ShakirNeural": "شاكر · Arabic male (Egypt)", "ar-EG-SalmaNeural": "سلمى · Arabic female (Egypt)",
+    "ar-SA-HamedNeural": "حامد · Arabic male (Saudi)",
 }
-LANGUAGES = {"en-US": "English (US)", "en-GB": "English (UK)"}
+LANGUAGES = {"en-US": "English (US)", "en-GB": "English (UK)", "ar": "العربية (Arabic)"}
 
 
 def get(name):
