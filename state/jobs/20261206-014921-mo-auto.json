@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-06T01:49:21+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -55,7 +55,9 @@
   "[2026-12-06T02:19:17+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/2UmvUvhNees/edit → 'Related video' → choose “How Coca-Cola Accidentally Created New Coke” (https://youtu.be/aiYELbKV6zY) → Save.",
   "[2026-12-06T02:19:21+00:00] Short 3 uploaded: https://youtube.com/shorts/tPinS0SSEKA (public). Related video: manual_required",
   "[2026-12-06T02:19:21+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/tPinS0SSEKA/edit → 'Related video' → choose “How Coca-Cola Accidentally Created New Coke” (https://youtu.be/aiYELbKV6zY) → Save.",
-  "[2026-12-06T02:20:38+00:00] restored saved work files from the previous run"
+  "[2026-12-06T02:20:38+00:00] restored saved work files from the previous run",
+  "[2026-12-06T02:20:45+00:00] publishing verified: aiYELbKV6zY=public, 8D3wwN5VsEo=public, 2UmvUvhNees=public, tPinS0SSEKA=public",
+  "[2026-12-06T02:20:45+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -111,9 +113,9 @@
     "playlist": "Business Rivalries",
     "comment_id": "UgyBjXt1bL5MzJ2nf214AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -132,9 +134,9 @@
     "playlist": "Business Rivalries",
     "comment_id": "UgyUpJZQ9XuvJOEyKzB4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -153,9 +155,9 @@
     "playlist": "Business Rivalries",
     "comment_id": "UgxV6uU0iLUpay4H5jB4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -168,11 +170,11 @@
    "comment_id": "Ugyx9MnNK3mcHDOAZIp4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "uploaded",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-06T02:20:38+00:00",
+ "updated": "2026-12-06T02:20:45+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Coca-Cola Accidentally Created New Coke",
@@ -1780,5 +1782,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
