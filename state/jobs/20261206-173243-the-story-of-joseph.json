@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -138,7 +138,9 @@
   "[2026-12-06T20:12:23+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/N5lox8PkFFY/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
   "[2026-12-06T20:12:26+00:00] Short 3 uploaded: https://youtube.com/shorts/D7VBF1J11Fs (public). Related video: manual_required",
   "[2026-12-06T20:12:26+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/D7VBF1J11Fs/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
-  "[2026-12-06T20:13:56+00:00] restored saved work files from the previous run"
+  "[2026-12-06T20:13:56+00:00] restored saved work files from the previous run",
+  "[2026-12-06T20:14:04+00:00] publishing verified: sBgx3jS-Gfs=public, C_tT5QED3QY=public, N5lox8PkFFY=public, D7VBF1J11Fs=public",
+  "[2026-12-06T20:14:04+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -191,9 +193,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/C_tT5QED3QY/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -209,9 +211,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/N5lox8PkFFY/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -227,9 +229,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/D7VBF1J11Fs/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -239,11 +241,11 @@
    "requested": "public",
    "uploaded_at": "2026-12-06T20:12:16+00:00",
    "thumbnail": "set",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-06T20:13:56+00:00",
+ "updated": "2026-12-06T20:14:04+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
@@ -1850,5 +1852,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
