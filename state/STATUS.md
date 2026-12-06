@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-06T22:56:30+00:00
+Updated: 2026-12-06T22:57:54+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -30,9 +30,9 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **How Coca-Cola Accidentally Created New Coke to Fight Pepsi** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Tupperware Conquered the American Kitchen** — done · done · 100% — Finished — see the related-video step for each Short
 - **What Happens to Your Body If You Plank Every Day for 30 Days?** — blocked · publish · 90% — Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.
-- **What Happens If You Take Creatine for 30 Days?** — queued · publish · 90% — Retrying the failed step
+- **What Happens If You Take Creatine for 30 Days?** — waiting · verify · 97% — YouTube is still processing 1 video(s)
 
 ## Last run log
 ```
-[2026-12-06T22:56:30+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-06T22:57:54+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

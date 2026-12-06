@@ -16,13 +16,11 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
- "status": "queued",
- "stage": "publish",
- "progress": 90,
- "detail": "Retrying the failed step",
- "attempts": {
-  "publish": 0
- },
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
+ "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
@@ -40,7 +38,9 @@
   "[2026-12-06T22:30:32+00:00] restored saved work files from the previous run",
   "[2026-12-06T22:32:55+00:00] Short 1 rendered: 51.6s — What Creatine Actually Does, According to Trials",
   "[2026-12-06T22:32:58+00:00] quality checks passed",
-  "[2026-12-06T22:56:20+00:00] retry requested at stage publish"
+  "[2026-12-06T22:56:20+00:00] retry requested at stage publish",
+  "[2026-12-06T22:57:50+00:00] restored saved work files from the previous run",
+  "[2026-12-06T22:57:54+00:00] Short 1 uploaded: https://youtube.com/shorts/oGWqDHahTLo (public). Related video: none"
  ],
  "assets": {
   "shorts": [
@@ -56,9 +56,24 @@
   "work": "842836430"
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "oGWqDHahTLo",
+    "url": "https://youtube.com/shorts/oGWqDHahTLo",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T22:57:54+00:00",
+    "title": "What Creatine Actually Does, According to Trials",
+    "related": {
+     "status": "none"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ]
  },
- "updated": "2026-12-06T22:56:20+00:00",
+ "updated": "2026-12-06T22:57:54+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -336,5 +351,6 @@
     "related_video": ""
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
