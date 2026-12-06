@@ -16,11 +16,13 @@
  "auto": false,
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
- "attempts": {},
+ "status": "retrying",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "'shorts' failed; retrying in the next run",
+ "attempts": {
+  "shorts": 1
+ },
  "errors": [
   {
    "at": "2026-12-06T17:40:59+00:00",
@@ -36,6 +38,11 @@
    "at": "2026-12-06T18:00:25+00:00",
    "stage": "narrate",
    "message": "narrate failed (attempt 3/3): RuntimeError('Edge TTS failed for voice ar-EG-ShakirNeural: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md')"
+  },
+  {
+   "at": "2026-12-06T18:49:41+00:00",
+   "stage": "shorts",
+   "message": "shorts failed (attempt 1/3): QualityRejected('Short 1 narration too long (73.5s)')"
   }
  ],
  "warnings": [
@@ -65,11 +72,13 @@
   "[2026-12-06T18:28:57+00:00] plan ready: 'قصة يوسف: من قاع الجب إلى عرش مصر', 7 chapters, 59 scenes, 1145 words, 3 Shorts",
   "[2026-12-06T18:30:58+00:00] 61 images ready",
   "[2026-12-06T18:33:10+00:00] narration: 12.9 min at speed 1.15, 1145 timed words, voice ar-EG-ShakirNeural (piper)",
-  "[2026-12-06T18:49:27+00:00] long video rendered in 877s: 1920x1080, 12.9 min"
+  "[2026-12-06T18:49:27+00:00] long video rendered in 877s: 1920x1080, 12.9 min",
+  "[2026-12-06T18:49:32+00:00] thumbnail ready",
+  "[2026-12-06T18:49:41+00:00] shorts failed (attempt 1/3): QualityRejected('Short 1 narration too long (73.5s)')"
  ],
  "assets": {
   "shorts": [],
-  "work": "842131634",
+  "work": "842132352",
   "long": {
    "file": "20261206-173243-the-story-of-joseph-long.mp4",
    "asset": "842129383",
@@ -80,7 +89,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T18:49:31+00:00",
+ "updated": "2026-12-06T18:49:43+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
@@ -1608,5 +1617,6 @@
    652.6,
    "الدموع والاجتماع والعبرة الخالدة"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261206-173243-the-story-of-joseph/thumb.jpg"
 }
