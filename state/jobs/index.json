@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:40:51+00:00",
+ "updated": "2026-12-06T20:05:21+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -93,12 +93,12 @@
    "profile": "bible",
    "channel": "bible-chronicles",
    "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
-   "status": "failed",
-   "stage": "qa",
+   "status": "running",
+   "stage": "shorts",
    "progress": 88,
-   "detail": "Stopped at 'qa': QA failed: narration incomplete: 1145/1806 words timed. Fix the cause and press Retry.",
+   "detail": "Re-making from: Making the Shorts",
    "created": "2026-12-06T17:32:43+00:00",
-   "updated": "2026-12-06T19:40:51+00:00",
+   "updated": "2026-12-06T20:05:21+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -107,11 +107,7 @@
    "short_videos": [],
    "files": {
     "long": "20261206-173243-the-story-of-joseph-long.mp4",
-    "shorts": [
-     "20261206-173243-the-story-of-joseph-short1.mp4",
-     "20261206-173243-the-story-of-joseph-short2.mp4",
-     "20261206-173243-the-story-of-joseph-short3.mp4"
-    ]
+    "shorts": []
    },
    "errors": [
     {
@@ -140,21 +136,7 @@
     "Short 1 was 67.3s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)",
     "QA failed on the long video; re-narrating and re-rendering once: narration incomplete: 1145/1806 words timed"
    ],
-   "qa": {
-    "checked": "2026-12-06T19:40:35+00:00",
-    "long": [
-     "narration incomplete: 1145/1806 words timed"
-    ],
-    "shorts": {
-     "1": [],
-     "2": [],
-     "3": []
-    },
-    "thumbnail": [],
-    "metadata": [],
-    "blocked": [],
-    "passed": false
-   },
+   "qa": null,
    "upload_kit": null
   },
   {

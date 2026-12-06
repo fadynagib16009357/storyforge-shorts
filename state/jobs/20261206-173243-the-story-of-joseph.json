@@ -16,14 +16,11 @@
  "auto": false,
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
- "status": "failed",
- "stage": "qa",
+ "status": "running",
+ "stage": "shorts",
  "progress": 88,
- "detail": "Stopped at 'qa': QA failed: narration incomplete: 1145/1806 words timed. Fix the cause and press Retry.",
- "attempts": {
-  "qa_fix": 1,
-  "qa": 3
- },
+ "detail": "Re-making from: Making the Shorts",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-06T17:40:59+00:00",
@@ -121,35 +118,13 @@
   "[2026-12-06T19:38:35+00:00] restored saved work files from the previous run",
   "[2026-12-06T19:38:45+00:00] qa failed (attempt 2/3): QualityRejected('QA failed: narration incomplete: 1145/1806 words timed')",
   "[2026-12-06T19:40:33+00:00] restored saved work files from the previous run",
-  "[2026-12-06T19:40:47+00:00] qa failed (attempt 3/3): QualityRejected('QA failed: narration incomplete: 1145/1806 words timed')"
+  "[2026-12-06T19:40:47+00:00] qa failed (attempt 3/3): QualityRejected('QA failed: narration incomplete: 1145/1806 words timed')",
+  "[2026-12-06T20:05:19+00:00] retry requested at stage qa",
+  "[2026-12-06T20:05:19+00:00] redo requested from shorts",
+  "[2026-12-06T20:05:21+00:00] restored saved work files from the previous run"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261206-173243-the-story-of-joseph-short1.mp4",
-    "asset": "842237223",
-    "sha256": "c1f7725a19a4e07672d6efcd66e5ed124720ff6df2a0a43959943b5e987a46c8",
-    "n": 1,
-    "duration": 59.3,
-    "title": "لماذا كره الإخوة يوسف حقاً؟"
-   },
-   {
-    "file": "20261206-173243-the-story-of-joseph-short2.mp4",
-    "asset": "842241200",
-    "sha256": "0995de41cb97ec4ae22bf49264cd0c3b3a4fb94a2839ad6d8e79f82ca62f6de1",
-    "n": 2,
-    "duration": 56.0,
-    "title": "كيف تحول سجين مظلوم إلى حاكم مصر؟"
-   },
-   {
-    "file": "20261206-173243-the-story-of-joseph-short3.mp4",
-    "asset": "842244812",
-    "sha256": "afdc605374c02e306cabd905f3b5a4766363a1d3ac0e2705fb244772e7809114",
-    "n": 3,
-    "duration": 56.1,
-    "title": "لحظة لقاء يوسف بإخوته بعد سنوات الخيانة"
-   }
-  ],
+  "shorts": [],
   "work": "842293901",
   "long": {
    "file": "20261206-173243-the-story-of-joseph-long.mp4",
@@ -161,7 +136,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T19:40:51+00:00",
+ "updated": "2026-12-06T20:05:21+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
@@ -1700,20 +1675,5 @@
   "scripture": "World English Bible — public domain",
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
- },
- "qa": {
-  "checked": "2026-12-06T19:40:35+00:00",
-  "long": [
-   "narration incomplete: 1145/1806 words timed"
-  ],
-  "shorts": {
-   "1": [],
-   "2": [],
-   "3": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": false
  }
 }
