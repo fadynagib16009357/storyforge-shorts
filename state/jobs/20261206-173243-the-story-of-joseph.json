@@ -18,8 +18,8 @@
  "created": "2026-12-06T17:32:43+00:00",
  "status": "running",
  "stage": "shorts",
- "progress": 88,
- "detail": "Re-making from: Making the Shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [
   {
@@ -76,7 +76,8 @@
   "dropped long scripture quote تكوين 41: 25-27",
   "Short 3 skipped: 123 words / 11 scenes",
   "Short 1 was 67.3s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)",
-  "QA failed on the long video; re-narrating and re-rendering once: narration incomplete: 1145/1806 words timed"
+  "QA failed on the long video; re-narrating and re-rendering once: narration incomplete: 1145/1806 words timed",
+  "Short 1 was 67.1s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)"
  ],
  "log": [
   "[2026-12-06T17:32:43+00:00] job created for bible-chronicles: The Story of Joseph (bible, 10 long min, 3 Shorts, publish=public)",
@@ -121,10 +122,21 @@
   "[2026-12-06T19:40:47+00:00] qa failed (attempt 3/3): QualityRejected('QA failed: narration incomplete: 1145/1806 words timed')",
   "[2026-12-06T20:05:19+00:00] retry requested at stage qa",
   "[2026-12-06T20:05:19+00:00] redo requested from shorts",
-  "[2026-12-06T20:05:21+00:00] restored saved work files from the previous run"
+  "[2026-12-06T20:05:21+00:00] restored saved work files from the previous run",
+  "[2026-12-06T20:05:31+00:00] Short 1 was 67.1s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)",
+  "[2026-12-06T20:07:44+00:00] Short 1 rendered: 59.6s — لماذا كره الإخوة يوسف حقاً؟"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261206-173243-the-story-of-joseph-short1.mp4",
+    "asset": "842376376",
+    "sha256": "360326de341516462e406898a0d76e3ee73b646dbf48bd4a88d378b9af2171c9",
+    "n": 1,
+    "duration": 59.6,
+    "title": "لماذا كره الإخوة يوسف حقاً؟"
+   }
+  ],
   "work": "842293901",
   "long": {
    "file": "20261206-173243-the-story-of-joseph-long.mp4",
@@ -136,7 +148,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T20:05:21+00:00",
+ "updated": "2026-12-06T20:07:44+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
