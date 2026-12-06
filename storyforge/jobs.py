@@ -659,7 +659,8 @@ def stage_narrate(job, deadline):
         story["engine"] = "piper"
     tmin = job["long_minutes"] * 60
     nar, total, speed = _narrate_fit(story, tmin * 0.75, tmin * 1.25, tmin)
-    words_expected = sum(len(re.findall(r"[\w']+", s["text"])) for s in scenes)
+    from .planner import _words
+    words_expected = sum(_words(s["text"]) for s in scenes)  # ignores Arabic vowel marks
     np.savez_compressed(wd / "long_voice.npz", audio=(np.clip(nar["audio"], -1, 1) * 32767).astype(np.int16))
     (wd / "long_timing.json").write_text(json.dumps({
         "sr": nar["sr"], "scenes": nar["scenes"], "words": nar["words"], "duration": nar["duration"],
@@ -822,8 +823,10 @@ def stage_qa(job, deadline):
         meta, problems = render.validate(lp, (config.LONG_W, config.LONG_H), tmin * 0.7, tmin * 1.35)
         qa["long"] += problems
         got = len(timing["words"])
-        if got < 0.9 * timing["words_expected"]:
-            qa["long"].append(f"narration incomplete: {got}/{timing['words_expected']} words timed")
+        from .planner import _words
+        expected = sum(_words(s["text"]) for s in long_scenes(job))  # recount (older timing files over-counted Arabic)
+        if got < 0.9 * expected:
+            qa["long"].append(f"narration incomplete: {got}/{expected} words timed")
         if timing["words"] and timing["words"][-1][2] > meta["duration"] + 0.5:
             qa["long"].append("subtitles run past the end of the video")
         if len(chapter_marks(job, timing)) < 3:
