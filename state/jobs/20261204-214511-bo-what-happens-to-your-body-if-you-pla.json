@@ -16,13 +16,11 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "Retrying the failed step",
- "attempts": {
-  "publish": 0
- },
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-04T22:13:48+00:00",
@@ -33,7 +31,9 @@
  "warnings": [
   "could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/834137694); missing files will be regenerated",
   "chart dropped (chart needs 2-8 labelled values): Data shows that while holding this static posture costs only",
-  "chart dropped (chart needs 2-8 labelled values): However, science reminds us that a single plank has a modest"
+  "chart dropped (chart needs 2-8 labelled values): However, science reminds us that a single plank has a modest",
+  "custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ztxHk51thDc/edit → 'Related video' → choose “What Happens to Your Body When You Plank for 30 Days” (https://youtu.be/7nREXYH0C7Q) → Save."
  ],
  "log": [
   "[2026-12-04T21:45:11+00:00] job created for body-decoded: What Happens to Your Body If You Plank Every Day for 30 Days? (fitness, 10 long min, 1 Shorts, publish=auto)",
@@ -60,7 +60,12 @@
   "[2026-12-06T22:54:46+00:00] Short 1 rendered: 52.1s — Why Planks Feel Like Forever",
   "[2026-12-06T22:54:51+00:00] quality checks passed",
   "[2026-12-06T23:01:26+00:00] retry requested at stage publish",
-  "[2026-12-06T23:01:27+00:00] restored saved work files from the previous run"
+  "[2026-12-06T23:01:27+00:00] restored saved work files from the previous run",
+  "[2026-12-06T23:01:43+00:00] long video uploaded: https://youtu.be/7nREXYH0C7Q (public)",
+  "[2026-12-06T23:01:43+00:00] custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+  "[2026-12-06T23:01:46+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-06T23:01:54+00:00] Short 1 uploaded: https://youtube.com/shorts/ztxHk51thDc (public). Related video: manual_required",
+  "[2026-12-06T23:01:54+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ztxHk51thDc/edit → 'Related video' → choose “What Happens to Your Body When You Plank for 30 Days” (https://youtu.be/7nREXYH0C7Q) → Save."
  ],
  "assets": {
   "shorts": [
@@ -82,9 +87,44 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "ztxHk51thDc",
+    "url": "https://youtube.com/shorts/ztxHk51thDc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T23:01:53+00:00",
+    "title": "Why Planks Feel Like Forever",
+    "related": {
+     "status": "manual_required",
+     "short_id": "ztxHk51thDc",
+     "long_id": "7nREXYH0C7Q",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ztxHk51thDc/edit → 'Related video' → choose “What Happens to Your Body When You Plank for 30 Days” (https://youtu.be/7nREXYH0C7Q) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "comment_id": "UgwWlxjoFpHdUzFCmxl4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "7nREXYH0C7Q",
+   "url": "https://youtu.be/7nREXYH0C7Q",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-06T23:01:43+00:00",
+   "thumbnail": "not set: forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+   "comment_id": "UgwPp4sqcIDCcYh3G7B4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-06T23:01:27+00:00",
+ "updated": "2026-12-06T23:01:55+00:00",
  "plan": {
   "title": "What Happens to Your Body If You Plank Every Day for 30 Days?",
   "logline": "Discover the science-backed muscular and endurance adaptations of performing a daily plank routine for a month.",
@@ -1532,5 +1572,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Plank for 30 Days”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
