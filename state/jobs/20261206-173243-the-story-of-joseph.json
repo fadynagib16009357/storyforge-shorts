@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [
   {
@@ -77,7 +77,10 @@
   "Short 3 skipped: 123 words / 11 scenes",
   "Short 1 was 67.3s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)",
   "QA failed on the long video; re-narrating and re-rendering once: narration incomplete: 1145/1806 words timed",
-  "Short 1 was 67.1s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)"
+  "Short 1 was 67.1s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/C_tT5QED3QY/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/N5lox8PkFFY/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/D7VBF1J11Fs/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save."
  ],
  "log": [
   "[2026-12-06T17:32:43+00:00] job created for bible-chronicles: The Story of Joseph (bible, 10 long min, 3 Shorts, publish=public)",
@@ -126,7 +129,15 @@
   "[2026-12-06T20:05:31+00:00] Short 1 was 67.1s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)",
   "[2026-12-06T20:07:44+00:00] Short 1 rendered: 59.6s — لماذا كره الإخوة يوسف حقاً؟",
   "[2026-12-06T20:09:53+00:00] Short 2 rendered: 56.4s — كيف تحول سجين مظلوم إلى حاكم مصر؟",
-  "[2026-12-06T20:12:02+00:00] Short 3 rendered: 56.3s — لحظة لقاء يوسف بإخوته بعد سنوات الخيانة"
+  "[2026-12-06T20:12:02+00:00] Short 3 rendered: 56.3s — لحظة لقاء يوسف بإخوته بعد سنوات الخيانة",
+  "[2026-12-06T20:12:10+00:00] quality checks passed",
+  "[2026-12-06T20:12:16+00:00] long video uploaded: https://youtu.be/sBgx3jS-Gfs (public)",
+  "[2026-12-06T20:12:21+00:00] Short 1 uploaded: https://youtube.com/shorts/C_tT5QED3QY (public). Related video: manual_required",
+  "[2026-12-06T20:12:21+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/C_tT5QED3QY/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
+  "[2026-12-06T20:12:23+00:00] Short 2 uploaded: https://youtube.com/shorts/N5lox8PkFFY (public). Related video: manual_required",
+  "[2026-12-06T20:12:23+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/N5lox8PkFFY/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
+  "[2026-12-06T20:12:26+00:00] Short 3 uploaded: https://youtube.com/shorts/D7VBF1J11Fs (public). Related video: manual_required",
+  "[2026-12-06T20:12:26+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/D7VBF1J11Fs/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save."
  ],
  "assets": {
   "shorts": [
@@ -155,7 +166,7 @@
     "title": "لحظة لقاء يوسف بإخوته بعد سنوات الخيانة"
    }
   ],
-  "work": "842293901",
+  "work": "842388290",
   "long": {
    "file": "20261206-173243-the-story-of-joseph-long.mp4",
    "asset": "842280021",
@@ -164,9 +175,74 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "C_tT5QED3QY",
+    "url": "https://youtube.com/shorts/C_tT5QED3QY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T20:12:21+00:00",
+    "title": "لماذا كره الإخوة يوسف حقاً؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "C_tT5QED3QY",
+     "long_id": "sBgx3jS-Gfs",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/C_tT5QED3QY/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "N5lox8PkFFY",
+    "url": "https://youtube.com/shorts/N5lox8PkFFY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T20:12:23+00:00",
+    "title": "كيف تحول سجين مظلوم إلى حاكم مصر؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "N5lox8PkFFY",
+     "long_id": "sBgx3jS-Gfs",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/N5lox8PkFFY/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "D7VBF1J11Fs",
+    "url": "https://youtube.com/shorts/D7VBF1J11Fs",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T20:12:26+00:00",
+    "title": "لحظة لقاء يوسف بإخوته بعد سنوات الخيانة",
+    "related": {
+     "status": "manual_required",
+     "short_id": "D7VBF1J11Fs",
+     "long_id": "sBgx3jS-Gfs",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/D7VBF1J11Fs/edit → 'Related video' → choose “قصة يوسف: من قاع الجب إلى عرش مصر” (https://youtu.be/sBgx3jS-Gfs) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "sBgx3jS-Gfs",
+   "url": "https://youtu.be/sBgx3jS-Gfs",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-06T20:12:16+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-06T20:12:02+00:00",
+ "updated": "2026-12-06T20:12:27+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
@@ -1705,5 +1781,73 @@
   "scripture": "World English Bible — public domain",
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
- }
+ },
+ "qa": {
+  "checked": "2026-12-06T20:12:07+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261206-173243-the-story-of-joseph-long.mp4",
+   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
+   "description": "نأخذكم في رحلة بصريّة وتاريخيّة عبر قصة يوسف الصديق، لنكتشف كيف تدبر العناية الإلهية خيوط الحياة وسط الابتلاءات والخيانة، وصولاً إلى العفو والغفران.\n\nالفصول\n00:00 القميص الملون والحلم البعيد\n01:26 من حفرة البئر إلى عبودية مصر\n03:19 الامتحان الصعب في بيت فوطيفار\n05:30 تفسير الأحلام في السجن المظلم\n07:01 من السجن إلى عرش الرجل الثاني\n08:55 اللقاء الأول واختبار الإخوة\n10:51 الدموع والاجتماع والعبرة الخالدة\n\nالمصادر\n• Genesis 37-50 (ترجمة سميث وفاندايك، ملكية عامة) — https://www.getbible.net/arabicsv\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الاقتباسات من الكتاب المقدس من ترجمة سميث وفاندايك (ملكية عامة). التفاصيل المتخيَّلة في الصور والتعليق توضيح للقصة الكتابية وليست إضافة إليها.\n\n#قصص_الأنبياء #يوسف_الصديق #Shorts",
+   "tags": "قصة يوسف, يوسف الصديق, قصص القرآن, الأنبياء في الإسلام, قصص وعبر, التدبير الإلهي, سورة يوسف, من الجب إلى العرش, bible stories, bible, christian, faith, old testament",
+   "thumbnail": "state/jobs/20261206-173243-the-story-of-joseph/thumb.jpg",
+   "titles": [
+    "قصة يوسف: من قاع الجب إلى عرش مصر",
+    "رحلة يوسف الصديق من الظلمات إلى النور",
+    "عبر ودروس من قصة النبي يوسف عليه السلام"
+   ],
+   "pinned_comment": "ما هي أكثر محطة أثرت فيك خلال رحلة النبي يوسف عليه السلام؟ شاركنا رأيك في التعليقات.",
+   "playlist": ""
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261206-173243-the-story-of-joseph-short1.mp4",
+    "title": "لماذا كره الإخوة يوسف حقاً؟",
+    "description": "هل يمكن لقطعة قماش أن تشعل نار الحقد في العائلة؟\n\n▶ الفيديو الكامل: قصة يوسف: من قاع الجب إلى عرش مصر\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #قصة_يوسف #قصص_الانبياء #عبر_وعظات",
+    "titles": [
+     "لماذا كره الإخوة يوسف حقاً؟",
+     "سر القميص الملون في قصة يوسف",
+     "القصة الحقيقية وراء حقد إخوة يوسف"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “قصة يوسف: من قاع الجب إلى عرش مصر”."
+   },
+   {
+    "n": 2,
+    "file": "20261206-173243-the-story-of-joseph-short2.mp4",
+    "title": "كيف تحول سجين مظلوم إلى حاكم مصر؟",
+    "description": "من قاع السجن المظلم إلى عرش الفراعنة في ليلة واحدة.\n\n▶ الفيديو الكامل: قصة يوسف: من قاع الجب إلى عرش مصر\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #قصة_يوسف #قصص_الأنبياء #عبر_وإبر",
+    "titles": [
+     "من السجن إلى العرش في ليلة واحدة",
+     "كيف تحول سجين مظلوم إلى حاكم مصر؟",
+     "معجزة صعود يوسف على عرش الفراعنة"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “قصة يوسف: من قاع الجب إلى عرش مصر”."
+   },
+   {
+    "n": 3,
+    "file": "20261206-173243-the-story-of-joseph-short3.mp4",
+    "title": "لحظة لقاء يوسف بإخوته بعد سنوات الخيانة",
+    "description": "عندما وقف الإخوة وجهاً لوجه أمام الأخ الذي باعوه.\n\n▶ الفيديو الكامل: قصة يوسف: من قاع الجب إلى عرش مصر\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #قصة_يوسف #قصص_الأنبياء #عبر_وعظات #تاريخ",
+    "titles": [
+     "لحظة لقاء يوسف بإخوته بعد سنوات الخيانة",
+     "عندما اعترف يوسف لإخوته وجه لوجه",
+     "قصة يوسف: حين تحول الانتقام إلى غفران"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “قصة يوسف: من قاع الجب إلى عرش مصر”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
