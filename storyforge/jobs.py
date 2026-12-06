@@ -626,6 +626,8 @@ def _narrate_fit(story, lo, hi, target):
     speed, nar, total = 1.0, None, 0.0
     for _ in range(5):
         nar = tts.narrate(story, speed)
+        if nar.get("engine") == "piper":
+            story["engine"] = "piper"  # Edge was unreachable: don't try it again for the next speed attempt
         total = nar["duration"] + 1.6
         if total > hi and speed < 1.15:
             speed = min(1.15, speed * total / target)
@@ -653,6 +655,8 @@ def stage_narrate(job, deadline):
                 s2["pause_after"] = 0.9  # breath between chapters
             scenes.append(s2)
     story = {"scenes": scenes, "voice": plan["voice"]}
+    if job.get("tts_engine") == "piper":
+        story["engine"] = "piper"
     tmin = job["long_minutes"] * 60
     nar, total, speed = _narrate_fit(story, tmin * 0.75, tmin * 1.25, tmin)
     words_expected = sum(len(re.findall(r"[\w']+", s["text"])) for s in scenes)
@@ -660,7 +664,8 @@ def stage_narrate(job, deadline):
     (wd / "long_timing.json").write_text(json.dumps({
         "sr": nar["sr"], "scenes": nar["scenes"], "words": nar["words"], "duration": nar["duration"],
         "total": total, "speed": speed, "words_expected": words_expected}))
-    log(job, f"narration: {total / 60:.1f} min at speed {speed:.2f}, {len(nar['words'])} timed words, voice {plan['voice']}")
+    job["tts_engine"] = nar.get("engine", "")
+    log(job, f"narration: {total / 60:.1f} min at speed {speed:.2f}, {len(nar['words'])} timed words, voice {plan['voice']} ({nar.get('engine')})")
 
 
 def chapter_marks(job, timing):
@@ -764,7 +769,11 @@ def stage_shorts(job, deadline):
                  "label_end": plan.get("label_end", ""), "language": plan.get("language", "en"),
                  "scripture_tag": plan.get("scripture_tag", "WEB")}
         story["_img_map"] = [uniq[str(p)] for p in paths]
+        if job.get("tts_engine") == "piper":  # same voice as the long video
+            story["engine"] = "piper"
         nar, total, _speed = _narrate_fit(story, config.SHORT_MIN_SECONDS + 3, lmax - 2, min(lmax - 5, 52.0))
+        if nar.get("engine") == "piper":
+            job["tts_engine"] = "piper"  # keep every Short of this job on the same voice
         total = max(total, config.SHORT_MIN_SECONDS + 0.5)
         if total > lmax - 0.3:
             raise QualityRejected(f"Short {sh['n']} narration too long ({total:.1f}s)")

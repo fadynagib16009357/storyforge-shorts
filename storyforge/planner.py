@@ -54,7 +54,9 @@ def _obj(out, key=None):
 
 
 def _words(text):
-    return len(re.findall(r"[\w']+", text or ""))
+    # Arabic vowel marks (tashkeel, U+064B-U+065F, U+0670) are not \w: drop them so they don't split words
+    text = re.sub(r"[\u064B-\u065F\u0670\u0640]", "", text or "")
+    return len(re.findall(r"[\w']+", text))
 
 
 # ---------------------------------------------------------------- step 1: research
@@ -476,7 +478,7 @@ def finalize(job, plan):
     for k, sh in enumerate(plan.get("shorts", [])):
         sc = [x for x in (_clean_scene(s, ids, warnings, short=True, n_long=n_long, language=lang.code(job)) for s in sh.get("scenes", [])) if x]
         w = sum(_words(s["text"]) for s in sc)
-        wlo, whi = (52, 120) if lang.is_ar(job) else (70, 150)
+        wlo, whi = (52, 130) if lang.is_ar(job) else (70, 150)
         if not wlo <= w <= whi or len(sc) < 6:
             warnings.append(f"Short {k + 1} skipped: {w} words / {len(sc)} scenes")
             continue

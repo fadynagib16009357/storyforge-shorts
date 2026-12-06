@@ -49,21 +49,21 @@ def _edge(text, voice, speed):
 
     rate = f"{round((speed - 1.0) * 100):+d}%"
 
-    async def run():
+    async def run(boundary):
         audio, words = bytearray(), []
-        com = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+        com = edge_tts.Communicate(text, voice, rate=rate, boundary=boundary)
         async for chunk in com.stream():
             if chunk["type"] == "audio":
                 audio += chunk["data"]
-            elif chunk["type"] == "WordBoundary":
+            elif chunk["type"] == "WordBoundary" and boundary == "WordBoundary":
                 a = chunk["offset"] / 1e7
                 words.append((chunk["text"], a, a + chunk["duration"] / 1e7))
         return bytes(audio), words
 
     last = None
-    for attempt in range(4):
+    for attempt in range(3):
         try:
-            mp3, words = asyncio.run(run())
+            mp3, words = asyncio.run(run(boundary="WordBoundary" if attempt < 2 else "SentenceBoundary"))
             if not mp3:
                 raise RuntimeError("no audio returned")
             pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ac", "1", "-ar", str(SR), "pipe:1"],
@@ -72,15 +72,53 @@ def _edge(text, voice, speed):
             return audio, (words or _estimate_words(text, len(audio) / SR))
         except Exception as e:  # network hiccup or service throttling: wait and retry
             last = e
-            time.sleep(4 * (attempt + 1))
-    raise RuntimeError(f"Edge TTS failed for voice {voice}: {last}")
+            time.sleep(3 * (attempt + 1))
+    raise EdgeUnavailable(f"Edge TTS failed for voice {voice}: {last}")
 
 
-def synth_line(text, voice, speed):
+class EdgeUnavailable(RuntimeError):
+    pass
+
+
+PIPER_AR = ("ar/ar_JO/kareem/medium", "ar_JO-kareem-medium")  # free, offline, MIT-licensed model (rhasspy/piper-voices)
+_piper_voice = {}
+
+
+def _piper(text, speed):
+    """Offline Arabic backup voice (Piper, runs on CPU). Used for a whole video when Edge TTS is unreachable."""
+    from huggingface_hub import hf_hub_download
+    try:
+        from piper_tts import PiperVoice
+        from piper_tts.config import SynthesisConfig
+    except ImportError:  # older package name
+        from piper import PiperVoice
+        from piper.config import SynthesisConfig
+    if "ar" not in _piper_voice:
+        folder, name = PIPER_AR
+        model = hf_hub_download("rhasspy/piper-voices", f"{folder}/{name}.onnx")
+        hf_hub_download("rhasspy/piper-voices", f"{folder}/{name}.onnx.json")
+        _piper_voice["ar"] = PiperVoice.load(model)
+    v = _piper_voice["ar"]
+    chunks = list(v.synthesize(text, SynthesisConfig(length_scale=1.0 / max(0.5, speed))))
+    if not chunks:
+        raise RuntimeError("Piper returned no audio")
+    sr = chunks[0].sample_rate
+    a = np.concatenate([c.audio_float_array.astype(np.float32).reshape(-1) for c in chunks])
+    a = np.interp(np.arange(int(len(a) * SR / sr)) * sr / SR, np.arange(len(a)), a).astype(np.float32)
+    return a, _estimate_words(text, len(a) / SR)
+
+
+def is_edge(voice):
+    return "-" in voice and "Neural" in voice  # e.g. ar-EG-ShakirNeural
+
+
+def synth_line(text, voice, speed, engine=None):
     """Returns (audio float32 @24k, [(word, start, end), ...])."""
     if config.OFFLINE:
         return _placeholder(text, speed)
-    if "-" in voice and "Neural" in voice:  # e.g. ar-EG-ShakirNeural
+    if engine == "piper":
+        return _piper(_speakable(text), speed)
+    if is_edge(voice):
         return _edge(_speakable(text), voice, speed)
     pipe = _pipe(voice)
     chunks, words, offset = [], [], 0.0
@@ -138,13 +176,26 @@ def _placeholder(text, speed):
 
 
 def narrate(story, speed_scale=1.0):
-    """Synthesizes the whole story. Returns dict with audio, per-scene timing, and word timings."""
+    """Synthesizes the whole story. Returns dict with audio, per-scene timing, word timings and the engine used.
+    An Edge voice that can't be reached switches the WHOLE story to the offline Piper voice (never a mix of voices);
+    story["engine"] = "piper" forces Piper (so a video's Shorts match its long video)."""
+    engine = story.get("engine") or ("edge" if is_edge(story["voice"]) else "kokoro")
+    if engine == "edge":
+        try:
+            return _narrate(story, speed_scale, "edge")
+        except EdgeUnavailable as e:
+            print(f"[tts] {e} -> switching this video to the offline Piper Arabic voice")
+            engine = "piper"
+    return _narrate(story, speed_scale, engine)
+
+
+def _narrate(story, speed_scale, engine):
     voice = story["voice"]
     pieces, scenes, all_words, cursor = [], [], [], 0.25
     pieces.append(np.zeros(int(0.25 * SR), np.float32))  # tiny lead-in; hook still starts < 0.3s
     for i, sc in enumerate(story["scenes"]):
         spd, pause, gain = DELIVERY.get(sc.get("delivery", "calm"), DELIVERY["calm"])
-        audio, words = synth_line(sc["text"], voice, spd * speed_scale)
+        audio, words = synth_line(sc["text"], voice, spd * speed_scale, engine)
         audio = audio * gain
         start = cursor
         pieces.append(audio)
@@ -160,4 +211,4 @@ def narrate(story, speed_scale=1.0):
     audio = np.concatenate(pieces)
     peak = np.max(np.abs(audio)) or 1.0
     audio = (audio / peak * 0.89).astype(np.float32)
-    return {"audio": audio, "sr": SR, "scenes": scenes, "words": all_words, "duration": len(audio) / SR}
+    return {"audio": audio, "sr": SR, "scenes": scenes, "words": all_words, "duration": len(audio) / SR, "engine": engine}

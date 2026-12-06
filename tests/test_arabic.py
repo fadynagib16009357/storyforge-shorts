@@ -51,3 +51,27 @@ def test_arabic_descriptions():
     sh = {"yt": {"hook_line": "سر يوسف", "hashtags": ["#Shorts"]}}
     d = jobs.short_description(job, sh, "abc123")
     assert "الفيديو الكامل" in d and "https://youtu.be/abc123" in d
+
+
+def test_edge_outage_switches_whole_video_to_piper(monkeypatch):
+    from storyforge import tts
+    seen = []
+
+    def fake(story, speed, engine):
+        seen.append(engine)
+        if engine == "edge":
+            raise tts.EdgeUnavailable("closed")
+        return {"engine": engine}
+    monkeypatch.setattr(tts, "_narrate", fake)
+    assert tts.narrate({"voice": "ar-EG-ShakirNeural", "scenes": []})["engine"] == "piper"
+    assert seen == ["edge", "piper"]
+    seen.clear()
+    tts.narrate({"voice": "ar-EG-ShakirNeural", "scenes": [], "engine": "piper"})
+    assert seen == ["piper"]  # a job already on Piper never mixes in Edge
+    seen.clear()
+    tts.narrate({"voice": "bm_george", "scenes": []})
+    assert seen == ["kokoro"]
+
+
+def test_arabic_word_count_ignores_vowel_marks():
+    assert planner._words("فَبَاعُوا يُوسُفَ لِلإِسْمَاعِيلِيِّينَ") == 3
