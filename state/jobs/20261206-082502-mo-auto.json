@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-06T08:25:02+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -36,16 +36,23 @@
   "[2026-12-06T08:38:06+00:00] images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (80b7c38d-d0dd-41c7-bf10-8ae4790a00d8)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')",
   "[2026-12-06T08:39:11+00:00] restored saved work files from the previous run",
   "[2026-12-06T08:40:26+00:00] 66 images ready",
-  "[2026-12-06T08:43:36+00:00] narration: 12.3 min at speed 1.00, 1361 timed words, voice am_michael"
+  "[2026-12-06T08:43:36+00:00] narration: 12.3 min at speed 1.00, 1361 timed words, voice am_michael",
+  "[2026-12-06T08:52:59+00:00] long video rendered in 505s: 1920x1080, 12.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "840160442"
+  "work": "840187637",
+  "long": {
+   "file": "20261206-082502-mo-auto-long.mp4",
+   "asset": "840186441",
+   "sha256": "e96aaf57e4311b62907ef5453db68bc2d5917ea12ef221505c66bde1f19a65a2",
+   "duration": 737.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T08:43:40+00:00",
+ "updated": "2026-12-06T08:53:03+00:00",
  "topic_auto": true,
  "plan": {
   "title": "When Universal Sued Nintendo: The Trial That Built an Empire",
@@ -1744,5 +1751,35 @@
    72,
    74
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "The Hollywood Shakedown"
+  ],
+  [
+   105.3,
+   "A Warehouse of Failures"
+  ],
+  [
+   204.3,
+   "The Reluctant Masterpiece"
+  ],
+  [
+   318.6,
+   "The Multibillion-Dollar Windfall"
+  ],
+  [
+   425.7,
+   "The Smoking Gun"
+  ],
+  [
+   537.5,
+   "The Courtroom Collapse"
+  ],
+  [
+   631.6,
+   "The Legacy of the Ape"
+  ]
+ ]
 }
