@@ -16,11 +16,13 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
- "status": "blocked",
+ "status": "running",
  "stage": "publish",
  "progress": 90,
- "detail": "Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.",
- "attempts": {},
+ "detail": "Retrying the failed step",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [],
  "warnings": [],
  "log": [
@@ -37,7 +39,9 @@
   "[2026-12-06T22:28:00+00:00] redo requested from narrate",
   "[2026-12-06T22:28:01+00:00] restored saved work files from the previous run",
   "[2026-12-06T22:30:28+00:00] Short 1 rendered: 48.7s — How Much Weight Do You Actually Lift During a Push-Up?",
-  "[2026-12-06T22:30:32+00:00] quality checks passed"
+  "[2026-12-06T22:30:32+00:00] quality checks passed",
+  "[2026-12-06T22:56:20+00:00] retry requested at stage publish",
+  "[2026-12-06T22:56:23+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [
@@ -55,7 +59,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T22:30:32+00:00",
+ "updated": "2026-12-06T22:56:23+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
