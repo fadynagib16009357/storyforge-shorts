@@ -33,7 +33,7 @@ CHANNELS = {
         "playlists": True, "post_pinned_comment": True,
     },
     "body-decoded": {
-        "name": "Body Decoded", "channel_id": "",  # filled in once the channel exists; uploads stay blocked until then
+        "name": "Body Decoded", "channel_id": "UCuty1aIp9Mz7zwmKala7OUQ",  # @BodyDecoded-b4n
         "secret_suffix": "_BD", "release_tag": "body-decoded-queue",
         "release_name": "Body Decoded video queue (draft, private)", "state_suffix": "_body-decoded",
         "default_profile": "fitness", "profiles": ["fitness"],
