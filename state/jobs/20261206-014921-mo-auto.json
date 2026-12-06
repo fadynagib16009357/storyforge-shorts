@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-06T01:49:21+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [
   {
@@ -37,10 +37,21 @@
   "[2026-12-06T01:53:18+00:00] restored saved work files from the previous run",
   "[2026-12-06T01:54:21+00:00] 61 images ready",
   "[2026-12-06T01:59:48+00:00] narration: 10.5 min at speed 1.00, 1269 timed words, voice am_michael",
-  "[2026-12-06T02:13:17+00:00] long video rendered in 728s: 1920x1080, 10.5 min"
+  "[2026-12-06T02:13:17+00:00] long video rendered in 728s: 1920x1080, 10.5 min",
+  "[2026-12-06T02:13:22+00:00] thumbnail ready",
+  "[2026-12-06T02:15:18+00:00] Short 1 rendered: 44.7s — Why a Blind Sip Terrified Coca-Cola"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261206-014921-mo-auto-short1.mp4",
+    "asset": "839119629",
+    "sha256": "f14e80a2aed8845132176b15e91f5cd48ab1624a7996b8a63c652ce09e866298",
+    "n": 1,
+    "duration": 44.7,
+    "title": "Why a Blind Sip Terrified Coca-Cola"
+   }
+  ],
   "work": "839115326",
   "long": {
    "file": "20261206-014921-mo-auto-long.mp4",
@@ -52,7 +63,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T02:13:20+00:00",
+ "updated": "2026-12-06T02:15:18+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Coca-Cola Accidentally Created New Coke",
@@ -1582,5 +1593,6 @@
    540.1,
    "The Ultimate Business Lesson"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261206-014921-mo-auto/thumb.jpg"
 }
