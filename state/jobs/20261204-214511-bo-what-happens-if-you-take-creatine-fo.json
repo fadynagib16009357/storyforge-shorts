@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
- "status": "queued",
- "stage": "narrate",
- "progress": 90,
- "detail": "Re-making from: Recording the narration",
+ "status": "running",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -34,16 +34,27 @@
   "[2026-12-04T22:55:18+00:00] 4 images ready",
   "[2026-12-04T22:57:15+00:00] Short 1 rendered: 53.6s — What 30 Days of Creatine Actually Does",
   "[2026-12-04T22:57:18+00:00] quality checks passed",
-  "[2026-12-06T22:28:00+00:00] redo requested from narrate"
+  "[2026-12-06T22:28:00+00:00] redo requested from narrate",
+  "[2026-12-06T22:30:32+00:00] restored saved work files from the previous run",
+  "[2026-12-06T22:32:55+00:00] Short 1 rendered: 51.6s — What Creatine Actually Does, According to Trials"
  ],
  "assets": {
-  "shorts": [],
-  "work": "834326283"
+  "shorts": [
+   {
+    "file": "20261204-214511-bo-what-happens-if-you-take-creatine-fo-short1.mp4",
+    "asset": "842835909",
+    "sha256": "432cef0c2164c176c3938e0feba922b5122404e4608d90e94658af698ca8c962",
+    "n": 1,
+    "duration": 51.6,
+    "title": "What Creatine Actually Does, According to Trials"
+   }
+  ],
+  "work": "842828878"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T22:28:00+00:00",
+ "updated": "2026-12-06T22:32:55+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
