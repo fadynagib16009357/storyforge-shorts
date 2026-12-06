@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:32:45+00:00",
+ "updated": "2026-12-06T17:34:14+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -92,13 +92,13 @@
    "topic": "The Story of Joseph",
    "profile": "bible",
    "channel": "bible-chronicles",
-   "title": null,
-   "status": "queued",
-   "stage": "plan",
-   "progress": 0,
-   "detail": "Waiting to start",
+   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
+   "status": "running",
+   "stage": "images",
+   "progress": 19,
+   "detail": "Generating images: 8/59",
    "created": "2026-12-06T17:32:43+00:00",
-   "updated": "2026-12-06T17:32:43+00:00",
+   "updated": "2026-12-06T17:34:14+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -110,7 +110,14 @@
     "shorts": []
    },
    "errors": [],
-   "warnings": [],
+   "warnings": [
+    "dropped long scripture quote تكوين 37: 21-22",
+    "dropped long scripture quote تكوين 37: 28",
+    "dropped long scripture quote تكوين 40: 12-13",
+    "dropped long scripture quote تكوين 40: 18-19",
+    "dropped long scripture quote تكوين 41: 25-27",
+    "Short 3 skipped: 123 words / 11 scenes"
+   ],
    "qa": null,
    "upload_kit": null
   },
@@ -120,12 +127,12 @@
    "profile": "bible",
    "channel": "bible-chronicles",
    "title": "Daniel in the Lions' Den: Faith in the Face of Death",
-   "status": "running",
-   "stage": "verify",
-   "progress": 97,
-   "detail": "YouTube is still processing 4 video(s)",
+   "status": "done",
+   "stage": "done",
+   "progress": 100,
+   "detail": "Finished — see the related-video step for each Short",
    "created": "2026-12-06T16:57:55+00:00",
-   "updated": "2026-12-06T17:32:45+00:00",
+   "updated": "2026-12-06T17:32:52+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -137,7 +144,7 @@
     "requested": "public",
     "uploaded_at": "2026-12-06T17:31:24+00:00",
     "thumbnail": "set",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0
    },
    "short_videos": [
@@ -155,9 +162,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/X9jV7PcR5ts/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     },
     {
      "n": 2,
@@ -173,9 +180,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/L9gXzUKdasI/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     },
     {
      "n": 3,
@@ -191,9 +198,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/n1IymPD1wV0/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     }
    ],
    "files": {
@@ -223,7 +230,60 @@
     "blocked": [],
     "passed": true
    },
-   "upload_kit": null
+   "upload_kit": {
+    "long": {
+     "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-long.mp4",
+     "title": "Daniel in the Lions' Den: Faith in the Face of Death",
+     "description": "Discover how an elderly statesman's unwavering faith in God preserved his life in a pit of hungry lions. Journey through the biblical account of Daniel 6, exploring historical context and timeless lessons of courage.\n\nChapters\n00:00 An Empire and an Enemy\n01:44 The Trap of Flattery\n03:28 An Unbroken Routine\n05:05 The Reluctant Sentence\n06:37 A Night in the Pit\n08:24 Morning Light and Justice\n10:06 A Legacy of Faith\n\nSources\n• Wikipedia: Daniel in the lions' den — https://en.wikipedia.org/wiki/Daniel_in_the_lions'_den\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Scripture quotations are from the World English Bible (public domain). Imagined details in the visuals and narration are illustrations of the biblical account, not additions to it.\n\n#Daniel #BibleHistory #Faith",
+     "tags": "Daniel in the lions den, Daniel 6, Bible stories, Old Testament, faith in God, biblical history, Daniel and the lions, Persian empire history, biblical narrative, courage in faith, bible stories, bible, christian, faith, old testament",
+     "thumbnail": "state/jobs/20261206-165755-daniel-in-the-lions-den-daniel-6/thumb.jpg",
+     "titles": [
+      "Daniel in the Lions' Den: Faith in the Face of Death",
+      "How Daniel Survived the Lions' Den According to Scripture",
+      "The Story of Daniel: Unwavering Faith in Babylon"
+     ],
+     "pinned_comment": "How can we maintain our personal convictions when pressured to compromise our faith today?",
+     "playlist": ""
+    },
+    "shorts": [
+     {
+      "n": 1,
+      "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-short1.mp4",
+      "title": "How Old Was Daniel in the Lions' Den?",
+      "description": "Most picture Daniel as a youth, but history tells a different story.\n\n▶ Full video: Daniel in the Lions' Den: Faith in the Face of Death\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #Daniel #History",
+      "titles": [
+       "How Old Was Daniel in the Lions' Den?",
+       "The Surprising Age of Daniel",
+       "Daniel's True Age in the Lions' Den"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Daniel in the Lions' Den: Faith in the Face of Death”."
+     },
+     {
+      "n": 2,
+      "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-short2.mp4",
+      "title": "Why the King Couldn't Save Daniel",
+      "description": "Why couldn't a powerful king simply change his own mind?\n\n▶ Full video: Daniel in the Lions' Den: Faith in the Face of Death\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #Daniel #History",
+      "titles": [
+       "Why the King Couldn't Save Daniel",
+       "The Trap of Persian Law",
+       "When a King Becomes Powerless"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Daniel in the Lions' Den: Faith in the Face of Death”."
+     },
+     {
+      "n": 3,
+      "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-short3.mp4",
+      "title": "The Ancient Puzzle Hidden in Daniel",
+      "description": "Did you know the middle chapters of Daniel form an ancient poetic puzzle?\n\n▶ Full video: Daniel in the Lions' Den: Faith in the Face of Death\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #BibleStudy #BookOfDaniel #History",
+      "titles": [
+       "The Ancient Puzzle Hidden in Daniel",
+       "Discovering the Secret Structure of Daniel",
+       "The Amazing Literary Design of Daniel Chapters 2-7"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Daniel in the Lions' Den: Faith in the Face of Death”."
+     }
+    ]
+   }
   },
   {
    "id": "20261206-082502-mo-auto",

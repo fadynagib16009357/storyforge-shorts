@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-06T16:57:55+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -45,7 +45,9 @@
   "[2026-12-06T17:31:32+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/L9gXzUKdasI/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
   "[2026-12-06T17:31:35+00:00] Short 3 uploaded: https://youtube.com/shorts/n1IymPD1wV0 (public). Related video: manual_required",
   "[2026-12-06T17:31:35+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/n1IymPD1wV0/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
-  "[2026-12-06T17:32:45+00:00] restored saved work files from the previous run"
+  "[2026-12-06T17:32:45+00:00] restored saved work files from the previous run",
+  "[2026-12-06T17:32:52+00:00] publishing verified: yDvNJtalr6E=public, X9jV7PcR5ts=public, L9gXzUKdasI=public, n1IymPD1wV0=public",
+  "[2026-12-06T17:32:52+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -98,9 +100,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/X9jV7PcR5ts/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -116,9 +118,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/L9gXzUKdasI/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -134,9 +136,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/n1IymPD1wV0/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -146,11 +148,11 @@
    "requested": "public",
    "uploaded_at": "2026-12-06T17:31:24+00:00",
    "thumbnail": "set",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-06T17:32:45+00:00",
+ "updated": "2026-12-06T17:32:52+00:00",
  "plan": {
   "title": "Daniel in the Lions' Den: Faith in the Face of Death",
   "logline": "Discover how an elderly statesman's unwavering faith in God preserved his life in a pit of hungry lions.",
@@ -2004,5 +2006,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
