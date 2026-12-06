@@ -19,7 +19,7 @@
  "status": "running",
  "stage": "shorts",
  "progress": 73,
- "detail": "Retrying the failed step",
+ "detail": "Rendering Short 1 of 3",
  "attempts": {
   "shorts": 0
  },
@@ -61,7 +61,8 @@
   "dropped long scripture quote تكوين 40: 12-13",
   "dropped long scripture quote تكوين 40: 18-19",
   "dropped long scripture quote تكوين 41: 25-27",
-  "Short 3 skipped: 123 words / 11 scenes"
+  "Short 3 skipped: 123 words / 11 scenes",
+  "Short 1 was 67.3s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)"
  ],
  "log": [
   "[2026-12-06T17:32:43+00:00] job created for bible-chronicles: The Story of Joseph (bible, 10 long min, 3 Shorts, publish=public)",
@@ -90,10 +91,21 @@
   "[2026-12-06T18:53:10+00:00] restored saved work files from the previous run",
   "[2026-12-06T18:53:20+00:00] shorts failed (attempt 3/3): QualityRejected('Short 1 narration too long (74.1s)')",
   "[2026-12-06T19:21:18+00:00] retry requested at stage shorts",
-  "[2026-12-06T19:21:19+00:00] restored saved work files from the previous run"
+  "[2026-12-06T19:21:19+00:00] restored saved work files from the previous run",
+  "[2026-12-06T19:21:25+00:00] Short 1 was 67.3s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)",
+  "[2026-12-06T19:22:45+00:00] Short 1 rendered: 59.3s — لماذا كره الإخوة يوسف حقاً؟"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261206-173243-the-story-of-joseph-short1.mp4",
+    "asset": "842237223",
+    "sha256": "c1f7725a19a4e07672d6efcd66e5ed124720ff6df2a0a43959943b5e987a46c8",
+    "n": 1,
+    "duration": 59.3,
+    "title": "لماذا كره الإخوة يوسف حقاً؟"
+   }
+  ],
   "work": "842144899",
   "long": {
    "file": "20261206-173243-the-story-of-joseph-long.mp4",
@@ -105,7 +117,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T19:21:19+00:00",
+ "updated": "2026-12-06T19:22:45+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
