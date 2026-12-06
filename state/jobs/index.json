@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:57:51+00:00",
+ "updated": "2026-12-06T18:00:28+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -93,12 +93,12 @@
    "profile": "bible",
    "channel": "bible-chronicles",
    "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
-   "status": "running",
+   "status": "failed",
    "stage": "narrate",
    "progress": 45,
-   "detail": "'narrate' failed; retrying in the next run",
+   "detail": "Stopped at 'narrate': Edge TTS failed for voice ar-EG-ShakirNeural: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the. Fix the cause and press Retry.",
    "created": "2026-12-06T17:32:43+00:00",
-   "updated": "2026-12-06T17:57:51+00:00",
+   "updated": "2026-12-06T18:00:28+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -119,6 +119,11 @@
      "at": "2026-12-06T17:56:13+00:00",
      "stage": "narrate",
      "message": "narrate failed (attempt 2/3): RuntimeError('Edge TTS failed for voice ar-EG-ShakirNeural: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md')"
+    },
+    {
+     "at": "2026-12-06T18:00:25+00:00",
+     "stage": "narrate",
+     "message": "narrate failed (attempt 3/3): RuntimeError('Edge TTS failed for voice ar-EG-ShakirNeural: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md')"
     }
    ],
    "warnings": [
