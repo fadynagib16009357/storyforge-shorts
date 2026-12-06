@@ -30,6 +30,52 @@ def _esc(t):
     return re.sub(r"[{}\\]", "", str(t)).replace("\n", " ")
 
 
+_RTL_REVERSE = {}
+
+
+def runs_need_reverse():
+    """Different libass builds lay out differently-styled runs of Arabic differently: some apply right-to-left order
+    across runs (correct), others place runs left-to-right. Render three coloured probe words once and measure."""
+    if "v" in _RTL_REVERSE:
+        return _RTL_REVERSE["v"]
+    import subprocess
+    import tempfile
+    from pathlib import Path
+    words, cols, rgb = ["في", "البدء", "خلق"], ["&H0000FF&", "&H00FF00&", "&HFF0000&"], [(255, 0, 0), (0, 255, 0), (0, 0, 255)]
+    ass = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 400
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: P,{lang.AR_FONT},96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,10,10,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.00,P,,0,0,0,,{{\\pos(540,200)}}""" + " ".join("{\\c" + c + "}" + w for w, c in zip(words, cols)) + "\n"
+    rev = True  # fallback: behaviour of older libass
+    try:
+        import numpy as np
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as d:
+            a_p, o_p = Path(d) / "p.ass", Path(d) / "p.png"
+            a_p.write_text(ass, encoding="utf-8")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", "color=c=black:s=1080x400:d=2", "-ss", "1",
+                            "-vf", f"ass={a_p}", "-frames:v", "1", str(o_p)], check=True, timeout=60, cwd=d)
+            a = np.asarray(Image.open(o_p).convert("RGB")).astype(int)
+        xs = []
+        for c in rgb:
+            m = np.abs(a - np.array(c)).sum(2) < 120
+            xs.append(float(np.nonzero(m)[1].mean()) if m.any() else None)
+        if None not in xs:
+            rev = not (xs[0] > xs[1] > xs[2])  # first word on the right = libass already orders runs right-to-left
+    except Exception as e:
+        print(f"[captions] RTL probe failed ({e}); assuming runs are laid out left-to-right")
+    _RTL_REVERSE["v"] = rev
+    return rev
+
+
 def chunk_words(words, max_words=3, max_chars=16):
     chunks, cur = [], []
     for w in words:
@@ -108,7 +154,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     parts.append(r"{\c&HFFFF%02X&}" % (0xFF - wj % 8) + t2 + r"{\r}")
                 else:
                     parts.append(t2)
-            if rtl:  # libass lays styled runs out left-to-right, so Arabic words go in reverse order
+            if rtl and runs_need_reverse():  # this libass lays styled runs out left-to-right
                 parts.reverse()
             anim = r"\fscx70\fscy70\alpha&H40&\t(0,110,\fscx100\fscy100\alpha&H00&)" if wi == 0 else ""
             lines.append(f"Dialogue: 0,{_t(start)},{_t(end)},Cap,,0,0,0,,{{{pos}{anim}}}" + " ".join(parts))

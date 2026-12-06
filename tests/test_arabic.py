@@ -33,7 +33,8 @@ def test_arabic_scripture_uses_van_dyke(monkeypatch):
     assert research.scripture_ar("Genesis 45:4-7") is None  # a verse missing: never guess
 
 
-def test_arabic_captions_read_right_to_left(tmp_path):
+def test_arabic_captions_read_right_to_left(tmp_path, monkeypatch):
+    monkeypatch.setattr(captions, "runs_need_reverse", lambda: True)  # a libass that lays styled runs out left-to-right
     words = "في البدء خلق".split()
     ws = [(w, i * 0.5, i * 0.5 + 0.45, 0) for i, w in enumerate(words)]
     story = {"scenes": [{"text": " ".join(words)}], "mood": "emotional", "language": "ar", "label_start": "",
@@ -75,3 +76,14 @@ def test_edge_outage_switches_whole_video_to_piper(monkeypatch):
 
 def test_arabic_word_count_ignores_vowel_marks():
     assert planner._words("فَبَاعُوا يُوسُفَ لِلإِسْمَاعِيلِيِّينَ") == 3
+
+
+def test_arabic_captions_keep_order_when_libass_handles_rtl(tmp_path, monkeypatch):
+    monkeypatch.setattr(captions, "runs_need_reverse", lambda: False)
+    words = "في البدء خلق".split()
+    ws = [(w, i * 0.5, i * 0.5 + 0.45, 0) for i, w in enumerate(words)]
+    story = {"scenes": [{"text": " ".join(words)}], "mood": "emotional", "language": "ar", "label_start": "",
+             "label_end": "", "yt": {}}
+    text = captions.build_ass(story, ws, 2.0, tmp_path / "a.ass").read_text(encoding="utf-8")
+    last = [ln for ln in text.splitlines() if ln.startswith("Dialogue: 0")][-1]
+    assert last.index("في") < last.index("البدء") < last.index("خلق")
