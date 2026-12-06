@@ -247,10 +247,15 @@ def short(job, plan, k):
         about = f'about: {job["topic"]}'
         ending = 'want more (a question, or "Follow for more stories like this.")'
         context = f"RESEARCH NOTES (use only these facts and numbers):\n{plan.get('research_text', '')[:7000]}"
-    prompt = f"""Write a standalone YouTube Short (vertical, 35-55 seconds) {about}.
+    quick = profiles.get(job["profile"]).get("quick_shorts")
+    secs, words, nsc = ("32-42", "80-100", "8-11") if quick else ("35-55", "90-125", "9-13")
+    hook_rule = ("Scene 1 is the most surprising fact or twist of the story, stated straight away (e.g. 'Nintendo once tried "
+                 "to shut Blockbuster down.'), under 12 words; change the picture every 2-3 seconds" if quick else
+                 "Scene 1 is the hook: under 14 words, creates a question in 2 seconds")
+    prompt = f"""Write a standalone YouTube Short (vertical, {secs} seconds) {about}.
 Its focus: {idea.get('angle')}. Suggested hook idea: {idea.get('hook', '')}
 It must NOT overlap with the other Shorts: {json.dumps(others, ensure_ascii=False)}
-Rules: 90-125 words in 9-13 scenes of 4-16 words. Scene 1 is the hook: under 14 words, creates a question in 2 seconds,
+Rules: {words} words in {nsc} scenes of 4-14 words. {hook_rule},
 no greetings. Give real standalone value (a moment, a lesson or a surprising fact), then end with a line that makes viewers
 {ending}. Accurate to the source; no invented facts{'; quote scripture only via "scripture" refs with empty text' if job['profile'] == 'bible' else ''}.
 Images: reuse a long-video image when it fits by giving its scene number in "image_from"; otherwise describe a new "visual".

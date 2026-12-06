@@ -49,7 +49,9 @@ FITNESS_SEEDS = [
 ]
 BRIEFS = {
     "money-mechanics": ("a faceless English business-storytelling YouTube channel",
-                        "company rise/fall stories, business strategy, marketing psychology, money lessons, economic "
+                        "stories about FAMOUS brands and companies most viewers already know and search for (Apple, "
+                        "Netflix, McDonald's, Nike, Tesla, Amazon, Coca-Cola, Disney, Starbucks, IKEA, Nintendo, Samsung...) "
+                        "with a surprising angle; company rise/fall stories, business strategy, marketing psychology, money lessons, economic "
                         "events, startup case studies, personal-finance basics. Factual, well documented (on Wikipedia), "
                         "evergreen, never investment advice or predictions about specific stocks", SEED_TOPICS),
     "body-decoded": ("a faceless English fitness-science YouTube channel (Body Decoded)",

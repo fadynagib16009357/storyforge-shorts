@@ -75,6 +75,8 @@ structure):
     `"image_from": <index of a long-video scene to reuse its picture>` or `null` with its own `visual`.
     Long-video scene indexes count across all chapters from 0.
   - 90-125 words, 35-55 seconds. Scene 1 is the hook (under 14 words, no greeting).
+    **money-mechanics:** 80-100 words, 32-42 seconds, 8-11 scenes; scene 1 states the most surprising fact or
+    twist straight away ("Nintendo once tried to shut Blockbuster down."). Prefer famous brands people already know.
     Its own script, not a cut of the long video; one clear fact/moment/lesson;
     last line points to the full video ("The full story is on our channel.").
   - `yt`: `{"title": "best of the 3, under 60 chars", "titles": [3 options], "best": 0,

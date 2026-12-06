@@ -106,7 +106,7 @@ PROFILES = {
         "voice": "am_michael", "short_voice": "am_michael", "mood": "mystery", "category_id": "27",
         "tags": ["business", "business stories", "company history", "how companies make money", "entrepreneurship"],
         "label_start": "", "label_end": "AI-generated images and narration · not financial advice",
-        "charts": True,
+        "charts": True, "quick_shorts": True,
         "playlists": ["Company Origins", "How They Make Money", "Billion-Dollar Failures", "Business Rivalries",
                       "Billionaire Stories", "Marketing & Pricing", "Corporate Scandals", "Everyday Economics"],
     },
