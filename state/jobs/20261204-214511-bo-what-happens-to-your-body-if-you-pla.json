@@ -16,11 +16,13 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
- "status": "blocked",
+ "status": "running",
  "stage": "publish",
  "progress": 90,
- "detail": "Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.",
- "attempts": {},
+ "detail": "Retrying the failed step",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [
   {
    "at": "2026-12-04T22:13:48+00:00",
@@ -56,7 +58,9 @@
   "[2026-12-06T22:52:21+00:00] long video rendered in 757s: 1920x1080, 11.1 min",
   "[2026-12-06T22:52:27+00:00] thumbnail ready",
   "[2026-12-06T22:54:46+00:00] Short 1 rendered: 52.1s — Why Planks Feel Like Forever",
-  "[2026-12-06T22:54:51+00:00] quality checks passed"
+  "[2026-12-06T22:54:51+00:00] quality checks passed",
+  "[2026-12-06T23:01:26+00:00] retry requested at stage publish",
+  "[2026-12-06T23:01:27+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [
@@ -80,7 +84,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T22:54:51+00:00",
+ "updated": "2026-12-06T23:01:27+00:00",
  "plan": {
   "title": "What Happens to Your Body If You Plank Every Day for 30 Days?",
   "logline": "Discover the science-backed muscular and endurance adaptations of performing a daily plank routine for a month.",
