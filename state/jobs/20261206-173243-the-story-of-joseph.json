@@ -17,10 +17,12 @@
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
  "status": "running",
- "stage": "qa",
- "progress": 88,
- "detail": "Checking quality",
- "attempts": {},
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the 12.9-minute video",
+ "attempts": {
+  "qa_fix": 1
+ },
  "errors": [
   {
    "at": "2026-12-06T17:40:59+00:00",
@@ -60,7 +62,8 @@
   "dropped long scripture quote تكوين 40: 18-19",
   "dropped long scripture quote تكوين 41: 25-27",
   "Short 3 skipped: 123 words / 11 scenes",
-  "Short 1 was 67.3s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)"
+  "Short 1 was 67.3s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)",
+  "QA failed on the long video; re-narrating and re-rendering once: narration incomplete: 1145/1806 words timed"
  ],
  "log": [
   "[2026-12-06T17:32:43+00:00] job created for bible-chronicles: The Story of Joseph (bible, 10 long min, 3 Shorts, publish=public)",
@@ -93,7 +96,9 @@
   "[2026-12-06T19:21:25+00:00] Short 1 was 67.3s: dropped a middle scene to fit (صنع له الأب قميصاً ملوناً مميزاً، رمزا للعناية الخ...)",
   "[2026-12-06T19:22:45+00:00] Short 1 rendered: 59.3s — لماذا كره الإخوة يوسف حقاً؟",
   "[2026-12-06T19:24:04+00:00] Short 2 rendered: 56.0s — كيف تحول سجين مظلوم إلى حاكم مصر؟",
-  "[2026-12-06T19:25:19+00:00] Short 3 rendered: 56.1s — لحظة لقاء يوسف بإخوته بعد سنوات الخيانة"
+  "[2026-12-06T19:25:19+00:00] Short 3 rendered: 56.1s — لحظة لقاء يوسف بإخوته بعد سنوات الخيانة",
+  "[2026-12-06T19:25:30+00:00] QA failed on the long video; re-narrating and re-rendering once: narration incomplete: 1145/1806 words timed",
+  "[2026-12-06T19:26:08+00:00] narration: 12.9 min at speed 1.15, 1145 timed words, voice ar-EG-ShakirNeural (piper)"
  ],
  "assets": {
   "shorts": [
@@ -122,18 +127,12 @@
     "title": "لحظة لقاء يوسف بإخوته بعد سنوات الخيانة"
    }
   ],
-  "work": "842245148",
-  "long": {
-   "file": "20261206-173243-the-story-of-joseph-long.mp4",
-   "asset": "842129383",
-   "sha256": "7edcb30823f132aed674ad37eef8fae95ae70865fabbecb6497d5806932f3960",
-   "duration": 772.8
-  }
+  "work": "842247574"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T19:25:23+00:00",
+ "updated": "2026-12-06T19:27:06+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
@@ -1662,5 +1661,30 @@
    "الدموع والاجتماع والعبرة الخالدة"
   ]
  ],
- "thumb_path": "state/jobs/20261206-173243-the-story-of-joseph/thumb.jpg"
+ "thumb_path": "state/jobs/20261206-173243-the-story-of-joseph/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "scripture": "World English Bible — public domain",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-06T19:25:25+00:00",
+  "long": [
+   "narration incomplete: 1145/1806 words timed"
+  ],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": false
+ }
 }
