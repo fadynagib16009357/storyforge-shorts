@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-06T20:25:08+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -35,16 +35,23 @@
   "[2026-12-06T20:25:58+00:00] Short 3 skipped: 57 words / 6 scenes",
   "[2026-12-06T20:25:58+00:00] plan ready: 'How Commodore Built the Best-Selling Computer of All Time', 7 chapters, 73 scenes, 1347 words, 1 Shorts",
   "[2026-12-06T20:27:46+00:00] 61 images ready",
-  "[2026-12-06T20:31:00+00:00] narration: 12.0 min at speed 1.00, 1347 timed words, voice am_michael (kokoro)"
+  "[2026-12-06T20:31:00+00:00] narration: 12.0 min at speed 1.00, 1347 timed words, voice am_michael (kokoro)",
+  "[2026-12-06T20:40:59+00:00] long video rendered in 541s: 1920x1080, 12.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "842450130"
+  "work": "842484393",
+  "long": {
+   "file": "20261206-202508-mo-auto-long.mp4",
+   "asset": "842483116",
+   "sha256": "a69faa923c8973f381b06a166b8537a7db92efbba56d95d16f2df4acfc851f71",
+   "duration": 720.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T20:31:04+00:00",
+ "updated": "2026-12-06T20:41:03+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Commodore Built a Legend",
@@ -1263,5 +1270,35 @@
    72
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Las Vegas Debut"
+  ],
+  [
+   94.0,
+   "Chips in House"
+  ],
+  [
+   197.7,
+   "Building the Machine"
+  ],
+  [
+   282.7,
+   "Mass Market Magic"
+  ],
+  [
+   387.6,
+   "The Market War"
+  ],
+  [
+   504.9,
+   "Flaws and Features"
+  ],
+  [
+   598.4,
+   "An Enduring Legacy"
+  ]
+ ]
 }
