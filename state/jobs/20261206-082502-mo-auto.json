@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-06T08:25:02+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [
   {
@@ -37,10 +37,21 @@
   "[2026-12-06T08:39:11+00:00] restored saved work files from the previous run",
   "[2026-12-06T08:40:26+00:00] 66 images ready",
   "[2026-12-06T08:43:36+00:00] narration: 12.3 min at speed 1.00, 1361 timed words, voice am_michael",
-  "[2026-12-06T08:52:59+00:00] long video rendered in 505s: 1920x1080, 12.3 min"
+  "[2026-12-06T08:52:59+00:00] long video rendered in 505s: 1920x1080, 12.3 min",
+  "[2026-12-06T08:53:05+00:00] thumbnail ready",
+  "[2026-12-06T08:54:42+00:00] Short 1 rendered: 57.0s — When Universal Sued Nintendo (Then Built Their Park)"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261206-082502-mo-auto-short1.mp4",
+    "asset": "840192435",
+    "sha256": "1ee9d4ffda5b5ddbf6a6db26473832d4b8e9908d01fd2483a2f105b5d18fd61f",
+    "n": 1,
+    "duration": 57.0,
+    "title": "When Universal Sued Nintendo (Then Built Their Park)"
+   }
+  ],
   "work": "840187637",
   "long": {
    "file": "20261206-082502-mo-auto-long.mp4",
@@ -52,7 +63,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T08:53:03+00:00",
+ "updated": "2026-12-06T08:54:42+00:00",
  "topic_auto": true,
  "plan": {
   "title": "When Universal Sued Nintendo: The Trial That Built an Empire",
@@ -1781,5 +1792,6 @@
    631.6,
    "The Legacy of the Ape"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261206-082502-mo-auto/thumb.jpg"
 }
