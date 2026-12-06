@@ -16,12 +16,12 @@
  "auto": false,
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "shorts",
  "progress": 73,
  "detail": "'shorts' failed; retrying in the next run",
  "attempts": {
-  "shorts": 1
+  "shorts": 2
  },
  "errors": [
   {
@@ -43,6 +43,11 @@
    "at": "2026-12-06T18:49:41+00:00",
    "stage": "shorts",
    "message": "shorts failed (attempt 1/3): QualityRejected('Short 1 narration too long (73.5s)')"
+  },
+  {
+   "at": "2026-12-06T18:51:32+00:00",
+   "stage": "shorts",
+   "message": "shorts failed (attempt 2/3): QualityRejected('Short 1 narration too long (74.2s)')"
   }
  ],
  "warnings": [
@@ -75,11 +80,12 @@
   "[2026-12-06T18:49:27+00:00] long video rendered in 877s: 1920x1080, 12.9 min",
   "[2026-12-06T18:49:32+00:00] thumbnail ready",
   "[2026-12-06T18:49:41+00:00] shorts failed (attempt 1/3): QualityRejected('Short 1 narration too long (73.5s)')",
-  "[2026-12-06T18:51:21+00:00] restored saved work files from the previous run"
+  "[2026-12-06T18:51:21+00:00] restored saved work files from the previous run",
+  "[2026-12-06T18:51:32+00:00] shorts failed (attempt 2/3): QualityRejected('Short 1 narration too long (74.2s)')"
  ],
  "assets": {
   "shorts": [],
-  "work": "842132352",
+  "work": "842139475",
   "long": {
    "file": "20261206-173243-the-story-of-joseph-long.mp4",
    "asset": "842129383",
@@ -90,7 +96,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T18:51:21+00:00",
+ "updated": "2026-12-06T18:51:35+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
