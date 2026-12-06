@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-04T21:45:11+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "blocked",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -36,7 +36,8 @@
   "[2026-12-04T22:57:18+00:00] quality checks passed",
   "[2026-12-06T22:28:00+00:00] redo requested from narrate",
   "[2026-12-06T22:30:32+00:00] restored saved work files from the previous run",
-  "[2026-12-06T22:32:55+00:00] Short 1 rendered: 51.6s — What Creatine Actually Does, According to Trials"
+  "[2026-12-06T22:32:55+00:00] Short 1 rendered: 51.6s — What Creatine Actually Does, According to Trials",
+  "[2026-12-06T22:32:58+00:00] quality checks passed"
  ],
  "assets": {
   "shorts": [
@@ -49,12 +50,12 @@
     "title": "What Creatine Actually Does, According to Trials"
    }
   ],
-  "work": "842828878"
+  "work": "842836430"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T22:32:55+00:00",
+ "updated": "2026-12-06T22:32:58+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -304,5 +305,33 @@
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "img_map": []
  },
- "redo_narration": true
+ "redo_narration": true,
+ "qa": {
+  "checked": "2026-12-06T22:32:58+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": null,
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261204-214511-bo-what-happens-if-you-take-creatine-fo-short1.mp4",
+    "title": "What Creatine Actually Does, According to Trials",
+    "description": "What clinical trials actually show when you combine creatine with training.\n\nAI-generated narration and images. Original music.\n\n#Shorts #Creatine #FitnessScience #Workout",
+    "titles": [
+     "What 30 Days of Creatine Actually Does",
+     "Creatine for 30 Days: Clinical Trial Results",
+     "What Happens When You Take Creatine For A Month"
+    ],
+    "related_video": ""
+   }
+  ]
+ }
 }
