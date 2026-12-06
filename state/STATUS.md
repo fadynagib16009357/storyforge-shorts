@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-06T20:42:49+00:00
+Updated: 2026-12-06T20:44:09+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 19
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **How Apple Almost Went Bankrupt Before Microsoft Saved It** — waiting · verify · 97% — YouTube is still processing 2 video(s)
+- **How Apple Almost Went Bankrupt Before Microsoft Saved It** — done · done · 100% — Finished — see the related-video step for each Short
 - **The Story of Joseph** — done · done · 100% — Finished — see the related-video step for each Short
 - **Daniel in the Lions' Den (Daniel 6)** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Nintendo Sued Universal Over Donkey Kong and Won** — done · done · 100% — Finished — see the related-video step for each Short
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-06T20:42:49+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-06T20:44:09+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
