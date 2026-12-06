@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-06T21:58:02+00:00
+Updated: 2026-12-06T22:54:51+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -34,7 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-06T21:54:48+00:00] producing 'The Eighth Day' [psychological] voice=af_nicole
-[2026-12-06T21:57:51+00:00] rendered 20261206-215448-the-eighth-day.mp4: 56.0s 1080x1920 h264/aac in 108s
-[2026-12-06T21:58:02+00:00] production paused: queue full (25 ready)
+[2026-12-06T22:54:51+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
