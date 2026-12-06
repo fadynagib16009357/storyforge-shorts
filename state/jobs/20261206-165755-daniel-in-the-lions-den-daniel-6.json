@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-06T16:57:55+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -28,10 +28,21 @@
   "[2026-12-06T16:59:00+00:00] plan ready: 'Daniel in the Lions' Den: Faith in the Face of Death', 7 chapters, 71 scenes, 1631 words, 3 Shorts",
   "[2026-12-06T17:01:59+00:00] 70 images ready",
   "[2026-12-06T17:08:02+00:00] narration: 11.8 min at speed 1.00, 1631 timed words, voice bm_george",
-  "[2026-12-06T17:24:12+00:00] long video rendered in 877s: 1920x1080, 11.8 min"
+  "[2026-12-06T17:24:12+00:00] long video rendered in 877s: 1920x1080, 11.8 min",
+  "[2026-12-06T17:24:18+00:00] thumbnail ready",
+  "[2026-12-06T17:26:17+00:00] Short 1 rendered: 45.8s — How Old Was Daniel in the Lions' Den?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-short1.mp4",
+    "asset": "841865468",
+    "sha256": "423e0a016c2c3c74137d64ce9e9dc3e7d36de06bfbd25c3da5be00a8d8aba646",
+    "n": 1,
+    "duration": 45.8,
+    "title": "How Old Was Daniel in the Lions' Den?"
+   }
+  ],
   "work": "841858738",
   "long": {
    "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-long.mp4",
@@ -43,7 +54,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T17:24:16+00:00",
+ "updated": "2026-12-06T17:26:17+00:00",
  "plan": {
   "title": "Daniel in the Lions' Den: Faith in the Face of Death",
   "logline": "Discover how an elderly statesman's unwavering faith in God preserved his life in a pit of hungry lions.",
@@ -1818,5 +1829,6 @@
    606.0,
    "A Legacy of Faith"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261206-165755-daniel-in-the-lions-den-daniel-6/thumb.jpg"
 }
