@@ -16,12 +16,12 @@
  "auto": false,
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
- "status": "failed",
+ "status": "running",
  "stage": "shorts",
  "progress": 73,
- "detail": "Stopped at 'shorts': Short 1 narration too long (74.1s). Fix the cause and press Retry.",
+ "detail": "Retrying the failed step",
  "attempts": {
-  "shorts": 3
+  "shorts": 0
  },
  "errors": [
   {
@@ -88,7 +88,9 @@
   "[2026-12-06T18:51:21+00:00] restored saved work files from the previous run",
   "[2026-12-06T18:51:32+00:00] shorts failed (attempt 2/3): QualityRejected('Short 1 narration too long (74.2s)')",
   "[2026-12-06T18:53:10+00:00] restored saved work files from the previous run",
-  "[2026-12-06T18:53:20+00:00] shorts failed (attempt 3/3): QualityRejected('Short 1 narration too long (74.1s)')"
+  "[2026-12-06T18:53:20+00:00] shorts failed (attempt 3/3): QualityRejected('Short 1 narration too long (74.1s)')",
+  "[2026-12-06T19:21:18+00:00] retry requested at stage shorts",
+  "[2026-12-06T19:21:19+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [],
@@ -103,7 +105,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T18:53:25+00:00",
+ "updated": "2026-12-06T19:21:19+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
