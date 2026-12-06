@@ -16,13 +16,17 @@
  "auto": false,
  "script": "",
  "created": "2026-12-06T16:57:55+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/X9jV7PcR5ts/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/L9gXzUKdasI/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/n1IymPD1wV0/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save."
+ ],
  "log": [
   "[2026-12-06T16:57:55+00:00] job created for bible-chronicles: Daniel in the Lions' Den (Daniel 6) (bible, 10 long min, 3 Shorts, publish=public)",
   "[2026-12-06T16:59:00+00:00] plan ready: 'Daniel in the Lions' Den: Faith in the Face of Death', 7 chapters, 71 scenes, 1631 words, 3 Shorts",
@@ -32,7 +36,15 @@
   "[2026-12-06T17:24:18+00:00] thumbnail ready",
   "[2026-12-06T17:26:17+00:00] Short 1 rendered: 45.8s — How Old Was Daniel in the Lions' Den?",
   "[2026-12-06T17:29:06+00:00] Short 2 rendered: 54.1s — Why the King Couldn't Save Daniel",
-  "[2026-12-06T17:31:10+00:00] Short 3 rendered: 46.9s — The Ancient Puzzle Hidden in Daniel"
+  "[2026-12-06T17:31:10+00:00] Short 3 rendered: 46.9s — The Ancient Puzzle Hidden in Daniel",
+  "[2026-12-06T17:31:17+00:00] quality checks passed",
+  "[2026-12-06T17:31:24+00:00] long video uploaded: https://youtu.be/yDvNJtalr6E (public)",
+  "[2026-12-06T17:31:29+00:00] Short 1 uploaded: https://youtube.com/shorts/X9jV7PcR5ts (public). Related video: manual_required",
+  "[2026-12-06T17:31:29+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/X9jV7PcR5ts/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
+  "[2026-12-06T17:31:32+00:00] Short 2 uploaded: https://youtube.com/shorts/L9gXzUKdasI (public). Related video: manual_required",
+  "[2026-12-06T17:31:32+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/L9gXzUKdasI/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
+  "[2026-12-06T17:31:35+00:00] Short 3 uploaded: https://youtube.com/shorts/n1IymPD1wV0 (public). Related video: manual_required",
+  "[2026-12-06T17:31:35+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/n1IymPD1wV0/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save."
  ],
  "assets": {
   "shorts": [
@@ -61,7 +73,7 @@
     "title": "The Ancient Puzzle Hidden in Daniel"
    }
   ],
-  "work": "841858738",
+  "work": "841880805",
   "long": {
    "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-long.mp4",
    "asset": "841855692",
@@ -70,9 +82,74 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "X9jV7PcR5ts",
+    "url": "https://youtube.com/shorts/X9jV7PcR5ts",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T17:31:29+00:00",
+    "title": "How Old Was Daniel in the Lions' Den?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "X9jV7PcR5ts",
+     "long_id": "yDvNJtalr6E",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/X9jV7PcR5ts/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "L9gXzUKdasI",
+    "url": "https://youtube.com/shorts/L9gXzUKdasI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T17:31:32+00:00",
+    "title": "Why the King Couldn't Save Daniel",
+    "related": {
+     "status": "manual_required",
+     "short_id": "L9gXzUKdasI",
+     "long_id": "yDvNJtalr6E",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/L9gXzUKdasI/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "n1IymPD1wV0",
+    "url": "https://youtube.com/shorts/n1IymPD1wV0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-06T17:31:35+00:00",
+    "title": "The Ancient Puzzle Hidden in Daniel",
+    "related": {
+     "status": "manual_required",
+     "short_id": "n1IymPD1wV0",
+     "long_id": "yDvNJtalr6E",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/n1IymPD1wV0/edit → 'Related video' → choose “Daniel in the Lions' Den: Faith in the Face of Death” (https://youtu.be/yDvNJtalr6E) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "yDvNJtalr6E",
+   "url": "https://youtu.be/yDvNJtalr6E",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-06T17:31:24+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-06T17:31:10+00:00",
+ "updated": "2026-12-06T17:31:35+00:00",
  "plan": {
   "title": "Daniel in the Lions' Den: Faith in the Face of Death",
   "logline": "Discover how an elderly statesman's unwavering faith in God preserved his life in a pit of hungry lions.",
@@ -1848,5 +1925,83 @@
    "A Legacy of Faith"
   ]
  ],
- "thumb_path": "state/jobs/20261206-165755-daniel-in-the-lions-den-daniel-6/thumb.jpg"
+ "thumb_path": "state/jobs/20261206-165755-daniel-in-the-lions-den-daniel-6/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "scripture": "World English Bible — public domain",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-06T17:31:16+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-long.mp4",
+   "title": "Daniel in the Lions' Den: Faith in the Face of Death",
+   "description": "Discover how an elderly statesman's unwavering faith in God preserved his life in a pit of hungry lions. Journey through the biblical account of Daniel 6, exploring historical context and timeless lessons of courage.\n\nChapters\n00:00 An Empire and an Enemy\n01:44 The Trap of Flattery\n03:28 An Unbroken Routine\n05:05 The Reluctant Sentence\n06:37 A Night in the Pit\n08:24 Morning Light and Justice\n10:06 A Legacy of Faith\n\nSources\n• Wikipedia: Daniel in the lions' den — https://en.wikipedia.org/wiki/Daniel_in_the_lions'_den\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Scripture quotations are from the World English Bible (public domain). Imagined details in the visuals and narration are illustrations of the biblical account, not additions to it.\n\n#Daniel #BibleHistory #Faith",
+   "tags": "Daniel in the lions den, Daniel 6, Bible stories, Old Testament, faith in God, biblical history, Daniel and the lions, Persian empire history, biblical narrative, courage in faith, bible stories, bible, christian, faith, old testament",
+   "thumbnail": "state/jobs/20261206-165755-daniel-in-the-lions-den-daniel-6/thumb.jpg",
+   "titles": [
+    "Daniel in the Lions' Den: Faith in the Face of Death",
+    "How Daniel Survived the Lions' Den According to Scripture",
+    "The Story of Daniel: Unwavering Faith in Babylon"
+   ],
+   "pinned_comment": "How can we maintain our personal convictions when pressured to compromise our faith today?",
+   "playlist": ""
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-short1.mp4",
+    "title": "How Old Was Daniel in the Lions' Den?",
+    "description": "Most picture Daniel as a youth, but history tells a different story.\n\n▶ Full video: Daniel in the Lions' Den: Faith in the Face of Death\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #Daniel #History",
+    "titles": [
+     "How Old Was Daniel in the Lions' Den?",
+     "The Surprising Age of Daniel",
+     "Daniel's True Age in the Lions' Den"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Daniel in the Lions' Den: Faith in the Face of Death”."
+   },
+   {
+    "n": 2,
+    "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-short2.mp4",
+    "title": "Why the King Couldn't Save Daniel",
+    "description": "Why couldn't a powerful king simply change his own mind?\n\n▶ Full video: Daniel in the Lions' Den: Faith in the Face of Death\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #Daniel #History",
+    "titles": [
+     "Why the King Couldn't Save Daniel",
+     "The Trap of Persian Law",
+     "When a King Becomes Powerless"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Daniel in the Lions' Den: Faith in the Face of Death”."
+   },
+   {
+    "n": 3,
+    "file": "20261206-165755-daniel-in-the-lions-den-daniel-6-short3.mp4",
+    "title": "The Ancient Puzzle Hidden in Daniel",
+    "description": "Did you know the middle chapters of Daniel form an ancient poetic puzzle?\n\n▶ Full video: Daniel in the Lions' Den: Faith in the Face of Death\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #BibleStudy #BookOfDaniel #History",
+    "titles": [
+     "The Ancient Puzzle Hidden in Daniel",
+     "Discovering the Secret Structure of Daniel",
+     "The Amazing Literary Design of Daniel Chapters 2-7"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Daniel in the Lions' Den: Faith in the Face of Death”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
