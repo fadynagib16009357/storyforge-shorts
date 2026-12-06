@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.9-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -64,16 +64,23 @@
   "[2026-12-06T18:27:38+00:00] redo requested from plan: new research and script",
   "[2026-12-06T18:28:57+00:00] plan ready: 'قصة يوسف: من قاع الجب إلى عرش مصر', 7 chapters, 59 scenes, 1145 words, 3 Shorts",
   "[2026-12-06T18:30:58+00:00] 61 images ready",
-  "[2026-12-06T18:33:10+00:00] narration: 12.9 min at speed 1.15, 1145 timed words, voice ar-EG-ShakirNeural (piper)"
+  "[2026-12-06T18:33:10+00:00] narration: 12.9 min at speed 1.15, 1145 timed words, voice ar-EG-ShakirNeural (piper)",
+  "[2026-12-06T18:49:27+00:00] long video rendered in 877s: 1920x1080, 12.9 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "842080185"
+  "work": "842131634",
+  "long": {
+   "file": "20261206-173243-the-story-of-joseph-long.mp4",
+   "asset": "842129383",
+   "sha256": "7edcb30823f132aed674ad37eef8fae95ae70865fabbecb6497d5806932f3960",
+   "duration": 772.8
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T18:34:50+00:00",
+ "updated": "2026-12-06T18:49:31+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
@@ -1571,5 +1578,35 @@
    58
   ]
  },
- "tts_engine": "piper"
+ "tts_engine": "piper",
+ "chapters": [
+  [
+   0.0,
+   "القميص الملون والحلم البعيد"
+  ],
+  [
+   86.7,
+   "من حفرة البئر إلى عبودية مصر"
+  ],
+  [
+   200.1,
+   "الامتحان الصعب في بيت فوطيفار"
+  ],
+  [
+   332.1,
+   "تفسير الأحلام في السجن المظلم"
+  ],
+  [
+   422.9,
+   "من السجن إلى عرش الرجل الثاني"
+  ],
+  [
+   537.3,
+   "اللقاء الأول واختبار الإخوة"
+  ],
+  [
+   652.6,
+   "الدموع والاجتماع والعبرة الخالدة"
+  ]
+ ]
 }
