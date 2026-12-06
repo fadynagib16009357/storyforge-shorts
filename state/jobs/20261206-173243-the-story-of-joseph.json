@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.9-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {
   "qa_fix": 1
  },
@@ -98,7 +98,8 @@
   "[2026-12-06T19:24:04+00:00] Short 2 rendered: 56.0s — كيف تحول سجين مظلوم إلى حاكم مصر؟",
   "[2026-12-06T19:25:19+00:00] Short 3 rendered: 56.1s — لحظة لقاء يوسف بإخوته بعد سنوات الخيانة",
   "[2026-12-06T19:25:30+00:00] QA failed on the long video; re-narrating and re-rendering once: narration incomplete: 1145/1806 words timed",
-  "[2026-12-06T19:26:08+00:00] narration: 12.9 min at speed 1.15, 1145 timed words, voice ar-EG-ShakirNeural (piper)"
+  "[2026-12-06T19:26:08+00:00] narration: 12.9 min at speed 1.15, 1145 timed words, voice ar-EG-ShakirNeural (piper)",
+  "[2026-12-06T19:36:48+00:00] long video rendered in 583s: 1920x1080, 12.9 min"
  ],
  "assets": {
   "shorts": [
@@ -127,12 +128,18 @@
     "title": "لحظة لقاء يوسف بإخوته بعد سنوات الخيانة"
    }
   ],
-  "work": "842247574"
+  "work": "842281582",
+  "long": {
+   "file": "20261206-173243-the-story-of-joseph-long.mp4",
+   "asset": "842280021",
+   "sha256": "674ba7df5861f0678c9aefa3d0f8b35a54901c2ecc62e580f73f9dead8f2592b",
+   "duration": 771.2
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T19:27:06+00:00",
+ "updated": "2026-12-06T19:36:52+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
@@ -1637,27 +1644,27 @@
    "القميص الملون والحلم البعيد"
   ],
   [
-   86.7,
+   86.3,
    "من حفرة البئر إلى عبودية مصر"
   ],
   [
-   200.1,
+   199.2,
    "الامتحان الصعب في بيت فوطيفار"
   ],
   [
-   332.1,
+   330.9,
    "تفسير الأحلام في السجن المظلم"
   ],
   [
-   422.9,
+   421.2,
    "من السجن إلى عرش الرجل الثاني"
   ],
   [
-   537.3,
+   535.6,
    "اللقاء الأول واختبار الإخوة"
   ],
   [
-   652.6,
+   651.3,
    "الدموع والاجتماع والعبرة الخالدة"
   ]
  ],
