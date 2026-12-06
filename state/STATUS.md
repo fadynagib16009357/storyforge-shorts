@@ -1,8 +1,8 @@
 # StoryForge status
-Updated: 2026-12-06T02:20:45+00:00
+Updated: 2026-12-06T04:01:38+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
-- Queue: awaiting_approval: 5, ready: 9
+- Queue: awaiting_approval: 5, ready: 10
 - gemini:gemini-flash-latest paused until 2026-12-06T08:05:00+00:00 ({
   "error": {
     "code": 429,
@@ -34,5 +34,12 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-06T02:20:45+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-06T03:58:24+00:00] story rejected by quality gate: scene count 6
+[2026-12-06T03:58:41+00:00] producing 'The Night Shift Route' [emotional] voice=af_heart
+[2026-12-06T04:00:55+00:00] rendered 20261206-035841-the-night-shift-route.mp4: 46.6s 1080x1920 h264/aac in 90s
+[2026-12-06T04:01:08+00:00] story rejected by quality gate: word count 91
+[2026-12-06T04:01:25+00:00] story rejected by quality gate: quality 7.1 below bar
+[2026-12-06T04:01:29+00:00] story rejected by quality gate: word count 72
+[2026-12-06T04:01:38+00:00] story rejected by quality gate: word count 68
+[2026-12-06T04:01:38+00:00] could not get a new story this run: QualityRejected('could not produce a story that passed quality + originality checks')
 ```
