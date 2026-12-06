@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-06T20:25:08+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Recording the narration",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -34,16 +34,17 @@
   "[2026-12-06T20:25:58+00:00] Short 1 skipped: 65 words / 9 scenes",
   "[2026-12-06T20:25:58+00:00] Short 3 skipped: 57 words / 6 scenes",
   "[2026-12-06T20:25:58+00:00] plan ready: 'How Commodore Built the Best-Selling Computer of All Time', 7 chapters, 73 scenes, 1347 words, 1 Shorts",
-  "[2026-12-06T20:27:46+00:00] 61 images ready"
+  "[2026-12-06T20:27:46+00:00] 61 images ready",
+  "[2026-12-06T20:31:00+00:00] narration: 12.0 min at speed 1.00, 1347 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "842438698"
+  "work": "842450130"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T20:27:49+00:00",
+ "updated": "2026-12-06T20:31:04+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Commodore Built a Legend",
@@ -1261,5 +1262,6 @@
    70,
    72
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
