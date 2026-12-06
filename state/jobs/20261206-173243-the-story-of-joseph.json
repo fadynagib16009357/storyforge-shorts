@@ -16,12 +16,13 @@
  "auto": false,
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "status": "retrying",
+ "stage": "qa",
+ "progress": 88,
+ "detail": "'qa' failed; retrying in the next run",
  "attempts": {
-  "qa_fix": 1
+  "qa_fix": 1,
+  "qa": 1
  },
  "errors": [
   {
@@ -53,6 +54,11 @@
    "at": "2026-12-06T18:53:20+00:00",
    "stage": "shorts",
    "message": "shorts failed (attempt 3/3): QualityRejected('Short 1 narration too long (74.1s)')"
+  },
+  {
+   "at": "2026-12-06T19:36:58+00:00",
+   "stage": "qa",
+   "message": "qa failed (attempt 1/3): QualityRejected('QA failed: narration incomplete: 1145/1806 words timed')"
   }
  ],
  "warnings": [
@@ -99,7 +105,9 @@
   "[2026-12-06T19:25:19+00:00] Short 3 rendered: 56.1s — لحظة لقاء يوسف بإخوته بعد سنوات الخيانة",
   "[2026-12-06T19:25:30+00:00] QA failed on the long video; re-narrating and re-rendering once: narration incomplete: 1145/1806 words timed",
   "[2026-12-06T19:26:08+00:00] narration: 12.9 min at speed 1.15, 1145 timed words, voice ar-EG-ShakirNeural (piper)",
-  "[2026-12-06T19:36:48+00:00] long video rendered in 583s: 1920x1080, 12.9 min"
+  "[2026-12-06T19:36:48+00:00] long video rendered in 583s: 1920x1080, 12.9 min",
+  "[2026-12-06T19:36:54+00:00] thumbnail ready",
+  "[2026-12-06T19:36:58+00:00] qa failed (attempt 1/3): QualityRejected('QA failed: narration incomplete: 1145/1806 words timed')"
  ],
  "assets": {
   "shorts": [
@@ -128,7 +136,7 @@
     "title": "لحظة لقاء يوسف بإخوته بعد سنوات الخيانة"
    }
   ],
-  "work": "842281582",
+  "work": "842282061",
   "long": {
    "file": "20261206-173243-the-story-of-joseph-long.mp4",
    "asset": "842280021",
@@ -139,7 +147,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T19:36:52+00:00",
+ "updated": "2026-12-06T19:37:03+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
@@ -1680,7 +1688,7 @@
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
  "qa": {
-  "checked": "2026-12-06T19:25:25+00:00",
+  "checked": "2026-12-06T19:36:58+00:00",
   "long": [
    "narration incomplete: 1145/1806 words timed"
   ],
