@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-06T17:32:43+00:00",
  "status": "running",
- "stage": "images",
- "progress": 34,
- "detail": "Generating images: 40/61",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [
   {
@@ -62,16 +62,18 @@
   "[2026-12-06T17:57:51+00:00] restored saved work files from the previous run",
   "[2026-12-06T18:00:25+00:00] narrate failed (attempt 3/3): RuntimeError('Edge TTS failed for voice ar-EG-ShakirNeural: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting or blocking of your IP address; try again later, or use a different voice or network. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md')",
   "[2026-12-06T18:27:38+00:00] redo requested from plan: new research and script",
-  "[2026-12-06T18:28:57+00:00] plan ready: 'قصة يوسف: من قاع الجب إلى عرش مصر', 7 chapters, 59 scenes, 1145 words, 3 Shorts"
+  "[2026-12-06T18:28:57+00:00] plan ready: 'قصة يوسف: من قاع الجب إلى عرش مصر', 7 chapters, 59 scenes, 1145 words, 3 Shorts",
+  "[2026-12-06T18:30:58+00:00] 61 images ready",
+  "[2026-12-06T18:33:10+00:00] narration: 12.9 min at speed 1.15, 1145 timed words, voice ar-EG-ShakirNeural (piper)"
  ],
  "assets": {
   "shorts": [],
-  "work": "842067005"
+  "work": "842080185"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-06T18:30:19+00:00",
+ "updated": "2026-12-06T18:33:14+00:00",
  "plan": {
   "title": "قصة يوسف: من قاع الجب إلى عرش مصر",
   "logline": "تتبع قصة يوسف الصديق من الخيانة والاستعباد إلى السلطة والغفران، وكيف تدبر العناية الإلهية خيوط حياتنا وسط الابتلاءات.",
@@ -1568,5 +1570,6 @@
    57,
    58
   ]
- }
+ },
+ "tts_engine": "piper"
 }
