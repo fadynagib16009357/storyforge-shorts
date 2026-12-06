@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-05T22:24:03+00:00
+Updated: 2026-12-06T01:51:47+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 9
@@ -23,6 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **How Coca-Cola Accidentally Created New Coke to Fight Pepsi** — retrying · images · 30% — 'images' failed; retrying in the next run
 - **How Tupperware Conquered the American Kitchen** — done · done · 100% — Finished — see the related-video step for each Short
 - **What Happens to Your Body If You Plank Every Day for 30 Days?** — blocked · publish · 90% — Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.
 - **What Happens If You Take Creatine for 30 Days?** — blocked · publish · 90% — Body Decoded is not connected to YouTube yet (missing YT_REFRESH_TOKEN_BD secret). Videos are ready; press Retry after connecting.
@@ -30,16 +31,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **The Rise and Fall of Blockbuster Video** — done · done · 100% — Finished — see the related-video step for each Short
 - **The Story of Joseph** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard. Automatic public publishing starts once AUDIT_PASSED=true.
 - **David and Goliath (1 Samuel 17)** — done · done · 100% — Finished — see the related-video step for each Short
-- **The Story of Joseph** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-05T22:21:10+00:00] story rejected by quality gate: word count 73
-[2026-12-05T22:21:24+00:00] producing 'The Eighth Floor' [horror] voice=am_michael
-[2026-12-05T22:23:24+00:00] rendered 20261205-222124-the-eighth-floor.mp4: 49.1s 1080x1920 h264/aac in 76s
-[2026-12-05T22:23:35+00:00] story rejected by quality gate: word count 93
-[2026-12-05T22:23:49+00:00] story rejected by quality gate: quality 7.4 below bar
-[2026-12-05T22:23:57+00:00] story rejected by quality gate: word count 75
-[2026-12-05T22:24:03+00:00] story rejected by quality gate: word count 90
-[2026-12-05T22:24:03+00:00] could not get a new story this run: QualityRejected('could not produce a story that passed quality + originality checks')
+[2026-12-06T01:51:47+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
