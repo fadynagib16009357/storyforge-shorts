@@ -18,9 +18,9 @@
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,10 +29,21 @@
   "[2026-12-07T12:37:05+00:00] plan ready: 'The Science of Body Shape: What Actually Changes It', 7 chapters, 82 scenes, 1504 words, 3 Shorts",
   "[2026-12-07T12:39:00+00:00] 72 images ready",
   "[2026-12-07T12:44:57+00:00] narration: 11.5 min at speed 1.15, 1504 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-07T12:54:37+00:00] long video rendered in 508s: 1920x1080, 11.5 min"
+  "[2026-12-07T12:54:37+00:00] long video rendered in 508s: 1920x1080, 11.5 min",
+  "[2026-12-07T12:54:43+00:00] thumbnail ready",
+  "[2026-12-07T12:56:03+00:00] Short 1 rendered: 52.9s — Spot Reduction: Myth Busted"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-short1.mp4",
+    "asset": "845565359",
+    "sha256": "9451a83e43b381e574cafe8b675952d3a12f4e4b2625e5cda28994dcfa2fa4f9",
+    "n": 1,
+    "duration": 52.9,
+    "title": "Spot Reduction: Myth Busted"
+   }
+  ],
   "work": "845560504",
   "long": {
    "file": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-long.mp4",
@@ -44,7 +55,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T12:54:40+00:00",
+ "updated": "2026-12-07T12:56:03+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
@@ -1950,5 +1961,6 @@
    597.9,
    "What Works Realistically"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-121652-bo-how-to-get-your-ideal-body-shape-the/thumb.jpg"
 }
