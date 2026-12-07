@@ -17,9 +17,9 @@
  "script": "used/20261207-084324-costco-membership-machine.json",
  "created": "2026-12-07T08:43:24+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,10 +29,21 @@
   "[2026-12-07T08:43:26+00:00] plan ready: 'How Costco Really Makes Money (It's Not the Groceries)', 7 chapters, 82 scenes, 1542 words, 3 Shorts",
   "[2026-12-07T08:45:07+00:00] 61 images ready",
   "[2026-12-07T08:51:15+00:00] narration: 12.1 min at speed 1.00, 1542 timed words, voice am_michael (kokoro)",
-  "[2026-12-07T09:07:16+00:00] long video rendered in 868s: 1920x1080, 12.1 min"
+  "[2026-12-07T09:07:16+00:00] long video rendered in 868s: 1920x1080, 12.1 min",
+  "[2026-12-07T09:07:22+00:00] thumbnail ready",
+  "[2026-12-07T09:09:52+00:00] Short 1 rendered: 56.2s — Why Costco Won't Raise Its $1.50 Hot Dog"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-084324-mo-how-costco-really-makes-money-the-me-short1.mp4",
+    "asset": "844754979",
+    "sha256": "f6e040f04bd7c7d35ddd6a3082db9d5558b44a1fe3bab2193aa0b61422e8501e",
+    "n": 1,
+    "duration": 56.2,
+    "title": "Why Costco Won't Raise Its $1.50 Hot Dog"
+   }
+  ],
   "work": "844746183",
   "long": {
    "file": "20261207-084324-mo-how-costco-really-makes-money-the-me-long.mp4",
@@ -44,7 +55,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T09:07:20+00:00",
+ "updated": "2026-12-07T09:09:52+00:00",
  "plan": {
   "title": "How Costco Really Makes Money (It's Not the Groceries)",
   "logline": "An investigation into how a store that earns about three cents per dollar of sales turns a $65 card, a $1.50 hot dog and fewer than 4,000 products into one of retail's most loyal customer bases.",
@@ -1506,5 +1517,6 @@
    674.5,
    "Case Closed"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-084324-mo-how-costco-really-makes-money-the-me/thumb.jpg"
 }
