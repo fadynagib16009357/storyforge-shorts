@@ -18,24 +18,26 @@
  "first": false,
  "created": "2026-12-07T15:34:20+00:00",
  "status": "running",
- "stage": "images",
- "progress": 35,
- "detail": "Generating images: 48/70",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-07T15:34:20+00:00] job created for money-mechanics: The Fall of Nokia (business, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-07T16:46:29+00:00] plan ready: 'The Fall of Nokia: How a Giant Lost the Mobile Throne', 7 chapters, 82 scenes, 1551 words, 3 Shorts"
+  "[2026-12-07T16:46:29+00:00] plan ready: 'The Fall of Nokia: How a Giant Lost the Mobile Throne', 7 chapters, 82 scenes, 1551 words, 3 Shorts",
+  "[2026-12-07T16:48:41+00:00] 70 images ready",
+  "[2026-12-07T16:55:54+00:00] narration: 12.9 min at speed 1.15, 1551 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "846483554"
+  "work": "846520205"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T16:47:52+00:00",
+ "updated": "2026-12-07T16:55:58+00:00",
  "plan": {
   "title": "The Fall of Nokia: From Global Titan to Lost Giant",
   "logline": "How a Finnish powerhouse lost its throne to bureaucracy, missed trends, and a controversial deal with Microsoft.",
@@ -1851,5 +1853,6 @@
    "long_018.jpg",
    "long_062.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
