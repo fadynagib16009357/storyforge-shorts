@@ -40,8 +40,11 @@ When the list runs out, pick new topics using the rules above.
   Days", "Do This Every Day and Your Body Changes", "The Fastest Way to Burn Fat (It's Not Cardio)".
 - Say what training does with conviction ("your core gets stronger", "your grip improves"), no weak or
   repeated hedging.
-- Keep the specific claims true: no made-up numbers or exact guarantees like "lose 10 kg" or "guaranteed
-  six-pack"; the payoff must match what the research shows.
+- Promise results with "will" wherever research shows nearly everyone gets them when they stick to it:
+  "Do this every day for 30 days and your core WILL get stronger", "your grip WILL improve", "you WILL
+  last longer". Put that promise in the title, hook and Shorts.
+- Don't promise what depends on the person: exact kilos lost, a visible six-pack, a set amount of muscle
+  by a set date. For those, promise the change in direction ("you'll start burning more fat").
 
 ## Call to action (always)
 - Long video: the very last line is "Subscribe to build your body."
