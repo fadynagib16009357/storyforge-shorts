@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:07:36+00:00",
+ "updated": "2026-12-07T16:09:02+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -125,20 +125,22 @@
    "channel": "money-mechanics",
    "title": "How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit",
    "status": "running",
-   "stage": "thumbnail",
-   "progress": 70,
-   "detail": "Making the thumbnail",
+   "stage": "shorts",
+   "progress": 73,
+   "detail": "Rendering Short 1 of 3",
    "created": "2026-12-07T15:34:20+00:00",
-   "updated": "2026-12-07T16:07:36+00:00",
+   "updated": "2026-12-07T16:09:02+00:00",
    "publish": "auto",
    "shorts": 3,
    "long_minutes": 10,
-   "thumb": null,
+   "thumb": "state/jobs/20261207-153420-mo-auto/thumb.jpg",
    "long": null,
    "short_videos": [],
    "files": {
     "long": "20261207-153420-mo-auto-long.mp4",
-    "shorts": []
+    "shorts": [
+     "20261207-153420-mo-auto-short1.mp4"
+    ]
    },
    "errors": [],
    "warnings": [],
@@ -651,6 +653,55 @@
    "upload_kit": null
   },
   {
+   "id": "20261207-121652-bc-how-to-get-your-ideal-body-shape-the",
+   "topic": "How to Get Your Ideal Body Shape (the myths that stop you, and what really works)",
+   "profile": "fitness",
+   "channel": "body-decoded",
+   "title": "How to Get Your Ideal Body Shape (What Actually Works)",
+   "status": "queued",
+   "stage": "publish",
+   "progress": 90,
+   "detail": "Copy for Bible Chronicles (owner request): publishing",
+   "created": "2026-12-07T12:16:52+00:00",
+   "updated": "2026-12-07T15:22:39+00:00",
+   "publish": "public",
+   "shorts": 3,
+   "long_minutes": 10,
+   "thumb": "state/jobs/20261207-121652-bo-how-to-get-your-ideal-body-shape-the/thumb.jpg",
+   "long": null,
+   "short_videos": [],
+   "files": {
+    "long": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-long.mp4",
+    "shorts": [
+     "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-short1.mp4",
+     "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-short2.mp4",
+     "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-short3.mp4"
+    ]
+   },
+   "errors": [
+    {
+     "at": "2026-12-07T13:48:48+00:00",
+     "stage": "images",
+     "message": "images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (c227ae4f-0560-4ea6-8ee7-2ab6bf1846eb)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
+    }
+   ],
+   "warnings": [],
+   "qa": {
+    "checked": "2026-12-07T14:21:55+00:00",
+    "long": [],
+    "shorts": {
+     "1": [],
+     "2": [],
+     "3": []
+    },
+    "thumbnail": [],
+    "metadata": [],
+    "blocked": [],
+    "passed": true
+   },
+   "upload_kit": null
+  },
+  {
    "id": "20261207-113725-bo-what-happens-to-your-body-when-you-d",
    "topic": "What Happens to Your Body When You Do Push-Ups Every Day",
    "profile": "fitness",
@@ -1081,6 +1132,49 @@
      }
     ]
    }
+  },
+  {
+   "id": "20261207-084324-bc-what-happens-to-your-body-when-you-s",
+   "topic": "What happens to your body when you stop exercising (detraining timeline)",
+   "profile": "fitness",
+   "channel": "body-decoded",
+   "title": "What Happens to Your Body When You Stop Exercising",
+   "status": "queued",
+   "stage": "publish",
+   "progress": 90,
+   "detail": "Copy for Bible Chronicles (owner request): publishing",
+   "created": "2026-12-07T08:43:24+00:00",
+   "updated": "2026-12-07T15:22:35+00:00",
+   "publish": "public",
+   "shorts": 3,
+   "long_minutes": 10,
+   "thumb": "state/jobs/20261207-084324-bo-what-happens-to-your-body-when-you-s/thumb.jpg",
+   "long": null,
+   "short_videos": [],
+   "files": {
+    "long": "20261207-084324-bo-what-happens-to-your-body-when-you-s-long.mp4",
+    "shorts": [
+     "20261207-084324-bo-what-happens-to-your-body-when-you-s-short1.mp4",
+     "20261207-084324-bo-what-happens-to-your-body-when-you-s-short2.mp4",
+     "20261207-084324-bo-what-happens-to-your-body-when-you-s-short3.mp4"
+    ]
+   },
+   "errors": [],
+   "warnings": [],
+   "qa": {
+    "checked": "2026-12-07T14:49:47+00:00",
+    "long": [],
+    "shorts": {
+     "1": [],
+     "2": [],
+     "3": []
+    },
+    "thumbnail": [],
+    "metadata": [],
+    "blocked": [],
+    "passed": true
+   },
+   "upload_kit": null
   },
   {
    "id": "20261206-202508-mo-auto",
