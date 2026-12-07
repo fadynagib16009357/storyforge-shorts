@@ -190,8 +190,10 @@ def _preview_sheet(video, story_id, duration):
 
 # ======================= publishing =======================
 def publish_due():
-    from . import storage, youtube
+    from . import channels, storage, youtube
     if config.UPLOAD_MODE not in ("private", "public"):
+        return
+    if channels.uploads_blocked(channels.DEFAULT):  # this queue uploads to the default channel
         return
     if state.paused_until("youtube"):
         log(f"YouTube paused until {state.paused_until('youtube')}")

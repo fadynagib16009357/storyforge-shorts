@@ -55,6 +55,12 @@ def key_for_profile(profile):
     return DEFAULT
 
 
+def uploads_blocked(key):
+    """Channels the owner switched uploads off for: state/blocked_channels.json, e.g. ["bible-chronicles"]."""
+    from . import state
+    return (key or DEFAULT) in state.load("blocked_channels", [])
+
+
 def secret(key, name):
     """YT_REFRESH_TOKEN etc. for a channel. The refresh token never falls back to another channel's."""
     suffix = get(key)["secret_suffix"]

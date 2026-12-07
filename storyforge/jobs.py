@@ -960,6 +960,9 @@ def stage_publish(job, deadline):
     from . import channels
     ckey = job.get("channel") or channels.DEFAULT
     cconf = channels.get(ckey)
+    if channels.uploads_blocked(ckey):
+        job["status"], job["detail"] = "held", f"Uploads to {cconf['name']} are switched off by the owner"
+        raise _Hold()
     if not channels.connected(ckey):
         sfx = cconf["secret_suffix"]
         job["status"] = "blocked"
