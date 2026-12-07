@@ -16,18 +16,23 @@
  "auto": false,
  "script": "used/20261207-084324-myth_buster-muscle-soreness.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "images",
  "progress": 37,
  "detail": "'images' failed; retrying in the next run",
  "attempts": {
-  "images": 1
+  "images": 2
  },
  "errors": [
   {
    "at": "2026-12-07T09:18:37+00:00",
    "stage": "images",
    "message": "images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (ab45fc0f-f756-4495-822e-6572f6f5739c)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
+  },
+  {
+   "at": "2026-12-07T09:20:25+00:00",
+   "stage": "images",
+   "message": "images failed (attempt 2/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (caab34de-5fcd-414e-b6db-6b695f7b017f)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
   }
  ],
  "warnings": [],
@@ -36,16 +41,17 @@
   "[2026-12-07T09:16:35+00:00] using the hand-written production plan '5 Muscle Soreness Myths Science Has Busted' (seed)",
   "[2026-12-07T09:16:35+00:00] plan ready: '5 Muscle Soreness Myths Science Has Busted', 7 chapters, 88 scenes, 1306 words, 3 Shorts",
   "[2026-12-07T09:18:37+00:00] images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (ab45fc0f-f756-4495-822e-6572f6f5739c)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')",
-  "[2026-12-07T09:20:22+00:00] restored saved work files from the previous run"
+  "[2026-12-07T09:20:22+00:00] restored saved work files from the previous run",
+  "[2026-12-07T09:20:25+00:00] images failed (attempt 2/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (caab34de-5fcd-414e-b6db-6b695f7b017f)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
  ],
  "assets": {
   "shorts": [],
-  "work": "844785628"
+  "work": "844791737"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T09:20:22+00:00",
+ "updated": "2026-12-07T09:20:28+00:00",
  "plan": {
   "title": "5 Muscle Soreness Myths Science Has Busted",
   "logline": "Five things almost everyone believes about next-day muscle soreness, tested one by one against a Cochrane review and other evidence.",
