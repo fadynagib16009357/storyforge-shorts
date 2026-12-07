@@ -17,25 +17,27 @@
  "script": "used/20261207-084324-timeline-stop-exercising.json",
  "created": "2026-12-07T08:43:24+00:00",
  "status": "running",
- "stage": "images",
- "progress": 38,
- "detail": "Generating images: 48/61",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-07T08:43:24+00:00] job created for body-decoded: What happens to your body when you stop exercising (detraining timeline) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T10:13:29+00:00] using the hand-written production plan 'What Happens to Your Body When You Stop Exercising' (seed)",
-  "[2026-12-07T10:13:29+00:00] plan ready: 'What Happens to Your Body When You Stop Exercising', 7 chapters, 77 scenes, 1346 words, 3 Shorts"
+  "[2026-12-07T10:13:29+00:00] plan ready: 'What Happens to Your Body When You Stop Exercising', 7 chapters, 77 scenes, 1346 words, 3 Shorts",
+  "[2026-12-07T10:15:05+00:00] 61 images ready",
+  "[2026-12-07T10:17:44+00:00] narration: 9.5 min at speed 1.00, 1346 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "844981514"
+  "work": "844996477"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T10:14:45+00:00",
+ "updated": "2026-12-07T10:17:47+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Stop Exercising",
   "logline": "A timeline of detraining, from the first days to three months: your blood and blood-sugar control change first, your heart and mitochondria follow, and your strength holds on longest.",
@@ -1490,5 +1492,6 @@
    "long_049.jpg",
    "long_059.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
