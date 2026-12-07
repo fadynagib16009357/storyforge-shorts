@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T14:51:32+00:00",
- "status": "waiting",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -48,7 +48,10 @@
   "[2026-12-07T15:21:13+00:00] Short 2 uploaded: https://youtube.com/shorts/iLa7n3_vTIY (public). Related video: manual_required",
   "[2026-12-07T15:21:13+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/iLa7n3_vTIY/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save.",
   "[2026-12-07T15:21:19+00:00] Short 3 uploaded: https://youtube.com/shorts/alMiOR2nxnA (public). Related video: manual_required",
-  "[2026-12-07T15:21:19+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/alMiOR2nxnA/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save."
+  "[2026-12-07T15:21:19+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/alMiOR2nxnA/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save.",
+  "[2026-12-07T15:22:40+00:00] restored saved work files from the previous run",
+  "[2026-12-07T15:22:45+00:00] publishing verified: TvVRfYEupXA=public, u7qYqR6VLKs=public, iLa7n3_vTIY=public, alMiOR2nxnA=public",
+  "[2026-12-07T15:22:45+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -104,9 +107,9 @@
     "playlist": "Business Rivalries (عربي)",
     "comment_id": "UgznMNIFCSycal_cNMt4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -125,9 +128,9 @@
     "playlist": "Business Rivalries (عربي)",
     "comment_id": "Ugxs5EH_9N0bON_eU4F4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -146,9 +149,9 @@
     "playlist": "Business Rivalries (عربي)",
     "comment_id": "Ugy2G43DwCkN52-_Qx54AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -162,12 +165,12 @@
    "comment_id": "UgxM3ZQoXFG_v7_ECQp4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "uploaded",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
  "tts_engine": "piper",
- "updated": "2026-12-07T15:21:19+00:00",
+ "updated": "2026-12-07T15:22:45+00:00",
  "plan": {
   "title": "كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار",
   "logline": "قصة صعود نتفليكس وتحولها من خدمة تأجير أشرطة دي في دي بالبريد إلى إمبراطورية بث رقمية تبلغ قيمتها مئات مليارات الدولارات بينما سقطت منافستها الكبرى بلوكباستر",
@@ -1505,5 +1508,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
