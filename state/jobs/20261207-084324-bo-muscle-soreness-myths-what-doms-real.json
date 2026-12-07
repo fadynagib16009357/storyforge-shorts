@@ -16,10 +16,10 @@
  "auto": false,
  "script": "used/20261207-084324-myth_buster-muscle-soreness.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [
   {
@@ -33,7 +33,12 @@
    "message": "images failed (attempt 2/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (caab34de-5fcd-414e-b6db-6b695f7b017f)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/SxUCpRtlJY0/edit → 'Related video' → choose “5 Muscle Soreness Myths Science Has Busted” (https://youtu.be/sifQbx0DMCs) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-R8cYjA0uRI/edit → 'Related video' → choose “5 Muscle Soreness Myths Science Has Busted” (https://youtu.be/sifQbx0DMCs) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9fCudZNjuhE/edit → 'Related video' → choose “5 Muscle Soreness Myths Science Has Busted” (https://youtu.be/sifQbx0DMCs) → Save."
+ ],
  "log": [
   "[2026-12-07T08:43:24+00:00] job created for body-decoded: Muscle soreness myths: what DOMS really means (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T09:16:35+00:00] using the hand-written production plan '5 Muscle Soreness Myths Science Has Busted' (seed)",
@@ -48,7 +53,17 @@
   "[2026-12-07T09:38:45+00:00] thumbnail ready",
   "[2026-12-07T09:40:56+00:00] Short 1 rendered: 50.6s — Being Sore Doesn't Mean Your Workout Worked",
   "[2026-12-07T09:43:15+00:00] Short 2 rendered: 52.0s — Lactic Acid Isn't Why You're Sore",
-  "[2026-12-07T09:45:36+00:00] Short 3 rendered: 54.6s — Stretching Barely Changes Muscle Soreness"
+  "[2026-12-07T09:45:36+00:00] Short 3 rendered: 54.6s — Stretching Barely Changes Muscle Soreness",
+  "[2026-12-07T09:45:42+00:00] quality checks passed",
+  "[2026-12-07T09:45:45+00:00] long video uploaded: https://youtu.be/sifQbx0DMCs (public)",
+  "[2026-12-07T09:45:46+00:00] custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+  "[2026-12-07T09:45:48+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-07T09:45:52+00:00] Short 1 uploaded: https://youtube.com/shorts/SxUCpRtlJY0 (public). Related video: manual_required",
+  "[2026-12-07T09:45:52+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/SxUCpRtlJY0/edit → 'Related video' → choose “5 Muscle Soreness Myths Science Has Busted” (https://youtu.be/sifQbx0DMCs) → Save.",
+  "[2026-12-07T09:45:56+00:00] Short 2 uploaded: https://youtube.com/shorts/-R8cYjA0uRI (public). Related video: manual_required",
+  "[2026-12-07T09:45:56+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-R8cYjA0uRI/edit → 'Related video' → choose “5 Muscle Soreness Myths Science Has Busted” (https://youtu.be/sifQbx0DMCs) → Save.",
+  "[2026-12-07T09:45:59+00:00] Short 3 uploaded: https://youtube.com/shorts/9fCudZNjuhE (public). Related video: manual_required",
+  "[2026-12-07T09:45:59+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9fCudZNjuhE/edit → 'Related video' → choose “5 Muscle Soreness Myths Science Has Busted” (https://youtu.be/sifQbx0DMCs) → Save."
  ],
  "assets": {
   "shorts": [
@@ -77,7 +92,7 @@
     "title": "Stretching Barely Changes Muscle Soreness"
    }
   ],
-  "work": "844855483",
+  "work": "844880706",
   "long": {
    "file": "20261207-084324-bo-muscle-soreness-myths-what-doms-real-long.mp4",
    "asset": "844854208",
@@ -86,9 +101,86 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "SxUCpRtlJY0",
+    "url": "https://youtube.com/shorts/SxUCpRtlJY0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T09:45:51+00:00",
+    "title": "Being Sore Doesn't Mean Your Workout Worked",
+    "related": {
+     "status": "manual_required",
+     "short_id": "SxUCpRtlJY0",
+     "long_id": "sifQbx0DMCs",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/SxUCpRtlJY0/edit → 'Related video' → choose “5 Muscle Soreness Myths Science Has Busted” (https://youtu.be/sifQbx0DMCs) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgwqO5Ca7_afYOG95e14AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "-R8cYjA0uRI",
+    "url": "https://youtube.com/shorts/-R8cYjA0uRI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T09:45:55+00:00",
+    "title": "Lactic Acid Isn't Why You're Sore",
+    "related": {
+     "status": "manual_required",
+     "short_id": "-R8cYjA0uRI",
+     "long_id": "sifQbx0DMCs",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-R8cYjA0uRI/edit → 'Related video' → choose “5 Muscle Soreness Myths Science Has Busted” (https://youtu.be/sifQbx0DMCs) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgwyxtlfVnvbWrfXZmB4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "9fCudZNjuhE",
+    "url": "https://youtube.com/shorts/9fCudZNjuhE",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T09:45:58+00:00",
+    "title": "Stretching Barely Changes Muscle Soreness",
+    "related": {
+     "status": "manual_required",
+     "short_id": "9fCudZNjuhE",
+     "long_id": "sifQbx0DMCs",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9fCudZNjuhE/edit → 'Related video' → choose “5 Muscle Soreness Myths Science Has Busted” (https://youtu.be/sifQbx0DMCs) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgxmPiCa8f46BVa6EXR4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "sifQbx0DMCs",
+   "url": "https://youtu.be/sifQbx0DMCs",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T09:45:45+00:00",
+   "thumbnail": "not set: forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+   "comment_id": "Ugyqnb8K9FEcmcPbnVl4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-07T09:45:36+00:00",
+ "updated": "2026-12-07T09:45:59+00:00",
  "plan": {
   "title": "5 Muscle Soreness Myths Science Has Busted",
   "logline": "Five things almost everyone believes about next-day muscle soreness, tested one by one against a Cochrane review and other evidence.",
@@ -1684,5 +1776,82 @@
    "The Real Rule"
   ]
  ],
- "thumb_path": "state/jobs/20261207-084324-bo-muscle-soreness-myths-what-doms-real/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-084324-bo-muscle-soreness-myths-what-doms-real/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-07T09:45:41+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-084324-bo-muscle-soreness-myths-what-doms-real-long.mp4",
+   "title": "5 Muscle Soreness Myths Science Has Busted",
+   "description": "Sore means it worked? Lactic acid? Stretching as a cure? We test five common beliefs about delayed onset muscle soreness (DOMS) against a Cochrane review and other evidence. Educational only, not medical advice.\n\nChapters\n00:00 The Soreness Lie\n01:05 Myth 1: Sore Means It Worked\n02:39 Myth 2: Lactic Acid Makes You Sore\n04:00 Myth 3: Stretching Prevents Soreness\n05:40 Myth 4: Stretching Is the Best Fix\n06:55 Myth 5: Never Train a Sore Muscle\n08:03 The Real Rule\n\nSources\n• Cochrane: Stretching to prevent or reduce muscle soreness after exercise — https://www.cochrane.org/evidence/CD004577_stretching-prevent-or-reduce-muscle-soreness-after-exercise\n• Delayed onset muscle soreness (Wikipedia) — https://en.wikipedia.org/wiki/Delayed_onset_muscle_soreness\n• The evidence of conventional physiotherapeutic interventions after exercise-induced muscle damage (systematic review and meta-analysis) — https://recipp.ipp.pt/bitstreams/3f127d2a-6097-4259-91d6-b871c99de892/download\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\n#DOMS #FitnessMyths #ExerciseScience",
+   "tags": "doms, muscle soreness, delayed onset muscle soreness, lactic acid myth, stretching and soreness, repeated bout effect, fitness myths, massage for soreness, workout recovery, exercise science, sore after workout, training while sore, fitness, workout, human body, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-084324-bo-muscle-soreness-myths-what-doms-real/thumb.jpg",
+   "titles": [
+    "5 Muscle Soreness Myths Science Has Busted",
+    "Being Sore Doesn't Mean It Worked: 5 DOMS Myths",
+    "What Your Muscle Soreness Is Really Telling You"
+   ],
+   "pinned_comment": "Which of these five soreness myths did you believe before watching? And do you train through soreness or rest?",
+   "playlist": "Myths Busted"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-084324-bo-muscle-soreness-myths-what-doms-real-short1.mp4",
+    "title": "Being Sore Doesn't Mean Your Workout Worked",
+    "description": "Being sore doesn't mean your workout worked.\n\n▶ Full video: 5 Muscle Soreness Myths Science Has Busted\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #Fitness #DOMS",
+    "titles": [
+     "Being Sore Doesn't Mean Your Workout Worked",
+     "Soreness Is a Terrible Scoreboard",
+     "No Soreness, No Gains? Not So Fast"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “5 Muscle Soreness Myths Science Has Busted”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-084324-bo-muscle-soreness-myths-what-doms-real-short2.mp4",
+    "title": "Lactic Acid Isn't Why You're Sore",
+    "description": "That ache two days after leg day? It isn't lactic acid.\n\n▶ Full video: 5 Muscle Soreness Myths Science Has Busted\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #Fitness #ExerciseScience",
+    "titles": [
+     "Lactic Acid Isn't Why You're Sore",
+     "Why the Lactic Acid Myth Was Rejected",
+     "The Real Reason Leg Day Hurts Two Days Later"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “5 Muscle Soreness Myths Science Has Busted”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-084324-bo-muscle-soreness-myths-what-doms-real-short3.mp4",
+    "title": "Stretching Barely Changes Muscle Soreness",
+    "description": "Stretching barely changes how sore you get.\n\n▶ Full video: 5 Muscle Soreness Myths Science Has Busted\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #Stretching #DOMS",
+    "titles": [
+     "Stretching Barely Changes Muscle Soreness",
+     "12 Studies on Stretching and Soreness",
+     "Does Stretching Stop DOMS? The Data"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “5 Muscle Soreness Myths Science Has Busted”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
