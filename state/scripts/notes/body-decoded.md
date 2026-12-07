@@ -35,6 +35,14 @@ When the list runs out, pick new topics using the rules above.
 - Shorts: open with the payoff in plain words. Never open with bare numbers that need context
   ("12.3 versus 12.1" is bad).
 
+## Sound confident (owner wants titles and hooks that promise a payoff)
+- Titles, hooks and Shorts promise the viewer a clear payoff, in confident words: "Build a Real Core in 30
+  Days", "Do This Every Day and Your Body Changes", "The Fastest Way to Burn Fat (It's Not Cardio)".
+- Say what training does with conviction ("your core gets stronger", "your grip improves"), no weak or
+  repeated hedging.
+- Keep the specific claims true: no made-up numbers or exact guarantees like "lose 10 kg" or "guaranteed
+  six-pack"; the payoff must match what the research shows.
+
 ## Call to action (always)
 - Long video: the very last line is "Subscribe to build your body."
 - Every Short: the very last line is "Go watch the whole video, and subscribe to build your body."
