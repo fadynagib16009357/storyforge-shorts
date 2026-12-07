@@ -18,9 +18,9 @@
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.5-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -48,16 +48,23 @@
   "[2026-12-07T13:48:48+00:00] images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (c227ae4f-0560-4ea6-8ee7-2ab6bf1846eb)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')",
   "[2026-12-07T13:50:31+00:00] restored saved work files from the previous run",
   "[2026-12-07T13:50:57+00:00] 72 images ready",
-  "[2026-12-07T14:01:24+00:00] narration: 11.5 min at speed 1.15, 1504 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-07T14:01:24+00:00] narration: 11.5 min at speed 1.15, 1504 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-07T14:15:50+00:00] long video rendered in 763s: 1920x1080, 11.5 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "845815568"
+  "work": "845871787",
+  "long": {
+   "file": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-long.mp4",
+   "asset": "845869807",
+   "sha256": "f9969c6ffb793a2f86ce154ab3004807225305df6eb0acbfabd5d4777d60bf11",
+   "duration": 691.2
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T14:03:07+00:00",
+ "updated": "2026-12-07T14:15:54+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
