@@ -17,12 +17,20 @@
  "script": "",
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "publish",
- "progress": 94,
- "detail": "Copy for Bible Chronicles: publishing",
- "attempts": {},
- "errors": [],
+ "progress": 90,
+ "detail": "'publish' failed; retrying in the next run",
+ "attempts": {
+  "publish": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-07T19:08:29+00:00",
+   "stage": "publish",
+   "message": "publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
+  }
+ ],
  "warnings": [
   "chart dropped (value 95.0 not found in the research notes): Studies suggest that strength gains plateau faster with card",
   "Short 1 skipped: 67 words / 7 scenes",
@@ -31,7 +39,9 @@
  ],
  "log": [
   "[2026-12-07T19:06:59+00:00] copy of 20261207-121652-bo-cardio-before-vs-after-weight-traini to publish on Bible Chronicles (owner request)",
-  "[2026-12-07T19:08:17+00:00] restored saved work files from the previous run"
+  "[2026-12-07T19:08:17+00:00] restored saved work files from the previous run",
+  "[2026-12-07T19:08:29+00:00] long video uploaded: https://youtu.be/-TcIUrhn1Aw (public)",
+  "[2026-12-07T19:08:29+00:00] publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
  ],
  "assets": {
   "shorts": [
@@ -52,7 +62,7 @@
     "title": "Break Your Plateau By Flipping This"
    }
   ],
-  "work": "846994432",
+  "work": "847000553",
   "long": {
    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-long.mp4",
    "asset": "846981433",
@@ -61,9 +71,16 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "-TcIUrhn1Aw",
+   "url": "https://youtu.be/-TcIUrhn1Aw",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T19:08:29+00:00"
+  }
  },
- "updated": "2026-12-07T19:08:17+00:00",
+ "updated": "2026-12-07T19:08:33+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",

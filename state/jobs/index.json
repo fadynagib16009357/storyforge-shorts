@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:08:17+00:00",
+ "updated": "2026-12-07T19:08:33+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -1331,17 +1331,23 @@
    "profile": "fitness",
    "channel": "body-decoded",
    "title": "Should You Do Cardio Before or After Lifting?",
-   "status": "running",
+   "status": "retrying",
    "stage": "publish",
-   "progress": 94,
-   "detail": "Copy for Bible Chronicles: publishing",
+   "progress": 90,
+   "detail": "'publish' failed; retrying in the next run",
    "created": "2026-12-07T12:16:52+00:00",
-   "updated": "2026-12-07T19:08:17+00:00",
+   "updated": "2026-12-07T19:08:33+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
    "thumb": "state/jobs/20261207-121652-bo-cardio-before-vs-after-weight-traini/thumb.jpg",
-   "long": null,
+   "long": {
+    "video_id": "-TcIUrhn1Aw",
+    "url": "https://youtu.be/-TcIUrhn1Aw",
+    "privacy": "public",
+    "requested": "public",
+    "uploaded_at": "2026-12-07T19:08:29+00:00"
+   },
    "short_videos": [],
    "files": {
     "long": "20261207-121652-bo-cardio-before-vs-after-weight-traini-long.mp4",
@@ -1350,7 +1356,13 @@
      "20261207-121652-bo-cardio-before-vs-after-weight-traini-short2.mp4"
     ]
    },
-   "errors": [],
+   "errors": [
+    {
+     "at": "2026-12-07T19:08:29+00:00",
+     "stage": "publish",
+     "message": "publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
+    }
+   ],
    "warnings": [
     "chart dropped (value 95.0 not found in the research notes): Studies suggest that strength gains plateau faster with card",
     "Short 1 skipped: 67 words / 7 scenes",
