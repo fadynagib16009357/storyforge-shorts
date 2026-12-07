@@ -16,13 +16,11 @@
  "auto": false,
  "script": "used/20261207-084324-head_to_head-walking-vs-running.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 94,
- "detail": "Retrying the failed step",
- "attempts": {
-  "publish": 0
- },
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-07T10:09:08+00:00",
@@ -32,7 +30,9 @@
  ],
  "warnings": [
   "custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
-  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J5fnb7p9uFE/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save."
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J5fnb7p9uFE/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0mpKdTc0q8g/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Rr0lIM_804A/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save."
  ],
  "log": [
   "[2026-12-07T08:43:24+00:00] job created for body-decoded: Walking vs Running: What Each Really Does to Your Body (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -55,7 +55,11 @@
   "[2026-12-07T10:11:25+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J5fnb7p9uFE/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
   "[2026-12-07T10:11:28+00:00] Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)",
   "[2026-12-07T16:17:21+00:00] retry requested at stage publish",
-  "[2026-12-07T18:12:45+00:00] restored saved work files from the previous run"
+  "[2026-12-07T18:12:45+00:00] restored saved work files from the previous run",
+  "[2026-12-07T18:12:53+00:00] Short 2 uploaded: https://youtube.com/shorts/0mpKdTc0q8g (public). Related video: manual_required",
+  "[2026-12-07T18:12:53+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0mpKdTc0q8g/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
+  "[2026-12-07T18:12:58+00:00] Short 3 uploaded: https://youtube.com/shorts/Rr0lIM_804A (public). Related video: manual_required",
+  "[2026-12-07T18:12:58+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Rr0lIM_804A/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save."
  ],
  "assets": {
   "shorts": [
@@ -110,7 +114,52 @@
     },
     "playlist": "Muscle Science",
     "comment_id": "UgwpnT0v9E0fh_ZlL954AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 3,
+    "is_short": true
+   },
+   {
+    "n": 2,
+    "video_id": "0mpKdTc0q8g",
+    "url": "https://youtube.com/shorts/0mpKdTc0q8g",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T18:12:52+00:00",
+    "title": "Does Running Ruin Your Knees? The Numbers Say...",
+    "related": {
+     "status": "manual_required",
+     "short_id": "0mpKdTc0q8g",
+     "long_id": "czX1JG0xLqo",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0mpKdTc0q8g/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "Ugwae8OtgkcTNxPkW9x4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "Rr0lIM_804A",
+    "url": "https://youtube.com/shorts/Rr0lIM_804A",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T18:12:57+00:00",
+    "title": "How Little Running Does It Take? Less Than You Think",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Rr0lIM_804A",
+     "long_id": "czX1JG0xLqo",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Rr0lIM_804A/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgwyeqXOyT-k1WuNXHh4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
    }
   ],
   "long": {
@@ -122,10 +171,12 @@
    "thumbnail": "not set: forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
    "comment_id": "UgzvjcbE30M2thj1HDF4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "uploaded"
+   "captions": "uploaded",
+   "upload_status": "processed",
+   "views": 1
   }
  },
- "updated": "2026-12-07T18:12:45+00:00",
+ "updated": "2026-12-07T18:12:59+00:00",
  "plan": {
   "title": "Walking vs Running: What Each Really Does to Your Body",
   "logline": "A round-by-round comparison of walking and running, from muscles and heart health to lifespan, knees, injuries and time, showing they are the same medicine at different doses.",
@@ -1762,5 +1813,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Walking vs Running: What Each Really Does to Your Body”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
