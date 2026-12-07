@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:19:58+00:00",
+ "updated": "2026-12-07T16:20:14+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -1592,17 +1592,23 @@
    "profile": "fitness",
    "channel": "body-decoded",
    "title": "What Happens to Your Body When You Stop Exercising",
-   "status": "running",
+   "status": "retrying",
    "stage": "publish",
    "progress": 90,
-   "detail": "Copy for Bible Chronicles (owner request): publishing",
+   "detail": "'publish' failed; retrying in the next run",
    "created": "2026-12-07T08:43:24+00:00",
-   "updated": "2026-12-07T16:19:58+00:00",
+   "updated": "2026-12-07T16:20:14+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
    "thumb": "state/jobs/20261207-084324-bo-what-happens-to-your-body-when-you-s/thumb.jpg",
-   "long": null,
+   "long": {
+    "video_id": "lQBjQOrKbY4",
+    "url": "https://youtu.be/lQBjQOrKbY4",
+    "privacy": "public",
+    "requested": "public",
+    "uploaded_at": "2026-12-07T16:20:10+00:00"
+   },
    "short_videos": [],
    "files": {
     "long": "20261207-084324-bo-what-happens-to-your-body-when-you-s-long.mp4",
@@ -1612,7 +1618,13 @@
      "20261207-084324-bo-what-happens-to-your-body-when-you-s-short3.mp4"
     ]
    },
-   "errors": [],
+   "errors": [
+    {
+     "at": "2026-12-07T16:20:10+00:00",
+     "stage": "publish",
+     "message": "publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
+    }
+   ],
    "warnings": [],
    "qa": {
     "checked": "2026-12-07T14:49:47+00:00",

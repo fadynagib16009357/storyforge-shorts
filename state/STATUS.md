@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-07T16:17:52+00:00
+Updated: 2026-12-07T16:20:14+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,16 +23,16 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **The Fall of Nokia** — queued · plan · 0% — Waiting to start
-- **How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit** — retrying · publish · 90% — 'publish' failed; retrying in the next run
-- **Tupperware's Retail Disaster** — cancelled · plan · 0% — Cancelled by you
-- **The Fall of Nokia** — cancelled · plan · 2% — Cancelled by you
-- **Blockbuster vs Netflix** — done · done · 100% — Finished — see the related-video step for each Short
-- **What Happens to Your Body If You Stop Eating Sugar for 30 Days** — queued · plan · 0% — Waiting to start
-- **What Happens to Your Body If You Dead Hang Every Day for 30 Days** — queued · plan · 0% — Waiting to start
-- **How to Get Your Ideal Body Shape (the myths that stop you, and what really works)** — waiting · verify · 97% — YouTube is still processing 4 video(s)
+- **Your ideal body isn't built in a day, here's how to start** — queued · plan · 0% — Waiting to start
+- **Your dream physique starts with showing up** — queued · plan · 0% — Waiting to start
+- **What to focus on in the gym when you're starting from zero** — queued · plan · 0% — Waiting to start
+- **What to do when you feel like your progress has stalled** — queued · plan · 0% — Waiting to start
+- **What 3 gym sessions a week can look like** — queued · plan · 0% — Waiting to start
+- **Want more defined arms? Start with these moves** — queued · plan · 0% — Waiting to start
+- **Train for the body you want: a realistic weekly routine** — queued · plan · 0% — Waiting to start
+- **The small form fixes that can make your lifts feel better** — queued · plan · 0% — Waiting to start
 
 ## Last run log
 ```
-[2026-12-07T16:17:52+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-07T16:20:14+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
