@@ -35,14 +35,6 @@ When the list runs out, pick new topics using the rules above.
 - Shorts: open with the payoff in plain words. Never open with bare numbers that need context
   ("12.3 versus 12.1" is bad).
 
-## Never promise results (every video, every Short, every title)
-- Never promise or guarantee results: no "you WILL get abs / lose X kg / build muscle in 30 days". Titles,
-  thumbnails, hooks and Shorts too, not just the narration.
-- Say what tends to happen in studies, and that results depend on training history, nutrition, sleep,
-  genetics and consistency.
-- A title like "How to build a real core in a month" must be delivered as what a month of training can do,
-  not a promise.
-
 ## Call to action (always)
 - Long video: the very last line is "Subscribe to build your body."
 - Every Short: the very last line is "Go watch the whole video, and subscribe to build your body."

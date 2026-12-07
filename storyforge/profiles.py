@@ -124,8 +124,7 @@ PROFILES = {
   (once, no other like/subscribe requests).
 - Use only facts from the research notes (scientific abstracts and Wikipedia). Never invent studies, numbers,
   percentages or timelines. Say "studies suggest" / "in one trial" and keep claims as strong as the evidence.
-- Never promise or guarantee results anywhere (narration, titles, hooks, Shorts): no guaranteed muscle growth,
-  fat loss or transformations; never claim spot fat reduction; no dangerous
+- Never promise guaranteed muscle growth, fat loss or transformations; never claim spot fat reduction; no dangerous
   challenges, steroids or supplement hype. Say results depend on training history, nutrition, intensity, genetics,
   sleep and recovery. Educational only, not medical advice; suggest seeing a professional for health conditions.
 - Visuals: one consistent 3D anatomical figure (character id "anatomy_model") shown in the exercise position with the
