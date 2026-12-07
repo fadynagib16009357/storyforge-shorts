@@ -8,6 +8,7 @@ crashes and the 1-hour GitHub run limit and always resumes from the last finishe
 Stages: plan -> images -> narrate -> render_long -> thumbnail -> shorts -> qa -> publish -> verify -> done
 """
 import hashlib
+import copy
 import json
 import re
 import shutil
@@ -128,7 +129,7 @@ def log(job, msg, level="info"):
 DEFAULTS = {"topic": "The Story of Joseph", "profile": "bible", "language": "en-US", "long_minutes": 10,
             "shorts": 3, "short_seconds": 60, "visual_style": "cinematic", "voice": "", "publish": "auto",
             "use_seed": True, "passage": "", "channel": "", "spread": False, "auto": False, "script": "",
-            "first": False}  # first: make and publish this job before every other job
+            "first": False, "also_upload": ""}  # also_upload: a second channel that gets its own copy  # first: make and publish this job before every other job
 
 
 def clean_options(opts):
@@ -157,6 +158,7 @@ def clean_options(opts):
     o["spread"] = str(o["spread"]).lower() in ("true", "1", "yes")
     o["auto"] = str(o["auto"]).lower() in ("true", "1", "yes")
     o["first"] = str(o["first"]).lower() in ("true", "1", "yes")
+    o["also_upload"] = o["also_upload"] if o["also_upload"] in channels.CHANNELS and o["also_upload"] != o["channel"] else ""
     o["script"] = o["script"] if re.fullmatch(r"used/[\w.-]+\.json", str(o["script"])) else ""
     o["short_seconds"] = min(60, max(30, int(o["short_seconds"])))
     o["visual_style"] = o["visual_style"] if o["visual_style"] in profiles.VISUAL_STYLES else "cinematic"
@@ -199,6 +201,30 @@ def create(opts):
              f"{o['long_minutes'] or 'no'} long min, {o['shorts']} Shorts, publish={o['publish']})")
     save(job)
     return job
+
+
+def copy_for_channel(job, channel):
+    """Owner option also_upload: publish the same finished videos on a second channel (its own job, own uploads).
+    The copy reuses the original's stored files and skips that channel's upload block (the owner asked for it)."""
+    c = copy.deepcopy(job)
+    c["id"] = job["id"].replace(f"-{job['channel'][:2]}-", f"-{channel[:2]}-", 1)
+    if c["id"] == job["id"]:
+        c["id"] = job["id"] + "-" + channel[:2]
+    c.update({"upload_channel": channel, "override_block": True, "copy_of": job["id"], "first": True,
+              "publish": "public", "youtube": {"shorts": []}, "attempts": {}, "also_upload": "",
+              "stage": "publish", "status": "queued", "detail": f"Copy for {channels_name(channel)}: publishing"})
+    for k in ("retry_after", "verify_tries", "copied_to"):
+        c.pop(k, None)
+    c["log"] = []
+    log(c, f"copy of {job['id']} to publish on {channels_name(channel)} (owner request)")
+    save(c)
+    log(job, f"copy {c['id']} created for {channels_name(channel)}")
+    return c
+
+
+def channels_name(key):
+    from . import channels
+    return channels.get(key)["name"]
 
 
 def video_id_from(url):
@@ -1327,6 +1353,8 @@ def _run_one(job, deadline):
                 job["status"], job["detail"] = "retrying", f"'{stage}' failed; retrying in the next run"
             _checkpoint(job)
             return
+        if stage == "publish" and job.get("also_upload") and not job.get("copied_to"):
+            job["copied_to"] = copy_for_channel(job, job["also_upload"])["id"]
         nxt = STAGES[STAGES.index(stage) + 1]
         job["stage"] = nxt
         job["progress"] = PROGRESS[nxt]

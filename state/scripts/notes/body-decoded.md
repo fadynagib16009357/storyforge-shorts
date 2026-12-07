@@ -60,3 +60,9 @@ When the list runs out, pick new topics using the rules above.
 - Vary the place per chapter: modern gym at night, sunlit home studio, running track or park at golden hour, city
   rooftop at sunrise, kitchen for food scenes. Never locker rooms, showers or bedrooms.
 - Glowing 3D close-ups of muscle fibres, bones or organs are fine as occasional inserts.
+
+## Owner's beginner gym series (queued 2026-12-07, being made by the app; do not repeat these)
+Showing up for your dream physique; beginner gym plan; realistic weekly routine; starting from zero; legs and glutes
+exercises; defined arms moves; a routine you can stick to; stop changing your workout; 3 gym sessions a week; tracking
+progress beyond the scale; small form fixes; first month at the gym; 4-week strength plan; progress stalled; your
+ideal body isn't built in a day.
