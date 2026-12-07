@@ -17,20 +17,1454 @@
  "script": "used/20261207-084324-costco-membership-machine.json",
  "created": "2026-12-07T08:43:24+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "images",
+ "progress": 42,
+ "detail": "Generating images: 56/61",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-07T08:43:24+00:00] job created for money-mechanics: How Costco Really Makes Money: The Membership Behind the $1.50 Hot Dog (business, 10 long min, 3 Shorts, publish=auto)"
+  "[2026-12-07T08:43:24+00:00] job created for money-mechanics: How Costco Really Makes Money: The Membership Behind the $1.50 Hot Dog (business, 10 long min, 3 Shorts, publish=auto)",
+  "[2026-12-07T08:43:26+00:00] using the hand-written production plan 'How Costco Really Makes Money (It's Not the Groceries)' (seed)",
+  "[2026-12-07T08:43:26+00:00] plan ready: 'How Costco Really Makes Money (It's Not the Groceries)', 7 chapters, 82 scenes, 1542 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "844662295"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T08:43:24+00:00"
+ "updated": "2026-12-07T08:44:57+00:00",
+ "plan": {
+  "title": "How Costco Really Makes Money (It's Not the Groceries)",
+  "logline": "An investigation into how a store that earns about three cents per dollar of sales turns a $65 card, a $1.50 hot dog and fewer than 4,000 products into one of retail's most loyal customer bases.",
+  "source": "Costco annual reports and results releases, NPR, The Motley Fool, The Seattle Times",
+  "style_extra": "investigative mood: warm amber warehouse light against cool teal shadows, evidence-board details, bulk plain boxes, no logos or readable text anywhere",
+  "characters": [
+   {
+    "id": "shopper",
+    "name": "a warehouse shopper",
+    "look": "adult shopper always seen from behind or as a silhouette, no face visible, navy quilted jacket, grey knit beanie, pushing a large steel flatbed cart"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "The Puzzle",
+    "scenes": [
+     {
+      "text": "A hot dog and a soda for a dollar fifty. Costco has charged that price since the mid-1980s, and it still does.",
+      "visual": "close-up of a plain hot dog in a paper tray beside a paper soda cup on a steel food-court counter, warm light, shallow depth of field",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "Prices everywhere else have climbed for four decades. So how does a store that refuses to raise that price earn billions every year?",
+      "visual": "time-lapse feel of a busy checkout area in a huge warehouse store, shoppers as blurred silhouettes, no signs",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "In fiscal 2025, Costco rang up about 270 billion dollars in net sales. Its net income was about 8.1 billion.",
+      "visual": "a vast warehouse store interior with towering steel pallet racks stacked with plain bulk cardboard boxes, concrete floor, high industrial ceiling lights, no readable labels, seen from a high angle, tiny silhouettes pushing flatbed carts",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "That works out to roughly three cents of profit for every dollar that crosses the register.",
+      "visual": "three small copper coins resting on a crisp paper receipt with no readable , macro shot, dramatic side light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "Three cents is a thin cushion for any retailer. A few bad decisions on pricing, and it could disappear.",
+      "visual": "a single coin balanced on the edge of a steel shelf, shallow focus, moody teal light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "But there is a second line on the income statement. It's much smaller than sales, and it changes the whole picture.",
+      "visual": "hands of an analyst running a pen down a printed financial table, numbers blurred and unreadable, desk lamp glow",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Membership fees: about 5.3 billion dollars in fiscal 2025, paid before a single item was scanned.",
+      "visual": "a hand holding a blank plastic membership card up to the light at a warehouse entrance, no  on the card",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "Put the three numbers side by side and the puzzle becomes visible.",
+      "visual": "Put the three numbers side by side and the puzzle becomes visible.",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Net sales",
+        "Membership fees",
+        "Net income"
+       ],
+       "values": [
+        269.9,
+        5.3,
+        8.1
+       ],
+       "title": "Costco fiscal 2025 ($ billions)",
+       "unit": "$B",
+       "source": "Costco FY2025 results press release"
+      }
+     },
+     {
+      "text": "So here is the argument of this video. Costco isn't really a store that happens to charge a fee.",
+      "visual": "a silhouetted shopper from behind, standing at the threshold of a gigantic warehouse, light pouring in from the open doors",
+      "chars": [
+       "shopper"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "It's a club that sells memberships, and the warehouse exists to prove, visit after visit, that the card is worth renewing.",
+      "visual": "a vast warehouse store interior with towering steel pallet racks stacked with plain bulk cardboard boxes, concrete floor, high industrial ceiling lights, no readable labels, warm amber light, a single silhouette pushing a loaded flatbed cart down the main aisle",
+      "chars": [
+       "shopper"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Let's investigate it the way you would any mystery: one clue at a time, starting with the cheapest thing in the building.",
+      "visual": "a magnifying glass lying on a stainless steel counter next to a paper soda cup, cinematic still life",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     }
+    ]
+   },
+   {
+    "title": "Clue One: The Dollar-Fifty Hot Dog",
+    "scenes": [
+     {
+      "text": "The first clue is hiding in plain sight, at the food court near the exit.",
+      "visual": "a warehouse food court seen from a distance, stainless steel counters and red plastic tables, silhouettes queuing, no signs",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "According to NPR, the hot dog story goes back to a cart around 1984, and the dollar-fifty combo reached menus in the mid-1980s.",
+      "visual": "a vintage stainless steel hot dog cart in a parking lot at dusk, 1980s atmosphere, warm film grain",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Adjusted for inflation, NPR estimated in 2024 that the combo would cost closer to four dollars and forty cents.",
+      "visual": "two paper trays side by side, one with a single hot dog, the other empty with a question-mark shaped shadow, studio lighting",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Here is the real price, next to what inflation alone would suggest.",
+      "visual": "Here is the real price, next to what inflation alone would suggest.",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Costco price",
+        "Inflation-adjusted (NPR, 2024)"
+       ],
+       "values": [
+        1.5,
+        4.4
+       ],
+       "title": "Hot dog and soda combo ($)",
+       "unit": "$",
+       "source": "NPR, June 3, 2024"
+      }
+     },
+     {
+      "text": "The pressure to raise it was real. Former CEO Craig Jelinek recalled bringing the issue to co-founder Jim Sinegal.",
+      "visual": "two silhouetted executives from behind in a plain office, looking out a window over a parking lot, dusk light, no faces",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "In a 2018 interview, Jelinek remembered the answer as blunt: if you raise the effing hot dog, I will kill you. Figure it out.",
+      "visual": "a hand setting a single hot dog in a paper tray firmly down on a desk, dramatic side light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "So they figured it out. In 2008, Costco began operating its own hot dog factories instead of relying on an outside supplier.",
+      "visual": "a clean stainless steel food processing line in a modern factory, workers in white coats seen from behind, cool light",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "drone"
+     },
+     {
+      "text": "Owning production gave the company more control over the cost of the one item it had promised never to touch.",
+      "visual": "gloved hands inspecting a tray of sausages on a steel conveyor, macro shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And the volume is enormous. Costco said it sold nearly 200 million hot dog and soda combos in fiscal 2023 alone.",
+      "visual": "an endless row of hot dogs on a steel roller grill stretching into the distance, warm steam",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "In 2024, with prices rising almost everywhere, the company's finance chief told investors the dollar-fifty hot dog price was safe.",
+      "visual": "a silhouette at a podium from behind, facing a dark conference room with screens glowing, no",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The four ninety-nine rotisserie chicken was protected the same way, even as some other food court items went up in 2022.",
+      "visual": "rows of golden rotisserie chickens in clear plastic domes on a warehouse shelf, warm light, no labels",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Does the combo lose money? One hot dog cart maker estimates a dog with bun costs 45 to 80 cents, and a soda cup 10 to 20 cents.",
+      "visual": "a simple scale with a hot dog on one side and a stack of coins on the other, studio shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Those are general industry guesses, not Costco's numbers. Outside the company, nobody knows the exact margin.",
+      "visual": "a closed steel filing cabinet in a dim office, a thin line of light across it",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "But that's the wrong question. The hot dog isn't there to make money. It's there to make a promise.",
+      "visual": "a paper tray with a hot dog on an empty red food court table, a single beam of light, cinematic",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "A Forrester analyst framed it this way to NPR: Costco is effectively buying customers' loyalty with the price it won't charge.",
+      "visual": "a long line of shopping cart silhouettes stretching out of a warehouse door at sunrise",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And loyalty, as the next clues show, is the product Costco actually sells.",
+      "visual": "a silhouetted shopper's hand pushing a flatbed cart through big warehouse doors, backlit",
+      "chars": [
+       "shopper"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     }
+    ]
+   },
+   {
+    "title": "Clue Two: Fewer Choices on Purpose",
+    "scenes": [
+     {
+      "text": "The second clue is not what's on the shelves. It's what's missing.",
+      "visual": "a vast warehouse store interior with towering steel pallet racks stacked with plain bulk cardboard boxes, concrete floor, high industrial ceiling lights, no readable labels, wide symmetrical aisle, long stacks of identical boxes",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "In its annual report, Costco says it carries fewer than 4,000 active products per warehouse in its core business.",
+      "visual": "a single tall pallet rack filled with only a few kinds of large plain boxes, repeating in rows",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Instead of shelf after shelf of near-identical brands, shoppers often get one or two choices, usually in a giant size.",
+      "visual": "an oversized plain jar of peanuts next to a tiny one for scale on a concrete floor, playful still life, no labels",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Fewer products means each one sells in huge volume. And huge volume gives a buyer leverage when it negotiates with suppliers.",
+      "visual": "a forklift lifting a full pallet of plain boxes high into a rack, motion blur, industrial light",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "The buildings are part of the design. The average warehouse is about 147,000 square feet.",
+      "visual": "aerial view of a huge flat-roofed warehouse building surrounded by a vast parking lot at golden hour, no signs",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "wind"
+     },
+     {
+      "text": "Bare concrete, steel racks, and goods often sold straight from the pallets they arrived on.",
+      "visual": "low angle of a shrink-wrapped pallet on a concrete floor beneath tall steel racks, dramatic perspective",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Then there's the markup rule. Costco caps markups at about 14 percent on branded goods and 15 percent on its own label.",
+      "visual": "a price gun on a steel shelf next to a plain price tag with no readable , macro shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "That own label, Kirkland Signature, launched in 1995. Today it has more than 500 products.",
+      "visual": "neat rows of plain white generic packaged products on a shelf, uniform design, no logos or",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Those products are only about 12.5 percent of the assortment. But by one estimate, they brought in 23 percent of 2024 revenue.",
+      "visual": "a small stack of plain boxes casting a surprisingly large shadow on a warehouse floor, symbolic shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "A small slice of the shelf, punching far above its weight.",
+      "visual": "A small slice of the shelf, punching far above its weight.",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Share of assortment",
+        "Share of 2024 revenue"
+       ],
+       "values": [
+        12.5,
+        23.0
+       ],
+       "title": "Kirkland Signature share (%)",
+       "unit": "%",
+       "source": "The Motley Fool, Dec 5, 2025"
+      }
+     },
+     {
+      "text": "Put these clues together and a pattern appears. The small range, the bare buildings, the capped markups all push one way.",
+      "visual": "an investigation board with photos of warehouse aisles, pallets and a food tray connected by red string, no",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Down. Every one of them pushes the shelf price down, and squeezes the profit Costco can make on any single item.",
+      "visual": "a hand pressing down on a stack of coins on a steel shelf, close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "Which means the shelves were never designed to be the main profit engine. They were designed to be the evidence.",
+      "visual": "a vast warehouse store interior with towering steel pallet racks stacked with plain bulk cardboard boxes, concrete floor, high industrial ceiling lights, no readable labels, seen through a slightly open steel door, light spilling out",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Evidence of what? The answer is sitting in the shopper's wallet.",
+      "visual": "a leather wallet on a car seat with a blank plastic card sticking out, soft morning light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     }
+    ]
+   },
+   {
+    "title": "Clue Three: The Card in Your Wallet",
+    "scenes": [
+     {
+      "text": "To get past the door, you need a card. In the United States, the basic membership costs 65 dollars a year.",
+      "visual": "a silhouetted hand showing a blank card to a turnstile at a warehouse entrance, bright doorway light",
+      "chars": [
+       "shopper"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "At the end of fiscal 2025, Costco counted 81 million paid memberships, and about 145.2 million cardholders in total.",
+      "visual": "a sea of shopping cart silhouettes filling a giant parking lot at sunset, aerial view",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Two years earlier, there were 71 million paid memberships. That's ten million more households and businesses choosing to pay.",
+      "visual": "Two years earlier, there were 71 million paid memberships. That's ten million more households and businesses choosing to pay.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "FY2023",
+        "FY2024",
+        "FY2025"
+       ],
+       "values": [
+        71.0,
+        76.2,
+        81.0
+       ],
+       "title": "Paid memberships (millions)",
+       "unit": "M",
+       "source": "Costco FY2025 Form 10-K"
+      }
+     },
+     {
+      "text": "And they keep coming back. The renewal rate was 92.3 percent in the U.S. and Canada, and 89.8 percent worldwide.",
+      "visual": "a calendar page flipping in the wind on a warehouse office wall, no numbers visible, warm light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Think about what that means. Roughly nine out of ten members look at the fee every year and decide to pay it again.",
+      "visual": "nine identical plain cards fanned out on a table with one card set slightly apart, top-down shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Many businesses spend heavily to win customers back. Costco's members mostly renew on their own.",
+      "visual": "a lone shopping cart rolling back toward a warehouse entrance in soft evening light",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Now follow the money. Membership fees grew from about 3.88 billion dollars in fiscal 2021 to 5.32 billion in fiscal 2025.",
+      "visual": "Now follow the money. Membership fees grew from about 3.88 billion dollars in fiscal 2021 to 5.32 billion in fiscal 2025.",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "FY2021",
+        "FY2022",
+        "FY2023",
+        "FY2024",
+        "FY2025"
+       ],
+       "values": [
+        3877.0,
+        4224.0,
+        4580.0,
+        4828.0,
+        5323.0
+       ],
+       "title": "Costco membership fees ($ millions)",
+       "unit": "$M",
+       "source": "Costco fiscal-year results press releases"
+      }
+     },
+     {
+      "text": "Over the same years, net income rose from about 5 billion dollars to about 8.1 billion.",
+      "visual": "a steel staircase in a warehouse climbing upward into bright light, low angle",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here's the comparison that matters. In fiscal 2025, membership fees equaled about two-thirds of Costco's net income.",
+      "visual": "two stacks of coins on a dark table, one about two-thirds the height of the other, dramatic light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "To be fair, that isn't a perfect apples-to-apples number. Fees are counted before costs and taxes; net income is what's left after.",
+      "visual": "an apple and an orange side by side on a steel shelf in a warehouse, playful still life",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But it shows the shape of the business. Most of what Costco keeps lines up with what members pay just to walk in.",
+      "visual": "a silhouetted shopper walking through tall warehouse doors, long shadow on the floor",
+      "chars": [
+       "shopper"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Analysts often describe the fee as close to pure margin, because there's no product to stock, ship or discount behind it.",
+      "visual": "an empty pallet on a concrete floor under a spotlight, minimalist composition",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "So the warehouse has one real job: make that 65 dollars feel like the best bargain in the building.",
+      "visual": "a vast warehouse store interior with towering steel pallet racks stacked with plain bulk cardboard boxes, concrete floor, high industrial ceiling lights, no readable labels, warm golden light, shoppers as distant silhouettes",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Clue Four: The Upgrade and the Price Test",
+    "scenes": [
+     {
+      "text": "The fourth clue is a second, pricier card. Executive membership costs 130 dollars a year in the U.S.",
+      "visual": "two blank plastic cards on a dark surface, one matte grey and one glossy black, studio light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "It pays back a 2 percent reward on qualifying purchases, generally up to 1,250 dollars a year.",
+      "visual": "a hand dropping coins into a glass jar on a kitchen counter, warm morning light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "By the end of fiscal 2025, 38.7 million members had upgraded.",
+      "visual": "an aerial view of a long line of flatbed carts moving through a warehouse aisle, symmetrical",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And those members matter most. Executive members accounted for about 73.6 percent of Costco's worldwide net sales.",
+      "visual": "a heavily loaded flatbed cart with plain bulk boxes, seen from behind a silhouetted shopper",
+      "chars": [
+       "shopper"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "The design is quietly clever. The more you shop, the more the upgrade seems to pay for itself, so you keep shopping there.",
+      "visual": "a circular conveyor belt at a checkout carrying plain boxes in an endless loop, overhead shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Then, in September 2024, Costco ran a test of its own power. It raised the membership fees.",
+      "visual": "a hand turning a heavy dial on an old steel machine, close-up, dramatic light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "creak"
+     },
+     {
+      "text": "The basic card went from 60 to 65 dollars. The Executive card went from 120 to 130.",
+      "visual": "The basic card went from 60 to 65 dollars. The Executive card went from 120 to 130.",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Basic, before",
+        "Basic, after",
+        "Executive, before",
+        "Executive, after"
+       ],
+       "values": [
+        60.0,
+        65.0,
+        120.0,
+        130.0
+       ],
+       "title": "U.S. annual membership fee ($)",
+       "unit": "$",
+       "source": "The Seattle Times via The Spokesman-Review, Oct 17, 2025"
+      }
+     },
+     {
+      "text": "If the card were only a ticket to cheap groceries, you might expect people to walk away.",
+      "visual": "an empty shopping cart left alone in a vast parking lot under grey sky",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "wind"
+     },
+     {
+      "text": "Instead, membership fee income rose about 10 percent in fiscal 2025, helped by new sign-ups and the higher price.",
+      "visual": "a line of silhouettes entering a warehouse at opening time, morning sun behind them",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Total paid memberships still grew 6 percent that year.",
+      "visual": "a growing stack of blank plastic cards on a table, time-lapse feel",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "This part isn't finished. One analyst warned that renewal rates could tick down into 2026, and only future reports will show it.",
+      "visual": "a weather vane on top of a warehouse roof against stormy clouds",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "wind"
+     },
+     {
+      "text": "But so far, the result is clear. Members were asked to pay more, and most of them stayed.",
+      "visual": "a silhouetted shopper pushing a cart out into bright sunlight, backlit, hopeful",
+      "chars": [
+       "shopper"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "What Most People Miss",
+    "scenes": [
+     {
+      "text": "Here's what most people miss. The low prices and the fees aren't two separate strategies. They're one loop.",
+      "visual": "a glowing circular track painted on a warehouse concrete floor, seen from above",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "The fees bring in steady cash every year. That cash gives Costco room to keep markups low.",
+      "visual": "coins flowing in a slow stream along a steel chute, macro shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Low prices make the card feel worth it. So members renew, and the cash arrives again.",
+      "visual": "a revolving warehouse door turning slowly, silhouettes passing through, warm light",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "door"
+     },
+     {
+      "text": "Each turn of the loop can add members, and more members mean more buying power with suppliers.",
+      "visual": "a fleet of plain unbranded trucks lined up at loading docks of a giant warehouse at dawn",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "drone"
+     },
+     {
+      "text": "You can see the loop's other side in the numbers. The fees' share of net income has actually been shrinking.",
+      "visual": "You can see the loop's other side in the numbers. The fees' share of net income has actually been shrinking.",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "line",
+       "labels": [
+        "FY2021",
+        "FY2022",
+        "FY2023",
+        "FY2024",
+        "FY2025"
+       ],
+       "values": [
+        77.0,
+        72.0,
+        73.0,
+        66.0,
+        66.0
+       ],
+       "title": "Membership fees as % of net income",
+       "unit": "%",
+       "source": "Computed from Costco results press releases"
+      }
+     },
+     {
+      "text": "From about 77 percent in fiscal 2021 to about 66 percent in fiscal 2025. Fees grew, but the rest of the profit grew faster.",
+      "visual": "a steel scale slowly tipping as boxes are added to one side, warehouse background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "One reading: cheap prices pull in more volume, and the selling side of the business is now pulling more of its own weight.",
+      "visual": "a vast warehouse store interior with towering steel pallet racks stacked with plain bulk cardboard boxes, concrete floor, high industrial ceiling lights, no readable labels, busy, motion-blurred silhouettes and carts",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Plenty of subscription businesses today try to copy this. Charge for access, then make everything inside feel generous.",
+      "visual": "a smartphone on a table with a glowing blank screen next to a set of house keys and a blank card, no",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The hard part is the second half. Costco gives members proof they can see on every visit, at the register and at the food court.",
+      "visual": "a paper tray with a hot dog on a food court table near a window, warm afternoon light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "By the time of its fiscal 2025 results, that loop ran through 914 warehouses, including 629 in the U.S. and Puerto Rico.",
+      "visual": "night aerial view of a warehouse building glowing among highways and suburbs, cinematic",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "wind"
+     }
+    ]
+   },
+   {
+    "title": "Case Closed",
+    "scenes": [
+     {
+      "text": "So, case closed. Costco's dollar-fifty hot dog isn't a mystery. It's advertising for the card.",
+      "visual": "a hot dog in a paper tray on a table with a blank membership card resting beside it, spotlight",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "And the lesson travels far beyond warehouses. When a business sells something unusually cheap, ask what it's really charging for.",
+      "visual": "a silhouetted figure from behind looking at a wall of plain boxes, thoughtful mood",
+      "chars": [
+       "shopper"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Sometimes it's a fee. Sometimes it's your data. Sometimes it's simply your habit of coming back.",
+      "visual": "three objects on a table in a row: a blank card, a smartphone with a dark screen, and a set of keys, top-down",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "And if you're a member, do your own math. Add up what you actually save in a year, then compare it to the fee.",
+      "visual": "hands with a pencil and a calculator over a blank notebook at a kitchen table, warm light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "tick"
+     },
+     {
+      "text": "The card is only a bargain if your shopping makes it one. This is education, not financial advice.",
+      "visual": "a silhouetted shopper loading plain boxes into a car trunk at sunset in a warehouse parking lot",
+      "chars": [
+       "shopper"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now we want to hear from you: what's the one item that keeps you renewing, or made you cancel?",
+      "visual": "a vast warehouse store interior with towering steel pallet racks stacked with plain bulk cardboard boxes, concrete floor, high industrial ceiling lights, no readable labels, lights dimming one by one at closing time",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "power_down"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: How Costco makes money (sources listed in plan.sources)\n\n1) Costco FY2025 results press release (Sept 25, 2025), investor.costco.com. Consolidated statement of income, $ millions, 52 weeks ended Aug 31, 2025 vs Sept 1, 2024:\n- Net sales 269,912 (FY2024 249,625). \"Net sales for the fiscal year increased 8.1 percent, to $269.9 billion, from $249.6 billion last year.\" (about 270 billion)\n- Membership fees 5,323 (FY2024 4,828), i.e. $5.3 billion / 5.32 billion in FY2025.\n- Total revenue 275,235 (FY2024 254,453).\n- Net income 8,099 (FY2024 7,367): \"Net income for the fiscal year was $8.099 billion ... compared to $7.367 billion\" i.e. $8.1 billion.\n- \"Costco currently operates 914 warehouses, including 629 in the United States and Puerto Rico, 110 in Canada, 42 in Mexico...\"\n- Computed: net income / net sales = 8,099 / 269,912 = 3.0% (about three cents per dollar of sales).\n- Computed: membership fee growth FY2025 = 5,323 / 4,828 - 1 = 10.3% (about 10 percent).\n\n2) Costco FY2022 results press release: membership fees 4,224 (FY2022), 3,877 (FY2021) (3.88 billion); net income attributable to Costco 5,844 (FY2022), 5,007 (FY2021) (about 5 billion).\n3) Costco FY2023 results press release (53-week year): membership fees 4,580; net income attributable to Costco 6,292.\n- Computed membership fees as % of net income: FY2021 3,877/5,007 = 77%; FY2022 4,224/5,844 = 72%; FY2023 4,580/6,292 = 73%; FY2024 4,828/7,367 = 66%; FY2025 5,323/8,099 = 66% (about two-thirds). Note: fees are pre-cost, pre-tax revenue; net income is after costs and taxes, so this is a rough comparison. Motley Fool table (from Costco 2024 annual report) gives 73% (2022), 72% (2023), 66% (2024).\n\n4) Costco FY2025 Form 10-K (SEC):\n- Paid members (thousands): 81,000 (2025), 76,200 (2024), 71,000 (2023), i.e. 81, 76.2 and 71 million. Total cardholders 145,200 thousand (145.2 million) in 2025.\n- Executive members 38,700 thousand (38.7 million) in 2025.\n- \"Our member renewal rate was 92.3% in the U.S. and Canada and 89.8% worldwide at the end of 2025.\"\n- \"Our annual fee for these memberships is $65 in the U.S.\" Executive: additional $65 (total $130); \"2% reward on qualified purchases (generally up to a maximum reward of $1,250 per year)\".\n- Executive members represented \"approximately 73.6% of worldwide net sales in 2025\".\n- \"Our average warehouse space is approximately 147,000 square feet\". \"We carry less than 4,000 active stock keeping units (SKUs) per warehouse in our core warehouse business\".\n- Risk factors: \"Membership loyalty and growth are essential to our business.\"\n\n5) The Seattle Times via The Spokesman-Review (Oct 17, 2025): \"Since September 2024, individual members in the U.S. pay $65 per year, a $5 increase from past dues. Executive memberships have been $130 per year, up from $120.\" So basic 60 -> 65, Executive 120 -> 130. Total paid members up 6% in 2025 (7% in 2024). Membership fee revenue up 10% due to new sign-ups and fee increases. Mizuho analyst David Bellinger: management indicated this could lead to a downtick in renewal rates into 2026.\n\n6) NPR (June 3, 2024): hot dog cart origin around 1984; $1.50 combo hit menus in the mid-1980s; adjusted for inflation it \"would be closer to $4.40\". CFO Gary Millerchip: \"I also want to confirm the $1.50 hot dog price is safe.\" $4.99 rotisserie chicken remained immune; in 2022 Costco raised the chicken bake and 20-ounce sodas. Craig Jelinek recalled in a 2018 interview with 425 Business that Jim Sinegal said \"If you raise the effing hot dog, I will kill you.\" Nearly 200 million hot-dog-and-soda combos sold in fiscal 2023. Costco began operating its own hot dog factories in 2008. Forrester's Brendan Witcher: Costco is \"'buying' customers' loyalty for whatever price they are unwilling to charge above $1.50.\"\n\n7) The Motley Fool (Dec 5, 2025): \"Costco caps markups at 14% and 15% for non-Signature and Signature products.\" 90% renewal rates. Willy Dog (hot dog cart maker) estimate: hot dog with bun and condiments costs 45 to 80 cents; a cup of soda 10-20 cents (general estimate, not Costco data). In 2008 Costco stopped contracting Hebrew National and built its own meat-processing facilities. Jelinek 2018 quote: \"If you raise the [effing] hot dog, I will kill you. Figure it out.\" Kirkland Signature launched 1995; over 500 products, 12.5% of assortment; 23% of total 2024 revenue.\n\nChart values used: 269.9, 5.3, 8.1; 1.50, 4.40; 12.5, 23; 71, 76.2, 81; 3877, 4224, 4580, 4828, 5323; 60, 65, 120, 130; 77, 72, 73, 66, 66.\n",
+  "sources": [
+   {
+    "title": "Costco Wholesale Corporation Reports Fourth Quarter and Fiscal Year 2025 Operating Results",
+    "url": "https://investor.costco.com/news/news-details/2025/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Operating-Results/default.aspx"
+   },
+   {
+    "title": "Costco Form 10-K for fiscal year 2025 (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm"
+   },
+   {
+    "title": "Costco Reports Fourth Quarter and Fiscal Year 2022 Operating Results",
+    "url": "https://investor.costco.com/news/news-details/2022/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-And-Fiscal-Year-2022-Operating-Results-09-22-2022/default.aspx"
+   },
+   {
+    "title": "Costco Reports Fourth Quarter and Fiscal Year 2023 Operating Results",
+    "url": "https://investor.costco.com/news/news-details/2023/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2023-Operating-Results/default.aspx"
+   },
+   {
+    "title": "NPR: Costco hot dogs have cost $1.50 since the 1980s",
+    "url": "https://www.npr.org/2024/06/03/nx-s1-4990206/costco-hot-dog-price"
+   },
+   {
+    "title": "The Motley Fool: How Costco Makes Money, Despite $1.50 Hot Dog Combos",
+    "url": "https://www.fool.com/investing/2025/12/05/how-costco-makes-money-despite-150-hot-dog-combos"
+   },
+   {
+    "title": "The Spokesman-Review / Seattle Times: Costco tested members with higher fees",
+    "url": "https://www.spokesman.com/stories/2025/oct/17/costco-tested-members-with-higher-fees-the-results/"
+   }
+  ],
+  "thumbnail": {
+   "visual": "a single hot dog in a paper tray under a spotlight on a dark steel counter, a blank plastic membership card glowing behind it, teal and amber grade",
+   "text": "NOT THE GROCERIES",
+   "chars": []
+  },
+  "shorts_ideas": [
+   {
+    "angle": "The $1.50 hot dog Costco refuses to raise",
+    "hook": "Costco's hot dog combo has cost $1.50 since the mid-1980s."
+   },
+   {
+    "angle": "Membership fees equal about two-thirds of Costco's profit",
+    "hook": "Costco's membership fees equal about two-thirds of its net income."
+   },
+   {
+    "angle": "Costco raised its fees and members stayed",
+    "hook": "Costco raised its membership fee, and members mostly stayed."
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "The $1.50 hot dog Costco refuses to raise",
+    "scenes": [
+     {
+      "text": "Costco's hot dog combo has cost $1.50 since the mid-1980s.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "chime",
+      "beat": "hook",
+      "emphasis": [
+       "$1.50"
+      ],
+      "image_from": 0,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Adjusted for inflation, NPR estimated it would be about $4.40.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "$4.40"
+      ],
+      "image_from": 13,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Former CEO Craig Jelinek recalled asking co-founder Jim Sinegal about raising it.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 15,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The answer he remembered: if you raise the effing hot dog, I will kill you.",
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom",
+      "beat": "twist",
+      "emphasis": [
+       "KILL YOU"
+      ],
+      "image_from": 16,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "So in 2008, Costco started running its own hot dog factories.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "2008"
+      ],
+      "image_from": 17,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "It sold nearly 200 million combos in fiscal 2023 alone.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "200 MILLION"
+      ],
+      "image_from": 19,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The hot dog isn't there to make money.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [],
+      "image_from": 24,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "It's there to make the membership card feel worth paying for.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "MEMBERSHIP"
+      ],
+      "image_from": 41,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The full story of how Costco really makes money is on our channel.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 76,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Why Costco Won't Raise Its $1.50 Hot Dog",
+     "titles": [
+      "Why Costco Won't Raise Its $1.50 Hot Dog",
+      "The Hot Dog Price Costco Refuses to Touch",
+      "Costco's $1.50 Hot Dog Has a Secret Job"
+     ],
+     "best": 0,
+     "hook_line": "Costco's hot dog combo has cost $1.50 since the mid-1980s.",
+     "screen_hook": "Why it's still $1.50",
+     "hashtags": [
+      "#Shorts",
+      "#Costco",
+      "#BusinessStory"
+     ]
+    },
+    "img_keys": []
+   },
+   {
+    "n": 2,
+    "angle": "Membership fees equal about two-thirds of Costco's profit",
+    "scenes": [
+     {
+      "text": "Costco's membership fees equal about two-thirds of its net income.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "TWO-THIRDS"
+      ],
+      "image_from": 49,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "In fiscal 2025 it sold about 270 billion dollars of goods.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "$270B"
+      ],
+      "image_from": 2,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Net income was about 8.1 billion. Roughly three cents per dollar.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "3 CENTS"
+      ],
+      "image_from": 3,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "But members paid about 5.3 billion dollars in fees just to get in.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "$5.3B"
+      ],
+      "image_from": 6,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Renewal was 92.3 percent in the U.S. and Canada.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "92.3%"
+      ],
+      "image_from": 44,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Fees are counted before costs and taxes, so it's a rough comparison.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 50,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "But it shows the real product: the card, not the cart.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "THE CARD"
+      ],
+      "image_from": 40,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Cheap shelves exist to make that fee feel like a bargain.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 53,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The full breakdown is in our full video on the channel.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 66,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Costco's Real Product Isn't on the Shelves",
+     "titles": [
+      "Costco's Real Product Isn't on the Shelves",
+      "Where Costco's Profit Really Comes From",
+      "The Fee That Powers Costco"
+     ],
+     "best": 0,
+     "hook_line": "Costco's membership fees equal about two-thirds of its net income.",
+     "screen_hook": "The card is the product",
+     "hashtags": [
+      "#Shorts",
+      "#Costco",
+      "#HowTheyMakeMoney"
+     ]
+    },
+    "img_keys": []
+   },
+   {
+    "n": 3,
+    "angle": "Costco raised its fees and members stayed",
+    "scenes": [
+     {
+      "text": "Costco raised its membership fee, and members mostly stayed.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "creak",
+      "beat": "hook",
+      "emphasis": [
+       "STAYED"
+      ],
+      "image_from": 59,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "In September 2024, the basic card went from 60 to 65 dollars.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "$65"
+      ],
+      "image_from": 60,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Executive went from 120 to 130 dollars.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "$130"
+      ],
+      "image_from": 54,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "You'd expect people to walk away.",
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 61,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Instead, fee income rose about 10 percent in fiscal 2025.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "+10%"
+      ],
+      "image_from": 62,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Paid memberships still grew 6 percent, to 81 million.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "81 MILLION"
+      ],
+      "image_from": 42,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "One analyst warned renewals could dip into 2026, so watch this space.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 64,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The lesson: when customers feel they win every visit, price matters less.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "EVERY VISIT"
+      ],
+      "image_from": 74,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The full story is on our channel.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 65,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Costco Raised Its Fees. Members Stayed.",
+     "titles": [
+      "Costco Raised Its Fees. Members Stayed.",
+      "What Happened When Costco Raised the Fee",
+      "Costco Tested Its Members With a Price Hike"
+     ],
+     "best": 0,
+     "hook_line": "Costco raised its membership fee, and members mostly stayed.",
+     "screen_hook": "They raised the price. Then?",
+     "hashtags": [
+      "#Shorts",
+      "#Costco",
+      "#Pricing"
+     ]
+    },
+    "img_keys": []
+   }
+  ],
+  "yt": {
+   "title": "How Costco Really Makes Money (It's Not the Groceries)",
+   "titles": [
+    "How Costco Really Makes Money (It's Not the Groceries)",
+    "The $65 Card Behind Costco's $1.50 Hot Dog",
+    "Why Costco Can Sell So Cheap and Still Win"
+   ],
+   "best": 0,
+   "description_intro": "Costco keeps only about three cents of every sales dollar, yet it earned about $8.1 billion in fiscal 2025. We follow four clues, from the $1.50 hot dog to the 2024 fee increase, to show why the real product is the membership card. Education only, not financial advice.",
+   "tags": [
+    "costco",
+    "how costco makes money",
+    "costco membership",
+    "costco hot dog",
+    "costco business model",
+    "kirkland signature",
+    "membership business model",
+    "retail strategy",
+    "business stories",
+    "how companies make money",
+    "warehouse club",
+    "subscription economics",
+    "business",
+    "company history",
+    "entrepreneurship"
+   ],
+   "hashtags": [
+    "#Costco",
+    "#BusinessStory",
+    "#HowTheyMakeMoney"
+   ],
+   "pinned_comment": "Members: what's the one item that keeps you renewing, or the reason you cancelled? And do you think Costco should ever raise the hot dog price?",
+   "playlist": "How They Make Money"
+  },
+  "style": "cinematic corporate documentary still, dramatic lighting, shallow depth of field, rich teal and amber grade, premium editorial look, people only as silhouettes or from behind, no faces, no logos, no brand marks, no signs, no readable text or letters anywhere, investigative mood: warm amber warehouse light against cool teal shadows, evidence-board details, bulk plain boxes, no logos or readable text anywhere",
+  "voice": "am_michael",
+  "mood": "mystery",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated images and narration · not financial advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   17,
+   19,
+   20,
+   21,
+   21,
+   23,
+   24,
+   25,
+   25,
+   27,
+   28,
+   28,
+   30,
+   31,
+   32,
+   32,
+   34,
+   35,
+   36,
+   36,
+   38,
+   39,
+   39,
+   41,
+   42,
+   43,
+   43,
+   45,
+   46,
+   47,
+   47,
+   49,
+   50,
+   51,
+   51,
+   53,
+   54,
+   54,
+   56,
+   57,
+   58,
+   58,
+   60,
+   61,
+   62,
+   62,
+   64,
+   65,
+   66,
+   66,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   73,
+   75,
+   75,
+   75,
+   75,
+   75,
+   75,
+   81
+  ],
+  "chart_imgs": [
+   "long_007.jpg",
+   "long_014.jpg",
+   "long_036.jpg",
+   "long_043.jpg",
+   "long_047.jpg",
+   "long_060.jpg",
+   "long_070.jpg"
+  ]
+ }
 }
