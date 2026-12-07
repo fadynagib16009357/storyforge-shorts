@@ -193,6 +193,8 @@ def create(opts):
     job = {"id": jid, **o, "created": state.iso(), "status": "queued", "stage": "plan", "progress": 0,
            "detail": "Waiting to start", "attempts": {}, "errors": [], "warnings": [], "log": [],
            "assets": {"shorts": []}, "youtube": {"shorts": []}}
+    if lang.is_ar(o["language"]):
+        job["tts_engine"] = "piper"  # Edge TTS is unreachable from GitHub's runners: go straight to the Arabic Piper voice
     log(job, f"job created for {o['channel']}: {o['topic']} ({o['profile']}, "
              f"{o['long_minutes'] or 'no'} long min, {o['shorts']} Shorts, publish={o['publish']})")
     save(job)
@@ -911,8 +913,7 @@ def long_description(job):
     if job["profile"] == "bible":
         about.append(lang.s(job, "about_bible"))
     if job["profile"] == "business":
-        about.append("Charts are drawn from the figures in the sources listed. This video is for education and "
-                     "entertainment only and is not financial or investment advice.")
+        about.append(lang.s(job, "about_business"))
     parts.append(" ".join(about))
     if job["profile"] == "fitness":
         parts.append(FITNESS_CTA)
@@ -929,9 +930,9 @@ def short_description(job, sh, long_id):
     if job["profile"] == "bible":
         note += lang.s(job, "short_note_bible")
     if job["profile"] == "business":
-        note += " Educational only, not financial advice."
+        note += lang.s(job, "short_note_business")
         if plan.get("sources"):
-            note += " Source: " + plan["sources"][0]["title"]
+            note += lang.s(job, "source") + plan["sources"][0]["title"]
     parts.append(note)
     if job["profile"] == "fitness":
         parts.append(("Go watch the whole video, and s" + FITNESS_CTA[1:]) if long_id else FITNESS_CTA)
@@ -1014,9 +1015,10 @@ def stage_publish(job, deadline):
     def extras(vid, meta, rec):
         """Business channel: add to its playlist and post the pinned-comment suggestion (pinning is manual)."""
         if cconf.get("playlists") and meta.get("playlist") and not rec.get("playlist"):
-            pid = youtube.ensure_playlist(meta["playlist"], f"{meta['playlist']} — {cconf['name']}")
+            pname = meta["playlist"] + lang.s(job, "playlist_suffix")  # Arabic videos get their own playlists
+            pid = youtube.ensure_playlist(pname, f"{pname} — {cconf['name']}")
             if pid and youtube.add_to_playlist(pid, vid):
-                rec["playlist"] = meta["playlist"]
+                rec["playlist"] = pname
         if cconf.get("post_pinned_comment") and meta.get("pinned_comment") and not rec.get("comment_id"):
             cid = youtube.post_comment(vid, meta["pinned_comment"])
             if cid:
