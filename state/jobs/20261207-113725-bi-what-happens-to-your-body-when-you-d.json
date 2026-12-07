@@ -16,12 +16,20 @@
  "auto": false,
  "script": "",
  "created": "2026-12-07T11:37:25+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "publish",
- "progress": 96,
- "detail": "Copy for Bible Chronicles: publishing",
- "attempts": {},
- "errors": [],
+ "progress": 90,
+ "detail": "'publish' failed; retrying in the next run",
+ "attempts": {
+  "publish": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-07T18:42:11+00:00",
+   "stage": "publish",
+   "message": "publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
+  }
+ ],
  "warnings": [
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/xtyamL7zli4/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
   "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZYGp--VfS_g/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
@@ -29,7 +37,9 @@
  ],
  "log": [
   "[2026-12-07T18:40:14+00:00] copy of 20261207-113725-bo-what-happens-to-your-body-when-you-d to publish on Bible Chronicles (owner request)",
-  "[2026-12-07T18:41:53+00:00] restored saved work files from the previous run"
+  "[2026-12-07T18:41:53+00:00] restored saved work files from the previous run",
+  "[2026-12-07T18:42:11+00:00] long video uploaded: https://youtu.be/4hbSnCX0Wk4 (public)",
+  "[2026-12-07T18:42:11+00:00] publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
  ],
  "assets": {
   "shorts": [
@@ -58,7 +68,7 @@
     "title": "Why Form Matters More Than Push-Up Reps"
    }
   ],
-  "work": "846901720",
+  "work": "846910314",
   "long": {
    "file": "20261207-113725-bo-what-happens-to-your-body-when-you-d-long.mp4",
    "asset": "846883692",
@@ -67,9 +77,16 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "4hbSnCX0Wk4",
+   "url": "https://youtu.be/4hbSnCX0Wk4",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T18:42:11+00:00"
+  }
  },
- "updated": "2026-12-07T18:41:53+00:00",
+ "updated": "2026-12-07T18:42:14+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Do Push-Ups Every Day",
   "logline": "Discover how daily push-ups impact your upper body strength and endurance based on scientific research.",
