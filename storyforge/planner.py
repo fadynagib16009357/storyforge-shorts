@@ -254,7 +254,7 @@ def short(job, plan, k):
     index = [{"i": i, "text": (s.get("text") or s.get("scripture"))[:90]} for i, s in enumerate(all_scenes(plan))]
     if index:
         about = f'related to the long video "{plan["title"]}"'
-        ending = 'want the full story (e.g. "The full story is on our channel.")'
+        ending = profiles.get(job["profile"]).get("short_cta") or 'want the full story (e.g. "The full story is on our channel.")'
         context = f"Long-video scenes: {json.dumps(index, ensure_ascii=False)[:9000]}"
     else:  # Shorts-only job: no long video to point to
         about = f'about: {job["topic"]}'

@@ -134,6 +134,8 @@ PROFILES = {
         "tags": ["fitness", "workout", "human body", "exercise science", "muscle", "anatomy", "health"],
         "label_start": "", "label_end": "AI-generated visuals and narration · educational, not medical advice",
         "charts": True,
+        # Body Decoded call to action at the end of each Short that has a long video
+        "short_cta": 'watch the full video, ending with exactly: "Go watch the whole video, and subscribe to build your body."',
         "playlists": ["30-Day Challenges", "What Happens If...", "Muscle Science", "Nutrition & Supplements",
                       "Recovery & Sleep", "Myths Busted"],
     },

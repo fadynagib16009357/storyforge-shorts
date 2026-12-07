@@ -932,7 +932,7 @@ def short_description(job, sh, long_id):
             note += " Source: " + plan["sources"][0]["title"]
     parts.append(note)
     if job["profile"] == "fitness":
-        parts.append(FITNESS_CTA)
+        parts.append(("Go watch the whole video, and s" + FITNESS_CTA[1:]) if long_id else FITNESS_CTA)
     parts.append(" ".join(sh["yt"].get("hashtags", [])))
     return "\n\n".join(p for p in parts if p)
 
