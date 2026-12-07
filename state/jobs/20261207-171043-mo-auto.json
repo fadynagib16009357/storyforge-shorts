@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-07T17:10:43+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "2 Shorts already published today; the next one goes out Tue 14:00 UTC",
  "attempts": {},
  "errors": [
   {
@@ -43,7 +43,10 @@
   "[2026-12-07T18:01:56+00:00] Short 1 rendered: 52.1s — Why Zoë Coombs Marr Never Really Left The Weekly",
   "[2026-12-07T18:03:34+00:00] restored saved work files from the previous run",
   "[2026-12-07T18:05:20+00:00] Short 2 rendered: 43.3s — How The Weekly Survived Without a Live Audience",
-  "[2026-12-07T18:07:04+00:00] Short 3 rendered: 49.1s — Why The Weekly left Ripponlea in 2018"
+  "[2026-12-07T18:07:04+00:00] Short 3 rendered: 49.1s — Why The Weekly left Ripponlea in 2018",
+  "[2026-12-07T18:07:19+00:00] quality checks passed",
+  "[2026-12-07T18:07:29+00:00] long video uploaded: https://youtu.be/ZiCjlVRHOoU (public)",
+  "[2026-12-07T18:07:34+00:00] subtitles (CC) for the long video: uploaded"
  ],
  "assets": {
   "shorts": [
@@ -72,7 +75,7 @@
     "title": "Why The Weekly left Ripponlea in 2018"
    }
   ],
-  "work": "846767885",
+  "work": "846785135",
   "long": {
    "file": "20261207-171043-mo-auto-long.mp4",
    "asset": "846756827",
@@ -81,9 +84,20 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "ZiCjlVRHOoU",
+   "url": "https://youtu.be/ZiCjlVRHOoU",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T18:07:29+00:00",
+   "thumbnail": "set",
+   "comment_id": "UgyuCJI8iuhSmX0tGKt4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded"
+  }
  },
- "updated": "2026-12-07T18:07:04+00:00",
+ "updated": "2026-12-07T18:07:34+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Weekly With Charlie Pickering: Anatomy of an Australian Satire Institution",
@@ -1691,5 +1705,82 @@
    "A Decade of Satire"
   ]
  ],
- "thumb_path": "state/jobs/20261207-171043-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-171043-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-07T18:07:12+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-171043-mo-auto-long.mp4",
+   "title": "How KFC's Marketing Blunder Sparked a Chicken Shortage",
+   "description": "Discover how a single marketing miscalculation by a fast-food giant led to an unexpected nationwide shortage. Watch how the supply chain collapsed under the pressure of soaring demand.\n\nChapters\n00:00 The Launch of The Weekly\n01:42 Expansion and Season Two\n03:30 Bringing in Briggs for Season Three\n05:20 Timeslot Shifts and Departures\n06:43 Wellness Experts and Season Five\n08:08 Filming Through the Pandemic\n09:59 A Decade of Satire\n\nSources\n• Wikipedia: List of The Weekly with Charlie Pickering episodes — https://en.wikipedia.org/wiki/List_of_The_Weekly_with_Charlie_Pickering_episodes\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#Marketing #BusinessHistory #FastFood",
+   "tags": "KFC marketing blunder, chicken shortage, fast food history, business case study, marketing mistake, supply chain failure, corporate strategy, restaurant industry, brand crisis, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261207-171043-mo-auto/thumb.jpg",
+   "titles": [
+    "How KFC's Marketing Blunder Sparked a Chicken Shortage",
+    "The Marketing Mistake That Caused a Nationwide Chicken Shortage",
+    "When KFC's Promotion Triggered a Massive Chicken Shortage"
+   ],
+   "pinned_comment": "What is the biggest marketing blunder you have ever seen a major brand make? Let us know in the comments below!",
+   "playlist": "Marketing & Pricing"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-171043-mo-auto-short1.mp4",
+    "title": "Why Zoë Coombs Marr Never Really Left The Weekly",
+    "description": "A cast member gets ‘fired’ on day one and never leaves.\n\n▶ Full video: How KFC's Marketing Blunder Sparked a Chicken Shortage\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: List of The Weekly with Charlie Pickering episodes\n\n#Shorts #AustralianTV #TheWeekly #Comedy #ZoëCoombsMarr",
+    "titles": [
+     "Why Zoë Coombs Marr Never Really Left The Weekly",
+     "The ‘Fired’ Joke That Dominated Season 7",
+     "How a Fake Termination Became The Weekly’s Signature"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How KFC's Marketing Blunder Sparked a Chicken Shortage”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-171043-mo-auto-short2.mp4",
+    "title": "How The Weekly Survived Without a Live Audience",
+    "description": "Ever wonder how a comedy news show works when the studio is empty?\n\n▶ Full video: How KFC's Marketing Blunder Sparked a Chicken Shortage\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: List of The Weekly with Charlie Pickering episodes\n\n#Shorts #TheWeekly #COVID19 #TVProduction #Comedy",
+    "titles": [
+     "How The Weekly Survived Without a Live Audience",
+     "Pandemic Pivot: Filming The Weekly in an Empty Studio",
+     "No Laughter? The Weekly’s 2020 Production Secrets"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How KFC's Marketing Blunder Sparked a Chicken Shortage”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-171043-mo-auto-short3.mp4",
+    "title": "Why The Weekly left Ripponlea in 2018",
+    "description": "The Weekly emptied its iconic studio to keep the laughs louder.\n\n▶ Full video: How KFC's Marketing Blunder Sparked a Chicken Shortage\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: List of The Weekly with Charlie Pickering episodes\n\n#Shorts #TheWeekly #TVProduction #Australia",
+    "titles": [
+     "Why The Weekly left Ripponlea in 2018",
+     "The secret move behind The Weekly’s new studio",
+     "How a TV show packed up its audience for Southbank"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How KFC's Marketing Blunder Sparked a Chicken Shortage”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-08T14:00:00+00:00"
 }
