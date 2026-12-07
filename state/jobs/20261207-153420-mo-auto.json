@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T15:34:20+00:00",
- "status": "retrying",
+ "status": "waiting",
  "stage": "publish",
  "progress": 90,
- "detail": "'publish' failed; retrying in the next run",
+ "detail": "2 Shorts already published today; the next one goes out Tue 14:00 UTC",
  "attempts": {
   "publish": 1
  },
@@ -44,7 +44,10 @@
   "[2026-12-07T16:11:18+00:00] Short 2 rendered: 55.0s — The Courtroom Drama That Shocked McDonald's",
   "[2026-12-07T16:13:15+00:00] Short 3 rendered: 54.6s — How One Coffee Spill Made McDonald's Rethink All Products",
   "[2026-12-07T16:13:22+00:00] quality checks passed",
-  "[2026-12-07T16:13:22+00:00] publish failed (attempt 1/3): BrokenPipeError(32, 'Broken pipe')"
+  "[2026-12-07T16:13:22+00:00] publish failed (attempt 1/3): BrokenPipeError(32, 'Broken pipe')",
+  "[2026-12-07T16:27:25+00:00] restored saved work files from the previous run",
+  "[2026-12-07T16:27:33+00:00] long video uploaded: https://youtu.be/-o3X3OHTiR0 (public)",
+  "[2026-12-07T16:27:39+00:00] subtitles (CC) for the long video: uploaded"
  ],
  "assets": {
   "shorts": [
@@ -82,9 +85,20 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "-o3X3OHTiR0",
+   "url": "https://youtu.be/-o3X3OHTiR0",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T16:27:33+00:00",
+   "thumbnail": "set",
+   "comment_id": "Ugw310e10SJYNMCtpKp4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded"
+  }
  },
- "updated": "2026-12-07T16:13:25+00:00",
+ "updated": "2026-12-07T16:27:39+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How McDonald's Got Trapped in a Multi‑Million Dollar Coffee Lawsuit",
@@ -1864,5 +1878,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-08T14:00:00+00:00"
 }

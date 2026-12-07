@@ -17,10 +17,10 @@
  "script": "",
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -54,7 +54,9 @@
   "[2026-12-07T16:25:39+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/fe9aGDvSidc/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/4f8z2-N8ZEs) → Save.",
   "[2026-12-07T16:25:45+00:00] Short 3 uploaded: https://youtube.com/shorts/qwxQRiKgz1A (public). Related video: manual_required",
   "[2026-12-07T16:25:45+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qwxQRiKgz1A/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/4f8z2-N8ZEs) → Save.",
-  "[2026-12-07T16:27:14+00:00] restored saved work files from the previous run"
+  "[2026-12-07T16:27:14+00:00] restored saved work files from the previous run",
+  "[2026-12-07T16:27:21+00:00] publishing verified: 4f8z2-N8ZEs=public, 5TBSNLCMJd0=public, fe9aGDvSidc=public, qwxQRiKgz1A=public",
+  "[2026-12-07T16:27:21+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -107,7 +109,7 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/5TBSNLCMJd0/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/4f8z2-N8ZEs) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
     "is_short": true
    },
@@ -125,9 +127,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/fe9aGDvSidc/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/4f8z2-N8ZEs) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -143,9 +145,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qwxQRiKgz1A/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/4f8z2-N8ZEs) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -158,7 +160,7 @@
    "views": 0
   }
  },
- "updated": "2026-12-07T16:27:14+00:00",
+ "updated": "2026-12-07T16:27:21+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
@@ -2162,5 +2164,5 @@
  "upload_channel": "bible-chronicles",
  "override_block": true,
  "copy_of": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the",
- "verify_tries": 1
+ "verify_tries": 2
 }

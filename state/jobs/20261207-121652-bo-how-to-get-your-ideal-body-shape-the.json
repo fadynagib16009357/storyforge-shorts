@@ -17,10 +17,10 @@
  "script": "",
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "waiting",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -71,7 +71,10 @@
   "[2026-12-07T16:17:46+00:00] Short 2 uploaded: https://youtube.com/shorts/wWOfC-izgpA (public). Related video: manual_required",
   "[2026-12-07T16:17:46+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/wWOfC-izgpA/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save.",
   "[2026-12-07T16:17:52+00:00] Short 3 uploaded: https://youtube.com/shorts/vhkp4zrZNro (public). Related video: manual_required",
-  "[2026-12-07T16:17:52+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vhkp4zrZNro/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save."
+  "[2026-12-07T16:17:52+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vhkp4zrZNro/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save.",
+  "[2026-12-07T16:27:21+00:00] restored saved work files from the previous run",
+  "[2026-12-07T16:27:24+00:00] publishing verified: OgzIzUoK_Nw=public, 9XzCIw_nnfg=public, wWOfC-izgpA=public, vhkp4zrZNro=public",
+  "[2026-12-07T16:27:24+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -127,9 +130,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgwstUTdJP7ONqfKpBR4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -148,9 +151,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgybSF3Ud03yZnBtW6d4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -169,9 +172,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgzoaHQfS5kt9q1YJ0Z4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -185,11 +188,11 @@
    "comment_id": "UgzhO_CdSA-jgYghbNt4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "uploaded",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-07T16:17:52+00:00",
+ "updated": "2026-12-07T16:27:24+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
@@ -2190,5 +2193,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
