@@ -17,25 +17,27 @@
  "script": "used/20261207-084324-head_to_head-walking-vs-running.json",
  "created": "2026-12-07T08:43:24+00:00",
  "status": "running",
- "stage": "images",
- "progress": 42,
- "detail": "Generating images: 56/62",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-07T08:43:24+00:00] job created for body-decoded: Walking vs Running: What Each Really Does to Your Body (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T09:47:42+00:00] using the hand-written production plan 'Walking vs Running: What Each Really Does to Your Body' (seed)",
-  "[2026-12-07T09:47:42+00:00] plan ready: 'Walking vs Running: What Each Really Does to Your Body', 7 chapters, 77 scenes, 1282 words, 3 Shorts"
+  "[2026-12-07T09:47:42+00:00] plan ready: 'Walking vs Running: What Each Really Does to Your Body', 7 chapters, 77 scenes, 1282 words, 3 Shorts",
+  "[2026-12-07T09:49:15+00:00] 62 images ready",
+  "[2026-12-07T09:52:48+00:00] narration: 9.2 min at speed 1.00, 1282 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "844888101"
+  "work": "844905530"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T09:49:02+00:00",
+ "updated": "2026-12-07T09:52:51+00:00",
  "plan": {
   "title": "Walking vs Running: What Each Really Does to Your Body",
   "logline": "A round-by-round comparison of walking and running, from muscles and heart health to lifespan, knees, injuries and time, showing they are the same medicine at different doses.",
@@ -1564,5 +1566,6 @@
    "long_051.jpg",
    "long_057.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
