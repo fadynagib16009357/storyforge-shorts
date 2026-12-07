@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-07T13:10:13+00:00
+Updated: 2026-12-07T13:44:44+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -30,10 +30,10 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Crunches Won't Burn Belly Fat: Fitness Myths Science Has Busted** — queued · plan · 0% — Waiting to start
 - **Cold Shower vs Hot Shower: What Each Really Does to Your Body** — queued · plan · 0% — Waiting to start
 - **Cardio vs Weights: Which Actually Burns More Fat** — queued · plan · 0% — Waiting to start
-- **Cardio Before vs After Weight Training: Which Order Is Better** — queued · plan · 0% — Waiting to start
+- **Cardio Before vs After Weight Training: Which Order Is Better** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)
 - **What Happens to Your Body When You Do Push-Ups Every Day** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)
 
 ## Last run log
 ```
-[2026-12-07T13:10:13+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-07T13:44:44+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
