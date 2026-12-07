@@ -16,10 +16,10 @@
  "auto": false,
  "script": "used/20261207-084324-timeline-stop-exercising.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
+ "status": "waiting",
  "stage": "publish",
- "progress": 90,
- "detail": "'publish' failed; retrying in the next run",
+ "progress": 94,
+ "detail": "2 Shorts already published today; the next one goes out Tue 14:00 UTC",
  "attempts": {
   "publish": 1
  },
@@ -30,7 +30,10 @@
    "message": "publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Tp19UKMQ-58/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/lQBjQOrKbY4) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qUE4qAdJ9es/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/lQBjQOrKbY4) → Save."
+ ],
  "log": [
   "[2026-12-07T14:49:48+00:00] quality checks passed",
   "[2026-12-07T14:49:49+00:00] Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)",
@@ -39,7 +42,11 @@
   "[2026-12-07T16:19:58+00:00] restored saved work files from the previous run",
   "[2026-12-07T16:20:10+00:00] long video uploaded: https://youtu.be/lQBjQOrKbY4 (public)",
   "[2026-12-07T16:20:10+00:00] publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')",
-  "[2026-12-07T16:21:49+00:00] restored saved work files from the previous run"
+  "[2026-12-07T16:21:49+00:00] restored saved work files from the previous run",
+  "[2026-12-07T16:21:57+00:00] Short 1 uploaded: https://youtube.com/shorts/Tp19UKMQ-58 (public). Related video: manual_required",
+  "[2026-12-07T16:21:57+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Tp19UKMQ-58/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/lQBjQOrKbY4) → Save.",
+  "[2026-12-07T16:22:01+00:00] Short 2 uploaded: https://youtube.com/shorts/qUE4qAdJ9es (public). Related video: manual_required",
+  "[2026-12-07T16:22:01+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qUE4qAdJ9es/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/lQBjQOrKbY4) → Save."
  ],
  "assets": {
   "shorts": [
@@ -77,7 +84,38 @@
   }
  },
  "youtube": {
-  "shorts": [],
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "Tp19UKMQ-58",
+    "url": "https://youtube.com/shorts/Tp19UKMQ-58",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T16:21:57+00:00",
+    "title": "Stop Exercising and Your Blood Changes in Days",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Tp19UKMQ-58",
+     "long_id": "lQBjQOrKbY4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Tp19UKMQ-58/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/lQBjQOrKbY4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    }
+   },
+   {
+    "n": 2,
+    "video_id": "qUE4qAdJ9es",
+    "url": "https://youtube.com/shorts/qUE4qAdJ9es",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T16:22:01+00:00",
+    "title": "Why Strength Outlasts Stamina When You Stop",
+    "related": {
+     "status": "manual_required",
+     "short_id": "qUE4qAdJ9es",
+     "long_id": "lQBjQOrKbY4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qUE4qAdJ9es/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/lQBjQOrKbY4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    }
+   }
+  ],
   "long": {
    "video_id": "lQBjQOrKbY4",
    "url": "https://youtu.be/lQBjQOrKbY4",
@@ -86,7 +124,7 @@
    "uploaded_at": "2026-12-07T16:20:10+00:00"
   }
  },
- "updated": "2026-12-07T16:21:49+00:00",
+ "updated": "2026-12-07T16:22:01+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Stop Exercising",
   "logline": "A timeline of detraining, from the first days to three months: your blood and blood-sugar control change first, your heart and mitochondria follow, and your strength holds on longest.",
@@ -1731,5 +1769,6 @@
  "upload_channel": "bible-chronicles",
  "override_block": true,
  "copy_of": "20261207-084324-bo-what-happens-to-your-body-when-you-s",
- "first": true
+ "first": true,
+ "retry_after": "2026-12-08T14:00:00+00:00"
 }
