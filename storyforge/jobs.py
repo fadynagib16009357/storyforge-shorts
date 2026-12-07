@@ -958,7 +958,7 @@ def stage_publish(job, deadline):
         job["status"], job["detail"] = "waiting", "Uploads are paused (UPLOADS_PAUSED=true)"
         raise _Hold()
     from . import channels
-    ckey = job.get("channel") or channels.DEFAULT
+    ckey = job.get("upload_channel") or job.get("channel") or channels.DEFAULT  # upload_channel: owner override
     cconf = channels.get(ckey)
     if channels.uploads_blocked(ckey):
         job["status"], job["detail"] = "held", f"Uploads to {cconf['name']} are switched off by the owner"
@@ -1241,7 +1241,7 @@ def run_jobs(deadline):
 
 def run_one(job, deadline):
     from . import storage, youtube
-    youtube.use_channel(job.get("channel"))
+    youtube.use_channel(job.get("upload_channel") or job.get("channel"))  # files stay in the job channel's storage
     storage.use_channel(job.get("channel"))
     try:
         _run_one(job, deadline)
