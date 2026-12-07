@@ -37,7 +37,8 @@ CHANNELS = {
         "secret_suffix": "_BD", "release_tag": "body-decoded-queue",
         "release_name": "Body Decoded video queue (draft, private)", "state_suffix": "_body-decoded",
         "default_profile": "fitness", "profiles": ["fitness"],
-        "schedule": {"long_weekdays": [0, 2, 4], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 3},
+        # owner's target: 3 long videos + 9 Shorts every day (the daily script writer feeds 3 scripts a day)
+        "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 9},
         "playlists": True, "post_pinned_comment": True,
     }
 }

@@ -12,11 +12,13 @@ to `state/scripts/used/`. Files it cannot read go to `state/scripts/rejected/` w
 
 Channels (folder names): `bible-chronicles`, `money-mechanics`, `body-decoded`.
 
-**body-decoded** (fitness science, profile `fitness`) has its own rhythm:
-- Monday, Wednesday, Friday: a 10-minute video + 3 Shorts (as above).
-- Tuesday, Thursday: a **Shorts-only** script: `"long_minutes": 0`, `"chapters": []`, 6 Shorts on 6
-  different topics (each Short's scenes use `"image_from": null` and their own `visual`), `"topic"` = a short
-  theme such as "Fitness myths, week 50". The app publishes 3 Shorts a day for this channel.
+**body-decoded** (fitness science, profile `fitness`) has its own rhythm (owner's target: **3 videos + 9 Shorts
+every day**, 7 days a week):
+- Each daily run writes **three** scripts, each a 10-minute video + 3 Shorts (as above), on three different topics
+  in three different formats. The app publishes each long video right away and up to 9 Shorts a day for this channel.
+- A Shorts-only script (`"long_minutes": 0`, `"chapters": []`, 6 Shorts on 6 different topics, each Short's scenes
+  use `"image_from": null` and their own `visual`, `"topic"` = a short theme such as "Fitness myths, week 50") is
+  only for when the owner asks for one.
 - Research with scientific sources (systematic reviews, meta-analyses, sports-science and medical
   organisations; PubMed / Europe PMC) and list them in `sources`. Never invent studies, numbers or timelines;
   use broad stages ("first days", "after a few weeks") when evidence doesn't give exact timing.
