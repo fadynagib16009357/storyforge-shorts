@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:11:03+00:00",
+ "updated": "2026-12-07T10:11:31+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -217,18 +217,47 @@
    "profile": "fitness",
    "channel": "body-decoded",
    "title": "Walking vs Running: What Each Really Does to Your Body",
-   "status": "running",
+   "status": "waiting",
    "stage": "publish",
-   "progress": 90,
-   "detail": "'publish' failed; retrying in the next run",
+   "progress": 94,
+   "detail": "Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)",
    "created": "2026-12-07T08:43:24+00:00",
-   "updated": "2026-12-07T10:11:03+00:00",
+   "updated": "2026-12-07T10:11:31+00:00",
    "publish": "auto",
    "shorts": 3,
    "long_minutes": 10,
    "thumb": "state/jobs/20261207-084324-bo-walking-vs-running-what-each-really-/thumb.jpg",
-   "long": null,
-   "short_videos": [],
+   "long": {
+    "video_id": "czX1JG0xLqo",
+    "url": "https://youtu.be/czX1JG0xLqo",
+    "privacy": "public",
+    "requested": "public",
+    "uploaded_at": "2026-12-07T10:11:15+00:00",
+    "thumbnail": "not set: forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+    "comment_id": "UgzvjcbE30M2thj1HDF4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "captions": "uploaded"
+   },
+   "short_videos": [
+    {
+     "n": 1,
+     "video_id": "J5fnb7p9uFE",
+     "url": "https://youtube.com/shorts/J5fnb7p9uFE",
+     "privacy": "public",
+     "uploaded_at": "2026-12-07T10:11:24+00:00",
+     "title": "Walking Matched Running for This? Here's the Data",
+     "related": {
+      "status": "manual_required",
+      "short_id": "J5fnb7p9uFE",
+      "long_id": "czX1JG0xLqo",
+      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J5fnb7p9uFE/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
+      "doc": "https://support.google.com/youtube/answer/14075157"
+     },
+     "playlist": "Muscle Science",
+     "comment_id": "UgwpnT0v9E0fh_ZlL954AaABAg",
+     "pin": "posted; pin it in Studio (the API can't pin)"
+    }
+   ],
    "files": {
     "long": "20261207-084324-bo-walking-vs-running-what-each-really--long.mp4",
     "shorts": [
@@ -244,7 +273,10 @@
      "message": "publish failed (attempt 1/3): BrokenPipeError(32, 'Broken pipe')"
     }
    ],
-   "warnings": [],
+   "warnings": [
+    "custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+    "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J5fnb7p9uFE/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save."
+   ],
    "qa": {
     "checked": "2026-12-07T10:09:07+00:00",
     "long": [],

@@ -1,8 +1,9 @@
 # StoryForge status
-Updated: 2026-12-07T10:09:11+00:00
+Updated: 2026-12-07T10:11:31+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
+- youtube paused until 2026-12-08T10:11:28+00:00 (uploadLimitExceeded: The user has exceeded the number of videos they may upload.)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -17,7 +18,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 - **How Costco Really Makes Money: The Membership Behind the $1.50 Hot Dog** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Tue 14:00 UTC
 - **What happens to your body when you stop exercising (detraining timeline)** — queued · plan · 0% — Waiting to start
-- **Walking vs Running: What Each Really Does to Your Body** — retrying · publish · 90% — 'publish' failed; retrying in the next run
+- **Walking vs Running: What Each Really Does to Your Body** — waiting · publish · 94% — Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)
 - **Muscle soreness myths: what DOMS really means** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Apple Almost Went Bankrupt Before Microsoft Saved It** — done · done · 100% — Finished — see the related-video step for each Short
 - **The Story of Joseph** — done · done · 100% — Finished — see the related-video step for each Short
@@ -26,5 +27,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-07T10:09:11+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-07T10:11:31+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

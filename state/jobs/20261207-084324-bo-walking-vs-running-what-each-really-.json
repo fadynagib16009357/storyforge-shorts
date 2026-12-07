@@ -16,10 +16,10 @@
  "auto": false,
  "script": "used/20261207-084324-head_to_head-walking-vs-running.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
+ "status": "waiting",
  "stage": "publish",
- "progress": 90,
- "detail": "'publish' failed; retrying in the next run",
+ "progress": 94,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)",
  "attempts": {
   "publish": 1
  },
@@ -30,7 +30,10 @@
    "message": "publish failed (attempt 1/3): BrokenPipeError(32, 'Broken pipe')"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J5fnb7p9uFE/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save."
+ ],
  "log": [
   "[2026-12-07T08:43:24+00:00] job created for body-decoded: Walking vs Running: What Each Really Does to Your Body (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T09:47:42+00:00] using the hand-written production plan 'Walking vs Running: What Each Really Does to Your Body' (seed)",
@@ -44,7 +47,13 @@
   "[2026-12-07T10:09:03+00:00] Short 3 rendered: 55.6s — How Little Running Does It Take? Less Than You Think",
   "[2026-12-07T10:09:08+00:00] quality checks passed",
   "[2026-12-07T10:09:08+00:00] publish failed (attempt 1/3): BrokenPipeError(32, 'Broken pipe')",
-  "[2026-12-07T10:11:03+00:00] restored saved work files from the previous run"
+  "[2026-12-07T10:11:03+00:00] restored saved work files from the previous run",
+  "[2026-12-07T10:11:15+00:00] long video uploaded: https://youtu.be/czX1JG0xLqo (public)",
+  "[2026-12-07T10:11:16+00:00] custom thumbnail not set (forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+  "[2026-12-07T10:11:18+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-07T10:11:25+00:00] Short 1 uploaded: https://youtube.com/shorts/J5fnb7p9uFE (public). Related video: manual_required",
+  "[2026-12-07T10:11:25+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J5fnb7p9uFE/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
+  "[2026-12-07T10:11:28+00:00] Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -73,7 +82,7 @@
     "title": "How Little Running Does It Take? Less Than You Think"
    }
   ],
-  "work": "844965508",
+  "work": "844974188",
   "long": {
    "file": "20261207-084324-bo-walking-vs-running-what-each-really--long.mp4",
    "asset": "844942165",
@@ -82,9 +91,39 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "J5fnb7p9uFE",
+    "url": "https://youtube.com/shorts/J5fnb7p9uFE",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T10:11:24+00:00",
+    "title": "Walking Matched Running for This? Here's the Data",
+    "related": {
+     "status": "manual_required",
+     "short_id": "J5fnb7p9uFE",
+     "long_id": "czX1JG0xLqo",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J5fnb7p9uFE/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgwpnT0v9E0fh_ZlL954AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ],
+  "long": {
+   "video_id": "czX1JG0xLqo",
+   "url": "https://youtu.be/czX1JG0xLqo",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T10:11:15+00:00",
+   "thumbnail": "not set: forbidden: The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+   "comment_id": "UgzvjcbE30M2thj1HDF4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded"
+  }
  },
- "updated": "2026-12-07T10:11:03+00:00",
+ "updated": "2026-12-07T10:11:31+00:00",
  "plan": {
   "title": "Walking vs Running: What Each Really Does to Your Body",
   "logline": "A round-by-round comparison of walking and running, from muscles and heart health to lifespan, knees, injuries and time, showing they are the same medicine at different doses.",
@@ -1721,5 +1760,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Walking vs Running: What Each Really Does to Your Body”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-08T10:11:28+00:00"
 }
