@@ -17,9 +17,9 @@
  "script": "used/20261207-084324-costco-membership-machine.json",
  "created": "2026-12-07T08:43:24+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.1-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -28,16 +28,23 @@
   "[2026-12-07T08:43:26+00:00] using the hand-written production plan 'How Costco Really Makes Money (It's Not the Groceries)' (seed)",
   "[2026-12-07T08:43:26+00:00] plan ready: 'How Costco Really Makes Money (It's Not the Groceries)', 7 chapters, 82 scenes, 1542 words, 3 Shorts",
   "[2026-12-07T08:45:07+00:00] 61 images ready",
-  "[2026-12-07T08:51:15+00:00] narration: 12.1 min at speed 1.00, 1542 timed words, voice am_michael (kokoro)"
+  "[2026-12-07T08:51:15+00:00] narration: 12.1 min at speed 1.00, 1542 timed words, voice am_michael (kokoro)",
+  "[2026-12-07T09:07:16+00:00] long video rendered in 868s: 1920x1080, 12.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "844688352"
+  "work": "844746183",
+  "long": {
+   "file": "20261207-084324-mo-how-costco-really-makes-money-the-me-long.mp4",
+   "asset": "844744038",
+   "sha256": "d04f0347082edf23ca12ed32dbf9356dd181e5556d3e10343e20e1ed0c2afb0c",
+   "duration": 724.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T08:52:48+00:00",
+ "updated": "2026-12-07T09:07:20+00:00",
  "plan": {
   "title": "How Costco Really Makes Money (It's Not the Groceries)",
   "logline": "An investigation into how a store that earns about three cents per dollar of sales turns a $65 card, a $1.50 hot dog and fewer than 4,000 products into one of retail's most loyal customer bases.",
@@ -1469,5 +1476,35 @@
    "long_070.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Puzzle"
+  ],
+  [
+   95.7,
+   "Clue One: The Dollar-Fifty Hot Dog"
+  ],
+  [
+   243.0,
+   "Clue Two: Fewer Choices on Purpose"
+  ],
+  [
+   357.0,
+   "Clue Three: The Card in Your Wallet"
+  ],
+  [
+   481.8,
+   "Clue Four: The Upgrade and the Price Test"
+  ],
+  [
+   584.8,
+   "What Most People Miss"
+  ],
+  [
+   674.5,
+   "Case Closed"
+  ]
+ ]
 }
