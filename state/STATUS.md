@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-07T12:15:37+00:00
+Updated: 2026-12-07T12:56:09+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -24,16 +24,16 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **What Happens to Your Body If You Stop Eating Sugar for 30 Days** — queued · plan · 0% — Waiting to start
+- **What Happens to Your Body If You Dead Hang Every Day for 30 Days** — queued · plan · 0% — Waiting to start
+- **How to Get Your Ideal Body Shape (the myths that stop you, and what really works)** — waiting · shorts · 73% — Paused: not enough time left in this run for Short 2. Continues automatically in the next run.
+- **Crunches Won't Burn Belly Fat: Fitness Myths Science Has Busted** — queued · plan · 0% — Waiting to start
+- **Cold Shower vs Hot Shower: What Each Really Does to Your Body** — queued · plan · 0% — Waiting to start
+- **Cardio vs Weights: Which Actually Burns More Fat** — queued · plan · 0% — Waiting to start
+- **Cardio Before vs After Weight Training: Which Order Is Better** — queued · plan · 0% — Waiting to start
 - **What Happens to Your Body When You Do Push-Ups Every Day** — waiting · shorts · 73% — Paused: not enough time left in this run for Short 1. Continues automatically in the next run.
-- **How Costco Really Makes Money: The Membership Behind the $1.50 Hot Dog** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Tue 14:00 UTC
-- **What happens to your body when you stop exercising (detraining timeline)** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)
-- **Walking vs Running: What Each Really Does to Your Body** — waiting · publish · 94% — Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)
-- **Muscle soreness myths: what DOMS really means** — done · done · 100% — Finished — see the related-video step for each Short
-- **How Apple Almost Went Bankrupt Before Microsoft Saved It** — done · done · 100% — Finished — see the related-video step for each Short
-- **The Story of Joseph** — done · done · 100% — Finished — see the related-video step for each Short
-- **Daniel in the Lions' Den (Daniel 6)** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-07T12:15:37+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-07T12:56:09+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
