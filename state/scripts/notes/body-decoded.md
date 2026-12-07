@@ -18,7 +18,8 @@ stop exercising). They felt academic and slow. From now on, follow these notes i
 ## Topic list (use these first, in order, one per style per day; skip any already made)
 Already made or in production: plank 30 days, creatine 30 days, 100 push-ups, muscle soreness myths, walking vs
 running, stop exercising, push-ups every day, no sugar for 30 days, crunches/belly fat myths, cardio vs weights, dead hang 30 days, cold shower vs hot shower, cardio before vs after weights (so skip cold-shower topics for now).
-- timeline: walk 10,000 steps every day; sleep only 5 hours a night; quit alcohol for 30
+- timeline: OWNER PICK, do this first: "How to build a real core in a month" (what 30 days of core training
+  does: deep core vs six-pack muscles, honest about fat and visible abs, no guaranteed results); walk 10,000 steps every day; sleep only 5 hours a night; quit alcohol for 30
   days; squats every day; drink only water for 30 days.
 - myth_buster: sweating more doesn't mean more fat burned; eating late makes you fat; lifting makes women bulky;
   you must eat protein within 30 minutes; spot-reducing fat (arms, thighs).
