@@ -17,13 +17,11 @@
  "script": "",
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "Publishing as public",
- "attempts": {
-  "publish": 0
- },
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-07T13:48:48+00:00",
@@ -31,7 +29,11 @@
    "message": "images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (c227ae4f-0560-4ea6-8ee7-2ab6bf1846eb)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9XzCIw_nnfg/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/wWOfC-izgpA/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vhkp4zrZNro/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save."
+ ],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: How to Get Your Ideal Body Shape (the myths that stop you, and what really works) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T12:37:05+00:00] plan ready: 'The Science of Body Shape: What Actually Changes It', 7 chapters, 82 scenes, 1504 words, 3 Shorts",
@@ -61,7 +63,15 @@
   "[2026-12-07T15:22:35+00:00] retry requested at stage publish",
   "[2026-12-07T15:22:36+00:00] restored saved work files from the previous run",
   "[2026-12-07T16:17:21+00:00] publish requested (public)",
-  "[2026-12-07T16:17:21+00:00] restored saved work files from the previous run"
+  "[2026-12-07T16:17:21+00:00] restored saved work files from the previous run",
+  "[2026-12-07T16:17:33+00:00] long video uploaded: https://youtu.be/OgzIzUoK_Nw (public)",
+  "[2026-12-07T16:17:37+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-07T16:17:42+00:00] Short 1 uploaded: https://youtube.com/shorts/9XzCIw_nnfg (public). Related video: manual_required",
+  "[2026-12-07T16:17:42+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9XzCIw_nnfg/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save.",
+  "[2026-12-07T16:17:46+00:00] Short 2 uploaded: https://youtube.com/shorts/wWOfC-izgpA (public). Related video: manual_required",
+  "[2026-12-07T16:17:46+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/wWOfC-izgpA/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save.",
+  "[2026-12-07T16:17:52+00:00] Short 3 uploaded: https://youtube.com/shorts/vhkp4zrZNro (public). Related video: manual_required",
+  "[2026-12-07T16:17:52+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vhkp4zrZNro/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save."
  ],
  "assets": {
   "shorts": [
@@ -99,9 +109,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "9XzCIw_nnfg",
+    "url": "https://youtube.com/shorts/9XzCIw_nnfg",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T16:17:41+00:00",
+    "title": "Spot Reduction: Myth Busted",
+    "related": {
+     "status": "manual_required",
+     "short_id": "9XzCIw_nnfg",
+     "long_id": "OgzIzUoK_Nw",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9XzCIw_nnfg/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgwstUTdJP7ONqfKpBR4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "wWOfC-izgpA",
+    "url": "https://youtube.com/shorts/wWOfC-izgpA",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T16:17:45+00:00",
+    "title": "How Estrogen Shapes Your Hip Fat",
+    "related": {
+     "status": "manual_required",
+     "short_id": "wWOfC-izgpA",
+     "long_id": "OgzIzUoK_Nw",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/wWOfC-izgpA/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgybSF3Ud03yZnBtW6d4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "vhkp4zrZNro",
+    "url": "https://youtube.com/shorts/vhkp4zrZNro",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T16:17:50+00:00",
+    "title": "How Bones Set Your Body Shape",
+    "related": {
+     "status": "manual_required",
+     "short_id": "vhkp4zrZNro",
+     "long_id": "OgzIzUoK_Nw",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vhkp4zrZNro/edit → 'Related video' → choose “How to Get Your Ideal Body Shape (What Actually Works)” (https://youtu.be/OgzIzUoK_Nw) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgzoaHQfS5kt9q1YJ0Z4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "OgzIzUoK_Nw",
+   "url": "https://youtu.be/OgzIzUoK_Nw",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T16:17:33+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "UgzhO_CdSA-jgYghbNt4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-07T16:17:21+00:00",
+ "updated": "2026-12-07T16:17:52+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
@@ -2101,5 +2189,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How to Get Your Ideal Body Shape (What Actually Works)”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
