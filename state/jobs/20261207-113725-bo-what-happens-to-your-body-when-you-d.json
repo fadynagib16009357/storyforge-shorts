@@ -17,25 +17,26 @@
  "script": "",
  "created": "2026-12-07T11:37:25+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Recording the narration",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-07T11:37:25+00:00] job created for body-decoded: What Happens to Your Body When You Do Push-Ups Every Day (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T11:57:30+00:00] plan ready: 'What Happens to Your Body When You Do Push-Ups Every Day', 7 chapters, 70 scenes, 1345 words, 3 Shorts",
-  "[2026-12-07T11:59:11+00:00] 65 images ready"
+  "[2026-12-07T11:59:11+00:00] 65 images ready",
+  "[2026-12-07T12:03:47+00:00] narration: 11.0 min at speed 1.00, 1345 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "845351768"
+  "work": "845368952"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T11:59:13+00:00",
+ "updated": "2026-12-07T12:03:50+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Do Push-Ups Every Day",
   "logline": "Discover how daily push-ups impact your upper body strength and endurance based on scientific research.",
@@ -1621,5 +1622,6 @@
    67,
    69
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
