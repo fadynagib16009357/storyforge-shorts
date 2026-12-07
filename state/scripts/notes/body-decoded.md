@@ -21,7 +21,9 @@ running, stop exercising, push-ups every day, no sugar for 30 days, crunches/bel
 - timeline: OWNER PICK, do this first: "How to build a real core in a month" (what 30 days of core training
   does: deep core vs six-pack muscles, honest about fat and visible abs, no guaranteed results); walk 10,000 steps every day; sleep only 5 hours a night; quit alcohol for 30
   days; squats every day; drink only water for 30 days.
-- myth_buster: sweating more doesn't mean more fat burned; eating late makes you fat; lifting makes women bulky;
+- myth_buster: OWNER PICK, do this first: "How to Get Your Ideal Body Shape" told as the myths that keep people
+  from it (spot reduction, "toning", endless cardio, crash diets) and what really shapes a body (muscle you build +
+  body fat + genetics); healthy and positive, no extreme dieting or body shaming; sweating more doesn't mean more fat burned; eating late makes you fat; lifting makes women bulky;
   you must eat protein within 30 minutes; spot-reducing fat (arms, thighs).
 - head_to_head: OWNER PICK, do this first: "Slow-Twitch vs Fast-Twitch Muscle" (type 1 vs type 2 fibres,
   incl. 2a and 2x; what each does, how training shifts them, which you have more of); push-ups vs bench press; gym vs home workouts; intermittent fasting vs eating less; morning vs
