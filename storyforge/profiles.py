@@ -117,6 +117,9 @@ PROFILES = {
   titles; if evidence doesn't support exact timing, use broader stages ("first days", "after a few weeks").
 - Explain the anatomy involved, what the body does, realistic adaptations, benefits, limits, common mistakes,
   recovery and safe practical advice. End with what the habit cannot do alone and a question for viewers.
+- Open with the most surprising thing that happens to the viewer's body, said plainly in under 12 words; no slow
+  scene-setting. Talk to "you" in short, punchy sentences; each chapter opens with a new question and pays it off fast.
+  Hedge where the evidence needs it, but not in every line.
 - The channel's call to action is "Subscribe to build your body." Use it as the closing line of the final chapter
   (once, no other like/subscribe requests).
 - Use only facts from the research notes (scientific abstracts and Wikipedia). Never invent studies, numbers,
