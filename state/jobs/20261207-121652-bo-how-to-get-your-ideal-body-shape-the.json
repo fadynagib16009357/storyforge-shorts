@@ -17,12 +17,20 @@
  "script": "",
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "images",
- "progress": 41,
- "detail": "Generating images: 64/72",
- "attempts": {},
- "errors": [],
+ "progress": 42,
+ "detail": "'images' failed; retrying in the next run",
+ "attempts": {
+  "images": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-07T13:48:48+00:00",
+   "stage": "images",
+   "message": "images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (c227ae4f-0560-4ea6-8ee7-2ab6bf1846eb)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
+  }
+ ],
  "warnings": [],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: How to Get Your Ideal Body Shape (the myths that stop you, and what really works) (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -38,16 +46,17 @@
   "[2026-12-07T13:02:14+00:00] quality checks passed",
   "[2026-12-07T13:02:15+00:00] Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)",
   "[2026-12-07T13:45:59+00:00] redo requested from images",
-  "[2026-12-07T13:46:01+00:00] restored saved work files from the previous run"
+  "[2026-12-07T13:46:01+00:00] restored saved work files from the previous run",
+  "[2026-12-07T13:48:48+00:00] images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (c227ae4f-0560-4ea6-8ee7-2ab6bf1846eb)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
  ],
  "assets": {
   "shorts": [],
-  "work": "845587430"
+  "work": "845768410"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T13:48:42+00:00",
+ "updated": "2026-12-07T13:48:52+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
