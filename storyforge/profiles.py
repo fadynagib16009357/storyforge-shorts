@@ -127,17 +127,25 @@ PROFILES = {
 - Never promise guaranteed muscle growth, fat loss or transformations; never claim spot fat reduction; no dangerous
   challenges, steroids or supplement hype. Say results depend on training history, nutrition, intensity, genetics,
   sleep and recovery. Educational only, not medical advice; suggest seeing a professional for health conditions.
-- Visuals: photo-real fit athletes (character id "anatomy_model": a fit adult man or woman, fully clothed in modest
-  athletic wear) shown doing the exercise with correct technique, with a subtle glowing red-orange x-ray overlay on the
-  working muscles (arms, legs, back, shoulders, core; never on the chest of a woman). Vary the places: a modern gym at
-  night, a sunlit home studio, a running track or park at golden hour, a city rooftop at sunrise, a kitchen for food
-  scenes. Never locker rooms, showers or bedrooms. Close-ups of muscle fibres or organs are fine as glowing 3D inserts.
+- Visuals: one consistent 3D anatomical figure (character id "anatomy_model") shown in the exercise position with the
+  working muscles highlighted; cross-sections, muscle fibres, nerves and recovery visuals; correct technique.
 - Charts: only when the notes contain comparable numbers (e.g. results of a study), with the source.""",
         "research": ["papers", "wikipedia"], "clean_query": True,
-        "style": "cinematic photorealistic fitness photography, real fit athletic person fully clothed in modest modern "
-                 "athletic wear, dramatic warm key light with teal shadows, shallow depth of field, 85mm lens, crisp detail, "
-                 "subtle glowing red-orange x-ray overlay on the working muscles, premium sports-commercial look, "
-                 "no text, no logos",
+        "style": "photorealistic 3D anatomical render, muscular ecorche human figure, active muscles glowing red-orange, "
+                 "pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos",
+        # Owner 2026-12-08: Body Decoded keeps the 3D anatomy look; the copies published on another channel
+        # (also_upload) get their own images in this look (the photo-real athlete look of 2026-12-07).
+        "copy_looks": {
+            "bible-chronicles": {
+                "name": "Athlete",
+                "look": "a fit, healthy, natural-looking adult athlete with realistic proportions, fully clothed in "
+                        "modest dark athletic wear, confident expression",
+                "style": "cinematic photorealistic fitness photography, real fit athletic person fully clothed in modest "
+                         "modern athletic wear, dramatic warm key light with teal shadows, shallow depth of field, 85mm "
+                         "lens, crisp detail, subtle glowing red-orange x-ray overlay on the working muscles, premium "
+                         "sports-commercial look, no text, no logos",
+            },
+        },
         "voice": "am_fenrir", "short_voice": "am_fenrir", "mood": "energy", "category_id": "27",
         "tags": ["fitness", "workout", "human body", "exercise science", "muscle", "anatomy", "health"],
         "label_start": "", "label_end": "AI-generated visuals and narration · educational, not medical advice",

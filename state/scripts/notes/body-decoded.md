@@ -51,15 +51,12 @@ When the list runs out, pick new topics using the rules above.
 - Long video: the very last line is "Subscribe to build your body."
 - Every Short: the very last line is "Go watch the whole video, and subscribe to build your body."
 
-## Look (owner approved 2026-12-07; replaces the old red 3D anatomy figure)
-- The "anatomy_model" character is now a photo-real fit athlete (man or woman, whichever fits the scene), fully
-  clothed in modest athletic wear: "a fit, healthy, natural-looking adult athlete with realistic proportions, fully
-  clothed in modest dark athletic wear, confident expression". Not a 3D ecorche figure.
-- Each scene: the athlete doing the exercise, with a subtle glowing red-orange x-ray overlay on the working muscles
-  (arms, legs, back, shoulders, core; never on a woman's chest).
-- Vary the place per chapter: modern gym at night, sunlit home studio, running track or park at golden hour, city
-  rooftop at sunrise, kitchen for food scenes. Never locker rooms, showers or bedrooms.
-- Glowing 3D close-ups of muscle fibres, bones or organs are fine as occasional inserts.
+## Look (owner, 2026-12-08: back to the original look; the photo-real athlete look of 2026-12-07 is dropped)
+- The "anatomy_model" character is the 3D anatomical figure (muscular ecorche figure on a black background) with the
+  working muscles glowing red-orange, shown in the exercise position. Not a photo-real person.
+- Cross-sections, muscle fibres, nerves and recovery visuals as inserts.
+- Copies published on Bible Chronicles (also_upload) get their own images in the photo-real athlete look; the app
+  does that by itself (storyforge/profiles.py → fitness → copy_looks). Keep writing scenes for the 3D figure.
 
 ## Owner's beginner gym series (queued 2026-12-07, being made by the app; do not repeat these)
 Showing up for your dream physique; beginner gym plan; realistic weekly routine; starting from zero; legs and glutes

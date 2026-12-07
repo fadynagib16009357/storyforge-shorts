@@ -216,10 +216,51 @@ def copy_for_channel(job, channel):
     for k in ("retry_after", "verify_tries", "copied_to"):
         c.pop(k, None)
     c["log"] = []
-    log(c, f"copy of {job['id']} to publish on {channels_name(channel)} (owner request)")
+    look = (profiles.get(job["profile"]).get("copy_looks") or {}).get(channel)
+    if look and c.get("plan"):
+        apply_copy_look(c, look)
+    log(c, f"copy of {job['id']} to publish on {channels_name(channel)} (owner request)"
+           + ("; own images in that channel's look" if look and c.get("plan") else ""))
     save(c)
     log(job, f"copy {c['id']} created for {channels_name(channel)}")
     return c
+
+
+_FIGURE_WORDS = re.compile(
+    r"(?:\b(?:the|a|an) )?(?:(?:semi-transparent|transparent|clean|clear|detailed|photorealistic|glowing|neutral-toned) )*"
+    r"(?:(?:3D )?anatom(?:ical|y) (?:(?:muscular|human) )*(?:figure|model|render|body)(?:'s)?"
+    r"|(?:muscular )?ecorche(?: human)?(?: figure)?|anatomy_model)", re.I)
+
+
+def apply_copy_look(c, look):
+    """Give a copy job its own images in another look (profile copy_looks): same script and narration text,
+    new image prompts, then re-make everything from the images step."""
+    plan = c["plan"]
+    extra = plan.get("style_extra", "")
+    plan["style"] = look["style"] + (f", {extra}" if extra else "")
+    for ch in plan.get("characters", []):
+        ch["name"], ch["look"] = look.get("name", ch.get("name", "")), look["look"]
+
+    def walk(o):
+        if isinstance(o, dict):
+            if isinstance(o.get("visual"), str):
+                o["visual"] = _FIGURE_WORDS.sub("the athlete", o["visual"])
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(plan)
+    plan.pop("img_map", None)
+    c["wipe_images"] = True
+    c["redo_narration"] = True
+    c.setdefault("assets", {}).pop("long", None)
+    c["assets"]["shorts"] = []
+    for k in ("qa", "upload_kit", "thumb_path"):
+        c.pop(k, None)
+    c["stage"], c["status"] = "images", "queued"
+    c["progress"] = PROGRESS["images"]
+    c["detail"] = f"Copy for {channels_name(c['upload_channel'])}: new images in its own look"
 
 
 def channels_name(key):
