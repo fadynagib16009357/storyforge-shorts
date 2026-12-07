@@ -16,12 +16,12 @@
  "auto": false,
  "script": "used/20261207-084324-head_to_head-walking-vs-running.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "waiting",
+ "status": "queued",
  "stage": "publish",
  "progress": 94,
- "detail": "Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)",
+ "detail": "Retrying the failed step",
  "attempts": {
-  "publish": 1
+  "publish": 0
  },
  "errors": [
   {
@@ -53,7 +53,8 @@
   "[2026-12-07T10:11:18+00:00] subtitles (CC) for the long video: uploaded",
   "[2026-12-07T10:11:25+00:00] Short 1 uploaded: https://youtube.com/shorts/J5fnb7p9uFE (public). Related video: manual_required",
   "[2026-12-07T10:11:25+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J5fnb7p9uFE/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
-  "[2026-12-07T10:11:28+00:00] Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)"
+  "[2026-12-07T10:11:28+00:00] Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)",
+  "[2026-12-07T16:17:21+00:00] retry requested at stage publish"
  ],
  "assets": {
   "shorts": [
@@ -123,7 +124,7 @@
    "captions": "uploaded"
   }
  },
- "updated": "2026-12-07T10:11:31+00:00",
+ "updated": "2026-12-07T16:17:21+00:00",
  "plan": {
   "title": "Walking vs Running: What Each Really Does to Your Body",
   "logline": "A round-by-round comparison of walking and running, from muscles and heart health to lifespan, knees, injuries and time, showing they are the same medicine at different doses.",
@@ -1760,6 +1761,5 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Walking vs Running: What Each Really Does to Your Body”."
    }
   ]
- },
- "retry_after": "2026-12-08T10:11:28+00:00"
+ }
 }
