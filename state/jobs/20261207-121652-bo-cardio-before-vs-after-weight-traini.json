@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "waiting",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -57,7 +57,10 @@
   "[2026-12-07T19:06:56+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0VOoXP5QyJE/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/QIWrwDHxPh8) → Save.",
   "[2026-12-07T19:06:59+00:00] Short 2 uploaded: https://youtube.com/shorts/dA3FF6ea3-4 (public). Related video: manual_required",
   "[2026-12-07T19:06:59+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dA3FF6ea3-4/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/QIWrwDHxPh8) → Save.",
-  "[2026-12-07T19:06:59+00:00] copy 20261207-121652-bi-cardio-before-vs-after-weight-traini created for Bible Chronicles"
+  "[2026-12-07T19:06:59+00:00] copy 20261207-121652-bi-cardio-before-vs-after-weight-traini created for Bible Chronicles",
+  "[2026-12-07T19:12:26+00:00] restored saved work files from the previous run",
+  "[2026-12-07T19:12:30+00:00] publishing verified: QIWrwDHxPh8=public, 0VOoXP5QyJE=public, dA3FF6ea3-4=public",
+  "[2026-12-07T19:12:30+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -105,9 +108,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgyGMaiWldmG52iOLzN4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -126,9 +129,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgwOkdc8bTVMypbWd_h4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -142,11 +145,11 @@
    "comment_id": "UgwpxCQhKOhGc8za3kt4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "uploaded",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-07T19:07:00+00:00",
+ "updated": "2026-12-07T19:12:30+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
@@ -1874,5 +1877,5 @@
   ]
  },
  "copied_to": "20261207-121652-bi-cardio-before-vs-after-weight-traini",
- "verify_tries": 1
+ "verify_tries": 2
 }
