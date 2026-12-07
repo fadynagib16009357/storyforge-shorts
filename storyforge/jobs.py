@@ -127,7 +127,8 @@ def log(job, msg, level="info"):
 # ======================================================================= creating jobs / requests
 DEFAULTS = {"topic": "The Story of Joseph", "profile": "bible", "language": "en-US", "long_minutes": 10,
             "shorts": 3, "short_seconds": 60, "visual_style": "cinematic", "voice": "", "publish": "auto",
-            "use_seed": True, "passage": "", "channel": "", "spread": False, "auto": False, "script": ""}
+            "use_seed": True, "passage": "", "channel": "", "spread": False, "auto": False, "script": "",
+            "first": False}  # first: make and publish this job before every other job
 
 
 def clean_options(opts):
@@ -155,6 +156,7 @@ def clean_options(opts):
     o["shorts"] = min(10, max(0 if o["long_minutes"] else 1, int(o["shorts"])))
     o["spread"] = str(o["spread"]).lower() in ("true", "1", "yes")
     o["auto"] = str(o["auto"]).lower() in ("true", "1", "yes")
+    o["first"] = str(o["first"]).lower() in ("true", "1", "yes")
     o["script"] = o["script"] if re.fullmatch(r"used/[\w.-]+\.json", str(o["script"])) else ""
     o["short_seconds"] = min(60, max(30, int(o["short_seconds"])))
     o["visual_style"] = o["visual_style"] if o["visual_style"] in profiles.VISUAL_STYLES else "cinematic"
@@ -1174,7 +1176,8 @@ PRIORITY = ["money-mechanics"]  # channels to work on first (owner's current foc
 
 def active_jobs():
     act = [j for j in all_jobs() if j["status"] in ACTIVE]
-    return sorted(act, key=lambda j: 0 if (j.get("channel") or "bible-chronicles") in PRIORITY else 1)  # stable
+    return sorted(act, key=lambda j: (0 if j.get("first") else 1,  # owner-prioritised jobs first
+                                      0 if (j.get("channel") or "bible-chronicles") in PRIORITY else 1))  # stable
 
 
 def has_work():
