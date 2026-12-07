@@ -1174,6 +1174,9 @@ def has_work():
     reqs = config.STATE_DIR / "requests"
     if reqs.exists() and any(reqs.glob("*.json")):
         return True
+    queue = config.STATE_DIR / "scripts" / "queue"  # ready scripts from the script-writer agent
+    if queue.exists() and any(queue.glob("*/*.json")):
+        return True
     for j in active_jobs():
         if j["status"] == "waiting" and j.get("retry_after") and state.parse(j["retry_after"]) > state.now():
             continue
