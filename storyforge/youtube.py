@@ -120,6 +120,18 @@ def upload(path, story, privacy, body=None, progress=None):
     return resp["id"], resp.get("status", {}).get("privacyStatus")
 
 
+def set_private(ids):
+    """Switch videos to private (nothing is deleted), keeping their other status settings."""
+    yt, done = client(), []
+    for vid, v in video_status(ids).items():
+        keep = ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia")
+        status = {k: v["status"][k] for k in keep if k in v["status"]}
+        status["privacyStatus"] = "private"
+        yt.videos().update(part="status", body={"id": vid, "status": status}).execute()
+        done.append(vid)
+    return done
+
+
 def video_status(ids):
     from googleapiclient.errors import HttpError
     out = {}

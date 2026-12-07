@@ -231,6 +231,35 @@ def process_requests():
     return handled
 
 
+def make_private(key, language):
+    from . import channels, youtube
+    if key not in channels.CHANNELS or not language:
+        return f"set_private: need a known channel and a language, got {key!r} {language!r}"
+    mine = [j for j in all_jobs() if j.get("channel") == key and str(j.get("language", "")).startswith(language)]
+    recs = {}
+    for j in mine:
+        ytj = j.get("youtube") or {}
+        for r in [ytj.get("long") or {}] + ytj.get("shorts", []):
+            if r.get("video_id"):
+                recs[r["video_id"]] = (j, r)
+    if not recs:
+        return f"set_private {key}/{language}: no videos"
+    youtube.use_channel(key)
+    try:
+        chan = youtube.channel_info()
+        if not chan or chan["id"] != channels.get(key)["channel_id"]:
+            return f"set_private {key}: token belongs to a different channel; nothing changed"
+        done = youtube.set_private(list(recs))
+    finally:
+        youtube.use_channel(None)
+    for vid in done:
+        job, rec = recs[vid]
+        rec["privacy"] = "private"
+        log(job, f"{vid} set to private by owner request")
+        save(job)
+    return f"set_private {key}/{language}: {len(done)} of {len(recs)} videos now private ({', '.join(done)})"
+
+
 def handle_request(req):
     a = req.get("action")
     if a == "start":
@@ -261,6 +290,8 @@ def handle_request(req):
         finally:
             youtube.use_channel(None)
             storage.use_channel(None)
+    if a == "set_private":  # take one channel's videos in one language off public view
+        return make_private(str(req.get("channel", "")), str(req.get("language", "")))
     if a == "analytics":
         from . import discover
         discover.refresh_analytics(req.get("channel"))
