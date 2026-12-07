@@ -16,13 +16,16 @@
  "auto": false,
  "script": "used/20261207-084324-costco-membership-machine.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 94,
+ "detail": "2 Shorts already published today; the next one goes out Tue 14:00 UTC",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3FSdkEsqVoQ/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9h6Y4QYNgv0/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save."
+ ],
  "log": [
   "[2026-12-07T08:43:24+00:00] job created for money-mechanics: How Costco Really Makes Money: The Membership Behind the $1.50 Hot Dog (business, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T08:43:26+00:00] using the hand-written production plan 'How Costco Really Makes Money (It's Not the Groceries)' (seed)",
@@ -33,7 +36,14 @@
   "[2026-12-07T09:07:22+00:00] thumbnail ready",
   "[2026-12-07T09:09:52+00:00] Short 1 rendered: 56.2s — Why Costco Won't Raise Its $1.50 Hot Dog",
   "[2026-12-07T09:12:12+00:00] Short 2 rendered: 51.9s — Costco's Real Product Isn't on the Shelves",
-  "[2026-12-07T09:14:30+00:00] Short 3 rendered: 51.1s — Costco Raised Its Fees. Members Stayed."
+  "[2026-12-07T09:14:30+00:00] Short 3 rendered: 51.1s — Costco Raised Its Fees. Members Stayed.",
+  "[2026-12-07T09:14:35+00:00] quality checks passed",
+  "[2026-12-07T09:14:43+00:00] long video uploaded: https://youtu.be/C07SxSH_b2g (public)",
+  "[2026-12-07T09:14:48+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-07T09:14:52+00:00] Short 1 uploaded: https://youtube.com/shorts/3FSdkEsqVoQ (public). Related video: manual_required",
+  "[2026-12-07T09:14:52+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3FSdkEsqVoQ/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save.",
+  "[2026-12-07T09:14:57+00:00] Short 2 uploaded: https://youtube.com/shorts/9h6Y4QYNgv0 (public). Related video: manual_required",
+  "[2026-12-07T09:14:57+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9h6Y4QYNgv0/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save."
  ],
  "assets": {
   "shorts": [
@@ -62,7 +72,7 @@
     "title": "Costco Raised Its Fees. Members Stayed."
    }
   ],
-  "work": "844746183",
+  "work": "844771011",
   "long": {
    "file": "20261207-084324-mo-how-costco-really-makes-money-the-me-long.mp4",
    "asset": "844744038",
@@ -71,9 +81,57 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "3FSdkEsqVoQ",
+    "url": "https://youtube.com/shorts/3FSdkEsqVoQ",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T09:14:51+00:00",
+    "title": "Why Costco Won't Raise Its $1.50 Hot Dog",
+    "related": {
+     "status": "manual_required",
+     "short_id": "3FSdkEsqVoQ",
+     "long_id": "C07SxSH_b2g",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3FSdkEsqVoQ/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "How They Make Money",
+    "comment_id": "UgzOYyBrkrs2SsJtPrh4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   },
+   {
+    "n": 2,
+    "video_id": "9h6Y4QYNgv0",
+    "url": "https://youtube.com/shorts/9h6Y4QYNgv0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T09:14:56+00:00",
+    "title": "Costco's Real Product Isn't on the Shelves",
+    "related": {
+     "status": "manual_required",
+     "short_id": "9h6Y4QYNgv0",
+     "long_id": "C07SxSH_b2g",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9h6Y4QYNgv0/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "How They Make Money",
+    "comment_id": "UgwsFVro99ZWcQQG_Bp4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ],
+  "long": {
+   "video_id": "C07SxSH_b2g",
+   "url": "https://youtu.be/C07SxSH_b2g",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T09:14:43+00:00",
+   "thumbnail": "set",
+   "comment_id": "Ugww3jC66kudpK4x0H94AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded"
+  }
  },
- "updated": "2026-12-07T09:14:30+00:00",
+ "updated": "2026-12-07T09:14:58+00:00",
  "plan": {
   "title": "How Costco Really Makes Money (It's Not the Groceries)",
   "logline": "An investigation into how a store that earns about three cents per dollar of sales turns a $65 card, a $1.50 hot dog and fewer than 4,000 products into one of retail's most loyal customer bases.",
@@ -1536,5 +1594,82 @@
    "Case Closed"
   ]
  ],
- "thumb_path": "state/jobs/20261207-084324-mo-how-costco-really-makes-money-the-me/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-084324-mo-how-costco-really-makes-money-the-me/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-07T09:14:35+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-084324-mo-how-costco-really-makes-money-the-me-long.mp4",
+   "title": "How Costco Really Makes Money (It's Not the Groceries)",
+   "description": "Costco keeps only about three cents of every sales dollar, yet it earned about $8.1 billion in fiscal 2025. We follow four clues, from the $1.50 hot dog to the 2024 fee increase, to show why the real product is the membership card. Education only, not financial advice.\n\nChapters\n00:00 The Puzzle\n01:35 Clue One: The Dollar-Fifty Hot Dog\n04:03 Clue Two: Fewer Choices on Purpose\n05:57 Clue Three: The Card in Your Wallet\n08:01 Clue Four: The Upgrade and the Price Test\n09:44 What Most People Miss\n11:14 Case Closed\n\nSources\n• Costco Wholesale Corporation Reports Fourth Quarter and Fiscal Year 2025 Operating Results — https://investor.costco.com/news/news-details/2025/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Operating-Results/default.aspx\n• Costco Form 10-K for fiscal year 2025 (SEC) — https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/cost-20250831.htm\n• Costco Reports Fourth Quarter and Fiscal Year 2022 Operating Results — https://investor.costco.com/news/news-details/2022/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-And-Fiscal-Year-2022-Operating-Results-09-22-2022/default.aspx\n• Costco Reports Fourth Quarter and Fiscal Year 2023 Operating Results — https://investor.costco.com/news/news-details/2023/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2023-Operating-Results/default.aspx\n• NPR: Costco hot dogs have cost $1.50 since the 1980s — https://www.npr.org/2024/06/03/nx-s1-4990206/costco-hot-dog-price\n• The Motley Fool: How Costco Makes Money, Despite $1.50 Hot Dog Combos — https://www.fool.com/investing/2025/12/05/how-costco-makes-money-despite-150-hot-dog-combos\n• The Spokesman-Review / Seattle Times: Costco tested members with higher fees — https://www.spokesman.com/stories/2025/oct/17/costco-tested-members-with-higher-fees-the-results/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#Costco #BusinessStory #HowTheyMakeMoney",
+   "tags": "costco, how costco makes money, costco membership, costco hot dog, costco business model, kirkland signature, membership business model, retail strategy, business stories, how companies make money, warehouse club, subscription economics, business, company history, entrepreneurship",
+   "thumbnail": "state/jobs/20261207-084324-mo-how-costco-really-makes-money-the-me/thumb.jpg",
+   "titles": [
+    "How Costco Really Makes Money (It's Not the Groceries)",
+    "The $65 Card Behind Costco's $1.50 Hot Dog",
+    "Why Costco Can Sell So Cheap and Still Win"
+   ],
+   "pinned_comment": "Members: what's the one item that keeps you renewing, or the reason you cancelled? And do you think Costco should ever raise the hot dog price?",
+   "playlist": "How They Make Money"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-084324-mo-how-costco-really-makes-money-the-me-short1.mp4",
+    "title": "Why Costco Won't Raise Its $1.50 Hot Dog",
+    "description": "Costco's hot dog combo has cost $1.50 since the mid-1980s.\n\n▶ Full video: How Costco Really Makes Money (It's Not the Groceries)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Costco Wholesale Corporation Reports Fourth Quarter and Fiscal Year 2025 Operating Results\n\n#Shorts #Costco #BusinessStory",
+    "titles": [
+     "Why Costco Won't Raise Its $1.50 Hot Dog",
+     "The Hot Dog Price Costco Refuses to Touch",
+     "Costco's $1.50 Hot Dog Has a Secret Job"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Costco Really Makes Money (It's Not the Groceries)”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-084324-mo-how-costco-really-makes-money-the-me-short2.mp4",
+    "title": "Costco's Real Product Isn't on the Shelves",
+    "description": "Costco's membership fees equal about two-thirds of its net income.\n\n▶ Full video: How Costco Really Makes Money (It's Not the Groceries)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Costco Wholesale Corporation Reports Fourth Quarter and Fiscal Year 2025 Operating Results\n\n#Shorts #Costco #HowTheyMakeMoney",
+    "titles": [
+     "Costco's Real Product Isn't on the Shelves",
+     "Where Costco's Profit Really Comes From",
+     "The Fee That Powers Costco"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Costco Really Makes Money (It's Not the Groceries)”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-084324-mo-how-costco-really-makes-money-the-me-short3.mp4",
+    "title": "Costco Raised Its Fees. Members Stayed.",
+    "description": "Costco raised its membership fee, and members mostly stayed.\n\n▶ Full video: How Costco Really Makes Money (It's Not the Groceries)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Costco Wholesale Corporation Reports Fourth Quarter and Fiscal Year 2025 Operating Results\n\n#Shorts #Costco #Pricing",
+    "titles": [
+     "Costco Raised Its Fees. Members Stayed.",
+     "What Happened When Costco Raised the Fee",
+     "Costco Tested Its Members With a Price Hike"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Costco Really Makes Money (It's Not the Groceries)”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-08T14:00:00+00:00"
 }
