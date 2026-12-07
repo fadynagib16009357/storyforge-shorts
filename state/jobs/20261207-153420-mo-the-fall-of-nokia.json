@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T15:34:20+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.9-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -28,16 +28,23 @@
   "[2026-12-07T15:34:20+00:00] job created for money-mechanics: The Fall of Nokia (business, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T16:46:29+00:00] plan ready: 'The Fall of Nokia: How a Giant Lost the Mobile Throne', 7 chapters, 82 scenes, 1551 words, 3 Shorts",
   "[2026-12-07T16:48:41+00:00] 70 images ready",
-  "[2026-12-07T16:55:54+00:00] narration: 12.9 min at speed 1.15, 1551 timed words, voice am_michael (kokoro)"
+  "[2026-12-07T16:55:54+00:00] narration: 12.9 min at speed 1.15, 1551 timed words, voice am_michael (kokoro)",
+  "[2026-12-07T17:08:50+00:00] long video rendered in 669s: 1920x1080, 12.9 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "846520205"
+  "work": "846566102",
+  "long": {
+   "file": "20261207-153420-mo-the-fall-of-nokia-long.mp4",
+   "asset": "846564460",
+   "sha256": "d41a6c229d32b952d0d7d15478dfeecfdfe0f809cde5551a2c6f5f27053c679e",
+   "duration": 771.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T16:57:41+00:00",
+ "updated": "2026-12-07T17:08:54+00:00",
  "plan": {
   "title": "The Fall of Nokia: From Global Titan to Lost Giant",
   "logline": "How a Finnish powerhouse lost its throne to bureaucracy, missed trends, and a controversial deal with Microsoft.",
@@ -1854,5 +1861,35 @@
    "long_062.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Peak of Power"
+  ],
+  [
+   112.4,
+   "Complacency Sets In"
+  ],
+  [
+   215.6,
+   "The CEO Shuffle"
+  ],
+  [
+   317.6,
+   "Ovi and Missed Opportunities"
+  ],
+  [
+   414.8,
+   "The Android Decision"
+  ],
+  [
+   514.2,
+   "Microsoft Deal and Collapse"
+  ],
+  [
+   623.8,
+   "Legacy and Lessons"
+  ]
+ ]
 }
