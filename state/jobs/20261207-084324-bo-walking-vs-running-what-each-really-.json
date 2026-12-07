@@ -17,9 +17,9 @@
  "script": "used/20261207-084324-head_to_head-walking-vs-running.json",
  "created": "2026-12-07T08:43:24+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,10 +29,21 @@
   "[2026-12-07T09:47:42+00:00] plan ready: 'Walking vs Running: What Each Really Does to Your Body', 7 chapters, 77 scenes, 1282 words, 3 Shorts",
   "[2026-12-07T09:49:15+00:00] 62 images ready",
   "[2026-12-07T09:52:48+00:00] narration: 9.2 min at speed 1.00, 1282 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-07T10:03:08+00:00] long video rendered in 555s: 1920x1080, 9.2 min"
+  "[2026-12-07T10:03:08+00:00] long video rendered in 555s: 1920x1080, 9.2 min",
+  "[2026-12-07T10:03:14+00:00] thumbnail ready",
+  "[2026-12-07T10:05:13+00:00] Short 1 rendered: 57.9s — Walking Matched Running for This? Here's the Data"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-084324-bo-walking-vs-running-what-each-really--short1.mp4",
+    "asset": "844950371",
+    "sha256": "7d16fe9abb6344b845c6bbf2eb316920686260ea0913c9bb5158ae329396b88d",
+    "n": 1,
+    "duration": 57.9,
+    "title": "Walking Matched Running for This? Here's the Data"
+   }
+  ],
   "work": "844943480",
   "long": {
    "file": "20261207-084324-bo-walking-vs-running-what-each-really--long.mp4",
@@ -44,7 +55,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T10:03:12+00:00",
+ "updated": "2026-12-07T10:05:13+00:00",
  "plan": {
   "title": "Walking vs Running: What Each Really Does to Your Body",
   "logline": "A round-by-round comparison of walking and running, from muscles and heart health to lifespan, knees, injuries and time, showing they are the same medicine at different doses.",
@@ -1604,5 +1615,6 @@
    517.8,
    "Your Move"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-084324-bo-walking-vs-running-what-each-really-/thumb.jpg"
 }
