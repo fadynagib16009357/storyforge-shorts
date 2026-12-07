@@ -17,16 +17,23 @@
  "script": "",
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "publish",
  "progress": 90,
- "detail": "Copy for Bible Chronicles (owner request): publishing",
- "attempts": {},
+ "detail": "'publish' failed; retrying in the next run",
+ "attempts": {
+  "publish": 1
+ },
  "errors": [
   {
    "at": "2026-12-07T13:48:48+00:00",
    "stage": "images",
    "message": "images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (c227ae4f-0560-4ea6-8ee7-2ab6bf1846eb)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
+  },
+  {
+   "at": "2026-12-07T16:23:40+00:00",
+   "stage": "publish",
+   "message": "publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
   }
  ],
  "warnings": [],
@@ -35,7 +42,9 @@
   "[2026-12-07T15:22:35+00:00] retry requested at stage publish",
   "[2026-12-07T15:22:36+00:00] restored saved work files from the previous run",
   "[2026-12-07T16:06:17+00:00] copy of 20261207-121652-bo-how-to-get-your-ideal-body-shape-the to publish on Bible Chronicles (owner request)",
-  "[2026-12-07T16:23:31+00:00] restored saved work files from the previous run"
+  "[2026-12-07T16:23:31+00:00] restored saved work files from the previous run",
+  "[2026-12-07T16:23:40+00:00] long video uploaded: https://youtu.be/4f8z2-N8ZEs (public)",
+  "[2026-12-07T16:23:40+00:00] publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
  ],
  "assets": {
   "shorts": [
@@ -64,7 +73,7 @@
     "title": "How Bones Set Your Body Shape"
    }
   ],
-  "work": "845896849",
+  "work": "846392750",
   "long": {
    "file": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-long.mp4",
    "asset": "845869807",
@@ -73,9 +82,16 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "4f8z2-N8ZEs",
+   "url": "https://youtu.be/4f8z2-N8ZEs",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T16:23:40+00:00"
+  }
  },
- "updated": "2026-12-07T16:23:31+00:00",
+ "updated": "2026-12-07T16:23:43+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
