@@ -18,25 +18,27 @@
  "first": false,
  "created": "2026-12-07T15:34:20+00:00",
  "status": "running",
- "stage": "images",
- "progress": 36,
- "detail": "Generating images: 48/68",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-07T15:34:20+00:00] job created for money-mechanics: auto (business, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T15:34:24+00:00] topic chosen automatically: How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit",
-  "[2026-12-07T15:46:50+00:00] plan ready: 'How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit', 7 chapters, 76 scenes, 1305 words, 3 Shorts"
+  "[2026-12-07T15:46:50+00:00] plan ready: 'How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit', 7 chapters, 76 scenes, 1305 words, 3 Shorts",
+  "[2026-12-07T15:50:18+00:00] 68 images ready",
+  "[2026-12-07T15:54:53+00:00] narration: 11.4 min at speed 1.00, 1305 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "846236532"
+  "work": "846271139"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T15:49:16+00:00",
+ "updated": "2026-12-07T15:54:56+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How McDonald's Got Trapped in a Multi‑Million Dollar Coffee Lawsuit",
@@ -1708,5 +1710,6 @@
    73,
    75
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
