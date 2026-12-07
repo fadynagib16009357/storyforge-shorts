@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:32:19+00:00",
+ "updated": "2026-12-07T15:32:49+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -124,12 +124,12 @@
    "profile": "business",
    "channel": "money-mechanics",
    "title": null,
-   "status": "running",
+   "status": "retrying",
    "stage": "plan",
    "progress": 2,
-   "detail": "Writing: short 0",
+   "detail": "'plan' failed; retrying in the next run",
    "created": "2026-12-07T14:51:32+00:00",
-   "updated": "2026-12-07T15:32:19+00:00",
+   "updated": "2026-12-07T15:32:49+00:00",
    "publish": "auto",
    "shorts": 3,
    "long_minutes": 10,
@@ -140,7 +140,13 @@
     "long": null,
     "shorts": []
    },
-   "errors": [],
+   "errors": [
+    {
+     "at": "2026-12-07T15:32:49+00:00",
+     "stage": "plan",
+     "message": "plan failed (attempt 1/3): QualityRejected('Short 3 has too few scenes')"
+    }
+   ],
    "warnings": [],
    "qa": null,
    "upload_kit": null
