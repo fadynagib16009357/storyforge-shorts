@@ -15,6 +15,17 @@ stop exercising). They felt academic and slow. From now on, follow these notes i
 - Head to head: pick matchups people actually argue about (push-ups vs bench press, gym vs home workout,
   fasting vs eating less, cardio vs weights for fat loss), with a clear winner per goal.
 
+## Topic list (use these first, in order, one per style per day; skip any already made)
+Already made or in production: plank 30 days, creatine 30 days, 100 push-ups, muscle soreness myths, walking vs
+running, stop exercising, push-ups every day, no sugar for 30 days, crunches/belly fat myths, cardio vs weights.
+- timeline: walk 10,000 steps every day; cold shower every day; sleep only 5 hours a night; quit alcohol for 30
+  days; squats every day; drink only water for 30 days.
+- myth_buster: sweating more doesn't mean more fat burned; eating late makes you fat; lifting makes women bulky;
+  you must eat protein within 30 minutes; spot-reducing fat (arms, thighs).
+- head_to_head: push-ups vs bench press; gym vs home workouts; intermittent fasting vs eating less; morning vs
+  evening workouts; free weights vs machines.
+When the list runs out, pick new topics using the rules above.
+
 ## Scripts: get to the point, keep it moving
 - First line = the most surprising thing that happens to the viewer's body, said plainly, under 12 words.
   No slow scene-setting ("You trained hard yesterday...") and no "Here's the argument of this video".
