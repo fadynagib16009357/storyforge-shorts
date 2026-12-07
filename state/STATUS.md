@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-07T17:09:00+00:00
+Updated: 2026-12-07T17:18:05+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,6 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **auto** — queued · plan · 0% — Waiting to start
 - **Your ideal body isn't built in a day, here's how to start** — queued · plan · 0% — Waiting to start
 - **Your dream physique starts with showing up** — queued · plan · 0% — Waiting to start
 - **What to focus on in the gym when you're starting from zero** — queued · plan · 0% — Waiting to start
@@ -30,9 +31,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **What 3 gym sessions a week can look like** — queued · plan · 0% — Waiting to start
 - **Want more defined arms? Start with these moves** — queued · plan · 0% — Waiting to start
 - **Train for the body you want: a realistic weekly routine** — queued · plan · 0% — Waiting to start
-- **The small form fixes that can make your lifts feel better** — queued · plan · 0% — Waiting to start
 
 ## Last run log
 ```
-[2026-12-07T17:09:00+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-07T17:18:05+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

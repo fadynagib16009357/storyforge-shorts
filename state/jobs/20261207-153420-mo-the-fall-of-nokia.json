@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T15:34:20+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "2 Shorts already published today; the next one goes out Tue 14:00 UTC",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -34,7 +34,10 @@
   "[2026-12-07T17:10:45+00:00] restored saved work files from the previous run",
   "[2026-12-07T17:13:13+00:00] Short 1 rendered: 51.4s — Why Nokia Chose a Microsoft Exec",
   "[2026-12-07T17:15:46+00:00] Short 2 rendered: 55.4s — Why Ovi Never Beat Apple or Google",
-  "[2026-12-07T17:17:41+00:00] Short 3 rendered: 43.2s — Did Microsoft Kill Nokia?"
+  "[2026-12-07T17:17:41+00:00] Short 3 rendered: 43.2s — Did Microsoft Kill Nokia?",
+  "[2026-12-07T17:17:53+00:00] quality checks passed",
+  "[2026-12-07T17:18:00+00:00] long video uploaded: https://youtu.be/Td8iRYKSmkY (public)",
+  "[2026-12-07T17:18:04+00:00] subtitles (CC) for the long video: uploaded"
  ],
  "assets": {
   "shorts": [
@@ -63,7 +66,7 @@
     "title": "Did Microsoft Kill Nokia?"
    }
   ],
-  "work": "846566486",
+  "work": "846599400",
   "long": {
    "file": "20261207-153420-mo-the-fall-of-nokia-long.mp4",
    "asset": "846564460",
@@ -72,9 +75,20 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "Td8iRYKSmkY",
+   "url": "https://youtu.be/Td8iRYKSmkY",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T17:18:00+00:00",
+   "thumbnail": "set",
+   "comment_id": "UgyGmRxcCzRRE-GU2pV4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded"
+  }
  },
- "updated": "2026-12-07T17:17:41+00:00",
+ "updated": "2026-12-07T17:18:05+00:00",
  "plan": {
   "title": "The Fall of Nokia: From Global Titan to Lost Giant",
   "logline": "How a Finnish powerhouse lost its throne to bureaucracy, missed trends, and a controversial deal with Microsoft.",
@@ -1922,5 +1936,82 @@
    "Legacy and Lessons"
   ]
  ],
- "thumb_path": "state/jobs/20261207-153420-mo-the-fall-of-nokia/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-153420-mo-the-fall-of-nokia/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-07T17:17:49+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-153420-mo-the-fall-of-nokia-long.mp4",
+   "title": "The Fall of Nokia: How a Giant Lost the Mobile Throne",
+   "description": "Discover how Nokia went from ruling the global mobile market to sudden irrelevance. This video explores the internal bureaucracy, missed software trends, and the fateful Microsoft deal that brought down a titan.\n\nChapters\n00:00 Peak of Power\n01:52 Complacency Sets In\n03:35 The CEO Shuffle\n05:17 Ovi and Missed Opportunities\n06:54 The Android Decision\n08:34 Microsoft Deal and Collapse\n10:23 Legacy and Lessons\n\nSources\n• Wikipedia: The Decline and Fall of Nokia — https://en.wikipedia.org/wiki/The_Decline_and_Fall_of_Nokia\n• Wikipedia: Nokia — https://en.wikipedia.org/wiki/Nokia\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#Nokia #BusinessHistory #TechHistory",
+   "tags": "Nokia, fall of nokia, nokia history, mobile phone history, microsoft nokia deal, business failure, smartphone history, business documentary, corporate history, nokia ceo, symbian, nokia downfall, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261207-153420-mo-the-fall-of-nokia/thumb.jpg",
+   "titles": [
+    "The Fall of Nokia: How a Giant Lost the Mobile Throne",
+    "Why Nokia Failed: Bureaucracy, Missed Trends, and Microsoft",
+    "From Market Leader to Lost Titan: The Nokia Story"
+   ],
+   "pinned_comment": "Do you remember your first Nokia phone, and did you ever think the company would disappear from the market? Let us know below!",
+   "playlist": "Billion-Dollar Failures"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-153420-mo-the-fall-of-nokia-short1.mp4",
+    "title": "Why Nokia Chose a Microsoft Exec",
+    "description": "Nokia hired a Microsoft insider who’d already given his heart to the rival.\n\n▶ Full video: The Fall of Nokia: How a Giant Lost the Mobile Throne\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: The Decline and Fall of Nokia\n\n#Shorts #Nokia #CEO #TechHistory #BusinessLesson",
+    "titles": [
+     "Why Nokia Chose a Microsoft Exec",
+     "The Secret CEO Hunt That Changed Nokia",
+     "Nokia’s Outsider CEO: A Dangerous Bet"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-153420-mo-the-fall-of-nokia-short2.mp4",
+    "title": "Why Ovi Never Beat Apple or Google",
+    "description": "Nokia tried to launch an app store after Apple and Google already dominated.\n\n▶ Full video: The Fall of Nokia: How a Giant Lost the Mobile Throne\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: The Decline and Fall of Nokia\n\n#Shorts #Nokia #Ovi #TechHistory",
+    "titles": [
+     "Why Ovi Never Beat Apple or Google",
+     "Nokia’s Failed App Store Explained",
+     "The Ovi Flop: Lessons for Tech Giants"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-153420-mo-the-fall-of-nokia-short3.mp4",
+    "title": "Did Microsoft Kill Nokia?",
+    "description": "When Microsoft bought Nokia, did it save a dying brand?\n\n▶ Full video: The Fall of Nokia: How a Giant Lost the Mobile Throne\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: The Decline and Fall of Nokia\n\n#Shorts #Nokia #Microsoft #BusinessHistory #Tech",
+    "titles": [
+     "Did Microsoft Kill Nokia?",
+     "The Microsoft Nokia Deal: Rescue or Ruin?",
+     "Why the Microsoft Nokia Buyout Failed"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-08T14:00:00+00:00"
 }
