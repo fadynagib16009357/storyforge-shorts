@@ -991,7 +991,7 @@ def stage_publish(job, deadline):
     from . import channels
     ckey = job.get("upload_channel") or job.get("channel") or channels.DEFAULT  # upload_channel: owner override
     cconf = channels.get(ckey)
-    if channels.uploads_blocked(ckey):
+    if channels.uploads_blocked(ckey) and not job.get("override_block"):  # owner allowed this one job
         job["status"], job["detail"] = "held", f"Uploads to {cconf['name']} are switched off by the owner"
         raise _Hold()
     if not channels.connected(ckey):
