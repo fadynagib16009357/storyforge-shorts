@@ -18,9 +18,9 @@
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -28,16 +28,23 @@
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: How to Get Your Ideal Body Shape (the myths that stop you, and what really works) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T12:37:05+00:00] plan ready: 'The Science of Body Shape: What Actually Changes It', 7 chapters, 82 scenes, 1504 words, 3 Shorts",
   "[2026-12-07T12:39:00+00:00] 72 images ready",
-  "[2026-12-07T12:44:57+00:00] narration: 11.5 min at speed 1.15, 1504 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-07T12:44:57+00:00] narration: 11.5 min at speed 1.15, 1504 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-07T12:54:37+00:00] long video rendered in 508s: 1920x1080, 11.5 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "845523985"
+  "work": "845560504",
+  "long": {
+   "file": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-long.mp4",
+   "asset": "845559424",
+   "sha256": "c1c14c75c63290e13497e3654103c7a9c2905f26f19d818415ecc1fd610c10be",
+   "duration": 691.2
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T12:45:01+00:00",
+ "updated": "2026-12-07T12:54:40+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
@@ -1913,5 +1920,35 @@
    "long_036.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "What Shapes You"
+  ],
+  [
+   91.8,
+   "The Estrogen Effect"
+  ],
+  [
+   190.9,
+   "Testosterone and Muscle"
+  ],
+  [
+   295.6,
+   "The Geometry of Fashion"
+  ],
+  [
+   400.2,
+   "Shifting Over Time"
+  ],
+  [
+   498.4,
+   "The Limits of Change"
+  ],
+  [
+   597.9,
+   "What Works Realistically"
+  ]
+ ]
 }
