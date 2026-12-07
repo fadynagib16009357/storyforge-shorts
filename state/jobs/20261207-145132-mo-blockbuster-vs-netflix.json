@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T14:51:32+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 10.8-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -31,17 +31,24 @@
   "[2026-12-07T14:57:01+00:00] chart dropped (chart needs 2-8 labelled values): خلال العقد الأول من القرن الحادي والعشرين، واصلت الشركة نموه",
   "[2026-12-07T14:57:01+00:00] plan ready: 'كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار', 7 chapters, 49 scenes, 833 words, 3 Shorts",
   "[2026-12-07T14:58:30+00:00] 53 images ready",
-  "[2026-12-07T14:59:09+00:00] narration: 10.8 min at speed 1.00, 833 timed words, voice ar-EG-ShakirNeural (piper)"
+  "[2026-12-07T14:59:09+00:00] narration: 10.8 min at speed 1.00, 833 timed words, voice ar-EG-ShakirNeural (piper)",
+  "[2026-12-07T15:14:15+00:00] long video rendered in 808s: 1920x1080, 10.8 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "846041793"
+  "work": "846102071",
+  "long": {
+   "file": "20261207-145132-mo-blockbuster-vs-netflix-long.mp4",
+   "asset": "846100258",
+   "sha256": "6ee33b87d320d07f644a64cbaddb389bd0b2eb910eaa87a41c4604c1e47bbf53",
+   "duration": 650.0
+  }
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-07T15:00:46+00:00",
+ "updated": "2026-12-07T15:14:19+00:00",
  "plan": {
   "title": "كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار",
   "logline": "قصة صعود نتفليكس وتحولها من خدمة تأجير أشرطة دي في دي بالبريد إلى إمبراطورية بث رقمية تبلغ قيمتها مئات مليارات الدولارات بينما سقطت منافستها الكبرى بلوكباستر",
@@ -1271,5 +1278,35 @@
    47,
    48
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "غرامة أبوللو ثلاثة عشر"
+  ],
+  [
+   79.1,
+   "رفض عرض الخمسين مليوناً"
+  ],
+  [
+   174.1,
+   "الاكتتاب العام والمنافسة"
+  ],
+  [
+   290.3,
+   "معركة براءات الاختراع"
+  ],
+  [
+   371.7,
+   "القفزة الكبرى نحو البث"
+  ],
+  [
+   453.4,
+   "صعود السهم والأرباح"
+  ],
+  [
+   536.6,
+   "الدرس المستفاد"
+  ]
+ ]
 }
