@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-07T11:37:25+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -48,7 +48,9 @@
   "[2026-12-07T18:45:46+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Vbs0hbfZpGE/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/4hbSnCX0Wk4) → Save.",
   "[2026-12-07T18:45:51+00:00] Short 3 uploaded: https://youtube.com/shorts/Ic8Y9wErM7E (public). Related video: manual_required",
   "[2026-12-07T18:45:51+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ic8Y9wErM7E/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/4hbSnCX0Wk4) → Save.",
-  "[2026-12-07T18:47:50+00:00] restored saved work files from the previous run"
+  "[2026-12-07T18:47:50+00:00] restored saved work files from the previous run",
+  "[2026-12-07T18:47:57+00:00] publishing verified: 4hbSnCX0Wk4=public, wuGfG4T5lu4=public, Vbs0hbfZpGE=public, Ic8Y9wErM7E=public",
+  "[2026-12-07T18:47:57+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -101,9 +103,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/wuGfG4T5lu4/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/4hbSnCX0Wk4) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -119,9 +121,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Vbs0hbfZpGE/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/4hbSnCX0Wk4) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -137,9 +139,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ic8Y9wErM7E/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/4hbSnCX0Wk4) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -152,7 +154,7 @@
    "views": 0
   }
  },
- "updated": "2026-12-07T18:47:50+00:00",
+ "updated": "2026-12-07T18:47:57+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Do Push-Ups Every Day",
   "logline": "Discover how daily push-ups impact your upper body strength and endurance based on scientific research.",
@@ -1857,5 +1859,5 @@
  "override_block": true,
  "copy_of": "20261207-113725-bo-what-happens-to-your-body-when-you-d",
  "first": true,
- "verify_tries": 1
+ "verify_tries": 2
 }
