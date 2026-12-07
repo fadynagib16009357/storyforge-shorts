@@ -17,13 +17,11 @@
  "script": "",
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "'publish' failed; retrying in the next run",
- "attempts": {
-  "publish": 1
- },
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-07T19:08:29+00:00",
@@ -35,14 +33,20 @@
   "chart dropped (value 95.0 not found in the research notes): Studies suggest that strength gains plateau faster with card",
   "Short 1 skipped: 67 words / 7 scenes",
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0VOoXP5QyJE/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/QIWrwDHxPh8) → Save.",
-  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dA3FF6ea3-4/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/QIWrwDHxPh8) → Save."
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dA3FF6ea3-4/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/QIWrwDHxPh8) → Save.",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vjbfMmrfVqY/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/-TcIUrhn1Aw) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WRhwAgP2JH8/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/-TcIUrhn1Aw) → Save."
  ],
  "log": [
   "[2026-12-07T19:06:59+00:00] copy of 20261207-121652-bo-cardio-before-vs-after-weight-traini to publish on Bible Chronicles (owner request)",
   "[2026-12-07T19:08:17+00:00] restored saved work files from the previous run",
   "[2026-12-07T19:08:29+00:00] long video uploaded: https://youtu.be/-TcIUrhn1Aw (public)",
   "[2026-12-07T19:08:29+00:00] publish failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')",
-  "[2026-12-07T19:10:26+00:00] restored saved work files from the previous run"
+  "[2026-12-07T19:10:26+00:00] restored saved work files from the previous run",
+  "[2026-12-07T19:10:34+00:00] Short 1 uploaded: https://youtube.com/shorts/vjbfMmrfVqY (public). Related video: manual_required",
+  "[2026-12-07T19:10:34+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vjbfMmrfVqY/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/-TcIUrhn1Aw) → Save.",
+  "[2026-12-07T19:10:39+00:00] Short 2 uploaded: https://youtube.com/shorts/WRhwAgP2JH8 (public). Related video: manual_required",
+  "[2026-12-07T19:10:39+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WRhwAgP2JH8/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/-TcIUrhn1Aw) → Save."
  ],
  "assets": {
   "shorts": [
@@ -72,16 +76,55 @@
   }
  },
  "youtube": {
-  "shorts": [],
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "vjbfMmrfVqY",
+    "url": "https://youtube.com/shorts/vjbfMmrfVqY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T19:10:34+00:00",
+    "title": "Why Cardio First Makes You Weaker",
+    "related": {
+     "status": "manual_required",
+     "short_id": "vjbfMmrfVqY",
+     "long_id": "-TcIUrhn1Aw",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vjbfMmrfVqY/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/-TcIUrhn1Aw) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "WRhwAgP2JH8",
+    "url": "https://youtube.com/shorts/WRhwAgP2JH8",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T19:10:39+00:00",
+    "title": "Break Your Plateau By Flipping This",
+    "related": {
+     "status": "manual_required",
+     "short_id": "WRhwAgP2JH8",
+     "long_id": "-TcIUrhn1Aw",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WRhwAgP2JH8/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/-TcIUrhn1Aw) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
   "long": {
    "video_id": "-TcIUrhn1Aw",
    "url": "https://youtu.be/-TcIUrhn1Aw",
    "privacy": "public",
    "requested": "public",
-   "uploaded_at": "2026-12-07T19:08:29+00:00"
+   "uploaded_at": "2026-12-07T19:08:29+00:00",
+   "upload_status": "processed",
+   "views": 0
   }
  },
- "updated": "2026-12-07T19:10:26+00:00",
+ "updated": "2026-12-07T19:10:39+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
@@ -1810,5 +1853,6 @@
  },
  "upload_channel": "bible-chronicles",
  "override_block": true,
- "copy_of": "20261207-121652-bo-cardio-before-vs-after-weight-traini"
+ "copy_of": "20261207-121652-bo-cardio-before-vs-after-weight-traini",
+ "verify_tries": 1
 }
