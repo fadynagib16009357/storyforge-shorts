@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "images",
- "progress": 34,
- "detail": "Generating images: 40/61",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -31,16 +31,18 @@
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: Cardio Before vs After Weight Training: Which Order Is Better (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T13:20:56+00:00] chart dropped (value 95.0 not found in the research notes): Studies suggest that strength gains plateau faster with card",
   "[2026-12-07T13:20:56+00:00] Short 1 skipped: 67 words / 7 scenes",
-  "[2026-12-07T13:20:56+00:00] plan ready: 'Should You Do Cardio Before or After Lifting?', 7 chapters, 77 scenes, 1221 words, 2 Shorts"
+  "[2026-12-07T13:20:56+00:00] plan ready: 'Should You Do Cardio Before or After Lifting?', 7 chapters, 77 scenes, 1221 words, 2 Shorts",
+  "[2026-12-07T13:22:44+00:00] 61 images ready",
+  "[2026-12-07T13:27:40+00:00] narration: 9.7 min at speed 1.00, 1221 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "845660761"
+  "work": "845688152"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T13:22:09+00:00",
+ "updated": "2026-12-07T13:27:45+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
@@ -1669,5 +1671,6 @@
    74,
    76
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
