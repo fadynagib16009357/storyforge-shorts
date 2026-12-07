@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 9.7-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -33,16 +33,23 @@
   "[2026-12-07T13:20:56+00:00] Short 1 skipped: 67 words / 7 scenes",
   "[2026-12-07T13:20:56+00:00] plan ready: 'Should You Do Cardio Before or After Lifting?', 7 chapters, 77 scenes, 1221 words, 2 Shorts",
   "[2026-12-07T13:22:44+00:00] 61 images ready",
-  "[2026-12-07T13:27:40+00:00] narration: 9.7 min at speed 1.00, 1221 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-07T13:27:40+00:00] narration: 9.7 min at speed 1.00, 1221 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-07T13:40:20+00:00] long video rendered in 677s: 1920x1080, 9.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "845688152"
+  "work": "845736917",
+  "long": {
+   "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-long.mp4",
+   "asset": "845735272",
+   "sha256": "7bf7cb11df5772fbfdef56ddcaf72f4c94c290904bd788bf70d0713485fffdc3",
+   "duration": 584.3
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T13:29:03+00:00",
+ "updated": "2026-12-07T13:40:24+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
@@ -1672,5 +1679,35 @@
    76
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Undefeated Surprise"
+  ],
+  [
+   71.9,
+   "Cardio First?"
+  ],
+  [
+   166.3,
+   "Weight First?"
+  ],
+  [
+   271.2,
+   "First Days of Routine"
+  ],
+  [
+   354.2,
+   "After a Few Weeks"
+  ],
+  [
+   415.7,
+   "Month‑Long Outcomes"
+  ],
+  [
+   491.9,
+   "Bottom Line & Call"
+  ]
+ ]
 }
