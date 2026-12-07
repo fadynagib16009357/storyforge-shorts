@@ -892,6 +892,9 @@ def fmt_ts(sec):
     return f"{h}:{m:02d}:{s:02d}" if h else f"{m:02d}:{s:02d}"
 
 
+FITNESS_CTA = "Subscribe to build your body."  # Body Decoded call to action
+
+
 def long_description(job):
     plan = job["plan"]
     yt = plan["yt"]
@@ -909,6 +912,8 @@ def long_description(job):
         about.append("Charts are drawn from the figures in the sources listed. This video is for education and "
                      "entertainment only and is not financial or investment advice.")
     parts.append(" ".join(about))
+    if job["profile"] == "fitness":
+        parts.append(FITNESS_CTA)
     parts.append(" ".join(yt.get("hashtags", [])))
     return "\n\n".join(p for p in parts if p)
 
@@ -926,6 +931,8 @@ def short_description(job, sh, long_id):
         if plan.get("sources"):
             note += " Source: " + plan["sources"][0]["title"]
     parts.append(note)
+    if job["profile"] == "fitness":
+        parts.append(FITNESS_CTA)
     parts.append(" ".join(sh["yt"].get("hashtags", [])))
     return "\n\n".join(p for p in parts if p)
 

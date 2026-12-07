@@ -117,6 +117,8 @@ PROFILES = {
   titles; if evidence doesn't support exact timing, use broader stages ("first days", "after a few weeks").
 - Explain the anatomy involved, what the body does, realistic adaptations, benefits, limits, common mistakes,
   recovery and safe practical advice. End with what the habit cannot do alone and a question for viewers.
+- The channel's call to action is "Subscribe to build your body." Use it as the closing line of the final chapter
+  (once, no other like/subscribe requests).
 - Use only facts from the research notes (scientific abstracts and Wikipedia). Never invent studies, numbers,
   percentages or timelines. Say "studies suggest" / "in one trial" and keep claims as strong as the evidence.
 - Never promise guaranteed muscle growth, fat loss or transformations; never claim spot fat reduction; no dangerous
