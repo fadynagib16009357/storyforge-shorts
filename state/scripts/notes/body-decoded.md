@@ -23,7 +23,8 @@ running, stop exercising, push-ups every day, no sugar for 30 days, crunches/bel
   days; squats every day; drink only water for 30 days.
 - myth_buster: sweating more doesn't mean more fat burned; eating late makes you fat; lifting makes women bulky;
   you must eat protein within 30 minutes; spot-reducing fat (arms, thighs).
-- head_to_head: push-ups vs bench press; gym vs home workouts; intermittent fasting vs eating less; morning vs
+- head_to_head: OWNER PICK, do this first: "Slow-Twitch vs Fast-Twitch Muscle" (type 1 vs type 2 fibres,
+  incl. 2a and 2x; what each does, how training shifts them, which you have more of); push-ups vs bench press; gym vs home workouts; intermittent fasting vs eating less; morning vs
   evening workouts; free weights vs machines.
 When the list runs out, pick new topics using the rules above.
 
