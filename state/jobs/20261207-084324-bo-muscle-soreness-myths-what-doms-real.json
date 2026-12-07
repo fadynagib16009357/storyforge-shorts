@@ -17,9 +17,9 @@
  "script": "used/20261207-084324-myth_buster-muscle-soreness.json",
  "created": "2026-12-07T08:43:24+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -43,16 +43,23 @@
   "[2026-12-07T09:20:25+00:00] images failed (attempt 2/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (caab34de-5fcd-414e-b6db-6b695f7b017f)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')",
   "[2026-12-07T09:21:55+00:00] restored saved work files from the previous run",
   "[2026-12-07T09:22:27+00:00] 61 images ready",
-  "[2026-12-07T09:26:57+00:00] narration: 9.1 min at speed 1.00, 1306 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-07T09:26:57+00:00] narration: 9.1 min at speed 1.00, 1306 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-07T09:38:40+00:00] long video rendered in 627s: 1920x1080, 9.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "844814921"
+  "work": "844855483",
+  "long": {
+   "file": "20261207-084324-bo-muscle-soreness-myths-what-doms-real-long.mp4",
+   "asset": "844854208",
+   "sha256": "af7ab61f09e4d27653e85fc66eae7def0d72fb6dd5ff3cbd1fba8f0f09394ecb",
+   "duration": 543.3
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T09:27:01+00:00",
+ "updated": "2026-12-07T09:38:43+00:00",
  "plan": {
   "title": "5 Muscle Soreness Myths Science Has Busted",
   "logline": "Five things almost everyone believes about next-day muscle soreness, tested one by one against a Cochrane review and other evidence.",
@@ -1617,5 +1624,35 @@
    "long_049.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Soreness Lie"
+  ],
+  [
+   65.0,
+   "Myth 1: Sore Means It Worked"
+  ],
+  [
+   159.9,
+   "Myth 2: Lactic Acid Makes You Sore"
+  ],
+  [
+   240.7,
+   "Myth 3: Stretching Prevents Soreness"
+  ],
+  [
+   340.4,
+   "Myth 4: Stretching Is the Best Fix"
+  ],
+  [
+   415.9,
+   "Myth 5: Never Train a Sore Muscle"
+  ],
+  [
+   483.4,
+   "The Real Rule"
+  ]
+ ]
 }
