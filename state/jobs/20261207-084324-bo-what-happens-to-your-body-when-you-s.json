@@ -16,10 +16,10 @@
  "auto": false,
  "script": "used/20261207-084324-timeline-stop-exercising.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -33,7 +33,9 @@
   "[2026-12-07T10:27:25+00:00] thumbnail ready",
   "[2026-12-07T10:29:06+00:00] Short 1 rendered: 50.7s — Stop Exercising and Your Blood Changes in Days",
   "[2026-12-07T10:30:46+00:00] Short 2 rendered: 50.4s — Why Strength Outlasts Stamina When You Stop",
-  "[2026-12-07T10:32:24+00:00] Short 3 rendered: 50.0s — What 10 Days Without Exercise Does to Blood Sugar"
+  "[2026-12-07T10:32:24+00:00] Short 3 rendered: 50.0s — What 10 Days Without Exercise Does to Blood Sugar",
+  "[2026-12-07T10:32:29+00:00] quality checks passed",
+  "[2026-12-07T10:32:30+00:00] Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -62,7 +64,7 @@
     "title": "What 10 Days Without Exercise Does to Blood Sugar"
    }
   ],
-  "work": "845032372",
+  "work": "845050822",
   "long": {
    "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-long.mp4",
    "asset": "845031335",
@@ -73,7 +75,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T10:32:24+00:00",
+ "updated": "2026-12-07T10:32:34+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Stop Exercising",
   "logline": "A timeline of detraining, from the first days to three months: your blood and blood-sugar control change first, your heart and mitochondria follow, and your strength holds on longest.",
@@ -1560,5 +1562,82 @@
    "Coming Back"
   ]
  ],
- "thumb_path": "state/jobs/20261207-084324-bo-what-happens-to-your-body-when-you-s/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-084324-bo-what-happens-to-your-body-when-you-s/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-07T10:32:29+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-long.mp4",
+   "title": "What Happens to Your Body When You Stop Exercising",
+   "description": "What really happens when you stop training? Following the research on detraining, we go from the first days to three months: blood volume and blood-sugar control change first, the heart and mitochondria follow, and strength holds on longest. Educational only, not medical advice.\n\nChapters\n00:00 The Last Workout\n01:01 First Days\n01:56 The First Week to Ten Days\n02:58 Weeks Two and Three\n04:52 Week Four\n06:29 Weeks Four to Twelve\n07:40 Coming Back\n\nSources\n• Barbieri et al. 2024, Frontiers in Physiology: detraining in endurance athletes, systematic review — https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1334766/full\n• Girardi et al. 2020, Detraining Effects Prevention: A New Rising Challenge for Athletes — https://pmc.ncbi.nlm.nih.gov/articles/PMC7593778\n• Mujika & Padilla 2000, Detraining: Loss of Training-Induced Physiological and Performance Adaptations. Part I — https://runpanel.co.il/wp-content/uploads/2023/08/Detraining-Loss-of-Training-Induced-Physiological-and-Performance-Adaptations.-Part-I.pdf\n• Mujika & Padilla 2001, Cardiorespiratory and metabolic characteristics of detraining in humans — https://www.researchgate.net/publication/12080574_Cardiorespiratory_and_metabolic_characteristics_of_detraining_in_humans\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\n#Fitness #ExerciseScience #HumanBody",
+   "tags": "what happens when you stop exercising, detraining, stop working out, losing fitness, vo2max, muscle loss, strength loss, insulin sensitivity, exercise science, fitness break, how fast do you lose muscle, human body, fitness, workout, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-084324-bo-what-happens-to-your-body-when-you-s/thumb.jpg",
+   "titles": [
+    "What Happens to Your Body When You Stop Exercising",
+    "Stop Working Out: What Fades First (and What Stays)",
+    "The Detraining Timeline: Days, Weeks and Months"
+   ],
+   "pinned_comment": "What's the longest break you've taken from training, and what came back first: your strength or your stamina?",
+   "playlist": "What Happens If..."
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-short1.mp4",
+    "title": "Stop Exercising and Your Blood Changes in Days",
+    "description": "Stop exercising, and your blood can start changing within two days.\n\n▶ Full video: What Happens to Your Body When You Stop Exercising\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #Fitness #ExerciseScience",
+    "titles": [
+     "Stop Exercising and Your Blood Changes in Days",
+     "What 2 Days Off Does to Your Blood",
+     "Your Blood Notices When You Stop Training"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Stop Exercising”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-short2.mp4",
+    "title": "Why Strength Outlasts Stamina When You Stop",
+    "description": "Your strength is more stubborn than your stamina.\n\n▶ Full video: What Happens to Your Body When You Stop Exercising\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #StrengthTraining #Fitness",
+    "titles": [
+     "Why Strength Outlasts Stamina When You Stop",
+     "How Long Does Strength Last After You Quit?",
+     "Your Muscles Remember Longer Than Your Lungs"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Stop Exercising”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-short3.mp4",
+    "title": "What 10 Days Without Exercise Does to Blood Sugar",
+    "description": "The first thing to fade might be your blood sugar control.\n\n▶ Full video: What Happens to Your Body When You Stop Exercising\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #Health #ExerciseScience",
+    "titles": [
+     "What 10 Days Without Exercise Does to Blood Sugar",
+     "Your Muscles Forget This First",
+     "Skip the Gym, and This Fades Fast"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Stop Exercising”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-08T10:11:28+00:00"
 }
