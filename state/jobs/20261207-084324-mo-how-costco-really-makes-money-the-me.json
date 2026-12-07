@@ -17,25 +17,27 @@
  "script": "used/20261207-084324-costco-membership-machine.json",
  "created": "2026-12-07T08:43:24+00:00",
  "status": "running",
- "stage": "images",
- "progress": 42,
- "detail": "Generating images: 56/61",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-07T08:43:24+00:00] job created for money-mechanics: How Costco Really Makes Money: The Membership Behind the $1.50 Hot Dog (business, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T08:43:26+00:00] using the hand-written production plan 'How Costco Really Makes Money (It's Not the Groceries)' (seed)",
-  "[2026-12-07T08:43:26+00:00] plan ready: 'How Costco Really Makes Money (It's Not the Groceries)', 7 chapters, 82 scenes, 1542 words, 3 Shorts"
+  "[2026-12-07T08:43:26+00:00] plan ready: 'How Costco Really Makes Money (It's Not the Groceries)', 7 chapters, 82 scenes, 1542 words, 3 Shorts",
+  "[2026-12-07T08:45:07+00:00] 61 images ready",
+  "[2026-12-07T08:51:15+00:00] narration: 12.1 min at speed 1.00, 1542 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "844662295"
+  "work": "844688352"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T08:44:57+00:00",
+ "updated": "2026-12-07T08:51:18+00:00",
  "plan": {
   "title": "How Costco Really Makes Money (It's Not the Groceries)",
   "logline": "An investigation into how a store that earns about three cents per dollar of sales turns a $65 card, a $1.50 hot dog and fewer than 4,000 products into one of retail's most loyal customer bases.",
@@ -1466,5 +1468,6 @@
    "long_060.jpg",
    "long_070.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
