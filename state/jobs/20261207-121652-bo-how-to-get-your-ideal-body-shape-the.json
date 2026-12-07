@@ -18,24 +18,26 @@
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "images",
- "progress": 35,
- "detail": "Generating images: 48/72",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: How to Get Your Ideal Body Shape (the myths that stop you, and what really works) (fitness, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-07T12:37:05+00:00] plan ready: 'The Science of Body Shape: What Actually Changes It', 7 chapters, 82 scenes, 1504 words, 3 Shorts"
+  "[2026-12-07T12:37:05+00:00] plan ready: 'The Science of Body Shape: What Actually Changes It', 7 chapters, 82 scenes, 1504 words, 3 Shorts",
+  "[2026-12-07T12:39:00+00:00] 72 images ready",
+  "[2026-12-07T12:44:57+00:00] narration: 11.5 min at speed 1.15, 1504 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "845496841"
+  "work": "845523985"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T12:38:24+00:00",
+ "updated": "2026-12-07T12:45:01+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
@@ -1910,5 +1912,6 @@
   "chart_imgs": [
    "long_036.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
