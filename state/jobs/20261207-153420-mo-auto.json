@@ -17,12 +17,20 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T15:34:20+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
- "attempts": {},
- "errors": [],
+ "status": "retrying",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "'publish' failed; retrying in the next run",
+ "attempts": {
+  "publish": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-07T16:13:22+00:00",
+   "stage": "publish",
+   "message": "publish failed (attempt 1/3): BrokenPipeError(32, 'Broken pipe')"
+  }
+ ],
  "warnings": [],
  "log": [
   "[2026-12-07T15:34:20+00:00] job created for money-mechanics: auto (business, 10 long min, 3 Shorts, publish=auto)",
@@ -34,7 +42,9 @@
   "[2026-12-07T16:07:39+00:00] thumbnail ready",
   "[2026-12-07T16:09:02+00:00] Short 1 rendered: 39.2s — Why McDonald's Served Coffee Boiling Hot",
   "[2026-12-07T16:11:18+00:00] Short 2 rendered: 55.0s — The Courtroom Drama That Shocked McDonald's",
-  "[2026-12-07T16:13:15+00:00] Short 3 rendered: 54.6s — How One Coffee Spill Made McDonald's Rethink All Products"
+  "[2026-12-07T16:13:15+00:00] Short 3 rendered: 54.6s — How One Coffee Spill Made McDonald's Rethink All Products",
+  "[2026-12-07T16:13:22+00:00] quality checks passed",
+  "[2026-12-07T16:13:22+00:00] publish failed (attempt 1/3): BrokenPipeError(32, 'Broken pipe')"
  ],
  "assets": {
   "shorts": [
@@ -63,7 +73,7 @@
     "title": "How One Coffee Spill Made McDonald's Rethink All Products"
    }
   ],
-  "work": "846324491",
+  "work": "846349402",
   "long": {
    "file": "20261207-153420-mo-auto-long.mp4",
    "asset": "846322529",
@@ -74,7 +84,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T16:13:15+00:00",
+ "updated": "2026-12-07T16:13:25+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How McDonald's Got Trapped in a Multi‑Million Dollar Coffee Lawsuit",
@@ -1778,5 +1788,81 @@
    "Lesson Learned"
   ]
  ],
- "thumb_path": "state/jobs/20261207-153420-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-153420-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-07T16:13:21+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-153420-mo-auto-long.mp4",
+   "title": "How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit",
+   "description": "Discover the true story behind the infamous McDonald's hot coffee lawsuit. Learn how a single spill turned into a massive legal battle that forever changed fast-food safety.\n\nChapters\n00:00 The Hook\n01:49 A Hot Cup\n03:00 The Spill\n04:31 Legal Firestorm\n05:35 Trial Verdict\n07:38 Appeals & Settlement\n09:36 Lesson Learned\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#BusinessHistory #CorporateScandals #McDonalds",
+   "tags": "McDonald's coffee lawsuit, Liebeck v. McDonald's, fast food history, corporate scandals, business storytelling, McDonald's lawsuit, product liability, business failure, legal history, McDonald's hot coffee, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261207-153420-mo-auto/thumb.jpg",
+   "titles": [
+    "How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit",
+    "The True Story Behind the McDonald's Hot Coffee Lawsuit",
+    "How One Coffee Spill Cost McDonald's Millions"
+   ],
+   "pinned_comment": "Did you know the true details behind this famous lawsuit before watching? Let us know your thoughts below!",
+   "playlist": "Corporate Scandals"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-153420-mo-auto-short1.mp4",
+    "title": "Why McDonald's Served Coffee Boiling Hot",
+    "description": "What if your morning coffee could burn your skin off?\n\n▶ Full video: How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice.\n\n#Shorts #McDonalds #BusinessHistory #TrueStory",
+    "titles": [
+     "Why McDonald's Served Coffee Boiling Hot",
+     "The Real Reason Behind McDonald's Hot Coffee",
+     "Why Was McDonald's Coffee So Hot?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-153420-mo-auto-short2.mp4",
+    "title": "The Courtroom Drama That Shocked McDonald's",
+    "description": "A jury once handed a fast-food giant a multi-million-dollar verdict—here’s how.\n\n▶ Full video: How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice.\n\n#Shorts #McDonalds #Lawsuit #BusinessHistory",
+    "titles": [
+     "The Courtroom Drama That Shocked McDonald's",
+     "How One Lawsuit Changed Fast Food Forever",
+     "Inside the Multi-Million Dollar Coffee Trial"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-153420-mo-auto-short3.mp4",
+    "title": "How One Coffee Spill Made McDonald's Rethink All Products",
+    "description": "One spilled cup forced a global fast‑food giant to rewrite its rules.\n\n▶ Full video: How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice.\n\n#Shorts #BusinessLesson #McDonalds #CoffeeLawsuit",
+    "titles": [
+     "How One Coffee Spill Made McDonald's Rethink All Products",
+     "The $Million Lesson From a Simple Cup",
+     "Why McDonald's Changed Its Coffee After One Burn"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit”."
+   }
+  ]
+ }
 }
