@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-07T14:49:52+00:00
+Updated: 2026-12-07T15:21:19+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -11,7 +11,6 @@ Updated: 2026-12-07T14:49:52+00:00
   "error": {
     "code": 429,
     "message": "You exceeded your current quota,)
-- youtube paused until 2026-12-08T10:11:28+00:00 (uploadLimitExceeded: The user has exceeded the number of videos they may upload.)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -24,16 +23,16 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **Tupperware's Retail Disaster** — queued · plan · 0% — Waiting to start
+- **The Fall of Nokia** — queued · plan · 0% — Waiting to start
+- **Blockbuster vs Netflix** — waiting · verify · 97% — YouTube is still processing 4 video(s)
 - **What Happens to Your Body If You Stop Eating Sugar for 30 Days** — queued · plan · 0% — Waiting to start
 - **What Happens to Your Body If You Dead Hang Every Day for 30 Days** — queued · plan · 0% — Waiting to start
 - **How to Get Your Ideal Body Shape (the myths that stop you, and what really works)** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)
 - **Crunches Won't Burn Belly Fat: Fitness Myths Science Has Busted** — queued · plan · 0% — Waiting to start
 - **Cold Shower vs Hot Shower: What Each Really Does to Your Body** — queued · plan · 0% — Waiting to start
-- **Cardio vs Weights: Which Actually Burns More Fat** — queued · plan · 0% — Waiting to start
-- **Cardio Before vs After Weight Training: Which Order Is Better** — queued · images · 90% — Re-making from: Generating images
-- **What Happens to Your Body When You Do Push-Ups Every Day** — queued · images · 90% — Re-making from: Generating images
 
 ## Last run log
 ```
-[2026-12-07T14:49:52+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-07T15:21:19+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

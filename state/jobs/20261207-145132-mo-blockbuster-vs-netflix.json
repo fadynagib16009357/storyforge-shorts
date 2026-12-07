@@ -17,14 +17,17 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T14:51:32+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
-  "chart dropped (chart needs 2-8 labelled values): خلال العقد الأول من القرن الحادي والعشرين، واصلت الشركة نموه"
+  "chart dropped (chart needs 2-8 labelled values): خلال العقد الأول من القرن الحادي والعشرين، واصلت الشركة نموه",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/u7qYqR6VLKs/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/iLa7n3_vTIY/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/alMiOR2nxnA/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save."
  ],
  "log": [
   "[2026-12-07T14:51:32+00:00] job created for money-mechanics: Blockbuster vs Netflix (business, 10 long min, 3 Shorts, publish=auto)",
@@ -36,7 +39,16 @@
   "[2026-12-07T15:14:26+00:00] thumbnail ready",
   "[2026-12-07T15:16:35+00:00] Short 1 rendered: 56.1s — كيف ضيعت بلوكباستر فرصة شراء نتفليكس؟",
   "[2026-12-07T15:18:26+00:00] Short 2 rendered: 47.6s — كيف أدت غرامة تأخير إلى ولادة نتفليكس؟",
-  "[2026-12-07T15:20:40+00:00] Short 3 rendered: 56.5s — كيف تخلت نتفليكس عن الأقراص؟"
+  "[2026-12-07T15:20:40+00:00] Short 3 rendered: 56.5s — كيف تخلت نتفليكس عن الأقراص؟",
+  "[2026-12-07T15:20:47+00:00] quality checks passed",
+  "[2026-12-07T15:20:54+00:00] long video uploaded: https://youtu.be/TvVRfYEupXA (public)",
+  "[2026-12-07T15:21:02+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-07T15:21:08+00:00] Short 1 uploaded: https://youtube.com/shorts/u7qYqR6VLKs (public). Related video: manual_required",
+  "[2026-12-07T15:21:08+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/u7qYqR6VLKs/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save.",
+  "[2026-12-07T15:21:13+00:00] Short 2 uploaded: https://youtube.com/shorts/iLa7n3_vTIY (public). Related video: manual_required",
+  "[2026-12-07T15:21:13+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/iLa7n3_vTIY/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save.",
+  "[2026-12-07T15:21:19+00:00] Short 3 uploaded: https://youtube.com/shorts/alMiOR2nxnA (public). Related video: manual_required",
+  "[2026-12-07T15:21:19+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/alMiOR2nxnA/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save."
  ],
  "assets": {
   "shorts": [
@@ -65,7 +77,7 @@
     "title": "كيف تخلت نتفليكس عن الأقراص؟"
    }
   ],
-  "work": "846102071",
+  "work": "846128796",
   "long": {
    "file": "20261207-145132-mo-blockbuster-vs-netflix-long.mp4",
    "asset": "846100258",
@@ -74,10 +86,88 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "u7qYqR6VLKs",
+    "url": "https://youtube.com/shorts/u7qYqR6VLKs",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T15:21:07+00:00",
+    "title": "كيف ضيعت بلوكباستر فرصة شراء نتفليكس؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "u7qYqR6VLKs",
+     "long_id": "TvVRfYEupXA",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/u7qYqR6VLKs/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Business Rivalries (عربي)",
+    "comment_id": "UgznMNIFCSycal_cNMt4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "iLa7n3_vTIY",
+    "url": "https://youtube.com/shorts/iLa7n3_vTIY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T15:21:12+00:00",
+    "title": "كيف أدت غرامة تأخير إلى ولادة نتفليكس؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "iLa7n3_vTIY",
+     "long_id": "TvVRfYEupXA",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/iLa7n3_vTIY/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Business Rivalries (عربي)",
+    "comment_id": "Ugxs5EH_9N0bON_eU4F4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "alMiOR2nxnA",
+    "url": "https://youtube.com/shorts/alMiOR2nxnA",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T15:21:18+00:00",
+    "title": "كيف تخلت نتفليكس عن الأقراص؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "alMiOR2nxnA",
+     "long_id": "TvVRfYEupXA",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/alMiOR2nxnA/edit → 'Related video' → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار” (https://youtu.be/TvVRfYEupXA) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Business Rivalries (عربي)",
+    "comment_id": "Ugy2G43DwCkN52-_Qx54AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "TvVRfYEupXA",
+   "url": "https://youtu.be/TvVRfYEupXA",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T15:20:54+00:00",
+   "thumbnail": "set",
+   "playlist": "Business Rivalries (عربي)",
+   "comment_id": "UgxM3ZQoXFG_v7_ECQp4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "tts_engine": "piper",
- "updated": "2026-12-07T15:20:40+00:00",
+ "updated": "2026-12-07T15:21:19+00:00",
  "plan": {
   "title": "كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار",
   "logline": "قصة صعود نتفليكس وتحولها من خدمة تأجير أشرطة دي في دي بالبريد إلى إمبراطورية بث رقمية تبلغ قيمتها مئات مليارات الدولارات بينما سقطت منافستها الكبرى بلوكباستر",
@@ -1338,5 +1428,82 @@
    "الدرس المستفاد"
   ]
  ],
- "thumb_path": "state/jobs/20261207-145132-mo-blockbuster-vs-netflix/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-145132-mo-blockbuster-vs-netflix/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-07T15:20:46+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-145132-mo-blockbuster-vs-netflix-long.mp4",
+   "title": "كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار",
+   "description": "تعرف على قصة الصراع التاريخي بين نتفليكس وعملاق التأجير بلوكباستر. كيف تسببت غرامة تأجير متأخرة في إطلاق فكرة غيرت عالم الترفيه للأبد.\n\nالفصول\n00:00 غرامة أبوللو ثلاثة عشر\n01:19 رفض عرض الخمسين مليوناً\n02:54 الاكتتاب العام والمنافسة\n04:50 معركة براءات الاختراع\n06:11 القفزة الكبرى نحو البث\n07:33 صعود السهم والأرباح\n08:56 الدرس المستفاد\n\nالمصادر\n• Wikipedia: Netflix, Inc. — https://en.wikipedia.org/wiki/Netflix,_Inc.\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الرسوم البيانية مأخوذة من الأرقام الواردة في المصادر المذكورة. هذا الفيديو للتعليم والترفيه فقط وليس نصيحة مالية أو استثمارية.\n\n#نتفليكس #بلوكباستر #Shorts",
+   "tags": "نتفليكس, بلوكباستر, تاريخ نتفليكس, قصة نجاح نتفليكس, إفلاس بلوكباستر, شركات التكنولوجيا, تأجير الأفلام, البث الرقمي, قصص نجاح الشركات, دروس في إدارة الأعمال, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261207-145132-mo-blockbuster-vs-netflix/thumb.jpg",
+   "titles": [
+    "كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار",
+    "سقوط إمبراطورية بلوكباستر وصعود نتفليكس الرقمي",
+    "القصة الحقيقية لصراع نتفليكس وبلوكباستر التاريخي"
+   ],
+   "pinned_comment": "برأيك، ما هو القرار الأكبر الذي أدى إلى سقوط بلوكباستر برأيك؟ شاركنا بريك في التعليقات.",
+   "playlist": "Business Rivalries"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-145132-mo-blockbuster-vs-netflix-short1.mp4",
+    "title": "كيف ضيعت بلوكباستر فرصة شراء نتفليكس؟",
+    "description": "كيف ضيعت أكبر شركة تأجير فرصة شراء نتفليكس بخمسين مليون دولار فقط؟\n\n▶ الفيديو الكامل: كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. محتوى تعليمي فقط، وليس نصيحة مالية. المصدر: Wikipedia: Netflix, Inc.\n\n#Shorts #نتفليكس #بلوكباستر #قصص_نجاح #تاريخ_الشركات",
+    "titles": [
+     "كيف ضيعت بلوكباستر فرصة شراء نتفليكس؟",
+     "الخطأ الذي أفلست بسببه بلوكباستر",
+     "عندما رفضت بلوكباستر نتفليكس"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-145132-mo-blockbuster-vs-netflix-short2.mp4",
+    "title": "كيف أدت غرامة تأخير إلى ولادة نتفليكس؟",
+    "description": "غرامة تأخير بسيطة كانت السبب وراء ولادة إمبراطورية ترفيهية عالمية\n\n▶ الفيديو الكامل: كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. محتوى تعليمي فقط، وليس نصيحة مالية. المصدر: Wikipedia: Netflix, Inc.\n\n#Shorts #نتفليكس #قصص_نجاح #رائد_الاعمال",
+    "titles": [
+     "كيف أدت غرامة تأخير إلى ولادة نتفليكس؟",
+     "القصة السرية وراء تأسيس عملاق البث",
+     "من غرامة فيلم إلى إمبراطورية ترفيهية"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-145132-mo-blockbuster-vs-netflix-short3.mp4",
+    "title": "كيف تخلت نتفليكس عن الأقراص؟",
+    "description": "لماذا تخلت نتفليكس عن نشاطها الأساسي في توزيع الأقراص وذهبت إلى البث الرقمي؟\n\n▶ الفيديو الكامل: كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. محتوى تعليمي فقط، وليس نصيحة مالية. المصدر: Wikipedia: Netflix, Inc.\n\n#Shorts #نتفليكس #تكنولوجيا #قصص_نجاح",
+    "titles": [
+     "كيف تخلت نتفليكس عن الأقراص؟",
+     "سر التحول إلى البث الرقمي",
+     "من الأقراص البريدية إلى البث"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “كيف رفضت بلوكباستر شراء نتفليكس بخمسين مليون دولار”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
