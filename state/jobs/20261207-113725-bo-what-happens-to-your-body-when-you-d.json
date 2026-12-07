@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-07T11:37:25+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -27,16 +27,23 @@
   "[2026-12-07T11:37:25+00:00] job created for body-decoded: What Happens to Your Body When You Do Push-Ups Every Day (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T11:57:30+00:00] plan ready: 'What Happens to Your Body When You Do Push-Ups Every Day', 7 chapters, 70 scenes, 1345 words, 3 Shorts",
   "[2026-12-07T11:59:11+00:00] 65 images ready",
-  "[2026-12-07T12:03:47+00:00] narration: 11.0 min at speed 1.00, 1345 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-07T12:03:47+00:00] narration: 11.0 min at speed 1.00, 1345 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-07T12:15:28+00:00] long video rendered in 624s: 1920x1080, 11.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "845368952"
+  "work": "845413109",
+  "long": {
+   "file": "20261207-113725-bo-what-happens-to-your-body-when-you-d-long.mp4",
+   "asset": "845411485",
+   "sha256": "da0db298aee1689b7f4a6d71e5b0275f304f3cb83e7586cb232057ff3298234c",
+   "duration": 660.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T12:03:50+00:00",
+ "updated": "2026-12-07T12:15:31+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Do Push-Ups Every Day",
   "logline": "Discover how daily push-ups impact your upper body strength and endurance based on scientific research.",
@@ -1623,5 +1630,35 @@
    69
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Daily Push-Up Habit"
+  ],
+  [
+   98.8,
+   "First Days and Activation"
+  ],
+  [
+   198.7,
+   "Week 1: Upper Body Endurance"
+  ],
+  [
+   288.6,
+   "Week 2: Fatigue and Recovery"
+  ],
+  [
+   374.4,
+   "Week 3: Movement Efficiency"
+  ],
+  [
+   461.0,
+   "Limits and Considerations"
+  ],
+  [
+   569.1,
+   "Beyond the Routine"
+  ]
+ ]
 }
