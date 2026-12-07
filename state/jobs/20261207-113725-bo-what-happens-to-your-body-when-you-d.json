@@ -16,13 +16,17 @@
  "auto": false,
  "script": "",
  "created": "2026-12-07T11:37:25+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/xtyamL7zli4/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZYGp--VfS_g/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lL7UfGb4z_w/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save."
+ ],
  "log": [
   "[2026-12-07T11:37:25+00:00] job created for body-decoded: What Happens to Your Body When You Do Push-Ups Every Day (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T11:57:30+00:00] plan ready: 'What Happens to Your Body When You Do Push-Ups Every Day', 7 chapters, 70 scenes, 1345 words, 3 Shorts",
@@ -44,7 +48,17 @@
   "[2026-12-07T18:35:10+00:00] thumbnail ready",
   "[2026-12-07T18:36:38+00:00] Short 1 rendered: 41.4s — What Happens When You Do Push-Ups Every Day?",
   "[2026-12-07T18:38:22+00:00] Short 2 rendered: 48.9s — How Science Measures Upper Body Endurance",
-  "[2026-12-07T18:39:46+00:00] Short 3 rendered: 37.7s — Why Form Matters More Than Push-Up Reps"
+  "[2026-12-07T18:39:46+00:00] Short 3 rendered: 37.7s — Why Form Matters More Than Push-Up Reps",
+  "[2026-12-07T18:39:53+00:00] quality checks passed",
+  "[2026-12-07T18:39:59+00:00] long video uploaded: https://youtu.be/vlenSzpnfLc (public)",
+  "[2026-12-07T18:40:03+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-07T18:40:07+00:00] Short 1 uploaded: https://youtube.com/shorts/xtyamL7zli4 (public). Related video: manual_required",
+  "[2026-12-07T18:40:07+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/xtyamL7zli4/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+  "[2026-12-07T18:40:10+00:00] Short 2 uploaded: https://youtube.com/shorts/ZYGp--VfS_g (public). Related video: manual_required",
+  "[2026-12-07T18:40:10+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZYGp--VfS_g/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+  "[2026-12-07T18:40:14+00:00] Short 3 uploaded: https://youtube.com/shorts/lL7UfGb4z_w (public). Related video: manual_required",
+  "[2026-12-07T18:40:14+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lL7UfGb4z_w/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+  "[2026-12-07T18:40:14+00:00] copy 20261207-113725-bi-what-happens-to-your-body-when-you-d created for Bible Chronicles"
  ],
  "assets": {
   "shorts": [
@@ -73,7 +87,7 @@
     "title": "Why Form Matters More Than Push-Up Reps"
    }
   ],
-  "work": "846885151",
+  "work": "846901720",
   "long": {
    "file": "20261207-113725-bo-what-happens-to-your-body-when-you-d-long.mp4",
    "asset": "846883692",
@@ -82,9 +96,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "xtyamL7zli4",
+    "url": "https://youtube.com/shorts/xtyamL7zli4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T18:40:06+00:00",
+    "title": "What Happens When You Do Push-Ups Every Day?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "xtyamL7zli4",
+     "long_id": "vlenSzpnfLc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/xtyamL7zli4/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "comment_id": "Ugw8APOWRhM2CAp8bdF4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "ZYGp--VfS_g",
+    "url": "https://youtube.com/shorts/ZYGp--VfS_g",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T18:40:10+00:00",
+    "title": "How Science Measures Upper Body Endurance",
+    "related": {
+     "status": "manual_required",
+     "short_id": "ZYGp--VfS_g",
+     "long_id": "vlenSzpnfLc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZYGp--VfS_g/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "comment_id": "UgxKeYgHI5LklUvNuNN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "lL7UfGb4z_w",
+    "url": "https://youtube.com/shorts/lL7UfGb4z_w",
+    "privacy": "public",
+    "uploaded_at": "2026-12-07T18:40:13+00:00",
+    "title": "Why Form Matters More Than Push-Up Reps",
+    "related": {
+     "status": "manual_required",
+     "short_id": "lL7UfGb4z_w",
+     "long_id": "vlenSzpnfLc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lL7UfGb4z_w/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "comment_id": "UgzKwJzOQ-M_xYgtaHV4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "vlenSzpnfLc",
+   "url": "https://youtu.be/vlenSzpnfLc",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T18:39:59+00:00",
+   "thumbnail": "set",
+   "playlist": "30-Day Challenges",
+   "comment_id": "Ugyw9pPPnl5bUNHGWOJ4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-07T18:39:46+00:00",
+ "updated": "2026-12-07T18:40:15+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Do Push-Ups Every Day",
   "logline": "Discover how daily push-ups impact your upper body strength and endurance based on scientific research.",
@@ -1717,5 +1809,74 @@
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
  "redo_narration": true,
- "also_upload": "bible-chronicles"
+ "also_upload": "bible-chronicles",
+ "qa": {
+  "checked": "2026-12-07T18:39:52+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-113725-bo-what-happens-to-your-body-when-you-d-long.mp4",
+   "title": "What Happens to Your Body When You Do Push-Ups Every Day",
+   "description": "Discover how daily push-ups impact your upper body strength, muscle activation, and endurance based on scientific research. Explore a progressive timeline from initial muscle engagement to movement efficiency and realistic physical limits.\n\nChapters\n00:00 The Daily Push-Up Habit\n01:38 First Days and Activation\n03:18 Week 1: Upper Body Endurance\n04:48 Week 2: Fatigue and Recovery\n06:14 Week 3: Movement Efficiency\n07:41 Limits and Considerations\n09:29 Beyond the Routine\n\nSources\n• Impact of Annual School Fitness Reports on Students' Cardiorespiratory Fitness: A Cluster-Randomized Controlle (Thompson HR et al.,  (2026)) — https://doi.org/10.1123/pes.2025-0070\n• Muscle and Anaerobic Performance Relationships With Firefighter Occupational Tasks: A Systematic Review and Me (Martin JR et al.,  (2026)) — https://doi.org/10.1519/jsc.0000000000005332\n• Effects of β-alanine supplementation on kickboxing-specific anaerobic performance, neuromuscular power, and st (Küçük FH et al.,  (2026)) — https://doi.org/10.1371/journal.pone.0346898\n• Acute effects of combined supplementation of L-arginine and citrulline malate on aerobic, anaerobic, and Cross (Selvaraj S et al.,  (2025)) — https://doi.org/10.1038/s41598-025-16374-x\n• Combined creatine and HMB co-supplementation improves functional strength independent of muscle mass in physic (Ramos-Hernández R et al.,  (2026)) — https://doi.org/10.1007/s11357-025-01889-y\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#PushUps #FitnessScience #WorkoutRoutine",
+   "tags": "push-ups every day, daily push up challenge, upper body strength, muscle endurance, fitness science, pushup anatomy, chest and triceps, workout routine, bodyweight exercise, exercise science, fitness, workout, human body, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-113725-bo-what-happens-to-your-body-when-you-d/thumb.jpg",
+   "titles": [
+    "What Happens to Your Body When You Do Push-Ups Every Day",
+    "Daily Push-Ups: The Science of Upper Body Strength",
+    "The 30-Day Push-Up Habit: What the Science Shows"
+   ],
+   "pinned_comment": "Have you ever tried doing push-ups every day, and how did your body respond to the routine?",
+   "playlist": "30-Day Challenges"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-113725-bo-what-happens-to-your-body-when-you-d-short1.mp4",
+    "title": "What Happens When You Do Push-Ups Every Day?",
+    "description": "What actually happens to your muscles when you commit to daily push-ups?\n\n▶ Full video: What Happens to Your Body When You Do Push-Ups Every Day\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #PushUps #WorkoutTips",
+    "titles": [
+     "What Happens When You Do Push-Ups Every Day?",
+     "Can Daily Push-Ups Transform Your Physique?",
+     "The Truth About Daily Push-Ups"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Do Push-Ups Every Day”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-113725-bo-what-happens-to-your-body-when-you-d-short2.mp4",
+    "title": "How Science Measures Upper Body Endurance",
+    "description": "How do clinical studies measure true upper body strength endurance?\n\n▶ Full video: What Happens to Your Body When You Do Push-Ups Every Day\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #PushUps #WorkoutTips",
+    "titles": [
+     "How Science Measures Upper Body Endurance",
+     "The Truth About Push-Up Endurance Testing",
+     "What Studies Reveal About Push-Up Stamina"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Do Push-Ups Every Day”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-113725-bo-what-happens-to-your-body-when-you-d-short3.mp4",
+    "title": "Why Form Matters More Than Push-Up Reps",
+    "description": "Are you making this common mistake during your daily push-ups?\n\n▶ Full video: What Happens to Your Body When You Do Push-Ups Every Day\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #PushUps #FitnessScience #WorkoutForm",
+    "titles": [
+     "Why Form Matters More Than Push-Up Reps",
+     "Are You Making This Push-Up Mistake?",
+     "The Truth About Push-Up Form and Safety"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Do Push-Ups Every Day”."
+   }
+  ]
+ },
+ "copied_to": "20261207-113725-bi-what-happens-to-your-body-when-you-d",
+ "verify_tries": 1
 }
