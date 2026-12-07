@@ -16,10 +16,10 @@
  "auto": false,
  "script": "used/20261207-084324-timeline-stop-exercising.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "queued",
+ "status": "waiting",
  "stage": "publish",
  "progress": 90,
- "detail": "Retrying the failed step",
+ "detail": "9 Shorts already published today; the next one goes out Tue 14:00 UTC",
  "attempts": {
   "publish": 0
  },
@@ -49,7 +49,10 @@
   "[2026-12-07T14:49:42+00:00] Short 3 rendered: 50.0s — What 10 Days Without Exercise Does to Blood Sugar",
   "[2026-12-07T14:49:48+00:00] quality checks passed",
   "[2026-12-07T14:49:49+00:00] Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)",
-  "[2026-12-07T15:22:35+00:00] retry requested at stage publish"
+  "[2026-12-07T15:22:35+00:00] retry requested at stage publish",
+  "[2026-12-07T18:14:41+00:00] restored saved work files from the previous run",
+  "[2026-12-07T18:14:51+00:00] long video uploaded: https://youtu.be/Vn81cLpRlAY (public)",
+  "[2026-12-07T18:14:57+00:00] subtitles (CC) for the long video: uploaded"
  ],
  "assets": {
   "shorts": [
@@ -87,9 +90,20 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "Vn81cLpRlAY",
+   "url": "https://youtu.be/Vn81cLpRlAY",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-07T18:14:51+00:00",
+   "thumbnail": "set",
+   "comment_id": "Ugy2nKK74o6ZhYVaggJ4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded"
+  }
  },
- "updated": "2026-12-07T16:17:21+00:00",
+ "updated": "2026-12-07T18:14:57+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Stop Exercising",
   "logline": "A timeline of detraining, from the first days to three months: your blood and blood-sugar control change first, your heart and mitochondria follow, and your strength holds on longest.",
@@ -1730,5 +1744,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Stop Exercising”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-08T14:00:00+00:00"
 }

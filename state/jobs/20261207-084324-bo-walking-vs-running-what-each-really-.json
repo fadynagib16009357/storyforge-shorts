@@ -16,10 +16,10 @@
  "auto": false,
  "script": "used/20261207-084324-head_to_head-walking-vs-running.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 2 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -60,7 +60,9 @@
   "[2026-12-07T18:12:53+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0mpKdTc0q8g/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
   "[2026-12-07T18:12:58+00:00] Short 3 uploaded: https://youtube.com/shorts/Rr0lIM_804A (public). Related video: manual_required",
   "[2026-12-07T18:12:58+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Rr0lIM_804A/edit → 'Related video' → choose “Walking vs Running: What Each Really Does to Your Body” (https://youtu.be/czX1JG0xLqo) → Save.",
-  "[2026-12-07T18:14:32+00:00] restored saved work files from the previous run"
+  "[2026-12-07T18:14:32+00:00] restored saved work files from the previous run",
+  "[2026-12-07T18:14:40+00:00] publishing verified: czX1JG0xLqo=public, J5fnb7p9uFE=public, 0mpKdTc0q8g=public, Rr0lIM_804A=public",
+  "[2026-12-07T18:14:40+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -137,9 +139,9 @@
     "playlist": "Muscle Science",
     "comment_id": "Ugwae8OtgkcTNxPkW9x4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -158,9 +160,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgwyeqXOyT-k1WuNXHh4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -177,7 +179,7 @@
    "views": 1
   }
  },
- "updated": "2026-12-07T18:14:32+00:00",
+ "updated": "2026-12-07T18:14:40+00:00",
  "plan": {
   "title": "Walking vs Running: What Each Really Does to Your Body",
   "logline": "A round-by-round comparison of walking and running, from muscles and heart health to lifespan, knees, injuries and time, showing they are the same medicine at different doses.",
@@ -1815,5 +1817,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
