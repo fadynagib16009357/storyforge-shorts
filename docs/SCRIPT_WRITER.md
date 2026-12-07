@@ -23,8 +23,9 @@ every day**, 7 days a week):
   organisations; PubMed / Europe PMC) and list them in `sources`. Never invent studies, numbers or timelines;
   use broad stages ("first days", "after a few weeks") when evidence doesn't give exact timing.
 - Timeline structure where it fits: chapter titles like "Day 1", "Week 1", "Week 2", "Day 30" (shown on screen).
-- Character: one `"anatomy_model"` (3D anatomical muscular figure); in each scene describe the exercise position
-  and which muscles glow red-orange.
+- Character: one `"anatomy_model"`, now a photo-real fit athlete (man or woman), fully clothed in modest athletic
+  wear (see state/scripts/notes/body-decoded.md → Look); in each scene describe the exercise, the place and which
+  muscles glow with the red-orange x-ray overlay (never on a woman's chest; no locker rooms, showers or bedrooms).
 - No guaranteed results, no spot fat loss, no dangerous challenges, no steroid or supplement hype; say results
   depend on training history, nutrition, intensity, genetics, sleep and recovery; educational, not medical advice.
 - Playlists: see `storyforge/profiles.py` → `fitness` → `playlists`.
