@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-07T13:48:52+00:00
+Updated: 2026-12-07T14:22:01+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -26,7 +26,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 - **What Happens to Your Body If You Stop Eating Sugar for 30 Days** — queued · plan · 0% — Waiting to start
 - **What Happens to Your Body If You Dead Hang Every Day for 30 Days** — queued · plan · 0% — Waiting to start
-- **How to Get Your Ideal Body Shape (the myths that stop you, and what really works)** — retrying · images · 42% — 'images' failed; retrying in the next run
+- **How to Get Your Ideal Body Shape (the myths that stop you, and what really works)** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)
 - **Crunches Won't Burn Belly Fat: Fitness Myths Science Has Busted** — queued · plan · 0% — Waiting to start
 - **Cold Shower vs Hot Shower: What Each Really Does to Your Body** — queued · plan · 0% — Waiting to start
 - **Cardio vs Weights: Which Actually Burns More Fat** — queued · plan · 0% — Waiting to start
@@ -35,5 +35,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-07T13:48:52+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-07T14:22:01+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

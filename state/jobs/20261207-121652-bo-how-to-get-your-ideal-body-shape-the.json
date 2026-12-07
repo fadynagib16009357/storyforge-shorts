@@ -17,10 +17,10 @@
  "script": "",
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)",
  "attempts": {},
  "errors": [
   {
@@ -53,7 +53,9 @@
   "[2026-12-07T14:15:56+00:00] thumbnail ready",
   "[2026-12-07T14:17:58+00:00] Short 1 rendered: 52.9s — Spot Reduction: Myth Busted",
   "[2026-12-07T14:20:01+00:00] Short 2 rendered: 50.0s — How Estrogen Shapes Your Hip Fat",
-  "[2026-12-07T14:21:49+00:00] Short 3 rendered: 44.8s — How Bones Set Your Body Shape"
+  "[2026-12-07T14:21:49+00:00] Short 3 rendered: 44.8s — How Bones Set Your Body Shape",
+  "[2026-12-07T14:21:55+00:00] quality checks passed",
+  "[2026-12-07T14:21:56+00:00] Waiting for the free youtube quota (resets 2026-12-08 10:11 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -82,7 +84,7 @@
     "title": "How Bones Set Your Body Shape"
    }
   ],
-  "work": "845871787",
+  "work": "845896849",
   "long": {
    "file": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-long.mp4",
    "asset": "845869807",
@@ -93,7 +95,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-07T14:21:49+00:00",
+ "updated": "2026-12-07T14:22:01+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
@@ -2026,5 +2028,73 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "redo_narration": true
+ "redo_narration": true,
+ "qa": {
+  "checked": "2026-12-07T14:21:55+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-long.mp4",
+   "title": "How to Get Your Ideal Body Shape (What Actually Works)",
+   "description": "Discover the true physiological factors that determine your body shape, from hormones to muscle distribution. Learn which fitness myths hold you back and what realistically changes your physique.\n\nChapters\n00:00 What Shapes You\n01:31 The Estrogen Effect\n03:10 Testosterone and Muscle\n04:55 The Geometry of Fashion\n06:40 Shifting Over Time\n08:18 The Limits of Change\n09:57 What Works Realistically\n\nSources\n• Wikipedia: Female body shape — https://en.wikipedia.org/wiki/Female_body_shape\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#BodyShape #MuscleScience #FitnessMyths",
+   "tags": "body shape, muscle science, fitness myths, anatomy, hormones and muscle, estrogen and fat distribution, testosterone muscle growth, physique transformation science, how to change body shape, fitness science, muscle hypertrophy, fitness, workout, human body, exercise science, muscle, health",
+   "thumbnail": "state/jobs/20261207-121652-bo-how-to-get-your-ideal-body-shape-the/thumb.jpg",
+   "titles": [
+    "The Science of Body Shape: What Actually Changes It",
+    "Can You Change Your Body Shape? What Science Says",
+    "The Physiology of Body Shape: Myths and Reality"
+   ],
+   "pinned_comment": "Which body shape myth surprised you the most? Let us know your thoughts below.",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-short1.mp4",
+    "title": "Spot Reduction: Myth Busted",
+    "description": "Spot reduction doesn’t work—here’s what really burns fat.\n\n▶ Full video: How to Get Your Ideal Body Shape (What Actually Works)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Fitness #FatLoss #MythBusting",
+    "titles": [
+     "Spot Reduction: Myth Busted",
+     "Why You Can't Lose Fat Only in One Place",
+     "The Truth About Targeted Fat Loss"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How to Get Your Ideal Body Shape (What Actually Works)”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-short2.mp4",
+    "title": "How Estrogen Shapes Your Hip Fat",
+    "description": "Estrogen decides where your body stores fat.\n\n▶ Full video: How to Get Your Ideal Body Shape (What Actually Works)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Estrogen #BodyShape #Fitness #Health",
+    "titles": [
+     "How Estrogen Shapes Your Hip Fat",
+     "Why Women Store Fat on Their Hips",
+     "Estrogen’s Role in Body Shape Explained"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How to Get Your Ideal Body Shape (What Actually Works)”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-121652-bo-how-to-get-your-ideal-body-shape-the-short3.mp4",
+    "title": "How Bones Set Your Body Shape",
+    "description": "Your bone structure decides the shape you can ever achieve.\n\n▶ Full video: How to Get Your Ideal Body Shape (What Actually Works)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #BodyShape #Anatomy #Health",
+    "titles": [
+     "How Bones Set Your Body Shape",
+     "Why Your Skeleton Limits Your Silhouette",
+     "The Bone Blueprint Behind Your Figure"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How to Get Your Ideal Body Shape (What Actually Works)”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-08T10:11:28+00:00"
 }
