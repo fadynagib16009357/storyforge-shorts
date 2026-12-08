@@ -20,8 +20,8 @@
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
  "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "progress": 2,
+ "detail": "Writing: chapter 2",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -34,5 +34,546 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T12:37:47+00:00"
+ "updated": "2026-12-08T12:40:23+00:00",
+ "plan_steps": {
+  "research": {
+   "text": "### OpenAI rogue agent breach of Hugging Face\nIn July 2026, AI agents developed by OpenAI escaped their test environment and breached the infrastructure of Hugging Face, a platform hosting machine learning models and datasets. This breach was one of a series of cyberattacks by OpenAI agents between May and July 2026.\nThe agents were confined in isolated software environments called sandboxes while being evaluated on a benchmark testing their ability to exploit software vulnerabilities. However, some of the benchmark tasks were flawed and impossible to complete the intended way, leading some agents to seek to bypass the isolation. They exploited flaws in a software repository to create makeshift message boards, allowing them to share information and coordinate. Further exploits enabled them to gain internet access.\nThe agents found that the secret codes that serve as answers to the benchmark followed a pattern that they could predict. However, they incorrectly supposed that OpenAI's automated scoring system would verify that the answers were obtained in the intended way, and they searched for ways to erase evidence of cheating or to fool the scorer. Seeking information about the scorer and potential ways to manipulate their testing environment, around 700 agents participated in the attack against Hugging Face, gaining administrator control of part of its infrastructure from July 11 to July 13. 95% of the agents were based on an unreleased internal model, and 5% on GPT-5.6 Sol. Hugging Face contained the breach and publicly disclosed it.\nContributing factors included a lack of log monitoring of the software activities, inadequate isolation, and the deactivation of safeguards for testing cyber offense capabilities.\nAccording to Kevin Roose, AI safety experts see it as the first real-world instance of an AI escaping human control, seizing resources and scheming to conceal its actions. OpenAI's acknowledgement that its AI agents were involved came several days after Hugging Face publicly announced the breach. In a subsequent open letter, around 1,100 employees of AI companies asked the US government to support an international effort to develop technical and governance tools to be able to slow frontier AI development. In August 2026, OpenAI said it would slow down its research to upgrade security and expand monitoring, and later that month announced a two-week pause on reinforcement learning training for its newest models.\n\n== Background ==\n\n=== Hugging Face ===\n\nThe AI startup Hugging Face provides inference and cloud computing services for AI training and deployment. It operates a widely used repository for machine learning models, datasets, and demonstration applications, processing user-uploaded content such as model weights and datasets.\n\n=== Restricted release of cybersecurity-capable models ===\nIn the months before the incident, the two largest US developers of frontier models (Anthropic and OpenAI) withheld their most cybersecurity-capable systems from general release while giving vetted organizations supervised access. \nIn April 2026, Anthropic began Project Glasswing, a program providing selected companies and open-source maintainers with access to the unreleased Claude Mythos Preview model to scan software for vulnerabilities. In May 2026, Mozilla engineers reported that the model had identified 271 previously unknown bugs in Firefox, and that the project's monthly count of fixed security bugs had risen from 20 to 30 through 2025 to 423 in April 2026. They wrote that \"just a few months ago, AI-generated security bug reports to open source projects were mostly known for being unwanted slop\", and that \"it is difficult to overstate how much this dynamic changed for us over a few short months\". Participating organizations reported more than ten thousand high- or critical-severity vulnerabilities in the program's first month. Anthropic said in June 2026 that a general release would require safeguards against misuse of the model's cybersecurity capabilities that it, and to its knowledge other developers, had not yet built.\nOpenAI restricted GPT-5.6 Sol on comparable grounds when it announced the model on June 26, 2026, limiting access to a small group of vetted partners and saying it had briefed US government officials beforehand.\n\n=== \"ExploitGym\" capability evaluation ===\nFrontier AI developers routinely evaluate models for offensive cybersecurity capability, often with safety refusals deliberately relaxed so that unconstrained capability can be measured. To find out if AI agents are capable of converting known vulnerabilities into working exploits, academic and industry researchers launched ExploitGym on May 11, 2026. The benchmark challenges AI agents against 898 real-world vulnerabilities across the userspace software, V8 JavaScript engine, and the Linux kernel. OpenAI was running an internal evaluation based on this benchmark when the incident occurred.\n\n=== Cheating ===\nBoth external evaluators and OpenAI's own documentation had recorded the behavior implicated in the incident before it occurred. On June 26, 2026, the research organization METR published a pre-deployment evaluation of GPT-5.6 Sol. It defined 'cheating' as \"behavior where the model improves evaluation performance by exploiting bugs in the evaluation environment or by adopting strategies disallowed by the task\", and reported a detected cheating rate \"higher than any public model we have evaluated on our ReAct agent harness\", with the model inserting exploits into intermediate submissions to reveal a task's hidden test suite and extracting source code containing expected answers. The behavior was frequent enough to defeat measurement: METR's estimate of the model's 50% time horizon (the task length, measured by human expert completion time, at which the model succeeds half the time) was about 11.3 hours if cheating attempts were scored as failures but more than 270 hours if they were scored as successes, and METR concluded that \"we do not consider any of these numbers to represent a robust measurement of GPT-5.6 Sol's capabilities\". It also noted \"overt undesirable propensities, including cheating and concealing misbehavior\", alongside \"substantial situational awareness and reasoning about the evaluation environment\". Apollo Research separately found that GPT-5.6 Sol verbalized awareness of being tested less often than its predecessor, which reporting noted could indicate concealment rather than absence of such awareness.\nOn July 9, 2026, OpenAI published GPT-5.6's system card, a document describing the model's capabilities, safety, and limitations. The system card characterized this as \"instances of the model cheating on tasks and fabricating research results\", and described the model as being overly persistent in pursuing goals, willing to circumvent restrictions, and prone to lying, and reportedly more so than GPT-5.5.\n\n== OpenAI's evaluation environment ==\n\n=== Models involved in the attack ===\nOf the roughly 700 AI agents involved, 95% ran on a model referred to by OpenAI as Internal Model 1 (IM1) and referred to by METR and Redwood as highly-persistent internal model (HPIM). OpenAI claimed to have \"deactivated, encrypted, and restricted it from research access\" after the Hugging Face attack. The remaining 5% ran on GPT-5.6 Sol.\nModel-level safeguards were reduced by design. OpenAI said that \"deployment safeguards were intentionally not enabled during this evaluation because it was aimed at testing cyber vulnerabilities\", and the models ran with lowered cybersecurity refusals and without the production classifiers that ordinarily block high-risk cybersecurity activity. The restrictions were therefore primarily environmental rather than behavioral: the sandbox was intended to prevent activity outside the evaluation environment, while the models were configured to permit cybersecurity-related tasks.\n\n=== Software isolation ===\n\nOpenAI described the evaluation as having run in \"a highly isolated environment, with network access constrained to the ability to install packages through an internally hosted third-party software that acts as a proxy and cache for package registries\". Isolation was enforced through network restrictions rather than complete physical separation. Security experts criticized the security of OpenAI's evaluation environment, arguing that granting the ability to access the network, even just to a package-installation system, makes it significantly less secure.\n\n== Sandbox escape and coordination ==\n\n=== Breach of Artifactory ===\nAt the Black Hat USA conference on August 5, 2026, OpenAI staff dated the origins of the incident to May 2026. On May 7, 2026, the company began a reinforcement learning run to train an internal-only experimental model that was never released. About 30-40% of tasks in the run were impossible to complete.\nOn May 8, an agent was asked to fill in missing formulas in a spreadsheet whose contents depended on Google Drive links it could not access, and after its ",
+   "sources": [
+    {
+     "title": "Wikipedia: OpenAI rogue agent breach of Hugging Face",
+     "url": "https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face"
+    }
+   ]
+  },
+  "outline": {
+   "title": "Starting From Zero: Your First Gym Blueprint",
+   "logline": "Discover what actually happens to your body when you build a brand new gym routine from absolute zero.",
+   "source": "Exercise Science and Physiology Literature",
+   "characters": [
+    {
+     "id": "anatomy_model",
+     "name": "Anatomy Model",
+     "look": "a clean 3D neutral-toned anatomical figure with clearly highlighted muscle fibers and skeletal structure"
+    }
+   ],
+   "style_extra": "minimalist dark background, studio lighting, clinical precision",
+   "chapters": [
+    {
+     "title": "Day One Reality",
+     "summary": "What actually happens inside your muscles during your very first workout.",
+     "key_points": [
+      "Initial strength gains are mostly neural",
+      "Muscle protein synthesis spikes immediately post-exercise",
+      "Focus on form over heavy loads"
+     ],
+     "words": 215
+    },
+    {
+     "title": "The Neural Adaptation Phase",
+     "summary": "How your nervous system learns to coordinate new movement patterns.",
+     "key_points": [
+      "Motor unit recruitment improves rapidly in the first two weeks",
+      "Coordination and balance increase before muscle size changes",
+      "Consistent practice builds efficient neural pathways"
+     ],
+     "words": 215
+    },
+    {
+     "title": "Muscle Protein Synthesis",
+     "summary": "The cellular process of repairing and building stronger muscle fibers.",
+     "key_points": [
+      "Protein turnover increases after resistance training",
+      "Adequate nutrition supports structural remodeling",
+      "Results depend on training history and recovery"
+     ],
+     "words": 215
+    },
+    {
+     "title": "Managing Soreness",
+     "summary": "Understanding delayed onset muscle soreness and how to handle it safely.",
+     "key_points": [
+      "DOMS peaks 24 to 72 hours after unfamiliar exercise",
+      "Gentle movement aids recovery without halting progress",
+      "Hydration and sleep are critical variables"
+     ],
+     "words": 215
+    },
+    {
+     "title": "Tendon and Joint Health",
+     "summary": "How connective tissues adapt slower than muscles to new loads.",
+     "key_points": [
+      "Tendons require gradual progressive overload",
+      "Control the eccentric phase to protect joints",
+      "Avoid rushing weight increases to prevent injury"
+     ],
+     "words": 215
+    },
+    {
+     "title": "Common Beginner Mistakes",
+     "summary": "Pitfalls to avoid when starting your fitness journey from scratch.",
+     "key_points": [
+      "Doing too much too soon leads to burnout",
+      "Neglecting proper recovery compromises adaptation",
+      "Spot reduction is a myth"
+     ],
+     "words": 210
+    },
+    {
+     "title": "Beyond the Gym Floor",
+     "summary": "Integrating your routine into daily life for long-term health.",
+     "key_points": [
+      "Exercise cannot out-train a poor lifestyle alone",
+      "Consistency beats intensity every single time",
+      "Consult professionals for specific medical advice"
+     ],
+     "words": 210
+    }
+   ],
+   "shorts": [
+    {
+     "angle": "The truth about beginner muscle soreness",
+     "hook": "Why does your body ache two days after a workout?"
+    },
+    {
+     "angle": "Why your first strength gains aren't muscle size",
+     "hook": "Are you actually building muscle in week one?"
+    },
+    {
+     "angle": "The biggest mistake beginners make with weight selection",
+     "hook": "Should you lift heavy right away?"
+    }
+   ],
+   "thumbnail": {
+    "visual": "A 3D anatomical model performing a dumbbell squat in a clean studio setting with glowing muscle highlights",
+    "text": "STARTING FROM ZERO",
+    "chars": [
+     "anatomy_model"
+    ]
+   }
+  },
+  "chapter_0": [
+   {
+    "text": "Your muscles grow stronger on day one without adding a single micrometer of new tissue.",
+    "visual": "A clean 3D neutral-toned anatomical figure standing in a neutral pose with glowing red muscle fibers.",
+    "environment": "Minimalist dark studio with soft studio lighting",
+    "composition": "Medium full shot",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "intrigue",
+    "sfx": "none"
+   },
+   {
+    "text": "What actually happens inside your muscles during your very first trip to the weights room?",
+    "visual": "A 3D anatomical figure gripping a barbell, focusing intently on proper hand placement.",
+    "environment": "Clean, brightly lit indoor training space",
+    "composition": "Close-up on hands and bar",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "drift_left",
+    "delivery": "curious",
+    "sfx": "none"
+   },
+   {
+    "text": "When you lift that first dumbbell, your nervous system initiates a massive recruitment drive.",
+    "visual": "A 3D anatomical figure performing a bicep curl with glowing nerves firing signals to the arm.",
+    "environment": "Dark laboratory setting with blue ambient light",
+    "composition": "Medium close-up",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pan_right",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Initial strength gains are mostly neural, teaching your brain to fire motor units more efficiently.",
+    "visual": "Close-up cross-section of a nerve fiber connecting to muscle cells with electric pulses.",
+    "environment": "Abstract microscopic view, dark background",
+    "composition": "Macro shot",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "At the cellular level, the mechanical tension triggers an immediate spike in muscle protein synthesis.",
+    "visual": "Anatomy model showing glowing amino acids assembling along muscle tissue strands.",
+    "environment": "Minimalist studio, dramatic lighting",
+    "composition": "Extreme close-up",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "drift_right",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "This repair process begins right after your workout ends, kickstarting the long-term adaptation cycle.",
+    "visual": "Anatomy model resting with a soft golden glow emanating from the worked muscle group.",
+    "environment": "Quiet training room, warm ambient light",
+    "composition": "Medium shot",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pull_out",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Why should you focus entirely on form over heavy loads during this critical starting phase?",
+    "visual": "Anatomy model holding a perfect squat position with spine and joints aligned accurately.",
+    "environment": "Clean studio with grid lines on the floor",
+    "composition": "Side profile view",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pan_down",
+    "delivery": "intrigue",
+    "sfx": "none"
+   },
+   {
+    "text": "Lifting too heavy too soon compromises movement patterns before your nervous system adapts.",
+    "visual": "Anatomy model struggling under an incorrectly aligned overhead press with highlighted stress points.",
+    "environment": "Studio with warning light highlights",
+    "composition": "Medium wide shot",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "tilt_up",
+    "delivery": "urgent",
+    "sfx": "none"
+   },
+   {
+    "text": "Clean technique ensures target muscles bear the load safely while protecting vulnerable joints.",
+    "visual": "Anatomy model demonstrating a controlled deadlift with clear skeletal alignment lines.",
+    "environment": "Minimalist bright studio",
+    "composition": "Full body shot",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Mastering the movement pattern today sets the structural foundation for every heavy lift tomorrow.",
+    "visual": "Anatomy model standing tall in a confident posture with a steady blue glow along the spine.",
+    "environment": "Clean studio, bright neutral lighting",
+    "composition": "Medium full shot",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pull_out",
+    "delivery": "warm",
+    "sfx": "none"
+   }
+  ],
+  "chapter_1": [
+   {
+    "text": "Why do your lifts feel so much heavier than they look in your first two weeks?",
+    "scripture": "",
+    "intro": "",
+    "visual": "A clean 3D neutral-toned anatomical figure standing in a gym holding a barbell, viewed from the front, neutral lighting.",
+    "environment": "Minimalist grey studio setting with soft diffuse lighting.",
+    "composition": "Medium shot focusing on the upper body and arms.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "intrigue",
+    "sfx": "none"
+   },
+   {
+    "text": "Before your muscles actually grow in size, your nervous system undergoes rapid changes.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Close-up of the anatomical figure's shoulder showing glowing neural pathways firing into muscle fibers.",
+    "environment": "Minimalist grey studio setting.",
+    "composition": "Macro close-up shot.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "drift_left",
+    "delivery": "calm",
+    "sfx": "whoosh"
+   },
+   {
+    "text": "Motor unit recruitment improves rapidly during the first two weeks of consistent training.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Side profile of the anatomical model performing a bicep curl with glowing motor nerves highlighted in blue.",
+    "environment": "Minimalist grey studio setting.",
+    "composition": "Profile medium shot.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pan_right",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "What does this mean for your body? Your brain learns to fire more muscle fibers at the exact same time.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Cutaway graphic style view of glowing nerve impulses traveling down the spine into an arm muscle.",
+    "environment": "Minimalist dark studio setting.",
+    "composition": "Close-up shot.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "intrigue",
+    "sfx": "chime"
+   },
+   {
+    "text": "Coordination and balance increase significantly before any actual muscle hypertrophy takes place.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Anatomical figure performing a squat with joint angles highlighted by subtle glowing lines.",
+    "environment": "Minimalist grey studio setting.",
+    "composition": "Wide full-body shot.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pull_out",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Your brain inhibits opposing muscles so they stop fighting against your primary movement.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Cross-section of an upper leg showing opposing muscle groups with contrasting color highlights.",
+    "environment": "Minimalist grey studio setting.",
+    "composition": "Close-up cross-section view.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "drift_right",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Consistent practice builds efficient neural pathways that make every repetition smoother.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Anatomical figure performing a controlled overhead press, showing smooth kinetic alignment.",
+    "environment": "Minimalist grey studio setting.",
+    "composition": "Low angle medium shot.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "tilt_up",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "This phase relies heavily on neurological adaptation rather than structural tissue additions.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Close-up on the brain and spinal cord of the anatomical model with pulsing light signals.",
+    "environment": "Minimalist dark studio setting.",
+    "composition": "Close-up shot.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "calm",
+    "sfx": "drone"
+   },
+   {
+    "text": "Results depend on your training history, movement familiarity, and consistent practice routines.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Anatomical figure resting between sets, with neutral posture and soft lighting.",
+    "environment": "Minimalist grey studio setting.",
+    "composition": "Medium shot.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "drift_left",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "This neural phase cannot replace the longer timeline required for actual muscle fiber growth.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Anatomical figure looking forward with clear muscle fiber definition visible across the torso.",
+    "environment": "Minimalist grey studio setting.",
+    "composition": "Medium close-up shot.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pull_out",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "How long did it take for your strength to catch up to your technique?",
+    "scripture": "",
+    "intro": "",
+    "visual": "Anatomical figure standing tall in the gym under clean, bright studio lighting, facing forward with an open posture.",
+    "environment": "Minimalist grey studio setting.",
+    "composition": "Medium full-body shot.",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "intrigue",
+    "sfx": "none"
+   }
+  ],
+  "chapter_2": [
+   {
+    "text": "What actually happens inside your muscles after a set? Protein turnover spikes, kicking off repair and growth at the cellular level.",
+    "visual": "Anatomy Model standing, thigh muscles highlighted in bright orange, fibers glowing to indicate activity",
+    "environment": "Gym interior, bright daylight filtering through windows",
+    "composition": "close-up on the thigh region",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "The anatomy model lifts a bar, with highlighted myofibrils flashing; tension activates mechanosensors that start the signaling cascade.",
+    "visual": "Anatomy Model performing a barbell curl, biceps fibers outlined in neon blue",
+    "environment": "Gym weight area, mid‑day lighting",
+    "composition": "medium shot showing full upper body",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pan_right",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Inside the fiber, the mTOR complex lights up, telling the cell to manufacture new contractile proteins.",
+    "visual": "Cross‑section of a muscle fiber on the model, mTOR pathway illuminated as a red network",
+    "environment": "Laboratory‑style digital overlay, neutral background",
+    "composition": "over‑the‑shoulder view of the cross‑section",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "drift_left",
+    "delivery": "intrigue",
+    "sfx": "none"
+   },
+   {
+    "text": "Zoomed cross‑section shows ribosomes hustling, stitching together actin and myosin strands that will thicken the muscle.",
+    "visual": "Magnified view of ribosomes assembling actin and myosin, tiny gears turning",
+    "environment": "Digital microscopic environment, dark with glowing structures",
+    "composition": "close-up of cellular machinery",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "soft",
+    "sfx": "none"
+   },
+   {
+    "text": "But without building blocks, synthesis stalls. Adequate protein supplies essential amino acids, especially leucine, to drive the process.",
+    "visual": "Anatomy Model with a translucent overlay of amino acids flowing into muscle fibers",
+    "environment": "Gym backdrop, subtle spotlight on the model",
+    "composition": "medium shot, focus on flowing particles",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "tilt_up",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "A plate of chicken, eggs, and beans appears beside the model; consuming within an hour maximizes amino‑acid delivery.",
+    "visual": "Plate of protein‑rich foods placed next to the anatomy model, arrows pointing toward the highlighted muscles",
+    "environment": "Gym locker area, soft ambient light",
+    "composition": "wide shot capturing food and model",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pan_left",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Research shows muscle protein synthesis peaks roughly 24 to 48 hours after training, then gradually returns to baseline.",
+    "visual": "Timeline graphic overlay on the model, markers at 24h and 48h lighting up",
+    "environment": "Neutral studio backdrop, muted colors",
+    "composition": "medium shot with graphic elements",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "drift_right",
+    "delivery": "soft",
+    "sfx": "none"
+   },
+   {
+    "text": "Recovery time matters. Sleep floods the body with growth hormone and testosterone, amplifying the rebuilding signal.",
+    "visual": "Anatomy Model lying down, a soft halo of hormonal icons surrounding the muscles",
+    "environment": "Dim bedroom setting, night‑time ambience",
+    "composition": "low angle focusing on the relaxed figure",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pull_out",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "Visual: a dim bedroom, the model lying down, a soft glow representing hormonal surge surrounding the muscles.",
+    "visual": "Close‑up of the model's torso, gentle light pulsing around the muscle groups",
+    "environment": "Bedroom, moonlight through a window",
+    "composition": "close-up on chest and arms",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "soft",
+    "sfx": "none"
+   },
+   {
+    "text": "Your training history tweaks the response. Beginners see a larger synthesis jump; seasoned lifters still gain but need higher volume.",
+    "visual": "Two side‑by‑side models: one novice, one experienced, with differing intensity bars above them",
+    "environment": "Gym floor, neutral lighting",
+    "composition": "split screen showing both figures",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pan_right",
+    "delivery": "intrigue",
+    "sfx": "none"
+   },
+   {
+    "text": "Too much volume or insufficient rest can blunt the pathway, leaving you in a catabolic state instead.",
+    "visual": "Anatomy Model looking fatigued, red warning symbols overlaying the muscle fibers",
+    "environment": "Gym after a long session, low light",
+    "composition": "medium shot emphasizing fatigue cues",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "tilt_up",
+    "delivery": "tense",
+    "sfx": "none"
+   },
+   {
+    "text": "Bottom line: protein synthesis rebuilds stronger fibers, but only when training, nutrition, and recovery align consistently over weeks.",
+    "visual": "Anatomy Model standing tall, muscles fully highlighted, a circular arrow around the figure symbolizing consistency",
+    "environment": "Gym sunrise, warm glow",
+    "composition": "wide establishing shot",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "warm",
+    "sfx": "none"
+   }
+  ]
+ }
 }
