@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -32,16 +32,23 @@
   "[2026-12-08T04:58:20+00:00] chart dropped (value 0.0 not found in the research notes): Complex approvals can add years; similarly, too many choices",
   "[2026-12-08T04:58:20+00:00] plan ready: 'How to Build a Daily Habit That Actually Sticks', 7 chapters, 83 scenes, 1443 words, 3 Shorts",
   "[2026-12-08T05:00:37+00:00] 68 images ready",
-  "[2026-12-08T05:06:22+00:00] narration: 11.5 min at speed 1.00, 1443 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-08T05:06:22+00:00] narration: 11.5 min at speed 1.00, 1443 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T05:20:46+00:00] long video rendered in 786s: 1920x1080, 11.5 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "848838528"
+  "work": "848880476",
+  "long": {
+   "file": "20261207-161956-bo-how-to-build-a-routine-you-can-actua-long.mp4",
+   "asset": "848878892",
+   "sha256": "53ee9cf7641afcacd3f90ef6b7f07ec94f76b8fdf4c4b71c96005e3b255bb800",
+   "duration": 689.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T05:06:26+00:00",
+ "updated": "2026-12-08T05:20:50+00:00",
  "plan": {
   "title": "Building a Routine That Sticks",
   "logline": "Discover how to construct an unshakeable daily habit using behavioral science and structured consistency.",
@@ -2012,5 +2019,35 @@
    "long_042.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The First Days"
+  ],
+  [
+   105.2,
+   "Week One Friction"
+  ],
+  [
+   193.5,
+   "Week Two Adaptations"
+  ],
+  [
+   294.0,
+   "Week Three Structure"
+  ],
+  [
+   395.3,
+   "Month One Integration"
+  ],
+  [
+   482.8,
+   "Overcoming Setbacks"
+  ],
+  [
+   588.2,
+   "Long Term Mastery"
+  ]
+ ]
 }
