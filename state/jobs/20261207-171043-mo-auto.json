@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-07T17:10:43+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -61,7 +61,9 @@
   "[2026-12-08T08:42:43+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/eut4YmGuoyg/edit → 'Related video' → choose “How KFC's Marketing Blunder Sparked a Chicken Shortage” (https://youtu.be/ZiCjlVRHOoU) → Save.",
   "[2026-12-08T08:42:49+00:00] Short 3 uploaded: https://youtube.com/shorts/wfiE8ugkaBQ (public). Related video: manual_required",
   "[2026-12-08T08:42:49+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/wfiE8ugkaBQ/edit → 'Related video' → choose “How KFC's Marketing Blunder Sparked a Chicken Shortage” (https://youtu.be/ZiCjlVRHOoU) → Save.",
-  "[2026-12-08T08:44:21+00:00] restored saved work files from the previous run"
+  "[2026-12-08T08:44:21+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:44:27+00:00] publishing verified: ZiCjlVRHOoU=public, _TI_r21qk10=public, eut4YmGuoyg=public, wfiE8ugkaBQ=public",
+  "[2026-12-08T08:44:27+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -117,9 +119,9 @@
     "playlist": "Marketing & Pricing",
     "comment_id": "UgzIH8KhT3W6ReJaAhd4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -138,9 +140,9 @@
     "playlist": "Marketing & Pricing",
     "comment_id": "UgyM3UBJlAAYglRk-gt4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -159,9 +161,9 @@
     "playlist": "Marketing & Pricing",
     "comment_id": "Ugy4QTTBm74CdWNbhcp4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -178,7 +180,7 @@
    "views": 2
   }
  },
- "updated": "2026-12-08T08:44:21+00:00",
+ "updated": "2026-12-08T08:44:27+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Weekly With Charlie Pickering: Anatomy of an Australian Satire Institution",
@@ -1863,5 +1865,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }

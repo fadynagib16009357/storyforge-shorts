@@ -17,12 +17,16 @@
  "script": "used/20261207-084324-timeline-stop-exercising.json",
  "created": "2026-12-07T08:43:24+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ns3Zv7jkiGw/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qhP_zq4bSbY/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/GycK9XicjeU/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save."
+ ],
  "log": [
   "[2026-12-07T08:43:24+00:00] job created for body-decoded: What happens to your body when you stop exercising (detraining timeline) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T10:13:29+00:00] using the hand-written production plan 'What Happens to Your Body When You Stop Exercising' (seed)",
@@ -64,7 +68,17 @@
   "[2026-12-08T01:01:43+00:00] Short 3 rendered: 50.0s — What 10 Days Without Exercise Does to Blood Sugar",
   "[2026-12-08T01:01:51+00:00] quality checks passed",
   "[2026-12-08T01:01:51+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
-  "[2026-12-08T08:35:59+00:00] Vn81cLpRlAY set to private by owner request"
+  "[2026-12-08T08:35:59+00:00] Vn81cLpRlAY set to private by owner request",
+  "[2026-12-08T08:44:28+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:44:29+00:00] long: already uploaded earlier as Vn81cLpRlAY (duplicate prevented)",
+  "[2026-12-08T08:44:29+00:00] long video uploaded: https://youtu.be/Vn81cLpRlAY (existing)",
+  "[2026-12-08T08:44:32+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-08T08:44:36+00:00] Short 1 uploaded: https://youtube.com/shorts/ns3Zv7jkiGw (public). Related video: manual_required",
+  "[2026-12-08T08:44:36+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ns3Zv7jkiGw/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save.",
+  "[2026-12-08T08:44:42+00:00] Short 2 uploaded: https://youtube.com/shorts/qhP_zq4bSbY (public). Related video: manual_required",
+  "[2026-12-08T08:44:42+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qhP_zq4bSbY/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save.",
+  "[2026-12-08T08:44:47+00:00] Short 3 uploaded: https://youtube.com/shorts/GycK9XicjeU (public). Related video: manual_required",
+  "[2026-12-08T08:44:47+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/GycK9XicjeU/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save."
  ],
  "assets": {
   "shorts": [
@@ -102,9 +116,85 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "ns3Zv7jkiGw",
+    "url": "https://youtube.com/shorts/ns3Zv7jkiGw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:44:35+00:00",
+    "title": "Stop Exercising and Your Blood Changes in Days",
+    "related": {
+     "status": "manual_required",
+     "short_id": "ns3Zv7jkiGw",
+     "long_id": "Vn81cLpRlAY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ns3Zv7jkiGw/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "Ugxv5kVz5cy3_5KO8ph4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "qhP_zq4bSbY",
+    "url": "https://youtube.com/shorts/qhP_zq4bSbY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:44:41+00:00",
+    "title": "Why Strength Outlasts Stamina When You Stop",
+    "related": {
+     "status": "manual_required",
+     "short_id": "qhP_zq4bSbY",
+     "long_id": "Vn81cLpRlAY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qhP_zq4bSbY/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "Ugz4qx0qvw1ro_BCTiB4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "GycK9XicjeU",
+    "url": "https://youtube.com/shorts/GycK9XicjeU",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:44:46+00:00",
+    "title": "What 10 Days Without Exercise Does to Blood Sugar",
+    "related": {
+     "status": "manual_required",
+     "short_id": "GycK9XicjeU",
+     "long_id": "Vn81cLpRlAY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/GycK9XicjeU/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "UgzJ7uwl6Qom5Q01oQZ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "Vn81cLpRlAY",
+   "url": "https://youtu.be/Vn81cLpRlAY",
+   "privacy": "private",
+   "requested": "public",
+   "uploaded_at": "2026-12-08T08:44:29+00:00",
+   "thumbnail": "set",
+   "playlist": "What Happens If...",
+   "captions": "uploaded",
+   "upload_status": "processed",
+   "views": 0
+  }
  },
- "updated": "2026-12-08T08:35:59+00:00",
+ "updated": "2026-12-08T08:44:47+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Stop Exercising",
   "logline": "A timeline of detraining, from the first days to three months: your blood and blood-sugar control change first, your heart and mitochondria follow, and your strength holds on longest.",
@@ -1678,5 +1768,5 @@
    }
   ]
  },
- "retry_after": "2026-12-08T08:05:00+00:00"
+ "verify_tries": 1
 }
