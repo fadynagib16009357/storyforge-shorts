@@ -19,24 +19,26 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "images",
- "progress": 42,
- "detail": "Generating images: 56/61",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: The small form fixes that can make your lifts feel better (fitness, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-08T09:41:55+00:00] plan ready: 'Small form fixes that instantly improve your lifts', 7 chapters, 76 scenes, 1274 words, 3 Shorts"
+  "[2026-12-08T09:41:55+00:00] plan ready: 'Small form fixes that instantly improve your lifts', 7 chapters, 76 scenes, 1274 words, 3 Shorts",
+  "[2026-12-08T09:43:54+00:00] 61 images ready",
+  "[2026-12-08T09:48:37+00:00] narration: 9.4 min at speed 1.00, 1274 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "849771167"
+  "work": "849792933"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T09:43:45+00:00",
+ "updated": "2026-12-08T09:48:41+00:00",
  "plan": {
   "title": "The Small Form Fixes That Change Your Lifts",
   "logline": "Discover how tiny adjustments to your lifting form can radically alter your biomechanics and protect your joints.",
@@ -1820,5 +1822,6 @@
    73,
    75
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
