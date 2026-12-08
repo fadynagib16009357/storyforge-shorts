@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-08T13:52:48+00:00
+Updated: 2026-12-08T14:25:15+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -24,16 +24,16 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **Sweating more doesn't mean you burn more fat** — queued · plan · 0% — Waiting to start
-- **Slow-Twitch vs Fast-Twitch Muscle: Type 1 vs Type 2 Fibres** — queued · plan · 0% — Waiting to start
-- **Build a real core in 30 days: what full core training does to your body** — queued · plan · 0% — Waiting to start
-- **How KFC's Marketing Blunder Sparked a Nationwide Chicken Shortage** — done · done · 100% — Finished — see the related-video step for each Short
-- **Your ideal body isn't built in a day, here's how to start** — queued · plan · 0% — Waiting to start
-- **Your dream physique starts with showing up** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
-- **What to focus on in the gym when you're starting from zero** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
-- **What to do when you feel like your progress has stalled** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
+- **Moses and the Parting of the Red Sea** — queued · plan · 0% — Waiting to start
+- **David and Goliath** — queued · plan · 0% — Waiting to start
+- **Daniel in the Lions' Den** — queued · plan · 0% — Waiting to start
+- **What Is HIIT? HIIT vs Steady Cardio** — queued · plan · 0% — Waiting to start
+- **What happens to your body when you finally get enough sleep** — queued · plan · 0% — Waiting to start
+- **What happens to your body when you eat healthy for 30 days** — queued · plan · 0% — Waiting to start
+- **Gym vs Calisthenics: Which Builds More Muscle?** — queued · plan · 0% — Waiting to start
+- **Beginner gym mistakes you don't have to make** — queued · plan · 0% — Waiting to start
 
 ## Last run log
 ```
-[2026-12-08T13:52:48+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-08T14:25:15+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
