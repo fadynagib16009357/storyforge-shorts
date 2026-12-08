@@ -19,13 +19,14 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
   "Short 3 skipped: 69 words / 6 scenes",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-train-for-the-body-you-want-a-realis-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-train-for-the-body-you-want-a-realis-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-train-for-the-body-you-want-a-realis-work.tar"
  ],
@@ -36,16 +37,24 @@
   "[2026-12-08T10:17:40+00:00] 63 images ready",
   "[2026-12-08T10:17:42+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-train-for-the-body-you-want-a-realis-work.tar",
   "[2026-12-08T10:21:14+00:00] narration: 9.1 min at speed 1.00, 1119 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T10:21:16+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-train-for-the-body-you-want-a-realis-work.tar"
+  "[2026-12-08T10:21:16+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-train-for-the-body-you-want-a-realis-work.tar",
+  "[2026-12-08T10:31:18+00:00] long video rendered in 539s: 1920x1080, 9.1 min",
+  "[2026-12-08T10:31:20+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-train-for-the-body-you-want-a-realis-work.tar"
  ],
  "assets": {
   "shorts": [],
-  "work": "849887227"
+  "work": "849887227",
+  "long": {
+   "file": "20261207-161956-bo-train-for-the-body-you-want-a-realis-long.mp4",
+   "asset": "849944499",
+   "sha256": "2db369808ae54969fa83369bc7a2278da61de3652402d9b330707ec7b31025da",
+   "duration": 544.2
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T10:21:16+00:00",
+ "updated": "2026-12-08T10:31:20+00:00",
  "plan": {
   "title": "Train For The Body You Want: A Realistic Weekly Routine",
   "logline": "Discover how a science-backed weekly fitness routine transforms your body safely and sustainably.",
@@ -1584,5 +1593,35 @@
    75
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "First Days"
+  ],
+  [
+   55.3,
+   "Week 1"
+  ],
+  [
+   151.7,
+   "Week 2"
+  ],
+  [
+   221.3,
+   "Week 3"
+  ],
+  [
+   307.1,
+   "Week 4"
+  ],
+  [
+   404.6,
+   "Day 30"
+  ],
+  [
+   491.0,
+   "Beyond the Routine"
+  ]
+ ]
 }
