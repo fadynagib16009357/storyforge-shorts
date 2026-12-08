@@ -1452,7 +1452,12 @@ def _run_one(job, deadline):
             _checkpoint(job)
             return
         if stage == "publish" and job.get("also_upload") and not job.get("copied_to"):
-            job["copied_to"] = copy_for_channel(job, job["also_upload"])["id"]
+            from . import channels as _ch
+            if _ch.get(job["also_upload"]).get("accept_copies", True):
+                job["copied_to"] = copy_for_channel(job, job["also_upload"])["id"]
+            else:
+                log(job, f"no copy for {channels_name(job['also_upload'])}: that channel takes no copies now")
+                job["also_upload"] = ""
         nxt = STAGES[STAGES.index(stage) + 1]
         job["stage"] = nxt
         job["progress"] = PROGRESS[nxt]
