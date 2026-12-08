@@ -16,10 +16,10 @@
  "auto": false,
  "script": "used/20261207-084324-timeline-stop-exercising.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -86,7 +86,9 @@
   "[2026-12-08T08:58:32+00:00] restored saved work files from the previous run",
   "[2026-12-08T08:58:49+00:00] long video uploaded: https://youtu.be/0LmEar_jxQE (public)",
   "[2026-12-08T08:58:54+00:00] subtitles (CC) for the long video: uploaded",
-  "[2026-12-08T09:00:43+00:00] restored saved work files from the previous run"
+  "[2026-12-08T09:00:43+00:00] restored saved work files from the previous run",
+  "[2026-12-08T09:00:49+00:00] publishing verified: 0LmEar_jxQE=public, ns3Zv7jkiGw=public, qhP_zq4bSbY=public, GycK9XicjeU=public",
+  "[2026-12-08T09:00:49+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -164,7 +166,7 @@
     "comment_id": "Ugz4qx0qvw1ro_BCTiB4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
     "upload_status": "processed",
-    "views": 14,
+    "views": 16,
     "is_short": true
    },
    {
@@ -185,7 +187,7 @@
     "comment_id": "UgzJ7uwl6Qom5Q01oQZ4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
     "upload_status": "processed",
-    "views": 10,
+    "views": 11,
     "is_short": true
    }
   ],
@@ -200,11 +202,11 @@
    "comment_id": "Ugw7ylNRr3HYCcr7Z3V4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "uploaded",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-08T09:00:43+00:00",
+ "updated": "2026-12-08T09:00:49+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Stop Exercising",
   "logline": "A timeline of detraining, from the first days to three months: your blood and blood-sugar control change first, your heart and mitochondria follow, and your strength holds on longest.",
@@ -1778,5 +1780,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
