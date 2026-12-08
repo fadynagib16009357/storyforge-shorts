@@ -19,16 +19,23 @@
  "also_upload": "",
  "created": "2026-12-08T04:09:27+00:00",
  "status": "running",
- "stage": "images",
- "progress": 35,
- "detail": "Generating images: 48/71",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar"
+ ],
  "log": [
   "[2026-12-08T04:09:27+00:00] job created for body-decoded: Slow-Twitch vs Fast-Twitch Muscle: Type 1 vs Type 2 Fibres (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T14:53:38+00:00] using the hand-written production plan 'Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?' (seed)",
-  "[2026-12-08T14:53:38+00:00] plan ready: 'Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?', 7 chapters, 82 scenes, 1357 words, 3 Shorts"
+  "[2026-12-08T14:53:38+00:00] plan ready: 'Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?', 7 chapters, 82 scenes, 1357 words, 3 Shorts",
+  "[2026-12-08T14:55:32+00:00] 71 images ready",
+  "[2026-12-08T14:55:35+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar",
+  "[2026-12-08T14:59:10+00:00] narration: 9.3 min at speed 1.00, 1357 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T14:59:14+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar"
  ],
  "assets": {
   "shorts": [],
@@ -37,7 +44,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T14:54:53+00:00",
+ "updated": "2026-12-08T14:59:14+00:00",
  "plan": {
   "title": "Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?",
   "logline": "Slow-twitch and fast-twitch fibres go head to head on speed, stamina, which you have, trainability, genes and ageing, showing that you are both, muscle by muscle, and that training decides how they perform.",
@@ -1636,7 +1643,9 @@
   "chart_imgs": [
    "long_026.jpg",
    "long_033.jpg",
-   "long_044.jpg"
+   "long_044.jpg",
+   "long_069.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
