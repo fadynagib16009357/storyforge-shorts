@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [
   {
@@ -39,10 +39,21 @@
   "[2026-12-08T02:57:37+00:00] plan ready: 'Why Crunches Won't Burn Belly Fat: Fitness Myths Busted', 7 chapters, 77 scenes, 1136 words, 2 Shorts",
   "[2026-12-08T02:59:16+00:00] 65 images ready",
   "[2026-12-08T03:02:55+00:00] narration: 9.2 min at speed 1.00, 1136 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T03:12:52+00:00] long video rendered in 530s: 1920x1080, 9.2 min"
+  "[2026-12-08T03:12:52+00:00] long video rendered in 530s: 1920x1080, 9.2 min",
+  "[2026-12-08T03:12:57+00:00] thumbnail ready",
+  "[2026-12-08T03:14:15+00:00] Short 1 rendered: 36.9s — Can You Spot Reduce Belly Fat?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-121652-bo-crunches-won-t-burn-belly-fat-fitnes-short1.mp4",
+    "asset": "848505817",
+    "sha256": "73d690c114c75a882db6550810186da894571506579e2bd8ee7514e85e3dc485",
+    "n": 1,
+    "duration": 36.9,
+    "title": "Can You Spot Reduce Belly Fat?"
+   }
+  ],
   "work": "848502072",
   "long": {
    "file": "20261207-121652-bo-crunches-won-t-burn-belly-fat-fitnes-long.mp4",
@@ -54,7 +65,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T03:12:55+00:00",
+ "updated": "2026-12-08T03:14:15+00:00",
  "plan": {
   "title": "Crunches Won't Burn Belly Fat: Fitness Myths Busted",
   "logline": "Discover what really happens when you try to spot-reduce fat and why science shatters the biggest fitness myths.",
@@ -1702,5 +1713,6 @@
    446.5,
    "Beyond the Myth"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-121652-bo-crunches-won-t-burn-belly-fat-fitnes/thumb.jpg"
 }
