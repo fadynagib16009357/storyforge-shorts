@@ -55,8 +55,34 @@ When the list runs out, pick new topics using the rules above.
 - The "anatomy_model" character is the 3D anatomical figure (muscular ecorche figure on a black background) with the
   working muscles glowing red-orange, shown in the exercise position. Not a photo-real person.
 - Cross-sections, muscle fibres, nerves and recovery visuals as inserts.
-- Copies published on Bible Chronicles (also_upload) get their own images in the photo-real athlete look; the app
-  does that by itself (storyforge/profiles.py → fitness → copy_looks). Keep writing scenes for the 3D figure.
+- No human faces (owner, 2026-12-08): the figure has a smooth, faceless head; never describe facial expressions.
+- No copies on Bible Chronicles any more: gym videos are published on Body Decoded only.
+
+## Narration voice (owner, 2026-12-08): talk like a funny, blunt friend, not a lecturer
+The owner wants every script (long and Shorts) in this conversational style. Take the STYLE only; never copy
+another creator's lines, jokes or structure word for word.
+- Open with a dare or a command the viewer can feel right now ("Try holding a plank right now."), then predict
+  what their body will do ("your arms start shaking around second twenty"), then hit them with the big
+  research fact.
+- Talk TO the viewer like a mate who knows the science: "you", contractions, everyday words. Body parts have
+  feelings: muscles "file a complaint", knees "send a strongly worded letter", the spine "folds like a tired
+  accordion". One of these per chapter, not every line.
+- Light roasting of common habits: "You do chest day three times a week and call it upper body training.
+  Your back disagrees." Tease the habit, never the person or their body.
+- Relatable callbacks to everyday life and childhood (playgrounds, carrying all the shopping bags in one trip,
+  stairs at work).
+- Very short sentences and fragments for rhythm: "Nothing hurts. Nothing burns. No pump."
+- Plain-spoken honesty about evidence, in the same voice: "That's one doctor's own results, not a clean study,
+  so don't treat it as law. But here's what IS solid..." Hedge once, clearly, then move on.
+- Read the viewer's mind and answer the excuse: "Right about now your brain is looking for a way out."
+  Include one "why you're not doing this already" moment.
+- Give a ladder and a tiny starting program: "Easy version, then harder, then hardest. Start where you are."
+  "Thirty seconds before you shower. That's the whole program."
+- End by looping back to the opening idea in one punchy line ("Boring? That's the point."), then the call to
+  action.
+- Signposts that keep it moving: "Here's what happened.", "So let's kill that excuse.", "Go on, try it."
+- No sponsor reads, product plugs, discount codes or "link in the description" (the channel has no sponsors).
+- Experts and studies are named for what they found; never put invented words in a real person's mouth.
 
 ## Owner's beginner gym series (queued 2026-12-07, being made by the app; do not repeat these)
 Showing up for your dream physique; beginner gym plan; realistic weekly routine; starting from zero; legs and glutes

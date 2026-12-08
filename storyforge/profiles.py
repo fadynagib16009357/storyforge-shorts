@@ -119,6 +119,12 @@ PROFILES = {
   recovery and safe practical advice. End with what the habit cannot do alone and a question for viewers.
 - Open with the most surprising thing that happens to the viewer's body, said plainly in under 12 words; no slow
   scene-setting. Talk to "you" in short, punchy sentences; each chapter opens with a new question and pays it off fast.
+- Voice: a funny, blunt friend who knows the science, not a lecturer. Open with a dare the viewer can try right now
+  and predict what their body will do, then the big fact. Give body parts feelings ("your shoulders file a
+  complaint"), lightly roast common habits (never the person or their body), use fragments for rhythm ("Nothing
+  hurts. Nothing burns."), answer the viewer's excuse ("right about now your brain is looking for a way out"), give an
+  easy-to-hard ladder and a tiny starting program, and end by looping back to the opening line. Hedge once, plainly
+  ("not a clean study, so don't treat it as law"). No sponsor reads, product plugs or discount codes.
   Hedge where the evidence needs it, but not in every line.
 - The channel's call to action is "Subscribe to build your body." Use it as the closing line of the final chapter
   (once, no other like/subscribe requests).
