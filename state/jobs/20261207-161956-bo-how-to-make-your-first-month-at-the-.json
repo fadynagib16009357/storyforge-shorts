@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -38,7 +38,9 @@
   "[2026-12-08T06:08:19+00:00] Short 1 rendered: 48.1s — Why Your First Set Feels Impossible",
   "[2026-12-08T06:10:23+00:00] Short 2 rendered: 46.9s — Can a Workout Partner Boost Your Confidence?",
   "[2026-12-08T06:12:10+00:00] restored saved work files from the previous run",
-  "[2026-12-08T06:14:09+00:00] Short 3 rendered: 44.5s — How to Remember Every Gym Machine Instantly"
+  "[2026-12-08T06:14:09+00:00] Short 3 rendered: 44.5s — How to Remember Every Gym Machine Instantly",
+  "[2026-12-08T06:14:20+00:00] quality checks passed",
+  "[2026-12-08T06:14:20+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -67,7 +69,7 @@
     "title": "How to Remember Every Gym Machine Instantly"
    }
   ],
-  "work": "849036991",
+  "work": "849049418",
   "long": {
    "file": "20261207-161956-bo-how-to-make-your-first-month-at-the--long.mp4",
    "asset": "849021697",
@@ -78,7 +80,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T06:14:09+00:00",
+ "updated": "2026-12-08T06:14:24+00:00",
  "plan": {
   "title": "First Month at the Gym: Stop the Fear",
   "logline": "Turn the first 30 days into confidence, not anxiety, with proven habits and mindset tricks.",
@@ -2172,5 +2174,82 @@
    "Beyond the Month"
   ]
  ],
- "thumb_path": "state/jobs/20261207-161956-bo-how-to-make-your-first-month-at-the-/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-161956-bo-how-to-make-your-first-month-at-the-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-08T06:14:14+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-161956-bo-how-to-make-your-first-month-at-the--long.mp4",
+   "title": "Conquer Gym Anxiety: Your First 30 Days Made Easy",
+   "description": "Learn how to turn the first month at the gym into a confidence‑building experience. We'll walk you through the layout, starter routines, proper form, mindset tricks, and recovery basics so you can walk in without anxiety.\n\nChapters\n00:00 First Day Fear\n01:40 Gym Layout\n03:10 Starter Routine\n04:40 Form Fundamentals\n06:16 Mindset Shifts\n08:02 Recovery Basics\n09:46 Beyond the Month\n\nSources\n• Wikipedia: List of Hajime no Ippo characters — https://en.wikipedia.org/wiki/List_of_Hajime_no_Ippo_characters\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#GymConfidence #FitnessBeginners #GymAnxiety",
+   "tags": "first month gym, gym anxiety, beginner workout routine, gym confidence tips, gym layout guide, exercise form fundamentals, mindset for gym, recovery basics, gym beginners, how to stop gym fear, gym motivation, first week gym, gym habit formation, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-161956-bo-how-to-make-your-first-month-at-the-/thumb.jpg",
+   "titles": [
+    "Conquer Gym Anxiety: Your First 30 Days Made Easy",
+    "First Month at the Gym: Simple Habits to Beat Fear",
+    "30-Day Gym Guide: From Overwhelm to Confidence"
+   ],
+   "pinned_comment": "What was the biggest thing that made you nervous on your first gym visit? Share your experience below!",
+   "playlist": "30-Day Challenges"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-161956-bo-how-to-make-your-first-month-at-the--short1.mp4",
+    "title": "Why Your First Set Feels Impossible",
+    "description": "Your muscles are shouting, but they're not broken.\n\n▶ Full video: Conquer Gym Anxiety: Your First 30 Days Made Easy\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #GymTips #FitnessScience #BeginnerWorkout",
+    "titles": [
+     "Why Your First Set Feels Impossible",
+     "The Secret Behind That Impossible First Rep",
+     "First Set Pain? It’s Your Nerves, Not Muscles"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Conquer Gym Anxiety: Your First 30 Days Made Easy”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-161956-bo-how-to-make-your-first-month-at-the--short2.mp4",
+    "title": "Can a Workout Partner Boost Your Confidence?",
+    "description": "A gym friend can trick your brain into feeling fearless.\n\n▶ Full video: Conquer Gym Anxiety: Your First 30 Days Made Easy\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #GymBuddy #Confidence #FitnessScience",
+    "titles": [
+     "Can a Workout Partner Boost Your Confidence?",
+     "Why a Gym Buddy Is a Brain Hack",
+     "The Surprising Science Behind Spotting Confidence"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Conquer Gym Anxiety: Your First 30 Days Made Easy”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-161956-bo-how-to-make-your-first-month-at-the--short3.mp4",
+    "title": "How to Remember Every Gym Machine Instantly",
+    "description": "Your brain loves stories, even in steel\n\n▶ Full video: Conquer Gym Anxiety: Your First 30 Days Made Easy\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #GymTips #MemoryHack #Fitness",
+    "titles": [
+     "How to Remember Every Gym Machine Instantly",
+     "Turn Gym Equipment into a Story You Never Forget",
+     "The Simple Memory Trick for Mastering Gym Layout"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Conquer Gym Anxiety: Your First 30 Days Made Easy”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-08T08:05:00+00:00"
 }
