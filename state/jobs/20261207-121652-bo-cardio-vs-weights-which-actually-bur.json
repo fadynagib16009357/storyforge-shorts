@@ -18,12 +18,10 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "images",
- "progress": 42,
- "detail": "Generating images: 56/61",
- "attempts": {
-  "images": 1
- },
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-07T19:17:53+00:00",
@@ -55,16 +53,18 @@
   "[2026-12-08T00:01:17+00:00] Short 3 skipped: 65 words / 7 scenes",
   "[2026-12-08T00:01:17+00:00] plan ready: 'Cardio vs Weights: Which Actually Burns More Fat', 7 chapters, 71 scenes, 1124 words, 1 Shorts",
   "[2026-12-08T00:03:20+00:00] images failed (attempt 1/3): ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=120)\"))",
-  "[2026-12-08T00:04:42+00:00] restored saved work files from the previous run"
+  "[2026-12-08T00:04:42+00:00] restored saved work files from the previous run",
+  "[2026-12-08T00:19:35+00:00] 61 images ready",
+  "[2026-12-08T00:22:05+00:00] narration: 9.0 min at speed 1.00, 1124 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "847935885"
+  "work": "847993198"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T00:19:24+00:00",
+ "updated": "2026-12-08T00:22:09+00:00",
  "plan": {
   "title": "Cardio vs Weights: Which Actually Burns More Fat",
   "logline": "Discover how cardio and resistance training actually impact fat loss through the lens of human physiology.",
@@ -1427,5 +1427,6 @@
    68,
    70
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
