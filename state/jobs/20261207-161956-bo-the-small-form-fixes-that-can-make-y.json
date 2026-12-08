@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,23 @@
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: The small form fixes that can make your lifts feel better (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T09:41:55+00:00] plan ready: 'Small form fixes that instantly improve your lifts', 7 chapters, 76 scenes, 1274 words, 3 Shorts",
   "[2026-12-08T09:43:54+00:00] 61 images ready",
-  "[2026-12-08T09:48:37+00:00] narration: 9.4 min at speed 1.00, 1274 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-08T09:48:37+00:00] narration: 9.4 min at speed 1.00, 1274 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T10:00:43+00:00] long video rendered in 649s: 1920x1080, 9.4 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "849792933"
+  "work": "849837393",
+  "long": {
+   "file": "20261207-161956-bo-the-small-form-fixes-that-can-make-y-long.mp4",
+   "asset": "849835993",
+   "sha256": "a3f3c8cf659223f669750595d288b65abe290e9636a0d4e9ee2bc8ef8162a6d8",
+   "duration": 561.4
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T09:48:41+00:00",
+ "updated": "2026-12-08T10:00:46+00:00",
  "plan": {
   "title": "The Small Form Fixes That Change Your Lifts",
   "logline": "Discover how tiny adjustments to your lifting form can radically alter your biomechanics and protect your joints.",
@@ -1823,5 +1830,35 @@
    75
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Hidden Leverage Trap"
+  ],
+  [
+   83.0,
+   "Foot Pressure and Balance"
+  ],
+  [
+   157.6,
+   "Ribcage and Spine Alignment"
+  ],
+  [
+   249.2,
+   "Scapular Control Basics"
+  ],
+  [
+   331.3,
+   "Grip Width and Torque"
+  ],
+  [
+   403.5,
+   "Tempo and Control"
+  ],
+  [
+   480.1,
+   "Putting Form Into Practice"
+  ]
+ ]
 }
