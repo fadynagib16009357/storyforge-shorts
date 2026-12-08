@@ -18,12 +18,10 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 2,
- "detail": "Writing: short 1",
- "attempts": {
-  "plan": 1
- },
+ "stage": "images",
+ "progress": 37,
+ "detail": "Generating images: 48/65",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-08T02:51:04+00:00",
@@ -31,1185 +29,1514 @@
    "message": "plan failed (attempt 1/3): QualityRejected('long script has 1046 words; expected 1080-1950 for 10 min')"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "Short 3 skipped: 58 words / 6 scenes"
+ ],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: Crunches Won't Burn Belly Fat: Fitness Myths Science Has Busted (fitness, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-08T02:51:04+00:00] plan failed (attempt 1/3): QualityRejected('long script has 1046 words; expected 1080-1950 for 10 min')"
+  "[2026-12-08T02:51:04+00:00] plan failed (attempt 1/3): QualityRejected('long script has 1046 words; expected 1080-1950 for 10 min')",
+  "[2026-12-08T02:57:37+00:00] Short 3 skipped: 58 words / 6 scenes",
+  "[2026-12-08T02:57:37+00:00] plan ready: 'Why Crunches Won't Burn Belly Fat: Fitness Myths Busted', 7 chapters, 77 scenes, 1136 words, 2 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "848455419"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T02:57:33+00:00",
- "plan_steps": {
-  "research": {
-   "text": "### List of Dragons' Den (British TV programme) offers Series 11-20\nThe following is a list of offers made on the British reality television series Dragons' Den in Series 11–20, aired during 2013–2023. 118 episodes were broadcast consisting of at least 893 pitches. A total of 182 pitches were successful, with 31 offers from the dragons rejected by the entrepreneurs and 680 failing to receive an offer of investment.\n\n== Series overview ==\n\n== Successful pitches ==\n\n=== Series 11 ===\n\n=== Series 12 ===\n\n=== Series 13 ===\n\n=== Series 14 ===\n\n=== Series 15 ===\n\n=== Series 16 ===\n\n=== Series 17 ===\n\n=== Series 18 ===\n\n=== Series 19 ===\n\n=== Series 20 ===\n\n== Rejected offers ==\n\n=== Series 11 ===\n\n=== Series 12 ===\n\n=== Series 13 ===\n\n=== Series 14 ===\n\n=== Series 15 ===\n\n=== Series 16 ===\n\n=== Series 17 ===\n\n=== Series 18 ===\n\n=== Series 19 ===\n\n=== Series 20 ===\n\n== Failed Pitches ==\n\n=== Series 11 ===\n\n=== Series 12 ===\n\n=== Series 13 ===\n\n=== Series 14 ===\n\n=== Series 15 ===\n\n=== Series 16 ===\n\n=== Series 17 ===\n\n=== Series 18 ===\n\n=== Series 19 ===\n\n=== Series 20 ===\n",
-   "sources": [
-    {
-     "title": "Wikipedia: List of Dragons' Den (British TV programme) offers Series 11-20",
-     "url": "https://en.wikipedia.org/wiki/List_of_Dragons'_Den_(British_TV_programme)_offers_Series_11-20"
-    }
-   ]
-  },
-  "outline": {
-   "title": "Crunches Won't Burn Belly Fat: Fitness Myths Busted",
-   "logline": "Discover what really happens when you try to spot-reduce fat and why science shatters the biggest fitness myths.",
-   "source": "Wikipedia and exercise physiology studies",
-   "characters": [
-    {
-     "id": "anatomy_model",
-     "name": "Anatomical Model",
-     "look": "a 3D rendered translucent athletic human figure showing glowing red muscle fibers and white skeletal structures"
-    }
-   ],
-   "style_extra": "clean minimalist medical 3D render, dark studio lighting, high contrast blue and orange highlights",
-   "chapters": [
-    {
-     "title": "The Spot Reduction Illusion",
-     "summary": "You cannot choose where your body burns fat, no matter how many crunches you do.",
-     "key_points": [
-      "Defining spot reduction and why it fails",
-      "How fat loss works systemically across the entire body",
-      "The anatomy of the rectus abdominis versus underlying adipose tissue"
-     ],
-     "words": 220
-    },
-    {
-     "title": "What Crunches Actually Do",
-     "summary": "Crunches build abdominal muscle endurance, but they do not melt the fat covering them.",
-     "key_points": [
-      "Engaging the rectus abdominis and obliques",
-      "The limits of localized muscle hypertrophy for fat loss",
-      "Understanding caloric expenditure during floor exercises"
-     ],
-     "words": 215
-    },
-    {
-     "title": "The Energy Balance Reality",
-     "summary": "Fat loss is governed by systemic energy expenditure and caloric intake, not isolated movements.",
-     "key_points": [
-      "How the body mobilizes triglycerides from fat stores",
-      "Genetics and the distinct pattern of fat storage and loss",
-      "Debunking common sweat and burn sensations"
-     ],
-     "words": 215
-    },
-    {
-     "title": "Anatomy of the Core",
-     "summary": "Building a functional core requires looking beyond repetitive spinal flexion.",
-     "key_points": [
-      "The role of transverse abdominis and deep stabilizers",
-      "Protecting the lumbar spine from excessive flexion",
-      "Integrating compound movements for core strength"
-     ],
-     "words": 215
-    },
-    {
-     "title": "Nutrition and Recovery",
-     "summary": "Results depend on training history, nutrition, intensity, genetics, sleep, and recovery.",
-     "key_points": [
-      "Why training alone cannot outrun a poor diet",
-      "The critical role of sleep and hormonal balance",
-      "Managing realistic expectations for body composition changes"
-     ],
-     "words": 215
-    },
-    {
-     "title": "Safe and Effective Training",
-     "summary": "Practical advice for building strength safely without falling for marketing traps.",
-     "key_points": [
-      "Avoiding dangerous challenges and extreme routines",
-      "Incorporating progressive overload safely",
-      "Consulting professionals for personalized health goals"
-     ],
-     "words": 210
-    },
-    {
-     "title": "Beyond the Myth",
-     "summary": "A strong core supports everyday movement, but it cannot defy the laws of thermodynamics.",
-     "key_points": [
-      "Summarizing the limits of targeted fat loss",
-      "Focusing on overall health and functional fitness",
-      "Final call to action for sustainable habits"
-     ],
-     "words": 210
-    }
-   ],
-   "shorts": [
-    {
-     "angle": "Can you spot reduce belly fat with crunches?",
-     "hook": "Doing a thousand crunches won't burn the fat sitting right on top of your abs."
-    },
-    {
-     "angle": "Where does fat actually go when you lose weight?",
-     "hook": "Your body doesn't burn fat from where you feel the burn."
-    },
-    {
-     "angle": "The truth about core workouts",
-     "hook": "Stop torturing your lower back with endless sit-ups."
-    }
-   ],
-   "thumbnail": {
-    "visual": "A 3D anatomical figure performing a crunch with glowing red abdominal muscles under a translucent layer of fat, set against a dark blue studio background.",
-    "text": "CRUNCHES LIE",
-    "chars": [
-     "anatomy_model"
+ "updated": "2026-12-08T02:58:50+00:00",
+ "plan": {
+  "title": "Crunches Won't Burn Belly Fat: Fitness Myths Busted",
+  "logline": "Discover what really happens when you try to spot-reduce fat and why science shatters the biggest fitness myths.",
+  "source": "Wikipedia and exercise physiology studies",
+  "characters": [
+   {
+    "id": "anatomy_model",
+    "name": "Anatomical Model",
+    "look": "a 3D rendered translucent athletic human figure showing glowing red muscle fibers and white skeletal structures"
+   }
+  ],
+  "style_extra": "clean minimalist medical 3D render, dark studio lighting, high contrast blue and orange highlights",
+  "chapters": [
+   {
+    "title": "The Spot Reduction Illusion",
+    "scenes": [
+     {
+      "text": "Doing a thousand crunches will not burn the fat sitting directly over your stomach.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model performing a crunch on a dark mat, glowing red rectus abdominis contracting beneath translucent skin, minimalist fitness studio, soft ambient lighting, neutral grey background, medium close-up shot focusing on the midsection",
+      "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
+      "composition": "medium close-up shot focusing on the midsection",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Why does this stubborn myth refuse to die?",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model holding the top position of a crunch, showing clear separation between muscle and surface fat, minimalist fitness studio, soft ambient lighting, neutral grey background, side profile shot at eye level",
+      "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
+      "composition": "side profile shot at eye level",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "This illusion is called spot reduction.",
+      "scripture": "",
+      "intro": "",
+      "visual": "close-up of the translucent skin layer peeling away digitally to reveal white adipose tissue sitting over red muscle fibres, clinical virtual space, dark background, subtle blue grid lines, macro close-up shot",
+      "environment": "clinical virtual space, dark background, subtle blue grid lines",
+      "composition": "macro close-up shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "It tricks you into believing that exercising a specific muscle burns the fat right next to it.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model standing upright, with glowing red indicators pulsing specifically around the abdominal area, minimalist fitness studio, soft ambient lighting, neutral grey background, medium shot",
+      "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Biology simply does not work that way.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model showing a cross-section of the torso, highlighting the thick layer of subcutaneous fat protecting the abdominal wall, clinical virtual space, dark background, cross-section close-up",
+      "environment": "clinical virtual space, dark background",
+      "composition": "cross-section close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "When you exercise, your body draws energy from fat stores systemically across your entire frame.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model with multiple glowing pathways across arms, torso, and legs, showing generalized energy mobilization, clinical virtual space, dark background, wide full-body shot",
+      "environment": "clinical virtual space, dark background",
+      "composition": "wide full-body shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Fat loss is a whole-body process, not a targeted delivery service.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model performing a standing posture, with soft glowing particles fading uniformly from all body regions, minimalist fitness studio, soft ambient lighting, medium full-body shot",
+      "environment": "minimalist fitness studio, soft ambient lighting",
+      "composition": "medium full-body shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Let us look at the anatomy.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model isolating the rectus abdominis, showing the distinct vertical bands of muscle fibres, clinical virtual space, dark background, close-up of the abdominal wall",
+      "environment": "clinical virtual space, dark background",
+      "composition": "close-up of the abdominal wall",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Beneath your skin lies a layer of adipose tissue, and beneath that rests the rectus abdominis.",
+      "scripture": "",
+      "intro": "",
+      "visual": "layered cross-section showing skin, white adipose tissue, and deep red rectus abdominis muscle stacked clearly, clinical virtual space, dark background, macro cross-section view",
+      "environment": "clinical virtual space, dark background",
+      "composition": "macro cross-section view",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Working that muscle makes it stronger and thicker, but it leaves the fat layer above it untouched.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model flexing the abdominal muscles while the outer fat layer remains completely unchanged in thickness, minimalist fitness studio, soft ambient lighting, medium close-up shot",
+      "environment": "minimalist fitness studio, soft ambient lighting",
+      "composition": "medium close-up shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Clinical observations consistently demonstrate that localized muscle contractions do not accelerate regional adipose tissue loss.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model standing next to a glowing data chart showing flat systemic fat reduction curves, clinical virtual space, dark background, medium wide shot",
+      "environment": "clinical virtual space, dark background",
+      "composition": "medium wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Energy is mobilized from fat depots throughout the body to fuel working tissue, driven by hormonal signals rather than local friction.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model with glowing lymphatic and circulatory pathways highlighting systemic energy distribution, clinical virtual space, dark background, close-up tracking shot",
+      "environment": "clinical virtual space, dark background",
+      "composition": "close-up tracking shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Therefore, repeating endless repetitions of abdominal exercises builds muscular endurance and hypertrophy without melting the surface padding.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model performing repetitive crunches with a defined, thicker muscle layer beneath the constant fat cushion, minimalist fitness studio, soft ambient lighting, medium profile shot",
+      "environment": "minimalist fitness studio, soft ambient lighting",
+      "composition": "medium profile shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Understanding this distinction saves you from wasted effort and misdirected routines.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model standing tall in a neutral posture, looking directly forward with calm posture, minimalist fitness studio, soft ambient lighting, neutral grey background, medium shot",
+      "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "How will you adjust your training knowing that fat loss follows its own internal rules?",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model gesturing open-handed toward the viewer in a thoughtful pose, minimalist fitness studio, soft ambient lighting, neutral grey background, medium close-up shot",
+      "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
+      "composition": "medium close-up shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "What Crunches Actually Do",
+    "scenes": [
+     {
+      "text": "What are crunches actually doing to your core? They build muscle endurance, but they do not melt the fat covering them.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model performing a floor crunch with glowing red rectus abdominis muscle fibers contracting, clean minimalist dark studio with soft overhead spotlight, medium close-up side angle",
+      "environment": "clean minimalist dark studio with soft overhead spotlight",
+      "composition": "medium close-up side angle",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "When you curl your upper spine off the floor, your rectus abdominis engages to flex your torso forward against gravity.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model showing a close-up cross section of abdominal muscle fibers firing under tension, dark scientific studio with subtle blue ambient light, macro close-up",
+      "environment": "dark scientific studio with subtle blue ambient light",
+      "composition": "macro close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your obliques also activate to stabilize the movement, twisting and supporting your torso through the complete range of motion.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model highlighting glowing red oblique muscles along the side of the waist during a twist, dark scientific studio with subtle blue ambient light, medium profile shot",
+      "environment": "dark scientific studio with subtle blue ambient light",
+      "composition": "medium profile shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "This repeated flexing builds localized muscular endurance. You will notice you can perform more repetitions over time.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model resting on a mat, highlighting toned abdominal muscle structure, clean minimalist dark studio, wide shot",
+      "environment": "clean minimalist dark studio",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Yet strengthening the abdominal wall does not burn the layer of adipose tissue resting directly on top of it.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model showing a transparent layer of fat tissue sitting above the glowing red muscle fibers, dark medical studio with high contrast lighting, macro cross-section view",
+      "environment": "dark medical studio with high contrast lighting",
+      "composition": "macro cross-section view",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Localized muscle hypertrophy cannot force the body to pull fat energy exclusively from the tissue nearby.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model standing with neutral posture, highlighting general body fat distribution, dark studio with neutral gray lighting, full body shot",
+      "environment": "dark studio with neutral gray lighting",
+      "composition": "full body shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Fat loss happens systemically across the entire body, governed by genetics and overall energy balance, not exercise selection.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model illuminated by subtle scanning light lines moving across the whole body, dark technological studio, wide establishing shot",
+      "environment": "dark technological studio",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Consider the caloric expenditure of floor exercises. Simple calisthenics burn relatively few calories compared to full-body movement.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model performing slow controlled crunches on a mat, dark minimalist studio, medium angle shot",
+      "environment": "dark minimalist studio",
+      "composition": "medium angle shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Because energy expenditure remains low during short sets, fat oxidation stays minimal during standard crunch routines.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model pausing at the top of a crunch with faint red muscle activation glow, dark studio with cool blue tones, close-up shot",
+      "environment": "dark studio with cool blue tones",
+      "composition": "close-up shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Crunches build a stronger core, but revealing abdominal definition requires addressing overall body composition first.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model standing upright with clear muscle definition under balanced lighting, clean minimalist dark studio, medium full shot",
+      "environment": "clean minimalist dark studio",
+      "composition": "medium full shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "The Energy Balance Reality",
+    "scenes": [
+     {
+      "text": "Why does sweat never mean your belly fat is melting away?",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomical Model performing a crunch under studio lights, droplets of water glistening on translucent skin, macro shot, dark minimalist fitness studio, indoor, dramatic spotlights, close-up",
+      "environment": "dark minimalist fitness studio, indoor, dramatic spotlights",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "That burning sensation in your abs is just metabolic byproduct accumulation, not localized fat destruction.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomical Model showing glowing red muscle fibers contracting tightly, dark background, clean scientific studio, indoor, medium shot",
+      "environment": "clean scientific studio, indoor",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "When your body needs energy, it pulls triglycerides from fat stores all over your physique.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A translucent 3D human torso showing white adipose tissue layers dissolving into glowing energy streams, abstract dark space, indoor, wide establishing shot",
+      "environment": "abstract dark space, indoor",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "It does not care which specific muscles are currently working hard.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomical Model standing still, highlighting abdominal muscles while glowing energy paths bypass them, dark studio, indoor, medium shot",
+      "environment": "dark studio, indoor",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "Why do some areas shrink much faster than others when you lean out?",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomical Model viewed from the side, cross-section overlay showing varying fat depths, scientific laboratory, indoor, over-the-shoulder",
+      "environment": "scientific laboratory, indoor",
+      "composition": "over-the-shoulder",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Genetics strictly dictate the distinct pattern of where you store and lose your fat.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Abstract glowing DNA strands intertwined with 3D layers of subcutaneous fat tissue, abstract digital space, indoor, close-up",
+      "environment": "abstract digital space, indoor",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "You cannot choose your loss zones through targeted exercise alone.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomical Model shaking head slightly in a negative gesture, volumetric blue lighting, minimalist studio, indoor, medium shot",
+      "environment": "minimalist studio, indoor",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Fat loss is governed entirely by systemic energy expenditure and caloric intake across the entire body.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A glowing digital scale and energy balance graphic floating beside the Anatomical Model, dark futuristic lab, indoor, wide shot",
+      "environment": "dark futuristic lab, indoor",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "If energy out exceeds energy in, systemic fat stores gradually decrease across your whole frame.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomical Model showing overall reduction in subcutaneous fat thickness layers simultaneously, scientific studio, indoor, medium shot",
+      "environment": "scientific studio, indoor",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Spot reduction remains a persistent myth unsupported by solid physiological evidence in scientific literature.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomical Model standing tall under bright neutral white light, clear muscle definition visible, clean bright studio, indoor, wide establishing shot",
+      "environment": "clean bright studio, indoor",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Anatomy of the Core",
+    "scenes": [
+     {
+      "text": "What does your core actually do when you move?",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model demonstrating a plank position with glowing deep muscle fibers highlighted along the abdomen, minimalist dark studio with clinical overhead spotlight, medium profile shot",
+      "environment": "minimalist dark studio with clinical overhead spotlight",
+      "composition": "medium profile shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "drone"
+     },
+     {
+      "text": "Building a functional core requires looking beyond repetitive spinal flexion.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model showing a close-up cross-section of the spine under physical load, dark scientific laboratory setting",
+      "environment": "dark scientific laboratory setting",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Think of the transverse abdominis as your body's natural weightlifting belt.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model highlighting the deepest abdominal muscle layer wrapping horizontally around the torso, dark studio with soft blue ambient light, medium shot",
+      "environment": "dark studio with soft blue ambient light",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "This deep stabilizer contracts to wrap your midsection tightly, protecting your spine.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model tightening its abdominal wall during a stability movement, dark studio with clean white rim lighting, medium close-up",
+      "environment": "dark studio with clean white rim lighting",
+      "composition": "medium close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Endless crunches force your lumbar spine into excessive flexion over and over.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model performing a standard crunch with glowing stress points on the lower vertebrae, dark workout studio, side profile medium shot",
+      "environment": "dark workout studio",
+      "composition": "side profile medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "tick"
+     },
+     {
+      "text": "That repetitive bending can place unnecessary shear stress on your lower back disks.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model showing a detailed lumbar spine graphic with highlighted strain zones, dark medical display room, close-up",
+      "environment": "dark medical display room",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Instead of just bending forward, your core evolved to resist unwanted movement entirely.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model holding a firm anti-rotation stance against resistance, dark training studio, wide shot",
+      "environment": "dark training studio",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Integrating compound movements forces your entire trunk to fire simultaneously for stability.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model executing a standing overhead press with full body muscle activation, dark studio with bright vertical lights, medium wide shot",
+      "environment": "dark studio with bright vertical lights",
+      "composition": "medium wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Squats and deadlifts demand deep stabilization to keep your spine safe under heavy loads.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model performing a squat with glowing core and back stabilizers engaged, dark training hall, low angle medium shot",
+      "environment": "dark training hall",
+      "composition": "low angle medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Just as poorly planned routines fail when tested against reality, isolated core exercises fall short without a solid structural foundation.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model examining a glowing structural diagram of abdominal muscle layers, dark analysis room with subtle blue glow, medium shot",
+      "environment": "dark analysis room with subtle blue glow",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Isolated core exercises fall short without a solid structural foundation and a broader approach to overall physical conditioning.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model standing beside a translucent anatomical breakdown of the core, dark studio with clinical lighting, wide shot",
+      "environment": "dark studio with clinical lighting",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Train your core to resist force, not just create it, for lasting strength.",
+      "scripture": "",
+      "intro": "",
+      "visual": "anatomy_model standing tall with all core muscle fibers glowing in strong harmony, dark studio with fading ambient light, medium establishing shot",
+      "environment": "dark studio with fading ambient light",
+      "composition": "medium establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Nutrition and Recovery",
+    "scenes": [
+     {
+      "text": "Can a hard workout erase a bad diet? Training alone cannot outrun poor nutrition.",
+      "visual": "The anatomy_model sits at a wooden table looking at varied whole and processed foods, studio lighting, medium shot., Minimalist modern kitchen, bright daylight, clean surfaces., Medium shot at eye level",
+      "environment": "Minimalist modern kitchen, bright daylight, clean surfaces.",
+      "composition": "Medium shot at eye level",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Energy balance dictates your body composition changes over time. Calories consumed always matter.",
+      "visual": "A translucent 3D stomach and digestive tract glowing softly inside the anatomy_model torso, studio lighting., Dark clinical studio, cool ambient light., Close-up on torso",
+      "environment": "Dark clinical studio, cool ambient light.",
+      "composition": "Close-up on torso",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "What happens when you skimp on rest? Sleep deprivation disrupts critical hormonal balance.",
+      "visual": "The anatomy_model lies horizontally with a glowing brain region highlighted in blue light, dim lighting., Minimalist bedroom setting, night time, soft shadows., Wide angle shot",
+      "environment": "Minimalist bedroom setting, night time, soft shadows.",
+      "composition": "Wide angle shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Your endocrine system relies on deep sleep to regulate hunger and repair muscle tissue efficiently.",
+      "visual": "Glowing white nerve pathways running down the spine of the anatomy_model, clean dark studio backdrop., Dark laboratory setting, subtle blue accent lights., Over-the-shoulder medium shot",
+      "environment": "Dark laboratory setting, subtle blue accent lights.",
+      "composition": "Over-the-shoulder medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Why do physical results vary so wildly? Training history shapes how your body adapts.",
+      "visual": "The anatomy_model stands tall showing dense muscle fibers across the limbs, bright warm illumination., Open white studio space, clean minimalist background., Full body shot",
+      "environment": "Open white studio space, clean minimalist background.",
+      "composition": "Full body shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Genetics play a definitive role in muscle shape, distribution, and overall structural development.",
+      "visual": "Close-up of skeletal joints and glowing red muscle attachments on the anatomy_model., Studio setting, neutral gray background, focused lighting., Macro close-up",
+      "environment": "Studio setting, neutral gray background, focused lighting.",
+      "composition": "Macro close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Intensity drives adaptation, but without adequate recovery, progress stalls completely.",
+      "visual": "The anatomy_model resting with a soft pulsating green glow across tired muscle fibers., Calm dark recovery room, soft diffuse lighting., Medium shot",
+      "environment": "Calm dark recovery room, soft diffuse lighting.",
+      "composition": "Medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Managing realistic expectations prevents frustration. Sustainable changes require months of consistent habits.",
+      "visual": "The anatomy_model standing in a relaxed pose with balanced lighting highlighting overall symmetry., Bright daylight studio, clean white architectural backdrop., Wide establishing shot",
+      "environment": "Bright daylight studio, clean white architectural backdrop.",
+      "composition": "Wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "No single routine overrides the foundational pillars of sleep, nutrition, and personal genetics.",
+      "visual": "The translucent anatomy_model showing both skeletal structure and muscle fibers simultaneously under warm light., Clean studio space, warm golden hour illumination., Medium close-up",
+      "environment": "Clean studio space, warm golden hour illumination.",
+      "composition": "Medium close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Respect your body's recovery limits to build lasting strength safely. Subscribe to build your body.",
+      "visual": "The anatomy_model in a steady, upright posture with a calm, glowing core and balanced lighting., Minimalist studio, clean neutral tones, soft shadows., Full body portrait shot",
+      "environment": "Minimalist studio, clean neutral tones, soft shadows.",
+      "composition": "Full body portrait shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Safe and Effective Training",
+    "scenes": [
+     {
+      "text": "How do you build real strength without falling for dangerous marketing traps?",
+      "visual": "anatomy_model performing a safe bodyweight squat with glowing red quadriceps in a clean studio, bright minimalist fitness studio, midday, natural light, medium profile shot",
+      "environment": "bright minimalist fitness studio, midday, natural light",
+      "composition": "medium profile shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Extreme viral challenges often lead straight to injury rather than lasting fitness gains.",
+      "visual": "anatomy_model showing stressed spine and lower back muscles during an unsafe twisting movement, bright minimalist fitness studio, midday, neutral lighting, close-up on spine",
+      "environment": "bright minimalist fitness studio, midday, neutral lighting",
+      "composition": "close-up on spine",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "Avoid risky routines that promise overnight transformations through sheer exhaustion.",
+      "visual": "anatomy_model standing neutral with glowing red core muscles resting, bright minimalist fitness studio, midday, soft shadows, wide shot",
+      "environment": "bright minimalist fitness studio, midday, soft shadows",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Instead, rely on the proven principle of progressive overload to stimulate muscle adaptation.",
+      "visual": "anatomy_model demonstrating a controlled dumbbell press with highlighted shoulder fibers, bright minimalist fitness studio, midday, clean light, medium shot",
+      "environment": "bright minimalist fitness studio, midday, clean light",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Gradually increase weight, repetitions, or difficulty over weeks rather than days.",
+      "visual": "anatomy_model holding a resistance band with glowing red tension along the arms, bright minimalist fitness studio, midday, studio light, close-up on arms",
+      "environment": "bright minimalist fitness studio, midday, studio light",
+      "composition": "close-up on arms",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "This methodical approach allows your tendons and muscle fibers to rebuild stronger.",
+      "visual": "cross-section graphic showing muscle fibers repairing and thickening under tension, dark medical laboratory setting, subtle blue ambient light, macro close-up",
+      "environment": "dark medical laboratory setting, subtle blue ambient light",
+      "composition": "macro close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Remember that results depend entirely on your training history and individual recovery capacity.",
+      "visual": "anatomy_model sitting calmly with soft pulsing blue nerve pathways, bright minimalist fitness studio, late afternoon, warm light, medium wide shot",
+      "environment": "bright minimalist fitness studio, late afternoon, warm light",
+      "composition": "medium wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Genetics and sleep also dictate how fast your body adapts to physical stress.",
+      "visual": "anatomy_model resting flat with a calm posture and dim lighting, dark minimalist room, night, soft ambient glow, wide establishing shot",
+      "environment": "dark minimalist room, night, soft ambient glow",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Always consult qualified health professionals before starting new personalized fitness goals.",
+      "visual": "anatomy_model standing beside a translucent skeletal overlay showing proper alignment, bright clinical consultation room, daylight, clean white walls, medium shot",
+      "environment": "bright clinical consultation room, daylight, clean white walls",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Professional guidance ensures your routine fits your specific physical history and needs. Subscribe to build your body.",
+      "visual": "anatomy_model in a balanced upright posture with full skeletal and muscular alignment, bright clinical consultation room, daylight, clean lighting, full body shot",
+      "environment": "bright clinical consultation room, daylight, clean lighting",
+      "composition": "full body shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Beyond the Myth",
+    "scenes": [
+     {
+      "text": "Can a single exercise erase localized fat? Physics tells us calorie deficit must come from the whole body, not a single spot.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A close-up of the 3D anatomical model standing in neutral pose against a dark background with soft rim lighting., minimalist dark studio, clean atmosphere",
+      "environment": "minimalist dark studio, clean atmosphere",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Targeted fat reduction remains a fitness myth. Research shows that when you create a caloric deficit, hormones release fatty acids from adipose stores all over, not just the area you train.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The 3D anatomical model showing glowing red muscle fibers across the torso., minimalist dark studio, medium shot",
+      "environment": "minimalist dark studio",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Countless crunches or side bends cannot force fat cells in that region to shrink faster; adipocytes shrink uniformly with overall energy balance.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A side profile of the anatomical model highlighting skeletal alignment and posture., minimalist dark studio, medium shot",
+      "environment": "minimalist dark studio",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "What changes when you shift focus from spot reduction to overall health? Your body then prioritizes metabolic efficiency, improving insulin sensitivity and cardiovascular fitness.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A wide shot of the anatomical model demonstrating a stable, upright standing posture., minimalist dark studio, wide establishing shot",
+      "environment": "minimalist dark studio",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Functional fitness builds core resilience, protects the lumbar spine, and translates into stronger performance in everyday tasks like lifting groceries or climbing stairs.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A close-up highlighting the core muscle fibers glowing in red hues on the anatomical model., minimalist dark studio",
+      "environment": "minimalist dark studio",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Sustainable habits rely on balanced nutrition, consistent movement, and adequate recovery; protein supports muscle repair, sleep regulates cortisol, and overload drives adaptation.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The anatomical model in a balanced, grounded posture with soft blue ambient light., minimalist dark studio, medium shot",
+      "environment": "minimalist dark studio",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "No core routine can replace energy balance, genetics, and proper nutrition; a 500‑kcal daily deficit drives fat loss regardless of the exercise.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A clean shot of the anatomical model from a low angle, emphasizing structural stability., minimalist dark studio",
+      "environment": "minimalist dark studio",
+      "composition": "low angle",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "True progress demands patience, realistic expectations, awareness of your training history, and proven methods; results appear over weeks, not after a single session.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The anatomical model standing tall with glowing white skeletal structures visible., minimalist dark studio, medium shot",
+      "environment": "minimalist dark studio",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "How will you apply these evidence‑based principles today? Choose compound moves, track calories, and schedule rest days so tissues rebuild.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A centered view of the anatomical model facing forward with steady illumination., minimalist dark studio, close-up",
+      "environment": "minimalist dark studio",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A clean final shot of the anatomical model standing in strong, balanced alignment., minimalist dark studio, wide establishing shot",
+      "environment": "minimalist dark studio",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
     ]
    }
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "Can you spot reduce belly fat with crunches?",
+    "hook": "Doing a thousand crunches won't burn the fat sitting right on top of your abs."
+   },
+   {
+    "angle": "Where does fat actually go when you lose weight?",
+    "hook": "Your body doesn't burn fat from where you feel the burn."
+   },
+   {
+    "angle": "The truth about core workouts",
+    "hook": "Stop torturing your lower back with endless sit-ups."
+   }
+  ],
+  "thumbnail": {
+   "visual": "A 3D anatomical figure performing a crunch with glowing red abdominal muscles under a translucent layer of fat, set against a dark blue studio background.",
+   "text": "CRUNCHES LIE",
+   "chars": [
+    "anatomy_model"
+   ]
   },
-  "chapter_0": [
+  "sources": [
    {
-    "text": "Doing a thousand crunches will not burn the fat sitting directly over your stomach.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model performing a crunch on a dark mat, glowing red rectus abdominis contracting beneath translucent skin",
-    "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
-    "composition": "medium close-up shot focusing on the midsection",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Why does this stubborn myth refuse to die?",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model holding the top position of a crunch, showing clear separation between muscle and surface fat",
-    "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
-    "composition": "side profile shot at eye level",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "This illusion is called spot reduction.",
-    "scripture": "",
-    "intro": "",
-    "visual": "close-up of the translucent skin layer peeling away digitally to reveal white adipose tissue sitting over red muscle fibres",
-    "environment": "clinical virtual space, dark background, subtle blue grid lines",
-    "composition": "macro close-up shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "It tricks you into believing that exercising a specific muscle burns the fat right next to it.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model standing upright, with glowing red indicators pulsing specifically around the abdominal area",
-    "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Biology simply does not work that way.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model showing a cross-section of the torso, highlighting the thick layer of subcutaneous fat protecting the abdominal wall",
-    "environment": "clinical virtual space, dark background",
-    "composition": "cross-section close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "tense",
-    "sfx": "none"
-   },
-   {
-    "text": "When you exercise, your body draws energy from fat stores systemically across your entire frame.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model with multiple glowing pathways across arms, torso, and legs, showing generalized energy mobilization",
-    "environment": "clinical virtual space, dark background",
-    "composition": "wide full-body shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Fat loss is a whole-body process, not a targeted delivery service.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model performing a standing posture, with soft glowing particles fading uniformly from all body regions",
-    "environment": "minimalist fitness studio, soft ambient lighting",
-    "composition": "medium full-body shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Let us look at the anatomy.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model isolating the rectus abdominis, showing the distinct vertical bands of muscle fibres",
-    "environment": "clinical virtual space, dark background",
-    "composition": "close-up of the abdominal wall",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Beneath your skin lies a layer of adipose tissue, and beneath that rests the rectus abdominis.",
-    "scripture": "",
-    "intro": "",
-    "visual": "layered cross-section showing skin, white adipose tissue, and deep red rectus abdominis muscle stacked clearly",
-    "environment": "clinical virtual space, dark background",
-    "composition": "macro cross-section view",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Working that muscle makes it stronger and thicker, but it leaves the fat layer above it untouched.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model flexing the abdominal muscles while the outer fat layer remains completely unchanged in thickness",
-    "environment": "minimalist fitness studio, soft ambient lighting",
-    "composition": "medium close-up shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Clinical observations consistently demonstrate that localized muscle contractions do not accelerate regional adipose tissue loss.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model standing next to a glowing data chart showing flat systemic fat reduction curves",
-    "environment": "clinical virtual space, dark background",
-    "composition": "medium wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Energy is mobilized from fat depots throughout the body to fuel working tissue, driven by hormonal signals rather than local friction.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model with glowing lymphatic and circulatory pathways highlighting systemic energy distribution",
-    "environment": "clinical virtual space, dark background",
-    "composition": "close-up tracking shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Therefore, repeating endless repetitions of abdominal exercises builds muscular endurance and hypertrophy without melting the surface padding.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model performing repetitive crunches with a defined, thicker muscle layer beneath the constant fat cushion",
-    "environment": "minimalist fitness studio, soft ambient lighting",
-    "composition": "medium profile shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Understanding this distinction saves you from wasted effort and misdirected routines.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model standing tall in a neutral posture, looking directly forward with calm posture",
-    "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "How will you adjust your training knowing that fat loss follows its own internal rules?",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model gesturing open-handed toward the viewer in a thoughtful pose",
-    "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
-    "composition": "medium close-up shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
+    "title": "Wikipedia: List of Dragons' Den (British TV programme) offers Series 11-20",
+    "url": "https://en.wikipedia.org/wiki/List_of_Dragons'_Den_(British_TV_programme)_offers_Series_11-20"
    }
   ],
-  "chapter_1": [
+  "research_text": "### List of Dragons' Den (British TV programme) offers Series 11-20\nThe following is a list of offers made on the British reality television series Dragons' Den in Series 11–20, aired during 2013–2023. 118 episodes were broadcast consisting of at least 893 pitches. A total of 182 pitches were successful, with 31 offers from the dragons rejected by the entrepreneurs and 680 failing to receive an offer of investment.\n\n== Series overview ==\n\n== Successful pitches ==\n\n=== Series 11 ===\n\n=== Series 12 ===\n\n=== Series 13 ===\n\n=== Series 14 ===\n\n=== Series 15 ===\n\n=== Series 16 ===\n\n=== Series 17 ===\n\n=== Series 18 ===\n\n=== Series 19 ===\n\n=== Series 20 ===\n\n== Rejected offers ==\n\n=== Series 11 ===\n\n=== Series 12 ===\n\n=== Series 13 ===\n\n=== Series 14 ===\n\n=== Series 15 ===\n\n=== Series 16 ===\n\n=== Series 17 ===\n\n=== Series 18 ===\n\n=== Series 19 ===\n\n=== Series 20 ===\n\n== Failed Pitches ==\n\n=== Series 11 ===\n\n=== Series 12 ===\n\n=== Series 13 ===\n\n=== Series 14 ===\n\n=== Series 15 ===\n\n=== Series 16 ===\n\n=== Series 17 ===\n\n=== Series 18 ===\n\n=== Series 19 ===\n\n=== Series 20 ===\n",
+  "review": {
+   "score": 9,
+   "applied": 0,
+   "problems": []
+  },
+  "shorts": [
    {
-    "text": "What are crunches actually doing to your core? They build muscle endurance, but they do not melt the fat covering them.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model performing a floor crunch with glowing red rectus abdominis muscle fibers contracting",
-    "environment": "clean minimalist dark studio with soft overhead spotlight",
-    "composition": "medium close-up side angle",
-    "chars": [
-     "anatomy_model"
+    "n": 1,
+    "angle": "Can you spot reduce belly fat with crunches?",
+    "scenes": [
+     {
+      "text": "Doing a thousand crunches won't burn the fat sitting right on top of your abs.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 0,
+      "visual": "A 3D translucent anatomy figure performing a crunch, with a glowing layer of fat highlighted over the abdominal muscles.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "thousand crunches",
+       "won't burn"
+      ]
+     },
+     {
+      "text": "Why does this stubborn myth refuse to die?",
+      "scripture": "",
+      "intro": "",
+      "image_from": 1,
+      "visual": "Close up of the anatomical model's midsection with pulsing red muscle fibers beneath white fat tissue.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "intrigue",
+      "beat": "build",
+      "emphasis": [
+       "stubborn myth"
+      ]
+     },
+     {
+      "text": "This illusion is called spot reduction.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 2,
+      "visual": "A split screen showing a person exercising and a glowing fat depot graphic.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "spot reduction"
+      ]
+     },
+     {
+      "text": "Biology simply does not work that way.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 4,
+      "visual": "The 3D model standing upright with glowing systemic energy pathways across the whole body.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "tense",
+      "beat": "twist",
+      "emphasis": [
+       "does not work"
+      ]
+     },
+     {
+      "text": "When you exercise, your body draws energy from fat stores systemically.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 5,
+      "visual": "Transparent body graphic showing fat stores shrinking evenly across limbs and torso.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "systemically"
+      ]
+     },
+     {
+      "text": "Working that muscle makes it stronger, but leaves the fat layer untouched.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 9,
+      "visual": "Zoom in on thickened abdominal muscle fibers sitting directly below an unchanged fat layer.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "stronger",
+       "untouched"
+      ]
+     },
+     {
+      "text": "Fat loss is a whole-body process, never a targeted delivery service.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 6,
+      "visual": "A full body scan highlighting overall fat oxidation during movement.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "whole-body process"
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 76,
+      "visual": "The 3D anatomical model standing strong in a neutral pose with clean cinematic lighting.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "watch the whole video",
+       "subscribe"
+      ]
+     }
     ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
+    "yt": {
+     "titles": [
+      "Can You Spot Reduce Belly Fat?",
+      "Why Crunches Don't Burn Belly Fat",
+      "The Truth About Spot Reduction"
+     ],
+     "best": 0,
+     "hook_line": "Doing a thousand crunches won't burn belly fat.",
+     "screen_hook": "Do Crunches Burn Belly Fat?",
+     "hashtags": [
+      "#Shorts",
+      "#FitnessMyths",
+      "#CoreWorkout",
+      "#FatLoss"
+     ],
+     "title": "Can You Spot Reduce Belly Fat?"
+    },
+    "img_keys": []
    },
    {
-    "text": "When you curl your upper spine off the floor, your rectus abdominis engages to flex your torso forward against gravity.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model showing a close-up cross section of abdominal muscle fibers firing under tension",
-    "environment": "dark scientific studio with subtle blue ambient light",
-    "composition": "macro close-up",
-    "chars": [
-     "anatomy_model"
+    "n": 2,
+    "angle": "Explaining where fat goes during weight loss and why spot‑reduction myths fail.",
+    "scenes": [
+     {
+      "text": "Does your belly fat really disappear where you feel the burn?",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Close‑up of a person performing a crunch, focus on abdomen, bright lighting.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "belly fat",
+       "burn"
+      ]
+     },
+     {
+      "text": "Your body draws energy from fat stores all over.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 5,
+      "visual": "",
+      "chars": [],
+      "camera": "pan_down",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "energy",
+       "fat stores"
+      ]
+     },
+     {
+      "text": "Triglycerides travel through blood to fuel the working muscles.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Animated flow of red droplets moving along blood vessels toward highlighted muscle fibers.",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "whoosh",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "Triglycerides",
+       "muscles"
+      ]
+     },
+     {
+      "text": "No mechanism forces fat from the area you’re exercising.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 3,
+      "visual": "",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "fat",
+       "exercising"
+      ]
+     },
+     {
+      "text": "Genetics decide where you store and lose fat first.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 30,
+      "visual": "",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "Genetics",
+       "fat"
+      ]
+     },
+     {
+      "text": "Only a sustained calorie deficit shrinks fat cells everywhere.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Scale reading lower numbers, a silhouette gradually slimming.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "tick",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "calorie deficit",
+       "shrinks"
+      ]
+     },
+     {
+      "text": "Crunches strengthen ab muscles but don’t melt the fat layer.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 9,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "twist",
+      "emphasis": [
+       "Crunches",
+       "fat layer"
+      ]
+     },
+     {
+      "text": "See the fat layer above the rectus abdominis in this view.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 8,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "fat layer",
+       "rectus"
+      ]
+     },
+     {
+      "text": "During reps, body taps any fat depot, not just belly.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 11,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "fat depot",
+       "reps"
+      ]
+     },
+     {
+      "text": "When overall leanness improves, the belly reveals itself.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 24,
+      "visual": "",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "leanness",
+       "belly"
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Play button overlay on video thumbnail, bright background.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "chime",
+      "delivery": "urgent",
+      "beat": "end",
+      "emphasis": [
+       "watch",
+       "subscribe"
+      ]
+     }
     ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Your obliques also activate to stabilize the movement, twisting and supporting your torso through the complete range of motion.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model highlighting glowing red oblique muscles along the side of the waist during a twist",
-    "environment": "dark scientific studio with subtle blue ambient light",
-    "composition": "medium profile shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "This repeated flexing builds localized muscular endurance. You will notice you can perform more repetitions over time.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model resting on a mat, highlighting toned abdominal muscle structure",
-    "environment": "clean minimalist dark studio",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Yet strengthening the abdominal wall does not burn the layer of adipose tissue resting directly on top of it.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model showing a transparent layer of fat tissue sitting above the glowing red muscle fibers",
-    "environment": "dark medical studio with high contrast lighting",
-    "composition": "macro cross-section view",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Localized muscle hypertrophy cannot force the body to pull fat energy exclusively from the tissue nearby.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model standing with neutral posture, highlighting general body fat distribution",
-    "environment": "dark studio with neutral gray lighting",
-    "composition": "full body shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Fat loss happens systemically across the entire body, governed by genetics and overall energy balance, not exercise selection.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model illuminated by subtle scanning light lines moving across the whole body",
-    "environment": "dark technological studio",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Consider the caloric expenditure of floor exercises. Simple calisthenics burn relatively few calories compared to full-body movement.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model performing slow controlled crunches on a mat",
-    "environment": "dark minimalist studio",
-    "composition": "medium angle shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Because energy expenditure remains low during short sets, fat oxidation stays minimal during standard crunch routines.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model pausing at the top of a crunch with faint red muscle activation glow",
-    "environment": "dark studio with cool blue tones",
-    "composition": "close-up shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Crunches build a stronger core, but revealing abdominal definition requires addressing overall body composition first.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model standing upright with clear muscle definition under balanced lighting",
-    "environment": "clean minimalist dark studio",
-    "composition": "medium full shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
+    "yt": {
+     "titles": [
+      "Where Does Your Fat Really Go?",
+      "The Truth About Burning Belly Fat",
+      "Why Crunches Can't Melt Your Muffin Top"
+     ],
+     "best": 0,
+     "hook_line": "Your belly fat isn’t burned where you feel the burn.",
+     "screen_hook": "Does Fat Burn Where You Feel?",
+     "hashtags": [
+      "#Shorts",
+      "#FitnessMyths",
+      "#FatLoss",
+      "#GymScience"
+     ],
+     "title": "Where Does Your Fat Really Go?"
+    },
+    "img_keys": [
+     0,
+     2,
+     5,
+     10
+    ]
    }
   ],
-  "chapter_2": [
-   {
-    "text": "Why does sweat never mean your belly fat is melting away?",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomical Model performing a crunch under studio lights, droplets of water glistening on translucent skin, macro shot",
-    "environment": "dark minimalist fitness studio, indoor, dramatic spotlights",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "That burning sensation in your abs is just metabolic byproduct accumulation, not localized fat destruction.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomical Model showing glowing red muscle fibers contracting tightly, dark background",
-    "environment": "clean scientific studio, indoor",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "When your body needs energy, it pulls triglycerides from fat stores all over your physique.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A translucent 3D human torso showing white adipose tissue layers dissolving into glowing energy streams",
-    "environment": "abstract dark space, indoor",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "It does not care which specific muscles are currently working hard.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomical Model standing still, highlighting abdominal muscles while glowing energy paths bypass them",
-    "environment": "dark studio, indoor",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "Why do some areas shrink much faster than others when you lean out?",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomical Model viewed from the side, cross-section overlay showing varying fat depths",
-    "environment": "scientific laboratory, indoor",
-    "composition": "over-the-shoulder",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Genetics strictly dictate the distinct pattern of where you store and lose your fat.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Abstract glowing DNA strands intertwined with 3D layers of subcutaneous fat tissue",
-    "environment": "abstract digital space, indoor",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "You cannot choose your loss zones through targeted exercise alone.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomical Model shaking head slightly in a negative gesture, volumetric blue lighting",
-    "environment": "minimalist studio, indoor",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Fat loss is governed entirely by systemic energy expenditure and caloric intake across the entire body.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A glowing digital scale and energy balance graphic floating beside the Anatomical Model",
-    "environment": "dark futuristic lab, indoor",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "If energy out exceeds energy in, systemic fat stores gradually decrease across your whole frame.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomical Model showing overall reduction in subcutaneous fat thickness layers simultaneously",
-    "environment": "scientific studio, indoor",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Spot reduction remains a persistent myth unsupported by solid physiological evidence in scientific literature.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomical Model standing tall under bright neutral white light, clear muscle definition visible",
-    "environment": "clean bright studio, indoor",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   }
-  ],
-  "chapter_3": [
-   {
-    "text": "What does your core actually do when you move?",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model demonstrating a plank position with glowing deep muscle fibers highlighted along the abdomen",
-    "environment": "minimalist dark studio with clinical overhead spotlight",
-    "composition": "medium profile shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "drone"
-   },
-   {
-    "text": "Building a functional core requires looking beyond repetitive spinal flexion.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model showing a close-up cross-section of the spine under physical load",
-    "environment": "dark scientific laboratory setting",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Think of the transverse abdominis as your body's natural weightlifting belt.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model highlighting the deepest abdominal muscle layer wrapping horizontally around the torso",
-    "environment": "dark studio with soft blue ambient light",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "This deep stabilizer contracts to wrap your midsection tightly, protecting your spine.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model tightening its abdominal wall during a stability movement",
-    "environment": "dark studio with clean white rim lighting",
-    "composition": "medium close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Endless crunches force your lumbar spine into excessive flexion over and over.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model performing a standard crunch with glowing stress points on the lower vertebrae",
-    "environment": "dark workout studio",
-    "composition": "side profile medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "tense",
-    "sfx": "tick"
-   },
-   {
-    "text": "That repetitive bending can place unnecessary shear stress on your lower back disks.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model showing a detailed lumbar spine graphic with highlighted strain zones",
-    "environment": "dark medical display room",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Instead of just bending forward, your core evolved to resist unwanted movement entirely.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model holding a firm anti-rotation stance against resistance",
-    "environment": "dark training studio",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Integrating compound movements forces your entire trunk to fire simultaneously for stability.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model executing a standing overhead press with full body muscle activation",
-    "environment": "dark studio with bright vertical lights",
-    "composition": "medium wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Squats and deadlifts demand deep stabilization to keep your spine safe under heavy loads.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model performing a squat with glowing core and back stabilizers engaged",
-    "environment": "dark training hall",
-    "composition": "low angle medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Just as poorly planned routines fail when tested against reality, isolated core exercises fall short without a solid structural foundation.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model examining a glowing structural diagram of abdominal muscle layers",
-    "environment": "dark analysis room with subtle blue glow",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Isolated core exercises fall short without a solid structural foundation and a broader approach to overall physical conditioning.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model standing beside a translucent anatomical breakdown of the core",
-    "environment": "dark studio with clinical lighting",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "thoughtful",
-    "sfx": "none"
-   },
-   {
-    "text": "Train your core to resist force, not just create it, for lasting strength.",
-    "scripture": "",
-    "intro": "",
-    "visual": "anatomy_model standing tall with all core muscle fibers glowing in strong harmony",
-    "environment": "dark studio with fading ambient light",
-    "composition": "medium establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "chime"
-   }
-  ],
-  "chapter_4": [
-   {
-    "text": "Can a hard workout erase a bad diet? Training alone cannot outrun poor nutrition.",
-    "visual": "The anatomy_model sits at a wooden table looking at varied whole and processed foods, studio lighting, medium shot.",
-    "environment": "Minimalist modern kitchen, bright daylight, clean surfaces.",
-    "composition": "Medium shot at eye level",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Energy balance dictates your body composition changes over time. Calories consumed always matter.",
-    "visual": "A translucent 3D stomach and digestive tract glowing softly inside the anatomy_model torso, studio lighting.",
-    "environment": "Dark clinical studio, cool ambient light.",
-    "composition": "Close-up on torso",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "What happens when you skimp on rest? Sleep deprivation disrupts critical hormonal balance.",
-    "visual": "The anatomy_model lies horizontally with a glowing brain region highlighted in blue light, dim lighting.",
-    "environment": "Minimalist bedroom setting, night time, soft shadows.",
-    "composition": "Wide angle shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Your endocrine system relies on deep sleep to regulate hunger and repair muscle tissue efficiently.",
-    "visual": "Glowing white nerve pathways running down the spine of the anatomy_model, clean dark studio backdrop.",
-    "environment": "Dark laboratory setting, subtle blue accent lights.",
-    "composition": "Over-the-shoulder medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Why do physical results vary so wildly? Training history shapes how your body adapts.",
-    "visual": "The anatomy_model stands tall showing dense muscle fibers across the limbs, bright warm illumination.",
-    "environment": "Open white studio space, clean minimalist background.",
-    "composition": "Full body shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Genetics play a definitive role in muscle shape, distribution, and overall structural development.",
-    "visual": "Close-up of skeletal joints and glowing red muscle attachments on the anatomy_model.",
-    "environment": "Studio setting, neutral gray background, focused lighting.",
-    "composition": "Macro close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Intensity drives adaptation, but without adequate recovery, progress stalls completely.",
-    "visual": "The anatomy_model resting with a soft pulsating green glow across tired muscle fibers.",
-    "environment": "Calm dark recovery room, soft diffuse lighting.",
-    "composition": "Medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Managing realistic expectations prevents frustration. Sustainable changes require months of consistent habits.",
-    "visual": "The anatomy_model standing in a relaxed pose with balanced lighting highlighting overall symmetry.",
-    "environment": "Bright daylight studio, clean white architectural backdrop.",
-    "composition": "Wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "No single routine overrides the foundational pillars of sleep, nutrition, and personal genetics.",
-    "visual": "The translucent anatomy_model showing both skeletal structure and muscle fibers simultaneously under warm light.",
-    "environment": "Clean studio space, warm golden hour illumination.",
-    "composition": "Medium close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Respect your body's recovery limits to build lasting strength safely. Subscribe to build your body.",
-    "visual": "The anatomy_model in a steady, upright posture with a calm, glowing core and balanced lighting.",
-    "environment": "Minimalist studio, clean neutral tones, soft shadows.",
-    "composition": "Full body portrait shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   }
-  ],
-  "chapter_5": [
-   {
-    "text": "How do you build real strength without falling for dangerous marketing traps?",
-    "visual": "anatomy_model performing a safe bodyweight squat with glowing red quadriceps in a clean studio",
-    "environment": "bright minimalist fitness studio, midday, natural light",
-    "composition": "medium profile shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Extreme viral challenges often lead straight to injury rather than lasting fitness gains.",
-    "visual": "anatomy_model showing stressed spine and lower back muscles during an unsafe twisting movement",
-    "environment": "bright minimalist fitness studio, midday, neutral lighting",
-    "composition": "close-up on spine",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "Avoid risky routines that promise overnight transformations through sheer exhaustion.",
-    "visual": "anatomy_model standing neutral with glowing red core muscles resting",
-    "environment": "bright minimalist fitness studio, midday, soft shadows",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Instead, rely on the proven principle of progressive overload to stimulate muscle adaptation.",
-    "visual": "anatomy_model demonstrating a controlled dumbbell press with highlighted shoulder fibers",
-    "environment": "bright minimalist fitness studio, midday, clean light",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Gradually increase weight, repetitions, or difficulty over weeks rather than days.",
-    "visual": "anatomy_model holding a resistance band with glowing red tension along the arms",
-    "environment": "bright minimalist fitness studio, midday, studio light",
-    "composition": "close-up on arms",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "This methodical approach allows your tendons and muscle fibers to rebuild stronger.",
-    "visual": "cross-section graphic showing muscle fibers repairing and thickening under tension",
-    "environment": "dark medical laboratory setting, subtle blue ambient light",
-    "composition": "macro close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Remember that results depend entirely on your training history and individual recovery capacity.",
-    "visual": "anatomy_model sitting calmly with soft pulsing blue nerve pathways",
-    "environment": "bright minimalist fitness studio, late afternoon, warm light",
-    "composition": "medium wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Genetics and sleep also dictate how fast your body adapts to physical stress.",
-    "visual": "anatomy_model resting flat with a calm posture and dim lighting",
-    "environment": "dark minimalist room, night, soft ambient glow",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Always consult qualified health professionals before starting new personalized fitness goals.",
-    "visual": "anatomy_model standing beside a translucent skeletal overlay showing proper alignment",
-    "environment": "bright clinical consultation room, daylight, clean white walls",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Professional guidance ensures your routine fits your specific physical history and needs. Subscribe to build your body.",
-    "visual": "anatomy_model in a balanced upright posture with full skeletal and muscular alignment",
-    "environment": "bright clinical consultation room, daylight, clean lighting",
-    "composition": "full body shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   }
-  ],
-  "chapter_6": [
-   {
-    "text": "Can a single exercise erase localized fat? Physics tells us calorie deficit must come from the whole body, not a single spot.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A close-up of the 3D anatomical model standing in neutral pose against a dark background with soft rim lighting.",
-    "environment": "minimalist dark studio, clean atmosphere",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Targeted fat reduction remains a fitness myth. Research shows that when you create a caloric deficit, hormones release fatty acids from adipose stores all over, not just the area you train.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The 3D anatomical model showing glowing red muscle fibers across the torso.",
-    "environment": "minimalist dark studio",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Countless crunches or side bends cannot force fat cells in that region to shrink faster; adipocytes shrink uniformly with overall energy balance.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A side profile of the anatomical model highlighting skeletal alignment and posture.",
-    "environment": "minimalist dark studio",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "What changes when you shift focus from spot reduction to overall health? Your body then prioritizes metabolic efficiency, improving insulin sensitivity and cardiovascular fitness.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A wide shot of the anatomical model demonstrating a stable, upright standing posture.",
-    "environment": "minimalist dark studio",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Functional fitness builds core resilience, protects the lumbar spine, and translates into stronger performance in everyday tasks like lifting groceries or climbing stairs.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A close-up highlighting the core muscle fibers glowing in red hues on the anatomical model.",
-    "environment": "minimalist dark studio",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Sustainable habits rely on balanced nutrition, consistent movement, and adequate recovery; protein supports muscle repair, sleep regulates cortisol, and overload drives adaptation.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The anatomical model in a balanced, grounded posture with soft blue ambient light.",
-    "environment": "minimalist dark studio",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "No core routine can replace energy balance, genetics, and proper nutrition; a 500‑kcal daily deficit drives fat loss regardless of the exercise.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A clean shot of the anatomical model from a low angle, emphasizing structural stability.",
-    "environment": "minimalist dark studio",
-    "composition": "low angle",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "True progress demands patience, realistic expectations, awareness of your training history, and proven methods; results appear over weeks, not after a single session.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The anatomical model standing tall with glowing white skeletal structures visible.",
-    "environment": "minimalist dark studio",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "How will you apply these evidence‑based principles today? Choose compound moves, track calories, and schedule rest days so tissues rebuild.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A centered view of the anatomical model facing forward with steady illumination.",
-    "environment": "minimalist dark studio",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Subscribe to build your body.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A clean final shot of the anatomical model standing in strong, balanced alignment.",
-    "environment": "minimalist dark studio",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "chime"
-   }
-  ],
-  "metadata": {
+  "yt": {
    "titles": [
     "Why Crunches Won't Burn Belly Fat: Fitness Myths Busted",
     "The Truth About Spot Reduction and Core Training",
@@ -1219,9 +1546,9 @@
    "why_best": "It directly addresses the most common fitness misconception while clearly stating the video's topic and scientific backing.",
    "description_intro": "Discover what really happens when you try to spot-reduce fat and why science shatters the biggest fitness myths. Learn the truth about core anatomy, energy balance, and effective training backed by evidence.",
    "hashtags": [
-    "FitnessMyths",
-    "BellyFat",
-    "CoreWorkout"
+    "#FitnessMyths",
+    "#BellyFat",
+    "#CoreWorkout"
    ],
    "tags": [
     "fitness myths",
@@ -1233,1503 +1560,107 @@
     "abdominal muscles",
     "exercise myths",
     "fitness science",
-    "weight loss truth"
+    "weight loss truth",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
    ],
    "pinned_comment": "What is the biggest fitness myth you used to believe before looking at the science? Let us know below!",
    "playlist": "Myths Busted",
    "title": "Why Crunches Won't Burn Belly Fat: Fitness Myths Busted"
   },
-  "chapter_2_x": true,
-  "chapter_3_x": true,
-  "chapter_4_x": true,
-  "chapter_5_x": true,
-  "chapter_6_x": true,
-  "review": {
-   "plan": {
-    "title": "Crunches Won't Burn Belly Fat: Fitness Myths Busted",
-    "logline": "Discover what really happens when you try to spot-reduce fat and why science shatters the biggest fitness myths.",
-    "source": "Wikipedia and exercise physiology studies",
-    "characters": [
-     {
-      "id": "anatomy_model",
-      "name": "Anatomical Model",
-      "look": "a 3D rendered translucent athletic human figure showing glowing red muscle fibers and white skeletal structures"
-     }
-    ],
-    "style_extra": "clean minimalist medical 3D render, dark studio lighting, high contrast blue and orange highlights",
-    "chapters": [
-     {
-      "title": "The Spot Reduction Illusion",
-      "scenes": [
-       {
-        "text": "Doing a thousand crunches will not burn the fat sitting directly over your stomach.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model performing a crunch on a dark mat, glowing red rectus abdominis contracting beneath translucent skin",
-        "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
-        "composition": "medium close-up shot focusing on the midsection",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Why does this stubborn myth refuse to die?",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model holding the top position of a crunch, showing clear separation between muscle and surface fat",
-        "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
-        "composition": "side profile shot at eye level",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "This illusion is called spot reduction.",
-        "scripture": "",
-        "intro": "",
-        "visual": "close-up of the translucent skin layer peeling away digitally to reveal white adipose tissue sitting over red muscle fibres",
-        "environment": "clinical virtual space, dark background, subtle blue grid lines",
-        "composition": "macro close-up shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "It tricks you into believing that exercising a specific muscle burns the fat right next to it.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model standing upright, with glowing red indicators pulsing specifically around the abdominal area",
-        "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Biology simply does not work that way.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model showing a cross-section of the torso, highlighting the thick layer of subcutaneous fat protecting the abdominal wall",
-        "environment": "clinical virtual space, dark background",
-        "composition": "cross-section close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "tense",
-        "sfx": "none"
-       },
-       {
-        "text": "When you exercise, your body draws energy from fat stores systemically across your entire frame.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model with multiple glowing pathways across arms, torso, and legs, showing generalized energy mobilization",
-        "environment": "clinical virtual space, dark background",
-        "composition": "wide full-body shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Fat loss is a whole-body process, not a targeted delivery service.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model performing a standing posture, with soft glowing particles fading uniformly from all body regions",
-        "environment": "minimalist fitness studio, soft ambient lighting",
-        "composition": "medium full-body shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Let us look at the anatomy.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model isolating the rectus abdominis, showing the distinct vertical bands of muscle fibres",
-        "environment": "clinical virtual space, dark background",
-        "composition": "close-up of the abdominal wall",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Beneath your skin lies a layer of adipose tissue, and beneath that rests the rectus abdominis.",
-        "scripture": "",
-        "intro": "",
-        "visual": "layered cross-section showing skin, white adipose tissue, and deep red rectus abdominis muscle stacked clearly",
-        "environment": "clinical virtual space, dark background",
-        "composition": "macro cross-section view",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Working that muscle makes it stronger and thicker, but it leaves the fat layer above it untouched.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model flexing the abdominal muscles while the outer fat layer remains completely unchanged in thickness",
-        "environment": "minimalist fitness studio, soft ambient lighting",
-        "composition": "medium close-up shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Clinical observations consistently demonstrate that localized muscle contractions do not accelerate regional adipose tissue loss.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model standing next to a glowing data chart showing flat systemic fat reduction curves",
-        "environment": "clinical virtual space, dark background",
-        "composition": "medium wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Energy is mobilized from fat depots throughout the body to fuel working tissue, driven by hormonal signals rather than local friction.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model with glowing lymphatic and circulatory pathways highlighting systemic energy distribution",
-        "environment": "clinical virtual space, dark background",
-        "composition": "close-up tracking shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Therefore, repeating endless repetitions of abdominal exercises builds muscular endurance and hypertrophy without melting the surface padding.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model performing repetitive crunches with a defined, thicker muscle layer beneath the constant fat cushion",
-        "environment": "minimalist fitness studio, soft ambient lighting",
-        "composition": "medium profile shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Understanding this distinction saves you from wasted effort and misdirected routines.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model standing tall in a neutral posture, looking directly forward with calm posture",
-        "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "How will you adjust your training knowing that fat loss follows its own internal rules?",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model gesturing open-handed toward the viewer in a thoughtful pose",
-        "environment": "minimalist fitness studio, soft ambient lighting, neutral grey background",
-        "composition": "medium close-up shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "none"
-       }
-      ]
-     },
-     {
-      "title": "What Crunches Actually Do",
-      "scenes": [
-       {
-        "text": "What are crunches actually doing to your core? They build muscle endurance, but they do not melt the fat covering them.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model performing a floor crunch with glowing red rectus abdominis muscle fibers contracting",
-        "environment": "clean minimalist dark studio with soft overhead spotlight",
-        "composition": "medium close-up side angle",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "When you curl your upper spine off the floor, your rectus abdominis engages to flex your torso forward against gravity.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model showing a close-up cross section of abdominal muscle fibers firing under tension",
-        "environment": "dark scientific studio with subtle blue ambient light",
-        "composition": "macro close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Your obliques also activate to stabilize the movement, twisting and supporting your torso through the complete range of motion.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model highlighting glowing red oblique muscles along the side of the waist during a twist",
-        "environment": "dark scientific studio with subtle blue ambient light",
-        "composition": "medium profile shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "This repeated flexing builds localized muscular endurance. You will notice you can perform more repetitions over time.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model resting on a mat, highlighting toned abdominal muscle structure",
-        "environment": "clean minimalist dark studio",
-        "composition": "wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Yet strengthening the abdominal wall does not burn the layer of adipose tissue resting directly on top of it.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model showing a transparent layer of fat tissue sitting above the glowing red muscle fibers",
-        "environment": "dark medical studio with high contrast lighting",
-        "composition": "macro cross-section view",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Localized muscle hypertrophy cannot force the body to pull fat energy exclusively from the tissue nearby.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model standing with neutral posture, highlighting general body fat distribution",
-        "environment": "dark studio with neutral gray lighting",
-        "composition": "full body shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Fat loss happens systemically across the entire body, governed by genetics and overall energy balance, not exercise selection.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model illuminated by subtle scanning light lines moving across the whole body",
-        "environment": "dark technological studio",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Consider the caloric expenditure of floor exercises. Simple calisthenics burn relatively few calories compared to full-body movement.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model performing slow controlled crunches on a mat",
-        "environment": "dark minimalist studio",
-        "composition": "medium angle shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Because energy expenditure remains low during short sets, fat oxidation stays minimal during standard crunch routines.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model pausing at the top of a crunch with faint red muscle activation glow",
-        "environment": "dark studio with cool blue tones",
-        "composition": "close-up shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Crunches build a stronger core, but revealing abdominal definition requires addressing overall body composition first.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model standing upright with clear muscle definition under balanced lighting",
-        "environment": "clean minimalist dark studio",
-        "composition": "medium full shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       }
-      ]
-     },
-     {
-      "title": "The Energy Balance Reality",
-      "scenes": [
-       {
-        "text": "Why does sweat never mean your belly fat is melting away?",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomical Model performing a crunch under studio lights, droplets of water glistening on translucent skin, macro shot",
-        "environment": "dark minimalist fitness studio, indoor, dramatic spotlights",
-        "composition": "close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "That burning sensation in your abs is just metabolic byproduct accumulation, not localized fat destruction.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomical Model showing glowing red muscle fibers contracting tightly, dark background",
-        "environment": "clean scientific studio, indoor",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "When your body needs energy, it pulls triglycerides from fat stores all over your physique.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A translucent 3D human torso showing white adipose tissue layers dissolving into glowing energy streams",
-        "environment": "abstract dark space, indoor",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "It does not care which specific muscles are currently working hard.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomical Model standing still, highlighting abdominal muscles while glowing energy paths bypass them",
-        "environment": "dark studio, indoor",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "urgent",
-        "sfx": "none"
-       },
-       {
-        "text": "Why do some areas shrink much faster than others when you lean out?",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomical Model viewed from the side, cross-section overlay showing varying fat depths",
-        "environment": "scientific laboratory, indoor",
-        "composition": "over-the-shoulder",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_right",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Genetics strictly dictate the distinct pattern of where you store and lose your fat.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Abstract glowing DNA strands intertwined with 3D layers of subcutaneous fat tissue",
-        "environment": "abstract digital space, indoor",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "You cannot choose your loss zones through targeted exercise alone.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomical Model shaking head slightly in a negative gesture, volumetric blue lighting",
-        "environment": "minimalist studio, indoor",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Fat loss is governed entirely by systemic energy expenditure and caloric intake across the entire body.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A glowing digital scale and energy balance graphic floating beside the Anatomical Model",
-        "environment": "dark futuristic lab, indoor",
-        "composition": "wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "If energy out exceeds energy in, systemic fat stores gradually decrease across your whole frame.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomical Model showing overall reduction in subcutaneous fat thickness layers simultaneously",
-        "environment": "scientific studio, indoor",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Spot reduction remains a persistent myth unsupported by solid physiological evidence in scientific literature.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomical Model standing tall under bright neutral white light, clear muscle definition visible",
-        "environment": "clean bright studio, indoor",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       }
-      ]
-     },
-     {
-      "title": "Anatomy of the Core",
-      "scenes": [
-       {
-        "text": "What does your core actually do when you move?",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model demonstrating a plank position with glowing deep muscle fibers highlighted along the abdomen",
-        "environment": "minimalist dark studio with clinical overhead spotlight",
-        "composition": "medium profile shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "drone"
-       },
-       {
-        "text": "Building a functional core requires looking beyond repetitive spinal flexion.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model showing a close-up cross-section of the spine under physical load",
-        "environment": "dark scientific laboratory setting",
-        "composition": "close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Think of the transverse abdominis as your body's natural weightlifting belt.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model highlighting the deepest abdominal muscle layer wrapping horizontally around the torso",
-        "environment": "dark studio with soft blue ambient light",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "This deep stabilizer contracts to wrap your midsection tightly, protecting your spine.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model tightening its abdominal wall during a stability movement",
-        "environment": "dark studio with clean white rim lighting",
-        "composition": "medium close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Endless crunches force your lumbar spine into excessive flexion over and over.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model performing a standard crunch with glowing stress points on the lower vertebrae",
-        "environment": "dark workout studio",
-        "composition": "side profile medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "tense",
-        "sfx": "tick"
-       },
-       {
-        "text": "That repetitive bending can place unnecessary shear stress on your lower back disks.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model showing a detailed lumbar spine graphic with highlighted strain zones",
-        "environment": "dark medical display room",
-        "composition": "close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Instead of just bending forward, your core evolved to resist unwanted movement entirely.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model holding a firm anti-rotation stance against resistance",
-        "environment": "dark training studio",
-        "composition": "wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Integrating compound movements forces your entire trunk to fire simultaneously for stability.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model executing a standing overhead press with full body muscle activation",
-        "environment": "dark studio with bright vertical lights",
-        "composition": "medium wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Squats and deadlifts demand deep stabilization to keep your spine safe under heavy loads.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model performing a squat with glowing core and back stabilizers engaged",
-        "environment": "dark training hall",
-        "composition": "low angle medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Just as poorly planned routines fail when tested against reality, isolated core exercises fall short without a solid structural foundation.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model examining a glowing structural diagram of abdominal muscle layers",
-        "environment": "dark analysis room with subtle blue glow",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Isolated core exercises fall short without a solid structural foundation and a broader approach to overall physical conditioning.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model standing beside a translucent anatomical breakdown of the core",
-        "environment": "dark studio with clinical lighting",
-        "composition": "wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "thoughtful",
-        "sfx": "none"
-       },
-       {
-        "text": "Train your core to resist force, not just create it, for lasting strength.",
-        "scripture": "",
-        "intro": "",
-        "visual": "anatomy_model standing tall with all core muscle fibers glowing in strong harmony",
-        "environment": "dark studio with fading ambient light",
-        "composition": "medium establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "chime"
-       }
-      ]
-     },
-     {
-      "title": "Nutrition and Recovery",
-      "scenes": [
-       {
-        "text": "Can a hard workout erase a bad diet? Training alone cannot outrun poor nutrition.",
-        "visual": "The anatomy_model sits at a wooden table looking at varied whole and processed foods, studio lighting, medium shot.",
-        "environment": "Minimalist modern kitchen, bright daylight, clean surfaces.",
-        "composition": "Medium shot at eye level",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Energy balance dictates your body composition changes over time. Calories consumed always matter.",
-        "visual": "A translucent 3D stomach and digestive tract glowing softly inside the anatomy_model torso, studio lighting.",
-        "environment": "Dark clinical studio, cool ambient light.",
-        "composition": "Close-up on torso",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "What happens when you skimp on rest? Sleep deprivation disrupts critical hormonal balance.",
-        "visual": "The anatomy_model lies horizontally with a glowing brain region highlighted in blue light, dim lighting.",
-        "environment": "Minimalist bedroom setting, night time, soft shadows.",
-        "composition": "Wide angle shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Your endocrine system relies on deep sleep to regulate hunger and repair muscle tissue efficiently.",
-        "visual": "Glowing white nerve pathways running down the spine of the anatomy_model, clean dark studio backdrop.",
-        "environment": "Dark laboratory setting, subtle blue accent lights.",
-        "composition": "Over-the-shoulder medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Why do physical results vary so wildly? Training history shapes how your body adapts.",
-        "visual": "The anatomy_model stands tall showing dense muscle fibers across the limbs, bright warm illumination.",
-        "environment": "Open white studio space, clean minimalist background.",
-        "composition": "Full body shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Genetics play a definitive role in muscle shape, distribution, and overall structural development.",
-        "visual": "Close-up of skeletal joints and glowing red muscle attachments on the anatomy_model.",
-        "environment": "Studio setting, neutral gray background, focused lighting.",
-        "composition": "Macro close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Intensity drives adaptation, but without adequate recovery, progress stalls completely.",
-        "visual": "The anatomy_model resting with a soft pulsating green glow across tired muscle fibers.",
-        "environment": "Calm dark recovery room, soft diffuse lighting.",
-        "composition": "Medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Managing realistic expectations prevents frustration. Sustainable changes require months of consistent habits.",
-        "visual": "The anatomy_model standing in a relaxed pose with balanced lighting highlighting overall symmetry.",
-        "environment": "Bright daylight studio, clean white architectural backdrop.",
-        "composition": "Wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "No single routine overrides the foundational pillars of sleep, nutrition, and personal genetics.",
-        "visual": "The translucent anatomy_model showing both skeletal structure and muscle fibers simultaneously under warm light.",
-        "environment": "Clean studio space, warm golden hour illumination.",
-        "composition": "Medium close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Respect your body's recovery limits to build lasting strength safely. Subscribe to build your body.",
-        "visual": "The anatomy_model in a steady, upright posture with a calm, glowing core and balanced lighting.",
-        "environment": "Minimalist studio, clean neutral tones, soft shadows.",
-        "composition": "Full body portrait shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       }
-      ]
-     },
-     {
-      "title": "Safe and Effective Training",
-      "scenes": [
-       {
-        "text": "How do you build real strength without falling for dangerous marketing traps?",
-        "visual": "anatomy_model performing a safe bodyweight squat with glowing red quadriceps in a clean studio",
-        "environment": "bright minimalist fitness studio, midday, natural light",
-        "composition": "medium profile shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Extreme viral challenges often lead straight to injury rather than lasting fitness gains.",
-        "visual": "anatomy_model showing stressed spine and lower back muscles during an unsafe twisting movement",
-        "environment": "bright minimalist fitness studio, midday, neutral lighting",
-        "composition": "close-up on spine",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "urgent",
-        "sfx": "none"
-       },
-       {
-        "text": "Avoid risky routines that promise overnight transformations through sheer exhaustion.",
-        "visual": "anatomy_model standing neutral with glowing red core muscles resting",
-        "environment": "bright minimalist fitness studio, midday, soft shadows",
-        "composition": "wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Instead, rely on the proven principle of progressive overload to stimulate muscle adaptation.",
-        "visual": "anatomy_model demonstrating a controlled dumbbell press with highlighted shoulder fibers",
-        "environment": "bright minimalist fitness studio, midday, clean light",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Gradually increase weight, repetitions, or difficulty over weeks rather than days.",
-        "visual": "anatomy_model holding a resistance band with glowing red tension along the arms",
-        "environment": "bright minimalist fitness studio, midday, studio light",
-        "composition": "close-up on arms",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "This methodical approach allows your tendons and muscle fibers to rebuild stronger.",
-        "visual": "cross-section graphic showing muscle fibers repairing and thickening under tension",
-        "environment": "dark medical laboratory setting, subtle blue ambient light",
-        "composition": "macro close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Remember that results depend entirely on your training history and individual recovery capacity.",
-        "visual": "anatomy_model sitting calmly with soft pulsing blue nerve pathways",
-        "environment": "bright minimalist fitness studio, late afternoon, warm light",
-        "composition": "medium wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Genetics and sleep also dictate how fast your body adapts to physical stress.",
-        "visual": "anatomy_model resting flat with a calm posture and dim lighting",
-        "environment": "dark minimalist room, night, soft ambient glow",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Always consult qualified health professionals before starting new personalized fitness goals.",
-        "visual": "anatomy_model standing beside a translucent skeletal overlay showing proper alignment",
-        "environment": "bright clinical consultation room, daylight, clean white walls",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Professional guidance ensures your routine fits your specific physical history and needs. Subscribe to build your body.",
-        "visual": "anatomy_model in a balanced upright posture with full skeletal and muscular alignment",
-        "environment": "bright clinical consultation room, daylight, clean lighting",
-        "composition": "full body shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       }
-      ]
-     },
-     {
-      "title": "Beyond the Myth",
-      "scenes": [
-       {
-        "text": "Can a single exercise erase localized fat? Physics tells us calorie deficit must come from the whole body, not a single spot.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A close-up of the 3D anatomical model standing in neutral pose against a dark background with soft rim lighting.",
-        "environment": "minimalist dark studio, clean atmosphere",
-        "composition": "close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Targeted fat reduction remains a fitness myth. Research shows that when you create a caloric deficit, hormones release fatty acids from adipose stores all over, not just the area you train.",
-        "scripture": "",
-        "intro": "",
-        "visual": "The 3D anatomical model showing glowing red muscle fibers across the torso.",
-        "environment": "minimalist dark studio",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Countless crunches or side bends cannot force fat cells in that region to shrink faster; adipocytes shrink uniformly with overall energy balance.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A side profile of the anatomical model highlighting skeletal alignment and posture.",
-        "environment": "minimalist dark studio",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "What changes when you shift focus from spot reduction to overall health? Your body then prioritizes metabolic efficiency, improving insulin sensitivity and cardiovascular fitness.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A wide shot of the anatomical model demonstrating a stable, upright standing posture.",
-        "environment": "minimalist dark studio",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Functional fitness builds core resilience, protects the lumbar spine, and translates into stronger performance in everyday tasks like lifting groceries or climbing stairs.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A close-up highlighting the core muscle fibers glowing in red hues on the anatomical model.",
-        "environment": "minimalist dark studio",
-        "composition": "close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Sustainable habits rely on balanced nutrition, consistent movement, and adequate recovery; protein supports muscle repair, sleep regulates cortisol, and overload drives adaptation.",
-        "scripture": "",
-        "intro": "",
-        "visual": "The anatomical model in a balanced, grounded posture with soft blue ambient light.",
-        "environment": "minimalist dark studio",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "No core routine can replace energy balance, genetics, and proper nutrition; a 500‑kcal daily deficit drives fat loss regardless of the exercise.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A clean shot of the anatomical model from a low angle, emphasizing structural stability.",
-        "environment": "minimalist dark studio",
-        "composition": "low angle",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "True progress demands patience, realistic expectations, awareness of your training history, and proven methods; results appear over weeks, not after a single session.",
-        "scripture": "",
-        "intro": "",
-        "visual": "The anatomical model standing tall with glowing white skeletal structures visible.",
-        "environment": "minimalist dark studio",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "How will you apply these evidence‑based principles today? Choose compound moves, track calories, and schedule rest days so tissues rebuild.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A centered view of the anatomical model facing forward with steady illumination.",
-        "environment": "minimalist dark studio",
-        "composition": "close-up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Subscribe to build your body.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A clean final shot of the anatomical model standing in strong, balanced alignment.",
-        "environment": "minimalist dark studio",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "chime"
-       }
-      ]
-     }
-    ],
-    "shorts_ideas": [
-     {
-      "angle": "Can you spot reduce belly fat with crunches?",
-      "hook": "Doing a thousand crunches won't burn the fat sitting right on top of your abs."
-     },
-     {
-      "angle": "Where does fat actually go when you lose weight?",
-      "hook": "Your body doesn't burn fat from where you feel the burn."
-     },
-     {
-      "angle": "The truth about core workouts",
-      "hook": "Stop torturing your lower back with endless sit-ups."
-     }
-    ],
-    "thumbnail": {
-     "visual": "A 3D anatomical figure performing a crunch with glowing red abdominal muscles under a translucent layer of fat, set against a dark blue studio background.",
-     "text": "CRUNCHES LIE",
-     "chars": [
-      "anatomy_model"
-     ]
-    },
-    "sources": [
-     {
-      "title": "Wikipedia: List of Dragons' Den (British TV programme) offers Series 11-20",
-      "url": "https://en.wikipedia.org/wiki/List_of_Dragons'_Den_(British_TV_programme)_offers_Series_11-20"
-     }
-    ],
-    "research_text": "### List of Dragons' Den (British TV programme) offers Series 11-20\nThe following is a list of offers made on the British reality television series Dragons' Den in Series 11–20, aired during 2013–2023. 118 episodes were broadcast consisting of at least 893 pitches. A total of 182 pitches were successful, with 31 offers from the dragons rejected by the entrepreneurs and 680 failing to receive an offer of investment.\n\n== Series overview ==\n\n== Successful pitches ==\n\n=== Series 11 ===\n\n=== Series 12 ===\n\n=== Series 13 ===\n\n=== Series 14 ===\n\n=== Series 15 ===\n\n=== Series 16 ===\n\n=== Series 17 ===\n\n=== Series 18 ===\n\n=== Series 19 ===\n\n=== Series 20 ===\n\n== Rejected offers ==\n\n=== Series 11 ===\n\n=== Series 12 ===\n\n=== Series 13 ===\n\n=== Series 14 ===\n\n=== Series 15 ===\n\n=== Series 16 ===\n\n=== Series 17 ===\n\n=== Series 18 ===\n\n=== Series 19 ===\n\n=== Series 20 ===\n\n== Failed Pitches ==\n\n=== Series 11 ===\n\n=== Series 12 ===\n\n=== Series 13 ===\n\n=== Series 14 ===\n\n=== Series 15 ===\n\n=== Series 16 ===\n\n=== Series 17 ===\n\n=== Series 18 ===\n\n=== Series 19 ===\n\n=== Series 20 ===\n",
-    "review": {
-     "score": 9,
-     "applied": 0,
-     "problems": []
-    }
-   },
-   "result": {
-    "score": 9,
-    "applied": 0,
-    "problems": []
-   }
-  },
-  "short_0": {
-   "angle": "Can you spot reduce belly fat with crunches?",
-   "scenes": [
-    {
-     "text": "Doing a thousand crunches won't burn the fat sitting right on top of your abs.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 0,
-     "visual": "A 3D translucent anatomy figure performing a crunch, with a glowing layer of fat highlighted over the abdominal muscles.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "thousand crunches",
-      "won't burn"
-     ]
-    },
-    {
-     "text": "Why does this stubborn myth refuse to die?",
-     "scripture": "",
-     "intro": "",
-     "image_from": 1,
-     "visual": "Close up of the anatomical model's midsection with pulsing red muscle fibers beneath white fat tissue.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "drift_left",
-     "sfx": "none",
-     "delivery": "intrigue",
-     "beat": "build",
-     "emphasis": [
-      "stubborn myth"
-     ]
-    },
-    {
-     "text": "This illusion is called spot reduction.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 2,
-     "visual": "A split screen showing a person exercising and a glowing fat depot graphic.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "spot reduction"
-     ]
-    },
-    {
-     "text": "Biology simply does not work that way.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 4,
-     "visual": "The 3D model standing upright with glowing systemic energy pathways across the whole body.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "tense",
-     "beat": "twist",
-     "emphasis": [
-      "does not work"
-     ]
-    },
-    {
-     "text": "When you exercise, your body draws energy from fat stores systemically.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 5,
-     "visual": "Transparent body graphic showing fat stores shrinking evenly across limbs and torso.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "drift_right",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "systemically"
-     ]
-    },
-    {
-     "text": "Working that muscle makes it stronger, but leaves the fat layer untouched.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 9,
-     "visual": "Zoom in on thickened abdominal muscle fibers sitting directly below an unchanged fat layer.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "stronger",
-      "untouched"
-     ]
-    },
-    {
-     "text": "Fat loss is a whole-body process, never a targeted delivery service.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 6,
-     "visual": "A full body scan highlighting overall fat oxidation during movement.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "whole-body process"
-     ]
-    },
-    {
-     "text": "Go watch the whole video, and subscribe to build your body.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 76,
-     "visual": "The 3D anatomical model standing strong in a neutral pose with clean cinematic lighting.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "watch the whole video",
-      "subscribe"
-     ]
-    }
-   ],
-   "yt": {
-    "titles": [
-     "Can You Spot Reduce Belly Fat?",
-     "Why Crunches Don't Burn Belly Fat",
-     "The Truth About Spot Reduction"
-    ],
-    "best": 0,
-    "hook_line": "Doing a thousand crunches won't burn belly fat.",
-    "screen_hook": "Do Crunches Burn Belly Fat?",
-    "hashtags": [
-     "#Shorts",
-     "#FitnessMyths",
-     "#CoreWorkout",
-     "#FatLoss"
-    ],
-    "title": "Can You Spot Reduce Belly Fat?"
-   }
-  },
-  "short_1": {
-   "angle": "Explaining where fat goes during weight loss and why spot‑reduction myths fail.",
-   "scenes": [
-    {
-     "text": "Does your belly fat really disappear where you feel the burn?",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Close‑up of a person performing a crunch, focus on abdomen, bright lighting.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "whoosh",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "belly fat",
-      "burn"
-     ]
-    },
-    {
-     "text": "Your body draws energy from fat stores all over.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 5,
-     "visual": "",
-     "chars": [],
-     "camera": "pan_down",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "energy",
-      "fat stores"
-     ]
-    },
-    {
-     "text": "Triglycerides travel through blood to fuel the working muscles.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Animated flow of red droplets moving along blood vessels toward highlighted muscle fibers.",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "whoosh",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "Triglycerides",
-      "muscles"
-     ]
-    },
-    {
-     "text": "No mechanism forces fat from the area you’re exercising.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 3,
-     "visual": "",
-     "chars": [],
-     "camera": "pan_left",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "fat",
-      "exercising"
-     ]
-    },
-    {
-     "text": "Genetics decide where you store and lose fat first.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 30,
-     "visual": "",
-     "chars": [],
-     "camera": "tilt_up",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "Genetics",
-      "fat"
-     ]
-    },
-    {
-     "text": "Only a sustained calorie deficit shrinks fat cells everywhere.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Scale reading lower numbers, a silhouette gradually slimming.",
-     "chars": [],
-     "camera": "pull_out",
-     "sfx": "tick",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "calorie deficit",
-      "shrinks"
-     ]
-    },
-    {
-     "text": "Crunches strengthen ab muscles but don’t melt the fat layer.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 9,
-     "visual": "",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "twist",
-     "emphasis": [
-      "Crunches",
-      "fat layer"
-     ]
-    },
-    {
-     "text": "See the fat layer above the rectus abdominis in this view.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 8,
-     "visual": "",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "pan_right",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "fat layer",
-      "rectus"
-     ]
-    },
-    {
-     "text": "During reps, body taps any fat depot, not just belly.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 11,
-     "visual": "",
-     "chars": [],
-     "camera": "drift_left",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "fat depot",
-      "reps"
-     ]
-    },
-    {
-     "text": "When overall leanness improves, the belly reveals itself.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 24,
-     "visual": "",
-     "chars": [],
-     "camera": "tilt_up",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "leanness",
-      "belly"
-     ]
-    },
-    {
-     "text": "Go watch the whole video, and subscribe to build your body.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Play button overlay on video thumbnail, bright background.",
-     "chars": [],
-     "camera": "static",
-     "sfx": "chime",
-     "delivery": "urgent",
-     "beat": "end",
-     "emphasis": [
-      "watch",
-      "subscribe"
-     ]
-    }
-   ],
-   "yt": {
-    "titles": [
-     "Where Does Your Fat Really Go?",
-     "The Truth About Burning Belly Fat",
-     "Why Crunches Can't Melt Your Muffin Top"
-    ],
-    "best": 0,
-    "hook_line": "Your belly fat isn’t burned where you feel the burn.",
-    "screen_hook": "Does Fat Burn Where You Feel?",
-    "hashtags": [
-     "#Shorts",
-     "#FitnessMyths",
-     "#FatLoss",
-     "#GymScience"
-    ],
-    "title": "Where Does Your Fat Really Go?"
-   }
-  }
+  "style": "photorealistic 3D anatomical render, muscular ecorche human figure, active muscles glowing red-orange, pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos, clean minimalist medical 3D render, dark studio lighting, high contrast blue and orange highlights",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [
+   "Short 3 skipped: 58 words / 6 scenes"
+  ],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   3,
+   5,
+   6,
+   7,
+   8,
+   8,
+   10,
+   11,
+   12,
+   12,
+   14,
+   15,
+   16,
+   17,
+   17,
+   19,
+   20,
+   21,
+   21,
+   23,
+   24,
+   25,
+   26,
+   26,
+   28,
+   29,
+   30,
+   30,
+   32,
+   33,
+   34,
+   35,
+   35,
+   37,
+   38,
+   39,
+   39,
+   41,
+   42,
+   43,
+   44,
+   44,
+   46,
+   47,
+   48,
+   48,
+   50,
+   51,
+   52,
+   53,
+   53,
+   55,
+   56,
+   57,
+   57,
+   59,
+   60,
+   61,
+   62,
+   62,
+   64,
+   65,
+   66,
+   66,
+   68,
+   69,
+   70,
+   71,
+   71,
+   73,
+   74,
+   74,
+   76
+  ]
  }
 }
