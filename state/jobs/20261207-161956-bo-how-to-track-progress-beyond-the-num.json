@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 9.6-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -31,6 +31,7 @@
   }
  ],
  "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar"
@@ -56,15 +57,23 @@
   "[2026-12-08T18:47:01+00:00] 63 images ready",
   "[2026-12-08T18:47:03+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
   "[2026-12-08T18:51:49+00:00] narration: 9.6 min at speed 1.00, 1195 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T18:51:51+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar"
+  "[2026-12-08T18:51:51+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
+  "[2026-12-08T19:05:49+00:00] long video rendered in 751s: 1920x1080, 9.6 min",
+  "[2026-12-08T19:05:52+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "file": "20261207-161956-bo-how-to-track-progress-beyond-the-num-long.mp4",
+   "asset": "851869297",
+   "sha256": "e43ace88a3fa76101e948351116c8d292f8e12adde022d5c8a1a761346e74038",
+   "duration": 576.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T18:53:19+00:00",
+ "updated": "2026-12-08T19:05:52+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -1767,5 +1776,35 @@
    73,
    75
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "The Problem with Scales"
+  ],
+  [
+   63.5,
+   "Detecting Real Signals"
+  ],
+  [
+   146.4,
+   "Ruling Out Noise"
+  ],
+  [
+   246.8,
+   "Visualizing Your Work"
+  ],
+  [
+   331.9,
+   "Independent Markers"
+  ],
+  [
+   426.2,
+   "Refining Your Metrics"
+  ],
+  [
+   492.7,
+   "Confirmed Adaptation"
+  ]
+ ]
 }
