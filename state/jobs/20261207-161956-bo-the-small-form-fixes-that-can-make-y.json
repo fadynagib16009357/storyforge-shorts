@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,10 +30,21 @@
   "[2026-12-08T09:41:55+00:00] plan ready: 'Small form fixes that instantly improve your lifts', 7 chapters, 76 scenes, 1274 words, 3 Shorts",
   "[2026-12-08T09:43:54+00:00] 61 images ready",
   "[2026-12-08T09:48:37+00:00] narration: 9.4 min at speed 1.00, 1274 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T10:00:43+00:00] long video rendered in 649s: 1920x1080, 9.4 min"
+  "[2026-12-08T10:00:43+00:00] long video rendered in 649s: 1920x1080, 9.4 min",
+  "[2026-12-08T10:00:48+00:00] thumbnail ready",
+  "[2026-12-08T10:02:45+00:00] Short 1 rendered: 44.7s — Are You Squatting On The Wrong Part Of Your Foot?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-the-small-form-fixes-that-can-make-y-short1.mp4",
+    "asset": "849844512",
+    "sha256": "ccc26a60c50fbaf3f5ff7e63bf086a5e5a27c2de8d9b606e372acb3c80490457",
+    "n": 1,
+    "duration": 44.7,
+    "title": "Are You Squatting On The Wrong Part Of Your Foot?"
+   }
+  ],
   "work": "849837393",
   "long": {
    "file": "20261207-161956-bo-the-small-form-fixes-that-can-make-y-long.mp4",
@@ -45,7 +56,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T10:00:46+00:00",
+ "updated": "2026-12-08T10:02:45+00:00",
  "plan": {
   "title": "The Small Form Fixes That Change Your Lifts",
   "logline": "Discover how tiny adjustments to your lifting form can radically alter your biomechanics and protect your joints.",
@@ -1860,5 +1871,6 @@
    480.1,
    "Putting Form Into Practice"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-the-small-form-fixes-that-can-make-y/thumb.jpg"
 }
