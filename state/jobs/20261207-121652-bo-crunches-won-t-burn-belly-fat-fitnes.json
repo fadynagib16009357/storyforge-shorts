@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -54,7 +54,9 @@
   "[2026-12-08T08:48:58+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-kMs_snmSek/edit → 'Related video' → choose “Why Crunches Won't Burn Belly Fat: Fitness Myths Busted” (https://youtu.be/yeW8C--MebM) → Save.",
   "[2026-12-08T08:49:02+00:00] Short 2 uploaded: https://youtube.com/shorts/-2V8Lpww2uc (public). Related video: manual_required",
   "[2026-12-08T08:49:02+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-2V8Lpww2uc/edit → 'Related video' → choose “Why Crunches Won't Burn Belly Fat: Fitness Myths Busted” (https://youtu.be/yeW8C--MebM) → Save.",
-  "[2026-12-08T08:50:20+00:00] restored saved work files from the previous run"
+  "[2026-12-08T08:50:20+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:50:25+00:00] publishing verified: yeW8C--MebM=public, -kMs_snmSek=public, -2V8Lpww2uc=public",
+  "[2026-12-08T08:50:25+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -102,9 +104,9 @@
     "playlist": "Myths Busted",
     "comment_id": "UgwhYS8YF1FVpmo47Pl4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -123,9 +125,9 @@
     "playlist": "Myths Busted",
     "comment_id": "Ugw8AR_z0S0JxV1HHlJ4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -139,11 +141,11 @@
    "comment_id": "UgzfJ4fRZmsoXmM1DWN4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "uploaded",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-08T08:50:20+00:00",
+ "updated": "2026-12-08T08:50:25+00:00",
  "plan": {
   "title": "Crunches Won't Burn Belly Fat: Fitness Myths Busted",
   "logline": "Discover what really happens when you try to spot-reduce fat and why science shatters the biggest fitness myths.",
@@ -1856,5 +1858,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }

@@ -18,12 +18,16 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/sddovWyem_g/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/oi5NcDw0E7g/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/B7L6nhD9vjE/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save."
+ ],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: What Happens to Your Body If You Dead Hang Every Day for 30 Days (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T03:26:20+00:00] plan ready: '30 Days of Dead Hangs: What Actually Happens to Your Body', 7 chapters, 76 scenes, 1317 words, 3 Shorts",
@@ -35,7 +39,16 @@
   "[2026-12-08T03:41:29+00:00] Short 2 rendered: 37.5s — Can Dead Hangs Boost Your Pull-Ups?",
   "[2026-12-08T03:42:37+00:00] Short 3 rendered: 42.0s — Are Dead Hangs Safe For Your Shoulders?",
   "[2026-12-08T03:42:42+00:00] quality checks passed",
-  "[2026-12-08T03:42:42+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
+  "[2026-12-08T03:42:42+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+  "[2026-12-08T08:50:26+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:50:32+00:00] long video uploaded: https://youtu.be/h9WUO94acsM (public)",
+  "[2026-12-08T08:50:36+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-08T08:50:41+00:00] Short 1 uploaded: https://youtube.com/shorts/sddovWyem_g (public). Related video: manual_required",
+  "[2026-12-08T08:50:41+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/sddovWyem_g/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
+  "[2026-12-08T08:50:45+00:00] Short 2 uploaded: https://youtube.com/shorts/oi5NcDw0E7g (public). Related video: manual_required",
+  "[2026-12-08T08:50:45+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/oi5NcDw0E7g/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
+  "[2026-12-08T08:50:50+00:00] Short 3 uploaded: https://youtube.com/shorts/B7L6nhD9vjE (public). Related video: manual_required",
+  "[2026-12-08T08:50:50+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/B7L6nhD9vjE/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save."
  ],
  "assets": {
   "shorts": [
@@ -73,9 +86,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "sddovWyem_g",
+    "url": "https://youtube.com/shorts/sddovWyem_g",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:50:40+00:00",
+    "title": "Why Your Forearms Feel Sore After Dead Hangs",
+    "related": {
+     "status": "manual_required",
+     "short_id": "sddovWyem_g",
+     "long_id": "h9WUO94acsM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/sddovWyem_g/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "comment_id": "Ugy00Ps5xGERCVhUWlV4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": true
+   },
+   {
+    "n": 2,
+    "video_id": "oi5NcDw0E7g",
+    "url": "https://youtube.com/shorts/oi5NcDw0E7g",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:50:44+00:00",
+    "title": "Can Dead Hangs Boost Your Pull-Ups?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "oi5NcDw0E7g",
+     "long_id": "h9WUO94acsM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/oi5NcDw0E7g/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "comment_id": "Ugy3DVm6ADbeFDY4ARR4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "B7L6nhD9vjE",
+    "url": "https://youtube.com/shorts/B7L6nhD9vjE",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:50:49+00:00",
+    "title": "Are Dead Hangs Safe For Your Shoulders?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "B7L6nhD9vjE",
+     "long_id": "h9WUO94acsM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/B7L6nhD9vjE/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "comment_id": "UgwWPxMWLEO-mWEMwFx4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "h9WUO94acsM",
+   "url": "https://youtu.be/h9WUO94acsM",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-08T08:50:32+00:00",
+   "thumbnail": "set",
+   "playlist": "30-Day Challenges",
+   "comment_id": "UgxqtL32GgbNmKHYtZB4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-08T03:42:46+00:00",
+ "updated": "2026-12-08T08:50:52+00:00",
  "plan": {
   "title": "30 Days of Dead Hangs: What Your Body Actually Does",
   "logline": "A day‑by‑day look at how a simple daily dead hang reshapes grip, forearms, and shoulders—and what it can’t magically fix.",
@@ -2001,5 +2092,5 @@
    }
   ]
  },
- "retry_after": "2026-12-08T08:05:00+00:00"
+ "verify_tries": 1
 }
