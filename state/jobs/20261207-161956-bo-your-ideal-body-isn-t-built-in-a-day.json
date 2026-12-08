@@ -19,18 +19,24 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "images",
- "progress": 45,
- "detail": "Generating images: 64/64",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [
-  "Short 3 skipped: 66 words / 6 scenes"
+  "Short 3 skipped: 66 words / 6 scenes",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-work.tar"
  ],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: Your ideal body isn't built in a day, here's how to start (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T14:03:17+00:00] Short 3 skipped: 66 words / 6 scenes",
-  "[2026-12-08T14:03:17+00:00] plan ready: 'How Your Body Adapts to Long-Term Endurance Routines', 7 chapters, 75 scenes, 1185 words, 2 Shorts"
+  "[2026-12-08T14:03:17+00:00] plan ready: 'How Your Body Adapts to Long-Term Endurance Routines', 7 chapters, 75 scenes, 1185 words, 2 Shorts",
+  "[2026-12-08T14:04:56+00:00] 64 images ready",
+  "[2026-12-08T14:04:58+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-work.tar",
+  "[2026-12-08T14:09:06+00:00] narration: 10.7 min at speed 1.00, 1185 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T14:09:09+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-work.tar"
  ],
  "assets": {
   "shorts": [],
@@ -39,7 +45,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T14:04:54+00:00",
+ "updated": "2026-12-08T14:09:09+00:00",
  "plan": {
   "title": "The Timeline of Endurance: How Long-Term Routines Change the Body",
   "logline": "Explore how the human body adapts to prolonged environments and routines over extended periods using historical timelines.",
@@ -1602,5 +1608,6 @@
   "chart_imgs": [
    "long_059.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
