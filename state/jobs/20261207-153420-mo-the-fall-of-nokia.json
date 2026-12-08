@@ -18,14 +18,16 @@
  "first": false,
  "created": "2026-12-07T15:34:20+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
- "attempts": {
-  "publish": 0
- },
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
+ "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3MHXWB_m2IA/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dtVI2EdDB1s/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/_Txe41jt5Sw/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save."
+ ],
  "log": [
   "[2026-12-07T15:34:20+00:00] job created for money-mechanics: The Fall of Nokia (business, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T16:46:29+00:00] plan ready: 'The Fall of Nokia: How a Giant Lost the Mobile Throne', 7 chapters, 82 scenes, 1551 words, 3 Shorts",
@@ -42,7 +44,14 @@
   "[2026-12-07T17:18:04+00:00] subtitles (CC) for the long video: uploaded",
   "[2026-12-08T04:40:22+00:00] publish requested (public)",
   "[2026-12-08T04:43:37+00:00] restored saved work files from the previous run",
-  "[2026-12-08T04:43:39+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
+  "[2026-12-08T04:43:39+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+  "[2026-12-08T08:40:17+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:40:24+00:00] Short 1 uploaded: https://youtube.com/shorts/3MHXWB_m2IA (public). Related video: manual_required",
+  "[2026-12-08T08:40:24+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3MHXWB_m2IA/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save.",
+  "[2026-12-08T08:40:33+00:00] Short 2 uploaded: https://youtube.com/shorts/dtVI2EdDB1s (public). Related video: manual_required",
+  "[2026-12-08T08:40:33+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dtVI2EdDB1s/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save.",
+  "[2026-12-08T08:40:41+00:00] Short 3 uploaded: https://youtube.com/shorts/_Txe41jt5Sw (public). Related video: manual_required",
+  "[2026-12-08T08:40:41+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/_Txe41jt5Sw/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save."
  ],
  "assets": {
   "shorts": [
@@ -80,7 +89,71 @@
   }
  },
  "youtube": {
-  "shorts": [],
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "3MHXWB_m2IA",
+    "url": "https://youtube.com/shorts/3MHXWB_m2IA",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:40:23+00:00",
+    "title": "Why Nokia Chose a Microsoft Exec",
+    "related": {
+     "status": "manual_required",
+     "short_id": "3MHXWB_m2IA",
+     "long_id": "Td8iRYKSmkY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3MHXWB_m2IA/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Billion-Dollar Failures",
+    "comment_id": "Ugy-QaSKUB6uRbCZyrp4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": true
+   },
+   {
+    "n": 2,
+    "video_id": "dtVI2EdDB1s",
+    "url": "https://youtube.com/shorts/dtVI2EdDB1s",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:40:32+00:00",
+    "title": "Why Ovi Never Beat Apple or Google",
+    "related": {
+     "status": "manual_required",
+     "short_id": "dtVI2EdDB1s",
+     "long_id": "Td8iRYKSmkY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dtVI2EdDB1s/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Billion-Dollar Failures",
+    "comment_id": "Ugz2wX5dZoV0SM8ypWN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": true
+   },
+   {
+    "n": 3,
+    "video_id": "_Txe41jt5Sw",
+    "url": "https://youtube.com/shorts/_Txe41jt5Sw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:40:40+00:00",
+    "title": "Did Microsoft Kill Nokia?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "_Txe41jt5Sw",
+     "long_id": "Td8iRYKSmkY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/_Txe41jt5Sw/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Billion-Dollar Failures",
+    "comment_id": "Ugz0SiOzLxeiXLDz3el4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
   "long": {
    "video_id": "Td8iRYKSmkY",
    "url": "https://youtu.be/Td8iRYKSmkY",
@@ -90,10 +163,12 @@
    "thumbnail": "set",
    "comment_id": "UgyGmRxcCzRRE-GU2pV4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "uploaded"
+   "captions": "uploaded",
+   "upload_status": "processed",
+   "views": 0
   }
  },
- "updated": "2026-12-08T04:43:43+00:00",
+ "updated": "2026-12-08T08:40:43+00:00",
  "plan": {
   "title": "The Fall of Nokia: From Global Titan to Lost Giant",
   "logline": "How a Finnish powerhouse lost its throne to bureaucracy, missed trends, and a controversial deal with Microsoft.",
@@ -2018,5 +2093,5 @@
    }
   ]
  },
- "retry_after": "2026-12-08T08:05:00+00:00"
+ "verify_tries": 1
 }
