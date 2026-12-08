@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "done",
- "stage": "done",
+ "status": "queued",
+ "stage": "images",
  "progress": 100,
- "detail": "Finished — see the related-video step for each Short",
+ "detail": "Re-making from: Generating images",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -51,125 +51,19 @@
   "[2026-12-08T08:53:37+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hR4BllTWjQg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
   "[2026-12-08T09:05:00+00:00] restored saved work files from the previous run",
   "[2026-12-08T09:05:06+00:00] publishing verified: y6hDJl4Lv_I=public, Ji9oePirH24=public, RH7jnxqorPg=public, hR4BllTWjQg=public",
-  "[2026-12-08T09:05:06+00:00] job finished"
+  "[2026-12-08T09:05:06+00:00] job finished",
+  "[2026-12-08T16:17:47+00:00] earlier uploads are deleted or replaced on YouTube; this redo will publish new videos",
+  "[2026-12-08T16:17:47+00:00] plan patched before redo: style/characters + 27 scene visuals",
+  "[2026-12-08T16:17:47+00:00] redo requested from images"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short1.mp4",
-    "asset": "848657747",
-    "sha256": "e44472827fe38a4d68f0e08cf4548151e19a50da29e015b364342b14d62a1033",
-    "n": 1,
-    "duration": 46.1,
-    "title": "What Happens in 24 Hours Without Sugar?"
-   },
-   {
-    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short2.mp4",
-    "asset": "848660580",
-    "sha256": "0028c39b1f99806348504e79d3e807892733702f892741c8bdce866d65dc0c9d",
-    "n": 2,
-    "duration": 37.5,
-    "title": "Can Ditching Sugar Clear Your Skin?"
-   },
-   {
-    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short3.mp4",
-    "asset": "848665050",
-    "sha256": "cfe82de2fc9996d62932ab4d4633207a9fcbb637dfa8032ab53256422af8ea80",
-    "n": 3,
-    "duration": 57.1,
-    "title": "Why Diabetic Runners Swear by Low‑Sugar Before a Race"
-   }
-  ],
-  "work": "848665918",
-  "long": {
-   "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-long.mp4",
-   "asset": "848653624",
-   "sha256": "03e4d4fc5afdf7300d69c4b37460778479777b138c85f4f59c6f9b76f3c87739",
-   "duration": 624.1
-  }
+  "shorts": [],
+  "work": "848665918"
  },
  "youtube": {
-  "shorts": [
-   {
-    "n": 1,
-    "video_id": "Ji9oePirH24",
-    "url": "https://youtube.com/shorts/Ji9oePirH24",
-    "privacy": "public",
-    "uploaded_at": "2026-12-08T08:53:14+00:00",
-    "title": "What Happens in 24 Hours Without Sugar?",
-    "related": {
-     "status": "manual_required",
-     "short_id": "Ji9oePirH24",
-     "long_id": "y6hDJl4Lv_I",
-     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ji9oePirH24/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
-     "doc": "https://support.google.com/youtube/answer/14075157"
-    },
-    "playlist": "Nutrition & Supplements",
-    "comment_id": "UgyYdIOyFQ9bKqpRu_54AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "processed",
-    "views": 0,
-    "is_short": true
-   },
-   {
-    "n": 2,
-    "video_id": "RH7jnxqorPg",
-    "url": "https://youtube.com/shorts/RH7jnxqorPg",
-    "privacy": "public",
-    "uploaded_at": "2026-12-08T08:53:24+00:00",
-    "title": "Can Ditching Sugar Clear Your Skin?",
-    "related": {
-     "status": "manual_required",
-     "short_id": "RH7jnxqorPg",
-     "long_id": "y6hDJl4Lv_I",
-     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/RH7jnxqorPg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
-     "doc": "https://support.google.com/youtube/answer/14075157"
-    },
-    "playlist": "Nutrition & Supplements",
-    "comment_id": "Ugyl0QB-5uHEXNsfdmR4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "processed",
-    "views": 0,
-    "is_short": true
-   },
-   {
-    "n": 3,
-    "video_id": "hR4BllTWjQg",
-    "url": "https://youtube.com/shorts/hR4BllTWjQg",
-    "privacy": "public",
-    "uploaded_at": "2026-12-08T08:53:36+00:00",
-    "title": "Why Diabetic Runners Swear by Low‑Sugar Before a Race",
-    "related": {
-     "status": "manual_required",
-     "short_id": "hR4BllTWjQg",
-     "long_id": "y6hDJl4Lv_I",
-     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hR4BllTWjQg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
-     "doc": "https://support.google.com/youtube/answer/14075157"
-    },
-    "playlist": "Nutrition & Supplements",
-    "comment_id": "UgzPCiKapmQTTH7x4oJ4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "processed",
-    "views": 0,
-    "is_short": true
-   }
-  ],
-  "long": {
-   "video_id": "y6hDJl4Lv_I",
-   "url": "https://youtu.be/y6hDJl4Lv_I",
-   "privacy": "public",
-   "requested": "public",
-   "uploaded_at": "2026-12-08T08:52:59+00:00",
-   "thumbnail": "set",
-   "playlist": "Nutrition & Supplements",
-   "comment_id": "UgztVvlBQwr8bvUtwRN4AaABAg",
-   "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "uploaded",
-   "upload_status": "processed",
-   "views": 0
-  }
+  "shorts": []
  },
- "updated": "2026-12-08T09:05:06+00:00",
+ "updated": "2026-12-08T16:17:47+00:00",
  "plan": {
   "title": "30 Days Sugar‑Free: What Really Happens Inside Your Body",
   "logline": "Cutting added sugar for a month reshapes metabolism, skin and cravings – the science behind the change.",
@@ -177,8 +71,8 @@
   "characters": [
    {
     "id": "anatomy_model",
-    "name": "Anatomy Model",
-    "look": "30‑year‑old athletic build, short dark hair, neutral face, grey sleeveless sports tee, neutral background"
+    "name": "X-ray figure",
+    "look": "translucent blue x-ray human figure with a smooth featureless head (no face), athletic build, anatomically correct, symmetrical, glowing red-orange muscles, nerves and spine"
    }
   ],
   "style_extra": "clean, high‑contrast lighting; muted pastel palette for background; focus on highlighted muscles and organs",
@@ -357,7 +251,7 @@
       "text": "Along with intense cravings, a mild headache is very common during these first twenty-four hours.",
       "scripture": "",
       "intro": "",
-      "visual": "A straight-on medium shot of the anatomy model looking forward with a neutral expression., A clean, minimalist medical studio with soft neutral light., Medium shot",
+      "visual": "A straight-on medium shot of the anatomy model looking forward with a neutral body., A clean, minimalist medical studio with soft neutral light., Medium shot",
       "environment": "A clean, minimalist medical studio with soft neutral light.",
       "composition": "Medium shot",
       "chars": [
@@ -441,7 +335,7 @@
       "text": "This is educational only and not medical advice; consult a professional for health conditions.",
       "scripture": "",
       "intro": "",
-      "visual": "A close-up of the anatomy model looking directly forward with a calm, neutral facial expression., A clean, minimalist medical studio with soft neutral light., Close-up",
+      "visual": "A close-up of the anatomy model looking directly forward with a calm, neutral body body., A clean, minimalist medical studio with soft neutral light., Close-up",
       "environment": "A clean, minimalist medical studio with soft neutral light.",
       "composition": "Close-up",
       "chars": [
@@ -528,7 +422,7 @@
       "text": "Why do you feel irritable and sluggish while cells rewire to burn fat instead of glucose?",
       "scripture": "",
       "intro": "",
-      "visual": "Anatomy model rubbing temples with a strained expression, grey sports tee, close-up portrait., Neutral grey studio, soft light.",
+      "visual": "Anatomy model rubbing temples with a strained body, grey sports tee, close-up body., Neutral grey studio, soft light.",
       "environment": "Neutral grey studio, soft light.",
       "composition": "close-up",
       "chars": [
@@ -596,7 +490,7 @@
       "text": "Your body is learning to balance glucagon and insulin without a constant stream of simple sugars, gradually stabilizing blood‑glucose.",
       "scripture": "",
       "intro": "",
-      "visual": "Anatomy model standing upright with neutral expression, arms relaxed at sides, full body shot., Neutral grey studio, balanced lighting.",
+      "visual": "Anatomy model standing upright with neutral body, arms relaxed at sides, full body shot., Neutral grey studio, balanced lighting.",
       "environment": "Neutral grey studio, balanced lighting.",
       "composition": "full body shot",
       "chars": [
@@ -624,7 +518,7 @@
       "text": "Stay hydrated, keep protein intake steady, and consider saponin‑rich foods like beans or quinoa; early trials suggest they may blunt fatigue during this transition, especially if you exercise regularly and prioritize recovery.",
       "scripture": "",
       "intro": "",
-      "visual": "Anatomy model holding a bowl of beans, smiling, medium shot with soft lighting., Kitchen setting, natural daylight.",
+      "visual": "Anatomy model holding a bowl of beans, body, medium shot with soft lighting., Kitchen setting, natural daylight.",
       "environment": "Kitchen setting, natural daylight.",
       "composition": "medium shot",
       "chars": [
@@ -683,7 +577,7 @@
       "text": "Beyond energy, what happens to your largest organ? Reduced post-prandial inflammation begins to protect your vulnerable collagen fibers.",
       "scripture": "",
       "intro": "",
-      "visual": "Macro view of human skin dermal layers showing organized collagen matrix fibers glistening under soft light., dermal cross-section, warm natural lighting, close-up",
+      "visual": "Macro view of human body dermal layers showing organized collagen matrix fibers glistening under soft light., dermal cross-section, warm natural lighting, close-up",
       "environment": "dermal cross-section, warm natural lighting",
       "composition": "close-up",
       "chars": [],
@@ -695,7 +589,7 @@
       "text": "Studies link high-sugar diets to accelerated skin senescence. Cutting out added sugars slows down this structural breakdown process.",
       "scripture": "",
       "intro": "",
-      "visual": "Anatomy Model touching the side of the face with a neutral expression, skin glowing subtly., clean scientific studio, bright even lighting, medium close-up",
+      "visual": "Anatomy Model touching the side of the body with a neutral body, body glowing subtly., clean scientific studio, bright even lighting, medium close-up",
       "environment": "clean scientific studio, bright even lighting",
       "composition": "medium close-up",
       "chars": [
@@ -709,7 +603,7 @@
       "text": "Without excess glucose molecules forming rogue bonds, your skin's structural integrity gains a fighting chance to maintain elasticity.",
       "scripture": "",
       "intro": "",
-      "visual": "Close-up of smooth skin surface texture under microscopic lighting, showing pristine cellular structure., scientific laboratory, sterile lighting, close-up",
+      "visual": "Close-up of smooth body surface texture under microscopic lighting, showing pristine cellular structure., scientific laboratory, sterile lighting, close-up",
       "environment": "scientific laboratory, sterile lighting",
       "composition": "close-up",
       "chars": [],
@@ -735,7 +629,7 @@
       "text": "Fewer transient rashes and less irritation often accompany this internal calm, reflecting healthier skin barrier function overall.",
       "scripture": "",
       "intro": "",
-      "visual": "Close-up of Anatomy Model's forearm showing clear, healthy skin with no redness or blemishes., clean scientific studio, bright even lighting, close-up",
+      "visual": "Close-up of Anatomy Model's forearm showing clear, healthy body with no redness or blemishes., clean scientific studio, bright even lighting, close-up",
       "environment": "clean scientific studio, bright even lighting",
       "composition": "close-up",
       "chars": [
@@ -847,7 +741,7 @@
      {
       "text": "Can diet changes also clear your mind? Lowered inflammatory signaling in the body can lift mood and significantly reduce brain fog.",
       "intro": "",
-      "visual": "Head and upper torso of the 3D model with a calm, neutral facial expression and glowing pathways near the brain., Neutral dark studio background, clean lighting., Close-up portrait shot.",
+      "visual": "Head and upper torso of the 3D model with a calm, neutral body body and glowing pathways near the brain., Neutral dark studio background, clean lighting., Close-up body shot.",
       "environment": "Neutral dark studio background, clean lighting.",
       "composition": "Close-up portrait shot.",
       "chars": [
@@ -912,7 +806,7 @@
      {
       "text": "Remember, this educational overview is not medical advice. Consult a qualified professional if you have underlying health conditions.",
       "intro": "",
-      "visual": "Anatomy model placing a hand over the chest area with a calm, neutral expression., Neutral studio setting with soft lighting., Medium close-up shot.",
+      "visual": "Anatomy model placing a hand over the chest area with a calm, neutral body., Neutral studio setting with soft lighting., Medium close-up shot.",
       "environment": "Neutral studio setting with soft lighting.",
       "composition": "Medium close-up shot.",
       "chars": [
@@ -925,7 +819,7 @@
      {
       "text": "Dietary changes alone cannot replace consistent training and rest. What foods do you find hardest to cut out? Subscribe to build your body.",
       "intro": "",
-      "visual": "The 3D anatomical figure standing tall and centered, looking directly forward with a confident neutral expression., Clean neutral background, professional studio lighting., Medium establishing portrait shot.",
+      "visual": "The 3D anatomical figure standing tall and centered, looking directly forward with a confident neutral body., Clean neutral background, professional studio lighting., Medium establishing body shot.",
       "environment": "Clean neutral background, professional studio lighting.",
       "composition": "Medium establishing portrait shot.",
       "chars": [
@@ -943,7 +837,7 @@
      {
       "text": "Day thirty arrives. What does your body look like after a full month without added sugar? Let us check the new baseline.",
       "intro": "",
-      "visual": "Anatomy Model standing against a neutral background, looking straight ahead with a calm expression., clean studio, neutral lighting, medium shot",
+      "visual": "Anatomy Model standing against a neutral background, looking straight ahead with a calm body., clean studio, neutral lighting, medium shot",
       "environment": "clean studio, neutral lighting",
       "composition": "medium shot",
       "chars": [
@@ -969,7 +863,7 @@
      {
       "text": "Short-term trials report visible skin changes. You might notice fewer fine lines and improved skin barrier function.",
       "intro": "",
-      "visual": "Close-up of Anatomy Model's face showing clear skin texture under bright studio lighting., clean studio, neutral lighting, macro shot",
+      "visual": "Close-up of Anatomy Model's body showing clear body texture under bright studio lighting., clean studio, neutral lighting, macro shot",
       "environment": "clean studio, neutral lighting",
       "composition": "macro shot",
       "chars": [
@@ -982,7 +876,7 @@
      {
       "text": "High-sugar diets accelerate extracellular matrix damage in preclinical models. Removing that stress lets your skin recover.",
       "intro": "",
-      "visual": "Anatomy Model pointing to the side of their face, highlighting dermal layers in a subtle transparent overlay., clean studio, neutral lighting, medium close-up",
+      "visual": "Anatomy Model pointing to the side of their body, highlighting dermal layers in a subtle transparent overlay., clean studio, neutral lighting, medium close-up",
       "environment": "clean studio, neutral lighting",
       "composition": "medium close-up",
       "chars": [
@@ -995,7 +889,7 @@
      {
       "text": "Cravings for sweet foods are markedly reduced. This shift makes choosing healthier whole foods significantly easier every day.",
       "intro": "",
-      "visual": "Anatomy Model crossing arms and smiling slightly, looking confident in a neutral grey t-shirt., clean studio, neutral lighting, medium shot",
+      "visual": "Anatomy Model crossing arms and body slightly, looking confident in a neutral grey t-shirt., clean studio, neutral lighting, medium shot",
       "environment": "clean studio, neutral lighting",
       "composition": "medium shot",
       "chars": [
@@ -1106,7 +1000,7 @@
       "text": "High-sugar diets accelerate extracellular matrix damage and cellular senescence in preclinical models. Preclinical studies of lifestyle factors show clear links to dermal aging.",
       "scripture": "",
       "intro": "",
-      "visual": "Close-up of the anatomy model's skin surface texture under bright clinical light, highlighting microscopic epidermal layers., Abstract medical laboratory interior, dark grey background.",
+      "visual": "Close-up of the anatomy model's body surface texture under bright clinical light, highlighting microscopic epidermal layers., Abstract medical laboratory interior, dark grey background.",
       "environment": "Abstract medical laboratory interior, dark grey background.",
       "composition": "Close-up",
       "chars": [
@@ -1176,7 +1070,7 @@
       "text": "What daily habit will you adjust next to support your long-term health and physical resilience? Subscribe to build your body.",
       "scripture": "",
       "intro": "",
-      "visual": "Anatomy model looking directly forward with a steady, neutral expression in clean studio light., Minimalist grey background, balanced professional lighting., Close-up portrait",
+      "visual": "Anatomy model looking directly forward with a steady, neutral body in clean studio light., Minimalist grey background, balanced professional lighting., Close-up body",
       "environment": "Minimalist grey background, balanced professional lighting.",
       "composition": "Close-up portrait",
       "chars": [
@@ -1424,7 +1318,7 @@
       "scripture": "",
       "intro": "",
       "image_from": 36,
-      "visual": "Close-up cinematic shot of character id anatomy_model showing clear skin under soft studio lighting.",
+      "visual": "Close-up cinematic shot of character id anatomy_model showing clear body under soft studio lighting.",
       "chars": [
        "anatomy_model"
       ],
@@ -1442,7 +1336,7 @@
       "scripture": "",
       "intro": "",
       "image_from": 57,
-      "visual": "A detailed 3D cross-section showing skin layers and collagen fibers under high glucose stress.",
+      "visual": "A detailed 3D cross-section showing body layers and collagen fibers under high glucose stress.",
       "chars": [],
       "camera": "drift_left",
       "sfx": "whoosh",
@@ -1458,7 +1352,7 @@
       "scripture": "",
       "intro": "",
       "image_from": 37,
-      "visual": "Anatomy model skin tissue graphic showing reduced glycation bonds in cellular structure.",
+      "visual": "Anatomy model body tissue graphic showing reduced glycation bonds in cellular structure.",
       "chars": [
        "anatomy_model"
       ],
@@ -1476,7 +1370,7 @@
       "scripture": "",
       "intro": "",
       "image_from": 56,
-      "visual": "Anatomy model profile highlighting smoother skin texture and enhanced cellular hydration.",
+      "visual": "Anatomy model profile highlighting smoother body texture and enhanced cellular hydration.",
       "chars": [
        "anatomy_model"
       ],
@@ -1494,7 +1388,7 @@
       "scripture": "",
       "intro": "",
       "image_from": 38,
-      "visual": "Microscopic view of skin cells balancing water retention and fluid distribution.",
+      "visual": "Microscopic view of body cells balancing water retention and fluid distribution.",
       "chars": [],
       "camera": "drift_right",
       "sfx": "none",
@@ -1570,7 +1464,7 @@
       "scripture": "",
       "intro": "",
       "image_from": null,
-      "visual": "Close‑up of a runner's determined face, question  overlaid.",
+      "visual": "Close‑up of a runner's determined body, question  overlaid.",
       "chars": [],
       "camera": "push_in",
       "sfx": "whoosh",
@@ -1684,7 +1578,7 @@
       "scripture": "",
       "intro": "",
       "image_from": 45,
-      "visual": "Athlete smiling beside a simple bar chart indicating performance gain.",
+      "visual": "figure body beside a simple bar chart indicating performance gain.",
       "chars": [],
       "camera": "pan_right",
       "sfx": "riser",
@@ -1714,7 +1608,7 @@
       "scripture": "",
       "intro": "",
       "image_from": null,
-      "visual": "Athlete eating a bowl of pasta, confident expression.",
+      "visual": "figure eating a bowl of pasta, confident body.",
       "chars": [],
       "camera": "push_in",
       "sfx": "chime",
@@ -1729,7 +1623,7 @@
       "scripture": "",
       "intro": "",
       "image_from": null,
-      "visual": "Athlete asleep, water bottle nearby, clock showing 8 h.",
+      "visual": "figure asleep, water bottle nearby, clock showing 8 h.",
       "chars": [],
       "camera": "drift_right",
       "sfx": "none",
@@ -1820,88 +1714,14 @@
    "playlist": "Nutrition & Supplements",
    "title": "What Happens to Your Body When You Quit Sugar for 30 Days"
   },
-  "style": "photorealistic 3D anatomical render, muscular ecorche human figure, active muscles glowing red-orange, pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos, clean, high‑contrast lighting; muted pastel palette for background; focus on highlighted muscles and organs",
+  "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, symmetrical centered composition, calm static pose, deep black background with a soft red glow, cinematic rim lighting, anatomically correct, sharp high detail, never a realistic human face, no skin, no hair, no eyes, no close-up of the face, no text, no logos, clean, high‑contrast lighting; muted pastel palette for background; focus on highlighted muscles and organs",
   "voice": "am_fenrir",
   "mood": "energy",
   "warnings": [],
   "label_start": "",
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "language": "en",
-  "scripture_tag": "WEB",
-  "img_map": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   4,
-   6,
-   7,
-   8,
-   9,
-   10,
-   11,
-   11,
-   13,
-   14,
-   15,
-   16,
-   17,
-   17,
-   19,
-   20,
-   21,
-   22,
-   23,
-   23,
-   25,
-   26,
-   27,
-   28,
-   29,
-   29,
-   31,
-   32,
-   33,
-   34,
-   34,
-   36,
-   37,
-   38,
-   39,
-   40,
-   40,
-   42,
-   43,
-   44,
-   45,
-   46,
-   46,
-   48,
-   49,
-   50,
-   51,
-   52,
-   52,
-   54,
-   55,
-   56,
-   57,
-   58,
-   58,
-   60,
-   61,
-   62,
-   63,
-   64,
-   64,
-   66,
-   67,
-   68,
-   69,
-   69,
-   71
-  ]
+  "scripture_tag": "WEB"
  },
  "tts_engine": "kokoro",
  "chapters": [
@@ -1944,72 +1764,12 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "qa": {
-  "checked": "2026-12-08T04:07:18+00:00",
-  "long": [],
-  "shorts": {
-   "1": [],
-   "2": [],
-   "3": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-long.mp4",
-   "title": "What Happens to Your Body When You Quit Sugar for 30 Days",
-   "description": "Discover the science behind what happens to your metabolism, energy, and skin when you cut added sugar for thirty days. We break down the realistic physiological changes you can expect over a month without sweet treats.\n\nChapters\n00:00 Sweet Shock\n00:53 Day 1: Glucose Drop\n02:19 Week 1: Energy Swings\n04:11 Week 2: Hormone Reset\n05:51 Week 3: Fat Burning & Mood\n07:41 Day 30: New Baseline\n09:11 Takeaway\n\nSources\n• Dietary Plant Saponins and Exercise-Induced Fatigue: Structural Characteristics, Bioavailability, Efficacy, Ph (Xiang Y et al.,  (2026)) — https://doi.org/10.3390/nu18213581\n• A Review of the Effects of Lifestyle Factors on Skin Aging. (Nwaopara A et al.,  (2026)) — https://doi.org/10.1177/15598276261450495\n• Nutritional considerations for athletes with diabetes: optimizing performance and glycemic control. (Xu L et al.,  (2026)) — https://doi.org/10.3389/fnut.2026.1737219\n• Countering Sweet Deception: A Field Experiment Testing the Impact of Added Sugar Warning Labels on Parental Pe (Dixon HG et al.,  (2026)) — https://doi.org/10.3390/nu18213673\n• The effect of CoQ10 supplementation on cardiovascular risk factors in patients with prediabetes and type 2 dia (Rezagholizadeh F et al.,  (2026)) — https://doi.org/10.1186/s40360-025-01002-1\n• Wikipedia: Sugar — https://en.wikipedia.org/wiki/Sugar\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#NutritionScience #SugarFree #Health",
-   "tags": "sugar free 30 days, what happens when you stop eating sugar, cutting out sugar benefits, sugar detox science, metabolism and sugar, low sugar diet, nutrition science, sugar cravings, health benefits of no sugar, body transformation science, fitness, workout, human body, exercise science, muscle, anatomy, health",
-   "thumbnail": "state/jobs/20261207-121652-bo-what-happens-to-your-body-if-you-sto/thumb.jpg",
-   "titles": [
-    "What Happens to Your Body When You Quit Sugar for 30 Days",
-    "30 Days Without Sugar: The Science of What Changes Inside You",
-    "Cutting Added Sugar for a Month: Your Body on No Sugar"
-   ],
-   "pinned_comment": "Which sugar source do you find hardest to give up, and what changes have you noticed when cutting back? Let us know below!",
-   "playlist": "Nutrition & Supplements"
-  },
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short1.mp4",
-    "title": "What Happens in 24 Hours Without Sugar?",
-    "description": "Your glucose drops 20% by tomorrow morning.\n\n▶ Full video: What Happens to Your Body When You Quit Sugar for 30 Days\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #SugarFree #HealthScience #Metabolism",
-    "titles": [
-     "What Happens in 24 Hours Without Sugar?",
-     "Your Blood Sugar Without Added Sugar",
-     "The First Day Without Sugar Explained"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Quit Sugar for 30 Days”."
-   },
-   {
-    "n": 2,
-    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short2.mp4",
-    "title": "Can Ditching Sugar Clear Your Skin?",
-    "description": "Can a month without sugar actually reverse early skin aging?\n\n▶ Full video: What Happens to Your Body When You Quit Sugar for 30 Days\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Skincare #SugarFree #FitnessScience",
-    "titles": [
-     "Can Ditching Sugar Clear Your Skin?",
-     "What Happens to Your Skin Without Sugar",
-     "Can a Month Without Sugar Reverse Aging?"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Quit Sugar for 30 Days”."
-   },
-   {
-    "n": 3,
-    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short3.mp4",
-    "title": "Why Diabetic Runners Swear by Low‑Sugar Before a Race",
-    "description": "Cut the sugar, steady your insulin, and race without a crash.\n\n▶ Full video: What Happens to Your Body When You Quit Sugar for 30 Days\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Diabetes #Running #LowSugar #Performance",
-    "titles": [
-     "Why Diabetic Runners Swear by Low‑Sugar Before a Race",
-     "Low‑Sugar = Steady Power for Athletes with Diabetes",
-     "Beat the Crash: Sugar‑Free Prep for Race Day"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Quit Sugar for 30 Days”."
-   }
-  ]
- },
- "verify_tries": 2
+ "replaced_uploads": [
+  "y6hDJl4Lv_I",
+  "Ji9oePirH24",
+  "RH7jnxqorPg",
+  "hR4BllTWjQg"
+ ],
+ "wipe_images": true,
+ "redo_narration": true
 }

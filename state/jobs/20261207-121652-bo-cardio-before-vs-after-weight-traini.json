@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "waiting",
- "stage": "publish",
+ "status": "running",
+ "stage": "images",
  "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+ "detail": "Re-making from: Generating images",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -92,50 +92,20 @@
   "[2026-12-08T08:56:12+00:00] redo requested from publish: re-made videos go up as new uploads",
   "[2026-12-08T09:02:55+00:00] restored saved work files from the previous run",
   "[2026-12-08T09:03:02+00:00] long video uploaded: https://youtu.be/KqjD7Xqo5SQ (public)",
-  "[2026-12-08T09:03:06+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
+  "[2026-12-08T09:03:06+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+  "[2026-12-08T16:17:47+00:00] earlier uploads are deleted or replaced on YouTube; this redo will publish new videos",
+  "[2026-12-08T16:17:47+00:00] plan patched before redo: style/characters + 4 scene visuals",
+  "[2026-12-08T16:17:47+00:00] redo requested from images",
+  "[2026-12-08T16:17:49+00:00] restored saved work files from the previous run"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-short1.mp4",
-    "asset": "848331554",
-    "sha256": "985c38896f6ac1c4506636cb6054486b4ca6d1fe3b66bb84e41689c92e300d43",
-    "n": 1,
-    "duration": 51.2,
-    "title": "Why Cardio First Makes You Weaker"
-   },
-   {
-    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-short2.mp4",
-    "asset": "848336429",
-    "sha256": "48a0276424955f4cac9c23b64f17845c13c65c8efeda3facc623b6916402baed",
-    "n": 2,
-    "duration": 38.5,
-    "title": "Break Your Plateau By Flipping This"
-   }
-  ],
-  "work": "849634066",
-  "long": {
-   "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-long.mp4",
-   "asset": "848324528",
-   "sha256": "75018e258dcca5e4b8a488ca3213d2af97adfdb5fe45c495849cabebda5fe493",
-   "duration": 584.3
-  }
+  "shorts": [],
+  "work": "849634066"
  },
  "youtube": {
-  "shorts": [],
-  "long": {
-   "video_id": "KqjD7Xqo5SQ",
-   "url": "https://youtu.be/KqjD7Xqo5SQ",
-   "privacy": "public",
-   "requested": "public",
-   "uploaded_at": "2026-12-08T09:03:02+00:00",
-   "thumbnail": "set",
-   "playlist": "Muscle Science",
-   "comment_id": "UgyHkt1SsQ2SMb0tVAh4AaABAg",
-   "pin": "posted; pin it in Studio (the API can't pin)"
-  }
+  "shorts": []
  },
- "updated": "2026-12-08T09:03:09+00:00",
+ "updated": "2026-12-08T16:17:49+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
@@ -143,8 +113,8 @@
   "characters": [
    {
     "id": "anatomy_model",
-    "name": "Anatomy Model",
-    "look": "gender‑neutral adult, athletic build, short dark hair, neutral gray gym shirt, black leggings; muscles highlighted in bright colors when active"
+    "name": "X-ray figure",
+    "look": "translucent blue x-ray human figure with a smooth featureless head (no face), athletic build, anatomically correct, symmetrical, glowing red-orange muscles, nerves and spine"
    }
   ],
   "style_extra": "clean digital illustration, neutral studio lighting, subtle cool‑blue palette",
@@ -156,7 +126,7 @@
       "text": "Your strength output drops instantly when you run before you lift.",
       "scripture": "",
       "intro": "",
-      "visual": "A cinematic close-up of the anatomy_model standing in a focused boxing stance inside a dimly lit gym, dramatic shadows framing the face., Boxing gym, evening, moody low-key lighting.",
+      "visual": "A cinematic close-up of the anatomy_model standing in a focused boxing stance inside a dimly lit gym, dramatic shadows framing the body., Boxing gym, evening, moody low-key lighting.",
       "environment": "Boxing gym, evening, moody low-key lighting.",
       "composition": "close-up",
       "chars": [
@@ -600,7 +570,7 @@
       "text": "Will you test the weight‑first order in your next session? Comment below and subscribe to build your body.",
       "scripture": "",
       "intro": "",
-      "visual": "Anatomy Model giving a thumbs‑up, background fades to channel  silhouette, studio backdrop, soft lighting, close‑up on face and upper body",
+      "visual": "Anatomy Model giving a thumbs‑up, background fades to channel  silhouette, studio backdrop, soft lighting, close‑up on body and upper body",
       "environment": "studio backdrop, soft lighting",
       "composition": "close‑up on face and upper body",
       "chars": [
@@ -1200,7 +1170,7 @@
       "text": "What order works best for you? Test both approaches in your own training and see how your body responds over the coming weeks.",
       "scripture": "",
       "intro": "",
-      "visual": "Anatomy model smiling slightly, offering an open gesture inviting personal experimentation and physical test., gym setting, soft natural lighting, medium close-up",
+      "visual": "Anatomy model body slightly, offering an open gesture inviting personal experimentation and physical test., gym setting, soft natural lighting, medium close-up",
       "environment": "gym setting, soft natural lighting",
       "composition": "medium close-up",
       "chars": [
@@ -1588,7 +1558,7 @@
       "scripture": "",
       "intro": "",
       "image_from": 54,
-      "visual": "Anatomy_model standing tall in profile, neutral expression, soft studio light highlighting muscle definition.",
+      "visual": "Anatomy_model standing tall in profile, neutral body, soft studio light highlighting muscle definition.",
       "chars": [
        "anatomy_model"
       ],
@@ -1674,7 +1644,7 @@
    "playlist": "Muscle Science",
    "title": "Should You Do Cardio Before or After Lifting?"
   },
-  "style": "photorealistic 3D anatomical render, muscular ecorche human figure, active muscles glowing red-orange, pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos, clean digital illustration, neutral studio lighting, subtle cool‑blue palette",
+  "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, symmetrical centered composition, calm static pose, deep black background with a soft red glow, cinematic rim lighting, anatomically correct, sharp high detail, never a realistic human face, no skin, no hair, no eyes, no close-up of the face, no text, no logos, clean digital illustration, neutral studio lighting, subtle cool‑blue palette",
   "voice": "am_fenrir",
   "mood": "energy",
   "warnings": [
@@ -1684,86 +1654,7 @@
   "label_start": "",
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "language": "en",
-  "scripture_tag": "WEB",
-  "img_map": [
-   0,
-   1,
-   2,
-   3,
-   3,
-   5,
-   6,
-   7,
-   8,
-   8,
-   10,
-   11,
-   12,
-   12,
-   14,
-   15,
-   16,
-   17,
-   17,
-   19,
-   20,
-   21,
-   21,
-   23,
-   24,
-   25,
-   26,
-   26,
-   28,
-   29,
-   30,
-   30,
-   32,
-   33,
-   34,
-   35,
-   35,
-   37,
-   38,
-   39,
-   39,
-   41,
-   42,
-   43,
-   44,
-   44,
-   46,
-   47,
-   48,
-   48,
-   50,
-   51,
-   52,
-   53,
-   53,
-   55,
-   56,
-   57,
-   57,
-   59,
-   60,
-   61,
-   62,
-   62,
-   64,
-   65,
-   66,
-   66,
-   68,
-   69,
-   70,
-   71,
-   71,
-   73,
-   74,
-   74,
-   76
-  ]
+  "scripture_tag": "WEB"
  },
  "tts_engine": "kokoro",
  "chapters": [
@@ -1812,61 +1703,8 @@
  "replaced_uploads": [
   "QIWrwDHxPh8",
   "0VOoXP5QyJE",
-  "dA3FF6ea3-4"
+  "dA3FF6ea3-4",
+  "KqjD7Xqo5SQ"
  ],
- "qa": {
-  "checked": "2026-12-08T02:18:22+00:00",
-  "long": [],
-  "shorts": {
-   "1": [],
-   "2": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-long.mp4",
-   "title": "Should You Do Cardio Before or After Lifting?",
-   "description": "Discover the science behind workout sequencing and whether doing cardio before or after weight training yields the best results for your body. We compare both approaches to help you optimize your strength and endurance routine safely.\n\nChapters\n00:00 Undefeated Surprise\n01:11 Cardio First?\n02:46 Weight First?\n04:31 First Days of Routine\n05:54 After a Few Weeks\n06:55 Month‑Long Outcomes\n08:11 Bottom Line & Call\n\nSources\n• Wikipedia: Terence Crawford — https://en.wikipedia.org/wiki/Terence_Crawford\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#WorkoutTips #FitnessScience #StrengthTraining",
-   "tags": "cardio before or after weights, cardio vs weights order, lifting before cardio, fitness science, workout sequencing, strength and endurance, muscle growth, exercise science, fitness, workout, human body, muscle, anatomy, health",
-   "thumbnail": "state/jobs/20261207-121652-bo-cardio-before-vs-after-weight-traini/thumb.jpg",
-   "titles": [
-    "Cardio Before or After Weights? The Science",
-    "Should You Do Cardio Before or After Lifting?",
-    "The Best Workout Order for Strength and Cardio"
-   ],
-   "pinned_comment": "Do you usually start your gym session with cardio or weights, and has this video changed your mind?",
-   "playlist": "Muscle Science"
-  },
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-short1.mp4",
-    "title": "Why Cardio First Makes You Weaker",
-    "description": "Ever feel weaker after a jog? Science explains why.\n\n▶ Full video: Should You Do Cardio Before or After Lifting?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #WorkoutTips #Gym",
-    "titles": [
-     "Why Cardio First Makes You Weaker",
-     "The Science of Cardio Before Weights",
-     "Why You Feel Weak After Jogging"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Should You Do Cardio Before or After Lifting?”."
-   },
-   {
-    "n": 2,
-    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-short2.mp4",
-    "title": "Break Your Plateau By Flipping This",
-    "description": "Stuck in a strength stall? Flip your cardio and watch the change.\n\n▶ Full video: Should You Do Cardio Before or After Lifting?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #WorkoutTips #StrengthTraining",
-    "titles": [
-     "Break Your Plateau By Flipping This",
-     "Cardio Before Or After Weights? The Real Fix",
-     "Why Your Strength Is Stalling"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Should You Do Cardio Before or After Lifting?”."
-   }
-  ]
- },
- "retry_after": "2026-12-09T08:05:00+00:00"
+ "wipe_images": true
 }
