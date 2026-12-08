@@ -16,13 +16,16 @@
  "auto": false,
  "script": "",
  "created": "2026-12-07T11:37:25+00:00",
- "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/xtyamL7zli4/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZYGp--VfS_g/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lL7UfGb4z_w/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/xtyamL7zli4/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
   "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZYGp--VfS_g/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
   "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lL7UfGb4z_w/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save."
@@ -78,7 +81,22 @@
   "[2026-12-08T08:35:59+00:00] vlenSzpnfLc set to private by owner request",
   "[2026-12-08T08:35:59+00:00] xtyamL7zli4 set to private by owner request",
   "[2026-12-08T08:35:59+00:00] ZYGp--VfS_g set to private by owner request",
-  "[2026-12-08T08:35:59+00:00] lL7UfGb4z_w set to private by owner request"
+  "[2026-12-08T08:35:59+00:00] lL7UfGb4z_w set to private by owner request",
+  "[2026-12-08T08:46:21+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:46:22+00:00] long: already uploaded earlier as vlenSzpnfLc (duplicate prevented)",
+  "[2026-12-08T08:46:22+00:00] long video uploaded: https://youtu.be/vlenSzpnfLc (existing)",
+  "[2026-12-08T08:46:25+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-08T08:46:26+00:00] short1: already uploaded earlier as xtyamL7zli4 (duplicate prevented)",
+  "[2026-12-08T08:46:26+00:00] Short 1 uploaded: https://youtube.com/shorts/xtyamL7zli4 (existing). Related video: manual_required",
+  "[2026-12-08T08:46:26+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/xtyamL7zli4/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+  "[2026-12-08T08:46:26+00:00] short2: already uploaded earlier as ZYGp--VfS_g (duplicate prevented)",
+  "[2026-12-08T08:46:27+00:00] Short 2 uploaded: https://youtube.com/shorts/ZYGp--VfS_g (existing). Related video: manual_required",
+  "[2026-12-08T08:46:27+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZYGp--VfS_g/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+  "[2026-12-08T08:46:27+00:00] short3: already uploaded earlier as lL7UfGb4z_w (duplicate prevented)",
+  "[2026-12-08T08:46:27+00:00] Short 3 uploaded: https://youtube.com/shorts/lL7UfGb4z_w (existing). Related video: manual_required",
+  "[2026-12-08T08:46:27+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lL7UfGb4z_w/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+  "[2026-12-08T08:46:28+00:00] publishing verified: vlenSzpnfLc=private, xtyamL7zli4=private, ZYGp--VfS_g=private, lL7UfGb4z_w=private",
+  "[2026-12-08T08:46:28+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -116,9 +134,76 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "xtyamL7zli4",
+    "url": "https://youtube.com/shorts/xtyamL7zli4",
+    "privacy": "private",
+    "uploaded_at": "2026-12-08T08:46:26+00:00",
+    "title": "What Happens When You Do Push-Ups Every Day?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "xtyamL7zli4",
+     "long_id": "vlenSzpnfLc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/xtyamL7zli4/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "upload_status": "processed",
+    "views": 1
+   },
+   {
+    "n": 2,
+    "video_id": "ZYGp--VfS_g",
+    "url": "https://youtube.com/shorts/ZYGp--VfS_g",
+    "privacy": "private",
+    "uploaded_at": "2026-12-08T08:46:26+00:00",
+    "title": "How Science Measures Upper Body Endurance",
+    "related": {
+     "status": "manual_required",
+     "short_id": "ZYGp--VfS_g",
+     "long_id": "vlenSzpnfLc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZYGp--VfS_g/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "upload_status": "processed",
+    "views": 7
+   },
+   {
+    "n": 3,
+    "video_id": "lL7UfGb4z_w",
+    "url": "https://youtube.com/shorts/lL7UfGb4z_w",
+    "privacy": "private",
+    "uploaded_at": "2026-12-08T08:46:27+00:00",
+    "title": "Why Form Matters More Than Push-Up Reps",
+    "related": {
+     "status": "manual_required",
+     "short_id": "lL7UfGb4z_w",
+     "long_id": "vlenSzpnfLc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lL7UfGb4z_w/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/vlenSzpnfLc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "upload_status": "processed",
+    "views": 0
+   }
+  ],
+  "long": {
+   "video_id": "vlenSzpnfLc",
+   "url": "https://youtu.be/vlenSzpnfLc",
+   "privacy": "private",
+   "requested": "public",
+   "uploaded_at": "2026-12-08T08:46:22+00:00",
+   "thumbnail": "set",
+   "playlist": "30-Day Challenges",
+   "captions": "uploaded",
+   "upload_status": "processed",
+   "views": 2
+  }
  },
- "updated": "2026-12-08T08:35:59+00:00",
+ "updated": "2026-12-08T08:46:28+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Do Push-Ups Every Day",
   "logline": "Discover how daily push-ups impact your upper body strength and endurance based on scientific research.",
@@ -1822,5 +1907,5 @@
    }
   ]
  },
- "retry_after": "2026-12-08T08:05:00+00:00"
+ "verify_tries": 1
 }

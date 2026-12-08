@@ -16,10 +16,10 @@
  "auto": false,
  "script": "used/20261207-084324-timeline-stop-exercising.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -79,7 +79,9 @@
   "[2026-12-08T08:44:42+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qhP_zq4bSbY/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save.",
   "[2026-12-08T08:44:47+00:00] Short 3 uploaded: https://youtube.com/shorts/GycK9XicjeU (public). Related video: manual_required",
   "[2026-12-08T08:44:47+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/GycK9XicjeU/edit → 'Related video' → choose “What Happens to Your Body When You Stop Exercising” (https://youtu.be/Vn81cLpRlAY) → Save.",
-  "[2026-12-08T08:46:13+00:00] restored saved work files from the previous run"
+  "[2026-12-08T08:46:13+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:46:20+00:00] publishing verified: Vn81cLpRlAY=private, ns3Zv7jkiGw=public, qhP_zq4bSbY=public, GycK9XicjeU=public",
+  "[2026-12-08T08:46:20+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -135,9 +137,9 @@
     "playlist": "What Happens If...",
     "comment_id": "Ugxv5kVz5cy3_5KO8ph4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -156,9 +158,9 @@
     "playlist": "What Happens If...",
     "comment_id": "Ugz4qx0qvw1ro_BCTiB4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -177,9 +179,9 @@
     "playlist": "What Happens If...",
     "comment_id": "UgzJ7uwl6Qom5Q01oQZ4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -195,7 +197,7 @@
    "views": 0
   }
  },
- "updated": "2026-12-08T08:46:13+00:00",
+ "updated": "2026-12-08T08:46:20+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Stop Exercising",
   "logline": "A timeline of detraining, from the first days to three months: your blood and blood-sugar control change first, your heart and mitochondria follow, and your strength holds on longest.",
@@ -1769,5 +1771,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }

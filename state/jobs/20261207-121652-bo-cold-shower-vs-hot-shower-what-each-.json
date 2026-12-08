@@ -18,12 +18,16 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/X42QofmlP9U/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ls7EHlrSLX0/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/jli5irYNPHU/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save."
+ ],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: Cold Shower vs Hot Shower: What Each Really Does to Your Body (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T02:24:36+00:00] plan ready: 'Cold Shower vs Hot Shower: What Each Does to Your Body', 7 chapters, 72 scenes, 1121 words, 3 Shorts",
@@ -35,7 +39,16 @@
   "[2026-12-08T02:43:42+00:00] Short 2 rendered: 37.9s — Where Does Your Blood Go in Ice Water?",
   "[2026-12-08T02:45:34+00:00] Short 3 rendered: 43.1s — Do Cold Showers Ruin Muscle Growth?",
   "[2026-12-08T02:45:40+00:00] quality checks passed",
-  "[2026-12-08T02:45:41+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
+  "[2026-12-08T02:45:41+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+  "[2026-12-08T08:46:34+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:46:42+00:00] long video uploaded: https://youtu.be/EfSIJypoN-8 (public)",
+  "[2026-12-08T08:46:47+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-08T08:46:52+00:00] Short 1 uploaded: https://youtube.com/shorts/X42QofmlP9U (public). Related video: manual_required",
+  "[2026-12-08T08:46:52+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/X42QofmlP9U/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save.",
+  "[2026-12-08T08:46:56+00:00] Short 2 uploaded: https://youtube.com/shorts/ls7EHlrSLX0 (public). Related video: manual_required",
+  "[2026-12-08T08:46:56+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ls7EHlrSLX0/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save.",
+  "[2026-12-08T08:47:01+00:00] Short 3 uploaded: https://youtube.com/shorts/jli5irYNPHU (public). Related video: manual_required",
+  "[2026-12-08T08:47:01+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/jli5irYNPHU/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save."
  ],
  "assets": {
   "shorts": [
@@ -73,9 +86,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "X42QofmlP9U",
+    "url": "https://youtube.com/shorts/X42QofmlP9U",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:46:51+00:00",
+    "title": "Why Cold Showers Wake You Up Instantly",
+    "related": {
+     "status": "manual_required",
+     "short_id": "X42QofmlP9U",
+     "long_id": "EfSIJypoN-8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/X42QofmlP9U/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Recovery & Sleep",
+    "comment_id": "UgyysaAKHcOFIclCMk14AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "ls7EHlrSLX0",
+    "url": "https://youtube.com/shorts/ls7EHlrSLX0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:46:55+00:00",
+    "title": "Where Does Your Blood Go in Ice Water?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "ls7EHlrSLX0",
+     "long_id": "EfSIJypoN-8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ls7EHlrSLX0/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Recovery & Sleep",
+    "comment_id": "UgwRO3f1tf1JVNOGdQp4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "jli5irYNPHU",
+    "url": "https://youtube.com/shorts/jli5irYNPHU",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:47:00+00:00",
+    "title": "Do Cold Showers Ruin Muscle Growth?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "jli5irYNPHU",
+     "long_id": "EfSIJypoN-8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/jli5irYNPHU/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Recovery & Sleep",
+    "comment_id": "Ugw-tG8qZFq6FnPaN-N4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "EfSIJypoN-8",
+   "url": "https://youtu.be/EfSIJypoN-8",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-08T08:46:42+00:00",
+   "thumbnail": "set",
+   "playlist": "Recovery & Sleep",
+   "comment_id": "UgwwYt3ev5O2H6Qbzfd4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-08T02:45:44+00:00",
+ "updated": "2026-12-08T08:47:01+00:00",
  "plan": {
   "title": "Cold Shower vs Hot Shower: What Each Really Does to Your Body",
   "logline": "Discover how daily temperature contrast fundamentally alters your circulation, nervous system, and muscle recovery.",
@@ -1831,5 +1922,5 @@
    }
   ]
  },
- "retry_after": "2026-12-08T08:05:00+00:00"
+ "verify_tries": 1
 }
