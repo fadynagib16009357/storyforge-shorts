@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [
   {
@@ -56,10 +56,21 @@
   "[2026-12-08T00:04:42+00:00] restored saved work files from the previous run",
   "[2026-12-08T00:19:35+00:00] 61 images ready",
   "[2026-12-08T00:22:05+00:00] narration: 9.0 min at speed 1.00, 1124 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T00:31:35+00:00] long video rendered in 497s: 1920x1080, 9.0 min"
+  "[2026-12-08T00:31:35+00:00] long video rendered in 497s: 1920x1080, 9.0 min",
+  "[2026-12-08T00:31:40+00:00] thumbnail ready",
+  "[2026-12-08T00:33:20+00:00] Short 1 rendered: 50.2s — The Truth About Afterburn Calorie Burn"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-121652-bo-cardio-vs-weights-which-actually-bur-short1.mp4",
+    "asset": "848024942",
+    "sha256": "57f7a740abcc81443d86b564a146acdf1c14feda57e2684fa7d7c27e5098a904",
+    "n": 1,
+    "duration": 50.2,
+    "title": "The Truth About Afterburn Calorie Burn"
+   }
+  ],
   "work": "848019838",
   "long": {
    "file": "20261207-121652-bo-cardio-vs-weights-which-actually-bur-long.mp4",
@@ -71,7 +82,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T00:31:38+00:00",
+ "updated": "2026-12-08T00:33:20+00:00",
  "plan": {
   "title": "Cardio vs Weights: Which Actually Burns More Fat",
   "logline": "Discover how cardio and resistance training actually impact fat loss through the lens of human physiology.",
@@ -1465,5 +1476,6 @@
    459.8,
    "Your Best Approach"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-121652-bo-cardio-vs-weights-which-actually-bur/thumb.jpg"
 }
