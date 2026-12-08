@@ -263,6 +263,30 @@ def apply_copy_look(c, look):
     c["detail"] = f"Copy for {channels_name(c['upload_channel'])}: new images in its own look"
 
 
+def apply_plan_patch(job, patch):
+    """patch: {"style", "style_extra", "characters", "visuals": {"/path/to/scene": [visual, environment]}}."""
+    plan = job["plan"]
+    for k in ("style", "style_extra", "characters"):
+        if k in patch:
+            plan[k] = patch[k]
+    n = 0
+    for path, (visual, env) in (patch.get("visuals") or {}).items():
+        o = plan
+        try:
+            for part in path.strip("/").split("/"):
+                o = o[int(part)] if isinstance(o, list) else o[part]
+        except (KeyError, IndexError, ValueError, TypeError):
+            continue
+        if isinstance(o, dict) and "visual" in o:
+            o["visual"] = visual
+            if env is None:
+                o.pop("environment", None)
+            else:
+                o["environment"] = env
+            n += 1
+    log(job, f"plan patched before redo: style/characters + {n} scene visuals")
+
+
 def channels_name(key):
     from . import channels
     return channels.get(key)["name"]
@@ -298,16 +322,19 @@ def process_requests():
     return handled
 
 
-def make_private(key, language):
+def make_private(key, language, ids=None):
+    """ids: only these video ids (e.g. videos being replaced by re-made versions); else the whole language."""
     from . import channels, youtube
-    if key not in channels.CHANNELS or not language:
+    ids = set(ids or [])
+    if key not in channels.CHANNELS or not (language or ids):
         return f"set_private: need a known channel and a language, got {key!r} {language!r}"
-    mine = [j for j in all_jobs() if j.get("channel") == key and str(j.get("language", "")).startswith(language)]
+    mine = [j for j in all_jobs() if (j.get("upload_channel") or j.get("channel")) == key
+            and (ids or str(j.get("language", "")).startswith(language))]
     recs = {}
     for j in mine:
         ytj = j.get("youtube") or {}
         for r in [ytj.get("long") or {}] + ytj.get("shorts", []):
-            if r.get("video_id"):
+            if r.get("video_id") and (not ids or r["video_id"] in ids):
                 recs[r["video_id"]] = (j, r)
     if not recs:
         return f"set_private {key}/{language}: no videos"
@@ -358,7 +385,7 @@ def handle_request(req):
             youtube.use_channel(None)
             storage.use_channel(None)
     if a == "set_private":  # take one channel's videos in one language off public view
-        return make_private(str(req.get("channel", "")), str(req.get("language", "")))
+        return make_private(str(req.get("channel", "")), str(req.get("language", "")), req.get("ids"))
     if a == "analytics":
         from . import discover
         discover.refresh_analytics(req.get("channel"))
@@ -388,12 +415,18 @@ def handle_request(req):
     elif a == "redo":  # re-make the videos from a given step (e.g. after an app update), keeping script + images
         frm = req.get("stage", "narrate")
         if req.get("forget_uploads"):  # the uploaded videos were deleted from YouTube: start publishing afresh
+            old = job.get("youtube") or {}
+            gone = [r["video_id"] for r in [old.get("long") or {}] + old.get("shorts", []) if r.get("video_id")]
+            if gone:
+                job.setdefault("replaced_uploads", []).extend(gone)
             job["youtube"] = {"shorts": []}
             job.pop("verify_tries", None)
             job.pop("allow_local_images", None)
-            log(job, "earlier uploads were deleted on YouTube; this redo will publish new videos")
+            log(job, "earlier uploads are deleted or replaced on YouTube; this redo will publish new videos")
         if req.get("publish") in ("auto", "public", "private", "hold"):
             job["publish"] = req["publish"]
+        if req.get("plan_patch") and job.get("plan"):  # e.g. put back an earlier look before re-making images
+            apply_plan_patch(job, req["plan_patch"])
         if frm == "plan" and not (job.get("youtube", {}).get("long") or {}).get("video_id") \
                 and not job.get("youtube", {}).get("shorts"):  # write a new script (e.g. research was wrong)
             job.pop("plan", None)
