@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:46:02+00:00",
+ "updated": "2026-12-08T22:47:46+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -782,12 +782,12 @@
    "profile": "fitness",
    "channel": "body-decoded",
    "title": null,
-   "status": "running",
+   "status": "retrying",
    "stage": "plan",
    "progress": 90,
-   "detail": "Writing: chapter 1",
+   "detail": "'plan' failed; retrying in the next run",
    "created": "2026-12-07T16:19:56+00:00",
-   "updated": "2026-12-08T22:46:02+00:00",
+   "updated": "2026-12-08T22:47:46+00:00",
    "publish": "hold",
    "shorts": 3,
    "long_minutes": 10,
@@ -803,6 +803,11 @@
      "at": "2026-12-08T10:44:09+00:00",
      "stage": "plan",
      "message": "plan failed (attempt 1/3): TypeError(\"unhashable type: 'dict'\")"
+    },
+    {
+     "at": "2026-12-08T22:47:46+00:00",
+     "stage": "plan",
+     "message": "plan failed (attempt 1/3): QualityRejected('chapter 3 returned too few scenes')"
     }
    ],
    "warnings": [
