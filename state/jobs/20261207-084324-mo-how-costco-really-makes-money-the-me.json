@@ -16,10 +16,10 @@
  "auto": false,
  "script": "used/20261207-084324-costco-membership-machine.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -51,7 +51,9 @@
   "[2026-12-08T08:36:12+00:00] restored saved work files from the previous run",
   "[2026-12-08T08:36:20+00:00] Short 3 uploaded: https://youtube.com/shorts/6nucnbU-pHs (public). Related video: manual_required",
   "[2026-12-08T08:36:20+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6nucnbU-pHs/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save.",
-  "[2026-12-08T08:37:53+00:00] restored saved work files from the previous run"
+  "[2026-12-08T08:37:53+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:37:58+00:00] publishing verified: C07SxSH_b2g=public, 3FSdkEsqVoQ=public, 9h6Y4QYNgv0=public, 6nucnbU-pHs=public",
+  "[2026-12-08T08:37:58+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -109,7 +111,7 @@
     "pin": "posted; pin it in Studio (the API can't pin)",
     "upload_status": "processed",
     "views": 7,
-    "is_short": null
+    "is_short": true
    },
    {
     "n": 2,
@@ -130,7 +132,7 @@
     "pin": "posted; pin it in Studio (the API can't pin)",
     "upload_status": "processed",
     "views": 32,
-    "is_short": null
+    "is_short": true
    },
    {
     "n": 3,
@@ -149,9 +151,9 @@
     "playlist": "How They Make Money",
     "comment_id": "UgyKwDAEF6-5nrZB0yx4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": null
+    "is_short": true
    }
   ],
   "long": {
@@ -168,7 +170,7 @@
    "views": 3
   }
  },
- "updated": "2026-12-08T08:37:53+00:00",
+ "updated": "2026-12-08T08:37:58+00:00",
  "plan": {
   "title": "How Costco Really Makes Money (It's Not the Groceries)",
   "logline": "An investigation into how a store that earns about three cents per dollar of sales turns a $65 card, a $1.50 hot dog and fewer than 4,000 products into one of retail's most loyal customer bases.",
@@ -1708,5 +1710,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }

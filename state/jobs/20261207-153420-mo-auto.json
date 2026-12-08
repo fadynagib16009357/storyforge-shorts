@@ -18,12 +18,10 @@
  "first": false,
  "created": "2026-12-07T15:34:20+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 92,
- "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
- "attempts": {
-  "publish": 0
- },
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-07T16:13:22+00:00",
@@ -31,7 +29,11 @@
    "message": "publish failed (attempt 1/3): BrokenPipeError(32, 'Broken pipe')"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ex1l9t1SD70/edit → 'Related video' → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit” (https://youtu.be/-o3X3OHTiR0) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/d5Ba6FGYP9M/edit → 'Related video' → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit” (https://youtu.be/-o3X3OHTiR0) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IJWeYxOwZQY/edit → 'Related video' → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit” (https://youtu.be/-o3X3OHTiR0) → Save."
+ ],
  "log": [
   "[2026-12-07T15:34:20+00:00] job created for money-mechanics: auto (business, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-07T15:34:24+00:00] topic chosen automatically: How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit",
@@ -50,7 +52,14 @@
   "[2026-12-07T16:27:39+00:00] subtitles (CC) for the long video: uploaded",
   "[2026-12-08T04:40:22+00:00] publish requested (public)",
   "[2026-12-08T04:42:02+00:00] restored saved work files from the previous run",
-  "[2026-12-08T04:42:04+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
+  "[2026-12-08T04:42:04+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+  "[2026-12-08T08:37:59+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:38:04+00:00] Short 1 uploaded: https://youtube.com/shorts/Ex1l9t1SD70 (public). Related video: manual_required",
+  "[2026-12-08T08:38:04+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ex1l9t1SD70/edit → 'Related video' → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit” (https://youtu.be/-o3X3OHTiR0) → Save.",
+  "[2026-12-08T08:38:09+00:00] Short 2 uploaded: https://youtube.com/shorts/d5Ba6FGYP9M (public). Related video: manual_required",
+  "[2026-12-08T08:38:09+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/d5Ba6FGYP9M/edit → 'Related video' → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit” (https://youtu.be/-o3X3OHTiR0) → Save.",
+  "[2026-12-08T08:38:15+00:00] Short 3 uploaded: https://youtube.com/shorts/IJWeYxOwZQY (public). Related video: manual_required",
+  "[2026-12-08T08:38:15+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IJWeYxOwZQY/edit → 'Related video' → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit” (https://youtu.be/-o3X3OHTiR0) → Save."
  ],
  "assets": {
   "shorts": [
@@ -88,7 +97,71 @@
   }
  },
  "youtube": {
-  "shorts": [],
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "Ex1l9t1SD70",
+    "url": "https://youtube.com/shorts/Ex1l9t1SD70",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:38:03+00:00",
+    "title": "Why McDonald's Served Coffee Boiling Hot",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Ex1l9t1SD70",
+     "long_id": "-o3X3OHTiR0",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ex1l9t1SD70/edit → 'Related video' → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit” (https://youtu.be/-o3X3OHTiR0) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Corporate Scandals",
+    "comment_id": "UgzGxGYYJomueWSBrfl4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "d5Ba6FGYP9M",
+    "url": "https://youtube.com/shorts/d5Ba6FGYP9M",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:38:08+00:00",
+    "title": "The Courtroom Drama That Shocked McDonald's",
+    "related": {
+     "status": "manual_required",
+     "short_id": "d5Ba6FGYP9M",
+     "long_id": "-o3X3OHTiR0",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/d5Ba6FGYP9M/edit → 'Related video' → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit” (https://youtu.be/-o3X3OHTiR0) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Corporate Scandals",
+    "comment_id": "Ugwwo7ZU1tGYhMC4d7V4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "IJWeYxOwZQY",
+    "url": "https://youtube.com/shorts/IJWeYxOwZQY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:38:13+00:00",
+    "title": "How One Coffee Spill Made McDonald's Rethink All Products",
+    "related": {
+     "status": "manual_required",
+     "short_id": "IJWeYxOwZQY",
+     "long_id": "-o3X3OHTiR0",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IJWeYxOwZQY/edit → 'Related video' → choose “How McDonald's Got Trapped in a Multi-Million Dollar Coffee Lawsuit” (https://youtu.be/-o3X3OHTiR0) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Corporate Scandals",
+    "comment_id": "UgzkJKuu-1y90snYwwB4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
   "long": {
    "video_id": "-o3X3OHTiR0",
    "url": "https://youtu.be/-o3X3OHTiR0",
@@ -98,10 +171,12 @@
    "thumbnail": "set",
    "comment_id": "Ugw310e10SJYNMCtpKp4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "uploaded"
+   "captions": "uploaded",
+   "upload_status": "processed",
+   "views": 0
   }
  },
- "updated": "2026-12-08T04:42:08+00:00",
+ "updated": "2026-12-08T08:38:15+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How McDonald's Got Trapped in a Multi‑Million Dollar Coffee Lawsuit",
@@ -1882,5 +1957,5 @@
    }
   ]
  },
- "retry_after": "2026-12-08T08:05:00+00:00"
+ "verify_tries": 1
 }
