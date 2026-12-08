@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.5-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -32,16 +32,23 @@
   "[2026-12-08T05:43:33+00:00] chart dropped (value 30.0 not found in the research notes): Studies show video feedback speeds technique improvement mor",
   "[2026-12-08T05:43:33+00:00] plan ready: 'Conquer Gym Anxiety: Your First 30 Days Made Easy', 7 chapters, 89 scenes, 1513 words, 3 Shorts",
   "[2026-12-08T05:45:35+00:00] 75 images ready",
-  "[2026-12-08T05:51:27+00:00] narration: 11.5 min at speed 1.00, 1513 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-08T05:51:27+00:00] narration: 11.5 min at speed 1.00, 1513 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T06:06:06+00:00] long video rendered in 786s: 1920x1080, 11.5 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "848977220"
+  "work": "849023143",
+  "long": {
+   "file": "20261207-161956-bo-how-to-make-your-first-month-at-the--long.mp4",
+   "asset": "849021697",
+   "sha256": "158ee582016ab4a055c9b4f123e7984c93503857c03522c72dbf60434a387e4e",
+   "duration": 688.3
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T05:52:59+00:00",
+ "updated": "2026-12-08T06:06:10+00:00",
  "plan": {
   "title": "First Month at the Gym: Stop the Fear",
   "logline": "Turn the first 30 days into confidence, not anxiety, with proven habits and mindset tricks.",
@@ -2104,5 +2111,35 @@
    88
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "First Day Fear"
+  ],
+  [
+   100.7,
+   "Gym Layout"
+  ],
+  [
+   190.9,
+   "Starter Routine"
+  ],
+  [
+   280.5,
+   "Form Fundamentals"
+  ],
+  [
+   376.0,
+   "Mindset Shifts"
+  ],
+  [
+   482.7,
+   "Recovery Basics"
+  ],
+  [
+   586.3,
+   "Beyond the Month"
+  ]
+ ]
 }
