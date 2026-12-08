@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 10.2-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -45,16 +45,23 @@
   "[2026-12-08T20:56:23+00:00] plan ready: 'How Powerlifting Builds Stronger Legs and Glutes – Science Explained', 7 chapters, 79 scenes, 1235 words, 3 Shorts",
   "[2026-12-08T21:02:41+00:00] 72 images ready",
   "[2026-12-08T21:04:53+00:00] restored saved work files from the previous run",
-  "[2026-12-08T21:07:42+00:00] narration: 10.2 min at speed 1.00, 1235 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-08T21:07:42+00:00] narration: 10.2 min at speed 1.00, 1235 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T21:18:07+00:00] long video rendered in 545s: 1920x1080, 10.2 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "852307025"
+  "work": "852342065",
+  "long": {
+   "file": "20261207-161956-bo-the-exercises-that-help-build-strong-long.mp4",
+   "asset": "852340350",
+   "sha256": "0afe48dcc5ba416d9e02c0b4e4df6e1afe6df872fccf46b8108274dd1902bfb6",
+   "duration": 612.4
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T21:09:02+00:00",
+ "updated": "2026-12-08T21:18:12+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -1902,5 +1909,35 @@
    76,
    78
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "Squat, Bench, and Deadlift"
+  ],
+  [
+   80.9,
+   "From Odd Lifts to Standards"
+  ],
+  [
+   158.9,
+   "The Birth of the IPF"
+  ],
+  [
+   227.1,
+   "Equipment and Divisions"
+  ],
+  [
+   301.5,
+   "Federations and Drug Testing"
+  ],
+  [
+   396.6,
+   "Anatomy of the Lower Body"
+  ],
+  [
+   500.9,
+   "Building Your Foundation"
+  ]
+ ]
 }
