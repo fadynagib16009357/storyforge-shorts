@@ -315,7 +315,7 @@ def process_requests():
     for p in sorted(d.glob("*.json")) if d.exists() else []:
         try:
             req = json.loads(p.read_text())
-            if req.get("action") == "set_private" and state.paused_until("youtube"):
+            if req.get("action") in ("set_private", "set_public") and state.paused_until("youtube"):
                 handled.append(f"{p.name}: YouTube quota paused; kept for the next run")
                 continue  # needs the YouTube API: keep the request until the pause ends
             handled.append(handle_request(req))
@@ -363,6 +363,38 @@ def make_private(key, language, ids=None):
     return f"set_private {key}/{language}: {len(done)} of {len(recs)} videos now private ({', '.join(done)})"
 
 
+def make_public(key, exclude=()):
+    """Owner request: un-hide the channel's hidden videos (latest 50 uploads), except the ids in exclude."""
+    from . import channels, youtube
+    if key not in channels.CHANNELS:
+        return f"set_public: unknown channel {key!r}"
+    exclude = set(exclude or [])
+    for j in all_jobs():  # never un-hide videos replaced by re-made versions
+        exclude |= set(j.get("replaced_uploads", []))
+    youtube.use_channel(key)
+    try:
+        chan = youtube.channel_info()
+        if not chan or chan["id"] != channels.get(key)["channel_id"]:
+            return f"set_public {key}: token belongs to a different channel; nothing changed"
+        ids = [v for v in youtube.recent_upload_ids(chan["uploads"], 50) if v not in exclude]
+        done = youtube.set_public(ids)
+    finally:
+        youtube.use_channel(None)
+    by_id = {}
+    for j in all_jobs():
+        ytj = j.get("youtube") or {}
+        for r in [ytj.get("long") or {}] + ytj.get("shorts", []):
+            if r.get("video_id"):
+                by_id[r["video_id"]] = (j, r)
+    for vid, _t in done:
+        if vid in by_id:
+            job, rec = by_id[vid]
+            rec["privacy"] = "public"
+            log(job, f"{vid} set back to public by owner request")
+            save(job)
+    return f"set_public {key}: {len(done)} videos now public: " + "; ".join(f"{v} {t}" for v, t in done)
+
+
 def handle_request(req):
     a = req.get("action")
     if a == "start":
@@ -393,6 +425,10 @@ def handle_request(req):
         finally:
             youtube.use_channel(None)
             storage.use_channel(None)
+    if a == "set_public":  # un-hide a channel's hidden videos (except the listed ids)
+        res = make_public(str(req.get("channel", "")), req.get("exclude"))
+        state.save("last_set_public", {"at": state.iso(), "result": res[:3000]})
+        return res
     if a == "set_private":  # take one channel's videos in one language off public view
         return make_private(str(req.get("channel", "")), str(req.get("language", "")), req.get("ids"))
     if a == "analytics":

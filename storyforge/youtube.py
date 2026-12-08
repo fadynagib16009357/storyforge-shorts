@@ -132,6 +132,20 @@ def set_private(ids):
     return done
 
 
+def set_public(ids):
+    """Switch hidden (private/unlisted) videos back to public, keeping their other status settings."""
+    yt, done = client(), []
+    for vid, v in video_status(ids).items():
+        if v["status"].get("privacyStatus") == "public" or v["status"].get("uploadStatus") not in ("processed", "uploaded"):
+            continue
+        keep = ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia")
+        status = {k: v["status"][k] for k in keep if k in v["status"]}
+        status["privacyStatus"] = "public"
+        yt.videos().update(part="status", body={"id": vid, "status": status}).execute()
+        done.append((vid, v["snippet"].get("title", "")))
+    return done
+
+
 def video_status(ids):
     from googleapiclient.errors import HttpError
     out = {}
