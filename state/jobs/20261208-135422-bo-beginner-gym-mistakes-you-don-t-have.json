@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "held",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -36,7 +36,8 @@
   "[2026-12-08T23:39:07+00:00] thumbnail ready",
   "[2026-12-08T23:41:21+00:00] Short 1 rendered: 49.6s — You Don't Have to Train to Failure to Grow",
   "[2026-12-08T23:43:36+00:00] Short 2 rendered: 51.9s — The 30-Minute Protein Window Is a Myth",
-  "[2026-12-08T23:45:41+00:00] Short 3 rendered: 46.7s — Stretching Didn't Prevent Injuries. Lifting Did."
+  "[2026-12-08T23:45:41+00:00] Short 3 rendered: 46.7s — Stretching Didn't Prevent Injuries. Lifting Did.",
+  "[2026-12-08T23:45:48+00:00] quality checks passed"
  ],
  "assets": {
   "shorts": [
@@ -65,7 +66,7 @@
     "title": "Stretching Didn't Prevent Injuries. Lifting Did."
    }
   ],
-  "work": "852813525",
+  "work": "852832619",
   "long": {
    "file": "20261208-135422-bo-beginner-gym-mistakes-you-don-t-have-long.mp4",
    "asset": "852811929",
@@ -76,7 +77,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T23:45:41+00:00",
+ "updated": "2026-12-08T23:45:48+00:00",
  "plan": {
   "title": "5 Beginner Gym Mistakes You Don't Have to Make",
   "logline": "Five rules beginners treat as law (every set to failure, training every day, the 30-minute shake, never adding weight, stretching to stay injury-free) tested against meta-analyses and ACSM guidance, with a simple plan that works without the suffering.",
@@ -1804,5 +1805,81 @@
    "Your Beginner Plan"
   ]
  ],
- "thumb_path": "state/jobs/20261208-135422-bo-beginner-gym-mistakes-you-don-t-have/thumb.jpg"
+ "thumb_path": "state/jobs/20261208-135422-bo-beginner-gym-mistakes-you-don-t-have/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-08T23:45:47+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261208-135422-bo-beginner-gym-mistakes-you-don-t-have-long.mp4",
+   "title": "5 Beginner Gym Mistakes You Don't Have to Make",
+   "description": "Every set to failure, training seven days a week, the 30-minute protein shake, never adding weight and stretching to stay injury-free: five beginner rules tested against meta-analyses and ACSM guidance. Most of them make training harder without making it work better, and one points you the wrong way. Educational only, not medical advice.\n\nChapters\n00:00 The Beginner Trap\n00:56 Myth 1: Every Set to Failure\n02:18 Myth 2: More Days, Faster Gains\n03:53 Myth 3: The 30-Minute Shake\n05:16 Myth 4: Same Weight Forever\n06:18 Myth 5: Stretching Stops Injuries\n07:32 What Most People Miss\n08:26 Your Beginner Plan\n\nSources\n• Grgic et al. 2022: Training to failure vs non-failure, meta-analysis (J Sport Health Sci) — https://pmc.ncbi.nlm.nih.gov/articles/PMC9068575\n• Schoenfeld et al. 2016: Resistance training frequency and hypertrophy, meta-analysis (Sports Med) — https://pubmed.ncbi.nlm.nih.gov/27102172/\n• Lasevicius et al. 2019: Two versus three days per week (J Hum Kinet) — https://pmc.ncbi.nlm.nih.gov/articles/PMC6724585\n• ACSM resistance exercise recommendations (Garber et al. 2011), UNM summary — https://www.unm.edu/~lkravitz/Article%20folder/ACSMGuidelinesUNM.pdf\n• Schoenfeld, Aragon & Krieger 2013: Protein timing meta-analysis (JISSN) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3879660\n• Morton et al. 2018: Protein and resistance training gains, meta-analysis (BJSM) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/\n• ACSM 2009 position stand: Progression models in resistance training — https://pubmed.ncbi.nlm.nih.gov/19204579/\n• Lauersen et al. 2014: Exercise interventions to prevent sports injuries (BJSM) — https://pubmed.ncbi.nlm.nih.gov/24100287/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#GymBeginner #FitnessMyths #FitnessScience",
+   "tags": "beginner gym mistakes, gym myths, training to failure, how often to work out, rest days, protein window, anabolic window, how much protein, progressive overload, stretching injury prevention, strength training for beginners, fitness myths, fitness science, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261208-135422-bo-beginner-gym-mistakes-you-don-t-have/thumb.jpg",
+   "titles": [
+    "5 Beginner Gym Mistakes You Don't Have to Make",
+    "You Don't Have to Suffer to Build Muscle: 5 Myths Busted",
+    "5 Gym Rules Beginners Can Break and Still Get Stronger"
+   ],
+   "pinned_comment": "Which of these five did you believe when you started: failure on every set, training every day, the 30-minute shake, the same weight forever, or stretching to stay safe?",
+   "playlist": "Myths Busted"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261208-135422-bo-beginner-gym-mistakes-you-don-t-have-short1.mp4",
+    "title": "You Don't Have to Train to Failure to Grow",
+    "description": "You don't have to train to failure to grow muscle.\n\n▶ Full video: 5 Beginner Gym Mistakes You Don't Have to Make\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #GymBeginner #MuscleGrowth",
+    "titles": [
+     "You Don't Have to Train to Failure to Grow",
+     "Training to Failure Isn't Required (15 Studies)",
+     "Stop Taking Every Set to Failure"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “5 Beginner Gym Mistakes You Don't Have to Make”."
+   },
+   {
+    "n": 2,
+    "file": "20261208-135422-bo-beginner-gym-mistakes-you-don-t-have-short2.mp4",
+    "title": "The 30-Minute Protein Window Is a Myth",
+    "description": "Your protein shake doesn't need a thirty-minute deadline.\n\n▶ Full video: 5 Beginner Gym Mistakes You Don't Have to Make\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Protein #GymBeginner",
+    "titles": [
+     "The 30-Minute Protein Window Is a Myth",
+     "You Don't Need a Shake Right After the Gym",
+     "Protein Timing vs Total Protein: What Matters"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “5 Beginner Gym Mistakes You Don't Have to Make”."
+   },
+   {
+    "n": 3,
+    "file": "20261208-135422-bo-beginner-gym-mistakes-you-don-t-have-short3.mp4",
+    "title": "Stretching Didn't Prevent Injuries. Lifting Did.",
+    "description": "Stretching didn't prevent sports injuries in the research. Lifting did.\n\n▶ Full video: 5 Beginner Gym Mistakes You Don't Have to Make\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #InjuryPrevention #StrengthTraining",
+    "titles": [
+     "Stretching Didn't Prevent Injuries. Lifting Did.",
+     "The Best Injury Shield Isn't Stretching",
+     "Strength Training Cut Sports Injuries by Two Thirds"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “5 Beginner Gym Mistakes You Don't Have to Make”."
+   }
+  ]
+ }
 }

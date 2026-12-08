@@ -18,21 +18,1553 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
- "status": "queued",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "status": "running",
+ "stage": "images",
+ "progress": 30,
+ "detail": "Generating images: 32/63",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-08T13:54:22+00:00] job created for body-decoded: Gym vs Calisthenics: Which Builds More Muscle? (fitness, 10 long min, 3 Shorts, publish=auto)"
+  "[2026-12-08T13:54:22+00:00] job created for body-decoded: Gym vs Calisthenics: Which Builds More Muscle? (fitness, 10 long min, 3 Shorts, publish=auto)",
+  "[2026-12-08T23:45:48+00:00] using the hand-written production plan 'Gym vs Calisthenics: Which Builds More Muscle?' (seed)",
+  "[2026-12-08T23:45:48+00:00] plan ready: 'Gym vs Calisthenics: Which Builds More Muscle?', 7 chapters, 77 scenes, 1368 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "852832923"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T22:49:04+00:00"
+ "updated": "2026-12-08T23:46:57+00:00",
+ "plan": {
+  "title": "Gym vs Calisthenics: Which Builds More Muscle?",
+  "logline": "A round-by-round fight between gym lifting and bodyweight training, showing that muscle growth is a tie when sets are hard and progressed, heavy loads win for max strength and legs, and calisthenics wins on cost and convenience.",
+  "source": "Kikuchi & Nakazato 2017; Calatayud et al. 2015; Schoenfeld et al. 2017; Schoenfeld et al. 2021; NHS",
+  "style_extra": "side-by-side split compositions of two anatomical figures, warm gold accent lighting",
+  "characters": [
+   {
+    "id": "anatomy_model",
+    "name": "Anatomical model",
+    "look": "photorealistic 3D anatomical ecorche human figure with a smooth faceless head (no human face, no facial features), athletic build, muscles glow red-orange when active, pure black background"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "The Fight",
+    "scenes": [
+     {
+      "text": "Gym or calisthenics: which builds more muscle? Push-ups matched the bench press.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, right half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, the chest muscles glowing equally red-orange on both figures",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Not a social media claim. A controlled study, with ultrasound measuring the muscle before and after.",
+      "visual": "insert: a cross-section of the chest muscle on black, layers of muscle tissue glowing red-orange, a soft scanning beam of gold light passing over it",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "So is the gym a waste of money? Not so fast. The full answer is more interesting.",
+      "visual": "the anatomical figure lying on a flat bench pressing a barbell up over the chest, chest, front shoulders and triceps glowing red-orange, the barbell catching warm gold light",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Here's the truth most people miss. Your muscle can't see a barbell. It only feels tension and effort.",
+      "visual": "insert: close-up of muscle fibres in the chest contracting, glowing red-orange, strands tightening under strain",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "A hard push-up and a hard bench press send your chest the same basic signal: grow.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, right half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, identical red-orange glow in the chest of both figures",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "But that's not the whole story. For some goals the gym wins clearly. For others, your living room wins.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a deep barbell back squat, bar across the upper back, right half: the anatomical figure hanging from a pull-up bar, chin rising above the bar, the left figure's legs glowing, the right figure's back and arms glowing",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So let's put gym and calisthenics head to head, round by round: muscle, max strength, legs, fat loss, cost and beginners.",
+      "visual": "two anatomical figures facing each other on pure black, warm gold accent lighting between them, one holding a barbell, one gripping a pull-up bar",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "By the end you'll know exactly which one wins for your goal, and how to get the best of both.",
+      "visual": "two anatomical figures standing side by side on pure black, relaxed, warm gold rim light, muscles softly glowing",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Round 1: Building Muscle",
+    "scenes": [
+     {
+      "text": "Round one. Which builds more muscle: lifting weights, or lifting yourself?",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, right half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, chest, front shoulders and triceps glowing red-orange on both figures",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "In one controlled study, eighteen untrained young men were split into two groups.",
+      "visual": "eighteen dim anatomical figures in two rows on pure black, gold light separating the rows",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "One group did bench press at forty percent of their max. The other did push-ups matched to that same load.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, right half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "To match the load, some push-ups were done from the knees. Both groups did three sets, all the way to failure.",
+      "visual": "the anatomical figure doing a push-up from the knees, chest, front shoulders and triceps glowing red-orange, arms shaking at the bottom of the last rep",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Twice a week, for eight weeks. Then the researchers measured the chest and arms again with ultrasound.",
+      "visual": "insert: cross-section of the chest muscle on black, thicker than before, glowing red-orange, a gold scanning beam passing over it",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The chest muscle got about 19 percent thicker with bench press, and about 18 percent thicker with push-ups.",
+      "visual": "The chest muscle got about 19 percent thicker with bench press, and about 18 percent thicker with push-ups.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Bench press",
+        "Push-ups"
+       ],
+       "values": [
+        19.4,
+        18.3
+       ],
+       "title": "Chest muscle thickness gain in 8 weeks",
+       "unit": "%",
+       "source": "Kikuchi & Nakazato 2017, J Exerc Sci Fit"
+      }
+     },
+     {
+      "text": "The triceps grew around 10 percent in both groups. The study found no significant difference in muscle growth.",
+      "visual": "the anatomical figure locking out a push-up at the top, triceps glowing bright red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And both groups got stronger on the bench press, the push-up group included, without ever touching a barbell.",
+      "visual": "the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, chest, front shoulders and triceps glowing red-orange, the floor glowing faintly gold under the hands",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "But wait. That was a light load. Can light work really match heavy lifting across the board?",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, right half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, the left figure lit softly, the right figure lit brightly",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "A 2017 meta-analysis pooled the trials. Light loads, up to sixty percent of max, against heavy loads above that.",
+      "visual": "two stacks of glowing gold weight plates on pure black, one small and one large, the anatomical figure standing between them",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "For muscle size, the difference between light and heavy was tiny. The researchers called it trivial.",
+      "visual": "insert: two bundles of muscle fibres side by side, equally thick, both glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "The catch is effort. Light sets only work when you take them close to failure, when the last reps are a real fight.",
+      "visual": "the anatomical figure at the bottom of a hard push-up, arms trembling, chest, front shoulders and triceps glowing red-orange at full intensity",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "That's when your biggest muscle fibres get pulled into the work. Stop too early, and a light set barely counts.",
+      "visual": "insert: nerves branching into muscle fibres, more and more fibres lighting up red-orange one after another",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Round one verdict: a tie. Push-ups, pull-ups and dips build muscle as well as weights, if every set is hard and you keep progressing.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure hanging from a pull-up bar, chin rising above the bar, right half: the anatomical figure on parallel bars lowering into a dip, elbows bent, back, biceps, chest and triceps glowing red-orange, warm gold accent",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round 2: Max Strength",
+    "scenes": [
+     {
+      "text": "Round two. Who gets stronger? Here, the answer changes.",
+      "visual": "the anatomical figure lying on a flat bench pressing a barbell up over the chest, the barbell bending slightly under heavy plates, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "In that same meta-analysis, heavy lifting raised one-rep max strength by 35.4 percent on average.",
+      "visual": "the anatomical figure lying on a flat bench pressing a barbell up over the chest, pushing a very heavy barbell, chest, front shoulders and triceps glowing red-orange at full intensity",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Light loads raised it by 28 percent. Still a big gain, but clearly behind.",
+      "visual": "Light loads raised it by 28 percent. Still a big gain, but clearly behind.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Heavy loads",
+        "Light loads"
+       ],
+       "values": [
+        35.4,
+        28.0
+       ],
+       "title": "One-rep max strength gain",
+       "unit": "%",
+       "source": "Schoenfeld et al. 2017, J Strength Cond Res"
+      }
+     },
+     {
+      "text": "Why? Strength is partly a skill. Your nervous system learns to fire hard against heavy weight by practising against heavy weight.",
+      "visual": "insert: the spinal cord and nerves glowing gold, sending bright pulses down into the arm and chest muscles that flare red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "A 2021 review put it bluntly: heavy training is clearly needed to maximise your one-rep max.",
+      "visual": "the anatomical figure lying on a flat bench pressing a barbell up over the chest, locking out a heavy barbell, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now, what about experienced lifters? A Spanish study took thirty students with advanced lifting experience.",
+      "visual": "thirty anatomical figures in rows on pure black, three groups separated by gold light",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "For five weeks, one group benched heavy. Another did push-ups with elastic bands, loaded until six reps was all they could do.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, right half: the anatomical figure doing a push-up with an elastic band stretched across the upper back, hands holding the ends, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Bench press max rose almost 20 percent with bench training, almost 14 with band push-ups, and barely moved for the group that did neither.",
+      "visual": "Bench press max rose almost 20 percent with bench training, almost 14 with band push-ups, and barely moved for the group that did neither.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Bench press",
+        "Band push-ups",
+        "No training"
+       ],
+       "values": [
+        19.84,
+        13.65,
+        1.68
+       ],
+       "title": "Bench press max gain in 5 weeks",
+       "unit": "%",
+       "source": "Calatayud et al. 2015, J Strength Cond Res"
+      }
+     },
+     {
+      "text": "The researchers judged both training groups similar. And remember, the test was a bench press, which suits the bench group.",
+      "visual": "the anatomical figure doing a push-up with an elastic band stretched across the upper back, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Notice how they made push-ups heavy enough for trained lifters: they added resistance. Keep that in mind for later.",
+      "visual": "insert: an elastic band stretching tight across the anatomical figure's back, glowing gold, the chest underneath glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Round two verdict: if you want the biggest possible max lift, the gym wins. Heavy barbells build heavy-barbell strength.",
+      "visual": "the anatomical figure lying on a flat bench pressing a barbell up over the chest, heavy plates glowing gold, chest, front shoulders and triceps glowing red-orange at full intensity",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "But every training group got stronger. Train either way, consistently, and your strength will go up.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, right half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, both figures glowing brighter than before",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Round 3: Legs",
+    "scenes": [
+     {
+      "text": "Round three, and this is where calisthenics usually loses: your legs.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a deep bodyweight squat, thighs parallel to the floor, right half: the anatomical figure in a deep barbell back squat, bar across the upper back, quadriceps and glutes glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Your legs carry your whole body all day. So a bodyweight squat quickly stops being a heavy load for them.",
+      "visual": "the anatomical figure in a deep bodyweight squat, thighs parallel to the floor, quadriceps and glutes glowing red-orange only faintly, barely working",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And there's a floor. A review puts the lowest load that still builds muscle well at roughly thirty percent of your max.",
+      "visual": "insert: muscle fibres of the thigh, only a few glowing red-orange, the rest dark",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "In one study, training at twenty percent of max built only about half the muscle of heavier loads.",
+      "visual": "insert: two thigh muscle cross-sections side by side, one clearly smaller than the other, both glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Forty, sixty and eighty percent all built similar muscle, in both the arms and the legs.",
+      "visual": "insert: three thigh muscle cross-sections of equal size, glowing red-orange in a row",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So fifty easy air squats are not the same as one hard set. Your legs need a real challenge.",
+      "visual": "the anatomical figure in a deep bodyweight squat, thighs parallel to the floor, quadriceps and glutes glowing red-orange glowing dimly, sweat-like light particles drifting off",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Calisthenics has answers. Lunges and split squats put more of your body weight on one leg.",
+      "visual": "the anatomical figure in a split squat, back knee close to the floor, front quadriceps and glutes glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Single-leg squats, slow lowering and pauses at the bottom make your own body feel far heavier.",
+      "visual": "the anatomical figure balancing in a single-leg squat, the other leg held straight in front, quadriceps and glutes glowing red-orange at full intensity",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "But past a certain point, a loaded barbell or heavy dumbbells are simply easier to keep making harder.",
+      "visual": "the anatomical figure in a deep barbell back squat, bar across the upper back, quadriceps and glutes glowing red-orange and lower back glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Round three verdict: the gym wins for big legs. Calisthenics can still build them, if you go single-leg and keep every set hard.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a deep barbell back squat, bar across the upper back, right half: the anatomical figure balancing in a single-leg squat, the other leg held straight in front, quadriceps and glutes glowing red-orange on both figures",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round 4: Fat Loss",
+    "scenes": [
+     {
+      "text": "Round four. Which one burns more fat? Honestly, this round isn't decided by the equipment.",
+      "visual": "the anatomical figure in a lunge, quadriceps and glutes glowing red-orange, a thin layer of fat glowing pale yellow under the skin surface",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "No exercise burns fat from one chosen spot. Not push-ups for your chest, not crunches for your belly.",
+      "visual": "insert: fat cells as pale yellow spheres spread evenly around the whole body, slowly shrinking everywhere at once",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Fat loss comes mostly from your energy balance: what you eat, and how much you move across the whole week.",
+      "visual": "the anatomical figure walking, the whole body glowing softly, fat cells shrinking evenly",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "What strength training of either kind does is help you hold on to muscle while the fat comes off.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, right half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "The NHS tells adults to do strengthening activities on at least two days a week, working all the major muscle groups.",
+      "visual": "the anatomical figure standing tall, all major muscle groups glowing red-orange from legs to shoulders",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Its examples include lifting weights, resistance bands, and exercises using your own body weight, like push-ups.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, right half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, warm gold accent",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "For everyday fitness, calisthenics has a bonus. Pull-ups, dips and lunges teach you to move and control your own body.",
+      "visual": "the anatomical figure hanging from a pull-up bar, chin rising above the bar, lats, biceps and core glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Round four verdict: a tie on fat loss. In our view, calisthenics edges it for moving your own body well.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure on parallel bars lowering into a dip, elbows bent, right half: the anatomical figure in a split squat, back knee close to the floor, warm gold accent, muscles glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round 5: Cost, Convenience and Beginners",
+    "scenes": [
+     {
+      "text": "Round five decides most real-life results. Which one will you actually keep doing?",
+      "visual": "the anatomical figure standing at a fork of two glowing gold paths on pure black",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Calisthenics costs almost nothing. A floor, a sturdy bar, maybe a pair of rings. No commute, no waiting for machines.",
+      "visual": "the anatomical figure hanging from a pull-up bar, chin rising above the bar, hanging from a simple bar in empty black space, lats glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Pull-ups and dips only need a bar or two sturdy handles, so you can train in a park, a hallway or a hotel room.",
+      "visual": "the anatomical figure on parallel bars lowering into a dip, elbows bent, in empty black space, chest and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "That matters, because the best workout is the one you repeat for months, not the one you quit in week three.",
+      "visual": "a row of anatomical figures doing push-ups in sequence, each one glowing a little brighter than the last",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "For beginners, both work. Push-ups scale from the wall, to the knees, to the floor, just like that study did.",
+      "visual": "three anatomical figures in a row: a push-up against a wall, a push-up from the knees, a full push-up on the floor, chests glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Machines make loading simple. Move a pin, add a plate, and you know exactly how much harder it got.",
+      "visual": "the anatomical figure seated in a chest press machine, pushing the handles forward, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Calisthenics progressions are less obvious. Going from knee push-ups to full push-ups is a bigger jump than adding a small plate.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure doing a push-up from the knees, right half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And pull-ups are the classic wall. Many beginners can't do one at first, so they start with assisted pull-ups or slow lowering.",
+      "visual": "the anatomical figure slowly lowering from a pull-up bar, arms extending, lats and biceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Round five verdict: calisthenics wins on cost and convenience. The gym wins on easy, precise progress.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure doing a push-up in empty black space, right half: the anatomical figure seated in a chest press machine, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "The Final Verdict",
+    "scenes": [
+     {
+      "text": "So who wins overall? Here's the scorecard, goal by goal.",
+      "visual": "two anatomical figures standing side by side, one beside a barbell, one beside a pull-up bar, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Building muscle: a tie, as long as every set is hard and you keep making it harder.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, right half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, chest, front shoulders and triceps glowing red-orange equally on both",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Maximum strength: the gym. Heavy loads win that round clearly.",
+      "visual": "the anatomical figure lying on a flat bench pressing a barbell up over the chest, heavy barbell, chest, front shoulders and triceps glowing red-orange at full intensity",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Big legs: the gym, unless you commit to tough single-leg work at home.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a deep barbell back squat, bar across the upper back, right half: the anatomical figure balancing in a single-leg squat, the other leg held straight in front, quadriceps and glutes glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Fat loss: a tie. Your diet and your total movement decide that one.",
+      "visual": "insert: fat cells as pale yellow spheres shrinking evenly across the body",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Cost and convenience: calisthenics wins, and by a long way.",
+      "visual": "the anatomical figure hanging from a pull-up bar, chin rising above the bar, lats glowing red-orange, empty black space around",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Beginners: both work. Start where you can do hard, clean reps, and progress from there.",
+      "visual": "three anatomical figures in a row: a push-up against a wall, a push-up from the knees, a full push-up on the floor, chests glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now here's what most people miss. This was never really a war between two camps.",
+      "visual": "the two anatomical figures turning toward each other, gold light merging between them",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Those trained lifters doing band push-ups were already mixing both worlds: a bodyweight movement, plus added resistance.",
+      "visual": "the anatomical figure doing a push-up with an elastic band stretched across the upper back, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "The rule behind every result here is the same: progressive overload. Make the work a little harder over time.",
+      "visual": "insert: muscle fibres slowly thickening in stages, glowing brighter red-orange with each stage",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "That could mean more reps, a harder variation, a slower tempo, a weighted backpack, or a heavier barbell. Your muscle just needs the challenge.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure doing a push-up wearing a weighted backpack, right half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, chest, front shoulders and triceps glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your results still depend on your training history, nutrition, how hard you push, genetics, sleep and recovery. This is educational, not medical advice.",
+      "visual": "the anatomical figure lying down at rest, muscles glowing softly as they recover, calm black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "So here's the plan. Build your base with push-ups, pull-ups, dips and lunges, wherever you are.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, right half: the anatomical figure hanging from a pull-up bar, chin rising above the bar, chest, back and arms glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Add the gym for heavy legs and max strength when you can. Or use both, on different days.",
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a deep barbell back squat, bar across the upper back, right half: the anatomical figure on parallel bars lowering into a dip, elbows bent, legs and chest glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Train hard on at least two days a week and keep progressing. Your body will get stronger, whichever side you pick.",
+      "visual": "two anatomical figures side by side, one with a barbell and one at a pull-up bar, both glowing bright red-orange, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Gym, park or living room, the winner is the one who keeps showing up. Subscribe to build your body.",
+      "visual": "the anatomical figure standing tall in a strong confident pose, every major muscle glowing red-orange, warm gold rim light",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: Gym vs calisthenics (verified facts only; sources in plan.sources)\n\n1) Kikuchi & Nakazato 2017, Journal of Exercise Science & Fitness, \"Low-load bench press and push-up induce similar muscle hypertrophy and strength gain\" (PMC5812864): 18 untrained male students (age about 20), two groups of 9. Bench press at 40% 1RM vs push-ups with position adjusted (e.g. kneeling) to match the 40% 1RM load; 3 sets to failure, 2-minute rest, twice per week, 8 weeks. Muscle thickness by ultrasound. Discussion: pectoralis major thickness increased 19.4% (bench press) and 18.3% (push-up); triceps 10.3% (bench press) and 9.5% (push-up); 1RM increased 8% (bench press) and 5% (push-up), both groups significant (bench 60.0 to 65.0 kg; push-up group 61.1 to 64.2 kg). No significant between-group difference in muscle thickness. Conclusion: similarly effective for muscle thickness and strength.\n\n2) Calatayud et al. 2015, Journal of Strength and Conditioning Research 29(1):246-253, \"Bench press and push-up at comparable levels of muscle activity results in similar strength gains\": 30 university students (22 men, 8 women, aged 19-27) with advanced resistance training experience; 3 groups of 10: 6RM bench press (Smith machine), 6RM elastic band push-up (Thera-Band bands added until only 6 reps possible), control. 5 weeks, 2 sessions per week, 5 sets of 6 reps, 4-minute rests. Percent change in 1RM bench press: bench press 19.84%, elastic band push-up 13.65%, control 1.68%. 6RM: 22.21%, 21.04%, 2.72%. Both training groups improved with similar gains (authors); control did not change.\n\n3) Schoenfeld, Grgic, Ogborn & Krieger 2017, Journal of Strength and Conditioning Research 31(12):3508-3523, meta-analysis of low- vs high-load training (14 studies, as summarised in Schoenfeld et al. 2021 Sports and Lacio et al. 2021): 1RM strength ES difference 0.58 favouring high (>60% 1RM) vs low (<=60% 1RM) loads; percentage 1RM gains 35.4% (high load) and 28.0% (low load). Hypertrophy: trivial effect size difference (0.03), 95% CI -0.16 to 0.22, i.e. similar growth.\n\n4) Schoenfeld, Grgic, Van Every & Plotkin 2021, Sports (Basel) 9(2):32, \"Loading Recommendations for Muscle Strength, Hypertrophy, and Local Endurance: A Re-Examination of the Repetition Continuum\": \"heavy load training is clearly requisite for maximizing 1RM\"; load is the dominant variable for 1RM; low loads still give significant strength gains; 1RM tests on the trained exercise bias results toward heavy loads. \"training with a high level of effort is particularly critical for maximizing hypertrophic adaptations in low-load training.\" Lasevicius et al.: similar increases in muscle CSA at 40%, 60% or 80% 1RM in both upper and lower limbs; at 20% 1RM gains were \"approximately half\" (about half). Minimum threshold for hypertrophy \"somewhere in the range of 30% 1RM\" (roughly thirty percent).\n\n5) Grgic & Schoenfeld 2018, Frontiers in Physiology (PMC5915697): low-load training to failure increases muscle size similarly to high-load (>60% 1RM) training.\n\n6) NHS, Physical activity guidelines for adults aged 19 to 64: do strengthening activities that work all the major muscle groups (legs, hips, back, abdomen, chest, shoulders and arms) on at least 2 days a week (two days). Examples include lifting weights, working with resistance bands, and exercises that use your own body weight, such as push-ups and sit-ups.\n\nGeneral (definitional / training principles, no numbers): progressive overload = gradually making training harder (reps, harder variation, tempo, added load); spot reduction of fat is not supported; fat loss depends mainly on energy balance; recruitment of larger motor units as a set approaches failure (size principle). Opinion parts (labelled in script): calisthenics edge for body control; cost and convenience comparisons.\n",
+  "sources": [
+   {
+    "title": "Low-load bench press and push-up induce similar muscle hypertrophy and strength gain (Kikuchi & Nakazato 2017)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864"
+   },
+   {
+    "title": "Bench press and push-up at comparable levels of muscle activity results in similar strength gains (Calatayud et al. 2015)",
+    "url": "https://roderic.uv.es/bitstreams/9b37d667-9048-4ecb-81de-33572f0f9d02/download"
+   },
+   {
+    "title": "Loading Recommendations for Muscle Strength, Hypertrophy, and Local Endurance: A Re-Examination of the Repetition Continuum (Schoenfeld et al. 2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7927075/"
+   },
+   {
+    "title": "Effects of Resistance Training Performed with Different Loads in Untrained and Trained Male Adult Individuals (Lacio et al. 2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8582674"
+   },
+   {
+    "title": "Are the Hypertrophic Adaptations to High and Low-Load Resistance Training Muscle Fiber Type Specific? (Grgic & Schoenfeld 2018)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5915697"
+   },
+   {
+    "title": "NHS: Physical activity guidelines for adults aged 19 to 64",
+    "url": "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+   }
+  ],
+  "thumbnail": {
+   "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, right half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, chest muscles glowing red-orange on both figures, warm gold accent lighting, strong contrast",
+   "text": "GYM OR BODYWEIGHT?",
+   "chars": [
+    "anatomy_model"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "Push-ups matched bench press for chest growth in an 8-week study",
+    "hook": "Push-ups matched the bench press for chest growth in an eight-week study."
+   },
+   {
+    "angle": "For maximum strength, heavy loads beat light loads",
+    "hook": "Want your biggest max lift? Heavy weights win, 35.4 percent to 28."
+   },
+   {
+    "angle": "Bodyweight squats get too easy; train legs heavy enough to grow",
+    "hook": "Train your legs too light, and your muscle gains can drop by half."
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Push-ups matched bench press for chest growth in an 8-week study",
+    "scenes": [
+     {
+      "text": "Can push-ups build as much chest as bench press? In one study, yes.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "MATCHED"
+      ],
+      "image_from": 0,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Researchers split eighteen untrained young men into two groups.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 9,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "One group did bench press at forty percent of their max.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "BENCH"
+      ],
+      "image_from": 10,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The other did push-ups matched to the same load, some from the knees.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "PUSH-UPS"
+      ],
+      "image_from": 11,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Three sets to failure, twice a week, for eight weeks.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "FAILURE"
+      ],
+      "image_from": 19,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "On ultrasound, bench press made the chest about 19 percent thicker. Push-ups, about 18.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "19%",
+       "18%"
+      ],
+      "image_from": null,
+      "visual": "split composition on pure black, warm gold accent lighting, left half: the anatomical figure in a push-up on the floor, body in a straight line, chest lowered close to the ground, right half: the anatomical figure lying on a flat bench pressing a barbell up over the chest, chest muscles glowing equally red-orange on both",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "The study found no significant difference in muscle growth.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "NO DIFFERENCE"
+      ],
+      "image_from": 14,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The catch? Every set was a real fight. Easy reps don't count.",
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "CATCH"
+      ],
+      "image_from": 20,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "And as you get stronger, your push-ups have to get harder too.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "HARDER"
+      ],
+      "image_from": 56,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Push-ups build real muscle when every set gets close to failure.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "REAL MUSCLE"
+      ],
+      "image_from": 15,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 76,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Push-Ups Built as Much Chest as Bench Press",
+     "titles": [
+      "Push-Ups Built as Much Chest as Bench Press",
+      "Push-Ups vs Bench Press: The Chest Study",
+      "Do Push-Ups Really Build Muscle?"
+     ],
+     "best": 0,
+     "hook_line": "Push-ups matched the bench press for chest growth in an eight-week study.",
+     "screen_hook": "Push-ups vs bench press?",
+     "hashtags": [
+      "#Shorts",
+      "#Calisthenics",
+      "#PushUps",
+      "#MuscleScience"
+     ]
+    },
+    "img_keys": [
+     5
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "For maximum strength, heavy loads beat light loads",
+    "scenes": [
+     {
+      "text": "Heavy or light weights for strength? Heavy wins, by a clear margin.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "HEAVY WINS"
+      ],
+      "image_from": 23,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "In a 2017 meta-analysis, heavy loads raised one-rep max by 35.4 percent on average. Light loads, by 28.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "ONE-REP MAX"
+      ],
+      "image_from": 17,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "It compared heavy loads, above sixty percent of max, with lighter loads.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 6,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "For muscle size, heavy and light came out basically tied.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "TIED"
+      ],
+      "image_from": 18,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "But for max strength, heavy clearly came out ahead.",
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "HEAVY"
+      ],
+      "image_from": 32,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Why? Because strength is partly a skill.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "SKILL"
+      ],
+      "image_from": 3,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Your nervous system learns to fire hard by practising against heavy weight.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "NERVOUS SYSTEM"
+      ],
+      "image_from": 25,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "So push-ups and light dumbbells will still make you stronger.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "STRONGER"
+      ],
+      "image_from": 15,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Just not as strong on a one-rep max test.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [],
+      "image_from": 30,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Want maximum strength? Lift heavy. Want muscle? Train hard, either way.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "LIFT HEAVY"
+      ],
+      "image_from": 75,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 76,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Heavy vs Light Weights: Which Makes You Stronger?",
+     "titles": [
+      "Heavy vs Light Weights: Which Makes You Stronger?",
+      "Want Max Strength? Lift Heavy",
+      "Light Weights Build Muscle, But Not This"
+     ],
+     "best": 0,
+     "hook_line": "Want your biggest max lift? Heavy weights win, 35.4 percent to 28.",
+     "screen_hook": "Heavy or light?",
+     "hashtags": [
+      "#Shorts",
+      "#StrengthTraining",
+      "#Gym",
+      "#MuscleScience"
+     ]
+    },
+    "img_keys": []
+   },
+   {
+    "n": 3,
+    "angle": "Bodyweight squats get too easy; train legs heavy enough to grow",
+    "scenes": [
+     {
+      "text": "Air squats not building your legs? They're too light.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "HALF"
+      ],
+      "image_from": 37,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "In one study, training at twenty percent of max built about half the muscle.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "20%"
+      ],
+      "image_from": 36,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Forty, sixty and eighty percent all built similar muscle.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 38,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "A research review puts the floor at roughly thirty percent of your max.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "30%"
+      ],
+      "image_from": 34,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Here's why that matters if you train at home.",
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "HOME"
+      ],
+      "image_from": 35,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Your legs carry you all day, so air squats get easy fast.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "AIR SQUATS"
+      ],
+      "image_from": 39,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "And easy reps won't build much leg muscle.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null,
+      "visual": "the anatomical figure in a deep bodyweight squat, thighs parallel to the floor, quadriceps and glutes glowing red-orange glowing only faintly",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "The fix? Put more of your weight on one leg.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "ONE LEG"
+      ],
+      "image_from": 40,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Split squats, lunges, single-leg squats, slow lowering and pauses at the bottom.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 41,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Or wear a heavy backpack. Your legs need a real challenge to grow.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "CHALLENGE"
+      ],
+      "image_from": 43,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 76,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Why Air Squats Stop Building Your Legs",
+     "titles": [
+      "Why Air Squats Stop Building Your Legs",
+      "Too Light to Grow? The Leg Training Rule",
+      "Bodyweight Legs: Make Them Grow"
+     ],
+     "best": 0,
+     "hook_line": "Train your legs too light, and your muscle gains can drop by half.",
+     "screen_hook": "Are air squats enough?",
+     "hashtags": [
+      "#Shorts",
+      "#LegDay",
+      "#Calisthenics",
+      "#MuscleScience"
+     ]
+    },
+    "img_keys": [
+     6
+    ]
+   }
+  ],
+  "yt": {
+   "title": "Gym vs Calisthenics: Which Builds More Muscle?",
+   "titles": [
+    "Gym vs Calisthenics: Which Builds More Muscle?",
+    "Gym vs Calisthenics: The Clear Winner for Every Goal",
+    "Bodyweight vs Weights: What the Studies Really Show"
+   ],
+   "best": 0,
+   "description_intro": "Gym lifting and calisthenics, head to head: muscle growth, max strength, legs, fat loss, cost and beginners, using controlled studies and meta-analyses. Push-ups can match the bench press for muscle when every set is hard, heavy loads win for max strength, and calisthenics wins on cost and convenience. Educational only, not medical advice.",
+   "tags": [
+    "gym vs calisthenics",
+    "calisthenics vs weights",
+    "push-ups vs bench press",
+    "bodyweight training",
+    "can you build muscle with calisthenics",
+    "home workout vs gym",
+    "muscle growth",
+    "strength training",
+    "progressive overload",
+    "leg training at home",
+    "fitness science",
+    "exercise science",
+    "fitness",
+    "workout",
+    "human body",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#Calisthenics",
+    "#GymVsCalisthenics",
+    "#MuscleScience"
+   ],
+   "pinned_comment": "Team gym, team calisthenics, or both? Which exercise do you find hardest to progress without weights?",
+   "playlist": "Muscle Science"
+  },
+  "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, symmetrical centered composition, calm static pose, deep black background with a soft red glow, cinematic rim lighting, anatomically correct, sharp high detail, never a realistic human face, no skin, no hair, no eyes, no close-up of the face, no text, no logos, side-by-side split compositions of two anatomical figures, warm gold accent lighting",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   3,
+   5,
+   6,
+   7,
+   8,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   17,
+   19,
+   20,
+   21,
+   21,
+   23,
+   24,
+   25,
+   26,
+   26,
+   28,
+   29,
+   30,
+   30,
+   32,
+   33,
+   34,
+   35,
+   35,
+   37,
+   38,
+   39,
+   39,
+   41,
+   42,
+   43,
+   44,
+   44,
+   46,
+   47,
+   48,
+   48,
+   50,
+   51,
+   52,
+   53,
+   53,
+   55,
+   56,
+   57,
+   57,
+   59,
+   60,
+   61,
+   62,
+   62,
+   64,
+   65,
+   66,
+   66,
+   68,
+   69,
+   70,
+   71,
+   71,
+   73,
+   73,
+   73,
+   76
+  ],
+  "chart_imgs": [
+   "long_013.jpg",
+   "long_024.jpg",
+   "long_029.jpg"
+  ]
+ }
 }
