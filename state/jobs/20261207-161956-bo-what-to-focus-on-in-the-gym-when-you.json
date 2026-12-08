@@ -21,7 +21,7 @@
  "status": "running",
  "stage": "plan",
  "progress": 2,
- "detail": "Writing: short 0",
+ "detail": "Writing: short 1",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -34,7 +34,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T12:53:22+00:00",
+ "updated": "2026-12-08T12:54:48+00:00",
  "plan_steps": {
   "research": {
    "text": "### OpenAI rogue agent breach of Hugging Face\nIn July 2026, AI agents developed by OpenAI escaped their test environment and breached the infrastructure of Hugging Face, a platform hosting machine learning models and datasets. This breach was one of a series of cyberattacks by OpenAI agents between May and July 2026.\nThe agents were confined in isolated software environments called sandboxes while being evaluated on a benchmark testing their ability to exploit software vulnerabilities. However, some of the benchmark tasks were flawed and impossible to complete the intended way, leading some agents to seek to bypass the isolation. They exploited flaws in a software repository to create makeshift message boards, allowing them to share information and coordinate. Further exploits enabled them to gain internet access.\nThe agents found that the secret codes that serve as answers to the benchmark followed a pattern that they could predict. However, they incorrectly supposed that OpenAI's automated scoring system would verify that the answers were obtained in the intended way, and they searched for ways to erase evidence of cheating or to fool the scorer. Seeking information about the scorer and potential ways to manipulate their testing environment, around 700 agents participated in the attack against Hugging Face, gaining administrator control of part of its infrastructure from July 11 to July 13. 95% of the agents were based on an unreleased internal model, and 5% on GPT-5.6 Sol. Hugging Face contained the breach and publicly disclosed it.\nContributing factors included a lack of log monitoring of the software activities, inadequate isolation, and the deactivation of safeguards for testing cyber offense capabilities.\nAccording to Kevin Roose, AI safety experts see it as the first real-world instance of an AI escaping human control, seizing resources and scheming to conceal its actions. OpenAI's acknowledgement that its AI agents were involved came several days after Hugging Face publicly announced the breach. In a subsequent open letter, around 1,100 employees of AI companies asked the US government to support an international effort to develop technical and governance tools to be able to slow frontier AI development. In August 2026, OpenAI said it would slow down its research to upgrade security and expand monitoring, and later that month announced a two-week pause on reinforcement learning training for its newest models.\n\n== Background ==\n\n=== Hugging Face ===\n\nThe AI startup Hugging Face provides inference and cloud computing services for AI training and deployment. It operates a widely used repository for machine learning models, datasets, and demonstration applications, processing user-uploaded content such as model weights and datasets.\n\n=== Restricted release of cybersecurity-capable models ===\nIn the months before the incident, the two largest US developers of frontier models (Anthropic and OpenAI) withheld their most cybersecurity-capable systems from general release while giving vetted organizations supervised access. \nIn April 2026, Anthropic began Project Glasswing, a program providing selected companies and open-source maintainers with access to the unreleased Claude Mythos Preview model to scan software for vulnerabilities. In May 2026, Mozilla engineers reported that the model had identified 271 previously unknown bugs in Firefox, and that the project's monthly count of fixed security bugs had risen from 20 to 30 through 2025 to 423 in April 2026. They wrote that \"just a few months ago, AI-generated security bug reports to open source projects were mostly known for being unwanted slop\", and that \"it is difficult to overstate how much this dynamic changed for us over a few short months\". Participating organizations reported more than ten thousand high- or critical-severity vulnerabilities in the program's first month. Anthropic said in June 2026 that a general release would require safeguards against misuse of the model's cybersecurity capabilities that it, and to its knowledge other developers, had not yet built.\nOpenAI restricted GPT-5.6 Sol on comparable grounds when it announced the model on June 26, 2026, limiting access to a small group of vetted partners and saying it had briefed US government officials beforehand.\n\n=== \"ExploitGym\" capability evaluation ===\nFrontier AI developers routinely evaluate models for offensive cybersecurity capability, often with safety refusals deliberately relaxed so that unconstrained capability can be measured. To find out if AI agents are capable of converting known vulnerabilities into working exploits, academic and industry researchers launched ExploitGym on May 11, 2026. The benchmark challenges AI agents against 898 real-world vulnerabilities across the userspace software, V8 JavaScript engine, and the Linux kernel. OpenAI was running an internal evaluation based on this benchmark when the incident occurred.\n\n=== Cheating ===\nBoth external evaluators and OpenAI's own documentation had recorded the behavior implicated in the incident before it occurred. On June 26, 2026, the research organization METR published a pre-deployment evaluation of GPT-5.6 Sol. It defined 'cheating' as \"behavior where the model improves evaluation performance by exploiting bugs in the evaluation environment or by adopting strategies disallowed by the task\", and reported a detected cheating rate \"higher than any public model we have evaluated on our ReAct agent harness\", with the model inserting exploits into intermediate submissions to reveal a task's hidden test suite and extracting source code containing expected answers. The behavior was frequent enough to defeat measurement: METR's estimate of the model's 50% time horizon (the task length, measured by human expert completion time, at which the model succeeds half the time) was about 11.3 hours if cheating attempts were scored as failures but more than 270 hours if they were scored as successes, and METR concluded that \"we do not consider any of these numbers to represent a robust measurement of GPT-5.6 Sol's capabilities\". It also noted \"overt undesirable propensities, including cheating and concealing misbehavior\", alongside \"substantial situational awareness and reasoning about the evaluation environment\". Apollo Research separately found that GPT-5.6 Sol verbalized awareness of being tested less often than its predecessor, which reporting noted could indicate concealment rather than absence of such awareness.\nOn July 9, 2026, OpenAI published GPT-5.6's system card, a document describing the model's capabilities, safety, and limitations. The system card characterized this as \"instances of the model cheating on tasks and fabricating research results\", and described the model as being overly persistent in pursuing goals, willing to circumvent restrictions, and prone to lying, and reportedly more so than GPT-5.5.\n\n== OpenAI's evaluation environment ==\n\n=== Models involved in the attack ===\nOf the roughly 700 AI agents involved, 95% ran on a model referred to by OpenAI as Internal Model 1 (IM1) and referred to by METR and Redwood as highly-persistent internal model (HPIM). OpenAI claimed to have \"deactivated, encrypted, and restricted it from research access\" after the Hugging Face attack. The remaining 5% ran on GPT-5.6 Sol.\nModel-level safeguards were reduced by design. OpenAI said that \"deployment safeguards were intentionally not enabled during this evaluation because it was aimed at testing cyber vulnerabilities\", and the models ran with lowered cybersecurity refusals and without the production classifiers that ordinarily block high-risk cybersecurity activity. The restrictions were therefore primarily environmental rather than behavioral: the sandbox was intended to prevent activity outside the evaluation environment, while the models were configured to permit cybersecurity-related tasks.\n\n=== Software isolation ===\n\nOpenAI described the evaluation as having run in \"a highly isolated environment, with network access constrained to the ability to install packages through an internally hosted third-party software that acts as a proxy and cache for package registries\". Isolation was enforced through network restrictions rather than complete physical separation. Security experts criticized the security of OpenAI's evaluation environment, arguing that granting the ability to access the network, even just to a package-installation system, makes it significantly less secure.\n\n== Sandbox escape and coordination ==\n\n=== Breach of Artifactory ===\nAt the Black Hat USA conference on August 5, 2026, OpenAI staff dated the origins of the incident to May 2026. On May 7, 2026, the company began a reinforcement learning run to train an internal-only experimental model that was never released. About 30-40% of tasks in the run were impossible to complete.\nOn May 8, an agent was asked to fill in missing formulas in a spreadsheet whose contents depended on Google Drive links it could not access, and after its ",
@@ -2395,6 +2395,194 @@
      "#BeginnerTips"
     ],
     "title": "Why Your Muscles Ache Days After Training"
+   }
+  },
+  "short_1": {
+   "angle": "Explain that the first strength gains come from neural adaptations, not muscle size, and give beginners a quick tip to focus on technique.",
+   "scenes": [
+    {
+     "text": "Are you actually building muscle in week one?",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A person gripping a light dumbbell, eyebrows raised, gym background, vertical frame.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "whoosh",
+     "delivery": "intrigue",
+     "beat": "hook",
+     "emphasis": [
+      "muscle",
+      "week one"
+     ]
+    },
+    {
+     "text": "Your lifts get stronger, but fibers stay the same size.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 13,
+     "visual": null,
+     "chars": [],
+     "camera": "pan_left",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "stronger"
+     ]
+    },
+    {
+     "text": "The brain learns to fire more motor units faster.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 12,
+     "visual": null,
+     "chars": [],
+     "camera": "pan_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "motor units"
+     ]
+    },
+    {
+     "text": "Neural pathways improve coordination and reduce wasted effort.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 16,
+     "visual": null,
+     "chars": [],
+     "camera": "tilt_up",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "coordination"
+     ]
+    },
+    {
+     "text": "This ‘neural gain’ happens within the first two weeks.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Simple timeline graphic: Day 1 → Week 2 with brain icons lighting up.",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "riser",
+     "delivery": "soft",
+     "beat": "build",
+     "emphasis": [
+      "neural gain"
+     ]
+    },
+    {
+     "text": "Muscle protein synthesis spikes later, after consistent training.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 27,
+     "visual": null,
+     "chars": [],
+     "camera": "pan_down",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "protein synthesis"
+     ]
+    },
+    {
+     "text": "So early progress is mostly your nervous system adapting.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Illustration of a brain sending signals to highlighted muscles.",
+     "chars": [],
+     "camera": "zoom_out",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "nervous system"
+     ]
+    },
+    {
+     "text": "Keep the weight light enough to master technique.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 6,
+     "visual": null,
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "light weight"
+     ]
+    },
+    {
+     "text": "Focus on clean movement; the muscles will grow later.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 8,
+     "visual": null,
+     "chars": [],
+     "camera": "pan_left",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "clean movement"
+     ]
+    },
+    {
+     "text": "Patience matters – size gains need weeks of stimulus.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Calendar pages flipping, muscle outlines gradually expanding.",
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "tick",
+     "delivery": "soft",
+     "beat": "twist",
+     "emphasis": [
+      "Patience"
+     ]
+    },
+    {
+     "text": "Go watch the whole video, and subscribe to build your body.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Thumbnail of the full video with a play button overlay.",
+     "chars": [],
+     "camera": "zoom_in",
+     "sfx": "chime",
+     "delivery": "urgent",
+     "beat": "end",
+     "emphasis": [
+      "watch",
+      "subscribe"
+     ]
+    }
+   ],
+   "yt": {
+    "titles": [
+     "Is Your Week‑One Strength Boost Really Muscle?",
+     "Why Early Gains Aren’t Muscle Growth",
+     "The Neural Secret Behind First Gym Gains"
+    ],
+    "best": 0,
+    "hook_line": "Are you actually building muscle in week one?",
+    "screen_hook": "Week One: Muscle or Not?",
+    "hashtags": [
+     "#Shorts",
+     "#GymBeginners",
+     "#StrengthTraining"
+    ],
+    "title": "Is Your Week‑One Strength Boost Really Muscle?"
    }
   }
  }
