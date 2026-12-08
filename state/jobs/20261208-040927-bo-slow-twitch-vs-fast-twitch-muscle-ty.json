@@ -19,20 +19,1624 @@
  "also_upload": "",
  "created": "2026-12-08T04:09:27+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "images",
+ "progress": 35,
+ "detail": "Generating images: 48/71",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-08T04:09:27+00:00] job created for body-decoded: Slow-Twitch vs Fast-Twitch Muscle: Type 1 vs Type 2 Fibres (fitness, 10 long min, 3 Shorts, publish=auto)"
+  "[2026-12-08T04:09:27+00:00] job created for body-decoded: Slow-Twitch vs Fast-Twitch Muscle: Type 1 vs Type 2 Fibres (fitness, 10 long min, 3 Shorts, publish=auto)",
+  "[2026-12-08T14:53:38+00:00] using the hand-written production plan 'Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?' (seed)",
+  "[2026-12-08T14:53:38+00:00] plan ready: 'Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?', 7 chapters, 82 scenes, 1357 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "850914557"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T14:53:36+00:00"
+ "updated": "2026-12-08T14:54:53+00:00",
+ "plan": {
+  "title": "Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?",
+  "logline": "Slow-twitch and fast-twitch fibres go head to head on speed, stamina, which you have, trainability, genes and ageing, showing that you are both, muscle by muscle, and that training decides how they perform.",
+  "source": "Plotkin et al. 2021; Methenitis et al. 2025; Johnson et al. 1973; Costill et al. 1976; El Ouali et al. 2024; Verdijk et al. 2014",
+  "style_extra": "side-by-side split compositions of two anatomical figures, warm gold accent lighting",
+  "characters": [
+   {
+    "id": "anatomy_model",
+    "name": "Anatomical model",
+    "look": "photorealistic 3D anatomical ecorche human figure, no face details, athletic build, muscles glow red-orange when active, pure black background"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "Two Engines, One Body",
+    "scenes": [
+     {
+      "text": "Your calf hides a muscle that is nearly ninety percent slow-twitch.",
+      "visual": "close-up of the anatomical figure's lower leg from behind, standing on tiptoe, the deep soleus muscle under the calf glowing intensely red-orange while the gastrocnemius above it is semi-transparent, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "It is a postural muscle. Every second you stand, it is quietly helping hold you upright.",
+      "visual": "the anatomical figure standing still in a relaxed upright posture, both soleus muscles pulsing softly red-orange, everything else dim",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Now picture a sprinter exploding out of the blocks. Completely different fibres are doing that job.",
+      "visual": "the anatomical figure in a sprint start, driving off the back foot, glutes, quadriceps and calves blazing red-orange, light trails behind the legs, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Inside every muscle you own, two kinds of fibres sit side by side: slow-twitch and fast-twitch.",
+      "visual": "microscopic insert: a cross-section of muscle tissue, a mosaic of round fibres, some glowing deep red, others pale gold",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "People love to say they are a fast-twitch person or a slow-twitch person. That is the wrong question.",
+      "visual": "split composition on pure black, two anatomical figures side by side, left one jogging in a steady stride, right one mid-jump, legs glowing red-orange on both, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Here is the truth: you are both, muscle by muscle. And your training decides how those fibres behave.",
+      "visual": "split composition on pure black, two anatomical figures side by side, both in the same deep squat position, thighs glowing, one in deep red and one in bright orange, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "boom"
+     },
+     {
+      "text": "So let's put them head to head. Speed, stamina, which you have, whether training changes them, your genes, and ageing.",
+      "visual": "two anatomical figures facing each other across a thin line of gold light on a black floor, split composition, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Then a clear verdict for every goal. This is educational, not medical advice.",
+      "visual": "the anatomical figure standing tall, arms relaxed, a soft gold ring of light circling slowly around it",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Round 1: Speed vs Stamina",
+    "scenes": [
+     {
+      "text": "So what actually makes a fibre slow or fast?",
+      "visual": "macro insert of a single muscle fibre stretched across the frame, striped bands glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "It comes down to how quickly the fibre splits its energy molecule, ATP, to contract. Fast fibres do it faster.",
+      "visual": "insert: a single muscle fibre contracting in quick pulses, sparks of energy flickering along its striped bands",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "tick"
+     },
+     {
+      "text": "Slow-twitch fibres, called type one, are packed with mitochondria, the tiny power plants that burn fuel with oxygen.",
+      "visual": "insert inside a deep red muscle fibre, dozens of glowing oval mitochondria lined up along the fibres",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "drone"
+     },
+     {
+      "text": "They are wrapped in a dense web of capillaries and loaded with myoglobin, which holds oxygen. That is why they look red.",
+      "visual": "insert: a red muscle fibre wrapped in a fine net of glowing blood vessels, oxygen shown as tiny gold particles",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The result is a fibre that resists fatigue. It can work for a very long time.",
+      "visual": "the anatomical figure cycling at a steady pace in seated position, thighs and calves glowing a steady deep red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "The trade-off? They are smaller and produce only moderate force.",
+      "visual": "close-up of a thin slow fibre next to a thicker fast fibre in cross-section, the thin one glowing deep red",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Fast-twitch fibres come in two main kinds. Type two X is the fastest of all, and the quickest to tire.",
+      "visual": "the anatomical figure mid-jump from a squat, quadriceps and glutes flashing bright orange-white, then dimming",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "It has few mitochondria and runs mostly on stored sugar, burned without much oxygen. Great for a burst, useless for a marathon.",
+      "visual": "insert: a pale fast fibre full of glowing gold granules of stored sugar, very few mitochondria",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Type two A sits in the middle. It is fast and strong, but it also has decent endurance.",
+      "visual": "the anatomical figure doing a fast kettlebell-style hip hinge swing with empty hands, glutes and hamstrings glowing orange, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Think of it as the hybrid engine. And remember it, because training loves to push fibres in its direction.",
+      "visual": "split composition on pure black, two anatomical figures side by side, one jogging and one jumping, a third glow of gold between them, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "So which fibres work when you move? Your nervous system switches on motor units in order, from small to large.",
+      "visual": "insert: a nerve branching into a muscle, small branches lighting up first, then larger branches igniting in sequence",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "Small, gentle units handle walking and standing. The big, forceful units join as the effort climbs.",
+      "visual": "the anatomical figure walking slowly, only a few strands in the calves and thighs glowing faintly red",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "That order makes sense. Your body saves its most powerful, tiring fibres for when it truly needs them.",
+      "visual": "insert: a large nerve branch glowing dim and waiting beside a bundle of pale fast fibres",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Pick up something heavy, jump or sprint all out, and that is when your fastest fibres finally fire.",
+      "visual": "the anatomical figure lifting a heavy box from the floor with a flat back, legs, glutes and back muscles blazing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "What most people miss: easy exercise barely touches your fast fibres. You have to ask for force to train them.",
+      "visual": "split view on black: left figure strolling with dim legs, right figure in a hard step-up with legs glowing bright orange, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Round one has no loser. Slow fibres win stamina, fast fibres win speed and power.",
+      "visual": "split composition on pure black, two anatomical figures side by side, left a figure running steadily glowing deep red, right a figure sprinting glowing bright orange, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round 2: Which Do You Have More Of?",
+    "scenes": [
+     {
+      "text": "So which do you have more of? It depends on which muscle we are talking about.",
+      "visual": "the anatomical figure standing in a relaxed T-pose, slowly rotating, different muscles glowing in different shades of red and orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "In a classic study, researchers sampled thirty-six muscles from human bodies and counted the fibre types.",
+      "visual": "microscopic insert: a muscle cross-section with fibres stained in two contrasting tones, a mosaic pattern",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here is the share of slow-twitch fibres in five of them.",
+      "visual": "Here is the share of slow-twitch fibres in five of them.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Soleus (calf)",
+        "Tibialis anterior (shin)",
+        "Biceps",
+        "Vastus lateralis (thigh)",
+        "Triceps"
+       ],
+       "values": [
+        89.0,
+        72.7,
+        50.5,
+        46.9,
+        32.7
+       ],
+       "title": "Slow-twitch share by muscle",
+       "unit": "%",
+       "source": "Johnson et al. 1973, Journal of the Neurological Sciences"
+      }
+     },
+     {
+      "text": "Your soleus, the postural muscle deep in your calf, is about eighty-nine percent slow. It is built to hold you up all day.",
+      "visual": "close-up of the anatomical figure's calf from behind while standing, the soleus glowing deep red",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your triceps sits at the other end, around one third slow. It is built for pushing hard and fast.",
+      "visual": "the anatomical figure in the top of a push-up, triceps on the back of the upper arms glowing bright orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your big thigh muscle lands near the middle, which is why scientists sample it so often.",
+      "visual": "the anatomical figure in a lunge, the outer thigh muscle glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But averages hide huge differences between people. Look at trained athletes.",
+      "visual": "split composition on pure black, two anatomical figures side by side, left a lean distance runner mid-stride, right a powerful sprinter mid-stride, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "In a well-known study from 1976, elite distance runners had about seventy-nine percent slow-twitch fibres in their leg muscle samples.",
+      "visual": "the anatomical figure running in a long, relaxed endurance stride, legs glowing steady deep red",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now a modern study, from twenty twenty-five. Fifteen sprinters against fifteen marathon runners, thigh muscle samples.",
+      "visual": "split composition on pure black, two anatomical figures side by side, a sprinter crouched in a start position facing a marathon runner standing at ease, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Here is what they found in the thigh.",
+      "visual": "Here is what they found in the thigh.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Sprinters: type 1",
+        "Marathoners: type 1",
+        "Sprinters: type 2X",
+        "Marathoners: type 2X"
+       ],
+       "values": [
+        54.2,
+        61.9,
+        9.2,
+        2.2
+       ],
+       "title": "Fibre types: sprinters vs marathoners",
+       "unit": "%",
+       "source": "Methenitis et al. 2025, Sports"
+      }
+     },
+     {
+      "text": "The surprise? Even the sprinters had more slow fibres than fast ones by count.",
+      "visual": "insert: a muscle cross-section where deep red fibres slightly outnumber orange ones, but the orange ones are thicker",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "The real difference was size. The sprinters' fast fibres were bigger, so they filled more of the muscle.",
+      "visual": "insert: muscle fibres in cross-section, the fast fibres swelling and taking up more of the frame, glowing bright orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "And sprinters had about four times the share of the fastest type two X fibres.",
+      "visual": "the anatomical figure exploding out of a sprint start, calves and quadriceps flashing bright orange-white",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "Marathoners had more slow fibres, as expected. But the gap was much smaller than most people imagine.",
+      "visual": "the anatomical figure running a long steady stride, thighs glowing deep red with a few orange strands",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now the twist. In one case study of identical twins, the endurance-trained twin had about ninety-five percent slow fibres in the thigh.",
+      "visual": "split composition on pure black, two anatomical figures side by side, identical figures, left one cycling with legs glowing deep red, right one seated and almost dim, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Same genes. Very different muscle. Genes set the starting point, not the finish line.",
+      "visual": "two identical anatomical figures standing back to back on black, one glowing far more strongly than the other, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round 3: Can Training Change Them?",
+    "scenes": [
+     {
+      "text": "So can you change your fibres? Yes, but not in the way most people think.",
+      "visual": "the anatomical figure in the bottom of a goblet-style squat with empty hands, thighs glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "The most reliable change is a shift from type two X to type two A. Your fastest fibres become tougher.",
+      "visual": "insert: a pale fast fibre gradually filling with glowing mitochondria and turning a richer orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "A review in twenty twenty-one called this a hallmark adaptation that seems to happen fast, within the first few months.",
+      "visual": "the anatomical figure doing a barbell-free deadlift movement with hands at shins, hamstrings and glutes glowing orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "In one study, six weeks of strength training changed the mix like this.",
+      "visual": "the anatomical figure in a split squat, front thigh and glutes glowing bright red-orange, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Type two A went up. Type two X went down.",
+      "visual": "Type two A went up. Type two X went down.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Type 2A before",
+        "Type 2A after",
+        "Type 2X before",
+        "Type 2X after"
+       ],
+       "values": [
+        49.4,
+        66.7,
+        33.4,
+        19.5
+       ],
+       "title": "6 weeks of strength training",
+       "unit": "%",
+       "source": "Liu et al., in Plotkin et al. 2021 review, Sports"
+      }
+     },
+     {
+      "text": "Type one did not change. Lifting did not make those people slower. It made their fast fibres last longer.",
+      "visual": "the anatomical figure doing a steady push-up set, chest, shoulders and triceps glowing a deep, sustained orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Endurance training pushes in a similar direction. Hybrid fast fibres shrink as a share of the muscle.",
+      "visual": "the anatomical figure running at an easy steady pace, legs glowing deep red, fine blood vessels brightening",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "In novice runners preparing for a marathon, type one fibres in the thigh rose from about forty-three to forty-nine percent.",
+      "visual": "the anatomical figure on a long run, thigh muscles glowing deep red, a faint web of capillaries lighting up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Notice how modest that is. Months of training, a few percentage points.",
+      "visual": "close-up insert of muscle cross-section with a handful of fibres changing from orange to deep red",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "So training can nudge your mix. It does not rebuild a muscle from scratch.",
+      "visual": "the anatomical figure doing a slow controlled lunge, front thigh glowing a steady red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Can a fast fibre fully become a slow one? In humans, that is still debated. Big flips are not the typical result.",
+      "visual": "insert: a single fibre half orange, half deep red, with a question-like pulse of gold light at the seam",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "drone"
+     },
+     {
+      "text": "And here is a strange one. Stop training after a block of hard work, and type two X can bounce back above where it started.",
+      "visual": "the anatomical figure sitting on a bench at rest, legs dim, a few fibres in the thighs flickering bright orange-white",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Scientists call it an overshoot. It happens after detraining and even during a pre-race taper.",
+      "visual": "insert: muscle fibres in cross-section, a few pale fibres expanding in a gentle pulse",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Complete disuse, like long bed rest, also shifts muscle toward faster, less fatigue-resistant fibres.",
+      "visual": "the anatomical figure lying flat on its back, muscles dull and faded, only faint orange in the thighs",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_down",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "The takeaway: your fibre mix is not fixed. It drifts toward whatever you ask of it.",
+      "visual": "split composition on pure black, two anatomical figures side by side, left one lifting, right one running, both glowing strongly, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round 4: Is It in Your Genes?",
+    "scenes": [
+     {
+      "text": "So is your fibre mix written in your DNA? Partly.",
+      "visual": "insert: a glowing double helix of gold light twisting beside a muscle fibre",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "drone"
+     },
+     {
+      "text": "The most famous example is a gene called ACTN three. It makes a protein found in fast-twitch fibres.",
+      "visual": "insert: the striped bands of a fast fibre, thin bright lines at each band glowing orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "About one in five people in the world carry a version that cannot make that protein at all.",
+      "visual": "the anatomical figure standing still, fast fibres in the thighs dimmed slightly while everything else glows normally",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And it does them no harm. A related protein simply fills in.",
+      "visual": "insert: muscle fibre bands where one glowing protein strand is replaced by a slightly different gold strand",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "A 2024 meta-analysis of twenty-five studies found that version is less common among power athletes.",
+      "visual": "the anatomical figure in a powerful vertical jump, calves, quads and glutes blazing, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "But the same researchers said gene tests should not be used to pick athletes. It is one small piece of a big puzzle.",
+      "visual": "split composition of two anatomical figures sprinting side by side, neither ahead, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Remember the identical twins? Same DNA, yet years of endurance training gave one of them a very different thigh.",
+      "visual": "two identical anatomical figures side by side, one with thighs glowing deep red, the other dim, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "So no, a cheek swab cannot tell you what you are built for. Your training history tells you far more.",
+      "visual": "the anatomical figure finishing a stride with a confident upright posture, whole body glowing evenly",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Round 5: What Ageing Does",
+    "scenes": [
+     {
+      "text": "Now the round that matters for everyone. Which fibres do you lose as you get older?",
+      "visual": "the anatomical figure rising from a low chair to standing, thighs and glutes glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Researchers looked at thigh muscle samples from people aged eighteen to eighty-six.",
+      "visual": "insert: a thin cylinder of thigh muscle tissue glowing on black, fibres visible in cross-section",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Mostly the fast ones. In one study of over a hundred and fifty adults, type two fibres were about thirty to thirty-five percent smaller in old age.",
+      "visual": "insert: two muscle cross-sections side by side, the fast fibres on the right visibly shrunken and faded, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Type one fibres showed no such decline with age. Slow fibres hold on. Fast fibres fade.",
+      "visual": "insert: cross-section where deep red fibres stay full size while orange fibres shrink",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "That matters, because fast fibres are what catch you when you trip or push you up from a chair.",
+      "visual": "the anatomical figure catching itself mid-stumble with a quick forward step, thigh and calf flashing bright orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The good news? Fifty-one older adults, average age seventy-one, did twelve weeks of resistance training.",
+      "visual": "the anatomical figure doing a slow, controlled leg press position, quadriceps and glutes glowing bright red-orange, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Their muscle fibres grew. And the fast ones grew the most.",
+      "visual": "Their muscle fibres grew. And the fast ones grew the most.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Type 2 fibres",
+        "Type 1 fibres"
+       ],
+       "values": [
+        20.0,
+        9.0
+       ],
+       "title": "Fibre size gain after 12 weeks of lifting (age about 71)",
+       "unit": "%",
+       "source": "Verdijk et al. 2014, Age"
+      }
+     },
+     {
+      "text": "About twenty percent bigger type two fibres, on average. The fibres ageing hits hardest responded best to lifting.",
+      "visual": "the anatomical figure doing a step-up onto a box, leading leg glowing bright orange, a gold glow around the thigh",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Results vary a lot from person to person. But the direction is clear: lifting is how you protect your fast fibres.",
+      "visual": "the anatomical figure standing tall after a squat, the whole lower body glowing warm orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "The Verdict",
+    "scenes": [
+     {
+      "text": "So who wins? It depends on your goal.",
+      "visual": "split composition on pure black, two anatomical figures side by side, facing each other, one glowing deep red, one bright orange, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Training for endurance? Slow-twitch fibres are your engine. Steady cardio grows their mitochondria and capillaries.",
+      "visual": "the anatomical figure running at a steady pace, legs glowing deep red, glowing capillary web visible in the thighs",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Training for strength or power? You need fast-twitch fibres, and only heavy or explosive work truly calls them in.",
+      "visual": "the anatomical figure in the drive phase of a jump squat, quadriceps and glutes flashing bright orange, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Ageing well? Fast-twitch is the priority. Those are the fibres that shrink most, and lifting is what rebuilds them.",
+      "visual": "the anatomical figure doing a sit-to-stand from a low bench, thighs glowing bright red-orange",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "What most people miss: walking alone will not work your fastest fibres much. They need effort that feels hard.",
+      "visual": "the anatomical figure doing a fast stair climb, thighs and glutes flashing bright orange, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Everyday life? Train both. Walk, cycle or jog for stamina, and lift or climb stairs hard for power.",
+      "visual": "split composition on pure black, two anatomical figures side by side, left one walking briskly with deep red legs, right one climbing stairs with bright orange legs, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "How much each changes depends on your training history, nutrition, intensity, genetics, sleep and recovery.",
+      "visual": "the anatomical figure lying on its side resting, muscles glowing softly as if recharging",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But here is the promise. Train both kinds, consistently, and your stamina and strength will improve.",
+      "visual": "the anatomical figure standing tall, the whole body glowing in balanced deep red and orange tones, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "riser"
+     },
+     {
+      "text": "You are not slow-twitch or fast-twitch. You are both. Which one are you training this week?",
+      "visual": "split composition on pure black, two anatomical figures side by side, one running and one jumping, both blazing, gold light between them, warm gold accent lighting",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the anatomical figure turning toward the viewer in a confident stance, muscles glowing red-orange, gold rim light",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: Slow-twitch vs fast-twitch muscle fibres (verified facts only; sources in plan.sources)\n\n1) Fibre type characteristics (Indiana University Human Physiology open textbook, chapter \"Skeletal muscle fiber types\"): Type I (slow oxidative): slow contraction, low ATPase activity, high fatigue resistance, high mitochondria, high myoglobin, low glycogen, aerobic metabolism, extensive capillary supply, moderate force because fibres are small in diameter. Type IIa (fast oxidative, \"intermediate\"): fast, high ATPase, high force, moderate-to-high fatigue resistance, moderate-to-high mitochondria and myoglobin, aerobic + anaerobic. Type IIx (fast glycolytic): fastest, highest ATPase, high force, fatigues quickly, few mitochondria, low myoglobin, high glycogen, anaerobic glycolysis. \"Fast glycolytic fibers fatigue quickly, permitting them to only be used for short periods.\"\n\n2) Recruitment order (Bawa, Jones & Stein 2014, Frontiers in Human Neuroscience 8:532, \"Assessment of size ordered recruitment\"): \"motoneurons were recruited in an orderly fashion, always from small to large\"; orderly recruitment of motor units from small to large twitch force.\n\n3) Fibre types by muscle (Johnson, Polgar, Weightman & Appleton 1973, J Neurol Sci, \"Data on the distribution of fibre types in thirty-six human muscles. An autopsy study\"; values as tabulated on the University of Bern physiology muscle data page). Percent type I: soleus 86.4 surface, 89.0 deep; tibialis anterior 73.4 surface, 72.7 deep; biceps brachii 42.3 surface, 50.5 deep; vastus lateralis 37.8 surface, 46.9 deep; triceps brachii 32.5 surface, 32.7 deep; gastrocnemius medialis 50.8. Chart uses deep values: soleus 89.0, tibialis anterior 72.7, biceps 50.5, vastus lateralis 46.9, triceps 32.7.\n\n4) Elite distance runners (Costill, Fink & Pollock 1976, Medicine & Science in Sports, 8(2):96-100, \"Muscle fiber composition and enzyme activities of elite distance runners\"): elite distance runners had 79% slow-twitch fibres.\n\n5) Sprinters vs marathon runners (Methenitis et al. 2025, Sports (Basel) 13(3):74): vastus lateralis biopsies, 15 sprinters (100/200 m) and 15 marathon runners. Type I % of fibres: sprinters 54.2, marathoners 61.9. Type II %: 44.8 vs 38.1. Type IIa %: 35.8 vs 35.9. Type IIx % of fibres: sprinters 9.2, marathoners 2.2 (about 4 times). Type II % cross-sectional area: sprinters 51.4 vs marathoners 35.9; type I % CSA 48.6 vs 63.8. Title finding: performance better explained by fibres' percentage cross-sectional area (size) than by any other parameter.\n\n6) Training-induced shifts (Plotkin et al. 2021, Sports 9(9):127, \"Muscle Fiber Type Transitions with Exercise Training: Shifting Perspectives\", review): type I slow, fatigue resistant; IIa faster, less fatigue resistant; IIx fastest, highly fatigable. Elite endurance athletes have a higher proportion of type I; elite sprinters and weightlifters relatively high IIx. IIx to IIa shift is \"a hallmark adaptation that appears to occur rapidly during the first few months.\" Liu et al., 6 weeks of strength training: IIa 49.4% to 66.7%; IIx 33.4% to 19.5%; no change in type I. Luden et al., 13 weeks of marathon training + 3-week taper in novice runners, vastus lateralis: type I 42.6% to 48.6%; IIa/IIx hybrids 11.9% to 6.4%. Slow-to-fast / fast-to-slow conversion in humans called \"an ongoing topic of contention\". \"A type IIx overshoot after a period of training and detraining\"; after tapers IIx fibres \"reach post-taper levels above what would be expected with rest alone\". Disuse shifts fibres toward faster MHC expression. Twin case study: endurance-trained identical twin had ~95% MHC I in the vastus lateralis, 55% more MHC I fibres than the sedentary twin.\n\n7) ACTN3 (El Ouali et al. 2024, Sports Medicine - Open, systematic review and meta-analysis, 25 studies, 14,541 participants): ACTN3 encodes alpha-actinin-3, a structural Z-line protein of fast-twitch (type II) fibres. \"~20% of the world population possess the XX genotype\" (cannot express alpha-actinin-3); this \"does not cause harm\" because alpha-actinin-2 compensates. XX less frequent in power athletes (OR 0.63). Authors: \"genotyping should not be used to select those athletes who could have a higher probability of becoming elite.\"\n\n8) Ageing (Verdijk et al. 2014, Age 36(2):545-557, \"Satellite cells in human skeletal muscle; from birth to old age\"): 165 subjects (152 adults aged 18-86), vastus lateralis. Type II fibre size declined with age (r = -0.56); approximately 30-35% smaller type II fibres between the third and ninth decade; no such relationship for type I. 51 older subjects (71 +/- 6 years) did 12 weeks of resistance training: type II fibre size up 20% (20 +/- 21%), type I up 9% (9 +/- 22%).\n",
+  "sources": [
+   {
+    "title": "Muscle Fiber Type Transitions with Exercise Training: Shifting Perspectives (Plotkin et al. 2021, Sports)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8473039/"
+   },
+   {
+    "title": "Sprinters' and Marathon Runners' Performances and Muscle Fiber Composition (Methenitis et al. 2025, Sports)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11945673/"
+   },
+   {
+    "title": "Human muscle fibre type data incl. Johnson et al. 1973 (University of Bern muscle data)",
+    "url": "https://physiologie.unibe.ch/~clamann/muscdata.html"
+   },
+   {
+    "title": "Muscle fiber composition and enzyme activities of elite distance runners (Costill et al. 1976)",
+    "url": "https://www.scilit.com/publications/6a0541021f38b9d395f8800c047c1a02"
+   },
+   {
+    "title": "ACTN3 R577X genotypes in endurance vs power athletes: systematic review and meta-analysis (El Ouali et al. 2024)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11014841/"
+   },
+   {
+    "title": "Satellite cells in human skeletal muscle; from birth to old age (Verdijk et al. 2014, Age)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039250/"
+   },
+   {
+    "title": "Skeletal muscle fiber types (Indiana University Human Physiology)",
+    "url": "https://iu.pressbooks.pub/humanphys/chapter/skeletal-muscle-fiber-types/"
+   },
+   {
+    "title": "Assessment of size ordered recruitment (Bawa et al. 2014, Front Hum Neurosci)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4112781/"
+   }
+  ],
+  "thumbnail": {
+   "visual": "split composition on pure black: left an anatomical figure running a steady stride with legs glowing deep red, right an anatomical figure exploding out of a sprint start with legs glowing bright orange, warm gold accent lighting",
+   "text": "SLOW OR FAST?",
+   "chars": [
+    "anatomy_model"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "Your soleus is nearly 90% slow-twitch, and why it never rests",
+    "hook": "Why is your deep calf muscle almost ninety percent slow-twitch?"
+   },
+   {
+    "angle": "Six weeks of strength training shifted fast fibres toward the tougher 2A type",
+    "hook": "Can six weeks of lifting change your muscle fibres? Yes, and here's how."
+   },
+   {
+    "angle": "Ageing shrinks fast-twitch fibres most, and lifting grows them back",
+    "hook": "Why do older legs lose power first? Your fast-twitch fibres shrink most."
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Your soleus is nearly 90% slow-twitch, and why it never rests",
+    "scenes": [
+     {
+      "text": "Why is your deep calf muscle almost ninety percent slow-twitch?",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "90%"
+      ],
+      "image_from": 0,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "It is called the soleus, and it works every time you stand.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "SOLEUS"
+      ],
+      "image_from": 27,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "It is a postural muscle, helping hold you upright hour after hour.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null,
+      "visual": "the anatomical figure standing upright, both soleus muscles pulsing softly red-orange",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "A job like that needs fibres that do not tire. Slow-twitch fibres.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "SLOW"
+      ],
+      "image_from": 10,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "They are packed with mitochondria and wrapped in tiny blood vessels, so they run on oxygen for hours.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 11,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "In a classic autopsy study, deep soleus samples were about eighty-nine percent slow.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "89%"
+      ],
+      "image_from": 26,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Your triceps? Only about a third.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "TRICEPS"
+      ],
+      "image_from": null,
+      "visual": "the anatomical figure at the top of a push-up, triceps glowing bright orange",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "So you are not one fibre type. Every muscle is built for its own job.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [],
+      "image_from": 5,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "So next time you stand in a long line, thank your soleus.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null,
+      "visual": "the anatomical figure doing a slow single-leg calf raise, calf glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 81,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Why Your Calf Is Almost 90% Slow-Twitch",
+     "titles": [
+      "Why Your Calf Is Almost 90% Slow-Twitch",
+      "The Muscle That Never Switches Off",
+      "Your Calf Has a Secret Engine"
+     ],
+     "best": 0,
+     "hook_line": "Why is your deep calf muscle almost ninety percent slow-twitch?",
+     "screen_hook": "Your calf never switches off",
+     "hashtags": [
+      "#Shorts",
+      "#MuscleScience",
+      "#Fitness",
+      "#Anatomy"
+     ]
+    },
+    "img_keys": [
+     2,
+     6,
+     8
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "Six weeks of strength training shifted fast fibres toward the tougher 2A type",
+    "scenes": [
+     {
+      "text": "Can six weeks of lifting change your muscle fibres? Yes, and here's how.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "6 WEEKS"
+      ],
+      "image_from": 44,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "You have two kinds of fast-twitch fibres.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 14,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Type two X is the fastest, but it tires quickly.",
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "2X"
+      ],
+      "image_from": null,
+      "visual": "the anatomical figure mid-jump from a squat, thighs flashing orange-white then fading",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "Type two A is still fast, but it can keep going much longer.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "2A"
+      ],
+      "image_from": 16,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "In one study, people did six weeks of strength training.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null,
+      "visual": "the anatomical figure in a split squat, front thigh glowing bright red-orange",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "Their share of type two A fibres rose from about forty-nine to sixty-seven percent.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "2A UP"
+      ],
+      "image_from": 41,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Type two X dropped from about thirty-three to under twenty.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "2X DOWN"
+      ],
+      "image_from": 44,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Their slow fibres did not change at all.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 10,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "So lifting does not make you slower. It makes your fast fibres last longer.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "LAST LONGER"
+      ],
+      "image_from": null,
+      "visual": "the anatomical figure doing a steady push-up set, chest and triceps glowing deep orange",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "Results vary, but this shift is one of the most reliable changes training makes.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 5,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 81,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "6 Weeks of Lifting Changes Your Muscle Fibres",
+     "titles": [
+      "6 Weeks of Lifting Changes Your Muscle Fibres",
+      "Can Lifting Change Your Fast-Twitch Fibres?",
+      "Lifting Makes Fast Fibres Last Longer"
+     ],
+     "best": 0,
+     "hook_line": "Can six weeks of lifting change your muscle fibres? Yes, and here's how.",
+     "screen_hook": "Lifting rewires your fast fibres",
+     "hashtags": [
+      "#Shorts",
+      "#StrengthTraining",
+      "#MuscleScience",
+      "#Fitness"
+     ]
+    },
+    "img_keys": [
+     2,
+     4,
+     8
+    ]
+   },
+   {
+    "n": 3,
+    "angle": "Ageing shrinks fast-twitch fibres most, and lifting grows them back",
+    "scenes": [
+     {
+      "text": "Why do older legs lose power first? Your fast-twitch fibres shrink most.",
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "FAST-TWITCH"
+      ],
+      "image_from": 65,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "In one study of over a hundred and fifty adults, slow fibres held their size with age.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null,
+      "visual": "the anatomical figure standing calmly, deep red slow fibres glowing evenly in the thighs",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "But fast fibres were about thirty to thirty-five percent smaller in old age.",
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "30-35%"
+      ],
+      "image_from": 65,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Those are the fibres that catch you when you trip.",
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null,
+      "visual": "the anatomical figure catching itself mid-stumble with a quick forward step, thigh flashing bright orange",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "And the ones that push you up from a chair.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null,
+      "visual": "the anatomical figure rising from a low chair, thighs and glutes glowing red-orange",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "Then fifty-one older adults, average age seventy-one, lifted weights for twelve weeks.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "12 WEEKS"
+      ],
+      "image_from": 68,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Their fast fibres grew about twenty percent. More than their slow ones.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "20%"
+      ],
+      "image_from": 69,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The fibres ageing hits hardest responded best.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 70,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "It is never too late to train for power. Check with your doctor first if you have a health condition.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null,
+      "visual": "the anatomical figure doing a sit-to-stand from a bench, thighs glowing bright orange",
+      "chars": [
+       "anatomy_model"
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 81,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Why Older Legs Lose Power First (and the Fix)",
+     "titles": [
+      "Why Older Legs Lose Power First (and the Fix)",
+      "The Muscle Fibres Ageing Steals First",
+      "Lifting Grows Back the Fibres Ageing Shrinks"
+     ],
+     "best": 0,
+     "hook_line": "Why do older legs lose power first? Your fast-twitch fibres shrink most.",
+     "screen_hook": "Ageing steals fast fibres first",
+     "hashtags": [
+      "#Shorts",
+      "#HealthyAging",
+      "#StrengthTraining",
+      "#MuscleScience"
+     ]
+    },
+    "img_keys": [
+     1,
+     3,
+     4,
+     8
+    ]
+   }
+  ],
+  "yt": {
+   "title": "Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?",
+   "titles": [
+    "Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?",
+    "Fast-Twitch vs Slow-Twitch: What Training Really Changes",
+    "You Are Not Fast-Twitch or Slow-Twitch. You Are Both."
+   ],
+   "best": 0,
+   "description_intro": "Slow-twitch and fast-twitch fibres, head to head: what each does, which muscles have more of each, how sprinters and marathoners differ, what training and ageing change, and what your genes really say. Clear verdict for endurance, strength, healthy ageing and everyday life. Educational only, not medical advice.",
+   "tags": [
+    "slow twitch vs fast twitch",
+    "fast twitch muscle fibers",
+    "slow twitch muscle fibers",
+    "muscle fiber types",
+    "type 1 vs type 2 muscle fibers",
+    "how to train fast twitch",
+    "muscle science",
+    "sprinters vs marathon runners",
+    "strength training",
+    "muscle and aging",
+    "ACTN3",
+    "fitness science",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#MuscleScience",
+    "#FastTwitch",
+    "#FitnessScience"
+   ],
+   "pinned_comment": "Which do you think you train more right now: your slow-twitch or your fast-twitch fibres? And what would you add to train the other?",
+   "playlist": "Muscle Science"
+  },
+  "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, symmetrical centered composition, calm static pose, deep black background with a soft red glow, cinematic rim lighting, anatomically correct, sharp high detail, no text, no logos, side-by-side split compositions of two anatomical figures, warm gold accent lighting",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   2,
+   4,
+   5,
+   6,
+   6,
+   8,
+   9,
+   10,
+   10,
+   12,
+   13,
+   13,
+   15,
+   16,
+   17,
+   17,
+   19,
+   20,
+   21,
+   21,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   28,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   36,
+   38,
+   39,
+   39,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   47,
+   49,
+   50,
+   51,
+   51,
+   53,
+   54,
+   54,
+   56,
+   57,
+   58,
+   58,
+   60,
+   61,
+   62,
+   62,
+   64,
+   65,
+   66,
+   66,
+   68,
+   69,
+   69,
+   71,
+   72,
+   73,
+   73,
+   75,
+   75,
+   75,
+   75,
+   75,
+   75,
+   81
+  ],
+  "chart_imgs": [
+   "long_026.jpg",
+   "long_033.jpg",
+   "long_044.jpg"
+  ]
+ }
 }
