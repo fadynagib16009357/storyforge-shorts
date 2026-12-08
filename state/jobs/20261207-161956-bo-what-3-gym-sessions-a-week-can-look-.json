@@ -19,15 +19,19 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "images",
- "progress": 25,
- "detail": "Generating images: 24/70",
+ "stage": "narrate",
+ "progress": 45,
+ "detail": "Recording the narration",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-3-gym-sessions-a-week-can-look--work.tar"
+ ],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: What 3 gym sessions a week can look like (fitness, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-08T11:29:21+00:00] plan ready: 'Three Gym Sessions a Week: What It Really Looks Like', 7 chapters, 75 scenes, 1230 words, 3 Shorts"
+  "[2026-12-08T11:29:21+00:00] plan ready: 'Three Gym Sessions a Week: What It Really Looks Like', 7 chapters, 75 scenes, 1230 words, 3 Shorts",
+  "[2026-12-08T11:31:17+00:00] 70 images ready",
+  "[2026-12-08T11:31:20+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-3-gym-sessions-a-week-can-look--work.tar"
  ],
  "assets": {
   "shorts": [],
@@ -36,7 +40,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T11:30:00+00:00",
+ "updated": "2026-12-08T11:31:20+00:00",
  "plan": {
   "title": "Three Gym Sessions a Week: What It Really Looks Like",
   "logline": "A realistic look at how three weekly workouts compare to the quick‑fix myths of steroid‑fueled bodies.",
