@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -32,6 +32,7 @@
  ],
  "warnings": [
   "chart dropped (value 30.0 not found in the research notes): Studies show video feedback speeds technique improvement mor",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-make-your-first-month-at-the--work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-make-your-first-month-at-the--work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-make-your-first-month-at-the--work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-make-your-first-month-at-the--work.tar"
@@ -59,15 +60,23 @@
   "[2026-12-08T18:11:55+00:00] 61 images ready",
   "[2026-12-08T18:11:57+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-make-your-first-month-at-the--work.tar",
   "[2026-12-08T18:16:03+00:00] narration: 8.3 min at speed 1.00, 1100 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T18:16:06+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-make-your-first-month-at-the--work.tar"
+  "[2026-12-08T18:16:06+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-make-your-first-month-at-the--work.tar",
+  "[2026-12-08T18:26:58+00:00] long video rendered in 587s: 1920x1080, 8.3 min",
+  "[2026-12-08T18:27:00+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-make-your-first-month-at-the--work.tar"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "file": "20261207-161956-bo-how-to-make-your-first-month-at-the--long.mp4",
+   "asset": "851726948",
+   "sha256": "2f324b515428b3b9128a158d81caafc931a55ab994ad60d8634dd090abf34dd4",
+   "duration": 497.2
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T18:16:06+00:00",
+ "updated": "2026-12-08T18:27:00+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -1847,5 +1856,35 @@
    73,
    75
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "Day 1: The Shock"
+  ],
+  [
+   52.2,
+   "Week 1: The Soreness"
+  ],
+  [
+   130.7,
+   "Week 2: The Neurological Wiring"
+  ],
+  [
+   200.5,
+   "Week 3: The Plateau Fear"
+  ],
+  [
+   254.6,
+   "Week 4: The Habit Loop"
+  ],
+  [
+   336.4,
+   "The Limits and the Ladder"
+  ],
+  [
+   418.3,
+   "The Long Game"
+  ]
+ ]
 }
