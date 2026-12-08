@@ -18,15 +18,24 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "plan",
  "progress": 2,
- "detail": "Writing: metadata",
- "attempts": {},
- "errors": [],
+ "detail": "'plan' failed; retrying in the next run",
+ "attempts": {
+  "plan": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-08T10:44:09+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 1/3): TypeError(\"unhashable type: 'dict'\")"
+  }
+ ],
  "warnings": [],
  "log": [
-  "[2026-12-07T16:19:56+00:00] job created for body-decoded: Want more defined arms? Start with these moves (fitness, 10 long min, 3 Shorts, publish=auto)"
+  "[2026-12-07T16:19:56+00:00] job created for body-decoded: Want more defined arms? Start with these moves (fitness, 10 long min, 3 Shorts, publish=auto)",
+  "[2026-12-08T10:44:09+00:00] plan failed (attempt 1/3): TypeError(\"unhashable type: 'dict'\")"
  ],
  "assets": {
   "shorts": []
@@ -34,7 +43,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T10:44:07+00:00",
+ "updated": "2026-12-08T10:44:09+00:00",
  "plan_steps": {
   "research": {
    "text": "### Brothers in Arms: Road to Hill 30\nBrothers in Arms: Road to Hill 30 is a tactical first-person shooter video game developed by Gearbox Software and published by Ubisoft for Xbox, Microsoft Windows and PlayStation 2 in 2005. It is the first game in the Brothers in Arms series and takes place during World War II. It was ported to the Wii in 2008 as part of the Brothers in Arms: Double Time compilation.\nBrothers in Arms: Road to Hill 30 received positive reviews from critics and was a commercial success. The game was used to recreate scenarios in a 2005 History Channel special, titled Brothers in Arms.\n\n== Gameplay ==\nIn most levels of Brothers in Arms, the player is given command of one or two separate 1–3 man teams, with the exception of several sections in which the player is not in command of any unit. There are two types of teams, which are automatically provided before each mission:\n\nFire team: Made up of soldiers with the M1 Garand and the Browning Automatic Rifle and used to fix the enemy with suppressive fire.\nAssault team: Made up of soldiers usually with the M1A1 Carbine and the Thompson submachine gun and is good for flanking the enemy while they are pinned down by the player's fire team.\nAdditionally, some levels provide the player with a tank in lieu of a squad, providing players with heavy firepower and mobile cover. The player can man the pintle-mounted M1919 Browning machine gun on the tank for additional suppression.\nBrothers in Arms is notable for its intuitive command system; teams and tanks can be ordered to move, lay suppressive fire, rally, find cover, and charge the enemy. The game stresses at multiple points the effectiveness of fire and maneuver tactics, known as the Four Fs actually used by the military during World War II, expressed in the game tutorial as \"Find, Fix, Flank, Finish\" describing the steps in suppressing and flanking an enemy.\nThe focus on team command rather than individual marksmanship is emphasized by providing the player with inaccurate aim. Brothers in Arms models weapons with erratic accuracy, and enemy fire can interfere with a player's aim to simulate the effects of suppressive fire. The relative lack of accuracy is designed to simulate the difficulty in hitting targets in a combat situation and to force the player to use team members to engage enemy units and provide better tactical opportunities.\nThe Xbox version had online multiplayer through Xbox Live which was shut down on April 15, 2010. Brothers in Arms is now playable online using replacement online servers for the Xbox called Insignia.\n\n== Plot ==\nOn June 6, 1944, Sergeant Matt Baker participates in the initial jump off, taking place hours before the Normandy landings. When their plane is hit by anti-aircraft fire, killing Private David Muzza, Baker is thrown from the plane and separated from his squad. After landing, Baker eventually manages to regroup with Staff Sergeant \"Mac\" Hassey, radioman Private First Class Kevin Leggett and Lieutenant Colonel Cole. Though off course, Mac leads Baker and Leggett in destroying several Flak 38 anti-aircraft guns with explosives. By morning, more of the squad has managed to find one another, including Corporal Joseph \"Red\" Hartsock, who Mac delegates to Baker to clear an important road leading to Utah Beach. After fighting their way through the German lines, Baker and Hartsock link up with squadmates Privates Larry Allen and Micheal Garnett, and the four paratroopers defend against a counterattack from the beach and succeed in securing an exit for the 4th Infantry Division.\nWith the beachhead secure, Baker, Hartsock, Allen, and Garnett are tasked to clear out \"Objective XYZ\", a makeshift German barracks housing scores of Germans.\nAfter securing a landing field for glider infantry reinforcements, the 502nd is then tasked with clearing the town of Vierville on D-Day+1, with assistance from an M5 Stuart light tank whose commander happens to be Baker's best friend, Sergeant George Risner. Baker's squad and Risner manage to clear the town, as well as repel an armored counterattack before embarking on the tank to secure a vital crossroad near Saint-Côme-du-Mont. Although successful in breaking through the heavy German defenses, Risner's tank is ambushed and immobilized by a Panzerfaust. Risner dies as he provides cover for Baker and his squad, becoming the titular dead man in Dead Mans Corner.\nOn D-Day+2, Baker and the regrouped 502nd assault Saint-Côme-du-Mont. Mac instructs Baker to first clear out a German machine gun nest which has been making transit in the area risky for the troops. Baker and his squad, now with Corporal Sam Corrion and Private Michael Desola, succeed in doing so and are then tasked with retaking the town from the occupying Fallschirmjäger forces. The next day, Baker learns from Leggett that Allen and Garnett died after securing a barn. Baker's team then fights through the stragglers from Vierville to destroy a bridge that could be used to transport German armor towards the beaches. With an M4 Sherman tank in support, Baker manages to fight his way through enemy lines and destroy the bridge.\nOn D-Day+4, Baker finds more of his squad, Privates First Class Tom \"Zano\" Zanovitch, Stephen \"Obi\" Obrieski, and Privates Johnny Rivas and Dale McCreary, but Rivas is killed before they can move out. After that, they link up with Cole to secure a causeway leading to Carentan, a crossroad town linking Utah and Omaha beaches. Stuka bombers, however, attack the causeway, knocking Baker unconscious for a day and killing Desola. Once Baker recovers the next day, he finds out about Desola, and that his final squadmate, Private First Class Jack Courtland has shown up. Lt. Col. Cole then leads an attack on a heavily defended German farmhouse, using smoke barrages to conceal themselves from the numerous machine gun emplacements. After taking the farmhouse, the 502nd then repels a German counterattack, while also rescuing a Lt. Homer Combs.\nThe following day, Baker and the 502nd push into Carentan, destroying German armor and making steady progress. The town is liberated, but Baker's squad loses Obrieski and barely holds the town when the Germans attempt to retake it with tank support. After this, the 101st Airborne Division moves slightly out of Carentan before being struck by a massive German counterattack. Baker's men fight their way through German armor and infantry as they make their way to the main defensive positions. Upon arriving, however, Baker is quickly knocked unconscious in the fierce action, and witnesses Leggett's death; when he awakes, Mac sends him off the line alone to find nearby American armored reinforcements from the 2nd Armored Division. Baker successfully finds two tanks and helps drive off the German attackers, saving the remaining paratroopers.\nThe exhausted paratroopers are sent back to Carentan, where Mac congratulates them for their efforts. Mac announces Hartsock's promotion to Sergeant, appointing him in command of another squad, and that a \"Colonel Marshall\" is waiting to interview them on their experiences. Mac, however, then privately tells Baker that \"this isn't over\" and welcomes him to \"the end of the beginning\" as Carentan suddenly comes under bombardment, and the squad charges once again into action.\n\n== Development ==\nBrothers in Arms uses a modified version of Unreal Engine 2 with various effects such as motion blur, colored and lighting, anisotropic filtering, rag-doll physics, realistic ballistics, surround sound and dampening. The story behind Brothers in Arms was based on the missions that were conducted by the 502nd Parachute Infantry Regiment, of the famed 101st Airborne Division, behind enemy lines during D-Day. Randy Pitchford, the developer of the game, described it as \"the best game [he's] ever worked on\". He and his development team tried to recreate the actual look of 1944 Normandy and its buildings, landmarks, streets and battlefields. They researched about the real soldiers who fought there, the historical reconnaissance photographs, and operations and battles such as Operation XYZ, Utah Beach and Purple Heart Lane. Their research included interviewing various veterans and shooting the actual weapons from the game's timeline.\nRetired Colonel of the US Army John Antal was the consultant of the development team in creating the game's innovative tactical gameplay. He was tasked in making sure that the action and the commands were accurate and authentic as possible, and he taught the development team both in the classroom and the field about real-combat decision making and firefights. The development team researched and analyzed other tactical and strategy shooters in order to create their own unique gameplay in Brothers in Arms. They designed the characters to behave like real trained soldiers that were fully capable of engaging the enemy, covering each other, and getting good firing positions to engage from. Pitchford described the development of the game as \"expensive a",
@@ -1194,7 +1203,7 @@
       "scenes": [
        {
         "text": "What happens when a video game chooses historical realism over standard arcade shooter mechanics? You step directly behind enemy lines.",
-        "visual": "A 3D tactical soldier in paratrooper gear crouching cautiously behind a crumbling stone wall in a French hedgerow.",
+        "visual": "A 3D tactical soldier in paratrooper gear crouching cautiously behind a crumbling stone wall in a French hedgerow., Normandy countryside, dawn, overcast, scattered smoke and ruined masonry, Medium close-up shot focusing on the soldier",
         "environment": "Normandy countryside, dawn, overcast, scattered smoke and ruined masonry",
         "composition": "Medium close-up shot focusing on the soldier",
         "chars": [
@@ -1208,7 +1217,7 @@
        },
        {
         "text": "Released in 2005 by Gearbox Software and published by Ubisoft, Brothers in Arms: Road to Hill 30 redefined tactical first-person shooters.",
-        "visual": "An atmospheric wide shot of vintage military hardware and tactical maps resting on a weathered wooden table.",
+        "visual": "An atmospheric wide shot of vintage military hardware and tactical maps resting on a weathered wooden table., Command tent, interior, dim lighting, paper maps and compass, Wide establishing shot",
         "environment": "Command tent, interior, dim lighting, paper maps and compass",
         "composition": "Wide establishing shot",
         "chars": [],
@@ -1220,7 +1229,7 @@
        },
        {
         "text": "Players were instantly thrust into the chaotic reality of World War II, specifically embedded with the legendary 101st Airborne Division.",
-        "visual": "A tactical paratrooper checking his weapon harness in the dim interior of a transport aircraft before a jump.",
+        "visual": "A tactical paratrooper checking his weapon harness in the dim interior of a transport aircraft before a jump., Interior of a C-47 transport plane, night, flickering red light, Over-the-shoulder shot",
         "environment": "Interior of a C-47 transport plane, night, flickering red light",
         "composition": "Over-the-shoulder shot",
         "chars": [
@@ -1234,7 +1243,7 @@
        },
        {
         "text": "Unlike standard shooters that rely on solo heroics, this masterpiece demanded leadership, coordination, and an understanding of actual military tactics.",
-        "visual": "The tactical soldier holding up a hand signal to coordinate movement with unseen squad members.",
+        "visual": "The tactical soldier holding up a hand signal to coordinate movement with unseen squad members., French rural road, early morning, fog, Medium shot",
         "environment": "French rural road, early morning, fog",
         "composition": "Medium shot",
         "chars": [
@@ -1248,7 +1257,7 @@
        },
        {
         "text": "Developed with meticulous historical accuracy, the game placed you in the boots of Sergeant Matt Baker during the harrowing Normandy invasion.",
-        "visual": "A paratrooper looking upward into a dark sky filled with searchlights and distant anti-aircraft tracer fire.",
+        "visual": "A paratrooper looking upward into a dark sky filled with searchlights and distant anti-aircraft tracer fire., Night sky over occupied France, dark, trace fire lighting the clouds, Low angle shot looking up",
         "environment": "Night sky over occupied France, dark, trace fire lighting the clouds",
         "composition": "Low angle shot looking up",
         "chars": [
@@ -1262,7 +1271,7 @@
        },
        {
         "text": "Critical reception matched its commercial success, cementing its place as a standout title across Xbox, Windows, and PlayStation 2 platforms.",
-        "visual": "A vintage gaming console setup displaying classic tactical software menus on a cathode-ray tube monitor.",
+        "visual": "A vintage gaming console setup displaying classic tactical software menus on a cathode-ray tube monitor., Retro living room, indoor lighting, nostalgic atmosphere, Close-up shot",
         "environment": "Retro living room, indoor lighting, nostalgic atmosphere",
         "composition": "Close-up shot",
         "chars": [],
@@ -1274,7 +1283,7 @@
        },
        {
         "text": "The title's dedication to realism was so profound that the History Channel used it to recreate genuine combat scenarios in a special feature.",
-        "visual": "Historical archive style layout showing tactical diagrams alongside battlefield photographs of paratroopers.",
+        "visual": "Historical archive style layout showing tactical diagrams alongside battlefield photographs of paratroopers., Study room, ambient daylight, Flat lay composition",
         "environment": "Study room, ambient daylight",
         "composition": "Flat lay composition",
         "chars": [],
@@ -1286,7 +1295,7 @@
        },
        {
         "text": "Every mission mirrored the genuine operational challenges faced by airborne infantry dropped miles behind heavily fortified German coastal defenses.",
-        "visual": "The tactical soldier peering through a broken window frame of a damaged rural French farmhouse.",
+        "visual": "The tactical soldier peering through a broken window frame of a damaged rural French farmhouse., Ruined French village, daytime, dusty air, Medium shot through the window",
         "environment": "Ruined French village, daytime, dusty air",
         "composition": "Medium shot through the window",
         "chars": [
@@ -1300,7 +1309,7 @@
        },
        {
         "text": "You were never just a lone gun; you were a squad leader responsible for keeping your men alive under intense enemy fire.",
-        "visual": "The tactical soldier gesturing forward to direct squad movement while staying low to the ground.",
+        "visual": "The tactical soldier gesturing forward to direct squad movement while staying low to the ground., Grassy trench line, daytime, overcast, Over-the-shoulder perspective",
         "environment": "Grassy trench line, daytime, overcast",
         "composition": "Over-the-shoulder perspective",
         "chars": [
@@ -1314,7 +1323,7 @@
        },
        {
         "text": "How did these tactical foundations transform first-person shooters forever? The answer lies in mastering the fundamental rules of engagement.",
-        "visual": "The tactical soldier standing ready with a rifle, looking forward into a misty path leading deeper into enemy territory.",
+        "visual": "The tactical soldier standing ready with a rifle, looking forward into a misty path leading deeper into enemy territory., Dense tree line road, early morning mist, Wide cinematic shot",
         "environment": "Dense tree line road, early morning mist",
         "composition": "Wide cinematic shot",
         "chars": [
@@ -1333,7 +1342,7 @@
       "scenes": [
        {
         "text": "How do you break through heavily defended enemy lines without getting pinned down?",
-        "visual": "Tactical Soldier in full combat gear crouching behind a stone wall, examining a map in dim morning light.",
+        "visual": "Tactical Soldier in full combat gear crouching behind a stone wall, examining a map in dim morning light., French countryside, overcast morning, rubble and stone walls, medium shot",
         "environment": "French countryside, overcast morning, rubble and stone walls",
         "composition": "medium shot",
         "chars": [
@@ -1345,7 +1354,7 @@
        },
        {
         "text": "The answer lies in real military doctrine known as the Four Fs: Find, Fix, Flank, and Finish.",
-        "visual": "Tactical Soldier pointing forward, signaling squad members behind a hedgerow.",
+        "visual": "Tactical Soldier pointing forward, signaling squad members behind a hedgerow., Normandy hedgerow, daylight, green fields, over-the-shoulder",
         "environment": "Normandy hedgerow, daylight, green fields",
         "composition": "over-the-shoulder",
         "chars": [
@@ -1357,7 +1366,7 @@
        },
        {
         "text": "In Brothers in Arms, you command separate fire teams and assault teams to execute this exact tactical loop.",
-        "visual": "Tactical Soldier giving hand signals to position infantry units in a ruined village street.",
+        "visual": "Tactical Soldier giving hand signals to position infantry units in a ruined village street., European village, midday, cracked pavement and rubble, wide establishing shot",
         "environment": "European village, midday, cracked pavement and rubble",
         "composition": "wide establishing shot",
         "chars": [
@@ -1369,7 +1378,7 @@
        },
        {
         "text": "Your fire team is armed with the M1 Garand and the Browning Automatic Rifle.",
-        "visual": "Tactical Soldier inspecting a Browning Automatic Rifle resting against a weathered wooden fence.",
+        "visual": "Tactical Soldier inspecting a Browning Automatic Rifle resting against a weathered wooden fence., French farmyard, daylight, rustic wooden structures, close-up",
         "environment": "French farmyard, daylight, rustic wooden structures",
         "composition": "close-up",
         "chars": [
@@ -1381,7 +1390,7 @@
        },
        {
         "text": "Their primary job is to fix the enemy in place by laying down heavy suppressive fire.",
-        "visual": "Tactical Soldier firing a rifle from cover, muzzle flash illuminating the foreground.",
+        "visual": "Tactical Soldier firing a rifle from cover, muzzle flash illuminating the foreground., Destroyed stone structure, smoky air, daytime, medium shot",
         "environment": "Destroyed stone structure, smoky air, daytime",
         "composition": "medium shot",
         "chars": [
@@ -1393,7 +1402,7 @@
        },
        {
         "text": "Enemy fire actively interferes with your aim, simulating the overwhelming psychological impact of suppression.",
-        "visual": "Tactical Soldier squinting down iron sights with bullet impacts kicking up dirt nearby.",
+        "visual": "Tactical Soldier squinting down iron sights with bullet impacts kicking up dirt nearby., Open field with craters, harsh daylight, close-up",
         "environment": "Open field with craters, harsh daylight",
         "composition": "close-up",
         "chars": [
@@ -1405,7 +1414,7 @@
        },
        {
         "text": "This deliberate inaccuracy forces you to rely entirely on your squad rather than lone-wolf marksmanship.",
-        "visual": "Tactical Soldier looking back to check on squadmates sheltering behind an embankment.",
+        "visual": "Tactical Soldier looking back to check on squadmates sheltering behind an embankment., Muddy ditch, overcast day, medium shot",
         "environment": "Muddy ditch, overcast day",
         "composition": "medium shot",
         "chars": [
@@ -1417,7 +1426,7 @@
        },
        {
         "text": "Meanwhile, your assault team carries the M1A1 Carbine and the Thompson submachine gun.",
-        "visual": "Tactical Soldier holding a Thompson submachine gun in a low ready tactical posture.",
+        "visual": "Tactical Soldier holding a Thompson submachine gun in a low ready tactical posture., Overgrown orchard, dappled sunlight, medium shot",
         "environment": "Overgrown orchard, dappled sunlight",
         "composition": "medium shot",
         "chars": [
@@ -1429,7 +1438,7 @@
        },
        {
         "text": "While the fire team pins the enemy down, the assault team moves to flank them.",
-        "visual": "Tactical Soldier running in a crouch alongside a stone fence to outmaneuver a target.",
+        "visual": "Tactical Soldier running in a crouch alongside a stone fence to outmaneuver a target., Rural lane, daylight, wide tracking shot",
         "environment": "Rural lane, daylight",
         "composition": "wide tracking shot",
         "chars": [
@@ -1441,7 +1450,7 @@
        },
        {
         "text": "Once positioned on the flank, the assault team attacks and destroys the pinned enemy position.",
-        "visual": "Tactical Soldier throwing a grenade toward a ruined bunker while advancing rapidly.",
+        "visual": "Tactical Soldier throwing a grenade toward a ruined bunker while advancing rapidly., Battlefield ruins, dust and smoke, daylight, action shot",
         "environment": "Battlefield ruins, dust and smoke, daylight",
         "composition": "action shot",
         "chars": [
@@ -1453,7 +1462,7 @@
        },
        {
         "text": "In select missions, you command a tank instead of infantry, providing heavy firepower and mobile cover.",
-        "visual": "Tactical Soldier manning the pintle-mounted machine gun atop an armored tank.",
+        "visual": "Tactical Soldier manning the pintle-mounted machine gun atop an armored tank., Roadway through hedgerows, dusty afternoon light, medium shot",
         "environment": "Roadway through hedgerows, dusty afternoon light",
         "composition": "medium shot",
         "chars": [
@@ -1465,7 +1474,7 @@
        },
        {
         "text": "This intuitive command system turns tactical theory into a masterclass of battlefield survival.",
-        "visual": "Tactical Soldier standing firm amidst a secure crossroads as dust settles around them.",
+        "visual": "Tactical Soldier standing firm amidst a secure crossroads as dust settles around them., European crossroads, daylight, clearing smoke, wide shot",
         "environment": "European crossroads, daylight, clearing smoke",
         "composition": "wide shot",
         "chars": [
@@ -1484,7 +1493,7 @@
         "text": "The C-47 shudders as flak bursts, and Sergeant Matt Baker feels the plane tilt dangerously.",
         "scripture": "",
         "intro": "",
-        "visual": "inside C-47 cockpit, paratroopers braced, anti‑aircraft burst visible through side window, light flickering",
+        "visual": "inside C-47 cockpit, paratroopers braced, anti‑aircraft burst visible through side window, light flickering, over the English Channel, night, cloudy, distant horizon, wide interior shot, low angle looking out window",
         "environment": "over the English Channel, night, cloudy, distant horizon",
         "composition": "wide interior shot, low angle looking out window",
         "chars": [
@@ -1498,7 +1507,7 @@
         "text": "Anti‑aircraft shells rip the fuselage; Private David Muzza is killed, and the squad is thrown into chaos.",
         "scripture": "",
         "intro": "",
-        "visual": "C-47 hull torn, smoke pouring, a soldier falling out, silhouette of Private David Muzza",
+        "visual": "C-47 hull torn, smoke pouring, a soldier falling out, silhouette of Private David Muzza, mid‑air, dark sky, flak explosion, close‑up on open hatch, falling figure",
         "environment": "mid‑air, dark sky, flak explosion",
         "composition": "close‑up on open hatch, falling figure",
         "chars": [
@@ -1506,19 +1515,19 @@
         ],
         "camera": "push_in",
         "delivery": "urgent",
-        "sfx": "explosion"
+        "sfx": "none"
        },
        {
         "text": "Baker's parachute snaps open, his body spinning over Normandy's dim dawn, the ground a mottled patch below.",
         "scripture": "",
         "intro": "",
-        "visual": "parachute inflating, anatomy_model descending, clouds below, sunrise hint",
+        "visual": "parachute inflating, anatomy_model descending, clouds below, sunrise hint, early dawn, misty sky over Normandy coastline, medium shot from side, parachutist centered",
         "environment": "early dawn, misty sky over Normandy coastline",
         "composition": "medium shot from side, parachutist centered",
         "chars": [
          "anatomy_model"
         ],
-        "camera": "drift_down",
+        "camera": "pan_down",
         "delivery": "intrigue",
         "sfx": "wind"
        },
@@ -1526,7 +1535,7 @@
         "text": "He lands hard in a hedgerow, the wind howls, and distant gunfire rattles his ears.",
         "scripture": "",
         "intro": "",
-        "visual": "soldier landing in hedgerow, mud splatter, helmet cracked",
+        "visual": "soldier landing in hedgerow, mud splatter, helmet cracked, soft morning light, field with hedgerows, fog, low angle, ground level",
         "environment": "soft morning light, field with hedgerows, fog",
         "composition": "low angle, ground level",
         "chars": [
@@ -1534,13 +1543,13 @@
         ],
         "camera": "tilt_up",
         "delivery": "tense",
-        "sfx": "thud"
+        "sfx": "none"
        },
        {
         "text": "Crouching, Baker spots radioman PFC Kevin Leggett signalling with a lamp, their eyes locking across the field.",
         "scripture": "",
         "intro": "",
-        "visual": "two soldiers crouched, one holding a signal lamp, the other scanning horizon",
+        "visual": "two soldiers crouched, one holding a signal lamp, the other scanning horizon, open field, dew, faint sunrise, over‑the‑shoulder of Baker, lamp glow",
         "environment": "open field, dew, faint sunrise",
         "composition": "over‑the‑shoulder of Baker, lamp glow",
         "chars": [
@@ -1548,13 +1557,13 @@
         ],
         "camera": "push_in",
         "delivery": "soft",
-        "sfx": "click"
+        "sfx": "none"
        },
        {
         "text": "Leggett whispers the coordinates; they hear footsteps as Staff Sergeant 'Mac' Hassey and Lt. Col. Cole emerge from the mist.",
         "scripture": "",
         "intro": "",
-        "visual": "three figures emerging from mist: two in paratrooper gear, one older officer with insignia",
+        "visual": "three figures emerging from mist: two in paratrooper gear, one older officer with insignia, misty meadow, low light, wide shot, figures spaced",
         "environment": "misty meadow, low light",
         "composition": "wide shot, figures spaced",
         "chars": [
@@ -1568,21 +1577,21 @@
         "text": "Mac points toward a cluster of Flak 38 guns, orders Baker and Leggett to plant explosives before dawn.",
         "scripture": "",
         "intro": "",
-        "visual": "Mac pointing toward distant anti‑aircraft battery, map in hand, Baker and Leggett listening",
+        "visual": "Mac pointing toward distant anti‑aircraft battery, map in hand, Baker and Leggett listening, war‑torn field, scattered debris, close‑up on hands and gun barrel",
         "environment": "war‑torn field, scattered debris",
         "composition": "close‑up on hands and gun barrel",
         "chars": [
          "anatomy_model"
         ],
-        "camera": "zoom_in",
+        "camera": "push_in",
         "delivery": "urgent",
-        "sfx": "radio static"
+        "sfx": "none"
        },
        {
         "text": "The three crawl low, avoiding tracer fire; Leggett slots the charge, and Mac readies a fuse.",
         "scripture": "",
         "intro": "",
-        "visual": "team crawling low behind a low wall, Leggett attaching a demolition charge to gun barrel",
+        "visual": "team crawling low behind a low wall, Leggett attaching a demolition charge to gun barrel, shaded ditch, early light, side view, ground level",
         "environment": "shaded ditch, early light",
         "composition": "side view, ground level",
         "chars": [
@@ -1590,27 +1599,27 @@
         ],
         "camera": "drift_right",
         "delivery": "tense",
-        "sfx": "rustle"
+        "sfx": "none"
        },
        {
         "text": "A muffled pop erupts; the first gun erupts in flame, metal shattering as smoke curls skyward.",
         "scripture": "",
         "intro": "",
-        "visual": "explosion at gun, bright fireball, metal fragments flying, smoke plume",
+        "visual": "explosion at gun, bright fireball, metal fragments flying, smoke plume, open field, sunrise lighting, centered explosion, dynamic",
         "environment": "open field, sunrise lighting",
         "composition": "centered explosion, dynamic",
         "chars": [
          "anatomy_model"
         ],
         "camera": "pull_out",
-        "delivery": "dramatic",
+        "delivery": "calm",
         "sfx": "boom"
        },
        {
         "text": "The second Flak 38 collapses seconds later, silencing the anti‑aircraft barrage and clearing the landing zone for the 4th Infantry.",
         "scripture": "",
         "intro": "",
-        "visual": "second gun collapsing, crew scrambling, smoke thickening, Baker raising his rifle",
+        "visual": "second gun collapsing, crew scrambling, smoke thickening, Baker raising his rifle, same field, smoke lingering, medium shot, action focus",
         "environment": "same field, smoke lingering",
         "composition": "medium shot, action focus",
         "chars": [
@@ -1618,13 +1627,13 @@
         ],
         "camera": "push_in",
         "delivery": "urgent",
-        "sfx": "crunch"
+        "sfx": "none"
        },
        {
         "text": "With the guns down, the team radios the 502nd, reporting the cleared corridor and urging the gliders to land.",
         "scripture": "",
         "intro": "",
-        "visual": "Baker kneeling, hand on radio, waving signal, map of cleared corridor displayed",
+        "visual": "Baker kneeling, hand on radio, waving signal, map of cleared corridor displayed, smoke cleared area, dawn brightening, close‑up on radio and hand",
         "environment": "smoke cleared area, dawn brightening",
         "composition": "close‑up on radio and hand",
         "chars": [
@@ -1638,21 +1647,21 @@
         "text": "Baker checks his gear, wipes sweat from his brow, and steadies his rifle, ready to push toward Utah Beach.",
         "scripture": "",
         "intro": "",
-        "visual": "Baker wiping sweat, checking rifle, eyes scanning horizon, Utah Beach sign in background",
+        "visual": "Baker wiping sweat, checking rifle, eyes scanning horizon, Utah Beach sign in background, open ground, early daylight, medium close-up, focus on face",
         "environment": "open ground, early daylight",
         "composition": "medium close-up, focus on face",
         "chars": [
          "anatomy_model"
         ],
         "camera": "push_in",
-        "delivery": "determined",
+        "delivery": "calm",
         "sfx": "none"
        },
        {
         "text": "The sky brightens as dawn breaks, and the distant rumble of landing craft signals the battle's true beginning.",
         "scripture": "",
         "intro": "",
-        "visual": "sunrise over Normandy coast, distant gliders approaching, silhouettes of landing craft on water",
+        "visual": "sunrise over Normandy coast, distant gliders approaching, silhouettes of landing craft on water, brightening sky, calm sea, wide establishing shot",
         "environment": "brightening sky, calm sea",
         "composition": "wide establishing shot",
         "chars": [
@@ -1660,7 +1669,7 @@
         ],
         "camera": "pan_right",
         "delivery": "warm",
-        "sfx": "seagull"
+        "sfx": "none"
        }
       ]
      },
@@ -1669,7 +1678,7 @@
       "scenes": [
        {
         "text": "How do you clear a hostile town when every window hides a rifle? On D-Day plus one, the 502nd pushes into Vierville.",
-        "visual": "A 3D anatomical paratrooper moving cautiously past a ruined stone wall in a French village",
+        "visual": "A 3D anatomical paratrooper moving cautiously past a ruined stone wall in a French village, Vierville streets, overcast daylight, rubble and smoke, medium tracking shot",
         "environment": "Vierville streets, overcast daylight, rubble and smoke",
         "composition": "medium tracking shot",
         "chars": [
@@ -1683,7 +1692,7 @@
        },
        {
         "text": "Assistance arrives from a heavy metal beast. An M5 Stuart light tank rolls forward, commanded by Sergeant George Risner.",
-        "visual": "A small light tank rumbling down a narrow cobbled street flanked by destroyed buildings",
+        "visual": "A small light tank rumbling down a narrow cobbled street flanked by destroyed buildings, Vierville, daytime, dust settling from recent shelling, low angle shot",
         "environment": "Vierville, daytime, dust settling from recent shelling",
         "composition": "low angle shot",
         "chars": [],
@@ -1695,7 +1704,7 @@
        },
        {
         "text": "Risner is more than a tank commander. He is Matt Baker's closest friend, bringing steel armor and heavy firepower to the fight.",
-        "visual": "A tactical soldier looking up towards a tank commander hatch with visible relief",
+        "visual": "A tactical soldier looking up towards a tank commander hatch with visible relief, Village street, afternoon, smoke drifting, over-the-shoulder shot",
         "environment": "Village street, afternoon, smoke drifting",
         "composition": "over-the-shoulder shot",
         "chars": [
@@ -1709,7 +1718,7 @@
        },
        {
         "text": "Working in tight coordination, the squad and the Stuart clear the entrenched enemy from the stone houses of Vierville.",
-        "visual": "A paratrooper aiming an M1 Garand near a shattered doorway while a tank turret turns",
+        "visual": "A paratrooper aiming an M1 Garand near a shattered doorway while a tank turret turns, Ruined French cottage interior, dim natural light, medium close-up",
         "environment": "Ruined French cottage interior, dim natural light",
         "composition": "medium close-up",
         "chars": [
@@ -1723,7 +1732,7 @@
        },
        {
         "text": "An armored counterattack strikes the town. The Stuart swings its turret into position, returning heavy fire to beat back the assault.",
-        "visual": "The light tank firing its main gun down a smoke-filled boulevard",
+        "visual": "The light tank firing its main gun down a smoke-filled boulevard, Vierville crossroad, bright muzzle flash, thick smoke, wide action shot",
         "environment": "Vierville crossroad, bright muzzle flash, thick smoke",
         "composition": "wide action shot",
         "chars": [],
@@ -1735,7 +1744,7 @@
        },
        {
         "text": "With Vierville secured, the mission shifts. The squad embarks on the tank to push toward a vital crossroad near Saint-Côme-du-Mont.",
-        "visual": "Paratroopers riding on the rear deck of the moving M5 Stuart tank",
+        "visual": "Paratroopers riding on the rear deck of the moving M5 Stuart tank, Country road outside Vierville, open fields, overcast sky, wide tracking shot",
         "environment": "Country road outside Vierville, open fields, overcast sky",
         "composition": "wide tracking shot",
         "chars": [
@@ -1743,13 +1752,13 @@
         ],
         "camera": "pull_out",
         "delivery": "tense",
-        "sfx": "engine",
+        "sfx": "none",
         "scripture": "",
         "intro": ""
        },
        {
         "text": "Heavy German defenses block the route. The tank pushes through the line, smashing open the road for the advancing infantry.",
-        "visual": "The tank plowing through a wooden fence and barbed wire barricade",
+        "visual": "The tank plowing through a wooden fence and barbed wire barricade, Hedgerow country, daytime, flying debris, low angle shot",
         "environment": "Hedgerow country, daytime, flying debris",
         "composition": "low angle shot",
         "chars": [],
@@ -1761,11 +1770,11 @@
        },
        {
         "text": "Suddenly, disaster strikes from the hedgerows. A hidden Panzerfaust anti-tank weapon catches the Stuart in a devastating ambush.",
-        "visual": "A flash of an explosion striking the side armor of the light tank",
+        "visual": "A flash of an explosion striking the side armor of the light tank, Crossroad near Saint-Côme-du-Mont, smoke and flying sparks, close-up impact shot",
         "environment": "Crossroad near Saint-Côme-du-Mont, smoke and flying sparks",
         "composition": "close-up impact shot",
         "chars": [],
-        "camera": "shake",
+        "camera": "push_in",
         "delivery": "tense",
         "sfx": "boom",
         "scripture": "",
@@ -1773,7 +1782,7 @@
        },
        {
         "text": "The tank is immobilized and trapped. Trapped under heavy fire, Sergeant Risner makes the ultimate sacrifice.",
-        "visual": "A tank commander standing exposed in the hatch, firing a weapon to draw enemy fire away",
+        "visual": "A tank commander standing exposed in the hatch, firing a weapon to draw enemy fire away, Burning crossroads, heavy smoke, afternoon light, medium shot",
         "environment": "Burning crossroads, heavy smoke, afternoon light",
         "composition": "medium shot",
         "chars": [],
@@ -1785,7 +1794,7 @@
        },
        {
         "text": "Risner lays down continuous cover fire, buying precious seconds for Baker and his squad to escape certain death.",
-        "visual": "A tactical paratrooper diving behind a stone embankment while muzzle flashes erupt behind him",
+        "visual": "A tactical paratrooper diving behind a stone embankment while muzzle flashes erupt behind him, Roadside ditch, chaotic combat, dust and smoke, over-the-shoulder shot",
         "environment": "Roadside ditch, chaotic combat, dust and smoke",
         "composition": "over-the-shoulder shot",
         "chars": [
@@ -1799,7 +1808,7 @@
        },
        {
         "text": "Risner falls at his post, giving his life for his friends. This tragic loss brands the location forever as Dead Mans Corner.",
-        "visual": "A solitary helmet resting on a wooden cross beside a ruined crossroad",
+        "visual": "A solitary helmet resting on a wooden cross beside a ruined crossroad, Quiet French crossroad, somber dusk lighting, mist rising, wide static shot",
         "environment": "Quiet French crossroad, somber dusk lighting, mist rising",
         "composition": "wide static shot",
         "chars": [],
@@ -1818,7 +1827,7 @@
         "text": "The morning air trembles as Stuka sirens wail, warning the 502nd of incoming dive‑bombers over Saint‑Côme‑du‑Mont.",
         "scripture": "",
         "intro": "",
-        "visual": "Tactical Soldier standing on a ridge, head turned upward, Stuka silhouette looming in dark clouds.",
+        "visual": "Tactical Soldier standing on a ridge, head turned upward, Stuka silhouette looming in dark clouds., Saint‑Côme‑du‑Mont outskirts, early morning, overcast sky, distant aircraft., wide establishing shot",
         "environment": "Saint‑Côme‑du‑Mont outskirts, early morning, overcast sky, distant aircraft.",
         "composition": "wide establishing shot",
         "chars": [
@@ -1832,7 +1841,7 @@
         "text": "Paratroopers scramble for cover behind shattered hedgerows, the Tactical Soldier crouching low, rifle ready, while artillery shells thud in the distance.",
         "scripture": "",
         "intro": "",
-        "visual": "Tactical Soldier crouched behind broken hedgerow, rifle aimed, debris scattered around.",
+        "visual": "Tactical Soldier crouched behind broken hedgerow, rifle aimed, debris scattered around., Field near the farmhouse, mid‑morning, light rain, muddy ground., over‑the‑shoulder close‑up",
         "environment": "Field near the farmhouse, mid‑morning, light rain, muddy ground.",
         "composition": "over‑the‑shoulder close‑up",
         "chars": [
@@ -1846,7 +1855,7 @@
         "text": "First objective: seize the stone farmhouse perched on the ridge, its windows bristling with German MG 42 fire.",
         "scripture": "",
         "intro": "",
-        "visual": "Tactical Soldier pointing toward stone farmhouse, MG 42 barrels visible through windows.",
+        "visual": "Tactical Soldier pointing toward stone farmhouse, MG 42 barrels visible through windows., Ridge farmhouse, late morning, sun casting long shadows., medium shot",
         "environment": "Ridge farmhouse, late morning, sun casting long shadows.",
         "composition": "medium shot",
         "chars": [
@@ -1860,7 +1869,7 @@
         "text": "Baker orders a fire team to lay suppressive fire, while an assault team flanks left, slipping through a narrow barn doorway.",
         "scripture": "",
         "intro": "",
-        "visual": "Two Tactical Soldiers moving left, one firing, another slipping through a narrow barn doorway.",
+        "visual": "Two Tactical Soldiers moving left, one firing, another slipping through a narrow barn doorway., Barn interior, low light, dust motes floating., low angle",
         "environment": "Barn interior, low light, dust motes floating.",
         "composition": "low angle",
         "chars": [
@@ -1874,7 +1883,7 @@
         "text": "Bullets pepper the walls; the Tactical Soldier throws a grenade, the explosion silencing the machine guns and opening the doorway.",
         "scripture": "",
         "intro": "",
-        "visual": "Tactical Soldier throwing grenade, explosion lighting the interior, German MG silenced.",
+        "visual": "Tactical Soldier throwing grenade, explosion lighting the interior, German MG silenced., Barn interior, immediate after explosion, thick smoke., close-up",
         "environment": "Barn interior, immediate after explosion, thick smoke.",
         "composition": "close-up",
         "chars": [
@@ -1888,27 +1897,27 @@
         "text": "Inside, the squad clears the rooms room by room, using close‑quarter fire and the smoke screen to mask their advance.",
         "scripture": "",
         "intro": "",
-        "visual": "Tactical Soldier leading squad through cramped rooms, smoke screen hanging low.",
+        "visual": "Tactical Soldier leading squad through cramped rooms, smoke screen hanging low., Inside farmhouse, dim lighting, smoke swirling., wide interior shot",
         "environment": "Inside farmhouse, dim lighting, smoke swirling.",
         "composition": "wide interior shot",
         "chars": [
          "anatomy_model"
         ],
         "camera": "pan_left",
-        "delivery": "steady",
+        "delivery": "calm",
         "sfx": "none"
        },
        {
         "text": "Just as they secure the farmhouse, a wave of Stuka bombs erupts, shaking the timber and sending shrapnel raining down.",
         "scripture": "",
         "intro": "",
-        "visual": "Tactical Soldier looking up as Stuka bomb streaks down, wooden beams cracking.",
+        "visual": "Tactical Soldier looking up as Stuka bomb streaks down, wooden beams cracking., Farmhouse courtyard, afternoon, sky darkening with clouds., wide shot",
         "environment": "Farmhouse courtyard, afternoon, sky darkening with clouds.",
         "composition": "wide shot",
         "chars": [
          "anatomy_model"
         ],
-        "camera": "tilt_down",
+        "camera": "push_in",
         "delivery": "tense",
         "sfx": "riser"
        },
@@ -1916,7 +1925,7 @@
         "text": "The 502nd forms a defensive perimeter, the Tactical Soldier manning a M1919 Browning, laying down rapid fire on approaching infantry.",
         "scripture": "",
         "intro": "",
-        "visual": "Tactical Soldier at M1919 Browning, muzzle flash, enemy silhouettes approaching.",
+        "visual": "Tactical Soldier at M1919 Browning, muzzle flash, enemy silhouettes approaching., Defensive perimeter, dusk, low light, scattered sandbags., medium close-up",
         "environment": "Defensive perimeter, dusk, low light, scattered sandbags.",
         "composition": "medium close-up",
         "chars": [
@@ -1930,7 +1939,7 @@
         "text": "German armor appears on the causeway, a Panzer IV roaring forward; the squad calls in artillery, the ground trembling with each salvo.",
         "scripture": "",
         "intro": "",
-        "visual": "Tactical Soldier watching Panzer IV crossing causeway, artillery smoke rising in the background.",
+        "visual": "Tactical Soldier watching Panzer IV crossing causeway, artillery smoke rising in the background., Causeway, evening, flickering firelight from distant explosions., wide shot",
         "environment": "Causeway, evening, flickering firelight from distant explosions.",
         "composition": "wide shot",
         "chars": [
@@ -1944,21 +1953,21 @@
         "text": "Explosions tear the road, but the paratroopers hold their ground, repelling wave after wave until darkness cloaks the battlefield.",
         "scripture": "",
         "intro": "",
-        "visual": "Tactical Soldier holding position, night falling, flares illuminate the battlefield.",
+        "visual": "Tactical Soldier holding position, night falling, flares illuminate the battlefield., Causeway at night, stars visible, firelight casting long shadows., low angle",
         "environment": "Causeway at night, stars visible, firelight casting long shadows.",
         "composition": "low angle",
         "chars": [
          "anatomy_model"
         ],
         "camera": "drift_right",
-        "delivery": "steady",
+        "delivery": "calm",
         "sfx": "wind"
        },
        {
         "text": "At dawn, the causeway stands cleared; Baker’s men march toward Carentan, the road now a lifeline for the advancing divisions.",
         "scripture": "",
         "intro": "",
-        "visual": "Tactical Soldier marching forward, sunrise behind, cleared road stretching toward Carentan.",
+        "visual": "Tactical Soldier marching forward, sunrise behind, cleared road stretching toward Carentan., Causeway at dawn, clear sky, soft golden light., wide establishing shot",
         "environment": "Causeway at dawn, clear sky, soft golden light.",
         "composition": "wide establishing shot",
         "chars": [
@@ -1975,7 +1984,7 @@
       "scenes": [
        {
         "text": "How do you translate chaotic real combat into a playable game without losing historical truth?",
-        "visual": "A 3D tactical military figure in US Army paratrooper gear studying a detailed topographic map on a wooden table.",
+        "visual": "A 3D tactical military figure in US Army paratrooper gear studying a detailed topographic map on a wooden table., A dimly lit command tent, evening, quiet atmosphere, period maps and documents., Over-the-shoulder medium shot focusing on the map and the tactical soldier.",
         "environment": "A dimly lit command tent, evening, quiet atmosphere, period maps and documents.",
         "composition": "Over-the-shoulder medium shot focusing on the map and the tactical soldier.",
         "chars": [
@@ -1987,7 +1996,7 @@
        },
        {
         "text": "Developers turned to retired US Army Colonel John Antal to shape every tactical decision you make.",
-        "visual": "A tactical soldier pointing at strategic troop movement markers on a large campaign map.",
+        "visual": "A tactical soldier pointing at strategic troop movement markers on a large campaign map., A military planning room, afternoon, overcast light through a window., Medium shot focusing on hand gestures over the map.",
         "environment": "A military planning room, afternoon, overcast light through a window.",
         "composition": "Medium shot focusing on hand gestures over the map.",
         "chars": [
@@ -1999,7 +2008,7 @@
        },
        {
         "text": "Antal brought decades of actual military experience to ensure the infantry tactics mirrored reality.",
-        "visual": "A 3D anatomical military figure wearing a helmet and web equipment standing in a resolute command posture.",
+        "visual": "A 3D anatomical military figure wearing a helmet and web equipment standing in a resolute command posture., A tactical briefing area, stark lighting, neutral background., Low angle full-body shot emphasizing authority and readiness.",
         "environment": "A tactical briefing area, stark lighting, neutral background.",
         "composition": "Low angle full-body shot emphasizing authority and readiness.",
         "chars": [
@@ -2011,7 +2020,7 @@
        },
        {
         "text": "Every mission mirrors the actual documented operations conducted by the 502nd Parachute Infantry Regiment.",
-        "visual": "A tactical soldier examining historical archive photographs spread across a rustic wooden desk.",
+        "visual": "A tactical soldier examining historical archive photographs spread across a rustic wooden desk., An archive room, warm desk lamp light, quiet historical atmosphere., Close-up shot of hands sorting through weathered paper photos.",
         "environment": "An archive room, warm desk lamp light, quiet historical atmosphere.",
         "composition": "Close-up shot of hands sorting through weathered paper photos.",
         "chars": [
@@ -2023,7 +2032,7 @@
        },
        {
         "text": "Real veteran interviews added crucial psychological depth and tactical authenticity to the squad mechanics.",
-        "visual": "A tactical soldier holding a period radio receiver in a field communications setup.",
+        "visual": "A tactical soldier holding a period radio receiver in a field communications setup., A field encampment, twilight, faint wind sounds., Medium close-up focusing on the soldier and the radio equipment.",
         "environment": "A field encampment, twilight, faint wind sounds.",
         "composition": "Medium close-up focusing on the soldier and the radio equipment.",
         "chars": [
@@ -2035,7 +2044,7 @@
        },
        {
         "text": "Testing actual period weapons provided the exact weight, handling limitations, and erratic firing accuracy.",
-        "visual": "A tactical soldier inspecting an M1 Garand rifle in a detailed close-up gear check.",
+        "visual": "A tactical soldier inspecting an M1 Garand rifle in a detailed close-up gear check., An armory workshop, bright directional light, metallic tools in the background., Macro shot focusing on the rifle mechanism and the soldier's gloved hands.",
         "environment": "An armory workshop, bright directional light, metallic tools in the background.",
         "composition": "Macro shot focusing on the rifle mechanism and the soldier's gloved hands.",
         "chars": [
@@ -2047,7 +2056,7 @@
        },
        {
         "text": "The game enforces the Four Fs: Find, Fix, Flank, and Finish, mirroring real WWII doctrine.",
-        "visual": "A tactical soldier gesturing toward flanking routes sketched on a tactical chalkboard.",
+        "visual": "A tactical soldier gesturing toward flanking routes sketched on a tactical chalkboard., A briefing classroom, chalkboard background, clean daylight., Medium wide shot showing posture and instructional gestures.",
         "environment": "A briefing classroom, chalkboard background, clean daylight.",
         "composition": "Medium wide shot showing posture and instructional gestures.",
         "chars": [
@@ -2059,7 +2068,7 @@
        },
        {
         "text": "Fire teams pin down enemies with suppressive fire while assault teams maneuver for the flanking strike.",
-        "visual": "A tactical soldier crouching behind low stone wall cover with a standard rifle ready.",
+        "visual": "A tactical soldier crouching behind low stone wall cover with a standard rifle ready., A ruined European village street, daytime, debris scattered around., Low angle medium shot highlighting tactical cover use.",
         "environment": "A ruined European village street, daytime, debris scattered around.",
         "composition": "Low angle medium shot highlighting tactical cover use.",
         "chars": [
@@ -2071,7 +2080,7 @@
        },
        {
         "text": "Inaccurate weapon models force you to rely completely on your squad instead of lone wolf marksmanship.",
-        "visual": "A tactical soldier aiming through iron sights with visible tension in arms and shoulders.",
+        "visual": "A tactical soldier aiming through iron sights with visible tension in arms and shoulders., A combat trench, dusty light, realistic tactical gear details., First-person perspective over-the-shoulder framing.",
         "environment": "A combat trench, dusty light, realistic tactical gear details.",
         "composition": "First-person perspective over-the-shoulder framing.",
         "chars": [
@@ -2083,7 +2092,7 @@
        },
        {
         "text": "By grounding gameplay in historical research, every tactical choice carries the weight of actual combat.",
-        "visual": "A tactical soldier standing tall in full paratrooper gear looking out over a reconstructed battlefield.",
+        "visual": "A tactical soldier standing tall in full paratrooper gear looking out over a reconstructed battlefield., An open field at sunset, golden hour lighting, dramatic sky., Wide establishing shot emphasizing scale and historical gravity.",
         "environment": "An open field at sunset, golden hour lighting, dramatic sky.",
         "composition": "Wide establishing shot emphasizing scale and historical gravity.",
         "chars": [
@@ -2100,7 +2109,7 @@
       "scenes": [
        {
         "text": "What does exhaustion look like after the smoke clears over Carentan?",
-        "visual": "A 3D anatomical military figure in US Army paratrooper gear sitting on rubble, exhausted posture, helmet off, resting head in hands.",
+        "visual": "A 3D anatomical military figure in US Army paratrooper gear sitting on rubble, exhausted posture, helmet off, resting head in hands., Ruined French town street, daylight, drifting smoke, rubble strewn across cobblestones., Medium shot, eye-level framing focusing on the soldier.",
         "environment": "Ruined French town street, daylight, drifting smoke, rubble strewn across cobblestones.",
         "composition": "Medium shot, eye-level framing focusing on the soldier.",
         "chars": [
@@ -2114,7 +2123,7 @@
        },
        {
         "text": "Recognition finally reaches the battle-worn paratroopers who held the line against heavy odds.",
-        "visual": "A tactical soldier receiving commendation papers from an officer, standing straight despite deep fatigue.",
+        "visual": "A tactical soldier receiving commendation papers from an officer, standing straight despite deep fatigue., Shattered town square, afternoon sunlight breaking through dust clouds., Over-the-shoulder shot, shallow depth of field.",
         "environment": "Shattered town square, afternoon sunlight breaking through dust clouds.",
         "composition": "Over-the-shoulder shot, shallow depth of field.",
         "chars": [
@@ -2128,7 +2137,7 @@
        },
        {
         "text": "How do historians capture the raw truth of frontline combat survival?",
-        "visual": "An open notebook on a wooden crate with a pen resting beside it, battlefield map unrolled underneath.",
+        "visual": "An open notebook on a wooden crate with a pen resting beside it, battlefield map unrolled underneath., Command tent interior, dim lantern light, dust motes floating in air., Close-up shot, angled from above.",
         "environment": "Command tent interior, dim lantern light, dust motes floating in air.",
         "composition": "Close-up shot, angled from above.",
         "chars": [],
@@ -2140,7 +2149,7 @@
        },
        {
         "text": "Colonel Marshall interviews the stunned survivors, recording every detail of the brutal engagements.",
-        "visual": "A military figure speaking intently while holding a field notebook, listening to a seated paratrooper.",
+        "visual": "A military figure speaking intently while holding a field notebook, listening to a seated paratrooper., Temporary field headquarters, canvas walls fluttering in the breeze., Medium close-up, steady framing.",
         "environment": "Temporary field headquarters, canvas walls fluttering in the breeze.",
         "composition": "Medium close-up, steady framing.",
         "chars": [
@@ -2154,7 +2163,7 @@
        },
        {
         "text": "What happens when unexpected bombardment shatters a fragile moment of relief?",
-        "visual": "An artillery shell exploding in the distance behind a ruined stone wall, kicking up dirt and debris.",
+        "visual": "An artillery shell exploding in the distance behind a ruined stone wall, kicking up dirt and debris., Carentan outskirts, gray overcast sky, jagged brick ruins., Wide landscape shot, low angle.",
         "environment": "Carentan outskirts, gray overcast sky, jagged brick ruins.",
         "composition": "Wide landscape shot, low angle.",
         "chars": [],
@@ -2166,7 +2175,7 @@
        },
        {
         "text": "The fight continues relentlessly as enemy artillery targets the newly secured crossroads.",
-        "visual": "A tactical soldier diving behind a thick stone pillar as shrapnel flies past overhead.",
+        "visual": "A tactical soldier diving behind a thick stone pillar as shrapnel flies past overhead., Cobblestone street, flying debris, thick smoke from nearby blasts., Action tracking shot, dynamic angle.",
         "environment": "Cobblestone street, flying debris, thick smoke from nearby blasts.",
         "composition": "Action tracking shot, dynamic angle.",
         "chars": [
@@ -2180,7 +2189,7 @@
        },
        {
         "text": "What does tactical gameplay in Brothers in Arms actually teach us about history?",
-        "visual": "A digital tactical interface overlay on a map showing fire and maneuver vectors.",
+        "visual": "A digital tactical interface overlay on a map showing fire and maneuver vectors., Darkened room with a glowing screen casting light on a desk., Close-up shot, sharp focus on map details.",
         "environment": "Darkened room with a glowing screen casting light on a desk.",
         "composition": "Close-up shot, sharp focus on map details.",
         "chars": [],
@@ -2192,7 +2201,7 @@
        },
        {
         "text": "The Four Fs—Find, Fix, Flank, and Finish—mirror the exact tactical reality faced by airborne infantry.",
-        "visual": "A split-screen style 3D tactical diagram showing squad movement patterns converging on a target.",
+        "visual": "A split-screen style 3D tactical diagram showing squad movement patterns converging on a target., Clean minimalist tactical display, blue and gold lighting., Symmetrical centered framing.",
         "environment": "Clean minimalist tactical display, blue and gold lighting.",
         "composition": "Symmetrical centered framing.",
         "chars": [
@@ -2206,7 +2215,7 @@
        },
        {
         "text": "Strategy always outweighs individual marksmanship when survival depends on disciplined teamwork under fire.",
-        "visual": "A 3D tactical soldier signaling teammates forward with a hand gesture amid low cover.",
+        "visual": "A 3D tactical soldier signaling teammates forward with a hand gesture amid low cover., Shattered hedgerow, evening twilight, realistic tactical gear., Medium shot, grounded eye-level perspective.",
         "environment": "Shattered hedgerow, evening twilight, realistic tactical gear.",
         "composition": "Medium shot, grounded eye-level perspective.",
         "chars": [
@@ -2220,7 +2229,7 @@
        },
        {
         "text": "Subscribe for more deep dives into gaming history and tactical masterpieces.",
-        "visual": "A tactical soldier standing resolute against a horizon at sunrise, holding a rifle at the ready.",
+        "visual": "A tactical soldier standing resolute against a horizon at sunrise, holding a rifle at the ready., Open Normandy field, golden hour sunrise, long shadows stretching across grass., Wide hero shot, upward low-angle perspective.",
         "environment": "Open Normandy field, golden hour sunrise, long shadows stretching across grass.",
         "composition": "Wide hero shot, upward low-angle perspective.",
         "chars": [
@@ -2724,7 +2733,41 @@
        "title": "Why A US Army Colonel Designed This Game"
       }
      }
-    ]
+    ],
+    "yt": {
+     "titles": [
+      "How Brothers in Arms Mastered WWII Tactical Shooters",
+      "The Real Military Tactics Behind Brothers in Arms",
+      "Inside the Historical Accuracy of Brothers in Arms"
+     ],
+     "best": 0,
+     "why_best": "It highlights the game's unique tactical focus and historical roots concisely and accurately.",
+     "description_intro": "Discover how Gearbox Software used authentic military history and real tactical doctrine to build the groundbreaking shooter Brothers in Arms. Explore the design behind its famous squad mechanics and Normandy campaign accuracy.",
+     "hashtags": [
+      "#BrothersInArms",
+      "#WW2History",
+      "#TacticalShooter"
+     ],
+     "tags": [
+      "Brothers in Arms",
+      "Gearbox Software",
+      "WW2 tactical shooter",
+      "military tactics in video games",
+      "Road to Hill 30",
+      "Normandy campaign",
+      "Find Fix Flank Finish",
+      "historical game design",
+      "WW2 history",
+      "tactical FPS"
+     ],
+     "pinned_comment": "What was your favorite squad tactic or mission in Brothers in Arms? Let us know below!",
+     "playlist": "What Happens If...",
+     "title": "How Brothers in Arms Mastered WWII Tactical Shooters"
+    },
+    "style": "photorealistic 3D anatomical render, muscular ecorche human figure, active muscles glowing red-orange, pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos, cinematic 3D render, dramatic lighting, gritty World War II atmosphere",
+    "voice": "am_fenrir",
+    "mood": "energy",
+    "warnings": []
    },
    "result": {
     "score": 9,
