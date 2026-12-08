@@ -18,23 +18,29 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "render_long",
  "progress": 55,
  "detail": "'render_long' failed; retrying in the next run",
  "attempts": {
-  "render_long": 1
+  "render_long": 2
  },
  "errors": [
   {
    "at": "2026-12-08T19:24:12+00:00",
    "stage": "render_long",
    "message": "render_long failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
+  },
+  {
+   "at": "2026-12-08T19:25:44+00:00",
+   "stage": "render_long",
+   "message": "render_long failed (attempt 2/3): FileNotFoundError(2, 'No such file or directory')"
   }
  ],
  "warnings": [
   "chart dropped (chart needs 2-8 labelled values): Over 157 million workouts logged show the sheer power of rep",
   "Short 1 skipped: 68 words / 7 scenes",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar",
@@ -66,7 +72,9 @@
   "[2026-12-08T19:23:23+00:00] narration: 8.6 min at speed 1.00, 1132 timed words, voice am_fenrir (kokoro)",
   "[2026-12-08T19:23:25+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar",
   "[2026-12-08T19:24:12+00:00] render_long failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')",
-  "[2026-12-08T19:24:16+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar"
+  "[2026-12-08T19:24:16+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar",
+  "[2026-12-08T19:25:44+00:00] render_long failed (attempt 2/3): FileNotFoundError(2, 'No such file or directory')",
+  "[2026-12-08T19:25:46+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar"
  ],
  "assets": {
   "shorts": []
@@ -74,7 +82,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T19:25:42+00:00",
+ "updated": "2026-12-08T19:25:46+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
