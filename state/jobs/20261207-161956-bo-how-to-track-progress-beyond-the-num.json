@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,10 +30,21 @@
   "[2026-12-08T06:26:17+00:00] plan ready: 'Track Fitness Progress Without the Scale: Proven Methods', 7 chapters, 85 scenes, 1512 words, 3 Shorts",
   "[2026-12-08T06:28:18+00:00] 70 images ready",
   "[2026-12-08T06:33:58+00:00] narration: 11.1 min at speed 1.00, 1512 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T06:48:46+00:00] long video rendered in 798s: 1920x1080, 11.1 min"
+  "[2026-12-08T06:48:46+00:00] long video rendered in 798s: 1920x1080, 11.1 min",
+  "[2026-12-08T06:48:52+00:00] thumbnail ready",
+  "[2026-12-08T06:50:41+00:00] Short 1 rendered: 41.0s — Your Scale Is Lying—Here's Why"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-how-to-track-progress-beyond-the-num-short1.mp4",
+    "asset": "849170269",
+    "sha256": "27af68c6ca746437ac4e6ce8ab21cb817bfbe48af5f29590d68d8b1237382c7d",
+    "n": 1,
+    "duration": 41.0,
+    "title": "Your Scale Is Lying—Here's Why"
+   }
+  ],
   "work": "849164695",
   "long": {
    "file": "20261207-161956-bo-how-to-track-progress-beyond-the-num-long.mp4",
@@ -45,7 +56,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T06:48:50+00:00",
+ "updated": "2026-12-08T06:50:41+00:00",
  "plan": {
   "title": "Beyond the Scale: Smarter Ways to Track Fitness Progress",
   "logline": "Learn how to measure real improvement with proven frameworks from NASA and lean manufacturing, not just the bathroom scale.",
@@ -1935,5 +1946,6 @@
    565.2,
    "Putting It All Together"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-how-to-track-progress-beyond-the-num/thumb.jpg"
 }
