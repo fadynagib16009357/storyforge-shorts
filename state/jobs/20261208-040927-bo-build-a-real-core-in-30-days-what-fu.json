@@ -19,16 +19,23 @@
  "also_upload": "",
  "created": "2026-12-08T04:09:27+00:00",
  "status": "running",
- "stage": "images",
- "progress": 32,
- "detail": "Generating images: 40/69",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar"
+ ],
  "log": [
   "[2026-12-08T04:09:27+00:00] job created for body-decoded: Build a real core in 30 days: what full core training does to your body (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T14:30:15+00:00] using the hand-written production plan 'Build a Real Core in 30 Days: What Happens to Your Body' (seed)",
-  "[2026-12-08T14:30:15+00:00] plan ready: 'Build a Real Core in 30 Days: What Happens to Your Body', 6 chapters, 85 scenes, 1384 words, 3 Shorts"
+  "[2026-12-08T14:30:15+00:00] plan ready: 'Build a Real Core in 30 Days: What Happens to Your Body', 6 chapters, 85 scenes, 1384 words, 3 Shorts",
+  "[2026-12-08T14:32:22+00:00] 69 images ready",
+  "[2026-12-08T14:32:24+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
+  "[2026-12-08T14:35:57+00:00] narration: 9.1 min at speed 1.00, 1384 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T14:35:59+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar"
  ],
  "assets": {
   "shorts": [],
@@ -37,7 +44,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T14:31:31+00:00",
+ "updated": "2026-12-08T14:35:59+00:00",
  "plan": {
   "title": "Build a Real Core in 30 Days: What Happens to Your Body",
   "logline": "A 30-day timeline of full core training, from the deep muscles that brace you before you move to stronger, longer-lasting abs, with an honest look at back pain, belly fat and visible abs.",
@@ -1634,5 +1641,6 @@
    82,
    84
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
