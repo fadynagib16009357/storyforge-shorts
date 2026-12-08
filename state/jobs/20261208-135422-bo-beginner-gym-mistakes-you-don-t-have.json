@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -32,10 +32,21 @@
   "[2026-12-08T23:23:12+00:00] 62 images ready",
   "[2026-12-08T23:25:02+00:00] narration: 9.3 min at speed 1.00, 1373 timed words, voice am_fenrir (kokoro)",
   "[2026-12-08T23:26:49+00:00] restored saved work files from the previous run",
-  "[2026-12-08T23:39:02+00:00] long video rendered in 669s: 1920x1080, 9.3 min"
+  "[2026-12-08T23:39:02+00:00] long video rendered in 669s: 1920x1080, 9.3 min",
+  "[2026-12-08T23:39:07+00:00] thumbnail ready",
+  "[2026-12-08T23:41:21+00:00] Short 1 rendered: 49.6s — You Don't Have to Train to Failure to Grow"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261208-135422-bo-beginner-gym-mistakes-you-don-t-have-short1.mp4",
+    "asset": "852819035",
+    "sha256": "410cdb2d7153ce99e2b6bd105610520e72c44182a995258be9ae745d1145f31d",
+    "n": 1,
+    "duration": 49.6,
+    "title": "You Don't Have to Train to Failure to Grow"
+   }
+  ],
   "work": "852813525",
   "long": {
    "file": "20261208-135422-bo-beginner-gym-mistakes-you-don-t-have-long.mp4",
@@ -47,7 +58,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T23:39:05+00:00",
+ "updated": "2026-12-08T23:41:21+00:00",
  "plan": {
   "title": "5 Beginner Gym Mistakes You Don't Have to Make",
   "logline": "Five rules beginners treat as law (every set to failure, training every day, the 30-minute shake, never adding weight, stretching to stay injury-free) tested against meta-analyses and ACSM guidance, with a simple plan that works without the suffering.",
@@ -1774,5 +1785,6 @@
    506.3,
    "Your Beginner Plan"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261208-135422-bo-beginner-gym-mistakes-you-don-t-have/thumb.jpg"
 }
