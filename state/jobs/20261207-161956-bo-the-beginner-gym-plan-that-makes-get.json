@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,10 +30,21 @@
   "[2026-12-08T07:35:27+00:00] plan ready: 'Simple Gym Blueprint for Beginners: Build Confidence Fast', 7 chapters, 89 scenes, 1523 words, 3 Shorts",
   "[2026-12-08T07:37:14+00:00] 77 images ready",
   "[2026-12-08T07:40:18+00:00] narration: 11.2 min at speed 1.00, 1523 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T07:51:44+00:00] long video rendered in 596s: 1920x1080, 11.2 min"
+  "[2026-12-08T07:51:44+00:00] long video rendered in 596s: 1920x1080, 11.2 min",
+  "[2026-12-08T07:51:49+00:00] thumbnail ready",
+  "[2026-12-08T07:53:17+00:00] Short 1 rendered: 43.7s — 5‑Minute Warm‑Up That Stops Back Pain"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-the-beginner-gym-plan-that-makes-get-short1.mp4",
+    "asset": "849382899",
+    "sha256": "1c6bce3b90db2f2e4c0010c9d4c6be61c580e6650234f093fcfc765e2ae95af2",
+    "n": 1,
+    "duration": 43.7,
+    "title": "5‑Minute Warm‑Up That Stops Back Pain"
+   }
+  ],
   "work": "849377592",
   "long": {
    "file": "20261207-161956-bo-the-beginner-gym-plan-that-makes-get-long.mp4",
@@ -45,7 +56,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T07:51:47+00:00",
+ "updated": "2026-12-08T07:53:17+00:00",
  "plan": {
   "title": "Simple Starter Gym Blueprint",
   "logline": "A step‑by‑step plan that turns gym intimidation into confidence for absolute beginners.",
@@ -2101,5 +2112,6 @@
    577.7,
    "Putting It All Together"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-the-beginner-gym-plan-that-makes-get/thumb.jpg"
 }
