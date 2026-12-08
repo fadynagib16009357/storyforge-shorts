@@ -18,12 +18,20 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "plan",
  "progress": 90,
- "detail": "Writing: metadata",
- "attempts": {},
- "errors": [],
+ "detail": "'plan' failed; retrying in the next run",
+ "attempts": {
+  "plan": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-08T18:07:12+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 1/3): QualityRejected('long script has 1072 words; expected 1080-1950 for 10 min')"
+  }
+ ],
  "warnings": [
   "chart dropped (value 30.0 not found in the research notes): Studies show video feedback speeds technique improvement mor"
  ],
@@ -43,7 +51,8 @@
   "[2026-12-08T06:14:20+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
   "[2026-12-08T09:08:34+00:00] restored saved work files from the previous run",
   "[2026-12-08T09:08:42+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
-  "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script"
+  "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script",
+  "[2026-12-08T18:07:12+00:00] plan failed (attempt 1/3): QualityRejected('long script has 1072 words; expected 1080-1950 for 10 min')"
  ],
  "assets": {
   "shorts": []
@@ -51,7 +60,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T18:07:11+00:00",
+ "updated": "2026-12-08T18:07:12+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -1219,7 +1228,7 @@
       "scenes": [
        {
         "text": "Your nervous system suddenly recruits motor units it has completely ignored for years.",
-        "visual": "Close-up cross-section of the anatomy_model glowing red-orange as motor units fire along the nervous system.",
+        "visual": "Close-up cross-section of the anatomy_model glowing red-orange as motor units fire along the nervous system., dark scientific void, close-up",
         "environment": "dark scientific void",
         "composition": "close-up",
         "chars": [
@@ -1231,7 +1240,7 @@
        },
        {
         "text": "Right about now your brain is looking for a shortcut to avoid the heavy iron.",
-        "visual": "Wide shot of the anatomy_model standing calmly amidst abstract gym equipment silhouettes.",
+        "visual": "Wide shot of the anatomy_model standing calmly amidst abstract gym equipment silhouettes., minimalist gym space, dim lighting, wide establishing shot",
         "environment": "minimalist gym space, dim lighting",
         "composition": "wide establishing shot",
         "chars": [
@@ -1243,7 +1252,7 @@
        },
        {
         "text": "Try lifting a moderate dumbbell right now and watch your central nervous system spike frequency instantly.",
-        "visual": "Medium shot of anatomy_model lifting a glowing red-orange dumbbell, highlighting muscle fiber recruitment.",
+        "visual": "Medium shot of anatomy_model lifting a glowing red-orange dumbbell, highlighting muscle fiber recruitment., minimalist gym space, dim lighting, medium shot",
         "environment": "minimalist gym space, dim lighting",
         "composition": "medium shot",
         "chars": [
@@ -1255,7 +1264,7 @@
        },
        {
         "text": "That sudden jolt is pure adaptation in real-time.",
-        "visual": "Close-up of nerve pathways pulsing with bright red-orange energy inside the anatomy_model.",
+        "visual": "Close-up of nerve pathways pulsing with bright red-orange energy inside the anatomy_model., dark scientific void, close-up",
         "environment": "dark scientific void",
         "composition": "close-up",
         "chars": [
@@ -1267,7 +1276,7 @@
        },
        {
         "text": "Gym intimidation isn't a personality flaw, it's just adrenaline overriding logic.",
-        "visual": "Low angle shot of the anatomy_model standing centered with a calm posture.",
+        "visual": "Low angle shot of the anatomy_model standing centered with a calm posture., minimalist gym space, moody lighting, low angle",
         "environment": "minimalist gym space, moody lighting",
         "composition": "low angle",
         "chars": [
@@ -1279,7 +1288,7 @@
        },
        {
         "text": "Your brain perceives heavy iron as a direct threat.",
-        "visual": "Cross-section of the anatomy_model brain glowing with intense orange nerve signals.",
+        "visual": "Cross-section of the anatomy_model brain glowing with intense orange nerve signals., dark scientific void, close-up",
         "environment": "dark scientific void",
         "composition": "close-up",
         "chars": [
@@ -1291,7 +1300,7 @@
        },
        {
         "text": "So it floods your bloodstream with cortisol before you even touch a grip.",
-        "visual": "Diagrammatic view of the anatomy_model torso showing endocrine pathways glowing red.",
+        "visual": "Diagrammatic view of the anatomy_model torso showing endocrine pathways glowing red., dark scientific void, medium shot",
         "environment": "dark scientific void",
         "composition": "medium shot",
         "chars": [
@@ -1303,7 +1312,7 @@
        },
        {
         "text": "Manage your expectations because day one is mostly neurological, not structural.",
-        "visual": "Anatomy_model displaying a glowing red spine and nervous system connections.",
+        "visual": "Anatomy_model displaying a glowing red spine and nervous system connections., minimalist gym space, dim lighting, medium shot",
         "environment": "minimalist gym space, dim lighting",
         "composition": "medium shot",
         "chars": [
@@ -1315,7 +1324,7 @@
        },
        {
         "text": "You aren't building massive muscle fibers yet.",
-        "visual": "Microscopic view of muscle fibers inside the anatomy_model resting passively.",
+        "visual": "Microscopic view of muscle fibers inside the anatomy_model resting passively., dark scientific void, close-up",
         "environment": "dark scientific void",
         "composition": "close-up",
         "chars": [
@@ -1327,7 +1336,7 @@
        },
        {
         "text": "You are simply teaching your nervous system how to coordinate the chaos.",
-        "visual": "Full body shot of the anatomy_model with glowing red-orange muscle fibers firing in unison.",
+        "visual": "Full body shot of the anatomy_model with glowing red-orange muscle fibers firing in unison., minimalist gym space, dim lighting, wide establishing shot",
         "environment": "minimalist gym space, dim lighting",
         "composition": "wide establishing shot",
         "chars": [
@@ -1344,7 +1353,7 @@
       "scenes": [
        {
         "text": "Why do stairs suddenly feel like vertical torture two days after your first leg session?",
-        "visual": "Close-up cross-section of muscle fibers showing microscopic tears under blue light",
+        "visual": "Close-up cross-section of muscle fibers showing microscopic tears under blue light, dark minimalist studio with glowing anatomical display, close-up",
         "environment": "dark minimalist studio with glowing anatomical display",
         "composition": "close-up",
         "chars": [
@@ -1356,7 +1365,7 @@
        },
        {
         "text": "Right about now your internal monologue is whispering that you broke something important in your legs.",
-        "visual": "A blue x-ray hologram figure of a torso highlighting lower back and leg muscles in red-orange",
+        "visual": "A blue x-ray hologram figure of a torso highlighting lower back and leg muscles in red-orange, dark minimalist studio, soft volumetric lighting, medium shot",
         "environment": "dark minimalist studio, soft volumetric lighting",
         "composition": "medium shot",
         "chars": [
@@ -1368,7 +1377,7 @@
        },
        {
         "text": "You didn't break anything. You just introduced your muscle fibers to micro-tears.",
-        "visual": "Macro view of striated muscle tissue fibers with tiny structural stress points highlighted",
+        "visual": "Macro view of striated muscle tissue fibers with tiny structural stress points highlighted, dark medical laboratory background, macro close-up",
         "environment": "dark medical laboratory background",
         "composition": "macro close-up",
         "chars": [
@@ -1380,7 +1389,7 @@
        },
        {
         "text": "When you lower a weight, eccentric loading forces those microscopic tears to trigger an acute cellular adaptation process.",
-        "visual": "Cross-section of a muscle cell membrane with glowing orange biological activity inside",
+        "visual": "Cross-section of a muscle cell membrane with glowing orange biological activity inside, dark minimalist studio, close-up",
         "environment": "dark minimalist studio",
         "composition": "close-up",
         "chars": [
@@ -1392,7 +1401,7 @@
        },
        {
         "text": "Then comes the localized inflammation response, rushing white blood cells and fluid directly to the damaged site.",
-        "visual": "Glowing red-orange nerve endings and fluid paths spreading through muscle fibers",
+        "visual": "Glowing red-orange nerve endings and fluid paths spreading through muscle fibers, dark medical laboratory background, medium shot",
         "environment": "dark medical laboratory background",
         "composition": "medium shot",
         "chars": [
@@ -1404,7 +1413,7 @@
        },
        {
         "text": "This sudden swelling presses directly on surrounding pain receptors and nerves, creating that familiar dull ache.",
-        "visual": "Anatomy model showing nerve pathways in the leg glowing bright orange against blue tissue",
+        "visual": "Anatomy model showing nerve pathways in the leg glowing bright orange against blue tissue, dark minimalist studio, close-up",
         "environment": "dark minimalist studio",
         "composition": "close-up",
         "chars": [
@@ -1416,7 +1425,7 @@
        },
        {
         "text": "This delayed onset muscle soreness typically peaks around forty-eight hours after your workout ends.",
-        "visual": "A calm centered posture of the blue hologram figure with glowing spine and core muscles",
+        "visual": "A calm centered posture of the blue hologram figure with glowing spine and core muscles, dark minimalist studio, wide shot",
         "environment": "dark minimalist studio",
         "composition": "wide shot",
         "chars": [
@@ -1428,7 +1437,7 @@
        },
        {
         "text": "Recovery basics dictate that quality sleep and gentle active movement help speed up cellular cleanup.",
-        "visual": "Microscopic view of protein strands binding together in vibrant red-orange hues",
+        "visual": "Microscopic view of protein strands binding together in vibrant red-orange hues, dark medical laboratory background, macro close-up",
         "environment": "dark medical laboratory background",
         "composition": "macro close-up",
         "chars": [
@@ -1440,7 +1449,7 @@
        },
        {
         "text": "Rest allows enhanced protein synthesis to repair the stressed tissue so it adapts to handle future loads.",
-        "visual": "Side profile of the anatomy model showing duller orange muscle glow and spinal alignment",
+        "visual": "Side profile of the anatomy model showing duller orange muscle glow and spinal alignment, dark minimalist studio, medium shot",
         "environment": "dark minimalist studio",
         "composition": "medium shot",
         "chars": [
@@ -1452,7 +1461,7 @@
        },
        {
         "text": "Ignore sleep and proper nutrition, and you just accumulate chronic fatigue without the structural gains.",
-        "visual": "Cross-section of muscle tissue showing structural reinforcement under blue light",
+        "visual": "Cross-section of muscle tissue showing structural reinforcement under blue light, dark medical laboratory background, close-up",
         "environment": "dark medical laboratory background",
         "composition": "close-up",
         "chars": [
@@ -1464,7 +1473,7 @@
        },
        {
         "text": "Next week, your nervous system stops panicking and learns how to recruit those stubborn fibers efficiently.",
-        "visual": "Bright nerve impulses flashing along the spine and arms of the blue x-ray hologram",
+        "visual": "Bright nerve impulses flashing along the spine and arms of the blue x-ray hologram, dark minimalist studio, wide shot",
         "environment": "dark minimalist studio",
         "composition": "wide shot",
         "chars": [
@@ -1483,7 +1492,7 @@
         "text": "Right about now your mind is trying to convince you that coordination is overrated.",
         "scripture": "",
         "intro": "",
-        "visual": "Close-up of the blue x-ray hologram brain pulsing with soft orange light inside the skull outline.",
+        "visual": "Close-up of the blue x-ray hologram brain pulsing with soft orange light inside the skull outline., dark minimalist 3D space, subtle grid lines, studio lighting, close-up",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "close-up",
         "chars": [
@@ -1497,7 +1506,7 @@
         "text": "Why does picking up a dumbbell feel so clumsy on day fourteen?",
         "scripture": "",
         "intro": "",
-        "visual": "Cross-section view of glowing red-orange motor neurons firing signals down the spine.",
+        "visual": "Cross-section view of glowing red-orange motor neurons firing signals down the spine., dark minimalist 3D space, subtle grid lines, studio lighting, medium shot",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "medium shot",
         "chars": [
@@ -1511,7 +1520,7 @@
         "text": "You are not actually building bigger muscle fibres yet.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model arm showing bicep muscle fibres glowing red without expanding in overall size.",
+        "visual": "Anatomy model arm showing bicep muscle fibres glowing red without expanding in overall size., dark minimalist 3D space, subtle grid lines, studio lighting, medium shot",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "medium shot",
         "chars": [
@@ -1525,7 +1534,7 @@
         "text": "Instead, your nervous system is rewriting its entire software.",
         "scripture": "",
         "intro": "",
-        "visual": "Close-up of neural pathways flashing bright orange across the shoulder joints.",
+        "visual": "Close-up of neural pathways flashing bright orange across the shoulder joints., dark minimalist 3D space, subtle grid lines, studio lighting, close-up",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "close-up",
         "chars": [
@@ -1539,7 +1548,7 @@
         "text": "This is intramuscular coordination taking the wheel.",
         "scripture": "",
         "intro": "",
-        "visual": "Detailed cross-section of muscle fibers contracting in a synchronized wave of red-orange light.",
+        "visual": "Detailed cross-section of muscle fibers contracting in a synchronized wave of red-orange light., dark minimalist 3D space, subtle grid lines, studio lighting, close-up",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "close-up",
         "chars": [
@@ -1553,7 +1562,7 @@
         "text": "Your brain learns to fire multiple motor units at the exact same millisecond.",
         "scripture": "",
         "intro": "",
-        "visual": "X-ray view of the central nervous system sending timed pulses to arm muscles.",
+        "visual": "X-ray view of the central nervous system sending timed pulses to arm muscles., dark minimalist 3D space, subtle grid lines, studio lighting, medium shot",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "medium shot",
         "chars": [
@@ -1567,7 +1576,7 @@
         "text": "Before this adaptation, your brain hesitated, holding back potential to protect your joints.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model shoulder joint showing inhibitory nerve signals glowing dim blue.",
+        "visual": "Anatomy model shoulder joint showing inhibitory nerve signals glowing dim blue., dark minimalist 3D space, subtle grid lines, studio lighting, medium shot",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "medium shot",
         "chars": [
@@ -1581,7 +1590,7 @@
         "text": "Now, motor unit recruitment ramps up cleanly across every lift.",
         "scripture": "",
         "intro": "",
-        "visual": "Full body hologram of the anatomy model lighting up with synchronized red-orange muscle activation.",
+        "visual": "Full body hologram of the anatomy model lighting up with synchronized red-orange muscle activation., dark minimalist 3D space, subtle grid lines, studio lighting, wide shot",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "wide shot",
         "chars": [
@@ -1595,7 +1604,7 @@
         "text": "That is why form matters way more than adding heavy plates right now.",
         "scripture": "",
         "intro": "",
-        "visual": "Close-up of spine and core alignment glowing in sharp orange hues.",
+        "visual": "Close-up of spine and core alignment glowing in sharp orange hues., dark minimalist 3D space, subtle grid lines, studio lighting, close-up",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "close-up",
         "chars": [
@@ -1609,7 +1618,7 @@
         "text": "Nail the movement pattern today, or your nervous system memorizes the wrong wiring.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model showing forearm and wrist nerves tracing precise clean lines of light.",
+        "visual": "Anatomy model showing forearm and wrist nerves tracing precise clean lines of light., dark minimalist 3D space, subtle grid lines, studio lighting, medium shot",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "medium shot",
         "chars": [
@@ -1623,7 +1632,7 @@
         "text": "Subscribe to build your body.",
         "scripture": "",
         "intro": "",
-        "visual": "Centered calm pose of the blue x-ray anatomy model with steady glowing red-orange core and spine.",
+        "visual": "Centered calm pose of the blue x-ray anatomy model with steady glowing red-orange core and spine., dark minimalist 3D space, subtle grid lines, studio lighting, wide shot",
         "environment": "dark minimalist 3D space, subtle grid lines, studio lighting",
         "composition": "wide shot",
         "chars": [
@@ -1642,7 +1651,7 @@
         "text": "Right about now your patience is wearing thin as the initial excitement fades away completely.",
         "scripture": "",
         "intro": "",
-        "visual": "Close-up of anatomy_model with glowing orange neurological pathways sparking erratically.",
+        "visual": "Close-up of anatomy_model with glowing orange neurological pathways sparking erratically., Dark void, studio lighting, minimal aesthetic.",
         "environment": "Dark void, studio lighting, minimal aesthetic.",
         "composition": "Close-up",
         "chars": [
@@ -1656,7 +1665,7 @@
         "text": "Week three hits and the novelty wears off completely.",
         "scripture": "",
         "intro": "",
-        "visual": "Wide shot of anatomy_model standing still with drooping shoulders.",
+        "visual": "Wide shot of anatomy_model standing still with drooping shoulders., Dark void, studio lighting, minimal aesthetic., Wide establishing shot",
         "environment": "Dark void, studio lighting, minimal aesthetic.",
         "composition": "Wide establishing shot",
         "chars": [
@@ -1670,7 +1679,7 @@
         "text": "You stare at the barbell and wonder if anything is even changing.",
         "scripture": "",
         "intro": "",
-        "visual": "Medium shot of anatomy_model looking down at glowing red hands.",
+        "visual": "Medium shot of anatomy_model looking down at glowing red hands., Dark void, studio lighting, minimal aesthetic.",
         "environment": "Dark void, studio lighting, minimal aesthetic.",
         "composition": "Medium shot",
         "chars": [
@@ -1684,7 +1693,7 @@
         "text": "Biological progress at this stage is brutally slow and quiet.",
         "scripture": "",
         "intro": "",
-        "visual": "Cross-section of muscle fibers inside anatomy_model showing minimal microscopic repair.",
+        "visual": "Cross-section of muscle fibers inside anatomy_model showing minimal microscopic repair., Dark void, studio lighting, minimal aesthetic., Macro close-up",
         "environment": "Dark void, studio lighting, minimal aesthetic.",
         "composition": "Macro close-up",
         "chars": [
@@ -1698,7 +1707,7 @@
         "text": "The mirror lies to you daily because adaptation happens beneath the surface first.",
         "scripture": "",
         "intro": "",
-        "visual": "X-ray view of skeletal structure under glowing muscle tissue.",
+        "visual": "X-ray view of skeletal structure under glowing muscle tissue., Dark void, studio lighting, minimal aesthetic., Close-up",
         "environment": "Dark void, studio lighting, minimal aesthetic.",
         "composition": "Close-up",
         "chars": [
@@ -1712,7 +1721,7 @@
         "text": "Consistency beats intensity every single time when motivation runs completely dry.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy_model performing a steady, controlled squat motion in silhouette.",
+        "visual": "Anatomy_model performing a steady, controlled squat motion in silhouette., Dark void, studio lighting, minimal aesthetic., Wide shot",
         "environment": "Dark void, studio lighting, minimal aesthetic.",
         "composition": "Wide shot",
         "chars": [
@@ -1726,7 +1735,7 @@
         "text": "Tracking small wins keeps the nervous system locked onto the actual target.",
         "scripture": "",
         "intro": "",
-        "visual": "Close-up of glowing orange nerve impulses firing sequentially up the spine.",
+        "visual": "Close-up of glowing orange nerve impulses firing sequentially up the spine., Dark void, studio lighting, minimal aesthetic.",
         "environment": "Dark void, studio lighting, minimal aesthetic.",
         "composition": "Close-up",
         "chars": [
@@ -1740,7 +1749,7 @@
         "text": "Add one lonely pound or one extra repetition to prove the system works.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy_model lifting a glowing numerical weight floating in front of it.",
+        "visual": "Anatomy_model lifting a glowing numerical weight floating in front of it., Dark void, studio lighting, minimal aesthetic., Medium shot",
         "environment": "Dark void, studio lighting, minimal aesthetic.",
         "composition": "Medium shot",
         "chars": [
@@ -1754,7 +1763,7 @@
         "text": "Your habits are cementing into neural pathways that demand less conscious effort daily.",
         "scripture": "",
         "intro": "",
-        "visual": "Brain cross-section insert glowing brightly with interconnected orange synapses.",
+        "visual": "Brain cross-section insert glowing brightly with interconnected orange synapses., Dark void, studio lighting, minimal aesthetic., Close-up",
         "environment": "Dark void, studio lighting, minimal aesthetic.",
         "composition": "Close-up",
         "chars": [
@@ -1768,7 +1777,7 @@
         "text": "Ignore the plateau panic and let the quiet biology do its heavy lifting.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy_model standing tall with arms resting in a calm centered pose.",
+        "visual": "Anatomy_model standing tall with arms resting in a calm centered pose., Dark void, studio lighting, minimal aesthetic., Wide shot",
         "environment": "Dark void, studio lighting, minimal aesthetic.",
         "composition": "Wide shot",
         "chars": [
@@ -1787,7 +1796,7 @@
         "text": "Why does walking into the gym suddenly feel less like a battlefield and more like brushing your teeth?",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model figure standing relaxed inside a glowing translucent neural network grid.",
+        "visual": "Anatomy model figure standing relaxed inside a glowing translucent neural network grid., dark minimalist digital space with soft blue ambient light, medium shot",
         "environment": "dark minimalist digital space with soft blue ambient light",
         "composition": "medium shot",
         "chars": [
@@ -1801,7 +1810,7 @@
         "text": "By week four, your brain stops treating the gym as an existential threat and hands the keys to the basal ganglia.",
         "scripture": "",
         "intro": "",
-        "visual": "Close-up cross-section of a glowing brain focusing on the deep subcortical structures lit in bright red-orange.",
+        "visual": "Close-up cross-section of a glowing brain focusing on the deep subcortical structures lit in bright red-orange., dark medical abstract background with subtle grid lines, close-up",
         "environment": "dark medical abstract background with subtle grid lines",
         "composition": "close-up",
         "chars": [
@@ -1815,7 +1824,7 @@
         "text": "This bundle of neurons automates physical patterns so you stop negotiating with yourself about whether to tie your shoes.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model side profile showing glowing neural pathways running from the brain down through the spine.",
+        "visual": "Anatomy model side profile showing glowing neural pathways running from the brain down through the spine., dark void with blue and orange light pulsing gently, medium shot",
         "environment": "dark void with blue and orange light pulsing gently",
         "composition": "medium shot",
         "chars": [
@@ -1829,7 +1838,7 @@
         "text": "Energy management replaces sheer willpower because your central nervous system finally accepts this routine as the new baseline.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model torso cross-section highlighting the nervous system distributing balanced energy flow.",
+        "visual": "Anatomy model torso cross-section highlighting the nervous system distributing balanced energy flow., clean dark medical lab setting with soft blue illumination, medium close-up",
         "environment": "clean dark medical lab setting with soft blue illumination",
         "composition": "medium close-up",
         "chars": [
@@ -1843,7 +1852,7 @@
         "text": "Avoiding burnout means understanding that automated habits protect your mental bandwidth from decision fatigue.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model figure with glowing orange neural circuits pulsing steadily without strain.",
+        "visual": "Anatomy model figure with glowing orange neural circuits pulsing steadily without strain., dark studio with minimal ambient blue glow, wide shot",
         "environment": "dark studio with minimal ambient blue glow",
         "composition": "wide shot",
         "chars": [
@@ -1857,7 +1866,7 @@
         "text": "You stop spending precious morning hours debating your schedule and simply let the behavioral loop run its course.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model showing synchronized movement of the spine and core muscle fibers in a calm stance.",
+        "visual": "Anatomy model showing synchronized movement of the spine and core muscle fibers in a calm stance., dark minimalist grid space, medium shot",
         "environment": "dark minimalist grid space",
         "composition": "medium shot",
         "chars": [
@@ -1871,7 +1880,7 @@
         "text": "Repetition builds structural efficiency in your motor cortex, reducing the metabolic cost of every single lift.",
         "scripture": "",
         "intro": "",
-        "visual": "Macro view of glowing nerve fibers firing signals in a steady, synchronized rhythm.",
+        "visual": "Macro view of glowing nerve fibers firing signals in a steady, synchronized rhythm., dark abstract bioluminescent space, macro close-up",
         "environment": "dark abstract bioluminescent space",
         "composition": "macro close-up",
         "chars": [
@@ -1885,7 +1894,7 @@
         "text": "Consistency becomes the path of least resistance once neural pathways carve out a well-worn groove in the tissue.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model upper body displaying balanced muscle engagement across shoulders and chest.",
+        "visual": "Anatomy model upper body displaying balanced muscle engagement across shoulders and chest., dark studio with cool blue and warm orange rim lighting, medium close-up",
         "environment": "dark studio with cool blue and warm orange rim lighting",
         "composition": "medium close-up",
         "chars": [
@@ -1899,7 +1908,7 @@
         "text": "Your body handles the workload efficiently, matching recovery capacity to output without sending emergency distress signals.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model showing cross-section of muscle tissue receiving steady blood flow and nutrient exchange.",
+        "visual": "Anatomy model showing cross-section of muscle tissue receiving steady blood flow and nutrient exchange., dark medical laboratory setting with soft blue background, medium close-up",
         "environment": "dark medical laboratory setting with soft blue background",
         "composition": "medium close-up",
         "chars": [
@@ -1913,7 +1922,7 @@
         "text": "The friction disappears, leaving you with a functional routine that runs smoothly in the background of your daily life.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model standing in a centered, balanced pose with a steady, soft orange glow along the spine.",
+        "visual": "Anatomy model standing in a centered, balanced pose with a steady, soft orange glow along the spine., dark minimalist space, medium shot",
         "environment": "dark minimalist space",
         "composition": "medium shot",
         "chars": [
@@ -1927,7 +1936,7 @@
         "text": "Subscribe to build your body.",
         "scripture": "",
         "intro": "",
-        "visual": "Anatomy model figure facing forward with a bright, steady, centered red-orange glow illuminating the entire nervous system.",
+        "visual": "Anatomy model figure facing forward with a bright, steady, centered red-orange glow illuminating the entire nervous system., dark clean void with subtle blue ambient light, wide shot",
         "environment": "dark clean void with subtle blue ambient light",
         "composition": "wide shot",
         "chars": [
@@ -1946,21 +1955,21 @@
         "text": "Right about now your excuses are piling up. But remember that the gym cannot outwork a terrible diet.",
         "scripture": "",
         "intro": "",
-        "visual": "Close-up cross section of human anatomy model showing nervous system and muscle fibers glowing red-orange.",
+        "visual": "Close-up cross section of human anatomy model showing nervous system and muscle fibers glowing red-orange., dark minimalist studio with blue ambient lighting, close-up",
         "environment": "dark minimalist studio with blue ambient lighting",
         "composition": "close-up",
         "chars": [
          "anatomy_model"
         ],
         "camera": "push_in",
-        "delivery": "blunt",
+        "delivery": "calm",
         "sfx": "none"
        },
        {
         "text": "Sleep and nutrition dictate how fast your tissues repair. If you skip recovery, no routine in the world will save your gains.",
         "scripture": "",
         "intro": "",
-        "visual": "Medium shot of the blue x-ray hologram figure resting with glowing spine and nerves.",
+        "visual": "Medium shot of the blue x-ray hologram figure resting with glowing spine and nerves., dark minimalist studio with blue ambient lighting, medium shot",
         "environment": "dark minimalist studio with blue ambient lighting",
         "composition": "medium shot",
         "chars": [
@@ -1974,7 +1983,7 @@
         "text": "Let us look at a simple starting program to build your foundation safely without burning out your central nervous system.",
         "scripture": "",
         "intro": "",
-        "visual": "Wide shot of the blue x-ray hologram figure performing a controlled, calm bodyweight squat pose.",
+        "visual": "Wide shot of the blue x-ray hologram figure performing a controlled, calm bodyweight squat pose., dark minimalist studio with blue ambient lighting, wide establishing shot",
         "environment": "dark minimalist studio with blue ambient lighting",
         "composition": "wide establishing shot",
         "chars": [
@@ -1988,7 +1997,7 @@
         "text": "Start on the easy rung of the ladder. Master basic movement patterns with zero extra load before touching any weights.",
         "scripture": "",
         "intro": "",
-        "visual": "Cross-section of a muscle fiber insert glowing red and orange inside a blue hologram frame.",
+        "visual": "Cross-section of a muscle fiber insert glowing red and orange inside a blue hologram frame., dark minimalist studio with blue ambient lighting, close-up",
         "environment": "dark minimalist studio with blue ambient lighting",
         "composition": "close-up",
         "chars": [
@@ -2002,7 +2011,7 @@
         "text": "Once your form is solid, step up to moderate resistance. Never sacrifice your posture for heavier plates or ego lifting.",
         "scripture": "",
         "intro": "",
-        "visual": "Medium shot of the blue x-ray hologram figure holding a balanced posture with glowing spine.",
+        "visual": "Medium shot of the blue x-ray hologram figure holding a balanced posture with glowing spine., dark minimalist studio with blue ambient lighting, medium shot",
         "environment": "dark minimalist studio with blue ambient lighting",
         "composition": "medium shot",
         "chars": [
@@ -2016,7 +2025,7 @@
         "text": "Safety guidelines demand that you respect joint angles. If a movement causes sharp pain, stop immediately and reassess.",
         "scripture": "",
         "intro": "",
-        "visual": "Close-up of a glowing nerve network insert within the blue x-ray hologram figure.",
+        "visual": "Close-up of a glowing nerve network insert within the blue x-ray hologram figure., dark minimalist studio with blue ambient lighting, close-up",
         "environment": "dark minimalist studio with blue ambient lighting",
         "composition": "close-up",
         "chars": [
@@ -2030,7 +2039,7 @@
         "text": "Your results depend entirely on training history, proper nutrition, workout intensity, and adequate rest between sessions.",
         "scripture": "",
         "intro": "",
-        "visual": "Wide shot of the blue x-ray hologram figure in a centered, upright stance with glowing muscles.",
+        "visual": "Wide shot of the blue x-ray hologram figure in a centered, upright stance with glowing muscles., dark minimalist studio with blue ambient lighting, wide establishing shot",
         "environment": "dark minimalist studio with blue ambient lighting",
         "composition": "wide establishing shot",
         "chars": [
@@ -2044,7 +2053,7 @@
         "text": "Genetics and sleep also play a massive role in how your body adapts to physical stress over the first month.",
         "scripture": "",
         "intro": "",
-        "visual": "Medium shot of the blue x-ray hologram figure showing upper body muscle fibers glowing.",
+        "visual": "Medium shot of the blue x-ray hologram figure showing upper body muscle fibers glowing., dark minimalist studio with blue ambient lighting, medium shot",
         "environment": "dark minimalist studio with blue ambient lighting",
         "composition": "medium shot",
         "chars": [
@@ -2058,7 +2067,7 @@
         "text": "Remember this is educational content, not medical advice. Always consult a qualified professional for any underlying health conditions.",
         "scripture": "",
         "intro": "",
-        "visual": "Close-up cross section of spine and nerves glowing bright orange on the blue hologram figure.",
+        "visual": "Close-up cross section of spine and nerves glowing bright orange on the blue hologram figure., dark minimalist studio with blue ambient lighting, close-up",
         "environment": "dark minimalist studio with blue ambient lighting",
         "composition": "close-up",
         "chars": [
@@ -2072,7 +2081,7 @@
         "text": "What is the single hardest habit for you to fix outside the gym? Subscribe to build your body.",
         "scripture": "",
         "intro": "",
-        "visual": "Centered wide shot of the blue x-ray hologram figure with all working muscles glowing brightly.",
+        "visual": "Centered wide shot of the blue x-ray hologram figure with all working muscles glowing brightly., dark minimalist studio with blue ambient lighting, wide establishing shot",
         "environment": "dark minimalist studio with blue ambient lighting",
         "composition": "wide establishing shot",
         "chars": [
@@ -2091,7 +2100,7 @@
         "text": "Right about now you might be tempted to compare your progress to everyone else in the room.",
         "scripture": "",
         "intro": "",
-        "visual": "A close-up cross-section of the brain with glowing neural pathways firing softly in red-orange.",
+        "visual": "A close-up cross-section of the brain with glowing neural pathways firing softly in red-orange., dark abstract medical space, soft ambient rim light",
         "environment": "dark abstract medical space, soft ambient rim light",
         "composition": "close-up",
         "chars": [
@@ -2105,7 +2114,7 @@
         "text": "Genetics dictate your starting line and how fast those muscle fibres adapt.",
         "scripture": "",
         "intro": "",
-        "visual": "A detailed cross-section of muscle fibres contracting under tension with glowing red highlights.",
+        "visual": "A detailed cross-section of muscle fibres contracting under tension with glowing red highlights., clean scientific studio, cool blue tones, macro shot",
         "environment": "clean scientific studio, cool blue tones",
         "composition": "macro shot",
         "chars": [
@@ -2119,7 +2128,7 @@
         "text": "Some bodies build dense tissue overnight while others take months of steady repetition.",
         "scripture": "",
         "intro": "",
-        "visual": "The blue x-ray hologram figure showing distinct bone density and muscle mass variations along the spine.",
+        "visual": "The blue x-ray hologram figure showing distinct bone density and muscle mass variations along the spine., minimalist volumetric lab, moody shadows, medium shot",
         "environment": "minimalist volumetric lab, moody shadows",
         "composition": "medium shot",
         "chars": [
@@ -2133,7 +2142,7 @@
         "text": "That individual variation means comparing your chapter one to someone else's chapter twenty is a fool's errand.",
         "scripture": "",
         "intro": "",
-        "visual": "An anatomical nervous system pathway glowing with intricate orange signals branching through the torso.",
+        "visual": "An anatomical nervous system pathway glowing with intricate orange signals branching through the torso., abstract dark void, subtle grid lines, wide establishing shot",
         "environment": "abstract dark void, subtle grid lines",
         "composition": "wide establishing shot",
         "chars": [
@@ -2147,7 +2156,7 @@
         "text": "Patience isn't just a virtue here; it's the exact biological requirement for collagen remodeling and tendon strength.",
         "scripture": "",
         "intro": "",
-        "visual": "A close-up cross-section of a tendon attaching bone to muscle, glowing with healthy cellular activity.",
+        "visual": "A close-up cross-section of a tendon attaching bone to muscle, glowing with healthy cellular activity., medical scan aesthetic, cool blue light",
         "environment": "medical scan aesthetic, cool blue light",
         "composition": "close-up",
         "chars": [
@@ -2161,7 +2170,7 @@
         "text": "True progress requires accepting setbacks, much like a fighter learning from hard losses in the ring.",
         "scripture": "",
         "intro": "",
-        "visual": "A detailed cross-section of the shoulder joint and surrounding stabilizing muscles glowing under tension.",
+        "visual": "A detailed cross-section of the shoulder joint and surrounding stabilizing muscles glowing under tension., clean scientific studio, deep blue ambient light, medium shot",
         "environment": "clean scientific studio, deep blue ambient light",
         "composition": "medium shot",
         "chars": [
@@ -2175,7 +2184,7 @@
         "text": "Even elite athletes face defeats, returning to refine their fundamentals rather than forcing a broken technique.",
         "scripture": "",
         "intro": "",
-        "visual": "The blue x-ray hologram figure displaying spinal alignment and core stability during a controlled movement.",
+        "visual": "The blue x-ray hologram figure displaying spinal alignment and core stability during a controlled movement., minimalist volumetric lab, subtle rim lighting, wide shot",
         "environment": "minimalist volumetric lab, subtle rim lighting",
         "composition": "wide shot",
         "chars": [
@@ -2189,7 +2198,7 @@
         "text": "Set realistic goals that focus on movement quality rather than arbitrary numbers on a scale.",
         "scripture": "",
         "intro": "",
-        "visual": "The blue x-ray hologram figure holding a centered, balanced posture with a glowing spine.",
+        "visual": "The blue x-ray hologram figure holding a centered, balanced posture with a glowing spine., clean studio background, soft blue rim light, medium shot",
         "environment": "clean studio background, soft blue rim light",
         "composition": "medium shot",
         "chars": [
@@ -2203,7 +2212,7 @@
         "text": "Your first month at the gym is simply laying the foundation for permanent structural adaptation.",
         "scripture": "",
         "intro": "",
-        "visual": "An intricate cross-section of layered muscle tissue building in density and orange glow.",
+        "visual": "An intricate cross-section of layered muscle tissue building in density and orange glow., dark scientific backdrop, subtle ambient glow, macro shot",
         "environment": "dark scientific backdrop, subtle ambient glow",
         "composition": "macro shot",
         "chars": [
@@ -2217,7 +2226,7 @@
         "text": "Nothing hurts, nothing burns, and your nervous system finally stops panicking every time you touch a weight.",
         "scripture": "",
         "intro": "",
-        "visual": "The anatomy model figure standing in a calm, relaxed pose with steady, pulsing nerve networks.",
+        "visual": "The anatomy model figure standing in a calm, relaxed pose with steady, pulsing nerve networks., minimalist lab, balanced lighting, wide shot",
         "environment": "minimalist lab, balanced lighting",
         "composition": "wide shot",
         "chars": [
@@ -2231,7 +2240,7 @@
         "text": "What will you lift when consistency finally becomes your default setting?",
         "scripture": "",
         "intro": "",
-        "visual": "A close-up of the anatomy model's glowing red-orange spine and central nervous system pulsing with energy.",
+        "visual": "A close-up of the anatomy model's glowing red-orange spine and central nervous system pulsing with energy., abstract dark space, focused lighting",
         "environment": "abstract dark space, focused lighting",
         "composition": "close-up",
         "chars": [
@@ -2245,7 +2254,7 @@
         "text": "Subscribe to build your body.",
         "scripture": "",
         "intro": "",
-        "visual": "The blue x-ray hologram figure standing centered in a calm, powerful pose with bright glowing muscle fibers.",
+        "visual": "The blue x-ray hologram figure standing centered in a calm, powerful pose with bright glowing muscle fibers., clean dark studio, dramatic blue and orange lighting, medium shot",
         "environment": "clean dark studio, dramatic blue and orange lighting",
         "composition": "medium shot",
         "chars": [
@@ -2837,7 +2846,41 @@
        "title": "How to Make Your Gym Habit Stick"
       }
      }
-    ]
+    ],
+    "yt": {
+     "titles": [
+      "Surviving Your First Month at the Gym",
+      "What Actually Happens Your First Month at the Gym",
+      "The Science of Your First Month at the Gym"
+     ],
+     "best": 0,
+     "why_best": "It is direct, curiosity-driven, and accurately sets expectations for the video without resorting to clickbait.",
+     "description_intro": "Discover the science-backed reality of what happens to your body and mind during your first month at the gym. Learn how to beat gym intimidation, handle initial soreness, and build a sustainable fitness habit.",
+     "hashtags": [
+      "#GymBeginner",
+      "#FitnessScience",
+      "#WorkoutHabits"
+     ],
+     "tags": [
+      "first month at the gym",
+      "gym for beginners",
+      "how to start working out",
+      "gym intimidation",
+      "fitness science",
+      "building workout habits",
+      "muscle soreness science",
+      "beginner gym routine",
+      "exercise psychology",
+      "starting a fitness journey"
+     ],
+     "pinned_comment": "What was the most intimidating part of walking into the gym for the very first time?",
+     "playlist": "30-Day Challenges",
+     "title": "Surviving Your First Month at the Gym"
+    },
+    "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, symmetrical centered composition, calm static pose, deep black background with a soft red glow, cinematic rim lighting, anatomically correct, sharp high detail, never a realistic human face, no skin, no hair, no eyes, no close-up of the face, no text, no logos, cinematic lighting, scientific illustration style, deep blue and glowing amber palette",
+    "voice": "am_fenrir",
+    "mood": "energy",
+    "warnings": []
    },
    "result": {
     "score": 8,
