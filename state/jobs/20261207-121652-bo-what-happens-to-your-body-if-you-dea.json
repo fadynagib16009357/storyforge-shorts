@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 78,
+ "detail": "Rendering Short 2 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,10 +29,30 @@
   "[2026-12-08T03:26:20+00:00] plan ready: '30 Days of Dead Hangs: What Actually Happens to Your Body', 7 chapters, 76 scenes, 1317 words, 3 Shorts",
   "[2026-12-08T03:28:00+00:00] 64 images ready",
   "[2026-12-08T03:30:38+00:00] narration: 10.4 min at speed 1.00, 1317 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T03:39:13+00:00] long video rendered in 463s: 1920x1080, 10.4 min"
+  "[2026-12-08T03:39:13+00:00] long video rendered in 463s: 1920x1080, 10.4 min",
+  "[2026-12-08T03:39:19+00:00] thumbnail ready",
+  "[2026-12-08T03:40:30+00:00] Short 1 rendered: 44.3s — Why Your Forearms Feel Sore After Dead Hangs",
+  "[2026-12-08T03:41:29+00:00] Short 2 rendered: 37.5s — Can Dead Hangs Boost Your Pull-Ups?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-dea-short1.mp4",
+    "asset": "848586461",
+    "sha256": "47abd6d90ee0c95096c7adf96a06dc34a9f3ba21ed6424207896d4a5740fe755",
+    "n": 1,
+    "duration": 44.3,
+    "title": "Why Your Forearms Feel Sore After Dead Hangs"
+   },
+   {
+    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-dea-short2.mp4",
+    "asset": "848589552",
+    "sha256": "8f9f851dd5f4b019be2a559adf84c83ef0c0a54e3540237fdaf4151eb6788492",
+    "n": 2,
+    "duration": 37.5,
+    "title": "Can Dead Hangs Boost Your Pull-Ups?"
+   }
+  ],
   "work": "848582810",
   "long": {
    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-dea-long.mp4",
@@ -44,7 +64,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T03:39:17+00:00",
+ "updated": "2026-12-08T03:41:29+00:00",
  "plan": {
   "title": "30 Days of Dead Hangs: What Your Body Actually Does",
   "logline": "A day‑by‑day look at how a simple daily dead hang reshapes grip, forearms, and shoulders—and what it can’t magically fix.",
@@ -1892,5 +1912,6 @@
    561.3,
    "Practical Takeaways"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-121652-bo-what-happens-to-your-body-if-you-dea/thumb.jpg"
 }
