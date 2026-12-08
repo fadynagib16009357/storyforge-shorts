@@ -19,12 +19,13 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar"
  ],
@@ -34,16 +35,24 @@
   "[2026-12-08T13:00:32+00:00] 76 images ready",
   "[2026-12-08T13:00:35+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
   "[2026-12-08T13:03:20+00:00] narration: 9.3 min at speed 1.00, 1164 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T13:03:23+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar"
+  "[2026-12-08T13:03:23+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
+  "[2026-12-08T13:11:58+00:00] long video rendered in 465s: 1920x1080, 9.3 min",
+  "[2026-12-08T13:12:01+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar"
  ],
  "assets": {
   "shorts": [],
-  "work": "850472800"
+  "work": "850472800",
+  "long": {
+   "file": "20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-long.mp4",
+   "asset": "850522431",
+   "sha256": "0f76a8736a1e24e4090d646494e169b4ca3cb9d69b196ec058f171b9011bdee8",
+   "duration": 560.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T13:03:23+00:00",
+ "updated": "2026-12-08T13:12:01+00:00",
  "plan": {
   "title": "Starting From Zero: Your First Gym Blueprint",
   "logline": "Discover what actually happens to your body when you build a brand new gym routine from absolute zero.",
@@ -1833,5 +1842,35 @@
    72
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Day One Reality"
+  ],
+  [
+   66.6,
+   "The Neural Adaptation Phase"
+  ],
+  [
+   135.7,
+   "Muscle Protein Synthesis"
+  ],
+  [
+   240.2,
+   "Managing Soreness"
+  ],
+  [
+   320.1,
+   "Tendon and Joint Health"
+  ],
+  [
+   427.2,
+   "Common Beginner Mistakes"
+  ],
+  [
+   492.8,
+   "Beyond the Gym Floor"
+  ]
+ ]
 }
