@@ -18,13 +18,23 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-08T04:09:27+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
- "attempts": {},
- "errors": [],
+ "status": "retrying",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "'publish' failed; retrying in the next run",
+ "attempts": {
+  "publish": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-08T15:39:43+00:00",
+   "stage": "publish",
+   "message": "publish failed (attempt 1/3): BrokenPipeError(32, 'Broken pipe')"
+  }
+ ],
  "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--work.tar"
@@ -42,7 +52,11 @@
   "[2026-12-08T15:34:00+00:00] thumbnail ready",
   "[2026-12-08T15:35:46+00:00] Short 1 rendered: 49.9s — Your Sweat Isn't Fat. You Breathe Fat Out.",
   "[2026-12-08T15:37:41+00:00] Short 2 rendered: 53.5s — Hot Yoga Burns About the Same Calories as Normal Yoga",
-  "[2026-12-08T15:39:37+00:00] Short 3 rendered: 51.5s — Sweating a Lot Can Mean You're Fitter"
+  "[2026-12-08T15:39:37+00:00] Short 3 rendered: 51.5s — Sweating a Lot Can Mean You're Fitter",
+  "[2026-12-08T15:39:43+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--work.tar",
+  "[2026-12-08T15:39:43+00:00] quality checks passed",
+  "[2026-12-08T15:39:43+00:00] publish failed (attempt 1/3): BrokenPipeError(32, 'Broken pipe')",
+  "[2026-12-08T15:39:47+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--work.tar"
  ],
  "assets": {
   "shorts": [
@@ -82,7 +96,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T15:39:37+00:00",
+ "updated": "2026-12-08T15:39:47+00:00",
  "plan": {
   "title": "Sweating More Won't Burn More Fat (Here's What Does)",
   "logline": "Four sweat myths, tested against the research: where fat really goes, why the post-workout scale lies, what heat really changes, and what actually drives fat loss.",
@@ -1761,5 +1775,81 @@
    "What Actually Burns Fat"
   ]
  ],
- "thumb_path": "state/jobs/20261208-040927-bo-sweating-more-doesn-t-mean-you-burn-/thumb.jpg"
+ "thumb_path": "state/jobs/20261208-040927-bo-sweating-more-doesn-t-mean-you-burn-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-08T15:39:43+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--long.mp4",
+   "title": "Sweating More Won't Burn More Fat (Here's What Does)",
+   "description": "Sweat isn't fat leaving your body: most of the fat you lose is breathed out as carbon dioxide. We test four sweat myths against the research, from the post-workout scale to hot yoga and heavy sweaters, then cover what actually drives fat loss. Educational only, not medical advice.\n\nChapters\n00:00 The Sweat Lie\n00:50 Myth 1: Sweat Is Fat Melting\n02:33 Myth 2: The Scale Doesn't Lie\n04:01 Myth 3: Turn Up the Heat\n05:52 Myth 4: Big Sweaters Are Unfit\n07:17 What Most People Miss\n08:09 What Actually Burns Fat\n\nSources\n• NHS: 10 weight loss myths (150 active minutes a week) — https://www.nhs.uk/live-well/healthy-weight/managing-your-weight/ten-weight-loss-myths/\n• UNSW on Meerman & Brown, BMJ 2014: When we lose weight, where does the fat go? — https://www.unsw.edu.au/newsroom/news/2014/12/when-we-lose-weight--where-does-the-fat-go--\n• Baker 2017: Sweating rate and sweat sodium concentration in athletes (Sports Medicine) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5371639/\n• Periard et al. 2015: Adaptations and mechanisms of human heat acclimation — https://pubmed.ncbi.nlm.nih.gov/25943654/\n• Lambert et al. 2020: Acute physiologic effects of performing yoga in the heat — https://pmc.ncbi.nlm.nih.gov/articles/PMC7241641\n• Jentjens et al. 2002: Heat stress increases muscle glycogen use — https://cris.maastrichtuniversity.nl/en/publications/heat-stress-increases-muscle-glycogen-use-but-reduces-the-oxidati/\n• Nedeltcheva et al. 2010: Insufficient sleep undermines dietary efforts to reduce adiposity — https://pmc.ncbi.nlm.nih.gov/articles/PMC2951287\n• Wewege et al.: Resistance training and body fat (Sports Medicine meta-analysis) — https://pubmed.ncbi.nlm.nih.gov/34536199/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#FatLoss #FitnessMyths #FitnessScience",
+   "tags": "sweating and fat loss, does sweating burn fat, where does fat go, hot yoga calories, sauna suit, fat loss myths, sweat myths, how to burn fat, fitness myths, fitness science, heat acclimation, sleep and fat loss, strength training fat loss, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261208-040927-bo-sweating-more-doesn-t-mean-you-burn-/thumb.jpg",
+   "titles": [
+    "Sweating More Won't Burn More Fat (Here's What Does)",
+    "Your Sweat Isn't Fat: 4 Sweat Myths Busted",
+    "Where Fat Really Goes (Hint: Not Your Sweat)"
+   ],
+   "pinned_comment": "Which sweat myth did you believe the longest: sweat is fat, the scale drop, or hot workouts burn more?",
+   "playlist": "Myths Busted"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--short1.mp4",
+    "title": "Your Sweat Isn't Fat. You Breathe Fat Out.",
+    "description": "Your sweat isn't fat leaving your body. You breathe it out.\n\n▶ Full video: Sweating More Won't Burn More Fat (Here's What Does)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FatLoss #FitnessScience",
+    "titles": [
+     "Your Sweat Isn't Fat. You Breathe Fat Out.",
+     "Where Fat Really Goes When You Lose It",
+     "Fat Doesn't Leave Through Your Sweat"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Sweating More Won't Burn More Fat (Here's What Does)”."
+   },
+   {
+    "n": 2,
+    "file": "20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--short2.mp4",
+    "title": "Hot Yoga Burns About the Same Calories as Normal Yoga",
+    "description": "Hot yoga makes you sweat more. It doesn't burn more calories.\n\n▶ Full video: Sweating More Won't Burn More Fat (Here's What Does)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #HotYoga #FatLoss",
+    "titles": [
+     "Hot Yoga Burns About the Same Calories as Normal Yoga",
+     "Does Hot Yoga Burn More Fat?",
+     "More Sweat, Same Burn: The Hot Yoga Test"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Sweating More Won't Burn More Fat (Here's What Does)”."
+   },
+   {
+    "n": 3,
+    "file": "20261208-040927-bo-sweating-more-doesn-t-mean-you-burn--short3.mp4",
+    "title": "Sweating a Lot Can Mean You're Fitter",
+    "description": "Sweating a lot doesn't mean you're unfit. Often it's the opposite.\n\n▶ Full video: Sweating More Won't Burn More Fat (Here's What Does)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Sweat #FitnessScience",
+    "titles": [
+     "Sweating a Lot Can Mean You're Fitter",
+     "Heavy Sweater? It's Not a Bad Sign",
+     "Why Fit People Often Sweat More"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Sweating More Won't Burn More Fat (Here's What Does)”."
+   }
+  ]
+ }
 }
