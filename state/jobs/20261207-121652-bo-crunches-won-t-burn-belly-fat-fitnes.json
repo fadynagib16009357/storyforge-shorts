@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [
   {
@@ -30,7 +30,9 @@
   }
  ],
  "warnings": [
-  "Short 3 skipped: 58 words / 6 scenes"
+  "Short 3 skipped: 58 words / 6 scenes",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-kMs_snmSek/edit → 'Related video' → choose “Why Crunches Won't Burn Belly Fat: Fitness Myths Busted” (https://youtu.be/yeW8C--MebM) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-2V8Lpww2uc/edit → 'Related video' → choose “Why Crunches Won't Burn Belly Fat: Fitness Myths Busted” (https://youtu.be/yeW8C--MebM) → Save."
  ],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: Crunches Won't Burn Belly Fat: Fitness Myths Science Has Busted (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -44,7 +46,14 @@
   "[2026-12-08T03:14:15+00:00] Short 1 rendered: 36.9s — Can You Spot Reduce Belly Fat?",
   "[2026-12-08T03:15:57+00:00] Short 2 rendered: 47.7s — Where Does Your Fat Really Go?",
   "[2026-12-08T03:16:03+00:00] quality checks passed",
-  "[2026-12-08T03:16:04+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
+  "[2026-12-08T03:16:04+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+  "[2026-12-08T08:48:44+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:48:50+00:00] long video uploaded: https://youtu.be/yeW8C--MebM (public)",
+  "[2026-12-08T08:48:54+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-08T08:48:58+00:00] Short 1 uploaded: https://youtube.com/shorts/-kMs_snmSek (public). Related video: manual_required",
+  "[2026-12-08T08:48:58+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-kMs_snmSek/edit → 'Related video' → choose “Why Crunches Won't Burn Belly Fat: Fitness Myths Busted” (https://youtu.be/yeW8C--MebM) → Save.",
+  "[2026-12-08T08:49:02+00:00] Short 2 uploaded: https://youtube.com/shorts/-2V8Lpww2uc (public). Related video: manual_required",
+  "[2026-12-08T08:49:02+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-2V8Lpww2uc/edit → 'Related video' → choose “Why Crunches Won't Burn Belly Fat: Fitness Myths Busted” (https://youtu.be/yeW8C--MebM) → Save."
  ],
  "assets": {
   "shorts": [
@@ -74,9 +83,66 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "-kMs_snmSek",
+    "url": "https://youtube.com/shorts/-kMs_snmSek",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:48:57+00:00",
+    "title": "Can You Spot Reduce Belly Fat?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "-kMs_snmSek",
+     "long_id": "yeW8C--MebM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-kMs_snmSek/edit → 'Related video' → choose “Why Crunches Won't Burn Belly Fat: Fitness Myths Busted” (https://youtu.be/yeW8C--MebM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgwhYS8YF1FVpmo47Pl4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "-2V8Lpww2uc",
+    "url": "https://youtube.com/shorts/-2V8Lpww2uc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:49:01+00:00",
+    "title": "Where Does Your Fat Really Go?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "-2V8Lpww2uc",
+     "long_id": "yeW8C--MebM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-2V8Lpww2uc/edit → 'Related video' → choose “Why Crunches Won't Burn Belly Fat: Fitness Myths Busted” (https://youtu.be/yeW8C--MebM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "Ugw8AR_z0S0JxV1HHlJ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "yeW8C--MebM",
+   "url": "https://youtu.be/yeW8C--MebM",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-08T08:48:50+00:00",
+   "thumbnail": "set",
+   "playlist": "Myths Busted",
+   "comment_id": "UgzfJ4fRZmsoXmM1DWN4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-08T03:16:07+00:00",
+ "updated": "2026-12-08T08:49:03+00:00",
  "plan": {
   "title": "Crunches Won't Burn Belly Fat: Fitness Myths Busted",
   "logline": "Discover what really happens when you try to spot-reduce fat and why science shatters the biggest fitness myths.",
@@ -1789,5 +1855,5 @@
    }
   ]
  },
- "retry_after": "2026-12-08T08:05:00+00:00"
+ "verify_tries": 1
 }

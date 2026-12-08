@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -49,7 +49,9 @@
   "[2026-12-08T08:46:56+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ls7EHlrSLX0/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save.",
   "[2026-12-08T08:47:01+00:00] Short 3 uploaded: https://youtube.com/shorts/jli5irYNPHU (public). Related video: manual_required",
   "[2026-12-08T08:47:01+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/jli5irYNPHU/edit → 'Related video' → choose “Cold Shower vs Hot Shower: What Each Does to Your Body” (https://youtu.be/EfSIJypoN-8) → Save.",
-  "[2026-12-08T08:48:37+00:00] restored saved work files from the previous run"
+  "[2026-12-08T08:48:37+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:48:43+00:00] publishing verified: EfSIJypoN-8=public, X42QofmlP9U=public, ls7EHlrSLX0=public, jli5irYNPHU=public",
+  "[2026-12-08T08:48:43+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -105,9 +107,9 @@
     "playlist": "Recovery & Sleep",
     "comment_id": "UgyysaAKHcOFIclCMk14AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -126,9 +128,9 @@
     "playlist": "Recovery & Sleep",
     "comment_id": "UgwRO3f1tf1JVNOGdQp4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -147,9 +149,9 @@
     "playlist": "Recovery & Sleep",
     "comment_id": "Ugw-tG8qZFq6FnPaN-N4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -163,11 +165,11 @@
    "comment_id": "UgwwYt3ev5O2H6Qbzfd4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "uploaded",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-08T08:48:37+00:00",
+ "updated": "2026-12-08T08:48:43+00:00",
  "plan": {
   "title": "Cold Shower vs Hot Shower: What Each Really Does to Your Body",
   "logline": "Discover how daily temperature contrast fundamentally alters your circulation, nervous system, and muscle recovery.",
@@ -1923,5 +1925,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
