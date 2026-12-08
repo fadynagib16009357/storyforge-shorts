@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.2-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,23 @@
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: The beginner gym plan that makes getting started feel simple (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T07:35:27+00:00] plan ready: 'Simple Gym Blueprint for Beginners: Build Confidence Fast', 7 chapters, 89 scenes, 1523 words, 3 Shorts",
   "[2026-12-08T07:37:14+00:00] 77 images ready",
-  "[2026-12-08T07:40:18+00:00] narration: 11.2 min at speed 1.00, 1523 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-08T07:40:18+00:00] narration: 11.2 min at speed 1.00, 1523 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T07:51:44+00:00] long video rendered in 596s: 1920x1080, 11.2 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "849337190"
+  "work": "849377592",
+  "long": {
+   "file": "20261207-161956-bo-the-beginner-gym-plan-that-makes-get-long.mp4",
+   "asset": "849375871",
+   "sha256": "845e4505cc924f037b8441308afcfbac88cbe5ac165594f0accb03ecc0c7effd",
+   "duration": 673.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T07:41:47+00:00",
+ "updated": "2026-12-08T07:51:47+00:00",
  "plan": {
   "title": "Simple Starter Gym Blueprint",
   "logline": "A step‑by‑step plan that turns gym intimidation into confidence for absolute beginners.",
@@ -2064,5 +2071,35 @@
    88
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Why Start Now?"
+  ],
+  [
+   109.5,
+   "First Steps"
+  ],
+  [
+   200.0,
+   "Core Moves"
+  ],
+  [
+   291.4,
+   "Progression Basics"
+  ],
+  [
+   379.4,
+   "Recovery Rules"
+  ],
+  [
+   485.0,
+   "Common Mistakes"
+  ],
+  [
+   577.7,
+   "Putting It All Together"
+  ]
+ ]
 }
