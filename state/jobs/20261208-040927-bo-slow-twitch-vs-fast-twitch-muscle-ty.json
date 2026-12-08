@@ -19,12 +19,13 @@
  "also_upload": "",
  "created": "2026-12-08T04:09:27+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar"
  ],
@@ -35,16 +36,24 @@
   "[2026-12-08T14:55:32+00:00] 71 images ready",
   "[2026-12-08T14:55:35+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar",
   "[2026-12-08T14:59:10+00:00] narration: 9.3 min at speed 1.00, 1357 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T14:59:14+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar"
+  "[2026-12-08T14:59:14+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar",
+  "[2026-12-08T15:09:42+00:00] long video rendered in 562s: 1920x1080, 9.3 min",
+  "[2026-12-08T15:09:45+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-work.tar"
  ],
  "assets": {
   "shorts": [],
-  "work": "850914557"
+  "work": "850914557",
+  "long": {
+   "file": "20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-long.mp4",
+   "asset": "850973447",
+   "sha256": "ac57eb5a78d81dad58186156848adbdfcf29e414dafa3347f1f0063ad42af6a8",
+   "duration": 556.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T14:59:14+00:00",
+ "updated": "2026-12-08T15:09:45+00:00",
  "plan": {
   "title": "Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?",
   "logline": "Slow-twitch and fast-twitch fibres go head to head on speed, stamina, which you have, trainability, genes and ageing, showing that you are both, muscle by muscle, and that training decides how they perform.",
@@ -1647,5 +1656,35 @@
    "long_069.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Two Engines, One Body"
+  ],
+  [
+   53.1,
+   "Round 1: Speed vs Stamina"
+  ],
+  [
+   166.3,
+   "Round 2: Which Do You Have More Of?"
+  ],
+  [
+   271.9,
+   "Round 3: Can Training Change Them?"
+  ],
+  [
+   372.1,
+   "Round 4: Is It in Your Genes?"
+  ],
+  [
+   426.3,
+   "Round 5: What Ageing Does"
+  ],
+  [
+   489.8,
+   "The Verdict"
+  ]
+ ]
 }
