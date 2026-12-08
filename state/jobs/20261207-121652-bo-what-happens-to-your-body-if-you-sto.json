@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -28,16 +28,23 @@
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: What Happens to Your Body If You Stop Eating Sugar for 30 Days (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T03:50:20+00:00] plan ready: 'What Happens to Your Body When You Quit Sugar for 30 Days', 7 chapters, 72 scenes, 1276 words, 3 Shorts",
   "[2026-12-08T03:52:37+00:00] 66 images ready",
-  "[2026-12-08T03:55:14+00:00] narration: 10.4 min at speed 1.00, 1276 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-08T03:55:14+00:00] narration: 10.4 min at speed 1.00, 1276 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T04:03:20+00:00] long video rendered in 428s: 1920x1080, 10.4 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "848630123"
+  "work": "848654708",
+  "long": {
+   "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-long.mp4",
+   "asset": "848653624",
+   "sha256": "03e4d4fc5afdf7300d69c4b37460778479777b138c85f4f59c6f9b76f3c87739",
+   "duration": 624.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T03:55:17+00:00",
+ "updated": "2026-12-08T04:03:23+00:00",
  "plan": {
   "title": "30 Days Sugar‑Free: What Really Happens Inside Your Body",
   "logline": "Cutting added sugar for a month reshapes metabolism, skin and cravings – the science behind the change.",
@@ -1771,5 +1778,35 @@
    71
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Sweet Shock"
+  ],
+  [
+   53.7,
+   "Day 1: Glucose Drop"
+  ],
+  [
+   139.0,
+   "Week 1: Energy Swings"
+  ],
+  [
+   251.0,
+   "Week 2: Hormone Reset"
+  ],
+  [
+   351.2,
+   "Week 3: Fat Burning & Mood"
+  ],
+  [
+   461.6,
+   "Day 30: New Baseline"
+  ],
+  [
+   551.8,
+   "Takeaway"
+  ]
+ ]
 }
