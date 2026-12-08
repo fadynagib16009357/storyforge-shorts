@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -46,10 +46,21 @@
   "[2026-12-08T21:02:41+00:00] 72 images ready",
   "[2026-12-08T21:04:53+00:00] restored saved work files from the previous run",
   "[2026-12-08T21:07:42+00:00] narration: 10.2 min at speed 1.00, 1235 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T21:18:07+00:00] long video rendered in 545s: 1920x1080, 10.2 min"
+  "[2026-12-08T21:18:07+00:00] long video rendered in 545s: 1920x1080, 10.2 min",
+  "[2026-12-08T21:18:14+00:00] thumbnail ready",
+  "[2026-12-08T21:20:02+00:00] Short 1 rendered: 52.0s — Stone Lifts to Squat‑Bench‑Deadlift: How Powerlifting Evolved"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-the-exercises-that-help-build-strong-short1.mp4",
+    "asset": "852348181",
+    "sha256": "a50acfb00bc2ac03a69d39f8b176e53533ac53b4b6e53ea81474a0edd3819beb",
+    "n": 1,
+    "duration": 52.0,
+    "title": "Stone Lifts to Squat‑Bench‑Deadlift: How Powerlifting Evolved"
+   }
+  ],
   "work": "852342065",
   "long": {
    "file": "20261207-161956-bo-the-exercises-that-help-build-strong-long.mp4",
@@ -61,7 +72,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T21:18:12+00:00",
+ "updated": "2026-12-08T21:20:02+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -1939,5 +1950,6 @@
    500.9,
    "Building Your Foundation"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-the-exercises-that-help-build-strong/thumb.jpg"
 }
