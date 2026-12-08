@@ -19,15 +19,22 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "images",
- "progress": 33,
- "detail": "Generating images: 48/76",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar"
+ ],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: What to focus on in the gym when you're starting from zero (fitness, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-08T12:58:12+00:00] plan ready: 'Starting From Zero: Build Your First Gym Routine Step by Step', 7 chapters, 73 scenes, 1164 words, 3 Shorts"
+  "[2026-12-08T12:58:12+00:00] plan ready: 'Starting From Zero: Build Your First Gym Routine Step by Step', 7 chapters, 73 scenes, 1164 words, 3 Shorts",
+  "[2026-12-08T13:00:32+00:00] 76 images ready",
+  "[2026-12-08T13:00:35+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
+  "[2026-12-08T13:03:20+00:00] narration: 9.3 min at speed 1.00, 1164 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T13:03:23+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar"
  ],
  "assets": {
   "shorts": [],
@@ -36,7 +43,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T12:59:33+00:00",
+ "updated": "2026-12-08T13:03:23+00:00",
  "plan": {
   "title": "Starting From Zero: Your First Gym Blueprint",
   "logline": "Discover what actually happens to your body when you build a brand new gym routine from absolute zero.",
@@ -1825,5 +1832,6 @@
    70,
    72
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
