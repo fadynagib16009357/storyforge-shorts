@@ -18,12 +18,20 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "plan",
  "progress": 90,
- "detail": "Writing: chapter 5",
- "attempts": {},
- "errors": [],
+ "detail": "'plan' failed; retrying in the next run",
+ "attempts": {
+  "plan": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-08T19:33:40+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 1/3): QualityRejected('Short 1 has too few scenes')"
+  }
+ ],
  "warnings": [],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: The beginner gym plan that makes getting started feel simple (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -39,7 +47,8 @@
   "[2026-12-08T07:56:10+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
   "[2026-12-08T09:14:42+00:00] restored saved work files from the previous run",
   "[2026-12-08T09:14:48+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
-  "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script"
+  "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script",
+  "[2026-12-08T19:33:40+00:00] plan failed (attempt 1/3): QualityRejected('Short 1 has too few scenes')"
  ],
  "assets": {
   "shorts": []
@@ -47,7 +56,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T19:31:54+00:00",
+ "updated": "2026-12-08T19:33:40+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -915,7 +924,1069 @@
     "delivery": "warm",
     "sfx": "none"
    }
-  ]
+  ],
+  "chapter_6": [
+   {
+    "text": "Beyond the first month, the rapid gains start to level off. Your body adapts to the new physical demands.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A blue x-ray hologram figure showing muscle fibers stabilizing under tension in a clean minimalist studio",
+    "environment": "clean studio, neutral lighting, no props",
+    "composition": "wide establishing shot",
+    "chars": [],
+    "camera": "push_in",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "This is where progressive overload becomes non-negotiable. Without increasing the challenge, adaptation simply stops entirely.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Close-up cross section of muscle fibers glowing orange as resistance increases gradually",
+    "environment": "clean studio, neutral lighting, no props",
+    "composition": "close-up",
+    "chars": [],
+    "camera": "drift_left",
+    "delivery": "intrigue",
+    "sfx": "none"
+   },
+   {
+    "text": "Long-term adaptation limits mean you will eventually reach a natural plateau in your strength and endurance gains.",
+    "scripture": "",
+    "intro": "",
+    "visual": "An x-ray hologram spine and nervous system maintaining a steady, balanced alignment",
+    "environment": "clean studio, neutral lighting, no props",
+    "composition": "medium shot",
+    "chars": [],
+    "camera": "pull_out",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "That is completely normal. Fitness is a lifelong practice, not a finite checklist with a final endpoint.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A glowing blue skeletal arm flexing smoothly against a dark minimalist background",
+    "environment": "clean studio, neutral lighting, no props",
+    "composition": "medium shot",
+    "chars": [],
+    "camera": "pan_left",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "Your joints, tendons, and ligaments require months and years of consistent loading to remodel fully.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A detailed x-ray view of a knee joint cross-section with glowing connective tissue",
+    "environment": "clean studio, neutral lighting, no props",
+    "composition": "close-up",
+    "chars": [],
+    "camera": "drift_right",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Rushing this process invites injury, while respecting your limits ensures decades of capable movement.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A centered x-ray figure showing balanced muscle activation across both sides of the body",
+    "environment": "clean studio, neutral lighting, no props",
+    "composition": "wide shot",
+    "chars": [],
+    "camera": "push_in",
+    "delivery": "urgent",
+    "sfx": "none"
+   },
+   {
+    "text": "Remember that no gym plan replaces adequate sleep, proper nutrition, and genuine recovery time.",
+    "scripture": "",
+    "intro": "",
+    "visual": "An x-ray hologram torso highlighting the core muscles and spine in a resting posture",
+    "environment": "clean studio, neutral lighting, no props",
+    "composition": "medium shot",
+    "chars": [],
+    "camera": "pull_out",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Build habits that fit your actual life, not an idealized fantasy version of your schedule.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A minimalist blue x-ray silhouette standing in a calm, centered pose",
+    "environment": "clean studio, neutral lighting, no props",
+    "composition": "wide establishing shot",
+    "chars": [],
+    "camera": "drift_left",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "Keep showing up for yourself, stay curious about how your body responds, and keep moving forward.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A glowing orange nerve network pulsing softly inside a blue x-ray upper body figure",
+    "environment": "clean studio, neutral lighting, no props",
+    "composition": "close-up",
+    "chars": [],
+    "camera": "push_in",
+    "delivery": "intrigue",
+    "sfx": "none"
+   },
+   {
+    "text": "Subscribe to build your body.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A complete blue x-ray anatomy figure standing tall with a bright glowing core",
+    "environment": "clean studio, neutral lighting, no props",
+    "composition": "wide establishing shot",
+    "chars": [],
+    "camera": "pull_out",
+    "delivery": "calm",
+    "sfx": "chime"
+   }
+  ],
+  "review": {
+   "plan": {
+    "title": "The Beginner Gym Plan That Makes Getting Started Feel Simple",
+    "logline": "Discover how a simple, evidence-based beginner workout routine transforms your body without the overwhelm.",
+    "source": "Wikipedia and scientific literature on exercise physiology",
+    "characters": [],
+    "style_extra": "blue x-ray hologram, glowing red-orange muscle fibers, dark minimalist background, cinematic lighting",
+    "chapters": [
+     {
+      "title": "Day 1: The First Step",
+      "scenes": [
+       {
+        "text": "Dare: walk to the gym, grab a 5‑kg dumbbell, and lift it once—watch your brain fire up in the first minute today.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A minimalist gym hallway, a blue x‑ray hologram figure holding a 5‑kg dumbbell, muscles glowing red‑orange, centered.",
+        "environment": "Indoor gym, morning light through windows",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "urgent",
+        "sfx": "whoosh"
+       },
+       {
+        "text": "Day one, your nervous system lights up every motor unit, shouting 'activate!'—muscles feel the signal before they feel the strain in practice.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Anatomy_model in side view, nerves flashing along spinal cord, motor units highlighted in red‑orange.",
+        "environment": "Dark lab backdrop, neon accents",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "intrigue",
+        "sfx": "heartbeat"
+       },
+       {
+        "text": "Three moves, two sets, thirty seconds each: squat, push‑up, row. Rest fifty seconds, repeat. No math, just rhythm for your first session.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Anatomy_model performing squat, push‑up, row sequentially, each pose shown as separate panels.",
+        "environment": "Gym floor with mats",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "The holographic figure glows red‑orange at the quadriceps, pectorals, and latissimus as you perform each rep in the controlled movement of Day One.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Close-up of anatomy_model's quadriceps, pectorals, lats glowing as if energized.",
+        "environment": "Spotlight on model",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "riser"
+       },
+       {
+        "text": "You won’t see size change overnight. Expect a subtle tingling, a sense of ‘I’m on.’ That’s the brain’s win for day one.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Anatomy_model with subtle glow, a faint aura around brain area, indicating neural activation.",
+        "environment": "Neutral gray background",
+        "composition": "mid shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "soft",
+        "sfx": "tick"
+       },
+       {
+        "text": "Skipping the rest period? Your shoulders will file a complaint, then your form collapses like a cheap card house under the weight of over‑reaching.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Anatomy_model shoulders with red lines indicating strain, a small cartoon complaint note hovering.",
+        "environment": "Gym bench area",
+        "composition": "over‑the‑shoulder",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "tense",
+        "sfx": "creak"
+       },
+       {
+        "text": "After the set, sip water, breathe deep, and let the nervous system settle. Recovery is the silent partner that keeps you ready for tomorrow.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Anatomy_model sipping water, lungs expanding, a calm blue aura around spinal cord.",
+        "environment": "Rest area with water bottle",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "water"
+       },
+       {
+        "text": "Start with 5‑minute warm‑up, then the three‑move circuit. Add one rep each session; after a week, increase weight 2 kg to keep progress steady.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Anatomy_model on a timer, 5‑minute countdown, circuit icons around.",
+        "environment": "Clock wall",
+        "composition": "wide",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "tick"
+       },
+       {
+        "text": "Research shows motor‑unit firing frequency spikes within the first 48 hours of resistance work, laying groundwork for later hypertrophy in the muscle building process.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Anatomy_model with neural spikes illustrated as orange pulses along nerves.",
+        "environment": "Abstract neural network backdrop",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "intrigue",
+        "sfx": "static"
+       },
+       {
+        "text": "So today your brain lit up—just like we promised. Keep that spark alive. Subscribe to build your body and watch progress grow daily.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Anatomy_model glowing bright, spark effect, gym lights dim.",
+        "environment": "Gym floor, evening",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "urgent",
+        "sfx": "boom"
+       }
+      ]
+     },
+     {
+      "title": "Week 1: Awakening the Muscles",
+      "scenes": [
+       {
+        "text": "Right about now your brain is looking for a way out. But week one is not about your muscles getting bigger.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A blue x-ray hologram figure showing the brain glowing red-orange with neural pathways lighting up",
+        "environment": "dark clean void",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "It is about your nervous system finally learning how to fire those muscle fibers efficiently together.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Cross-section of muscle fibers and motor nerves glowing red-orange inside a blue x-ray torso",
+        "environment": "dark clean void",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Your shoulders file a complaint on Tuesday, but your coordination is already improving with every single rep.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A blue x-ray hologram showing shoulder joint mechanics and muscle activation in glowing red-orange",
+        "environment": "dark clean void",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Compound movements teach multiple joints to work as a team instead of arguing in the chat.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A blue x-ray hologram highlighting the spine, hips, and knees working simultaneously in glowing red-orange",
+        "environment": "dark clean void",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Stability goes up because your central nervous system recruits more motor units per second.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Close-up of a glowing red-orange nerve bundle connecting to muscle tissue inside a blue x-ray figure",
+        "environment": "dark clean void",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Managing initial soreness means accepting mild stiffness without reaching for panic button solutions.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A blue x-ray hologram showing thigh muscles with glowing red-orange inflammation highlights",
+        "environment": "dark clean void",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Light movement helps clear metabolic waste products faster than sitting completely motionless all afternoon.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A blue x-ray hologram of the lower leg showing calf muscles flexing with glowing red-orange veins",
+        "environment": "dark clean void",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Nothing breaks permanently if you keep the weight sensible and your form remarkably strict.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A blue x-ray hologram of the spine in a neutral upright alignment glowing steady red-orange",
+        "environment": "dark clean void",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Basic compound exercises build the neurological foundation you need before adding heavier loads next week.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A full-body blue x-ray figure with arms and legs glowing in coordinated red-orange activity",
+        "environment": "dark clean void",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "This phase relies entirely on neural adaptations, proving your brain runs the whole show.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A blue x-ray hologram focusing on the skull and upper cervical spine glowing bright red-orange",
+        "environment": "dark clean void",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Subscribe to build your body.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A centered blue x-ray figure with a glowing red-orange heart and spine glowing brightly",
+        "environment": "dark clean void",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "chime"
+       }
+      ]
+     },
+     {
+      "title": "Week 2: Building Consistency",
+      "scenes": [
+       {
+        "text": "Right about now your brain is looking for a way out. It hates new routines and wants the couch back.",
+        "visual": "Blue x-ray hologram figure of a brain cross-section glowing with red-orange neural pathways, clean studio lighting, dark background",
+        "environment": "dark minimalist 3d studio, soft blue ambient light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Week two is where enthusiasm dies and actual habit formation begins. Consistency beats raw intensity every single time.",
+        "visual": "Blue x-ray hologram figure showing a spinal column with glowing red vertebrae aligning sequentially, dark background",
+        "environment": "dark minimalist 3d studio, soft blue ambient light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "How do habits actually form? Repetition wires the basal ganglia, turning conscious effort into automatic machinery.",
+        "visual": "Blue x-ray hologram of a brain cross-section highlighting the basal ganglia pulsing with bright red-orange light",
+        "environment": "dark minimalist 3d studio, soft blue ambient light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Avoid the classic beginner mistake of going too heavy, too fast. Your tendons adapt much slower than your ego.",
+        "visual": "Blue x-ray hologram of a shoulder joint showing glowing red-orange connective tissue fibers under light tension",
+        "environment": "dark minimalist 3d studio, soft blue ambient light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "urgent",
+        "sfx": "none"
+       },
+       {
+        "text": "That is why proper warm-up protocols are non-negotiable. Dynamic movement increases synovial fluid inside your working joints.",
+        "visual": "Blue x-ray hologram of a knee joint cross-section with glowing red fluid circulating between articulating bones",
+        "environment": "dark minimalist 3d studio, soft blue ambient light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Synovial fluid acts as natural grease, lowering friction so cartilage glides smoothly instead of grinding away.",
+        "visual": "Blue x-ray hologram of a hip joint showing glowing red cartilage surfaces sliding past each other",
+        "environment": "dark minimalist 3d studio, soft blue ambient light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Keep your warm-ups active and specific to the lifts ahead. Never static stretch cold muscle tissue before working out.",
+        "visual": "Blue x-ray hologram of muscle fibers expanding and contracting in a rhythmic wave of red-orange light",
+        "environment": "dark minimalist 3d studio, soft blue ambient light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Static stretching reduces force output right when you need it most. Save the deep holds for post-workout recovery instead.",
+        "visual": "Blue x-ray hologram of a leg showing muscle fibers relaxing with a cooling shift from red to orange glow",
+        "environment": "dark minimalist 3d studio, soft blue ambient light",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Remember, this routine alone cannot fix poor nutrition or chronic sleep deprivation. Build the habit first.",
+        "visual": "Blue x-ray hologram figure standing centered with a calm posture, core muscles glowing in steady red-orange",
+        "environment": "dark minimalist 3d studio, soft blue ambient light",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "How many days this week did you actually show up for yourself? Subscribe to build your body.",
+        "visual": "Blue x-ray hologram of a beating heart glowing brightly with pulsing red-orange nerves and chambers",
+        "environment": "dark minimalist 3d studio, soft blue ambient light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Week 3: The Recovery Phase",
+      "scenes": [
+       {
+        "text": "Week 3 arrives, and you wonder: why does skipping sleep wreck your hard work?",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram figure showing glowing red-orange brain cross-section",
+        "environment": "Dark laboratory background, sterile blue lighting",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Right about now your brain is looking for a way out of early alarms and heavy sets.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram of the skull with glowing nerve pathways firing",
+        "environment": "Dark laboratory background, subtle blue glow",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Muscle protein synthesis runs on a strict timeline, peaking roughly twenty-four hours after your last session.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram showing close-up of red-orange glowing muscle fibres repairing",
+        "environment": "Dark medical background, clinical lighting",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "During deep sleep, your pituitary gland releases growth hormone to accelerate tissue repair.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram of the spine and central nervous system glowing warmly",
+        "environment": "Dark laboratory background, soft ambient light",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Cut your rest short, and muscle protein synthesis drops significantly.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram of skeletal muscle cross-section with dimming red glow",
+        "environment": "Dark laboratory background, cool tones",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "urgent",
+        "sfx": "none"
+       },
+       {
+        "text": "Your joints also file a complaint if you ignore aching connective tissue.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram highlighting a knee joint with glowing red cartilage",
+        "environment": "Dark laboratory background, clinical lighting",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Tendons adapt slower than muscles because they receive less direct blood supply.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram showing ankle tendons with pulsing orange nerve fibers",
+        "environment": "Dark medical background, sterile atmosphere",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Nutrition provides the raw amino acids required to rebuild those micro-tears.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram of the stomach and digestive tract with glowing pathways",
+        "environment": "Dark laboratory background, soft lighting",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Studies suggest consistent protein intake distributed across the day supports recovery best.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram of torso showing muscle tissue and circulatory system",
+        "environment": "Dark laboratory background, balanced illumination",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Sleep, rest, and nutrition cannot replace actual physical effort, but they make it count.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram full body figure with steady glowing red-orange muscles",
+        "environment": "Dark laboratory background, clean centered lighting",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Are you resting enough between sessions, or just rushing the process? Subscribe to build your body.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Blue x-ray hologram figure with a bright pulsing heart and spine",
+        "environment": "Dark laboratory background, centered dramatic lighting",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Week 4: Noticing Changes",
+      "scenes": [
+       {
+        "text": "Right about now your brain is looking for a way out. Let's talk about week four, where the magic actually starts.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A glowing blue anatomical x-ray hologram showing deep muscle fibers flexing in the upper arm, side profile, minimalist dark background.",
+        "environment": "dark virtual studio, neon blue ambient glow, no props",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Your nervous system has stopped fumbling with the weights. Now, actual structural changes in the muscle tissue begin to take over.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Cross-section insert of muscle fibers expanding and knitting together tightly, glowing red-orange inside a translucent blue hologram arm.",
+        "environment": "dark virtual studio, clinical blue and orange light, no props",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Early hypertrophy markers appear in your cellular machinery. Proteins synthesize faster than they break down, adding tiny amounts of new tissue.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Close-up of microscopic protein filaments aligning perfectly within a glowing orange muscle cell against a blue grid.",
+        "environment": "dark virtual studio, scientific aesthetic, no props",
+        "composition": "macro shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Forget the bathroom scale for a second. It lies to you daily, fluctuating with water weight, salt, and pure stubbornness.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An x-ray hologram torso showing fluid balance shifting across abdominal and chest muscle layers in glowing orange hues.",
+        "environment": "dark virtual studio, dim blue lighting, no props",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Instead, track progress by how your clothes fit and how the exact same dumbbells suddenly feel a little lighter in your grip.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A glowing blue skeletal forearm hologram gripping an abstract weight bar that glows bright orange at the contact points.",
+        "environment": "dark virtual studio, clean technical lighting, no props",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Overcoming mental roadblocks is half the battle here. Your mind tries to convince you that four weeks is enough to quit.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An x-ray hologram of a human spine and brain stem glowing with pulsing orange neural pathways against a dark blue grid.",
+        "environment": "dark virtual studio, moody cool tone, no props",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "tense",
+        "sfx": "none"
+       },
+       {
+        "text": "Ignore the mental static. The science shows your physical adaptations are compounding nicely beneath the surface right now.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A full-body anatomical figure glowing blue with bright orange muscle groups across the legs and torso in a centered pose.",
+        "environment": "dark virtual studio, sharp contrast lighting, no props",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "urgent",
+        "sfx": "none"
+       },
+       {
+        "text": "Results depend entirely on your training history, nutrition, intensity, genetics, sleep, and overall recovery protocols.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Cross-section of a spine and surrounding back muscles glowing deep red-orange, highlighting structural support and posture.",
+        "environment": "dark virtual studio, soft blue rim light, no props",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "pan_down",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "This education is for your body awareness, not medical advice. Always consult a professional if you have underlying health conditions.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A minimalist anatomical chest hologram highlighting the ribcage and intercostal muscles in a calm, centered posture.",
+        "environment": "dark virtual studio, clinical blue atmosphere, no props",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "What daily habit keeps you consistent when motivation fades? Subscribe to build your body.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A complete blue x-ray human figure standing centered with all major muscle groups glowing warmly in synchronized orange light.",
+        "environment": "dark virtual studio, balanced cinematic lighting, no props",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "chime"
+       }
+      ]
+     },
+     {
+      "title": "Day 30: The New Baseline",
+      "scenes": [
+       {
+        "text": "Day thirty is finally here. Are you actually stronger than you were four weeks ago?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A blue x-ray anatomical hologram figure flexing its arm muscles with glowing red-orange fiber highlights.",
+        "environment": "clean minimalist digital laboratory, studio lighting, ambient blue glow",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Your muscles have laid down fresh contractile proteins. They handle loads that used to make them shake.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Microscopic cross-section of red muscle fibers contracting and thickening with bright orange energy pulses.",
+        "environment": "cellular interior, dark moody lighting",
+        "composition": "macro close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Let us look at the easy-to-hard progression ladder now that your baseline has shifted upward.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A glowing holographic step diagram showing ascending levels of exercise intensity inside an x-ray wireframe body.",
+        "environment": "dark virtual space, soft blue light",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "pan_up",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Start with bodyweight movements. Master the pattern. Then add moderate external resistance safely.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An x-ray skeletal model performing a controlled squat with glowing red spine alignment guides.",
+        "environment": "clean studio, neutral grey background",
+        "composition": "full body shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Progress only when the current weight feels smooth and entirely repeatable without form breakdown.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Close-up of glowing vertebrae aligning perfectly as the anatomical model lifts a virtual weight.",
+        "environment": "minimalist dark studio, crisp rim lighting",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Right about now your brain is looking for a way out of the newly formed habit loop.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Glowing neural pathways in the brain of the hologram flashing amber as signals fire rapidly.",
+        "environment": "dark cerebral void, high contrast blue and orange",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Do not let boredom trick you into quitting. Consistency beats intensity every single time.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An anatomical torso showing a steady, rhythmic heartbeat pulse through glowing red-orange vascular pathways.",
+        "environment": "abstract dark clinical background",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Remember what this routine cannot do alone. It will not fix a terrible diet or chronic sleep deprivation.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A glowing blue x-ray stomach and digestive tract graphic next to a subtle pulsing human silhouette.",
+        "environment": "dark medical laboratory, clean blue aesthetic",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_down",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Exercise is a powerful stimulus, but recovery and nutrition do the actual rebuilding overnight.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Detailed cross-section of muscle tissue resting and repairing with soft orange energy emissions.",
+        "environment": "cellular dark space, soft ambient glow",
+        "composition": "macro close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "You survived the first month. Your body is primed for the next challenge.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A complete glowing blue x-ray skeleton and nervous system standing tall in a centered, balanced pose.",
+        "environment": "dark studio, bright blue rim light",
+        "composition": "full body shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Subscribe to build your body.",
+        "scripture": "",
+        "intro": "",
+        "visual": "The blue x-ray anatomical figure raising its arm with glowing core muscles in a strong, steady stance.",
+        "environment": "minimalist dark studio, clean blue and orange contrast",
+        "composition": "medium wide shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Beyond the First Month",
+      "scenes": [
+       {
+        "text": "Beyond the first month, the rapid gains start to level off. Your body adapts to the new physical demands.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A blue x-ray hologram figure showing muscle fibers stabilizing under tension in a clean minimalist studio",
+        "environment": "clean studio, neutral lighting, no props",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "This is where progressive overload becomes non-negotiable. Without increasing the challenge, adaptation simply stops entirely.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Close-up cross section of muscle fibers glowing orange as resistance increases gradually",
+        "environment": "clean studio, neutral lighting, no props",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Long-term adaptation limits mean you will eventually reach a natural plateau in your strength and endurance gains.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An x-ray hologram spine and nervous system maintaining a steady, balanced alignment",
+        "environment": "clean studio, neutral lighting, no props",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "That is completely normal. Fitness is a lifelong practice, not a finite checklist with a final endpoint.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A glowing blue skeletal arm flexing smoothly against a dark minimalist background",
+        "environment": "clean studio, neutral lighting, no props",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Your joints, tendons, and ligaments require months and years of consistent loading to remodel fully.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A detailed x-ray view of a knee joint cross-section with glowing connective tissue",
+        "environment": "clean studio, neutral lighting, no props",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Rushing this process invites injury, while respecting your limits ensures decades of capable movement.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A centered x-ray figure showing balanced muscle activation across both sides of the body",
+        "environment": "clean studio, neutral lighting, no props",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "urgent",
+        "sfx": "none"
+       },
+       {
+        "text": "Remember that no gym plan replaces adequate sleep, proper nutrition, and genuine recovery time.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An x-ray hologram torso highlighting the core muscles and spine in a resting posture",
+        "environment": "clean studio, neutral lighting, no props",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Build habits that fit your actual life, not an idealized fantasy version of your schedule.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A minimalist blue x-ray silhouette standing in a calm, centered pose",
+        "environment": "clean studio, neutral lighting, no props",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Keep showing up for yourself, stay curious about how your body responds, and keep moving forward.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A glowing orange nerve network pulsing softly inside a blue x-ray upper body figure",
+        "environment": "clean studio, neutral lighting, no props",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Subscribe to build your body.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A complete blue x-ray anatomy figure standing tall with a bright glowing core",
+        "environment": "clean studio, neutral lighting, no props",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "chime"
+       }
+      ]
+     }
+    ],
+    "shorts_ideas": [
+     {
+      "angle": "Why your muscles shake on the first day",
+      "hook": "Ever wonder why your arms tremble when you pick up a dumbbell for the first time?"
+     },
+     {
+      "angle": "The myth of spot reduction",
+      "hook": "Can you actually sweat away belly fat with crunches? Let's look at the science."
+     },
+     {
+      "angle": "Rest days explained",
+      "hook": "Stop skipping your rest days if you actually want to grow stronger."
+     }
+    ],
+    "thumbnail": {
+     "visual": "A glowing blue x-ray hologram figure highlighting red-orange arm muscles lifting a weight against a dark background.",
+     "text": "SIMPLE GYM PLAN",
+     "chars": [
+      "anatomy_model"
+     ]
+    },
+    "sources": [
+     {
+      "title": "Wikipedia: List of Community characters",
+      "url": "https://en.wikipedia.org/wiki/List_of_Community_characters"
+     }
+    ],
+    "research_text": "### List of Community characters\nCommunity is an American television sitcom created by Dan Harmon that ran for 110 episodes. The show, set at the fictional Greendale Community College, depicts the on-campus exploits of a close-knit study group. In the pilot, the main cast members are Joel McHale, Gillian Jacobs, Danny Pudi, Yvette Nicole Brown, Alison Brie, Donald Glover, and Chevy Chase. Ken Jeong joined the main cast starting with the second episode, and Jim Rash was promoted to the main cast at the start of the third season. John Oliver, Jonathan Banks, Paget Brewster, and Keith David also played major roles throughout their stints while not actually being credited among the main cast. The series also features recurring characters, mainly fellow students or teachers at Greendale.\n\n== Overview ==\n\n=== Main ===\n\n=== Recurring ===\n\n== Main characters ==\nThe show revolves around the on-and-off campus exploits of seven students connected through their study group at Greendale Community College.\n\n=== Jeff Winger ===\n\nJeffrey Tobias Winger (played by Joel McHale), born c. 1974, is a sardonic, charismatic, and quick-witted ex-lawyer attending Greendale Community College. He was born in Denver, Colorado, to parents William and Doreen Winger. His father divorced his mother when Jeff was very young and later had another child named Willy Jr., Jeff's half-brother. At the age of 10, he was bullied and humiliated in front of his friends at a YMCA over a game of foosball, eventually wetting his pants. Unbeknownst to either of them at the time, the girl who beat him was his study-group peer Shirley, who was then 12 and a bully. He tells her that he had to change schools, as well as his hair, his clothes, even his personality because of the incident. In 1997, around age 19, Jeff submitted an audition tape for MTV's The Real World: Seattle, which would later come back to haunt him during an election for Greendale's student-body president. In the season 5 episode \"Geothermal Escapism\", as study-group member Troy is about to leave Greendale, Jeff discreetly reveals to him that he has \"never set one foot outside Colorado\".\nBecause of his background experience as a lawyer and his confidence, many people, including Dean Pelton and Señor Chang, seek help from Jeff. Jeff's adventures include stints as a member of the debate team and substitute glee club, and editor of the school newspaper, as well as efforts to improve Chang's professional and love lives. Due to his competitive nature and air of superiority, Jeff has a problematic relationship with his accounting, billiards, and pottery professors, and he ends up doing poorly in their classes.\n\n=== Britta Perry ===\n\nBritta Perry (played by Gillian Jacobs) is a student at Greendale and a member of the central study group. Politically conscious and driven by a strong moral conscience, Britta's sensibilities often put her at odds with the rest of the group as well as other students at Greendale, who see her as a \"buzzkill.\" Having dropped out of high school under the impression that it would impress Radiohead, she attends Greendale to get her G.E.D and eventually opts to study Psychology in order to become a therapist. Britta moves away from her childhood home and cuts off contact with her overbearing parents when she is 17, later reuniting with them after discovering they had a change of heart and have secretly been sending her money through Annie, Abed and Jeff.\nBritta joins the study group in order to improve her Spanish grade, though she quickly realizes that Jeff has only created the group in order to sleep with her. Though she initially rebuffs his advances, the two have sex toward the end of the school year (\"Modern Warfare\"). Britta, in an attempt to compete with Jeff's affections for Professor Michelle Slater (played by Lauren Stamile), publicly confesses her love for Jeff. Though she is humiliated by this, she finds that she has attracted the attention and respect of many women on campus who hail her for her bravery. Jeff and Britta continue sleeping together covertly during their second year, up until Abed reveals their relations to the group. In season 4, Britta enters a relationship with Troy, though Troy initiates their breakup on their first anniversary and Britta is left saddened but also stays friends with Troy afterwards. \nWhile vocally passionate about many causes, Britta fails to take action related to her social interests, and her political efforts run a gamut from sincere but ineffectual to counterproductive and embarrassing. Jeff describes her as \"pro-anti\" due to her eagerness to oppose issues, such as marriage and visiting the bathroom with other women. Her hypocrisy and tendency to invoke politics regardless of relevance, such as advocating for fictional gnomes' rights in Dungeons & Dragons, frequently frustrates both friends and strangers, to the point that others regularly refer to her as \"the worst.\" The S2 episode \"Critical Film Studies\" heaped more humiliation on Britta when the owner of the crummy diner where she was an unsuccessful waitress made sure to let Annie and Shirley know that customers made a point of tipping Britta next to nothing (and Annie's response is to note with little sympathy \"everyone hates Britta\" to an agreeing Shirley), and he later makes a deal with Jeff to take less money after the group accidentally trashed the diner as long as Britta gets fired (which Jeff has no problem agreeing on). \nBritta graduates from Greendale in season 4 and starts bartending, but she re-enrolls in classes in season 5 once Jeff becomes a professor. She joins the Save Greendale Committee and helps prevent the school from being sold to Subway. She moves in with Abed and Annie after Troy leaves them for a year-long trip to earn Pierce's inheritance.\nDespite being seen as obnoxious by those around her, Britta regularly proves herself to be a caring friend. She is the first to show concern for Abed when he begins seeing the world in claymation, consoles Abed and attempts to help him when he is upset over Troy's brief stint in the A/C Repair school, and helps Buzz Hickey reconnect with his son over Dungeons & Dragons.\n\n=== Abed Nadir ===\n\nAbed Gubi Nadir (Arabic: عابد القوبي نادر Ābid al-Qūbī Nādir; played by Danny Pudi) is a young, emotionally reserved, Palestinian-Polish-American pop-culture enthusiast who aspires to become a director and is currently taking film directing classes at Greendale. Paste ranked him first in their list of the 20 Best Characters of 2011, describing him as \"the show's emotional center\" and saying \"his pop-culture obsessions and antics with his buddy Troy have made for some of the show's finest moments.\"\nAbed Nadir is an alumnus of Greendale Community College. Abed had a troublesome life growing up due to a limited extent to his parents. There was social disunity between them as Abed's father is a Palestinian Muslim from the Gaza Strip and his mother is a Polish American Catholic. Nevertheless, he enjoys observing both Muslim and Christian holidays and traditions. Abed is heavily implied to be neurodivergent, which makes it hard for him to understand and relate to people or display empathy in a normal way, although his condition is never specified.\n\n=== Shirley Bennett ===\n\nShirley Anne Bennett, (née Edwards, played by Yvette Nicole Brown), (main cast seasons 1–5, guest season 6) is a recently divorced mother who attends Greendale Community College to pursue launching her own baked goods business. She carries herself in a friendly and motherly manner, but suffers from thinly veiled rage issues and is implied to have an alcoholic past. She admits in Season 2 that she deliberately makes other people feel guilty for not letting her have her way all the time, but makes it clear she's also not going to stop being either demanding or hypocritical. \nA devout Christian, Shirley's intolerance for her friends' religions (or lack thereof) often puts her at odds with the rest of the study group. She attempts to baptize Annie (who is Jewish) at a pool party and suggests doing the same to Abed (who is Muslim) while he is in a catatonic state. Despite this, she is typically able to set aside religious differences in the interest of maintaining her friendships with the group.\nIn \"Epidemiology\", Shirley becomes frustrated with the group for mistaking her Glinda the Good Witch costume as Miss Piggy and has sex with Ben Chang, who is similarly frustrated that his Peggy Fleming costume is mistaken as Kristi Yamaguchi or Michelle Kwan. Soon after, she reconnects with her ex-husband, Andre, and discovers she is pregnant. A message left on Troy's voicemail leads the group to speculate that Chang, not Andre, is the biological father, a possibility that Shirley finds repellant and is determined to avoid acknowledging. The baby is born in \"Applied Anthropology and Culinary Arts\" during what was supposed to be their Anthropology final exam, and Shirley is relieved to find that it is her husband's baby. She d",
+    "review": {
+     "score": 9,
+     "applied": 0,
+     "problems": []
+    }
+   },
+   "result": {
+    "score": 9,
+    "applied": 0,
+    "problems": []
+   }
+  }
  },
  "wipe_images": true
 }
