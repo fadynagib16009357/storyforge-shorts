@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -39,10 +39,21 @@
   "[2026-12-08T10:21:14+00:00] narration: 9.1 min at speed 1.00, 1119 timed words, voice am_fenrir (kokoro)",
   "[2026-12-08T10:21:16+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-train-for-the-body-you-want-a-realis-work.tar",
   "[2026-12-08T10:31:18+00:00] long video rendered in 539s: 1920x1080, 9.1 min",
-  "[2026-12-08T10:31:20+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-train-for-the-body-you-want-a-realis-work.tar"
+  "[2026-12-08T10:31:20+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-train-for-the-body-you-want-a-realis-work.tar",
+  "[2026-12-08T10:31:22+00:00] thumbnail ready",
+  "[2026-12-08T10:32:55+00:00] Short 1 rendered: 43.6s — Why You Are Sore Days After Your Workout"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-train-for-the-body-you-want-a-realis-short1.mp4",
+    "asset": "849952185",
+    "sha256": "11bd259dad4d23e8532582a8bc350b79265070b6cb8c536dfecb4fcd965232e4",
+    "n": 1,
+    "duration": 43.6,
+    "title": "Why You Are Sore Days After Your Workout"
+   }
+  ],
   "work": "849887227",
   "long": {
    "file": "20261207-161956-bo-train-for-the-body-you-want-a-realis-long.mp4",
@@ -54,7 +65,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T10:31:20+00:00",
+ "updated": "2026-12-08T10:32:55+00:00",
  "plan": {
   "title": "Train For The Body You Want: A Realistic Weekly Routine",
   "logline": "Discover how a science-backed weekly fitness routine transforms your body safely and sustainably.",
@@ -1623,5 +1634,6 @@
    491.0,
    "Beyond the Routine"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-train-for-the-body-you-want-a-realis/thumb.jpg"
 }
