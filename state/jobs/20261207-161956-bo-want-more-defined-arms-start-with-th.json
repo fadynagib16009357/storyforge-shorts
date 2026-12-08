@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [
   {
@@ -44,10 +44,21 @@
   "[2026-12-08T10:58:28+00:00] narration: 12.4 min at speed 1.00, 1600 timed words, voice am_fenrir (kokoro)",
   "[2026-12-08T10:58:31+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar",
   "[2026-12-08T11:13:58+00:00] long video rendered in 835s: 1920x1080, 12.4 min",
-  "[2026-12-08T11:14:02+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar"
+  "[2026-12-08T11:14:02+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar",
+  "[2026-12-08T11:14:04+00:00] thumbnail ready",
+  "[2026-12-08T11:15:46+00:00] Short 1 rendered: 43.9s — Four Fs Tactics in Brothers in Arms Explained"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-want-more-defined-arms-start-with-th-short1.mp4",
+    "asset": "850103943",
+    "sha256": "751a7a458fa849dd1dcb0ae59e7bfa6f6ff80e3cc90e85850c2b907420c79764",
+    "n": 1,
+    "duration": 43.9,
+    "title": "Four Fs Tactics in Brothers in Arms Explained"
+   }
+  ],
   "work": "850008812",
   "long": {
    "file": "20261207-161956-bo-want-more-defined-arms-start-with-th-long.mp4",
@@ -59,7 +70,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T11:14:02+00:00",
+ "updated": "2026-12-08T11:15:46+00:00",
  "plan": {
   "title": "Brothers in Arms: The Tactical Masterpiece of World War II",
   "logline": "Discover how Gearbox Software used real historical research and military tactics to create the groundbreaking tactical shooter Brothers in Arms.",
@@ -1838,5 +1849,6 @@
    681.8,
    "The End of the Beginning"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-want-more-defined-arms-start-with-th/thumb.jpg"
 }
