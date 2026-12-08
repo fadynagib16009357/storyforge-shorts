@@ -19,12 +19,16 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 90,
- "detail": "Writing: chapter 6",
+ "stage": "images",
+ "progress": 22,
+ "detail": "Generating images: 16/61",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "chart dropped (chart needs 2-8 labelled values): Over 157 million workouts logged show the sheer power of rep",
+  "Short 1 skipped: 68 words / 7 scenes",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar"
+ ],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: Stop changing your workout every week, try this plan (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T07:05:28+00:00] plan ready: 'Why Weekly Workout Swaps Stall Progress – The Smart Consistency Plan', 7 chapters, 80 scenes, 1380 words, 3 Shorts",
@@ -39,7 +43,11 @@
   "[2026-12-08T07:23:53+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
   "[2026-12-08T09:12:59+00:00] restored saved work files from the previous run",
   "[2026-12-08T09:13:08+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
-  "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script"
+  "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script",
+  "[2026-12-08T19:18:20+00:00] chart dropped (chart needs 2-8 labelled values): Over 157 million workouts logged show the sheer power of rep",
+  "[2026-12-08T19:18:20+00:00] Short 1 skipped: 68 words / 7 scenes",
+  "[2026-12-08T19:18:20+00:00] plan ready: 'Stop Changing Your Workout Every Week', 7 chapters, 75 scenes, 1132 words, 2 Shorts",
+  "[2026-12-08T19:18:22+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar"
  ],
  "assets": {
   "shorts": []
@@ -47,7 +55,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T19:17:22+00:00",
+ "updated": "2026-12-08T19:18:51+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -58,1180 +66,1602 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "plan_steps": {
-  "research": {
-   "text": "### Fitbod\nFitbod is a strength training app that uses machine learning and artificial intelligence to personalize workout routines based on the user's goals, available equipment, and past performance. It was founded in 2015 by Allen Chen and Jesse Venticinque. The app is available on iOS and Android with a free plan and a premium subscription. Fitbod also includes instructional videos for exercises and a recovery tracking feature that monitors muscle freshness. \n\n== History ==\nFitbod was founded by Allen Chen and Jesse Venticinque in 2015. Chen, a fitness enthusiast, drew inspiration from a product development framework outlined in a book by Nir Eyal, applying its model of trigger, action, investment, and reward to the gym experience, identifying the uncertainty of not knowing what to do as the entry point. He sought to address this by creating an app that would provide personalized workout guidance through a mobile device. \"I wanted my phone to just tell me which muscles I needed to engage,\" Chen said in an interview.\n\n== Product overview ==\nFitbod is available on mobile devices with a free plan offering three workout options. A premium subscription, priced at US$15.99 per month or US$95.99 per year as of 2025, unlocks additional workout options. Fitbod is available on iOS and Android devices. \nUpon creating a profile, users select their skill level, workout preferences, and available equipment, with the option to configure the app for bodyweight workouts if no equipment is available. Multiple profiles can be created to accommodate different locations and equipment configurations, such as a home gym, commercial gym, or travel setting. Users can also input fitness goals, including muscle toning, strength training, and muscle growth, which are customizable. Six workout categories are available, ranging from general fitness, cardio, high-intensity interval training (HIIT), weightlifting, to Olympic weightlifting, with session lengths configurable between 15 and 90 minutes. Blended workouts are also available, and each session includes warm-up and cool-down options.\nBased on this information, the app uses machine learning algorithms and generative AI to generate a personalized workout targeting the user's selected muscle groups and their equipment available, with rep, weight, and/or time breakdowns for each exercise. The app provides instructional guidance on equipment usage and exercise selection, drawing from a large library of exercises. Each exercise is accompanied by an instructional video or GIF, with workouts customizable for sets, reps, and weight. \nFitbod's algorithm tracks past performance and prioritizes more rested muscles by default, incorporating a recovery feature that tracks muscle freshness based on previous workout data to help users target the most recovered muscle groups. In contrast to fixed workout programs, Fitbod is designed to adapt progressively to the user's performance and inputs over time. Progress measures, including personal records, exercise-level strength trends, muscle group strength, and recovery status, are viewable via a line graph displaying weekly, monthly, and yearly views, alongside a muscle map displaying the human body with muscles color-coded by usage intensity, indicating which groups are fatigued, overtrained, or undertrained. Users can also input body composition data, including body fat percentage, lean mass, and weight, which the algorithm factors into workout recommendations over time.\nWorkouts are logged in a checklist format and completed sessions generate awards recorded in the Log tab, including personal records for weight and reps, intended to gamify the workout experience. Fitbod also features a Max Effort Day option, which increases the rep suggestion for a selected exercise. Workouts can be exported to Strava, Fitbit, Apple Health and Apple Fitness, with data from those apps also pulled back into Fitbod to inform muscle fatigue and performance tracking.\n\n== Reception ==\nIn 2019, Fitbod received the Apple Store Editor’s Choice award. As of January 2026, the app has surpassed 15 million downloads and 2.5 million active users, with more than 157 million workouts logged, and holds an average app store rating of 4.8 out of 5.0 across over 270,000 reviews.\n\n\n### Let's Move!\nLet's Move! was a public health campaign in the United States led by First Lady Michelle Obama. The campaign aimed to reduce childhood obesity and encourage a healthy lifestyle in children.\nThe Let's Move! initiative had an initially stated goal of \"solving the challenge of childhood obesity within a generation so that children born today will reach adulthood at a healthy weight\". Let's Move! sought to decrease childhood obesity to 5% by 2030. \n\n== History ==\nThe campaign was announced on February 9, 2010, by Michelle Obama. One major component of the campaign, the Hunger-Free Kids Act, was funded with money from the Supplemental Nutrition Assistance Program (food stamps). Obama indicated the campaign would encourage healthier food in schools, better food labeling and more physical activity for children. On the same date, Obama signed a presidential memorandum creating the Task Force on Childhood Obesity to review current programs and develop a national action plan. The Task Force reviews policy and programs related to child nutrition and physical activity. It hopes to create change through a national action plan with five goals: \n\nCreating a healthy start for children\nEmpowering parents and caregivers\nProviding healthy food in schools\nImproving access to healthy, affordable foods\nIncreasing physical activity\nThe White House Task Force hoped to bring the childhood obesity rate down to five percent by 2030.\nIn 2011, a song, \"Move Your Body\", was released to promote the campaign called \"Let's Move! Flash Workout\". The song was by Beyoncé featuring Swizz Beatz, and the video was filmed in a school cafeteria where Beyoncé was dancing with children.\nThe initiative was led for several years by Sam Kass, the personal chef to the Obamas who became the first-ever White House Senior Policy Advisor on Nutrition. He was succeeded in 2015 as both executive director of Let's Move! and Senior Policy Advisor on Nutrition by Debra Eschmeyer, a cofounder of FoodCorps.\nSince the Let's Move! initiative was a collaboration of many government agencies and private entities, it lacked full-time employees. Department heads, business executives, volunteers, teachers, legislators, and others carry out the mission and goals of Let's Move! in conjunction with their primary work obligations. Michelle Obama is the chief spokeswoman and promoter, but she does not have staff solely dedicated to carrying out the Let's Move! initiative.\nThe campaign ended in January 2017 following the end of the Obama administration.\n\n== Childhood obesity ==\n\nBody mass index (BMI) is a measurement of weight in relation to height that can help to determine weight status. In children, the Centers for Disease Control and Prevention (CDC) determines that a child is overweight if they are above the 85th percentile and lower than the 95th percentile and obese if at or above the 95th percentile.\nThe CDC indicates that there are several factors that can contribute to childhood obesity: genetic factors; behavioral factors including energy intake, physical activity and sedentary behavior; and environmental factors. Overweight and obesity pose many potential risks and consequences: psychological; cardiovascular disease; among additional risks including asthma, hepatic steatosis, sleep apnea, and type 2 diabetes. Today nearly one in five children in the U.S. between ages 6–19 are obese, and one in three are overweight. The childhood obesity rate tripled from 1980 to 1999 creating an epidemic and a generation where children may have shorter life spans than their parents.\nThe Let's Move! initiative focuses on the reform of behavioral factors and environmental factors by focusing on active lifestyles and healthy eating through community involvement, including but not limited to schools, parents, work places, and healthcare providers.\n\n== Nutrition ==\nTo promote healthy eating, the Let's Move! initiative emphasizes nutrition information, a next generation food \"icon\", food nutrition labeling and having pediatricians as partners. The United States Department of Agriculture (USDA) presents its Let's Move food choice guidelines on the webpage called MyPlate, located at ChooseMyPlate.gov. Guidelines take the form of \"half all grains eaten should be whole grains\" and 37 nutrition tips. Let's Move! also provides consumers with nutrition information through the U.S. Food and Drug Administration (or FDA)'s \"New Front-of-Package Labeling Initiative\" and \"New Menu and Vending Machines Labeling Requirements\".\n\nLet's Move! advocates healthy eating habits to be promoted by families, schools, and communities. Let's Move! urges mothers to eat more healthily when pregnant and offers links to a special \"MyPyramid Plan for",
-   "sources": [
-    {
-     "title": "Wikipedia: Fitbod",
-     "url": "https://en.wikipedia.org/wiki/Fitbod"
-    },
-    {
-     "title": "Wikipedia: Let's Move!",
-     "url": "https://en.wikipedia.org/wiki/Let's_Move!"
-    }
-   ]
-  },
-  "outline": {
-   "title": "Stop Changing Your Workout Every Week",
-   "logline": "Discover how algorithmic recovery and fixed programming beat random exercise switching to build real muscle.",
-   "source": "Fitbod product overview and historical research notes",
-   "characters": [
-    {
-     "id": "anatomy_model",
-     "name": "Anatomy Model",
-     "look": "A glowing blue x-ray hologram figure with red-orange working muscles, nerves, and spine, clean minimalist dark background, crisp medical cross-sections."
-    }
-   ],
-   "style_extra": "cinematic medical lighting, dark moody background, high contrast neon blues and reds",
-   "chapters": [
-    {
-     "title": "The Randomness Trap",
-     "summary": "Opening hook, exploring why constantly changing workouts leaves your muscles confused and exhausted.",
-     "key_points": [
-      "Your brain hates workout uncertainty and craves a clear plan.",
-      "Constant routine hopping stops progressive adaptation.",
-      "Founded in 2015, Fitbod solved the exercise guessing game."
-     ],
-     "words": 220
-    },
-    {
-     "title": "The Uncertainty Problem",
-     "summary": "Looking at how founders Allen Chen and Jesse Venticinque identified gym indecision using product development frameworks.",
-     "key_points": [
-      "Trigger, action, investment, and reward applied to the gym.",
-      "Not knowing what to do is the main entry point to quitting.",
-      "Over 157 million workouts logged show the power of structure."
-     ],
-     "words": 215
-    },
-    {
-     "title": "Muscles File a Complaint",
-     "summary": "Anatomy of fatigue, tracking muscle freshness, and why fixed programs fail without recovery data.",
-     "key_points": [
-      "Algorithms prioritize rested muscles by default.",
-      "Tracking muscle freshness based on previous workout data.",
-      "Color-coded muscle maps show fatigued versus undertrained groups."
-     ],
-     "words": 225
-    },
-    {
-     "title": "The Machine Learning Shift",
-     "summary": "How generative AI and machine learning tailor rep, weight, and time breakdowns to your exact capabilities.",
-     "key_points": [
-      "Adapts progressively to user performance over time.",
-      "Pulls data from over 15 million downloads and 2.5 million active users.",
-      "Customizable for home gyms, commercial gyms, or travel."
-     ],
-     "words": 215
-    },
-    {
-     "title": "Tracking Your Real Progress",
-     "summary": "Line graphs, personal records, and exercise-level strength trends replacing guesswork.",
-     "key_points": [
-      "Weekly, monthly, and yearly strength trend views.",
-      "Logging body composition data like body fat percentage and lean mass.",
-      "Gamifying workouts through completed session awards."
-     ],
-     "words": 225
-    },
-    {
-     "title": "The Easy-to-Hard Ladder",
-     "summary": "Configuring session lengths from 15 to 90 minutes and stepping up intensity safely.",
-     "key_points": [
-      "Six workout categories ranging from general fitness to Olympic weightlifting.",
-      "Max Effort Day options to safely increase rep suggestions.",
-      "Integration with Strava, Fitbit, and Apple Health."
-     ],
-     "words": 210
-    },
-    {
-     "title": "Build Your Body",
-     "summary": "Putting the routine together, understanding limits, and closing out with the core message.",
-     "key_points": [
-      "Consistency beats random weekly overhauls every single time.",
-      "Results depend on training history, sleep, and nutrition.",
-      "Subscribe to build your body."
-     ],
-     "words": 190
-    }
-   ],
-   "shorts": [
-    {
-     "angle": "Why random workouts stall your muscle growth",
-     "hook": "Stop doing a brand new workout every single time you step into the gym."
-    },
-    {
-     "angle": "How muscle freshness tracking actually works",
-     "hook": "Your muscles are keeping score even when you forget your last lift."
-    },
-    {
-     "angle": "The danger of gym indecision",
-     "hook": "The hardest part of working out isn't the heavy weight; it's guessing what to do next."
-    }
-   ],
-   "thumbnail": {
-    "visual": "A glowing blue x-ray anatomy model highlighting a red-orange muscle cross-section next to a futuristic data graph.",
-    "text": "STOP CHANGING WORKOUTS",
-    "chars": [
-     "anatomy_model"
+ "plan": {
+  "title": "Stop Changing Your Workout Every Week",
+  "logline": "Discover how algorithmic recovery and fixed programming beat random exercise switching to build real muscle.",
+  "source": "Fitbod product overview and historical research notes",
+  "characters": [
+   {
+    "id": "anatomy_model",
+    "name": "Anatomy Model",
+    "look": "A glowing blue x-ray hologram figure with red-orange working muscles, nerves, and spine, clean minimalist dark background, crisp medical cross-sections."
+   }
+  ],
+  "style_extra": "cinematic medical lighting, dark moody background, high contrast neon blues and reds",
+  "chapters": [
+   {
+    "title": "The Randomness Trap",
+    "scenes": [
+     {
+      "text": "Dare yourself: swap today’s squat for a random kettlebell swing and feel your brain scream ‘what the…’ in seconds.",
+      "visual": "Anatomy Model in neutral stance, legs highlighted, a floating kettlebell appears beside a squat bar, question mark over brain area, dark digital gym backdrop, neon grid, low light, wide establishing shot",
+      "environment": "dark digital gym backdrop, neon grid, low light",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Your brain hates workout uncertainty; it craves a clear plan like a GPS that tells every rep where to go.",
+      "visual": "Anatomy Model torso view, brain region glowing red, overlay of a GPS route line tracing through muscle groups, minimalist dark lab, faint blue glow, close‑up on head and shoulders",
+      "environment": "minimalist dark lab, faint blue glow",
+      "composition": "close‑up on head and shoulders",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Jumping from deadlifts to plyo boxes sends mixed signals, so your muscles stay idle, waiting for a consistent command.",
+      "visual": "Anatomy Model with spinal cord highlighted, arrows pointing to legs and arms in opposite directions, soft backlight, neutral background, mid shot",
+      "environment": "soft backlight, neutral background",
+      "composition": "mid shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "static"
+     },
+     {
+      "text": "Progressive overload needs consistency—same muscle fibers, same load, then a bit more weight each session, so they actually get stronger.",
+      "visual": "Close‑up of muscle fibers thickening, a tiny weight plate incrementally appearing beside them, clinical white glow, no distractions, extreme close‑up",
+      "environment": "clinical white glow, no distractions",
+      "composition": "extreme close‑up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Each time you hop routines you reset the overload curve, forcing yourself back to the starting line week after week.",
+      "visual": "Anatomy Model with a progress bar beneath, bar snapping back to zero each time a new exercise icon appears, dark screen with neon progress bar, medium shot",
+      "environment": "dark screen with neon progress bar",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "riser"
+     },
+     {
+      "text": "Fitbod launched in 2015, turning guesswork into data; today over 15 M downloads and 2.5 M active users validate the need.",
+      "visual": "Anatomy Model standing beside a floating bar chart showing downloads vs active users, digital dashboard background, wide shot with chart centered",
+      "environment": "digital dashboard background",
+      "composition": "wide shot with chart centered",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Downloads",
+        "Active Users"
+       ],
+       "values": [
+        15.0,
+        2.5
+       ],
+       "title": "Fitbod Users (million)",
+       "unit": "M",
+       "source": "As of January 2026, the app has surpassed 15 million downloads and 2.5 million active user"
+      }
+     },
+     {
+      "text": "Its AI checks muscle freshness, then hands you a plan—no more guessing, just targeted work on ready fibers.",
+      "visual": "Anatomy Model with a color‑coded muscle map overlay, green indicating fresh, red indicating fatigued, soft backlight, holographic UI elements, close‑up on torso",
+      "environment": "soft backlight, holographic UI elements",
+      "composition": "close‑up on torso",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "chime"
+     },
+     {
+      "text": "Your muscles feel tight when you overtrain them twice in three days, but the app safely schedules rest.",
+      "visual": "Anatomy Model shoulders glowing red, tiny protest sign hovering over them reading ‘Rest!’, dim gym ambient lighting, medium shot focusing on shoulders",
+      "environment": "dim gym ambient lighting",
+      "composition": "medium shot focusing on shoulders",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Consistent stimulus trains the nervous system, converting sloppy signals into efficient motor patterns that lift heavier with less effort.",
+      "visual": "Anatomy Model nerves firing in synchronized waves, muscles contracting in unison, clean dark background with neon nerve pathways, wide shot",
+      "environment": "clean dark background with neon nerve pathways",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Leave the randomness trap; give your body a roadmap, and watch adaptation finally catch up, muscle by muscle.",
+      "visual": "Anatomy Model with a clear roadmap overlay tracing a linear path across muscle groups, soft ambient glow, futuristic UI, full‑body shot",
+      "environment": "soft ambient glow, futuristic UI",
+      "composition": "full‑body shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your body isn’t a roulette wheel; it thrives on predictable stress, not constant surprise that leaves muscles exhausted.",
+      "visual": "Anatomy Model standing beside a spinning roulette wheel that fades as a steady line of load appears, dark studio with a single spotlight on model, medium shot with wheel in background",
+      "environment": "dark studio with a single spotlight on model",
+      "composition": "medium shot with wheel in background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     }
+    ]
+   },
+   {
+    "title": "The Uncertainty Problem",
+    "scenes": [
+     {
+      "text": "Why do you wander around the gym floor staring at your phone like a lost tourist?",
+      "visual": "A blue x-ray hologram figure standing in the center of a minimalist dark gym floor holding a glowing data tablet, dark minimalist studio with subtle blue ambient lighting, medium wide shot",
+      "environment": "dark minimalist studio with subtle blue ambient lighting",
+      "composition": "medium wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Founders Allen Chen and Jesse Venticinque looked at this exact paralyzing indecision back in 2015.",
+      "visual": "Close-up of a glowing digital brain diagram inside an x-ray skull showing neural pathways lighting up in red-orange, dark minimalist studio, close-up",
+      "environment": "dark minimalist studio",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "They borrowed a classic product development framework: trigger, action, investment, and reward.",
+      "visual": "A glowing holographic flowchart showing four interconnected nodes labeled trigger, action, investment, reward, dark minimalist studio, medium shot",
+      "environment": "dark minimalist studio",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Apply that loop to lifting weights and a glaring truth emerges.",
+      "visual": "Cross-section of a human spine and central nervous system glowing with pulsing red-orange electrical impulses, dark minimalist studio, close-up",
+      "environment": "dark minimalist studio",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "riser"
+     },
+     {
+      "text": "Not knowing what exercise to do next is the absolute main entry point to quitting.",
+      "visual": "Anatomy model figure standing motionless in front of a glowing digital wall displaying a blinking question mark, dark minimalist studio, wide shot",
+      "environment": "dark minimalist studio",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "static"
+     },
+     {
+      "text": "When the friction of decision-making spikes, your brain immediately hunts for an exit strategy.",
+      "visual": "Medical cross-section of a human brain with the prefrontal cortex glowing intensely bright orange, dark minimalist studio, close-up",
+      "environment": "dark minimalist studio",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Chen wanted his phone to simply tell him which exact muscles needed to engage next.",
+      "visual": "A glowing blue arm cross-section where the biceps muscle fibers light up in bright orange, dark minimalist studio, medium close-up",
+      "environment": "dark minimalist studio",
+      "composition": "medium close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Remove the guesswork, and the psychological barrier to starting drops instantly.",
+      "visual": "Anatomy model figure with clean glowing nerve pathways stabilizing across the torso and shoulders, dark minimalist studio, medium shot",
+      "environment": "dark minimalist studio",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Over 157 million workouts logged show the sheer power of replacing random chaos with structured tracking.",
+      "visual": "A dense network of glowing data points expanding outward across a minimalist dark grid, dark minimalist studio, wide establishing shot",
+      "environment": "dark minimalist studio",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "boom"
+     },
+     {
+      "text": "Structure turns a confusing chore into a reliable system your nervous system can finally trust.",
+      "visual": "A complete glowing blue x-ray figure with spine and major muscle groups harmoniously glowing in steady orange light, dark minimalist studio, wide shot",
+      "environment": "dark minimalist studio",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     }
+    ]
+   },
+   {
+    "title": "Muscles File a Complaint",
+    "scenes": [
+     {
+      "text": "Why do your shoulders ache after leg day when your upper body didn't even touch a barbell?",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of the glowing blue anatomy model's upper back and shoulder muscles glowing an intense red-orange against a dark minimalist background., clean medical lab, dark, quiet, close-up",
+      "environment": "clean medical lab, dark, quiet",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Your upper body didn't even touch a barbell.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A medical cross-section showing muscle fibers in a relaxed state with faint glowing blue nerves running through them., dark digital void, macro cross-section",
+      "environment": "dark digital void",
+      "composition": "macro cross-section",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Yet systemic fatigue radiates across muscle groups you never intended to train.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The anatomy model showing glowing red-orange pathways spreading from the lower spine up to the neck and shoulders., dark digital void, medium profile shot",
+      "environment": "dark digital void",
+      "composition": "medium profile shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_down",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "Fixed workout programs just guess what is recovered.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A rigid digital calendar grid floating in front of the anatomy model, glowing with a harsh white light., dark digital void, wide shot",
+      "environment": "dark digital void",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "tick"
+     },
+     {
+      "text": "Algorithms approach this differently by prioritizing rested muscles by default.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The anatomy model with specific muscle groups cycling through shades of blue and red based on simulated activity., dark medical lab, medium shot",
+      "environment": "dark medical lab",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Tracking muscle freshness requires actual previous workout data.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A floating digital database interface showing rows of past workout logs next to the glowing anatomy model., dark digital void, over-the-shoulder framing",
+      "environment": "dark digital void",
+      "composition": "over-the-shoulder framing",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Without this input, fixed programs fail because they ignore actual biological recovery.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A glowing red muscle fiber cross-section showing microscopic stress tears highlighted in bright orange., dark medical lab, macro cross-section",
+      "environment": "dark medical lab",
+      "composition": "macro cross-section",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "urgent",
+      "sfx": "static"
+     },
+     {
+      "text": "Color-coded muscle maps solve this by showing fatigued versus undertrained groups.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Full body anatomy model displayed with distinct color zones ranging from cool blue to hot red-orange., dark digital void, full body establishing shot",
+      "environment": "dark digital void",
+      "composition": "full body establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Red areas mean your muscle tissue is still repairing micro-tears.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of a muscle group glowing deep red-orange with pulsing light nodes along the fiber paths., dark medical lab, close-up",
+      "environment": "dark medical lab",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Blue areas indicate readiness for the next mechanical load.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of a different muscle group glowing a cool, steady blue light., dark medical lab, close-up",
+      "environment": "dark medical lab",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Right about now your brain is looking for a way out of tracking all this data.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The anatomy model pointing toward a floating digital map of the human muscular system., dark digital void, medium shot",
+      "environment": "dark digital void",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Letting software handle the recovery math stops the guesswork.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The anatomy model standing calmly as glowing data streams flow smoothly around its form., dark digital void, wide shot",
+      "environment": "dark digital void",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     }
+    ]
+   },
+   {
+    "title": "The Machine Learning Shift",
+    "scenes": [
+     {
+      "text": "What if your phone stopped guessing and actually calculated your next exact set?",
+      "scripture": "",
+      "intro": "",
+      "visual": "A glowing blue x-ray hologram figure with red-orange nerves connecting to a data stream., clean minimalist dark background, close-up",
+      "environment": "clean minimalist dark background",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Right about now your brain is looking for a way out of writing math for every gym session.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A medical cross-section showing glowing red-orange muscle fibers shifting under digital strain lines., clean minimalist dark background, medium shot",
+      "environment": "clean minimalist dark background",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Founded in 2015 by Allen Chen and Jesse Venticinque, machine learning steps in to tailor rep, weight, and time breakdowns directly to your current capabilities.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model spine glowing bright red-orange as data nodes light up along the vertebrae., clean minimalist dark background, wide establishing shot",
+      "environment": "clean minimalist dark background",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Instead of rigid fixed routines, algorithms adapt progressively based on your actual performance over time.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Cross-section of a shoulder joint with glowing red-orange muscle insertion points adjusting., clean minimalist dark background, close-up",
+      "environment": "clean minimalist dark background",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "This system pulls data from over fifteen million downloads and two point five million active users.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A glowing blue x-ray hologram figure surrounded by floating red-orange numerical data points., clean minimalist dark background, wide establishing shot",
+      "environment": "clean minimalist dark background",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "chime",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Active Users",
+        "Total Downloads"
+       ],
+       "values": [
+        2.5,
+        15.0
+       ],
+       "title": "Downloads in Millions",
+       "unit": "M",
+       "source": "As of January 2026, the app has surpassed 15 million downloads and 2.5 million active user"
+      }
+     },
+     {
+      "text": "It builds your session whether you are training in a commercial gym, a home setup, or traveling.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model torso showing pectoral and core muscles glowing in vibrant red-orange tones., clean minimalist dark background, medium shot",
+      "environment": "clean minimalist dark background",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "You select your available equipment, and the software handles the rest without skipping a beat.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Detailed cross-section of arm flexor muscles glowing red-orange against a minimalist dark grid., clean minimalist dark background, close-up",
+      "environment": "clean minimalist dark background",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The app tracks past performance and factors in your previous workouts to suggest optimal weight loads.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Spine and lower back nerves glowing with alternating red-orange intensity indicators., clean minimalist dark background, medium shot",
+      "environment": "clean minimalist dark background",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "By logging sets and reps, the algorithm continuously refines your next workout recommendation based on data.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A glowing blue x-ray hologram figure with red-orange leg muscles displaying contraction patterns., clean minimalist dark background, wide establishing shot",
+      "environment": "clean minimalist dark background",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Technology handles the programming complexity, but your muscles still have to do the actual physical work.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of muscle tissue fibers pulsing with red-orange energy inside an x-ray silhouette., clean minimalist dark background, close-up",
+      "environment": "clean minimalist dark background",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Tracking Your Real Progress",
+    "scenes": [
+     {
+      "text": "What if your workout history stopped being a guessing game and became a clear map of actual progress?",
+      "scripture": "",
+      "intro": "",
+      "visual": "A glowing blue x-ray hologram figure interacting with floating holographic line graphs tracking strength trends., Minimalist dark background with subtle grid lines, studio lighting, Medium shot, centered",
+      "environment": "Minimalist dark background with subtle grid lines, studio lighting",
+      "composition": "Medium shot, centered",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "Right about now your brain is looking for an excuse to quit looking at actual numbers.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of a glowing digital line graph ascending steadily on a dark translucent panel., Minimalist dark background, clean medical aesthetic",
+      "environment": "Minimalist dark background, clean medical aesthetic",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Instead of wandering around the gym wondering if you improved, apps like Fitbod track your exercise-level strength trends.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The anatomy model pointing to a glowing weekly strength trend line on a floating interface., Dark space with subtle blue ambient light, Medium wide shot",
+      "environment": "Dark space with subtle blue ambient light",
+      "composition": "Medium wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "You get weekly, monthly, and yearly trend views that show whether your numbers are actually climbing over time.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A detailed line graph showing data points spanning across months of consistent training., Clean dark room, soft backlighting, Wide shot",
+      "environment": "Clean dark room, soft backlighting",
+      "composition": "Wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "You cringe when you realize how much weight you actually skipped lifting last month.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Cross-section of muscle fibers glowing red-orange under a faint data grid overlay., Dark medical lab aesthetic, Close-up",
+      "environment": "Dark medical lab aesthetic",
+      "composition": "Close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "You can also log body composition data like body fat percentage, lean mass, and total weight directly.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The anatomy model viewing a holographic body composition breakdown with lean mass metrics., Minimalist dark background, Medium shot",
+      "environment": "Minimalist dark background",
+      "composition": "Medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The algorithm factors these physical changes into future workout recommendations as your body adapts.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Glowing red-orange nerve pathways pulsing softly inside the blue x-ray torso model., Dark background with soft blue glow, Close-up",
+      "environment": "Dark background with soft blue glow",
+      "composition": "Close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Completed sessions generate awards recorded in the log tab to gamify your entire strength routine.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A glowing achievement badge hovering near the anatomy model after a completed session., Dark futuristic gym interface background, Medium shot",
+      "environment": "Dark futuristic gym interface background",
+      "composition": "Medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Personal records for weight and reps pop up automatically when you beat your previous performance markers.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Floating numbers highlighting a new personal record on a clean translucent graph., Minimalist dark background, Close-up",
+      "environment": "Minimalist dark background",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "With over 157 million workouts logged across the platform, the data pool for tracking progress is massive.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A broad digital data visualization showing millions of connection points in a vast network., Dark space with blue and orange data streams, Wide establishing shot",
+      "environment": "Dark space with blue and orange data streams",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Nothing motivates quite like seeing cold, hard proof that your body is getting stronger week after week.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The anatomy model standing tall next to a finalized, fully ascending strength trend line graph., Minimalist dark background, crisp lighting, Medium wide shot",
+      "environment": "Minimalist dark background, crisp lighting",
+      "composition": "Medium wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "The Easy-to-Hard Ladder",
+    "scenes": [
+     {
+      "text": "How do you scale a workout without guessing? You use an easy-to-hard ladder.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model demonstrating a progressive scaling motion with glowing red-orange shoulder and arm muscles, clean minimalist dark background, crisp medical cross-sections, medium shot",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Six workout categories range from general fitness and cardio to HIIT, weightlifting, and Olympic weightlifting.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model showing core and leg cross-sections with highlighted muscle fibres, clean minimalist dark background, crisp medical cross-sections, wide establishing shot",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Session lengths configure anywhere from fifteen to ninety minutes depending on your available time.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model displaying a glowing timer overlay on skeletal muscle structures, clean minimalist dark background, crisp medical cross-sections, close-up",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Right about now your brain wants to escape scheduling complexity.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model highlighting the central nervous system and spine glowing bright orange, clean minimalist dark background, crisp medical cross-sections, medium shot",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "That is where structured intensity steps in to safely increase your target rep suggestions.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model showing pectoral muscle fibers activating under load, clean minimalist dark background, crisp medical cross-sections, close-up",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Activate the Max Effort Day option when you want to safely increase rep suggestions for a selected exercise.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model with intense red glowing leg muscles and quadriceps cross-section, clean minimalist dark background, crisp medical cross-sections, medium shot",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "No pain. No extreme fatigue. Your nervous system simply adapts to the new programmed demand.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model displaying a clean spinal nerve pathway glowing rhythmically, clean minimalist dark background, crisp medical cross-sections, close-up",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Users can input body composition data, including body fat percentage, lean mass, and weight, which the algorithm factors into recommendations.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model showing subcutaneous tissue cross-sections and lean muscle mass layers, clean minimalist dark background, crisp medical cross-sections, medium shot",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Progress measures display via line graphs showing weekly, monthly, and yearly views alongside a color-coded muscle map.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model overlaid with a glowing line graph tracking muscle strength trends, clean minimalist dark background, crisp medical cross-sections, wide establishing shot",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Integrate your sessions seamlessly with external data platforms like Strava, Fitbit, and Apple Health.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model with glowing circulatory and muscular network syncing data nodes, clean minimalist dark background, crisp medical cross-sections, wide establishing shot",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "External performance data flows back in to inform your ongoing muscle fatigue and recovery tracking.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model highlighting balanced muscle recovery across upper and lower body groups, clean minimalist dark background, crisp medical cross-sections, medium shot",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Build your progression intelligently from fifteen minutes up to ninety without burning out your joints.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model showing complete skeletal and muscular alignment in a neutral posture, clean minimalist dark background, crisp medical cross-sections, wide establishing shot",
+      "environment": "clean minimalist dark background, crisp medical cross-sections",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Build Your Body",
+    "scenes": [
+     {
+      "text": "Stop changing your routine every single week and let your body actually adapt to the work.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up medical cross-section of muscle fibers aligning and strengthening uniformly., dark minimalist medical background, clean clinical lighting, close-up",
+      "environment": "dark minimalist medical background, clean clinical lighting",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Consistency beats random weekly overhauls every single time, giving your nervous system time to learn.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Glowing blue x-ray figure showing central nervous system pathways pulsing with red light., dark minimalist medical background, clean clinical lighting, medium shot",
+      "environment": "dark minimalist medical background, clean clinical lighting",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Results depend entirely on your training history, your sleep quality, and your daily nutrition intake.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Cross-section view of skeletal muscle tissue surrounded by glowing metabolic pathways., dark minimalist medical background, clean clinical lighting, close-up",
+      "environment": "dark minimalist medical background, clean clinical lighting",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "No app or magic workout split can out-train a terrible diet or chronic sleep deprivation.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Glowing blue skeletal structure highlighting spinal alignment and core muscle support., dark minimalist medical background, clean clinical lighting, wide shot",
+      "environment": "dark minimalist medical background, clean clinical lighting",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your muscles require proper recovery intervals to repair micro-tears and build actual functional strength.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Detailed muscle fiber cross-section showing microscopic repair activity glowing red-orange., dark minimalist medical background, clean clinical lighting, close-up",
+      "environment": "dark minimalist medical background, clean clinical lighting",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Stop chasing shiny new exercises and master the fundamental movement patterns that yield real progress.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model demonstrating a stable, balanced posture with core muscles illuminated., dark minimalist medical background, clean clinical lighting, medium shot",
+      "environment": "dark minimalist medical background, clean clinical lighting",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Build your foundation with steady execution, patient progression, and respect for your biological limits.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Glowing anatomical spine and upper body muscles in a balanced, resting posture., dark minimalist medical background, clean clinical lighting, wide shot",
+      "environment": "dark minimalist medical background, clean clinical lighting",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Trust the process, stick to the plan, and stop letting routine hopping sabotage your hard work.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Clean cross-section of healthy muscle tissue glowing with warm orange energy., dark minimalist medical background, clean clinical lighting, close-up",
+      "environment": "dark minimalist medical background, clean clinical lighting",
+      "composition": "close-up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy model standing in a centered, strong posture with full musculature glowing brightly., dark minimalist medical background, clean clinical lighting, wide shot",
+      "environment": "dark minimalist medical background, clean clinical lighting",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "chime"
+     }
     ]
    }
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "Why random workouts stall your muscle growth",
+    "hook": "Stop doing a brand new workout every single time you step into the gym."
+   },
+   {
+    "angle": "How muscle freshness tracking actually works",
+    "hook": "Your muscles are keeping score even when you forget your last lift."
+   },
+   {
+    "angle": "The danger of gym indecision",
+    "hook": "The hardest part of working out isn't the heavy weight; it's guessing what to do next."
+   }
+  ],
+  "thumbnail": {
+   "visual": "A glowing blue x-ray anatomy model highlighting a red-orange muscle cross-section next to a futuristic data graph.",
+   "text": "STOP CHANGING WORKOUTS",
+   "chars": [
+    "anatomy_model"
+   ]
   },
-  "chapter_0": [
+  "sources": [
    {
-    "text": "Dare yourself: swap today’s squat for a random kettlebell swing and feel your brain scream ‘what the…’ in seconds.",
-    "visual": "Anatomy Model in neutral stance, legs highlighted, a floating kettlebell appears beside a squat bar, question mark over brain area",
-    "environment": "dark digital gym backdrop, neon grid, low light",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "whoosh"
+    "title": "Wikipedia: Fitbod",
+    "url": "https://en.wikipedia.org/wiki/Fitbod"
    },
    {
-    "text": "Your brain hates workout uncertainty; it craves a clear plan like a GPS that tells every rep where to go.",
-    "visual": "Anatomy Model torso view, brain region glowing red, overlay of a GPS route line tracing through muscle groups",
-    "environment": "minimalist dark lab, faint blue glow",
-    "composition": "close‑up on head and shoulders",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Jumping from deadlifts to plyo boxes sends mixed signals, so your muscles stay idle, waiting for a consistent command.",
-    "visual": "Anatomy Model with spinal cord highlighted, arrows pointing to legs and arms in opposite directions",
-    "environment": "soft backlight, neutral background",
-    "composition": "mid shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "tense",
-    "sfx": "static"
-   },
-   {
-    "text": "Progressive overload needs consistency—same muscle fibers, same load, then a bit more weight each session, so they actually get stronger.",
-    "visual": "Close‑up of muscle fibers thickening, a tiny weight plate incrementally appearing beside them",
-    "environment": "clinical white glow, no distractions",
-    "composition": "extreme close‑up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "zoom_in",
-    "delivery": "warm",
-    "sfx": "heartbeat"
-   },
-   {
-    "text": "Each time you hop routines you reset the overload curve, forcing yourself back to the starting line week after week.",
-    "visual": "Anatomy Model with a progress bar beneath, bar snapping back to zero each time a new exercise icon appears",
-    "environment": "dark screen with neon progress bar",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "soft",
-    "sfx": "riser"
-   },
-   {
-    "text": "Fitbod launched in 2015, turning guesswork into data; today over 15 M downloads and 2.5 M active users validate the need.",
-    "visual": "Anatomy Model standing beside a floating bar chart showing downloads vs active users",
-    "environment": "digital dashboard background",
-    "composition": "wide shot with chart centered",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none",
-    "chart": {
-     "kind": "bar",
-     "title": "Fitbod Users (million)",
-     "unit": "M",
-     "labels": [
-      "Downloads",
-      "Active Users"
-     ],
-     "values": [
-      15,
-      2.5
-     ],
-     "source": "As of January 2026, the app has surpassed 15 million downloads and 2.5 million active users"
-    }
-   },
-   {
-    "text": "Its AI checks muscle freshness, then hands you a plan—no more guessing, just targeted work on ready fibers.",
-    "visual": "Anatomy Model with a color‑coded muscle map overlay, green indicating fresh, red indicating fatigued",
-    "environment": "soft backlight, holographic UI elements",
-    "composition": "close‑up on torso",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "soft",
-    "sfx": "chime"
-   },
-   {
-    "text": "Your shoulders file a complaint when you overtrain them twice in three days, but the app politely says ‘rest tomorrow.’",
-    "visual": "Anatomy Model shoulders glowing red, tiny protest sign hovering over them reading ‘Rest!’",
-    "environment": "dim gym ambient lighting",
-    "composition": "medium shot focusing on shoulders",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Consistent stimulus trains the nervous system, converting sloppy signals into efficient motor patterns that lift heavier with less effort.",
-    "visual": "Anatomy Model nerves firing in synchronized waves, muscles contracting in unison",
-    "environment": "clean dark background with neon nerve pathways",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "pulse"
-   },
-   {
-    "text": "Leave the randomness trap; give your body a roadmap, and watch adaptation finally catch up, muscle by muscle.",
-    "visual": "Anatomy Model with a clear roadmap overlay tracing a linear path across muscle groups",
-    "environment": "soft ambient glow, futuristic UI",
-    "composition": "full‑body shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_down",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Your body isn’t a roulette wheel; it thrives on predictable stress, not constant surprise that leaves muscles exhausted.",
-    "visual": "Anatomy Model standing beside a spinning roulette wheel that fades as a steady line of load appears",
-    "environment": "dark studio with a single spotlight on model",
-    "composition": "medium shot with wheel in background",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "urgent",
-    "sfx": "whoosh"
+    "title": "Wikipedia: Let's Move!",
+    "url": "https://en.wikipedia.org/wiki/Let's_Move!"
    }
   ],
-  "chapter_1": [
+  "research_text": "### Fitbod\nFitbod is a strength training app that uses machine learning and artificial intelligence to personalize workout routines based on the user's goals, available equipment, and past performance. It was founded in 2015 by Allen Chen and Jesse Venticinque. The app is available on iOS and Android with a free plan and a premium subscription. Fitbod also includes instructional videos for exercises and a recovery tracking feature that monitors muscle freshness. \n\n== History ==\nFitbod was founded by Allen Chen and Jesse Venticinque in 2015. Chen, a fitness enthusiast, drew inspiration from a product development framework outlined in a book by Nir Eyal, applying its model of trigger, action, investment, and reward to the gym experience, identifying the uncertainty of not knowing what to do as the entry point. He sought to address this by creating an app that would provide personalized workout guidance through a mobile device. \"I wanted my phone to just tell me which muscles I needed to engage,\" Chen said in an interview.\n\n== Product overview ==\nFitbod is available on mobile devices with a free plan offering three workout options. A premium subscription, priced at US$15.99 per month or US$95.99 per year as of 2025, unlocks additional workout options. Fitbod is available on iOS and Android devices. \nUpon creating a profile, users select their skill level, workout preferences, and available equipment, with the option to configure the app for bodyweight workouts if no equipment is available. Multiple profiles can be created to accommodate different locations and equipment configurations, such as a home gym, commercial gym, or travel setting. Users can also input fitness goals, including muscle toning, strength training, and muscle growth, which are customizable. Six workout categories are available, ranging from general fitness, cardio, high-intensity interval training (HIIT), weightlifting, to Olympic weightlifting, with session lengths configurable between 15 and 90 minutes. Blended workouts are also available, and each session includes warm-up and cool-down options.\nBased on this information, the app uses machine learning algorithms and generative AI to generate a personalized workout targeting the user's selected muscle groups and their equipment available, with rep, weight, and/or time breakdowns for each exercise. The app provides instructional guidance on equipment usage and exercise selection, drawing from a large library of exercises. Each exercise is accompanied by an instructional video or GIF, with workouts customizable for sets, reps, and weight. \nFitbod's algorithm tracks past performance and prioritizes more rested muscles by default, incorporating a recovery feature that tracks muscle freshness based on previous workout data to help users target the most recovered muscle groups. In contrast to fixed workout programs, Fitbod is designed to adapt progressively to the user's performance and inputs over time. Progress measures, including personal records, exercise-level strength trends, muscle group strength, and recovery status, are viewable via a line graph displaying weekly, monthly, and yearly views, alongside a muscle map displaying the human body with muscles color-coded by usage intensity, indicating which groups are fatigued, overtrained, or undertrained. Users can also input body composition data, including body fat percentage, lean mass, and weight, which the algorithm factors into workout recommendations over time.\nWorkouts are logged in a checklist format and completed sessions generate awards recorded in the Log tab, including personal records for weight and reps, intended to gamify the workout experience. Fitbod also features a Max Effort Day option, which increases the rep suggestion for a selected exercise. Workouts can be exported to Strava, Fitbit, Apple Health and Apple Fitness, with data from those apps also pulled back into Fitbod to inform muscle fatigue and performance tracking.\n\n== Reception ==\nIn 2019, Fitbod received the Apple Store Editor’s Choice award. As of January 2026, the app has surpassed 15 million downloads and 2.5 million active users, with more than 157 million workouts logged, and holds an average app store rating of 4.8 out of 5.0 across over 270,000 reviews.\n\n\n### Let's Move!\nLet's Move! was a public health campaign in the United States led by First Lady Michelle Obama. The campaign aimed to reduce childhood obesity and encourage a healthy lifestyle in children.\nThe Let's Move! initiative had an initially stated goal of \"solving the challenge of childhood obesity within a generation so that children born today will reach adulthood at a healthy weight\". Let's Move! sought to decrease childhood obesity to 5% by 2030. \n\n== History ==\nThe campaign was announced on February 9, 2010, by Michelle Obama. One major component of the campaign, the Hunger-Free Kids Act, was funded with money from the Supplemental Nutrition Assistance Program (food stamps). Obama indicated the campaign would encourage healthier food in schools, better food labeling and more physical activity for children. On the same date, Obama signed a presidential memorandum creating the Task Force on Childhood Obesity to review current programs and develop a national action plan. The Task Force reviews policy and programs related to child nutrition and physical activity. It hopes to create change through a national action plan with five goals: \n\nCreating a healthy start for children\nEmpowering parents and caregivers\nProviding healthy food in schools\nImproving access to healthy, affordable foods\nIncreasing physical activity\nThe White House Task Force hoped to bring the childhood obesity rate down to five percent by 2030.\nIn 2011, a song, \"Move Your Body\", was released to promote the campaign called \"Let's Move! Flash Workout\". The song was by Beyoncé featuring Swizz Beatz, and the video was filmed in a school cafeteria where Beyoncé was dancing with children.\nThe initiative was led for several years by Sam Kass, the personal chef to the Obamas who became the first-ever White House Senior Policy Advisor on Nutrition. He was succeeded in 2015 as both executive director of Let's Move! and Senior Policy Advisor on Nutrition by Debra Eschmeyer, a cofounder of FoodCorps.\nSince the Let's Move! initiative was a collaboration of many government agencies and private entities, it lacked full-time employees. Department heads, business executives, volunteers, teachers, legislators, and others carry out the mission and goals of Let's Move! in conjunction with their primary work obligations. Michelle Obama is the chief spokeswoman and promoter, but she does not have staff solely dedicated to carrying out the Let's Move! initiative.\nThe campaign ended in January 2017 following the end of the Obama administration.\n\n== Childhood obesity ==\n\nBody mass index (BMI) is a measurement of weight in relation to height that can help to determine weight status. In children, the Centers for Disease Control and Prevention (CDC) determines that a child is overweight if they are above the 85th percentile and lower than the 95th percentile and obese if at or above the 95th percentile.\nThe CDC indicates that there are several factors that can contribute to childhood obesity: genetic factors; behavioral factors including energy intake, physical activity and sedentary behavior; and environmental factors. Overweight and obesity pose many potential risks and consequences: psychological; cardiovascular disease; among additional risks including asthma, hepatic steatosis, sleep apnea, and type 2 diabetes. Today nearly one in five children in the U.S. between ages 6–19 are obese, and one in three are overweight. The childhood obesity rate tripled from 1980 to 1999 creating an epidemic and a generation where children may have shorter life spans than their parents.\nThe Let's Move! initiative focuses on the reform of behavioral factors and environmental factors by focusing on active lifestyles and healthy eating through community involvement, including but not limited to schools, parents, work places, and healthcare providers.\n\n== Nutrition ==\nTo promote healthy eating, the Let's Move! initiative emphasizes nutrition information, a next generation food \"icon\", food nutrition labeling and having pediatricians as partners. The United States Department of Agriculture (USDA) presents its Let's Move food choice guidelines on the webpage called MyPlate, located at ChooseMyPlate.gov. Guidelines take the form of \"half all grains eaten should be whole grains\" and 37 nutrition tips. Let's Move! also provides consumers with nutrition information through the U.S. Food and Drug Administration (or FDA)'s \"New Front-of-Package Labeling Initiative\" and \"New Menu and Vending Machines Labeling Requirements\".\n\nLet's Move! advocates healthy eating habits to be promoted by families, schools, and communities. Let's Move! urges mothers to eat more healthily when pregnant and offers links to a special \"MyPyramid Plan for",
+  "review": {
+   "score": 8,
+   "applied": 7,
+   "problems": [
+    "Repeated phrase device (shoulders file a complaint) used too early/incorrectly against rules.",
+    "Repeated phrase device (shoulders file a complaint).",
+    "Repeated phrase device (brain looking for a way out).",
+    "Repeated phrase device (brain looking for a way out).",
+    "Repeated phrase device (shoulders file a complaint).",
+    "Repeated phrase device (brain looking for a way out).",
+    "Repeated phrase device (Nothing hurts. Nothing burns)."
+   ]
+  },
+  "shorts": [
    {
-    "text": "Why do you wander around the gym floor staring at your phone like a lost tourist?",
-    "visual": "A blue x-ray hologram figure standing in the center of a minimalist dark gym floor holding a glowing data tablet",
-    "environment": "dark minimalist studio with subtle blue ambient lighting",
-    "composition": "medium wide shot",
-    "chars": [
-     "anatomy_model"
+    "n": 1,
+    "angle": "How muscle freshness tracking actually works",
+    "scenes": [
+     {
+      "text": "Your muscles are keeping score even when you forget your last lift.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 28,
+      "visual": "A glowing blue x-ray anatomy model highlighting red-orange muscle fibers showing recovery data.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "tick",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "keeping score",
+       "forget"
+      ],
+      "screen_hook": "Muscles Keep Score"
+     },
+     {
+      "text": "Fixed workout programs just guess what is recovered.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 24,
+      "visual": "Anatomy model cross-section showing muscle tissue fibers.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "just guess"
+      ]
+     },
+     {
+      "text": "Algorithms approach this differently by prioritizing rested muscles by default.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 25,
+      "visual": "A glowing digital muscle map shifting colors from red to blue.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "prioritizing rested muscles"
+      ]
+     },
+     {
+      "text": "Tracking muscle freshness requires actual previous workout data.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 26,
+      "visual": "Close-up of glowing nerve pathways activating along the spine.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "previous workout data"
+      ]
+     },
+     {
+      "text": "Color-coded muscle maps solve this by showing fatigued versus undertrained groups.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 28,
+      "visual": "Anatomy model highlighting specific muscle groups in distinct red and blue shades.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "Color-coded muscle maps"
+      ]
+     },
+     {
+      "text": "Red areas mean your muscle tissue is still repairing micro-tears.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 29,
+      "visual": "Close-up cross-section of muscle fibers glowing bright red with tiny repair zones.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "repairing micro-tears"
+      ]
+     },
+     {
+      "text": "Blue areas indicate readiness for the next mechanical load.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 30,
+      "visual": "Anatomy model showing upper body muscle groups glowing calm blue.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "readiness"
+      ]
+     },
+     {
+      "text": "Letting software handle the recovery math stops the guesswork.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 32,
+      "visual": "Glowing digital data streams flowing across the anatomy model's torso.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "warm",
+      "beat": "twist",
+      "emphasis": [
+       "stops the guesswork"
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 74,
+      "visual": "Full body anatomy model centered, glowing brightly with steady pulse.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "subscribe to build your body"
+      ]
+     }
     ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Founders Allen Chen and Jesse Venticinque looked at this exact paralyzing indecision back in 2015.",
-    "visual": "Close-up of a glowing digital brain diagram inside an x-ray skull showing neural pathways lighting up in red-orange",
-    "environment": "dark minimalist studio",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "They borrowed a classic product development framework: trigger, action, investment, and reward.",
-    "visual": "A glowing holographic flowchart showing four interconnected nodes labeled trigger, action, investment, reward",
-    "environment": "dark minimalist studio",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "chime"
-   },
-   {
-    "text": "Apply that loop to lifting weights and a glaring truth emerges.",
-    "visual": "Cross-section of a human spine and central nervous system glowing with pulsing red-orange electrical impulses",
-    "environment": "dark minimalist studio",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "tense",
-    "sfx": "riser"
-   },
-   {
-    "text": "Not knowing what exercise to do next is the absolute main entry point to quitting.",
-    "visual": "Anatomy model figure standing motionless in front of a glowing digital wall displaying a blinking question mark",
-    "environment": "dark minimalist studio",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "urgent",
-    "sfx": "static"
-   },
-   {
-    "text": "When the friction of decision-making spikes, your brain immediately hunts for an exit strategy.",
-    "visual": "Medical cross-section of a human brain with the prefrontal cortex glowing intensely bright orange",
-    "environment": "dark minimalist studio",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "heartbeat"
-   },
-   {
-    "text": "Chen wanted his phone to simply tell him which exact muscles needed to engage next.",
-    "visual": "A glowing blue arm cross-section where the biceps muscle fibers light up in bright orange",
-    "environment": "dark minimalist studio",
-    "composition": "medium close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Remove the guesswork, and the psychological barrier to starting drops instantly.",
-    "visual": "Anatomy model figure with clean glowing nerve pathways stabilizing across the torso and shoulders",
-    "environment": "dark minimalist studio",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "chime"
-   },
-   {
-    "text": "Over 157 million workouts logged show the sheer power of replacing random chaos with structured tracking.",
-    "visual": "A dense network of glowing data points expanding outward across a minimalist dark grid",
-    "environment": "dark minimalist studio",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "boom",
-    "chart": {
-     "kind": "bar",
-     "title": "Workouts Logged",
-     "unit": "M",
-     "labels": [
-      "Total"
+    "yt": {
+     "titles": [
+      "How Muscle Freshness Tracking Actually Works",
+      "Why Your Muscles Are Keeping Score",
+      "Stop Guessing Your Gym Recovery"
      ],
-     "values": [
-      157
+     "best": 0,
+     "hook_line": "Your muscles are keeping score even when you forget your last lift.",
+     "screen_hook": "Muscles Keep Score",
+     "hashtags": [
+      "#Shorts",
+      "#FitnessScience",
+      "#WorkoutTips",
+      "#MuscleRecovery"
      ],
-     "source": "Fitbod Reception"
-    }
+     "title": "How Muscle Freshness Tracking Actually Works"
+    },
+    "img_keys": []
    },
    {
-    "text": "Structure turns a confusing chore into a reliable system your nervous system can finally trust.",
-    "visual": "A complete glowing blue x-ray figure with spine and major muscle groups harmoniously glowing in steady orange light",
-    "environment": "dark minimalist studio",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
+    "n": 2,
+    "angle": "The danger of gym indecision and how guessing what to do next stalls your progress.",
+    "scenes": [
+     {
+      "text": "The hardest part of working out isn't the heavy weight; it's guessing what to do next.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 15,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "guessing",
+       "what to do next"
+      ]
+     },
+     {
+      "text": "Why do you wander around the gym floor staring at your phone like a lost tourist?",
+      "scripture": "",
+      "intro": "",
+      "image_from": 11,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "wander",
+       "lost tourist"
+      ]
+     },
+     {
+      "text": "Not knowing what exercise to do next is the absolute main entry point to quitting.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 15,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "sfx": "static",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "main entry point",
+       "quitting"
+      ]
+     },
+     {
+      "text": "When the friction of decision-making spikes, your brain immediately hunts for an exit strategy.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 16,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "drone",
+      "delivery": "urgent",
+      "beat": "build",
+      "emphasis": [
+       "friction",
+       "exit strategy"
+      ]
+     },
+     {
+      "text": "Over 157 million workouts logged show the sheer power of replacing random chaos with structure.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 19,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "157 million workouts",
+       "random chaos"
+      ]
+     },
+     {
+      "text": "Structure turns a confusing chore into a reliable system your nervous system can finally trust.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 20,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "reliable system",
+       "trust"
+      ]
+     },
+     {
+      "text": "Stop changing your routine every single week and let your body actually adapt to the work.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 66,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "boom",
+      "delivery": "urgent",
+      "beat": "twist",
+      "emphasis": [
+       "Stop changing",
+       "actually adapt"
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 74,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "whole video",
+       "subscribe"
+      ]
+     }
     ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "whoosh"
-   }
-  ],
-  "chapter_2": [
-   {
-    "text": "Why do your shoulders file a formal complaint after leg day?",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up of the glowing blue anatomy model's upper back and shoulder muscles glowing an intense red-orange against a dark minimalist background.",
-    "environment": "clean medical lab, dark, quiet",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Your upper body didn't even touch a barbell.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A medical cross-section showing muscle fibers in a relaxed state with faint glowing blue nerves running through them.",
-    "environment": "dark digital void",
-    "composition": "macro cross-section",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Yet systemic fatigue radiates across muscle groups you never intended to train.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The anatomy model showing glowing red-orange pathways spreading from the lower spine up to the neck and shoulders.",
-    "environment": "dark digital void",
-    "composition": "medium profile shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_up",
-    "delivery": "tense",
-    "sfx": "drone"
-   },
-   {
-    "text": "Fixed workout programs just guess what is recovered.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A rigid digital calendar grid floating in front of the anatomy model, glowing with a harsh white light.",
-    "environment": "dark digital void",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "tick"
-   },
-   {
-    "text": "Algorithms approach this differently by prioritizing rested muscles by default.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The anatomy model with specific muscle groups cycling through shades of blue and red based on simulated activity.",
-    "environment": "dark medical lab",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "chime"
-   },
-   {
-    "text": "Tracking muscle freshness requires actual previous workout data.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A floating digital database interface showing rows of past workout logs next to the glowing anatomy model.",
-    "environment": "dark digital void",
-    "composition": "over-the-shoulder framing",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Without this input, fixed programs fail because they ignore actual biological recovery.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A glowing red muscle fiber cross-section showing microscopic stress tears highlighted in bright orange.",
-    "environment": "dark medical lab",
-    "composition": "macro cross-section",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "urgent",
-    "sfx": "static"
-   },
-   {
-    "text": "Color-coded muscle maps solve this by showing fatigued versus undertrained groups.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Full body anatomy model displayed with distinct color zones ranging from cool blue to hot red-orange.",
-    "environment": "dark digital void",
-    "composition": "full body establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Red areas mean your muscle tissue is still repairing micro-tears.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up of a muscle group glowing deep red-orange with pulsing light nodes along the fiber paths.",
-    "environment": "dark medical lab",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "soft",
-    "sfx": "heartbeat"
-   },
-   {
-    "text": "Blue areas indicate readiness for the next mechanical load.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up of a different muscle group glowing a cool, steady blue light.",
-    "environment": "dark medical lab",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Right about now your brain is looking for a way out of tracking all this data.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The anatomy model pointing toward a floating digital map of the human muscular system.",
-    "environment": "dark digital void",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Letting software handle the recovery math stops the guesswork.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The anatomy model standing calmly as glowing data streams flow smoothly around its form.",
-    "environment": "dark digital void",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "whoosh"
-   }
-  ],
-  "chapter_3": [
-   {
-    "text": "What if your phone stopped guessing and actually calculated your next exact set?",
-    "scripture": "",
-    "intro": "",
-    "visual": "A glowing blue x-ray hologram figure with red-orange nerves connecting to a data stream.",
-    "environment": "clean minimalist dark background",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Right about now your brain is looking for a way out of writing your own math for every single gym session.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A medical cross-section showing glowing red-orange muscle fibers shifting under digital strain lines.",
-    "environment": "clean minimalist dark background",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Founded in 2015 by Allen Chen and Jesse Venticinque, machine learning steps in to tailor rep, weight, and time breakdowns directly to your current capabilities.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model spine glowing bright red-orange as data nodes light up along the vertebrae.",
-    "environment": "clean minimalist dark background",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Instead of rigid fixed routines, algorithms adapt progressively based on your actual performance over time.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Cross-section of a shoulder joint with glowing red-orange muscle insertion points adjusting.",
-    "environment": "clean minimalist dark background",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "This system pulls data from over fifteen million downloads and two point five million active users.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A glowing blue x-ray hologram figure surrounded by floating red-orange numerical data points.",
-    "environment": "clean minimalist dark background",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "chime",
-    "chart": {
-     "kind": "bar",
-     "title": "Downloads in Millions",
-     "unit": "M",
-     "labels": [
-      "Active Users",
-      "Total Downloads"
+    "yt": {
+     "titles": [
+      "Why Gym Indecision Stalls Your Gains",
+      "The Danger of Guessing Your Next Workout",
+      "Stop Wandering the Gym Floor"
      ],
-     "values": [
-      2.5,
-      15.0
+     "best": 0,
+     "hook_line": "The hardest part of working out isn't the heavy weight; it's guessing what to do next.",
+     "screen_hook": "The Danger of Gym Indecision",
+     "hashtags": [
+      "#Shorts",
+      "#WorkoutTips",
+      "#FitnessScience",
+      "#GymMistakes"
      ],
-     "source": "As of January 2026, the app has surpassed 15 million downloads and 2.5 million active users"
-    }
-   },
-   {
-    "text": "It builds your session whether you are training in a commercial gym, a home setup, or traveling.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model torso showing pectoral and core muscles glowing in vibrant red-orange tones.",
-    "environment": "clean minimalist dark background",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "You select your available equipment, and the software handles the rest without skipping a beat.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Detailed cross-section of arm flexor muscles glowing red-orange against a minimalist dark grid.",
-    "environment": "clean minimalist dark background",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "The app tracks past performance and factors in your previous workouts to suggest optimal weight loads.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Spine and lower back nerves glowing with alternating red-orange intensity indicators.",
-    "environment": "clean minimalist dark background",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "By logging sets and reps, the algorithm continuously refines your next workout recommendation based on data.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A glowing blue x-ray hologram figure with red-orange leg muscles displaying contraction patterns.",
-    "environment": "clean minimalist dark background",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Technology handles the programming complexity, but your muscles still have to do the actual physical work.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up of muscle tissue fibers pulsing with red-orange energy inside an x-ray silhouette.",
-    "environment": "clean minimalist dark background",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
+     "title": "Why Gym Indecision Stalls Your Gains"
+    },
+    "img_keys": []
    }
   ],
-  "chapter_4": [
-   {
-    "text": "What if your workout history stopped being a guessing game and became a clear map of actual progress?",
-    "scripture": "",
-    "intro": "",
-    "visual": "A glowing blue x-ray hologram figure interacting with floating holographic line graphs tracking strength trends.",
-    "environment": "Minimalist dark background with subtle grid lines, studio lighting",
-    "composition": "Medium shot, centered",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "chime"
-   },
-   {
-    "text": "Right about now your brain is looking for a way out of looking at actual numbers instead of just guessing.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up of a glowing digital line graph ascending steadily on a dark translucent panel.",
-    "environment": "Minimalist dark background, clean medical aesthetic",
-    "composition": "Close-up",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Instead of wandering around the gym wondering if you improved, apps like Fitbod track your exercise-level strength trends.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The anatomy model pointing to a glowing weekly strength trend line on a floating interface.",
-    "environment": "Dark space with subtle blue ambient light",
-    "composition": "Medium wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "You get weekly, monthly, and yearly trend views that show whether your numbers are actually climbing over time.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A detailed line graph showing data points spanning across months of consistent training.",
-    "environment": "Clean dark room, soft backlighting",
-    "composition": "Wide shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Your muscles file a complaint when you realize how much weight you actually skipped lifting last month.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Cross-section of muscle fibers glowing red-orange under a faint data grid overlay.",
-    "environment": "Dark medical lab aesthetic",
-    "composition": "Close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "heartbeat"
-   },
-   {
-    "text": "You can also log body composition data like body fat percentage, lean mass, and total weight directly.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The anatomy model viewing a holographic body composition breakdown with lean mass metrics.",
-    "environment": "Minimalist dark background",
-    "composition": "Medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "The algorithm factors these physical changes into future workout recommendations as your body adapts.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Glowing red-orange nerve pathways pulsing softly inside the blue x-ray torso model.",
-    "environment": "Dark background with soft blue glow",
-    "composition": "Close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_down",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Completed sessions generate awards recorded in the log tab to gamify your entire strength routine.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A glowing achievement badge hovering near the anatomy model after a completed session.",
-    "environment": "Dark futuristic gym interface background",
-    "composition": "Medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "warm",
-    "sfx": "chime"
-   },
-   {
-    "text": "Personal records for weight and reps pop up automatically when you beat your previous performance markers.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Floating numbers highlighting a new personal record on a clean translucent graph.",
-    "environment": "Minimalist dark background",
-    "composition": "Close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "With over 157 million workouts logged across the platform, the data pool for tracking progress is massive.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A broad digital data visualization showing millions of connection points in a vast network.",
-    "environment": "Dark space with blue and orange data streams",
-    "composition": "Wide establishing shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Nothing motivates quite like seeing cold, hard proof that your body is getting stronger week after week.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The anatomy model standing tall next to a finalized, fully ascending strength trend line graph.",
-    "environment": "Minimalist dark background, crisp lighting",
-    "composition": "Medium wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "chime"
-   }
+  "yt": {
+   "titles": [
+    "Stop Changing Your Workout Every Week",
+    "Why Random Workouts Destroy Muscle Growth",
+    "The Science of Fixed Training Programs"
+   ],
+   "best": 0,
+   "why_best": "It directly addresses the viewer's common habit with a clear, curiosity-driven command under the character limit.",
+   "description_intro": "Tired of constantly switching your gym routine and seeing zero results? Discover the muscle science behind fixed programming and algorithmic recovery to finally build real strength.",
+   "hashtags": [
+    "#MuscleScience",
+    "#WorkoutTips",
+    "#FitnessScience"
+   ],
+   "tags": [
+    "stop changing your workout",
+    "workout consistency",
+    "muscle science",
+    "hypertrophy programming",
+    "exercise routine",
+    "fitness myths busted",
+    "progressive overload",
+    "muscle growth science",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "pinned_comment": "How many weeks do you usually stick to a workout program before switching it up?",
+   "playlist": "Muscle Science",
+   "title": "Stop Changing Your Workout Every Week"
+  },
+  "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, symmetrical centered composition, calm static pose, deep black background with a soft red glow, cinematic rim lighting, anatomically correct, sharp high detail, never a realistic human face, no skin, no hair, no eyes, no close-up of the face, no text, no logos, cinematic medical lighting, dark moody background, high contrast neon blues and reds",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [
+   "chart dropped (chart needs 2-8 labelled values): Over 157 million workouts logged show the sheer power of rep",
+   "Short 1 skipped: 68 words / 7 scenes"
   ],
-  "chapter_5": [
-   {
-    "text": "How do you scale a workout without guessing? You use an easy-to-hard ladder.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model demonstrating a progressive scaling motion with glowing red-orange shoulder and arm muscles",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Six workout categories range from general fitness and cardio to HIIT, weightlifting, and Olympic weightlifting.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model showing core and leg cross-sections with highlighted muscle fibres",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Session lengths configure anywhere from fifteen to ninety minutes depending on your available time.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model displaying a glowing timer overlay on skeletal muscle structures",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Right about now your brain is looking for a way out of scheduling complexity.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model highlighting the central nervous system and spine glowing bright orange",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "That is where structured intensity steps in to safely increase your target rep suggestions.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model showing pectoral muscle fibers activating under load",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Activate the Max Effort Day option when you want to safely increase rep suggestions for a selected exercise.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model with intense red glowing leg muscles and quadriceps cross-section",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "Nothing hurts. Nothing burns. Your nervous system simply adapts to the new programmed demand.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model displaying a clean spinal nerve pathway glowing rhythmically",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Users can input body composition data, including body fat percentage, lean mass, and weight, which the algorithm factors into recommendations.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model showing subcutaneous tissue cross-sections and lean muscle mass layers",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Progress measures display via line graphs showing weekly, monthly, and yearly views alongside a color-coded muscle map.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model overlaid with a glowing line graph tracking muscle strength trends",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Integrate your sessions seamlessly with external data platforms like Strava, Fitbit, and Apple Health.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model with glowing circulatory and muscular network syncing data nodes",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "External performance data flows back in to inform your ongoing muscle fatigue and recovery tracking.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model highlighting balanced muscle recovery across upper and lower body groups",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Build your progression intelligently from fifteen minutes up to ninety without burning out your joints.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model showing complete skeletal and muscular alignment in a neutral posture",
-    "environment": "clean minimalist dark background, crisp medical cross-sections",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   }
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   3,
+   5,
+   6,
+   7,
+   8,
+   8,
+   10,
+   11,
+   12,
+   13,
+   13,
+   15,
+   16,
+   17,
+   18,
+   18,
+   20,
+   21,
+   22,
+   23,
+   23,
+   25,
+   26,
+   27,
+   28,
+   28,
+   30,
+   31,
+   32,
+   33,
+   33,
+   35,
+   36,
+   37,
+   38,
+   38,
+   40,
+   41,
+   42,
+   43,
+   43,
+   45,
+   46,
+   47,
+   48,
+   48,
+   50,
+   51,
+   52,
+   53,
+   53,
+   55,
+   56,
+   57,
+   58,
+   58,
+   60,
+   61,
+   62,
+   63,
+   63,
+   65,
+   66,
+   67,
+   68,
+   68,
+   70,
+   71,
+   72,
+   72,
+   74
   ],
-  "chapter_6": [
-   {
-    "text": "Stop changing your routine every single week and let your body actually adapt to the work.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up medical cross-section of muscle fibers aligning and strengthening uniformly.",
-    "environment": "dark minimalist medical background, clean clinical lighting",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Consistency beats random weekly overhauls every single time, giving your nervous system time to learn.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Glowing blue x-ray figure showing central nervous system pathways pulsing with red light.",
-    "environment": "dark minimalist medical background, clean clinical lighting",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Results depend entirely on your training history, your sleep quality, and your daily nutrition intake.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Cross-section view of skeletal muscle tissue surrounded by glowing metabolic pathways.",
-    "environment": "dark minimalist medical background, clean clinical lighting",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "No app or magic workout split can out-train a terrible diet or chronic sleep deprivation.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Glowing blue skeletal structure highlighting spinal alignment and core muscle support.",
-    "environment": "dark minimalist medical background, clean clinical lighting",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Your muscles require proper recovery intervals to repair micro-tears and build actual functional strength.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Detailed muscle fiber cross-section showing microscopic repair activity glowing red-orange.",
-    "environment": "dark minimalist medical background, clean clinical lighting",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Stop chasing shiny new exercises and master the fundamental movement patterns that yield real progress.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model demonstrating a stable, balanced posture with core muscles illuminated.",
-    "environment": "dark minimalist medical background, clean clinical lighting",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Build your foundation with steady execution, patient progression, and respect for your biological limits.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Glowing anatomical spine and upper body muscles in a balanced, resting posture.",
-    "environment": "dark minimalist medical background, clean clinical lighting",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Trust the process, stick to the plan, and stop letting routine hopping sabotage your hard work.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Clean cross-section of healthy muscle tissue glowing with warm orange energy.",
-    "environment": "dark minimalist medical background, clean clinical lighting",
-    "composition": "close-up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Subscribe to build your body.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy model standing in a centered, strong posture with full musculature glowing brightly.",
-    "environment": "dark minimalist medical background, clean clinical lighting",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "chime"
-   }
+  "chart_imgs": [
+   "long_005.jpg"
   ]
- },
- "wipe_images": true
+ }
 }
