@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Paused: not enough time left in this run for rendering the 9-minute video (~12 min). Continues automatically in the next run.",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,16 +31,23 @@
   "[2026-12-08T23:21:42+00:00] plan ready: '5 Beginner Gym Mistakes You Don't Have to Make', 8 chapters, 94 scenes, 1373 words, 3 Shorts",
   "[2026-12-08T23:23:12+00:00] 62 images ready",
   "[2026-12-08T23:25:02+00:00] narration: 9.3 min at speed 1.00, 1373 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T23:26:49+00:00] restored saved work files from the previous run"
+  "[2026-12-08T23:26:49+00:00] restored saved work files from the previous run",
+  "[2026-12-08T23:39:02+00:00] long video rendered in 669s: 1920x1080, 9.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "852769647"
+  "work": "852813525",
+  "long": {
+   "file": "20261208-135422-bo-beginner-gym-mistakes-you-don-t-have-long.mp4",
+   "asset": "852811929",
+   "sha256": "e1497e8371f2bfe281aea2d56224e5aa441330885dffe0687920c2bb2e34c2a1",
+   "duration": 555.6
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T23:26:49+00:00",
+ "updated": "2026-12-08T23:39:05+00:00",
  "plan": {
   "title": "5 Beginner Gym Mistakes You Don't Have to Make",
   "logline": "Five rules beginners treat as law (every set to failure, training every day, the 30-minute shake, never adding weight, stretching to stay injury-free) tested against meta-analyses and ACSM guidance, with a simple plan that works without the suffering.",
@@ -1733,5 +1740,39 @@
    "long_070.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Beginner Trap"
+  ],
+  [
+   56.6,
+   "Myth 1: Every Set to Failure"
+  ],
+  [
+   138.4,
+   "Myth 2: More Days, Faster Gains"
+  ],
+  [
+   233.3,
+   "Myth 3: The 30-Minute Shake"
+  ],
+  [
+   316.5,
+   "Myth 4: Same Weight Forever"
+  ],
+  [
+   378.5,
+   "Myth 5: Stretching Stops Injuries"
+  ],
+  [
+   452.5,
+   "What Most People Miss"
+  ],
+  [
+   506.3,
+   "Your Beginner Plan"
+  ]
+ ]
 }
