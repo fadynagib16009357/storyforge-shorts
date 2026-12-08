@@ -284,7 +284,29 @@ def apply_plan_patch(job, patch):
             else:
                 o["environment"] = env
             n += 1
-    log(job, f"plan patched before redo: style/characters + {n} scene visuals")
+    t = 0
+    for path, text in (patch.get("texts") or {}).items():  # owner: rewrite narration lines (e.g. a stronger hook)
+        o = plan
+        try:
+            for part in path.strip("/").split("/"):
+                o = o[int(part)] if isinstance(o, list) else o[part]
+        except (KeyError, IndexError, ValueError, TypeError):
+            continue
+        if isinstance(o, dict) and "text" in o and isinstance(text, str) and text.strip():
+            o["text"] = text.strip()
+            t += 1
+    for path, value in (patch.get("fields") or {}).items():  # e.g. {"/shorts/0/yt/screen_hook": "How do you lose fat?"}
+        parts = path.strip("/").split("/")
+        o = plan
+        try:
+            for part in parts[:-1]:
+                o = o[int(part)] if isinstance(o, list) else o[part]
+        except (KeyError, IndexError, ValueError, TypeError):
+            continue
+        if isinstance(o, dict) and isinstance(o.get(parts[-1]), str) and isinstance(value, str) and value.strip():
+            o[parts[-1]] = value.strip()
+            t += 1
+    log(job, f"plan patched before redo: style/characters + {n} scene visuals + {t} narration lines")
 
 
 def channels_name(key):
@@ -510,6 +532,8 @@ def handle_request(req):
             job["publish"] = req["publish"]
         if req.get("plan_patch") and job.get("plan"):  # e.g. put back an earlier look before re-making images
             apply_plan_patch(job, req["plan_patch"])
+        if req.get("first"):  # owner: re-make this one before every other job
+            job["first"] = True
         if frm == "plan" and not (job.get("youtube", {}).get("long") or {}).get("video_id") \
                 and not job.get("youtube", {}).get("shorts"):  # write a new script (e.g. research was wrong)
             job.pop("plan", None)

@@ -65,6 +65,13 @@ When the list runs out, pick new topics using the rules above.
 - No human faces (owner, 2026-12-08): the figure has a smooth, faceless head; never describe facial expressions.
 - No copies on Bible Chronicles any more: gym videos are published on Body Decoded only.
 
+## Hooks (owner, 2026-12-08): open with the viewer's own question
+- Long video and every Short open with the question the viewer already has, in plain words, then the twist in the
+  next line: "How do you actually lose fat? Most people think you sweat it out." / "Does hot yoga burn more fat?
+  It makes you sweat more, not burn more."
+- The same question goes on screen in the first seconds of each Short (yt.screen_hook, 3-6 words):
+  "How do you lose fat?", "Does hot yoga burn fat?".
+
 ## Narration voice (owner, 2026-12-08): talk like a funny, blunt friend, not a lecturer
 The owner wants every script (long and Shorts) in this conversational style. Take the STYLE only; never copy
 another creator's lines, jokes or structure word for word.
