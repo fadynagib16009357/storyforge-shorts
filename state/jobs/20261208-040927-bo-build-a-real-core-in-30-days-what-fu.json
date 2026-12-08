@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-08T04:09:27+00:00",
- "status": "waiting",
- "stage": "publish",
+ "status": "queued",
+ "stage": "images",
  "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+ "detail": "Re-making from: Generating images",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -48,47 +48,18 @@
   "[2026-12-08T14:51:24+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
   "[2026-12-08T14:51:25+00:00] quality checks passed",
   "[2026-12-08T14:51:26+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
-  "[2026-12-08T14:51:28+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar"
+  "[2026-12-08T14:51:28+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
+  "[2026-12-08T15:41:08+00:00] plan patched before redo: style/characters + 0 scene visuals",
+  "[2026-12-08T15:41:08+00:00] redo requested from images"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261208-040927-bo-build-a-real-core-in-30-days-what-fu-short1.mp4",
-    "asset": "850892258",
-    "sha256": "9c2db7e94834957c6807aff5123b5db815bcbc1500fb355ad53145c7a7bb5855",
-    "n": 1,
-    "duration": 49.9,
-    "title": "Ab Workouts Won't Burn Belly Fat. Here's Proof"
-   },
-   {
-    "file": "20261208-040927-bo-build-a-real-core-in-30-days-what-fu-short2.mp4",
-    "asset": "850898912",
-    "sha256": "2ea85c63de1a42a7c5ebe9c0564179f65baffc79a6767f6e6a042f1605d4b7c7",
-    "n": 2,
-    "duration": 51.4,
-    "title": "Your Deepest Ab Muscle Fires Before You Move"
-   },
-   {
-    "file": "20261208-040927-bo-build-a-real-core-in-30-days-what-fu-short3.mp4",
-    "asset": "850904938",
-    "sha256": "02cb05a1212564840c72d68b45a24417890581dc20485fcc47c4f6941091aee8",
-    "n": 3,
-    "duration": 45.8,
-    "title": "Why Your Plank Gets Easier After Just Days"
-   }
-  ],
-  "work": "850822418",
-  "long": {
-   "file": "20261208-040927-bo-build-a-real-core-in-30-days-what-fu-long.mp4",
-   "asset": "850885106",
-   "sha256": "430cee26160bdfc844c7df4b919f5faf56f1ea9fd5952e3734b8970a4ef9a440",
-   "duration": 548.4
-  }
+  "shorts": [],
+  "work": "850822418"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T14:51:28+00:00",
+ "updated": "2026-12-08T15:41:08+00:00",
  "plan": {
   "title": "Build a Real Core in 30 Days: What Happens to Your Body",
   "logline": "A 30-day timeline of full core training, from the deep muscles that brace you before you move to stronger, longer-lasting abs, with an honest look at back pain, belly fat and visible abs.",
@@ -98,7 +69,7 @@
    {
     "id": "anatomy_model",
     "name": "Anatomical model",
-    "look": "photorealistic 3D anatomical ecorche human figure, no face details, athletic build, muscles glow red-orange when active, pure black background"
+    "look": "translucent blue x-ray human figure with a smooth featureless head (no face), athletic build, anatomically correct, symmetrical, glowing red-orange muscles, nerves and spine"
    }
   ],
   "chapters": [
@@ -1590,101 +1561,14 @@
    "pinned_comment": "Which core move do you find hardest: dead bug, bird dog, side plank or Pallof press?",
    "playlist": "30-Day Challenges"
   },
-  "style": "photorealistic 3D anatomical render, muscular ecorche human figure with a smooth faceless head (no human face, no facial features), active muscles glowing red-orange, pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos",
+  "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, symmetrical centered composition, calm static pose, deep black background with a soft red glow, cinematic rim lighting, anatomically correct, sharp high detail, never a realistic human face, no skin, no hair, no eyes, no close-up of the face, no text, no logos",
   "voice": "am_fenrir",
   "mood": "energy",
   "warnings": [],
   "label_start": "",
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "language": "en",
-  "scripture_tag": "WEB",
-  "img_map": [
-   0,
-   1,
-   2,
-   2,
-   4,
-   5,
-   5,
-   7,
-   8,
-   9,
-   9,
-   11,
-   12,
-   12,
-   14,
-   15,
-   16,
-   16,
-   18,
-   19,
-   19,
-   21,
-   22,
-   22,
-   24,
-   25,
-   26,
-   26,
-   28,
-   29,
-   29,
-   31,
-   32,
-   32,
-   34,
-   35,
-   36,
-   36,
-   38,
-   39,
-   39,
-   41,
-   42,
-   43,
-   43,
-   45,
-   46,
-   46,
-   48,
-   49,
-   50,
-   50,
-   52,
-   53,
-   53,
-   55,
-   56,
-   56,
-   58,
-   59,
-   60,
-   60,
-   62,
-   63,
-   63,
-   65,
-   66,
-   67,
-   67,
-   69,
-   70,
-   70,
-   72,
-   73,
-   73,
-   75,
-   76,
-   77,
-   77,
-   79,
-   80,
-   80,
-   82,
-   82,
-   84
-  ]
+  "scripture_tag": "WEB"
  },
  "tts_engine": "kokoro",
  "chapters": [
@@ -1723,72 +1607,7 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "qa": {
-  "checked": "2026-12-08T14:51:24+00:00",
-  "long": [],
-  "shorts": {
-   "1": [],
-   "2": [],
-   "3": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "20261208-040927-bo-build-a-real-core-in-30-days-what-fu-long.mp4",
-   "title": "Build a Real Core in 30 Days: What Happens to Your Body",
-   "description": "What 30 days of full core training does to your body, week by week: the deep muscles that brace you before you move, why early gains are mostly your nervous system, what it means for your back, and the honest truth about belly fat and visible abs. Your core will get stronger and last longer; a six-pack depends on overall fat loss. Educational only, not medical advice.\n\nChapters\n00:00 Day 1\n01:30 Week 1\n03:10 Week 2\n04:32 Weeks 3-4\n06:28 What Most People Miss\n07:53 Day 30\n\nSources\n• Contraction of the abdominal muscles associated with movement of the lower limb (Hodges & Richardson 1997, Physical Therapy) — https://pubmed.ncbi.nlm.nih.gov/9037214/\n• The knowns and unknowns of neural adaptations to resistance training (Skarabot et al. 2021, Eur J Appl Physiol) — https://link.springer.com/article/10.1007/s00421-020-04567-3\n• Core Muscle Activity during Physical Fitness Exercises: A Systematic Review (Oliva-Lozano & Muyor 2020) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7345922\n• Crunches don't cut fat (summary of Vispute et al. 2011, J Strength Cond Res) — https://www.ideafit.com/crunches-donrsquot-cut-fat\n• NSCA Trainer Tips: Spot reduction (Vispute 2011; Ramirez-Campillo 2013) — https://www.nsca.com/contentassets/60c4deb55cd640549806ed8f3f170b9e/trainertips_spot-reduction.pdf\n• A meta-analysis of core stability exercise versus general exercise for chronic low back pain (Wang et al. 2012, PLoS One) — https://pubmed.ncbi.nlm.nih.gov/23284879/\n• An update of stabilisation exercises for low back pain: a systematic review with meta-analysis (Smith et al. 2014) — https://pmc.ncbi.nlm.nih.gov/articles/PMC4295260\n• WHO fact sheet: Physical activity — https://www.who.int/europe/news-room/fact-sheets/item/physical-activity\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#CoreWorkout #30DayChallenge #FitnessScience",
-   "tags": "core workout, 30 day core challenge, core training, deep core, transversus abdominis, six pack abs, belly fat, plank, dead bug, bird dog, side plank, lower back pain exercise, fitness science, human body, fitness, workout, exercise science, muscle, anatomy, health",
-   "thumbnail": "state/jobs/20261208-040927-bo-build-a-real-core-in-30-days-what-fu/thumb.jpg",
-   "titles": [
-    "Build a Real Core in 30 Days: What Happens to Your Body",
-    "Train Your Core for 30 Days and This Happens",
-    "30 Days of Core Training: Your Body, Week by Week"
-   ],
-   "pinned_comment": "Which core move do you find hardest: dead bug, bird dog, side plank or Pallof press?",
-   "playlist": "30-Day Challenges"
-  },
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261208-040927-bo-build-a-real-core-in-30-days-what-fu-short1.mp4",
-    "title": "Ab Workouts Won't Burn Belly Fat. Here's Proof",
-    "description": "Six weeks of ab exercises didn't shrink belly fat at all.\n\n▶ Full video: Build a Real Core in 30 Days: What Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Abs #BellyFat #FitnessScience",
-    "titles": [
-     "Ab Workouts Won't Burn Belly Fat. Here's Proof",
-     "6 Weeks of Ab Exercises: Belly Fat Didn't Move",
-     "Why Crunches Don't Shrink Your Waist"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Build a Real Core in 30 Days: What Happens to Your Body”."
-   },
-   {
-    "n": 2,
-    "file": "20261208-040927-bo-build-a-real-core-in-30-days-what-fu-short2.mp4",
-    "title": "Your Deepest Ab Muscle Fires Before You Move",
-    "description": "Your deepest ab muscle fires before your arms or legs move.\n\n▶ Full video: Build a Real Core in 30 Days: What Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #CoreWorkout #Anatomy #FitnessScience",
-    "titles": [
-     "Your Deepest Ab Muscle Fires Before You Move",
-     "The Hidden Core Muscle Crunches Miss",
-     "Why Dead Bugs Train Your Real Core"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Build a Real Core in 30 Days: What Happens to Your Body”."
-   },
-   {
-    "n": 3,
-    "file": "20261208-040927-bo-build-a-real-core-in-30-days-what-fu-short3.mp4",
-    "title": "Why Your Plank Gets Easier After Just Days",
-    "description": "Why does your plank get easier after just a few days?\n\n▶ Full video: Build a Real Core in 30 Days: What Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Plank #CoreWorkout #FitnessScience",
-    "titles": [
-     "Why Your Plank Gets Easier After Just Days",
-     "Your First Core Gains Aren't Muscle",
-     "The Real Reason You Get Stronger So Fast"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Build a Real Core in 30 Days: What Happens to Your Body”."
-   }
-  ]
- },
- "retry_after": "2026-12-09T08:05:00+00:00"
+ "retry_after": "2026-12-09T08:05:00+00:00",
+ "wipe_images": true,
+ "redo_narration": true
 }
