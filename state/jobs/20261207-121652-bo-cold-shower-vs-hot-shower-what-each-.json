@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -33,7 +33,9 @@
   "[2026-12-08T02:40:22+00:00] thumbnail ready",
   "[2026-12-08T02:42:05+00:00] Short 1 rendered: 39.6s — Why Cold Showers Wake You Up Instantly",
   "[2026-12-08T02:43:42+00:00] Short 2 rendered: 37.9s — Where Does Your Blood Go in Ice Water?",
-  "[2026-12-08T02:45:34+00:00] Short 3 rendered: 43.1s — Do Cold Showers Ruin Muscle Growth?"
+  "[2026-12-08T02:45:34+00:00] Short 3 rendered: 43.1s — Do Cold Showers Ruin Muscle Growth?",
+  "[2026-12-08T02:45:40+00:00] quality checks passed",
+  "[2026-12-08T02:45:41+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -62,7 +64,7 @@
     "title": "Do Cold Showers Ruin Muscle Growth?"
    }
   ],
-  "work": "848403620",
+  "work": "848420636",
   "long": {
    "file": "20261207-121652-bo-cold-shower-vs-hot-shower-what-each--long.mp4",
    "asset": "848402515",
@@ -73,7 +75,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T02:45:34+00:00",
+ "updated": "2026-12-08T02:45:44+00:00",
  "plan": {
   "title": "Cold Shower vs Hot Shower: What Each Really Does to Your Body",
   "logline": "Discover how daily temperature contrast fundamentally alters your circulation, nervous system, and muscle recovery.",
@@ -1752,5 +1754,82 @@
    "Building Your Routine"
   ]
  ],
- "thumb_path": "state/jobs/20261207-121652-bo-cold-shower-vs-hot-shower-what-each-/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-121652-bo-cold-shower-vs-hot-shower-what-each-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-08T02:45:40+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-121652-bo-cold-shower-vs-hot-shower-what-each--long.mp4",
+   "title": "Cold Shower vs Hot Shower: What Each Does to Your Body",
+   "description": "Discover how daily temperature contrast fundamentally alters your circulation, nervous system, and muscle recovery. We examine the distinct physiological impacts of cold and hot showers backed by science.\n\nChapters\n00:00 The Temperature Shock\n01:04 Blood Flow Shifts\n02:41 The Heat Relaxation\n03:36 Metabolic Activation\n04:50 Immunity and Recovery\n06:22 Limits and Risks\n07:37 Building Your Routine\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#ColdShower #Recovery #BodyScience",
+   "tags": "cold shower benefits, hot shower benefits, temperature contrast, muscle recovery, circulation effects, nervous system response, cold water therapy, heat relaxation, fitness science, body adaptation, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-121652-bo-cold-shower-vs-hot-shower-what-each-/thumb.jpg",
+   "titles": [
+    "Cold Shower vs Hot Shower: What Each Does to Your Body",
+    "What Happens to Your Body in Cold vs Hot Showers",
+    "Cold vs Hot Showers: Science of Temperature on Recovery"
+   ],
+   "pinned_comment": "Do you usually reach for a freezing cold rinse or a steaming hot shower after a tough workout?",
+   "playlist": "Recovery & Sleep"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-121652-bo-cold-shower-vs-hot-shower-what-each--short1.mp4",
+    "title": "Why Cold Showers Wake You Up Instantly",
+    "description": "Why a cold shower leaves you wide awake instantly.\n\n▶ Full video: Cold Shower vs Hot Shower: What Each Does to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #ColdShower #FitnessScience #Health",
+    "titles": [
+     "Why Cold Showers Wake You Up Instantly",
+     "The Norepinephrine Surge From Cold Water",
+     "What Cold Showers Do To Your Brain"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Cold Shower vs Hot Shower: What Each Does to Your Body”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-121652-bo-cold-shower-vs-hot-shower-what-each--short2.mp4",
+    "title": "Where Does Your Blood Go in Ice Water?",
+    "description": "Where does your blood go during a cold shower?\n\n▶ Full video: Cold Shower vs Hot Shower: What Each Does to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #ColdShower #Anatomy",
+    "titles": [
+     "Where Does Your Blood Go in Ice Water?",
+     "The Science of Cold Shower Vasoconstriction",
+     "What Freezing Water Does to Your Blood Vessels"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Cold Shower vs Hot Shower: What Each Does to Your Body”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-121652-bo-cold-shower-vs-hot-shower-what-each--short3.mp4",
+    "title": "Do Cold Showers Ruin Muscle Growth?",
+    "description": "Can cold water actually ruin your hard-earned muscle gains?\n\n▶ Full video: Cold Shower vs Hot Shower: What Each Does to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #MuscleGrowth #ColdShower",
+    "titles": [
+     "Do Cold Showers Ruin Muscle Growth?",
+     "The Cold Shower Muscle Trade-Off",
+     "Does Cold Water Kill Gains?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Cold Shower vs Hot Shower: What Each Does to Your Body”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-08T08:05:00+00:00"
 }
