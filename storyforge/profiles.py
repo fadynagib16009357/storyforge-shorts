@@ -131,21 +131,10 @@ PROFILES = {
   working muscles highlighted; cross-sections, muscle fibres, nerves and recovery visuals; correct technique.
 - Charts: only when the notes contain comparable numbers (e.g. results of a study), with the source.""",
         "research": ["papers", "wikipedia"], "clean_query": True,
-        "style": "photorealistic 3D anatomical render, muscular ecorche human figure, active muscles glowing red-orange, "
+        "style": "photorealistic 3D anatomical render, muscular ecorche human figure with a smooth faceless head (no human face, no facial features), active muscles glowing red-orange, "
                  "pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos",
-        # Owner 2026-12-08: Body Decoded keeps the 3D anatomy look; the copies published on another channel
-        # (also_upload) get their own images in this look (the photo-real athlete look of 2026-12-07).
-        "copy_looks": {
-            "bible-chronicles": {
-                "name": "Athlete",
-                "look": "a fit, healthy, natural-looking adult athlete with realistic proportions, fully clothed in "
-                        "modest dark athletic wear, confident expression",
-                "style": "cinematic photorealistic fitness photography, real fit athletic person fully clothed in modest "
-                         "modern athletic wear, dramatic warm key light with teal shadows, shallow depth of field, 85mm "
-                         "lens, crisp detail, subtle glowing red-orange x-ray overlay on the working muscles, premium "
-                         "sports-commercial look, no text, no logos",
-            },
-        },
+        # Owner 2026-12-08: no human faces; copies on other channels (also_upload) reuse the original 3D anatomy
+        # images (the photo-real athlete copy look was removed).
         "voice": "am_fenrir", "short_voice": "am_fenrir", "mood": "energy", "category_id": "27",
         "tags": ["fitness", "workout", "human body", "exercise science", "muscle", "anatomy", "health"],
         "label_start": "", "label_end": "AI-generated visuals and narration · educational, not medical advice",
