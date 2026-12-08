@@ -19,24 +19,26 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "images",
- "progress": 36,
- "detail": "Generating images: 56/77",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: The beginner gym plan that makes getting started feel simple (fitness, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-08T07:35:27+00:00] plan ready: 'Simple Gym Blueprint for Beginners: Build Confidence Fast', 7 chapters, 89 scenes, 1523 words, 3 Shorts"
+  "[2026-12-08T07:35:27+00:00] plan ready: 'Simple Gym Blueprint for Beginners: Build Confidence Fast', 7 chapters, 89 scenes, 1523 words, 3 Shorts",
+  "[2026-12-08T07:37:14+00:00] 77 images ready",
+  "[2026-12-08T07:40:18+00:00] narration: 11.2 min at speed 1.00, 1523 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "849320480"
+  "work": "849337190"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T07:36:45+00:00",
+ "updated": "2026-12-08T07:40:22+00:00",
  "plan": {
   "title": "Simple Starter Gym Blueprint",
   "logline": "A step‑by‑step plan that turns gym intimidation into confidence for absolute beginners.",
@@ -2061,5 +2063,6 @@
    86,
    88
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
