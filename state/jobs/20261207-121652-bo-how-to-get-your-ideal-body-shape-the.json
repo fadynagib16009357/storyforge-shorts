@@ -17,12 +17,12 @@
  "script": "",
  "first": true,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "failed",
+ "status": "running",
  "stage": "images",
  "progress": 29,
- "detail": "Stopped at 'images': Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (084255b0-1815-4c8b-b0e3-374bfd7e3011)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}. Fix the cause and press Retry.",
+ "detail": "Retrying the failed step",
  "attempts": {
-  "images": 3
+  "images": 0
  },
  "errors": [
   {
@@ -100,7 +100,9 @@
   "[2026-12-08T00:38:39+00:00] restored saved work files from the previous run",
   "[2026-12-08T00:39:04+00:00] images failed (attempt 2/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (879bb543-1ef2-4990-bca2-f7eff0363c76)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')",
   "[2026-12-08T00:40:34+00:00] restored saved work files from the previous run",
-  "[2026-12-08T00:40:40+00:00] images failed (attempt 3/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (084255b0-1815-4c8b-b0e3-374bfd7e3011)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
+  "[2026-12-08T00:40:40+00:00] images failed (attempt 3/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (084255b0-1815-4c8b-b0e3-374bfd7e3011)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')",
+  "[2026-12-08T01:03:33+00:00] retry requested at stage images",
+  "[2026-12-08T01:03:33+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [],
@@ -109,7 +111,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T00:40:43+00:00",
+ "updated": "2026-12-08T01:03:33+00:00",
  "plan": {
   "title": "The Science of Body Shape: What Actually Changes It",
   "logline": "Discover what really determines your body shape, the physiological myths that hold you back, and how hormones and muscles shape your physique.",
