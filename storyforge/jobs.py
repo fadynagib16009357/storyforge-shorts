@@ -452,6 +452,17 @@ def handle_request(req):
             job["stage"], job["status"], job["detail"] = "plan", "queued", "Re-writing the script from fresh research"
             job["attempts"] = {}
             log(job, "redo requested from plan: new research and script")
+        if frm == "publish" and job["stage"] in ("publish", "verify", "done"):
+            # publish again, dropping records of replaced (old) uploads so the re-made files go up as new videos
+            gone = set(job.get("replaced_uploads", []))
+            ytj = job.setdefault("youtube", {"shorts": []})
+            if (ytj.get("long") or {}).get("video_id") in gone:
+                ytj.pop("long", None)
+            ytj["shorts"] = [x for x in ytj.get("shorts", []) if x.get("video_id") not in gone]
+            job.pop("verify_tries", None)
+            job["stage"], job["status"], job["detail"] = "publish", "queued", "Publishing the re-made videos"
+            job["attempts"] = {}
+            log(job, "redo requested from publish: re-made videos go up as new uploads")
         if frm == "images":
             job["wipe_images"] = True
             job["plan"].pop("img_map", None)
@@ -1144,7 +1155,8 @@ def stage_publish(job, deadline):
 
     def upload_one(what, info, title, desc, tags, cat):
         tag = ref_tag(job, what)
-        existing = youtube.find_by_ref(tag, chan["uploads"])
+        gone = set(job.get("replaced_uploads", []))
+        existing = youtube.find_by_ref(tag, chan["uploads"], exclude=gone) if gone else youtube.find_by_ref(tag, chan["uploads"])
         if existing:
             log(job, f"{what}: already uploaded earlier as {existing} (duplicate prevented)")
             return existing, None

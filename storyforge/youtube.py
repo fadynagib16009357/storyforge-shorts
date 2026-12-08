@@ -194,8 +194,9 @@ def channel_info():
             "thumbnail": c["snippet"].get("thumbnails", {}).get("default", {}).get("url")}
 
 
-def find_by_ref(ref_tag, uploads_playlist, look_back=50):
-    """Video id of an earlier upload that carries `ref_tag`, else None (about 2 quota units)."""
+def find_by_ref(ref_tag, uploads_playlist, look_back=50, exclude=()):
+    """Video id of an earlier upload that carries `ref_tag`, else None (about 2 quota units).
+    exclude: ids that must not count (old uploads that a re-made version replaces)."""
     from googleapiclient.errors import HttpError
     yt = client()
     try:
@@ -209,7 +210,7 @@ def find_by_ref(ref_tag, uploads_playlist, look_back=50):
             return None
         handle_http_error(e)
     for item in v.get("items", []):
-        if ref_tag in (item["snippet"].get("tags") or []):
+        if ref_tag in (item["snippet"].get("tags") or []) and item["id"] not in exclude:
             return item["id"]
     return None
 
