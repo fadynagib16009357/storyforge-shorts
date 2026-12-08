@@ -17,9 +17,9 @@
  "script": "",
  "created": "2026-12-07T11:37:25+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -68,10 +68,21 @@
   "[2026-12-08T01:33:49+00:00] restored saved work files from the previous run",
   "[2026-12-08T01:35:39+00:00] 65 images ready",
   "[2026-12-08T01:40:07+00:00] narration: 11.0 min at speed 1.00, 1345 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T01:51:49+00:00] long video rendered in 625s: 1920x1080, 11.0 min"
+  "[2026-12-08T01:51:49+00:00] long video rendered in 625s: 1920x1080, 11.0 min",
+  "[2026-12-08T01:51:55+00:00] thumbnail ready",
+  "[2026-12-08T01:53:22+00:00] Short 1 rendered: 41.4s — What Happens When You Do Push-Ups Every Day?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-113725-bo-what-happens-to-your-body-when-you-d-short1.mp4",
+    "asset": "848261537",
+    "sha256": "4a9e40c7e1ba3148d021ffa09002e4589bb772053fffef3bf709b85af958e082",
+    "n": 1,
+    "duration": 41.4,
+    "title": "What Happens When You Do Push-Ups Every Day?"
+   }
+  ],
   "work": "848257999",
   "long": {
    "file": "20261207-113725-bo-what-happens-to-your-body-when-you-d-long.mp4",
@@ -83,7 +94,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T01:51:53+00:00",
+ "updated": "2026-12-08T01:53:22+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Do Push-Ups Every Day",
   "logline": "Discover how daily push-ups impact your upper body strength and endurance based on scientific research.",
