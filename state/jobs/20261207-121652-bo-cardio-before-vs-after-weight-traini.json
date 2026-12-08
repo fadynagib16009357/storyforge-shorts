@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 90,
- "detail": "Re-making from: Recording the narration",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -34,11 +34,10 @@
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar"
  ],
  "log": [
-  "[2026-12-07T13:20:56+00:00] Short 1 skipped: 67 words / 7 scenes",
-  "[2026-12-07T13:20:56+00:00] plan ready: 'Should You Do Cardio Before or After Lifting?', 7 chapters, 77 scenes, 1221 words, 2 Shorts",
   "[2026-12-07T13:22:44+00:00] 61 images ready",
   "[2026-12-07T13:27:40+00:00] narration: 9.7 min at speed 1.00, 1221 timed words, voice am_fenrir (kokoro)",
   "[2026-12-07T13:40:20+00:00] long video rendered in 677s: 1920x1080, 9.7 min",
@@ -116,7 +115,9 @@
   "[2026-12-08T16:39:26+00:00] redo requested from publish: re-made videos go up as new uploads",
   "[2026-12-08T16:39:27+00:00] plan patched before redo: style/characters + 0 scene visuals + 5 narration lines",
   "[2026-12-08T16:39:27+00:00] redo requested from narrate",
-  "[2026-12-08T16:39:28+00:00] restored saved work files from the previous run"
+  "[2026-12-08T16:39:28+00:00] restored saved work files from the previous run",
+  "[2026-12-08T16:43:23+00:00] narration: 9.7 min at speed 1.00, 1223 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T16:43:26+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar"
  ],
  "assets": {
   "shorts": [],
@@ -125,7 +126,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T16:39:28+00:00",
+ "updated": "2026-12-08T16:43:26+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
@@ -1796,7 +1797,6 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "redo_narration": true,
  "also_upload": "bible-chronicles",
  "copied_to": "20261207-121652-bi-cardio-before-vs-after-weight-traini",
  "replaced_uploads": [
