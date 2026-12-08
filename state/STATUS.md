@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-08T11:56:01+00:00
+Updated: 2026-12-08T12:36:22+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -31,9 +31,9 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Your ideal body isn't built in a day, here's how to start** — queued · plan · 0% — Waiting to start
 - **Your dream physique starts with showing up** — queued · plan · 0% — Waiting to start
 - **What to focus on in the gym when you're starting from zero** — queued · plan · 0% — Waiting to start
-- **What to do when you feel like your progress has stalled** — queued · plan · 0% — Waiting to start
+- **What to do when you feel like your progress has stalled** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
 
 ## Last run log
 ```
-[2026-12-08T11:56:01+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-08T12:36:22+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
