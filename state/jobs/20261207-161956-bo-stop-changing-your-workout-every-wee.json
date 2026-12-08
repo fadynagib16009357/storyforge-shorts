@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,23 @@
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: Stop changing your workout every week, try this plan (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T07:05:28+00:00] plan ready: 'Why Weekly Workout Swaps Stall Progress – The Smart Consistency Plan', 7 chapters, 80 scenes, 1380 words, 3 Shorts",
   "[2026-12-08T07:08:18+00:00] 73 images ready",
-  "[2026-12-08T07:11:05+00:00] narration: 11.0 min at speed 1.00, 1380 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-08T07:11:05+00:00] narration: 11.0 min at speed 1.00, 1380 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T07:19:41+00:00] long video rendered in 471s: 1920x1080, 11.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "849236573"
+  "work": "849265985",
+  "long": {
+   "file": "20261207-161956-bo-stop-changing-your-workout-every-wee-long.mp4",
+   "asset": "849264919",
+   "sha256": "24b6dea18e378c1444cf96d1792b07b9d68d1c32fbaf76f1be01fb0fc870586a",
+   "duration": 661.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T07:11:09+00:00",
+ "updated": "2026-12-08T07:19:44+00:00",
  "plan": {
   "title": "Why Changing Your Workout Every Week Sabotages Growth (and How a Smart Plan Fixes It)",
   "logline": "Learn how a consistent, AI‑guided routine beats weekly program swaps and builds lasting strength.",
@@ -2048,5 +2055,35 @@
    "long_066.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Weekly Switch Trap"
+  ],
+  [
+   99.2,
+   "What Muscles Really Need"
+  ],
+  [
+   182.4,
+   "Adaptation Timeline"
+  ],
+  [
+   281.5,
+   "Fitbod’s Adaptive Blueprint"
+  ],
+  [
+   378.3,
+   "Building a Sustainable Plan"
+  ],
+  [
+   477.9,
+   "Common Pitfalls & Recovery"
+  ],
+  [
+   567.1,
+   "Beyond the App: Lifestyle"
+  ]
+ ]
 }
