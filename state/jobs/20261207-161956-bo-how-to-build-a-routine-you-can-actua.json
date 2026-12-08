@@ -18,12 +18,12 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
+ "status": "failed",
  "stage": "render_long",
  "progress": 55,
- "detail": "'render_long' failed; retrying in the next run",
+ "detail": "Stopped at 'render_long': [Errno 2] No such file or directory: '/home/runner/work/storyforge-shorts/storyforge-shorts/work/job-20261207-161956-bo-how-to-build-a-routine-you-can-actua/long_timing.json'. Fix the cause and press Retry.",
  "attempts": {
-  "render_long": 2
+  "render_long": 3
  },
  "errors": [
   {
@@ -35,10 +35,16 @@
    "at": "2026-12-08T17:59:17+00:00",
    "stage": "render_long",
    "message": "render_long failed (attempt 2/3): FileNotFoundError(2, 'No such file or directory')"
+  },
+  {
+   "at": "2026-12-08T18:01:02+00:00",
+   "stage": "render_long",
+   "message": "render_long failed (attempt 3/3): FileNotFoundError(2, 'No such file or directory')"
   }
  ],
  "warnings": [
   "chart dropped (value 0.0 not found in the research notes): Complex approvals can add years; similarly, too many choices",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-build-a-routine-you-can-actua-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-build-a-routine-you-can-actua-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-build-a-routine-you-can-actua-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-build-a-routine-you-can-actua-work.tar",
@@ -75,7 +81,9 @@
   "[2026-12-08T17:57:34+00:00] render_long failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')",
   "[2026-12-08T17:57:36+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-build-a-routine-you-can-actua-work.tar",
   "[2026-12-08T17:59:17+00:00] render_long failed (attempt 2/3): FileNotFoundError(2, 'No such file or directory')",
-  "[2026-12-08T17:59:19+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-build-a-routine-you-can-actua-work.tar"
+  "[2026-12-08T17:59:19+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-build-a-routine-you-can-actua-work.tar",
+  "[2026-12-08T18:01:02+00:00] render_long failed (attempt 3/3): FileNotFoundError(2, 'No such file or directory')",
+  "[2026-12-08T18:01:04+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-build-a-routine-you-can-actua-work.tar"
  ],
  "assets": {
   "shorts": []
@@ -83,7 +91,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T18:01:00+00:00",
+ "updated": "2026-12-08T18:01:04+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
