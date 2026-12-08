@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:01:05+00:00",
+ "updated": "2026-12-08T00:03:22+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -1201,13 +1201,13 @@
    "topic": "Cardio vs Weights: Which Actually Burns More Fat",
    "profile": "fitness",
    "channel": "body-decoded",
-   "title": null,
-   "status": "running",
-   "stage": "plan",
+   "title": "Cardio vs Weights: Which Actually Burns More Fat",
+   "status": "retrying",
+   "stage": "images",
    "progress": 15,
-   "detail": "Writing: chapter 6",
+   "detail": "'images' failed; retrying in the next run",
    "created": "2026-12-07T12:16:52+00:00",
-   "updated": "2026-12-08T00:01:05+00:00",
+   "updated": "2026-12-08T00:03:22+00:00",
    "publish": "auto",
    "shorts": 3,
    "long_minutes": 10,
@@ -1223,12 +1223,19 @@
      "at": "2026-12-07T19:17:53+00:00",
      "stage": "images",
      "message": "images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (edd0f76b-9ac5-4ce9-b678-843f5e73f033)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')"
+    },
+    {
+     "at": "2026-12-08T00:03:20+00:00",
+     "stage": "images",
+     "message": "images failed (attempt 1/3): ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='api.cloudflare.com', port=443): Read timed out. (read timeout=120)\"))"
     }
    ],
    "warnings": [
     "chart dropped (chart needs 2-8 labelled values): Studies suggest that even smoking just one cigarette a day r",
     "chart dropped (chart needs 2-8 labelled values): Data shows that active smokers die an average of ten years e",
-    "chart dropped (chart needs 2-8 labelled values): What is the true cost of a global habit? Across the planet, "
+    "chart dropped (chart needs 2-8 labelled values): What is the true cost of a global habit? Across the planet, ",
+    "Short 1 skipped: 62 words / 7 scenes",
+    "Short 3 skipped: 65 words / 7 scenes"
    ],
    "qa": null,
    "upload_kit": null
