@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -33,7 +33,9 @@
   "[2026-12-08T04:03:25+00:00] thumbnail ready",
   "[2026-12-08T04:04:34+00:00] Short 1 rendered: 46.1s — What Happens in 24 Hours Without Sugar?",
   "[2026-12-08T04:05:31+00:00] Short 2 rendered: 37.5s — Can Ditching Sugar Clear Your Skin?",
-  "[2026-12-08T04:07:13+00:00] Short 3 rendered: 57.1s — Why Diabetic Runners Swear by Low‑Sugar Before a Race"
+  "[2026-12-08T04:07:13+00:00] Short 3 rendered: 57.1s — Why Diabetic Runners Swear by Low‑Sugar Before a Race",
+  "[2026-12-08T04:07:19+00:00] quality checks passed",
+  "[2026-12-08T04:07:19+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -62,7 +64,7 @@
     "title": "Why Diabetic Runners Swear by Low‑Sugar Before a Race"
    }
   ],
-  "work": "848654708",
+  "work": "848665918",
   "long": {
    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-long.mp4",
    "asset": "848653624",
@@ -73,7 +75,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T04:07:13+00:00",
+ "updated": "2026-12-08T04:07:23+00:00",
  "plan": {
   "title": "30 Days Sugar‑Free: What Really Happens Inside Your Body",
   "logline": "Cutting added sugar for a month reshapes metabolism, skin and cravings – the science behind the change.",
@@ -1838,5 +1840,82 @@
    "Takeaway"
   ]
  ],
- "thumb_path": "state/jobs/20261207-121652-bo-what-happens-to-your-body-if-you-sto/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-121652-bo-what-happens-to-your-body-if-you-sto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-08T04:07:18+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-long.mp4",
+   "title": "What Happens to Your Body When You Quit Sugar for 30 Days",
+   "description": "Discover the science behind what happens to your metabolism, energy, and skin when you cut added sugar for thirty days. We break down the realistic physiological changes you can expect over a month without sweet treats.\n\nChapters\n00:00 Sweet Shock\n00:53 Day 1: Glucose Drop\n02:19 Week 1: Energy Swings\n04:11 Week 2: Hormone Reset\n05:51 Week 3: Fat Burning & Mood\n07:41 Day 30: New Baseline\n09:11 Takeaway\n\nSources\n• Dietary Plant Saponins and Exercise-Induced Fatigue: Structural Characteristics, Bioavailability, Efficacy, Ph (Xiang Y et al.,  (2026)) — https://doi.org/10.3390/nu18213581\n• A Review of the Effects of Lifestyle Factors on Skin Aging. (Nwaopara A et al.,  (2026)) — https://doi.org/10.1177/15598276261450495\n• Nutritional considerations for athletes with diabetes: optimizing performance and glycemic control. (Xu L et al.,  (2026)) — https://doi.org/10.3389/fnut.2026.1737219\n• Countering Sweet Deception: A Field Experiment Testing the Impact of Added Sugar Warning Labels on Parental Pe (Dixon HG et al.,  (2026)) — https://doi.org/10.3390/nu18213673\n• The effect of CoQ10 supplementation on cardiovascular risk factors in patients with prediabetes and type 2 dia (Rezagholizadeh F et al.,  (2026)) — https://doi.org/10.1186/s40360-025-01002-1\n• Wikipedia: Sugar — https://en.wikipedia.org/wiki/Sugar\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#NutritionScience #SugarFree #Health",
+   "tags": "sugar free 30 days, what happens when you stop eating sugar, cutting out sugar benefits, sugar detox science, metabolism and sugar, low sugar diet, nutrition science, sugar cravings, health benefits of no sugar, body transformation science, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-121652-bo-what-happens-to-your-body-if-you-sto/thumb.jpg",
+   "titles": [
+    "What Happens to Your Body When You Quit Sugar for 30 Days",
+    "30 Days Without Sugar: The Science of What Changes Inside You",
+    "Cutting Added Sugar for a Month: Your Body on No Sugar"
+   ],
+   "pinned_comment": "Which sugar source do you find hardest to give up, and what changes have you noticed when cutting back? Let us know below!",
+   "playlist": "Nutrition & Supplements"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short1.mp4",
+    "title": "What Happens in 24 Hours Without Sugar?",
+    "description": "Your glucose drops 20% by tomorrow morning.\n\n▶ Full video: What Happens to Your Body When You Quit Sugar for 30 Days\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #SugarFree #HealthScience #Metabolism",
+    "titles": [
+     "What Happens in 24 Hours Without Sugar?",
+     "Your Blood Sugar Without Added Sugar",
+     "The First Day Without Sugar Explained"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Quit Sugar for 30 Days”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short2.mp4",
+    "title": "Can Ditching Sugar Clear Your Skin?",
+    "description": "Can a month without sugar actually reverse early skin aging?\n\n▶ Full video: What Happens to Your Body When You Quit Sugar for 30 Days\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Skincare #SugarFree #FitnessScience",
+    "titles": [
+     "Can Ditching Sugar Clear Your Skin?",
+     "What Happens to Your Skin Without Sugar",
+     "Can a Month Without Sugar Reverse Aging?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Quit Sugar for 30 Days”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short3.mp4",
+    "title": "Why Diabetic Runners Swear by Low‑Sugar Before a Race",
+    "description": "Cut the sugar, steady your insulin, and race without a crash.\n\n▶ Full video: What Happens to Your Body When You Quit Sugar for 30 Days\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Diabetes #Running #LowSugar #Performance",
+    "titles": [
+     "Why Diabetic Runners Swear by Low‑Sugar Before a Race",
+     "Low‑Sugar = Steady Power for Athletes with Diabetes",
+     "Beat the Crash: Sugar‑Free Prep for Race Day"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Quit Sugar for 30 Days”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-08T08:05:00+00:00"
 }
