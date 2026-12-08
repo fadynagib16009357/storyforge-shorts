@@ -19,12 +19,13 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar"
  ],
@@ -34,16 +35,24 @@
   "[2026-12-08T12:10:25+00:00] 61 images ready",
   "[2026-12-08T12:10:28+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar",
   "[2026-12-08T12:15:49+00:00] narration: 10.5 min at speed 1.00, 1215 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T12:15:53+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar"
+  "[2026-12-08T12:15:53+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar",
+  "[2026-12-08T12:29:46+00:00] long video rendered in 763s: 1920x1080, 10.5 min",
+  "[2026-12-08T12:29:49+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar"
  ],
  "assets": {
   "shorts": [],
-  "work": "850292149"
+  "work": "850292149",
+  "long": {
+   "file": "20261207-161956-bo-what-to-do-when-you-feel-like-your-p-long.mp4",
+   "asset": "850366418",
+   "sha256": "a66563cce914efc5817dff0f6f58345adfc1316159600fc30695a153a917584e",
+   "duration": 628.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T12:15:53+00:00",
+ "updated": "2026-12-08T12:29:49+00:00",
  "plan": {
   "title": "When Progress Stalls: The Law of Accelerating Returns",
   "logline": "Explore why breakthroughs feel flat at first and how exponential progress mirrors the human fitness journey.",
@@ -1799,5 +1808,35 @@
    75
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Knee in the Curve"
+  ],
+  [
+   80.4,
+   "Paradigms of Training"
+  ],
+  [
+   166.0,
+   "Computational Capacity"
+  ],
+  [
+   242.8,
+   "Reverse Engineering the Body"
+  ],
+  [
+   312.5,
+   "Genetics and Nanotechnology"
+  ],
+  [
+   440.8,
+   "The Limits of Adaptation"
+  ],
+  [
+   554.4,
+   "The Merger Ahead"
+  ]
+ ]
 }
