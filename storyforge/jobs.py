@@ -642,8 +642,8 @@ def restore_work(job):
     tar = config.WORK_DIR / f"job-{job['id']}-work.tar"
     try:
         storage.get(job["assets"]["work"], tar)
-        with tarfile.open(tar) as t:
-            t.extractall(wd, filter="data")
+        with tarfile.open(tar) as t:  # only fill in missing files: never put old images over newer ones
+            t.extractall(wd, members=[m for m in t.getmembers() if not (wd / m.name).exists()], filter="data")
         log(job, "restored saved work files from the previous run")
     except Exception as e:
         log(job, f"could not restore saved work ({e}); missing files will be regenerated", "warn")

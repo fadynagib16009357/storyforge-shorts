@@ -94,8 +94,12 @@ def delete_by_name(name):
     if not enabled():
         return
     rid = _release_id()
-    r = requests.get(f"{API}/repos/{config.GITHUB_REPOSITORY}/releases/{rid}/assets", headers=_headers(),
-                     params={"per_page": 100}, timeout=30)
-    for a in r.json() if r.ok else []:
-        if a["name"] == name:
-            delete(a["id"])
+    for page in range(1, 51):  # a release can hold far more than 100 assets: check every page
+        r = requests.get(f"{API}/repos/{config.GITHUB_REPOSITORY}/releases/{rid}/assets", headers=_headers(),
+                         params={"per_page": 100, "page": page}, timeout=30)
+        items = r.json() if r.ok else []
+        for a in items:
+            if a["name"] == name:
+                delete(a["id"])
+        if len(items) < 100:
+            break
