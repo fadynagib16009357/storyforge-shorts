@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-08T00:33:38+00:00
+Updated: 2026-12-08T00:35:36+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -11,6 +11,7 @@ Updated: 2026-12-08T00:33:38+00:00
   "error": {
     "code": 429,
     "message": "You exceeded your current quota,)
+- youtube paused until 2026-12-08T08:05:00+00:00 (quotaExceeded: The request cannot be completed because you have exceeded your <a)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -34,5 +35,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-08T00:33:38+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-08T00:35:36+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
