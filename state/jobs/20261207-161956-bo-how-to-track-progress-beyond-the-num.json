@@ -20,8 +20,8 @@
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
  "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "progress": 2,
+ "detail": "Writing: chapter 0",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -34,5 +34,261 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T06:16:14+00:00"
+ "updated": "2026-12-08T06:17:36+00:00",
+ "plan_steps": {
+  "research": {
+   "text": "### Confidence of Life Detection Scale\nThe Confidence of Life Detection scale (CoLD scale) is a framework that is proposed by NASA scientists for communicating the confidence that a set of scientific observations constitutes evidence of extraterrestrial life, The scale consists of seven levels from initial detection of a possible signal to independently confirmed evidence of life. The scale was introduced in a 2021 paper published in Nature by a team led by NASA's chief scientist, James Green. It builds upon an earlier framework called the Ladder of Life Detection, published in 2018 in the journal Astrobiology by Marc Neveu and colleagues. The CoLD scale has been compared to the Torino scale, which rates the danger of asteroid impacts, and to NASA's technology readiness level system, which tracks how mature technology is from concept to proven hardware.\n\n== Background ==\nNASA's \"working definition of life\" is \"self-sustaining chemical system capable of Darwinian evolution\". As of 2025, the only NASA mission designed to look for life was the Viking program to Mars, launched in 1976. Per Neveu et al.:\n\nIf taken independently, some of the measurements made during the experiments performed by Viking could be interpreted as demonstrating the presence of metabolic activity. However, taken together with a null result on a chemical measurement of life's organic building blocks, they cannot exclude the conclusion that life was absent in the Viking samples.\nThe search for biosignatures beyond earth has a history of ambiguous findings and premature claims. In 1996, NASA scientists announced that the Mars meteorite Allan Hills 84001 appeared to contain microscopic fossils of ancient Martian life, prompting President Bill Clinton to make a public statement. However, analysis by the broader scientific community found that the features could be explained through non-biological processes. More recently, a 2020 report of phosphine in the atmosphere of Venus generated a lot of speculations about possible life, but the detection itself was later called into question. These episodes highlighted a strong need for a new standardized way to check if preliminary findings related to life detection without creating misleading expectations and public chaos.\nPrior to the CoLD scale, the ladder of Life Detection established eight criteria that a life detection claim must satisfy to be deemed convincing. The criteria states, the measurement must be sufficiently sensitive, contamination free, and repeatable. The features must be detectable, preserved and reliably different from expected abiotic signals. The features must be compatible with known life, and a biological interpretation but be considered as a last resort after all other explanations have been exhausted. The ladder framework was designed for mission planners and scientists, whereas the CoLD scale was intended as a broader communication tool for scientists, journalists and the general public to standardize life detection findings.\n\n== Description of the scale ==\nThe CoLD scale consists of seven levels representing increasing confidence that an observation is evidence of life beyond earth. At its lowest level, The scale begins with the initial detection of a possible biosignature, such as a chemical signal or physical matter that could be of biological origin. The next level requires ruling out contamination from earth based sources, demonstrating that the observed environment could support Biology. The upper levels require independent detection of additional biosignatures by separate instruments or missions, followed by ruling out alternative hypotheses for the new observations. Finally at the last level where Independent follow-up observations have confirmed the biological activity in the same environment.\nThe scale's maker proposed that such a framework could help set expectations and create value by identifying incremental scientific progress in this area. Also making clear that false starts and dead ends are normal parts of the scientific process. Green envisioned that the scale could eventually be adopted by scientific journals and funding agencies, with reviewers requiring authors of any life detection claim to specify which level of the CoLD scale the claim is at. This information can be used to prioritize missions designed to advance to the next level.\nThe scale has seven steps:\n\nDetect possible signal\nRule out contamination\nMake sure biology is possible\nRule out non-biology\nFind an additional independent signal\nRule out other hypotheses\nIndependent confirmation\n\n== Development and community response ==\nThe CoLD scale was proposed in October 2021 in Nature by James Green, Tori Hoehler, Marc Neveu, Shawn Domagal-Goldman, Daniella Scalice, and Mary Voytek. The authors explicitly described the scale as a proof of concept level framework and \"the beginning of an important dialogue\" rather than a definite standard that is set in stone. The scientific community is encouraged to refine their approach and build upon it.\nIn July 2021, shortly before the paper's publication, NASA's Network for Life Detection (NfoLD) and Nexus for Exoplanet System Science (NExSS) research coordination networks hosted a joint workshop on biosignature standards of evidence, attended by hundreds of leading scientists. The participants of that supported the development of more rigorous communication protocols for life-detection findings. The National Academies of Sciences, Engineering, and Medicine also conducted an independent review of the workshop's report at NASA's request. Furthering the point that more work is required in this area to support accurate life detection.\n\n== Criticism ==\nThe CoLD scale has received criticism from scientists who question its utility and potential for misuse. In a 2023 correspondence in Nature Astronomy Adrian Lenardic and colleagues at Rice University argued that the scale was \"an inapt and easily abused tool that will do little to address the misleading terminology and sensational narratives that plague both public and scientific communications from the astrobiology community.\" They argued that the real problem lies in the imprecise and exaggerated language used by scientists and the media, such as terms like \"super earth\" and \"earth 2.0\", and that assigning a number cannot correct misinformation communicated through misleading words.\nSeparately, a 2023 paper in Astrobiology by Peter Vickers and colleagues raised the \"problem of unconceived alternatives\" noting that the scale requires ruling out non biological explanations but cannot account for explanations that scientists have not yet imagined. Since we are talking about extraterrestrial life there are endless possibilities about the kinds of signals they can provide us. Green and the original authors responded in a 2024 Nature Astronomy correspondence, reiterating that the CoLD scale was intended as a starting point for this domain and emphasizing its value in structuring incremental progress in life detection science.\n\n== Application to Mars ==\nIn September 2025, NASA applied the CoLD scale in its announcement regarding the Cheyava Falls rock on Mars, discovered by the Perseverance rover in Jezero crater in July 2024. A peer reviewed paper published in Nature reported that the rock's \"Sapphire Canyon\" sample contained organic carbon, iron phosphate (vivianite), and iron sulfide (greigite) arranged in a specific \"leopard spot\" pattern. Mineral characteristics that on Earth are commonly linked to microbial metabolic activity. NASA classified the finding as a potential biosignature, putting it at the lowest levels of the CoLD scale. A detection of a possible signal for which non-biological explanations have not yet been fully excluded, but moving to the next levels of the CoLD scale would require laboratory analysis of the sample on Earth, as planned under the Mars sample Return Campaign.\n\n\n### Kanban (development)\nKanban (Japanese: 看板, meaning signboard or billboard) is a  lean method to manage and improve work across human systems. This approach aims to manage work by balancing demands with available capacity, and by improving the handling of system-level bottlenecks. \nWork items are visualized to give participants a view of progress and process, from start to finish—usually via a kanban board. Work is pulled as capacity permits: members start work on an item only when there is a clear signal that there is capacity to do so.\nIn  knowledge work and in software development, the aim is to provide a visual process management system which aids decision-making about what, when, and how much to produce. The underlying kanban method originated in lean manufacturing, which was inspired by the Toyota Production System. It has its origin in the late 1940s when the Toyota automotive company implemented a production system called just-in-time, which had the objective of producing according to customer demand and identifying possible material shortages within the production line. But it was a team at Corbis that",
+   "sources": [
+    {
+     "title": "Wikipedia: Confidence of Life Detection Scale",
+     "url": "https://en.wikipedia.org/wiki/Confidence_of_Life_Detection_Scale"
+    },
+    {
+     "title": "Wikipedia: Kanban (development)",
+     "url": "https://en.wikipedia.org/wiki/Kanban_(development)"
+    }
+   ]
+  },
+  "outline": {
+   "title": "Beyond the Scale: Smarter Ways to Track Fitness Progress",
+   "logline": "Learn how to measure real improvement with proven frameworks from NASA and lean manufacturing, not just the bathroom scale.",
+   "source": "NASA CoLD scale paper (2021) and Kanban methodology literature",
+   "characters": [
+    {
+     "id": "coach",
+     "name": "Coach Alex",
+     "look": "mid‑30s, athletic build, short dark hair, friendly face, wearing a teal polo and dark jeans"
+    }
+   ],
+   "style_extra": "clean modern infographic palette, cool blues and warm oranges, minimal shadows",
+   "chapters": [
+    {
+     "title": "Weight Isn't Everything",
+     "summary": "The opening question: Why does the scale often mislead you? It explains the limits of weight as a sole metric and introduces the need for broader data.",
+     "key_points": [
+      "Weight fluctuates daily due to water, food, and hormones",
+      "Body composition changes can be hidden",
+      "Relying only on the number can demotivate"
+     ],
+     "words": 215
+    },
+    {
+     "title": "What to Measure?",
+     "summary": "Explores concrete, observable markers of progress: strength, endurance, body measurements, energy levels, and recovery quality.",
+     "key_points": [
+      "Reps, load, and time under tension",
+      "Circumference changes (waist, hips, limbs)",
+      "Sleep quality and perceived effort"
+     ],
+     "words": 210
+    },
+    {
+     "title": "Confidence Scale Analogy",
+     "summary": "Uses NASA’s Confidence of Life Detection (CoLD) scale as a template for building fitness evidence step by step, from a possible signal to independent confirmation.",
+     "key_points": [
+      "Level 1: Notice a possible improvement (e.g., extra rep)",
+      "Level 2: Rule out external factors (nutrition, fatigue)",
+      "Level 3‑7: Gather independent data (different tests, repeat weeks) and confirm",
+      "Each level raises confidence without overstating"
+     ],
+     "words": 225
+    },
+    {
+     "title": "Kanban Your Gains",
+     "summary": "Introduces the Kanban board as a visual workflow for workouts, recovery, and metrics, turning abstract goals into pull‑based tasks.",
+     "key_points": [
+      "Columns: To‑Do, In‑Progress, Done",
+      "Limit work‑in‑progress to avoid overtraining",
+      "Visual cues highlight bottlenecks (e.g., sleep shortage)"
+     ],
+     "words": 210
+    },
+    {
+     "title": "Data Over Time",
+     "summary": "Shows how to plot the collected metrics, spot trends, and adjust variables. Emphasizes weekly averages and the value of consistency.",
+     "key_points": [
+      "Use simple line charts for reps, weight, and measurements",
+      "Look for upward trends across multiple indicators",
+      "Adjust training variables when progress plateaus"
+     ],
+     "words": 210
+    },
+    {
+     "title": "Avoiding Common Traps",
+     "summary": "Highlights typical mistakes—obsessing over a single metric, ignoring recovery, and misreading short‑term fluctuations.",
+     "key_points": [
+      "Don't treat one data point as proof",
+      "Balance intensity with rest",
+      "Cross‑check with multiple markers"
+     ],
+     "words": 210
+    },
+    {
+     "title": "Putting It All Together",
+     "summary": "Final question: How will you redesign your tracking system today? Recaps the CoLD‑inspired confidence ladder and Kanban board, then ends with the channel’s CTA.",
+     "key_points": [
+      "Combine a confidence ladder with a Kanban board",
+      "Review weekly, celebrate verified gains",
+      "Subscribe to build your body."
+     ],
+     "words": 215
+    }
+   ],
+   "shorts": [
+    {
+     "angle": "The scale lies",
+     "hook": "Your bathroom scale is cheating you."
+    },
+    {
+     "angle": "NASA’s alien‑life confidence scale applied to fitness",
+     "hook": "Scientists use a confidence scale to spot alien life—so can you track your gains."
+    },
+    {
+     "angle": "Kanban your workouts",
+     "hook": "Turn your training into a visual board and watch progress soar."
+    }
+   ],
+   "thumbnail": {
+    "visual": "A fit person standing on a bathroom scale while a translucent Kanban board with green checkmarks floats behind them; a faint alien‑life icon sits in a corner to hint at the CoLD analogy.",
+    "text": "Beyond the Scale",
+    "chars": [
+     "coach"
+    ]
+   }
+  },
+  "chapter_0": [
+   {
+    "text": "Your weight can swing a few pounds overnight. Why does the scale often mislead you?",
+    "visual": "Coach Alex standing beside a digital bathroom scale, hand on hip, looking at the display",
+    "environment": "Bright modern bathroom, daylight streaming through frosted window",
+    "composition": "medium shot, focus on scale display",
+    "chars": [
+     "coach"
+    ],
+    "camera": "push_in",
+    "delivery": "urgent",
+    "sfx": "none"
+   },
+   {
+    "text": "Every morning the number jumps because water, food, and hormones flood your system, shifting the reading without changing tissue.",
+    "visual": "Close-up of scale digits flashing, water droplets on a glass of water nearby",
+    "environment": "Same bathroom, countertop with glass of water and breakfast plate",
+    "composition": "close-up on digits, shallow depth of field",
+    "chars": [],
+    "camera": "tilt_up",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Eat salty chips and your body holds extra fluid; a single gram of sodium can add a half‑pound of water.",
+    "visual": "Coach Alex holding a bag of chips, a subtle water‑retention overlay on his abdomen",
+    "environment": "Kitchen island, morning light, snack bowl",
+    "composition": "over‑the‑shoulder view of chips, highlight on midsection",
+    "chars": [
+     "coach"
+    ],
+    "camera": "pan_left",
+    "delivery": "warm",
+    "sfx": "crunch"
+   },
+   {
+    "text": "During menstrual cycles, estrogen and progesterone cause retention, so women may see 2–3 lb spikes that disappear later.",
+    "visual": "Silhouette of a female figure with a soft wave indicating fluid shift",
+    "environment": "Neutral studio backdrop, soft pastel lighting",
+    "composition": "centered silhouette, gentle glow",
+    "chars": [],
+    "camera": "drift_right",
+    "delivery": "soft",
+    "sfx": "none"
+   },
+   {
+    "text": "But the scale hides what really changes—muscle, fat, bone—each with different density and metabolic impact.",
+    "visual": "3D anatomical model labeled muscle, fat, bone, each highlighted in different colors",
+    "environment": "Digital lab setting, dark background with spotlights on model",
+    "composition": "wide shot showing whole model",
+    "chars": [],
+    "camera": "pan_right",
+    "delivery": "intrigue",
+    "sfx": "whoosh"
+   },
+   {
+    "text": "If you lift weights, you may build a pound of muscle while shedding a pound of fat, leaving the number flat.",
+    "visual": "Coach Alex performing a dumbbell curl, muscle fibers highlighted on his arm",
+    "environment": "Home gym, early evening, soft overhead light",
+    "composition": "close-up on arm, muscles glowing",
+    "chars": [
+     "coach"
+    ],
+    "camera": "push_in",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "Muscle is denser than fat, so the same volume can weigh more; a tighter waist can hide extra pounds.",
+    "visual": "Side‑by‑side comparison of two torso silhouettes, one muscular, one fatty, same size but different shading",
+    "environment": "Digital split‑screen studio",
+    "composition": "balanced split view",
+    "chars": [],
+    "camera": "static",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Relying only on that flashing digit can sap motivation when progress feels invisible, even though your body is improving.",
+    "visual": "Coach Alex looking discouraged at scale, then smiling while pulling on a fitted shirt",
+    "environment": "Bedroom changing area, natural light",
+    "composition": "two panels: left scale, right shirt fit",
+    "chars": [
+     "coach"
+    ],
+    "camera": "drift_left",
+    "delivery": "soft",
+    "sfx": "none"
+   },
+   {
+    "text": "That’s why smarter athletes track body composition, strength gains, and how clothes fit—data that reflects true adaptation.",
+    "visual": "Dashboard graphic showing body‑fat percentage bar, a barbell weight, and a shirt size icon",
+    "environment": "Digital overlay on a neutral background",
+    "composition": "centered icons with labels",
+    "chars": [],
+    "camera": "static",
+    "delivery": "intrigue",
+    "sfx": "ding"
+   },
+   {
+    "text": "Ready to measure what really matters? In the next chapter we’ll reveal the key metrics beyond the scale.",
+    "visual": "Coach Alex pointing toward a glowing question mark beside a clipboard",
+    "environment": "Gym office space, afternoon sun through window",
+    "composition": "medium shot, focus on question mark",
+    "chars": [
+     "coach"
+    ],
+    "camera": "pull_out",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "Track weekly trends, not daily blips; a moving average smooths out water swings and shows the real direction.",
+    "visual": "Line graph on a tablet displaying a smooth upward trend despite daily fluctuations",
+    "environment": "Desk with laptop, coffee mug",
+    "composition": "close‑up on screen",
+    "chars": [],
+    "camera": "tilt_up",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Combine scale readings with a simple body‑fat test, and you’ll see hidden progress that keeps you moving forward.",
+    "visual": "Coach Alex holding a handheld body‑fat analyzer, smiling at the result screen",
+    "environment": "Gym corner, motivational posters on wall",
+    "composition": "medium shot, device screen visible",
+    "chars": [
+     "coach"
+    ],
+    "camera": "push_in",
+    "delivery": "warm",
+    "sfx": "none"
+   }
+  ]
+ }
 }
