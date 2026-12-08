@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.4-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-08T08:27:07+00:00] plan ready: 'Leg & Glute Power: The Best Lifts for Stronger Lower Body', 7 chapters, 83 scenes, 1523 words, 3 Shorts",
   "[2026-12-08T08:29:14+00:00] 73 images ready",
   "[2026-12-08T08:33:43+00:00] narration: 11.4 min at speed 1.00, 1523 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T09:16:41+00:00] restored saved work files from the previous run"
+  "[2026-12-08T09:16:41+00:00] restored saved work files from the previous run",
+  "[2026-12-08T09:31:08+00:00] long video rendered in 784s: 1920x1080, 11.4 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "849531228"
+  "work": "849731898",
+  "long": {
+   "file": "20261207-161956-bo-the-exercises-that-help-build-strong-long.mp4",
+   "asset": "849729803",
+   "sha256": "da1ac795c2a1768dae102091baa460b597db0f5bb0aecc2ea93ee74765e1ee87",
+   "duration": 687.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T09:18:05+00:00",
+ "updated": "2026-12-08T09:31:14+00:00",
  "plan": {
   "title": "Leg & Glute Power: The Best Lifts for Stronger Lower Body",
   "logline": "Discover which exercises fire your quads and glutes the most, how they work, and how to train them safely for real strength gains.",
@@ -1929,5 +1936,35 @@
    82
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Why Legs Matter"
+  ],
+  [
+   102.3,
+   "Squat Mechanics"
+  ],
+  [
+   195.9,
+   "Deadlift Power"
+  ],
+  [
+   285.0,
+   "Progressive Overload"
+  ],
+  [
+   375.5,
+   "Volume vs Intensity"
+  ],
+  [
+   470.0,
+   "Recovery Essentials"
+  ],
+  [
+   570.5,
+   "Putting It Together"
+  ]
+ ]
 }
