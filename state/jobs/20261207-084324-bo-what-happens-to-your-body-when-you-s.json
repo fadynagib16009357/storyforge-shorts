@@ -16,13 +16,11 @@
  "auto": false,
  "script": "used/20261207-084324-timeline-stop-exercising.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "waiting",
- "stage": "publish",
+ "status": "queued",
+ "stage": "images",
  "progress": 90,
- "detail": "9 Shorts already published today; the next one goes out Tue 14:00 UTC",
- "attempts": {
-  "publish": 0
- },
+ "detail": "Re-making from: Generating images",
+ "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
@@ -52,58 +50,19 @@
   "[2026-12-07T15:22:35+00:00] retry requested at stage publish",
   "[2026-12-07T18:14:41+00:00] restored saved work files from the previous run",
   "[2026-12-07T18:14:51+00:00] long video uploaded: https://youtu.be/Vn81cLpRlAY (public)",
-  "[2026-12-07T18:14:57+00:00] subtitles (CC) for the long video: uploaded"
+  "[2026-12-07T18:14:57+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-08T00:35:01+00:00] earlier uploads are deleted or replaced on YouTube; this redo will publish new videos",
+  "[2026-12-08T00:35:01+00:00] plan patched before redo: style/characters + 108 scene visuals",
+  "[2026-12-08T00:35:01+00:00] redo requested from images"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-short1.mp4",
-    "asset": "845990800",
-    "sha256": "7bc4c030f2318279d7f41ae052cd4b3b24b0eeec3e754844e0e23f2664470ebb",
-    "n": 1,
-    "duration": 50.7,
-    "title": "Stop Exercising and Your Blood Changes in Days"
-   },
-   {
-    "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-short2.mp4",
-    "asset": "845997641",
-    "sha256": "cd6df6ec75cd5edd7d5242f296ff7aaf8a01a35aba81328a43803664cde5fd4d",
-    "n": 2,
-    "duration": 50.4,
-    "title": "Why Strength Outlasts Stamina When You Stop"
-   },
-   {
-    "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-short3.mp4",
-    "asset": "846005339",
-    "sha256": "f56970ec62fcae0697500a96c7f1a001836d19f24f5b55fd49d5b1b43da2ffcd",
-    "n": 3,
-    "duration": 50.0,
-    "title": "What 10 Days Without Exercise Does to Blood Sugar"
-   }
-  ],
-  "work": "846006102",
-  "long": {
-   "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-long.mp4",
-   "asset": "845983167",
-   "sha256": "51616da19c7cc39ba09606f9b1399d744bb62be865d681f5611695317ff7c220",
-   "duration": 567.8
-  }
+  "shorts": [],
+  "work": "846006102"
  },
  "youtube": {
-  "shorts": [],
-  "long": {
-   "video_id": "Vn81cLpRlAY",
-   "url": "https://youtu.be/Vn81cLpRlAY",
-   "privacy": "public",
-   "requested": "public",
-   "uploaded_at": "2026-12-07T18:14:51+00:00",
-   "thumbnail": "set",
-   "comment_id": "Ugy2nKK74o6ZhYVaggJ4AaABAg",
-   "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "uploaded"
-  }
+  "shorts": []
  },
- "updated": "2026-12-07T18:14:57+00:00",
+ "updated": "2026-12-08T00:35:01+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Stop Exercising",
   "logline": "A timeline of detraining, from the first days to three months: your blood and blood-sugar control change first, your heart and mitochondria follow, and your strength holds on longest.",
@@ -112,8 +71,8 @@
   "characters": [
    {
     "id": "anatomy_model",
-    "name": "Athlete",
-    "look": "a fit, healthy, natural-looking adult athlete with realistic proportions, fully clothed in modest dark athletic wear, confident expression"
+    "name": "Anatomy model",
+    "look": "photorealistic 3D anatomical ecorche human figure, no face details, athletic build, muscles and organs glow red-orange when active, pure black background"
    }
   ],
   "chapters": [
@@ -122,91 +81,83 @@
     "scenes": [
      {
       "text": "You trained for months. Then life got busy, or you got hurt, or you just stopped. So what actually happens inside your body?",
-      "visual": "the athlete standing still after a run, legs, glutes and heart glowing red-orange and slowly dimming, a sleek modern gym at night with moody warm lighting",
+      "visual": "the anatomical figure standing still after a run, legs, glutes and heart glowing red-orange and slowly dimming",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "intrigue",
-      "sfx": "heartbeat",
-      "environment": "a sleek modern gym at night with moody warm lighting"
+      "sfx": "heartbeat"
      },
      {
       "text": "The answer is not what most people fear. You don't lose everything overnight. But some things start changing faster than you'd think.",
-      "visual": "the athlete in a relaxed standing pose, faint red-orange glow across the whole muscular system, a sleek modern gym at night with moody warm lighting",
+      "visual": "the figure in a relaxed standing pose, faint red-orange glow across the whole muscular system",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a sleek modern gym at night with moody warm lighting"
+      "sfx": "none"
      },
      {
       "text": "Here's the pattern the research keeps finding: your engine fades first, and your muscles hold on much longer.",
-      "visual": "split view: the heart and lungs glowing brightly on one side, thigh and chest muscles glowing steadily on the other, dark cinematic background with warm glow",
+      "visual": "split view: the heart and lungs glowing brightly on one side, thigh and chest muscles glowing steadily on the other",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_right",
       "delivery": "intrigue",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Think of it as two clocks, running at very different speeds inside the same body.",
-      "visual": "two glowing pulses in the athlete: a fast flicker in the chest, a slow steady glow in the thighs, a sleek modern gym at night with moody warm lighting",
+      "visual": "two glowing pulses in the figure: a fast flicker in the chest, a slow steady glow in the thighs",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_left",
       "delivery": "intrigue",
-      "sfx": "tick",
-      "environment": "a sleek modern gym at night with moody warm lighting"
+      "sfx": "tick"
      },
      {
       "text": "Stamina, blood volume and the tiny power plants in your cells react within days to weeks. Strength tends to stay for about a month.",
-      "visual": "close-up of the athlete's quadriceps glowing red-orange while thin blood vessels around it pulse and dim, a sleek modern gym at night with moody warm lighting",
+      "visual": "close-up of the figure's quadriceps glowing red-orange while thin blood vessels around it pulse and dim",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a sleek modern gym at night with moody warm lighting"
+      "sfx": "none"
      },
      {
       "text": "Most of what we know comes from athletes and recently trained people who stopped on purpose, for science.",
-      "visual": "a faint scan line passing over its body, dark cinematic background with warm glow",
+      "visual": "the figure seated on a black void, a faint scan line passing over its body",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_left",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "So the exact numbers vary a lot from person to person. Your training history, age and genetics all change the story.",
-      "visual": "several anatomical figures in a row, each glowing at a slightly different intensity, dark cinematic background with warm glow",
+      "visual": "several anatomical figures in a row, each glowing at a slightly different intensity",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "soft",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Let's follow the timeline, from the first quiet days to the moment you lace up again.",
-      "visual": "the athlete taking a first step forward in the dark, calves and hamstrings glowing softly, a sleek modern gym at night with moody warm lighting",
+      "visual": "the figure taking a first step forward in the dark, calves and hamstrings glowing softly",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "warm",
-      "sfx": "riser",
-      "environment": "a sleek modern gym at night with moody warm lighting"
+      "sfx": "riser"
      }
     ]
    },
@@ -215,102 +166,93 @@
     "scenes": [
      {
       "text": "The first change is in your blood, and it can start remarkably early.",
-      "visual": "macro view of a glowing artery with red blood cells flowing, dark cinematic background with warm glow",
+      "visual": "macro view of a glowing artery with red blood cells flowing, dark background",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "intrigue",
-      "sfx": "heartbeat",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "heartbeat"
      },
      {
       "text": "Training expands your plasma, the liquid part of the blood. It helps your heart fill and helps you shed heat.",
-      "visual": "the athlete's circulatory system lit in red, plasma shown as a pale shimmering stream inside vessels, a sunlit minimalist home studio with large windows",
+      "visual": "the figure's circulatory system lit in red, plasma shown as a pale shimmering stream inside vessels",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_right",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a sunlit minimalist home studio with large windows"
+      "sfx": "none"
      },
      {
       "text": "When you stop, reviews report that plasma volume may begin to fall within about two days.",
-      "visual": "the vessel network slowly dimming, flow thinning, a soft drone in the dark, dark cinematic background with warm glow",
+      "visual": "the vessel network slowly dimming, flow thinning, a soft drone in the dark",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "tense",
-      "sfx": "drone",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "drone"
      },
      {
       "text": "Over the following weeks, blood and plasma volume in trained athletes can drop by five to twelve percent.",
-      "visual": "a cross-section of a blood vessel narrowing slightly, glow fading from bright to dull, dark cinematic background with warm glow",
+      "visual": "a cross-section of a blood vessel narrowing slightly, glow fading from bright to dull",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Less blood volume means the heart has a little less to work with on every beat.",
-      "visual": "the heart glowing red-orange in the chest, its beat visibly softer, dark cinematic background with warm glow",
+      "visual": "the heart glowing red-orange in the chest, its beat visibly softer",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "heartbeat",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "heartbeat"
      },
      {
       "text": "Yet from the outside, nothing seems different. In one study, resting heart rate hadn't changed after ten days off.",
-      "visual": "the athlete sitting calmly, heart glowing at a slow steady rhythm, a sunlit minimalist home studio with large windows",
+      "visual": "the figure sitting calmly, heart glowing at a slow steady rhythm",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "heartbeat",
-      "environment": "a sunlit minimalist home studio with large windows"
+      "sfx": "heartbeat"
      },
      {
       "text": "Your muscles notice too. Their fuel, glycogen, starts to slide.",
-      "visual": "close-up of thigh muscle fibers glowing amber with small energy particles inside them, dark cinematic background with warm glow",
+      "visual": "close-up of thigh muscle fibers glowing amber with small energy particles inside them",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "intrigue",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "In one study of swimmers, muscle glycogen fell by about twenty percent within a week of stopping.",
-      "visual": "energy particles inside the muscle fibers fading one by one, dark cinematic background with warm glow",
+      "visual": "energy particles inside the muscle fibers fading one by one",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_left",
       "delivery": "calm",
-      "sfx": "tick",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "tick"
      },
      {
       "text": "And your blood sugar control shifts quietly in the background.",
-      "visual": "the athlete's liver and large leg muscles glowing softly, glucose shown as tiny golden dots in the bloodstream, a sunlit minimalist home studio with large windows",
+      "visual": "the figure's liver and large leg muscles glowing softly, glucose shown as tiny golden dots in the bloodstream",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "intrigue",
-      "sfx": "none",
-      "environment": "a sunlit minimalist home studio with large windows"
+      "sfx": "none"
      }
     ]
    },
@@ -319,91 +261,83 @@
     "scenes": [
      {
       "text": "Exercise makes your muscles very good at pulling sugar out of the blood. That skill fades quickly.",
-      "visual": "golden glucose particles flowing into glowing thigh muscles through tiny gateways in the cell wall, dark cinematic background with warm glow",
+      "visual": "golden glucose particles flowing into glowing thigh muscles through tiny gateways in the cell wall",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "A classic review describes insulin sensitivity for whole-body glucose uptake as decreasing rapidly with inactivity.",
-      "visual": "the gateways on the muscle cell surface closing slowly, glucose dots drifting past, dark cinematic background with warm glow",
+      "visual": "the gateways on the muscle cell surface closing slowly, glucose dots drifting past",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "tense",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Part of the reason is a protein called GLUT-4, the door that lets glucose into muscle cells.",
-      "visual": "macro render of a muscle cell membrane with glowing channel proteins, cool rim light, dark cinematic background with warm glow",
+      "visual": "macro render of a muscle cell membrane with glowing channel proteins, cool rim light",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_right",
       "delivery": "intrigue",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "After about six to ten days without training, studies measured GLUT-4 levels down by seventeen to thirty-three percent.",
-      "visual": "fewer glowing channels visible on the membrane surface, dark cinematic background with warm glow",
+      "visual": "fewer glowing channels visible on the membrane surface",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "tick",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "tick"
      },
      {
       "text": "A 2024 systematic review of forty-one studies in endurance athletes found the same short-term story: insulin sensitivity drops.",
-      "visual": "the athlete in a runner's stance, legs glowing red-orange, a soft scanning light sweeping across it, a dark premium gym with neon rim light",
+      "visual": "the figure in a runner's stance, legs glowing red-orange, a soft scanning light sweeping across it",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a dark premium gym with neon rim light"
+      "sfx": "none"
      },
      {
       "text": "Researchers have noted that these metabolic changes may begin within about ten days of stopping.",
-      "visual": "the athlete standing still, the glow in its legs settling to a steady low amber, a dark premium gym with neon rim light",
+      "visual": "the figure standing still, the glow in its legs settling to a steady low amber",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pan_right",
       "delivery": "soft",
-      "sfx": "none",
-      "environment": "a dark premium gym with neon rim light"
+      "sfx": "none"
      },
      {
       "text": "This matters even if you never cared about performance. Exercise helps manage blood sugar, and that benefit needs regular renewal.",
-      "visual": "the athlete walking slowly, hips and thighs glowing gently, golden dots moving into the muscles, a dark premium gym with neon rim light",
+      "visual": "the figure walking slowly, hips and thighs glowing gently, golden dots moving into the muscles",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_left",
       "delivery": "warm",
-      "sfx": "none",
-      "environment": "a dark premium gym with neon rim light"
+      "sfx": "none"
      },
      {
       "text": "Meanwhile, your strength? So far, almost untouched.",
-      "visual": "the athlete in a deep squat position, quadriceps and glutes glowing bright red-orange, a dark premium gym with neon rim light",
+      "visual": "the figure in a deep squat position, quadriceps and glutes glowing bright red-orange",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "intrigue",
-      "sfx": "whoosh",
-      "environment": "a dark premium gym with neon rim light"
+      "sfx": "whoosh"
      }
     ]
    },
@@ -412,168 +346,153 @@
     "scenes": [
      {
       "text": "By the second week, the heart starts to show the change in blood volume.",
-      "visual": "close-up of the glowing heart, chambers visible in cross-section, dark cinematic background with warm glow",
+      "visual": "close-up of the glowing heart, chambers visible in cross-section",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "intrigue",
-      "sfx": "heartbeat",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "heartbeat"
      },
      {
       "text": "One frequently cited experiment found that after twelve days off, stroke volume during exercise was about ten percent lower.",
-      "visual": "the heart pumping, each pulse of red blood slightly smaller than the last, dark cinematic background with warm glow",
+      "visual": "the heart pumping, each pulse of red blood slightly smaller than the last",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Stroke volume is how much blood the heart pushes out with each beat.",
-      "visual": "an animated pulse of blood leaving the left ventricle, highlighted in red-orange, dark cinematic background with warm glow",
+      "visual": "an animated pulse of blood leaving the left ventricle, highlighted in red-orange",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_right",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Across studies lasting twelve to twenty-one days, reviewers report stroke volume falls of ten to seventeen percent.",
-      "visual": "the heart's glow cycling between bright and dim, slower rhythm, dark cinematic background with warm glow",
+      "visual": "the heart's glow cycling between bright and dim, slower rhythm",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "tense",
-      "sfx": "heartbeat",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "heartbeat"
      },
      {
       "text": "To make up for it, the heart beats faster. Heart rate during exercise rises by roughly five to ten percent.",
-      "visual": "the athlete jogging in place, heart glowing brighter and pulsing quicker, an outdoor running track at golden hour",
+      "visual": "the figure jogging in place, heart glowing brighter and pulsing quicker",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "tense",
-      "sfx": "none",
-      "environment": "an outdoor running track at golden hour"
+      "sfx": "none"
      },
      {
       "text": "In that twelve-day experiment, maximum heart rate was about four percent higher. That rise tends to level off after two to three weeks.",
-      "visual": "the heart glowing faster, then settling into a steady quick rhythm, dark cinematic background with warm glow",
+      "visual": "the heart glowing faster, then settling into a steady quick rhythm",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Interestingly, resting heart rate in one study didn't change after ten days. The difference shows up when you push.",
-      "visual": "the athlete at rest beside the athlete running, only the running the athlete's heart racing, an outdoor running track at golden hour",
+      "visual": "the figure at rest beside the figure running, only the running figure's heart racing",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_left",
       "delivery": "intrigue",
-      "sfx": "none",
-      "environment": "an outdoor running track at golden hour"
+      "sfx": "none"
      },
      {
       "text": "Your cells' power plants are fading too. Mitochondria turn oxygen into usable energy.",
-      "visual": "macro render of glowing mitochondria inside a muscle fiber, warm orange light, dark cinematic background with warm glow",
+      "visual": "macro render of glowing mitochondria inside a muscle fiber, warm orange light",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Fewer working mitochondria means less oxygen turned into energy, and that is part of why the same run starts to feel harder.",
-      "visual": "the athlete jogging, thighs glowing less brightly, breath shown as faint pale mist, an outdoor running track at golden hour",
+      "visual": "the figure jogging, thighs glowing less brightly, breath shown as faint pale mist",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_right",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "an outdoor running track at golden hour"
+      "sfx": "none"
      },
      {
       "text": "A key mitochondrial enzyme, citrate synthase, has been measured twenty-five to forty-five percent lower after a short break.",
-      "visual": "the mitochondria glowing less intensely, several flickering, dark cinematic background with warm glow",
+      "visual": "the mitochondria glowing less intensely, several flickering",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "tense",
-      "sfx": "flicker",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "flicker"
      },
      {
       "text": "After three weeks off, mitochondrial energy production fell twelve to twenty-eight percent in one analysis.",
-      "visual": "the muscle fiber's internal glow dimming from orange to deep red, dark cinematic background with warm glow",
+      "visual": "the muscle fiber's internal glow dimming from orange to deep red",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "But here's the encouraging part: it was still thirty-seven to seventy percent above where those people started before training.",
-      "visual": "the muscle fiber's glow stabilizing, still clearly brighter than a grey untrained fiber beside it, dark cinematic background with warm glow",
+      "visual": "the muscle fiber's glow stabilizing, still clearly brighter than a grey untrained fiber beside it",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "warm",
-      "sfx": "chime",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "chime"
      },
      {
       "text": "And your strength? Two weeks off in strength-trained athletes produced no significant drop in squat or bench press.",
-      "visual": "the athlete lying on a bench in a pressing position, chest, shoulders and triceps glowing strongly, an outdoor running track at golden hour",
+      "visual": "the figure lying on a bench in a pressing position, chest, shoulders and triceps glowing strongly",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "warm",
-      "sfx": "none",
-      "environment": "an outdoor running track at golden hour"
+      "sfx": "none"
      },
      {
       "text": "There were small declines in eccentric force, the lowering part of a lift, of about eight to thirteen percent.",
-      "visual": "the athlete slowly lowering into a squat, quadriceps glowing slightly less intensely, an outdoor running track at golden hour",
+      "visual": "the figure slowly lowering into a squat, quadriceps glowing slightly less intensely",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_right",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "an outdoor running track at golden hour"
+      "sfx": "none"
      },
      {
       "text": "Fibre types didn't change over two to four weeks. Your muscles are more stubborn than your stamina.",
-      "visual": "cross-section of a muscle showing fibres in two glowing shades, unchanged, dark cinematic background with warm glow",
+      "visual": "cross-section of a muscle showing fibres in two glowing shades, unchanged",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "warm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      }
     ]
    },
@@ -582,47 +501,43 @@
     "scenes": [
      {
       "text": "Around one month in, the gap between engine and muscle becomes clear.",
-      "visual": "split composition: dim heart and lungs on one side, bright legs and back on the other, dark cinematic background with warm glow",
+      "visual": "split composition: dim heart and lungs on one side, bright legs and back on the other",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "intrigue",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Reviews say trained athletes who stop for less than four weeks lose roughly four to fourteen percent of their VO2max.",
-      "visual": "the athlete's lungs and heart glowing in rhythm, the glow fading a few shades, a city rooftop at sunrise",
+      "visual": "the figure's lungs and heart glowing in rhythm, the glow fading a few shades",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a city rooftop at sunrise"
+      "sfx": "none"
      },
      {
       "text": "VO2max is the maximum amount of oxygen your body can use, a core marker of endurance fitness.",
-      "visual": "oxygen shown as pale blue particles flowing from the lungs into glowing red muscles, dark cinematic background with warm glow",
+      "visual": "oxygen shown as pale blue particles flowing from the lungs into glowing red muscles",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_right",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "For people who had trained for only four to eight weeks, a two to four week break cost about three point six to six percent.",
-      "visual": "a newer, slimmer the athlete beside the athletic one, both glowing slightly dimmer, a city rooftop at sunrise",
+      "visual": "a newer, slimmer anatomical figure beside the athletic one, both glowing slightly dimmer",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_left",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a city rooftop at sunrise"
+      "sfx": "none"
      },
      {
       "text": "Here are the upper ends of those reported ranges side by side.",
@@ -650,47 +565,43 @@
      },
      {
       "text": "Why would fitter people lose more? Reviews describe the reductions as proportional to fitness level. There's simply more to lose.",
-      "visual": "the athletic the athlete's glow fading from very bright toward moderate, a less fit the athlete fading only slightly, a city rooftop at sunrise",
+      "visual": "the athletic figure's glow fading from very bright toward moderate, a less fit figure fading only slightly",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "intrigue",
-      "sfx": "none",
-      "environment": "a city rooftop at sunrise"
+      "sfx": "none"
      },
      {
       "text": "Researchers also found that gains from a short training block are completely lost after more than four weeks off.",
-      "visual": "the newer the athlete's glow returning to a dull neutral grey, a city rooftop at sunrise",
+      "visual": "the newer figure's glow returning to a dull neutral grey",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "soft",
-      "sfx": "none",
-      "environment": "a city rooftop at sunrise"
+      "sfx": "none"
      },
      {
       "text": "In other words, if you only trained for a couple of months, a long enough break can bring your endurance back near where you began.",
-      "visual": "the newer the athlete standing beside a grey untrained silhouette, both glowing at the same low level, a city rooftop at sunrise",
+      "visual": "the newer figure standing beside a grey untrained silhouette, both glowing at the same low level",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_left",
       "delivery": "soft",
-      "sfx": "none",
-      "environment": "a city rooftop at sunrise"
+      "sfx": "none"
      },
      {
       "text": "Maximal cardiac output, the most blood the heart can move each minute, fell about eight percent after twenty-one days.",
-      "visual": "the heart in cross-section, blood flow lines thinning, dark cinematic background with warm glow",
+      "visual": "the heart in cross-section, blood flow lines thinning",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Here's how those cardiovascular drops compare at the top of their reported ranges.",
@@ -720,36 +631,33 @@
      },
      {
       "text": "Blood pressure may follow a similar path. In one study, the blood pressure benefits of eight weeks of training disappeared within four weeks.",
-      "visual": "the athlete's arteries glowing red, pulse waves travelling along them, a city rooftop at sunrise",
+      "visual": "the figure's arteries glowing red, pulse waves travelling along them",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_right",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a city rooftop at sunrise"
+      "sfx": "none"
      },
      {
       "text": "And in endurance tests, time to exhaustion was four to twenty-five percent shorter after detraining.",
-      "visual": "the athlete running on a dark treadmill, legs glowing, slowing earlier than before, a city rooftop at sunrise",
+      "visual": "the figure running on a dark treadmill, legs glowing, slowing earlier than before",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "tense",
-      "sfx": "footsteps",
-      "environment": "a city rooftop at sunrise"
+      "sfx": "footsteps"
      },
      {
       "text": "Strength, meanwhile, tends to hold. A major review states strength is generally retained for up to four weeks of inactivity.",
-      "visual": "the athlete in a deadlift position, back, glutes and hamstrings glowing bright red-orange, a city rooftop at sunrise",
+      "visual": "the figure in a deadlift position, back, glutes and hamstrings glowing bright red-orange",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "warm",
-      "sfx": "chime",
-      "environment": "a city rooftop at sunrise"
+      "sfx": "chime"
      }
     ]
    },
@@ -758,69 +666,63 @@
     "scenes": [
      {
       "text": "Go beyond a month and the slower systems start to follow.",
-      "visual": "the athlete standing in dim light, the muscle glow slowly losing intensity, a green park path in soft morning light",
+      "visual": "the figure standing in dim light, the muscle glow slowly losing intensity",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "calm",
-      "sfx": "drone",
-      "environment": "a green park path in soft morning light"
+      "sfx": "drone"
      },
      {
       "text": "Capillaries, the tiny vessels that feed muscle, have been reported to decline after about four to eight weeks.",
-      "visual": "macro view of a dense web of capillaries around muscle fibres, some fading out, dark cinematic background with warm glow",
+      "visual": "macro view of a dense web of capillaries around muscle fibres, some fading out",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "The response varies. In some athletes capillary density fell, while in others it didn't change at all.",
-      "visual": "three muscle cross-sections side by side with slightly different capillary webs, dark cinematic background with warm glow",
+      "visual": "three muscle cross-sections side by side with slightly different capillary webs",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pan_right",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Yet in athletes, capillary density stayed about fifty percent above sedentary people in one review. Years of training leave a mark.",
-      "visual": "two muscle cross-sections side by side, one with a richer glowing capillary web, dark cinematic background with warm glow",
+      "visual": "two muscle cross-sections side by side, one with a richer glowing capillary web",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_right",
       "delivery": "warm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Strength begins to slip too. One study measured isometric force about seven point five percent lower after eight weeks.",
-      "visual": "the athlete pushing against an invisible wall, chest and arms glowing a little less brightly, a green park path in soft morning light",
+      "visual": "the figure pushing against an invisible wall, chest and arms glowing a little less brightly",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a green park path in soft morning light"
+      "sfx": "none"
      },
      {
       "text": "Another reported roughly twelve percent strength loss after eight weeks.",
-      "visual": "the athlete gripping a bar overhead, shoulders glowing at moderate intensity, a green park path in soft morning light",
+      "visual": "the figure gripping a bar overhead, shoulders glowing at moderate intensity",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a green park path in soft morning light"
+      "sfx": "none"
      },
      {
       "text": "Here are those strength numbers together. They come from different studies and different tests, so treat them as rough signposts.",
@@ -850,36 +752,33 @@
      },
      {
       "text": "Muscle fibre size changed later. In one study, fibre area had decreased after twelve weeks of detraining.",
-      "visual": "a muscle fibre cross-section shrinking slightly, glow cooling to deep red, dark cinematic background with warm glow",
+      "visual": "a muscle fibre cross-section shrinking slightly, glow cooling to deep red",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "soft",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Your lactate threshold also drops, but in trained people it stays above untrained values.",
-      "visual": "the athlete running, legs glowing, a faint haze around the thighs showing fatigue building, a green park path in soft morning light",
+      "visual": "the figure running, legs glowing, a faint haze around the thighs showing fatigue building",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_left",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a green park path in soft morning light"
+      "sfx": "none"
      },
      {
       "text": "Notice the theme. Nothing returns all the way to zero quickly. Training leaves a reserve.",
-      "visual": "the athlete's whole body glowing softly but steadily, like embers, a green park path in soft morning light",
+      "visual": "the figure's whole body glowing softly but steadily, like embers",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "warm",
-      "sfx": "none",
-      "environment": "a green park path in soft morning light"
+      "sfx": "none"
      }
     ]
    },
@@ -888,157 +787,143 @@
     "scenes": [
      {
       "text": "None of this means your fitness has vanished. It means your body is adjusting to what you now ask of it.",
-      "visual": "the athlete standing tall, glow balanced evenly across heart, lungs and legs, a high-end boutique gym with warm wood and black steel",
+      "visual": "the figure standing tall, glow balanced evenly across heart, lungs and legs",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "warm",
-      "sfx": "none",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "none"
      },
      {
       "text": "Now the good news. Short breaks are less dramatic than they feel.",
-      "visual": "the athlete stretching its arms overhead, lats and shoulders lighting up, a high-end boutique gym with warm wood and black steel",
+      "visual": "the figure stretching its arms overhead, lats and shoulders lighting up",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "warm",
-      "sfx": "riser",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "riser"
      },
      {
       "text": "A major review notes endurance performance is readily maintained for at least two weeks in recently trained people.",
-      "visual": "the athlete walking briskly, calves and quads glowing steadily, a high-end boutique gym with warm wood and black steel",
+      "visual": "the figure walking briskly, calves and quads glowing steadily",
       "chars": [
        "anatomy_model"
       ],
       "camera": "drift_right",
       "delivery": "warm",
-      "sfx": "none",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "none"
      },
      {
       "text": "And doing a little helps a lot. The 2024 review found that a partial reduction in training may help mitigate drastic losses.",
-      "visual": "the athlete doing an easy cycling motion, thighs glowing red-orange, a high-end boutique gym with warm wood and black steel",
+      "visual": "the figure doing an easy cycling motion, thighs glowing red-orange",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "none"
      },
      {
       "text": "In one study, twenty-one days of reduced training, three days a week, seemed to counteract detraining.",
-      "visual": "the athlete performing a bodyweight squat, glutes and quads glowing brightly, a high-end boutique gym with warm wood and black steel",
+      "visual": "the figure performing a bodyweight squat, glutes and quads glowing brightly",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "warm",
-      "sfx": "none",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "none"
      },
      {
       "text": "That suggests the real enemy isn't a lighter week. It's stopping completely for a long time.",
-      "visual": "legs glowing a calm red-orange, dark cinematic background with warm glow",
+      "visual": "the figure walking steadily through darkness, legs glowing a calm red-orange",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "Coming back after a long break also works. In a classic bed-rest study, people spent twenty days lying down.",
-      "visual": "the athlete lying flat on a dark surface, muscle glow dimmed to a faint red, a high-end boutique gym with warm wood and black steel",
+      "visual": "the figure lying flat on a dark surface, muscle glow dimmed to a faint red",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "soft",
-      "sfx": "none",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "none"
      },
      {
       "text": "Their VO2max, cardiac output and blood volume recovered within a few days to fifty-five days of training again. Trained people took longer.",
-      "visual": "the athlete rising from lying to standing, the glow returning across heart, lungs and legs, a high-end boutique gym with warm wood and black steel",
+      "visual": "the figure rising from lying to standing, the glow returning across heart, lungs and legs",
       "chars": [
        "anatomy_model"
       ],
       "camera": "tilt_up",
       "delivery": "warm",
-      "sfx": "riser",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "riser"
      },
      {
       "text": "Heart and blood values may come back within days, while the muscles' oxygen machinery can take longer.",
-      "visual": "the heart glowing bright quickly, then the leg muscles gradually brightening, dark cinematic background with warm glow",
+      "visual": "the heart glowing bright quickly, then the leg muscles gradually brightening",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "none"
      },
      {
       "text": "So what can stopping exercise not do? It can't erase your training history overnight.",
-      "visual": "the athlete in a confident standing pose, faint glowing traces across all major muscles, a high-end boutique gym with warm wood and black steel",
+      "visual": "the figure in a confident standing pose, faint glowing traces across all major muscles",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "warm",
-      "sfx": "none",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "none"
      },
      {
       "text": "Many of the adaptations you built leave a reserve, and the research on retraining shows the body is ready to respond again.",
-      "visual": "faint glowing pathways across the athlete's muscles brightening one by one, a high-end boutique gym with warm wood and black steel",
+      "visual": "faint glowing pathways across the figure's muscles brightening one by one",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "warm",
-      "sfx": "chime",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "chime"
      },
      {
       "text": "And what can't a short break fix? Lost habits. The biology often bounces back faster than the routine does.",
-      "visual": "the athlete taking a first jogging stride forward, legs glowing brightly again, a high-end boutique gym with warm wood and black steel",
+      "visual": "the figure taking a first jogging stride forward, legs glowing brightly again",
       "chars": [
        "anatomy_model"
       ],
       "camera": "push_in",
       "delivery": "warm",
-      "sfx": "whoosh",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "whoosh"
      },
      {
       "text": "Results depend on training history, age, genetics, sleep, nutrition and how long you stopped. This is education, not medical advice.",
-      "visual": "the athlete in a calm neutral pose, soft even glow, a high-end boutique gym with warm wood and black steel",
+      "visual": "the figure in a calm neutral pose, soft even glow",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "calm",
-      "sfx": "none",
-      "environment": "a high-end boutique gym with warm wood and black steel"
+      "sfx": "none"
      },
      {
       "text": "Now over to you: what's the longest break you've taken from training, and what came back first?",
-      "visual": "glowing legs and heart pulsing steadily, dark cinematic background with warm glow",
+      "visual": "the figure walking away into darkness, glowing legs and heart pulsing steadily",
       "chars": [
        "anatomy_model"
       ],
       "camera": "pull_out",
       "delivery": "warm",
-      "sfx": "heartbeat",
-      "environment": "dark cinematic background with warm glow"
+      "sfx": "heartbeat"
      }
     ]
    }
@@ -1063,7 +948,7 @@
    }
   ],
   "thumbnail": {
-   "visual": "the athlete split down the middle: one half glowing bright red-orange, the other half dimmed to grey, fit athlete in athletic wear, glowing red-orange x-ray muscle overlay, dark premium gym, dramatic warm rim light",
+   "visual": "the anatomical figure split down the middle: one half glowing bright red-orange, the other half dimmed to grey, pure black background",
    "text": "WHEN YOU STOP",
    "chars": [
     "anatomy_model"
@@ -1540,7 +1425,7 @@
    "pinned_comment": "What's the longest break you've taken from training, and what came back first: your strength or your stamina?",
    "playlist": "What Happens If..."
   },
-  "style": "cinematic photorealistic fitness photography, real fit athletic person fully clothed in modest modern athletic wear, dramatic warm key light with teal shadows, shallow depth of field, 85mm lens, crisp detail, subtle glowing red-orange x-ray overlay on the working muscles, premium sports-commercial look, no text, no logos",
+  "style": "photorealistic 3D anatomical render, muscular ecorche human figure, active muscles glowing red-orange, pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos",
   "voice": "am_fenrir",
   "mood": "energy",
   "warnings": [],
@@ -1555,85 +1440,6 @@
    "long_044.jpg",
    "long_049.jpg",
    "long_059.jpg"
-  ],
-  "img_map": [
-   0,
-   1,
-   2,
-   3,
-   3,
-   5,
-   6,
-   7,
-   8,
-   8,
-   10,
-   11,
-   12,
-   12,
-   14,
-   15,
-   16,
-   17,
-   17,
-   19,
-   20,
-   21,
-   21,
-   23,
-   24,
-   25,
-   26,
-   26,
-   28,
-   29,
-   30,
-   30,
-   32,
-   33,
-   34,
-   35,
-   35,
-   37,
-   38,
-   39,
-   39,
-   41,
-   42,
-   43,
-   44,
-   44,
-   46,
-   47,
-   48,
-   49,
-   50,
-   51,
-   52,
-   53,
-   53,
-   55,
-   56,
-   57,
-   57,
-   59,
-   60,
-   61,
-   62,
-   62,
-   64,
-   65,
-   66,
-   66,
-   68,
-   69,
-   70,
-   71,
-   71,
-   73,
-   73,
-   73,
-   76
   ]
  },
  "tts_engine": "kokoro",
@@ -1678,72 +1484,9 @@
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
  "redo_narration": true,
- "qa": {
-  "checked": "2026-12-07T14:49:47+00:00",
-  "long": [],
-  "shorts": {
-   "1": [],
-   "2": [],
-   "3": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-long.mp4",
-   "title": "What Happens to Your Body When You Stop Exercising",
-   "description": "What really happens when you stop training? Following the research on detraining, we go from the first days to three months: blood volume and blood-sugar control change first, the heart and mitochondria follow, and strength holds on longest. Educational only, not medical advice.\n\nChapters\n00:00 The Last Workout\n01:01 First Days\n01:56 The First Week to Ten Days\n02:58 Weeks Two and Three\n04:52 Week Four\n06:29 Weeks Four to Twelve\n07:40 Coming Back\n\nSources\n• Barbieri et al. 2024, Frontiers in Physiology: detraining in endurance athletes, systematic review — https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2023.1334766/full\n• Girardi et al. 2020, Detraining Effects Prevention: A New Rising Challenge for Athletes — https://pmc.ncbi.nlm.nih.gov/articles/PMC7593778\n• Mujika & Padilla 2000, Detraining: Loss of Training-Induced Physiological and Performance Adaptations. Part I — https://runpanel.co.il/wp-content/uploads/2023/08/Detraining-Loss-of-Training-Induced-Physiological-and-Performance-Adaptations.-Part-I.pdf\n• Mujika & Padilla 2001, Cardiorespiratory and metabolic characteristics of detraining in humans — https://www.researchgate.net/publication/12080574_Cardiorespiratory_and_metabolic_characteristics_of_detraining_in_humans\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#Fitness #ExerciseScience #HumanBody",
-   "tags": "what happens when you stop exercising, detraining, stop working out, losing fitness, vo2max, muscle loss, strength loss, insulin sensitivity, exercise science, fitness break, how fast do you lose muscle, human body, fitness, workout, muscle, anatomy, health",
-   "thumbnail": "state/jobs/20261207-084324-bo-what-happens-to-your-body-when-you-s/thumb.jpg",
-   "titles": [
-    "What Happens to Your Body When You Stop Exercising",
-    "Stop Working Out: What Fades First (and What Stays)",
-    "The Detraining Timeline: Days, Weeks and Months"
-   ],
-   "pinned_comment": "What's the longest break you've taken from training, and what came back first: your strength or your stamina?",
-   "playlist": "What Happens If..."
-  },
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-short1.mp4",
-    "title": "Stop Exercising and Your Blood Changes in Days",
-    "description": "Stop exercising, and your blood can start changing within two days.\n\n▶ Full video: What Happens to Your Body When You Stop Exercising\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Fitness #ExerciseScience",
-    "titles": [
-     "Stop Exercising and Your Blood Changes in Days",
-     "What 2 Days Off Does to Your Blood",
-     "Your Blood Notices When You Stop Training"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Stop Exercising”."
-   },
-   {
-    "n": 2,
-    "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-short2.mp4",
-    "title": "Why Strength Outlasts Stamina When You Stop",
-    "description": "Your strength is more stubborn than your stamina.\n\n▶ Full video: What Happens to Your Body When You Stop Exercising\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #StrengthTraining #Fitness",
-    "titles": [
-     "Why Strength Outlasts Stamina When You Stop",
-     "How Long Does Strength Last After You Quit?",
-     "Your Muscles Remember Longer Than Your Lungs"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Stop Exercising”."
-   },
-   {
-    "n": 3,
-    "file": "20261207-084324-bo-what-happens-to-your-body-when-you-s-short3.mp4",
-    "title": "What 10 Days Without Exercise Does to Blood Sugar",
-    "description": "The first thing to fade might be your blood sugar control.\n\n▶ Full video: What Happens to Your Body When You Stop Exercising\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Health #ExerciseScience",
-    "titles": [
-     "What 10 Days Without Exercise Does to Blood Sugar",
-     "Your Muscles Forget This First",
-     "Skip the Gym, and This Fades Fast"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Stop Exercising”."
-   }
-  ]
- },
- "retry_after": "2026-12-08T14:00:00+00:00"
+ "retry_after": "2026-12-08T14:00:00+00:00",
+ "replaced_uploads": [
+  "Vn81cLpRlAY"
+ ],
+ "wipe_images": true
 }

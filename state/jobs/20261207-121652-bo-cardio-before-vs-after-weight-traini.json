@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "done",
- "stage": "done",
+ "status": "queued",
+ "stage": "images",
  "progress": 100,
- "detail": "Finished — see the related-video step for each Short",
+ "detail": "Re-making from: Generating images",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -60,96 +60,19 @@
   "[2026-12-07T19:06:59+00:00] copy 20261207-121652-bi-cardio-before-vs-after-weight-traini created for Bible Chronicles",
   "[2026-12-07T19:12:26+00:00] restored saved work files from the previous run",
   "[2026-12-07T19:12:30+00:00] publishing verified: QIWrwDHxPh8=public, 0VOoXP5QyJE=public, dA3FF6ea3-4=public",
-  "[2026-12-07T19:12:30+00:00] job finished"
+  "[2026-12-07T19:12:30+00:00] job finished",
+  "[2026-12-08T00:35:01+00:00] earlier uploads are deleted or replaced on YouTube; this redo will publish new videos",
+  "[2026-12-08T00:35:01+00:00] plan patched before redo: style/characters + 95 scene visuals",
+  "[2026-12-08T00:35:01+00:00] redo requested from images"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-short1.mp4",
-    "asset": "846989375",
-    "sha256": "76e279e0731b08592686fb12741759c6bef19228858458676a09051b09a0f034",
-    "n": 1,
-    "duration": 51.2,
-    "title": "Why Cardio First Makes You Weaker"
-   },
-   {
-    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-short2.mp4",
-    "asset": "846993861",
-    "sha256": "c442d16b93c0063bc810504a0685c639e4c6150d08f3952e4f92763e14efd0c9",
-    "n": 2,
-    "duration": 38.5,
-    "title": "Break Your Plateau By Flipping This"
-   }
-  ],
-  "work": "846994432",
-  "long": {
-   "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-long.mp4",
-   "asset": "846981433",
-   "sha256": "af8a95fe468d88ee2f4fe931ed893585251669adaba9ed497729340f604c043e",
-   "duration": 584.3
-  }
+  "shorts": [],
+  "work": "846994432"
  },
  "youtube": {
-  "shorts": [
-   {
-    "n": 1,
-    "video_id": "0VOoXP5QyJE",
-    "url": "https://youtube.com/shorts/0VOoXP5QyJE",
-    "privacy": "public",
-    "uploaded_at": "2026-12-07T19:06:55+00:00",
-    "title": "Why Cardio First Makes You Weaker",
-    "related": {
-     "status": "manual_required",
-     "short_id": "0VOoXP5QyJE",
-     "long_id": "QIWrwDHxPh8",
-     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0VOoXP5QyJE/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/QIWrwDHxPh8) → Save.",
-     "doc": "https://support.google.com/youtube/answer/14075157"
-    },
-    "playlist": "Muscle Science",
-    "comment_id": "UgyGMaiWldmG52iOLzN4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "processed",
-    "views": 0,
-    "is_short": true
-   },
-   {
-    "n": 2,
-    "video_id": "dA3FF6ea3-4",
-    "url": "https://youtube.com/shorts/dA3FF6ea3-4",
-    "privacy": "public",
-    "uploaded_at": "2026-12-07T19:06:58+00:00",
-    "title": "Break Your Plateau By Flipping This",
-    "related": {
-     "status": "manual_required",
-     "short_id": "dA3FF6ea3-4",
-     "long_id": "QIWrwDHxPh8",
-     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dA3FF6ea3-4/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/QIWrwDHxPh8) → Save.",
-     "doc": "https://support.google.com/youtube/answer/14075157"
-    },
-    "playlist": "Muscle Science",
-    "comment_id": "UgwOkdc8bTVMypbWd_h4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "processed",
-    "views": 0,
-    "is_short": true
-   }
-  ],
-  "long": {
-   "video_id": "QIWrwDHxPh8",
-   "url": "https://youtu.be/QIWrwDHxPh8",
-   "privacy": "public",
-   "requested": "public",
-   "uploaded_at": "2026-12-07T19:06:48+00:00",
-   "thumbnail": "set",
-   "playlist": "Muscle Science",
-   "comment_id": "UgwpxCQhKOhGc8za3kt4AaABAg",
-   "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "uploaded",
-   "upload_status": "processed",
-   "views": 0
-  }
+  "shorts": []
  },
- "updated": "2026-12-07T19:12:30+00:00",
+ "updated": "2026-12-08T00:35:01+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
@@ -157,8 +80,8 @@
   "characters": [
    {
     "id": "anatomy_model",
-    "name": "Athlete",
-    "look": "a fit, healthy, natural-looking adult athlete with realistic proportions, fully clothed in modest dark athletic wear, confident expression"
+    "name": "Anatomy Model",
+    "look": "gender‑neutral adult, athletic build, short dark hair, neutral gray gym shirt, black leggings; muscles highlighted in bright colors when active"
    }
   ],
   "style_extra": "clean digital illustration, neutral studio lighting, subtle cool‑blue palette",
@@ -170,8 +93,8 @@
       "text": "Your strength output drops instantly when you run before you lift.",
       "scripture": "",
       "intro": "",
-      "visual": "A cinematic close-up of the athlete standing in a focused boxing stance inside a dimly lit gym, dramatic shadows framing the face, Boxing gym, a sleek modern gym at night with moody warm lighting",
-      "environment": "a sleek modern gym at night with moody warm lighting",
+      "visual": "A cinematic close-up of the anatomy_model standing in a focused boxing stance inside a dimly lit gym, dramatic shadows framing the face., Boxing gym, evening, moody low-key lighting.",
+      "environment": "Boxing gym, evening, moody low-key lighting.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -184,8 +107,8 @@
       "text": "Studies show that exercise sequence profoundly alters how your muscles adapt to training.",
       "scripture": "",
       "intro": "",
-      "visual": "A medium shot of the athlete holding athletic wraps, standing near a heavy bag in a quiet training hall, Training facility, a sleek modern gym at night with moody warm lighting",
-      "environment": "a sleek modern gym at night with moody warm lighting",
+      "visual": "A medium shot of the anatomy_model holding athletic wraps, standing near a heavy bag in a quiet training hall., Training facility, clean industrial interior.",
+      "environment": "Training facility, clean industrial interior.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -198,8 +121,8 @@
       "text": "Cardio and weight training trigger competing cellular pathways when performed in the same session.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete shadowboxing with controlled precision, muscles flexing under a neutral gray gym shirt, Gym floor, a sleek modern gym at night with moody warm lighting, wide establishing shot",
-      "environment": "a sleek modern gym at night with moody warm lighting",
+      "visual": "The anatomy_model shadowboxing with controlled precision, muscles flexing under a neutral gray gym shirt., Gym floor, bright overhead spotlights., wide establishing shot",
+      "environment": "Gym floor, bright overhead spotlights.",
       "composition": "wide establishing shot",
       "chars": [
        "anatomy_model"
@@ -212,8 +135,8 @@
       "text": "Understanding these physiological demands helps you optimize your daily workout structure.",
       "scripture": "",
       "intro": "",
-      "visual": "A close-up of the athlete performing a plank, highlighting core stability and shoulder engagement, Gym mat, a sleek modern gym at night with moody warm lighting",
-      "environment": "a sleek modern gym at night with moody warm lighting",
+      "visual": "A close-up of the anatomy_model performing a plank, highlighting core stability and shoulder engagement., Gym mat, clean minimalist background.",
+      "environment": "Gym mat, clean minimalist background.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -226,8 +149,8 @@
       "text": "Let us examine what happens inside your body when you change workout order.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete adjusting resistance bands, muscles highlighted to show tension and load, Training room, a sleek modern gym at night with moody warm lighting, medium shot",
-      "environment": "a sleek modern gym at night with moody warm lighting",
+      "visual": "The anatomy_model adjusting resistance bands, muscles highlighted to show tension and load., Training room, daylight through large windows., medium shot",
+      "environment": "Training room, daylight through large windows.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -240,8 +163,8 @@
       "text": "How should you prioritize cardio and weight work in your daily sessions?",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete pausing near a treadmill and a barbell rack, looking thoughtfully toward the equipment, Gym floor, a sleek modern gym at night with moody warm lighting, medium shot",
-      "environment": "a sleek modern gym at night with moody warm lighting",
+      "visual": "The anatomy_model pausing near a treadmill and a barbell rack, looking thoughtfully toward the equipment., Gym floor, neutral lighting., medium shot",
+      "environment": "Gym floor, neutral lighting.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -254,8 +177,8 @@
       "text": "Does the sequence of your workout fundamentally shift how muscles signal growth, or merely affect short‑term performance during the following session?",
       "scripture": "",
       "intro": "",
-      "visual": "A side profile of the athlete examining foot placement next to weight plates on the floor, Gym floor, low-angle lighting, a sleek modern gym at night with moody warm lighting, low angle",
-      "environment": "a sleek modern gym at night with moody warm lighting",
+      "visual": "A side profile of the anatomy_model examining foot placement next to weight plates on the floor., Gym floor, low-angle lighting., low angle",
+      "environment": "Gym floor, low-angle lighting.",
       "composition": "low angle",
       "chars": [
        "anatomy_model"
@@ -268,8 +191,8 @@
       "text": "Should you run first to deplete energy stores, or lift while muscles are fresh to preserve maximal strength for optimal gains?",
       "scripture": "",
       "intro": "",
-      "visual": "A split composition showing a treadmill on one side and a barbell rack on the other in an empty gym, Modern gym, clean lighting, dark cinematic background with warm glow, wide shot",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "A split composition showing a treadmill on one side and a barbell rack on the other in an empty gym., Modern gym, clean lighting., wide shot",
+      "environment": "Modern gym, clean lighting.",
       "composition": "wide shot",
       "chars": [],
       "camera": "pan_left",
@@ -280,8 +203,8 @@
       "text": "Science outlines three energy systems—phosphagen, glycolytic, and oxidative—each dominating at different exercise intensities.",
       "scripture": "",
       "intro": "",
-      "visual": "A close-up of the athlete checking a smartwatch, tracking physiological metrics, Gym interior, a sleek modern gym at night with moody warm lighting",
-      "environment": "a sleek modern gym at night with moody warm lighting",
+      "visual": "A close-up of the anatomy_model checking a smartwatch, tracking physiological metrics., Gym interior, soft natural light.",
+      "environment": "Gym interior, soft natural light.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -294,8 +217,8 @@
       "text": "Now, examine the cascade triggered by cardio first: glycogen depletion, hormonal shifts, and their impact on subsequent strength performance in training.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete stepping onto a treadmill, pressing start as the console lights up, Cardio zone, a sleek modern gym at night with moody warm lighting, medium shot",
-      "environment": "a sleek modern gym at night with moody warm lighting",
+      "visual": "The anatomy_model stepping onto a treadmill, pressing start as the console lights up., Cardio zone, modern gym, evening., medium shot",
+      "environment": "Cardio zone, modern gym, evening.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -312,8 +235,8 @@
      {
       "text": "Cardio first? We ask: Does doing cardio before lifting hurt your strength? Let's look at the immediate physiological responses.",
       "intro": "Cardio First?",
-      "visual": "A wide shot of the athlete running on a treadmill in a gym, with leg muscles glowing red, Bright modern gym, a sunlit minimalist home studio with large windows, wide establishing shot",
-      "environment": "a sunlit minimalist home studio with large windows",
+      "visual": "A wide shot of anatomy_model running on a treadmill in a gym, with leg muscles glowing red., Bright modern gym, daytime, indoor lighting., wide establishing shot",
+      "environment": "Bright modern gym, daytime, indoor lighting.",
       "composition": "wide establishing shot",
       "chars": [
        "anatomy_model"
@@ -325,8 +248,8 @@
      {
       "text": "When you start your workout with sustained aerobic exercise, your body immediately shifts blood flow away from the upper body.",
       "intro": "",
-      "visual": "A close-up cross-section view showing blood vessels dilating in the legs of the athlete, medical lighting, a sunlit minimalist home studio with large windows",
-      "environment": "a sunlit minimalist home studio with large windows",
+      "visual": "A close-up cross-section view showing blood vessels dilating in the legs of anatomy_model., Abstract dark background, medical lighting.",
+      "environment": "Abstract dark background, medical lighting.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -338,8 +261,8 @@
      {
       "text": "Circulating blood rushes directly to your working leg muscles and skin to dissipate heat and deliver oxygen.",
       "intro": "",
-      "visual": "A medium shot of the athlete on a stationary bike, leg muscles highlighted in glowing red veins, Gym interior, a sunlit minimalist home studio with large windows",
-      "environment": "a sunlit minimalist home studio with large windows",
+      "visual": "A medium shot of anatomy_model on a stationary bike, leg muscles highlighted in glowing red veins., Gym interior, daytime.",
+      "environment": "Gym interior, daytime.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -351,8 +274,8 @@
      {
       "text": "This redistribution means less available cardiac output and local blood supply when you later move to upper body lifts.",
       "intro": "",
-      "visual": "An over-the-shoulder view of the athlete standing near a barbell, looking tired, Gym floor, a sunlit minimalist home studio with large windows",
-      "environment": "a sunlit minimalist home studio with large windows",
+      "visual": "An over-the-shoulder view of anatomy_model standing near a barbell, looking tired., Gym floor, daytime.",
+      "environment": "Gym floor, daytime.",
       "composition": "over-the-shoulder",
       "chars": [
        "anatomy_model"
@@ -364,8 +287,8 @@
      {
       "text": "Beyond circulation, nervous system fatigue can appear after sustained aerobic effort drains your central reserves.",
       "intro": "",
-      "visual": "A close-up on the spinal cord and brain of the athlete glowing with faint electrical pulses, clinical lighting, a sunlit minimalist home studio with large windows",
-      "environment": "a sunlit minimalist home studio with large windows",
+      "visual": "A close-up on the spinal cord and brain of anatomy_model glowing with faint electrical pulses., Abstract dark background, clinical lighting.",
+      "environment": "Abstract dark background, clinical lighting.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -377,8 +300,8 @@
      {
       "text": "Your central nervous system struggles to fire motor units with the same rapid intensity after long endurance bouts.",
       "intro": "",
-      "visual": "A medium shot of the athlete gripping a pull-down bar, shoulders tense, Gym floor, a sunlit minimalist home studio with large windows",
-      "environment": "a sunlit minimalist home studio with large windows",
+      "visual": "A medium shot of anatomy_model gripping a pull-down bar, shoulders tense., Gym floor, daytime.",
+      "environment": "Gym floor, daytime.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -390,8 +313,8 @@
      {
       "text": "Without optimal neural drive, muscle fiber recruitment drops during subsequent heavy resistance exercises.",
       "intro": "",
-      "visual": "A macro cross-section showing muscle fibers contracting sluggishly under a microscope effect, Abstract lab setting, clinical light, dark cinematic background with warm glow, close-up",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "A macro cross-section showing muscle fibers contracting sluggishly under a microscope effect., Abstract lab setting, clinical light., close-up",
+      "environment": "Abstract lab setting, clinical light.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -403,8 +326,8 @@
      {
       "text": "Energy substrates also deplete rapidly, leaving fewer glycogen stores available for explosive muscular contractions.",
       "intro": "",
-      "visual": "A close-up of a muscle cell cross-section showing depleted energy stores with dimming glow, soft clinical light, dark cinematic background with warm glow",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "A close-up of a muscle cell cross-section showing depleted energy stores with dimming glow., Abstract laboratory background, soft clinical light.",
+      "environment": "Abstract laboratory background, soft clinical light.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -416,8 +339,8 @@
      {
       "text": "When local energy stores run low, mechanical tension during lifting drops, reducing the stimulus for strength gains.",
       "intro": "",
-      "visual": "A medium shot of the athlete struggling slightly during a bench press movement, Gym interior, daytime, a sunlit minimalist home studio with large windows",
-      "environment": "a sunlit minimalist home studio with large windows",
+      "visual": "A medium shot of anatomy_model struggling slightly during a bench press movement., Gym interior, daytime.",
+      "environment": "Gym interior, daytime.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -429,8 +352,8 @@
      {
       "text": "What does the research actually show about this sequence in real-world settings?",
       "intro": "",
-      "visual": "A low angle shot of the athlete holding heavy dumbbells, looking focused, Gym floor, a sunlit minimalist home studio with large windows",
-      "environment": "a sunlit minimalist home studio with large windows",
+      "visual": "A low angle shot of anatomy_model holding heavy dumbbells, looking focused., Gym floor, daytime.",
+      "environment": "Gym floor, daytime.",
       "composition": "low angle",
       "chars": [
        "anatomy_model"
@@ -442,8 +365,8 @@
      {
       "text": "Studies suggest a temporary dip in maximal force output when endurance work precedes strength training.",
       "intro": "",
-      "visual": "A medium shot of the athlete performing a squat with a barbell, legs under strain, Gym floor, a sunlit minimalist home studio with large windows",
-      "environment": "a sunlit minimalist home studio with large windows",
+      "visual": "A medium shot of anatomy_model performing a squat with a barbell, legs under strain., Gym floor, daytime.",
+      "environment": "Gym floor, daytime.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -455,8 +378,8 @@
      {
       "text": "Your muscles simply cannot generate peak power if the neurological system is already partially depleted.",
       "intro": "",
-      "visual": "A close-up of the leg muscles of the athlete showing reduced glowing intensity during exertion, Gym floor, daytime, a sunlit minimalist home studio with large windows",
-      "environment": "a sunlit minimalist home studio with large windows",
+      "visual": "A close-up of the leg muscles of anatomy_model showing reduced glowing intensity during exertion., Gym floor, daytime.",
+      "environment": "Gym floor, daytime.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -474,8 +397,8 @@
       "text": "What happens when you lift before cardio? See how your body reacts in the first minutes.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete standing in a well‑lit gym, gripping a barbell ready to squat, fast‑twitch muscles highlighted in bright red, a dark premium gym with neon rim light, medium shot from waist up, front view",
-      "environment": "a dark premium gym with neon rim light",
+      "visual": "Anatomy Model standing in a well‑lit gym, gripping a barbell ready to squat, fast‑twitch muscles highlighted in bright red, indoor gym, daylight‑like artificial lights, weight rack in background, medium shot from waist up, front view",
+      "environment": "indoor gym, daylight‑like artificial lights, weight rack in background",
       "composition": "medium shot from waist up, front view",
       "chars": [
        "anatomy_model"
@@ -488,8 +411,8 @@
       "text": "Fast‑twitch fibers ignite first, delivering powerful bursts that prime the nervous system for the workout.",
       "scripture": "",
       "intro": "",
-      "visual": "Close‑up of the athlete’s thigh during the squat, fast‑twitch fibers glowing orange, gym floor, a dark premium gym with neon rim light, close‑up on muscle cross‑section, side view",
-      "environment": "a dark premium gym with neon rim light",
+      "visual": "Close‑up of Anatomy Model’s thigh during the squat, fast‑twitch fibers glowing orange, gym floor, matte floor mats, close‑up on muscle cross‑section, side view",
+      "environment": "gym floor, matte floor mats",
       "composition": "close‑up on muscle cross‑section, side view",
       "chars": [
        "anatomy_model"
@@ -502,8 +425,8 @@
       "text": "Electromyography studies show increased motor‑unit firing rates during the initial sets, sharpening neural drive for subsequent exercises.",
       "scripture": "",
       "intro": "",
-      "visual": "Diagram overlay on the athlete showing nerve impulses firing into highlighted muscle fibers, over‑the‑shoulder view of the athlete, a dark premium gym with neon rim light, over‑the‑shoulder view of the model, data graphics beside",
-      "environment": "a dark premium gym with neon rim light",
+      "visual": "Diagram overlay on Anatomy Model showing nerve impulses firing into highlighted muscle fibers, studio with digital overlay, neutral background, over‑the‑shoulder view of the model, data graphics beside",
+      "environment": "studio with digital overlay, neutral background",
       "composition": "over‑the‑shoulder view of the model, data graphics beside",
       "chars": [
        "anatomy_model"
@@ -516,8 +439,8 @@
       "text": "An acute spike in testosterone and growth‑factor signaling appears, according to several short‑term exercise trials.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete standing, IGF‑1) rising above the head, highlighted in blue, a dark premium gym with neon rim light, wide shot, model centered, icons floating",
-      "environment": "a dark premium gym with neon rim light",
+      "visual": "Anatomy Model standing, hormonal icons (testosterone, IGF‑1) rising above the head, highlighted in blue, gym with faint background of research posters, wide shot, model centered, icons floating",
+      "environment": "gym with faint background of research posters",
       "composition": "wide shot, model centered, icons floating",
       "chars": [
        "anatomy_model"
@@ -530,8 +453,8 @@
       "text": "These hormones boost protein synthesis pathways, setting the stage for stronger muscle building later in the day.",
       "scripture": "",
       "intro": "",
-      "visual": "Cross‑section of a muscle fiber in the athlete, ribosomes lighting up as proteins are assembled, muted lighting, a dark premium gym with neon rim light, close‑up on fiber, depth of field on ribosomes",
-      "environment": "a dark premium gym with neon rim light",
+      "visual": "Cross‑section of a muscle fiber in Anatomy Model, ribosomes lighting up as proteins are assembled, lab‑style backdrop, muted lighting, close‑up on fiber, depth of field on ribosomes",
+      "environment": "lab‑style backdrop, muted lighting",
       "composition": "close‑up on fiber, depth of field on ribosomes",
       "chars": [
        "anatomy_model"
@@ -544,8 +467,8 @@
       "text": "When you transition to cardio, your muscles draw on stored glycogen, which remains largely untouched by the lift.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete on a treadmill, glycogen particles glowing green within leg muscles, cardio area of gym, a dark premium gym with neon rim light, medium shot side view, treadmill belt in motion",
-      "environment": "a dark premium gym with neon rim light",
+      "visual": "Anatomy Model on a treadmill, glycogen particles glowing green within leg muscles, cardio area of gym, treadmill display visible, medium shot side view, treadmill belt in motion",
+      "environment": "cardio area of gym, treadmill display visible",
       "composition": "medium shot side view, treadmill belt in motion",
       "chars": [
        "anatomy_model"
@@ -558,8 +481,8 @@
       "text": "Because the lift didn’t deplete glycogen, your cardio performance stays high, and you avoid early fatigue.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete running, heart rate monitor showing stable zone, muscles still bright, a dark premium gym with neon rim light, low angle showing full body motion",
-      "environment": "a dark premium gym with neon rim light",
+      "visual": "Anatomy Model running, heart rate monitor showing stable zone, muscles still bright, gym cardio zone, bright lighting, low angle showing full body motion",
+      "environment": "gym cardio zone, bright lighting",
       "composition": "low angle showing full body motion",
       "chars": [
        "anatomy_model"
@@ -572,8 +495,8 @@
       "text": "Early adaptations include heightened muscle fiber recruitment and improved metabolic efficiency, both beneficial for long‑term gains.",
       "scripture": "",
       "intro": "",
-      "visual": "Split view: left side shows more fibers lit, right side shows mitochondria glowing brighter, wide split, dark cinematic background with warm glow, wide split, model centered across both halves",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "Split view: left side shows more fibers lit, right side shows mitochondria glowing brighter, studio with split‑screen effect, wide split, model centered across both halves",
+      "environment": "studio with split‑screen effect",
       "composition": "wide split, model centered across both halves",
       "chars": [
        "anatomy_model"
@@ -586,8 +509,8 @@
       "text": "Beware of overdoing the cardio; long sessions can drain glycogen, blunting the strength stimulus you just created.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete exhausted on treadmill, glycogen stores dimmed, muscles looking faded, a dark premium gym with neon rim light, close‑up on legs, dimmed colors",
-      "environment": "a dark premium gym with neon rim light",
+      "visual": "Anatomy Model exhausted on treadmill, glycogen stores dimmed, muscles looking faded, gym, late‑evening lighting, shadows, close‑up on legs, dimmed colors",
+      "environment": "gym, late‑evening lighting, shadows",
       "composition": "close‑up on legs, dimmed colors",
       "chars": [
        "anatomy_model"
@@ -600,8 +523,8 @@
       "text": "A practical rule: keep post‑lift cardio under twenty minutes at moderate intensity to preserve lift benefits.",
       "scripture": "",
       "intro": "",
-      "visual": "moderate speed displayed, muscles still vivid, gym wall with clock, dark cinematic background with warm glow, medium shot, focus on clock and console",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "Clock icon showing 20 min next to treadmill, moderate speed displayed, muscles still vivid, gym wall with clock, treadmill console, medium shot, focus on clock and console",
+      "environment": "gym wall with clock, treadmill console",
       "composition": "medium shot, focus on clock and console",
       "chars": [
        "anatomy_model"
@@ -614,8 +537,8 @@
       "text": "Will you test the weight‑first order in your next session? Comment below and subscribe to build your body.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete giving a thumbs‑up, soft lighting, close‑up on face and upper body, a dark premium gym with neon rim light",
-      "environment": "a dark premium gym with neon rim light",
+      "visual": "Anatomy Model giving a thumbs‑up, background fades to channel  silhouette, studio backdrop, soft lighting, close‑up on face and upper body",
+      "environment": "studio backdrop, soft lighting",
       "composition": "close‑up on face and upper body",
       "chars": [
        "anatomy_model"
@@ -628,8 +551,8 @@
       "text": "Research also notes that the nervous system remains more responsive for up to an hour after heavy lifts.",
       "scripture": "",
       "intro": "",
-      "visual": "hour markers, neural pathways glowing brighter for 60 min, digital overlay, dark cinematic background with warm glow, wide shot with graphic at bottom",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "Timeline graphic overlay on Anatomy Model, hour markers, neural pathways glowing brighter for 60 min, neutral studio, digital overlay, wide shot with graphic at bottom",
+      "environment": "neutral studio, digital overlay",
       "composition": "wide shot with graphic at bottom",
       "chars": [
        "anatomy_model"
@@ -642,8 +565,8 @@
       "text": "Thus, timing cardio within that window may capitalize on heightened neural activation, improving endurance performance.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete jogging, neural network arcs pulsing, stamina bar rising, a dark premium gym with neon rim light, medium shot side view, emphasis on glowing nerves",
-      "environment": "a dark premium gym with neon rim light",
+      "visual": "Anatomy Model jogging, neural network arcs pulsing, stamina bar rising, gym cardio area, morning light, medium shot side view, emphasis on glowing nerves",
+      "environment": "gym cardio area, morning light",
       "composition": "medium shot side view, emphasis on glowing nerves",
       "chars": [
        "anatomy_model"
@@ -661,8 +584,8 @@
       "text": "What happens in your body during the very first days of switching your routine to put cardio first?",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete standing on a running track with leg muscles highlighted in orange, cinematic lighting, medium shot, an outdoor running track at golden hour",
-      "environment": "an outdoor running track at golden hour",
+      "visual": "Anatomy Model standing on a running track with leg muscles highlighted in orange, cinematic lighting, medium shot., Modern indoor running track, daytime, bright overhead lights.",
+      "environment": "Modern indoor running track, daytime, bright overhead lights.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -675,8 +598,8 @@
       "text": "On days one through three, you will likely notice a sharp spike in fatigue if cardio precedes your heavy lifts.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete holding lower back near a barbell, showing exhaustion, close-up on upper body, an outdoor running track at golden hour",
-      "environment": "an outdoor running track at golden hour",
+      "visual": "Anatomy Model holding lower back near a barbell, showing exhaustion, close-up on upper body., Gym weight room, afternoon, neutral lighting.",
+      "environment": "Gym weight room, afternoon, neutral lighting.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -689,8 +612,8 @@
       "text": "Your glycogen stores deplete faster, meaning your muscles have less explosive energy ready for maximum effort barbell sets.",
       "scripture": "",
       "intro": "",
-      "visual": "Cross-section view of muscle fibers draining of glowing particles, scientific illustration, glowing anatomical highlights, dark cinematic background with warm glow, close-up",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "Cross-section view of muscle fibers draining of glowing particles, scientific illustration., Abstract dark background, glowing anatomical highlights., close-up",
+      "environment": "Abstract dark background, glowing anatomical highlights.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -703,8 +626,8 @@
       "text": "Central nervous system fatigue sets in quickly because your brain struggles to coordinate high force production after endurance work.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete with nervous system highlighted in bright blue along the spine and legs, dramatic side lighting, medium shot, an outdoor running track at golden hour",
-      "environment": "an outdoor running track at golden hour",
+      "visual": "Anatomy Model with nervous system highlighted in bright blue along the spine and legs., Dark studio background, dramatic side lighting., medium shot",
+      "environment": "Dark studio background, dramatic side lighting.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -717,8 +640,8 @@
       "text": "Recovery markers like heart-rate variability and next-day muscle soreness begin shifting as your autonomic nervous system adapts.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete resting on a bench, holding a wrist to check pulse, soft warm light, an outdoor running track at golden hour, medium shot",
-      "environment": "an outdoor running track at golden hour",
+      "visual": "Anatomy Model resting on a bench, holding a wrist to check pulse, soft warm light., Quiet gym corner, morning light through large windows., medium shot",
+      "environment": "Quiet gym corner, morning light through large windows.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -731,8 +654,8 @@
       "text": "By days four through seven, something interesting happens inside the cellular machinery of your working muscle tissue.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete performing a squat with thigh muscles glowing brightly in red and yellow, bright daylight, medium shot, an outdoor running track at golden hour",
-      "environment": "an outdoor running track at golden hour",
+      "visual": "Anatomy Model performing a squat with thigh muscles glowing brightly in red and yellow., Clean fitness studio, bright daylight., medium shot",
+      "environment": "Clean fitness studio, bright daylight.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -745,8 +668,8 @@
       "text": "Your body actively learns to recycle lactate more efficiently, turning a metabolic byproduct into a usable energy source.",
       "scripture": "",
       "intro": "",
-      "visual": "Microscopic view of cellular mitochondria absorbing glowing lactate molecules, Abstract cellular interior, dark blue tones, dark cinematic background with warm glow, close-up",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "Microscopic view of cellular mitochondria absorbing glowing lactate molecules., Abstract cellular interior, dark blue tones., close-up",
+      "environment": "Abstract cellular interior, dark blue tones.",
       "composition": "close-up",
       "chars": [],
       "camera": "drift_right",
@@ -757,8 +680,8 @@
       "text": "As the first week progresses, your overall lifting performance starts to steady out rather than plummeting mid-session.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete finishing a steady overhead press with proper form, stable stance, Well-lit gym floor, an outdoor running track at golden hour, wide establishing shot",
-      "environment": "an outdoor running track at golden hour",
+      "visual": "Anatomy Model finishing a steady overhead press with proper form, stable stance., Well-lit gym floor, midday., wide establishing shot",
+      "environment": "Well-lit gym floor, midday.",
       "composition": "wide establishing shot",
       "chars": [
        "anatomy_model"
@@ -771,8 +694,8 @@
       "text": "Cardiovascular efficiency improves, allowing your heart rate to recover faster between sets despite the unusual exercise order.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete taking deep breaths with chest muscles highlighted in green, calm posture, Minimalist gym space, an outdoor running track at golden hour, medium shot",
-      "environment": "an outdoor running track at golden hour",
+      "visual": "Anatomy Model taking deep breaths with chest muscles highlighted in green, calm posture., Minimalist gym space, soft ambient light., medium shot",
+      "environment": "Minimalist gym space, soft ambient light.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -785,8 +708,8 @@
       "text": "These early adaptations prove that consistency matters more than perfection when you alter your workout sequence.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete walking confidently across the gym floor toward recovery equipment, Modern training facility, bright afternoon light, an outdoor running track at golden hour, wide establishing shot",
-      "environment": "an outdoor running track at golden hour",
+      "visual": "Anatomy Model walking confidently across the gym floor toward recovery equipment., Modern training facility, bright afternoon light., wide establishing shot",
+      "environment": "Modern training facility, bright afternoon light.",
       "composition": "wide establishing shot",
       "chars": [
        "anatomy_model"
@@ -804,8 +727,8 @@
       "text": "What happens to your progress after a few weeks of sticking to a rigid exercise order?",
       "scripture": "",
       "intro": "",
-      "visual": "Medium shot of the athlete performing a barbell squat in a gym, legs and lower back muscles highlighted, Bright modern gym, a city rooftop at sunrise",
-      "environment": "a city rooftop at sunrise",
+      "visual": "Medium shot of anatomy_model performing a barbell squat in a gym, legs and lower back muscles highlighted., Bright modern gym, daytime, indoor lighting.",
+      "environment": "Bright modern gym, daytime, indoor lighting.",
       "composition": "Medium shot",
       "chars": [
        "anatomy_model"
@@ -818,8 +741,8 @@
       "text": "If you always run before you lift, does your strength suffer long term?",
       "scripture": "",
       "intro": "",
-      "visual": "Close-up of the athlete leg muscles showing fiber strain under heavy load, Gym weight rack, daytime, a city rooftop at sunrise",
-      "environment": "a city rooftop at sunrise",
+      "visual": "Close-up of anatomy_model's leg muscles showing fiber strain under heavy load., Gym weight rack, daytime, clean lighting.",
+      "environment": "Gym weight rack, daytime, clean lighting.",
       "composition": "Close-up",
       "chars": [
        "anatomy_model"
@@ -832,8 +755,8 @@
       "text": "Studies suggest that strength gains plateau faster with cardio-first routines for many lifters.",
       "scripture": "",
       "intro": "",
-      "visual": "bright accent lines, dark cinematic background with warm glow, Graphic chart view",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "A line chart showing declining strength output over a four-week period., Minimalist dark background, bright accent lines., Graphic chart view",
+      "environment": "Minimalist dark background, bright accent lines.",
       "composition": "Graphic chart view",
       "chars": [],
       "camera": "push_in",
@@ -844,8 +767,8 @@
       "text": "Fatigue accumulates in the nervous system, cutting down the maximum force you can produce.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete showing glowing neural pathways firing into muscle fibers, subtle ambient light, Medium profile shot, a city rooftop at sunrise",
-      "environment": "a city rooftop at sunrise",
+      "visual": "Anatomy model showing glowing neural pathways firing into muscle fibers., Dark studio, subtle ambient light., Medium profile shot",
+      "environment": "Dark studio, subtle ambient light.",
       "composition": "Medium profile shot",
       "chars": [
        "anatomy_model"
@@ -858,8 +781,8 @@
       "text": "What about your overall endurance when you flip the script and lift first?",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete running on a treadmill with highlighted cardiovascular and leg systems, Indoor running track, bright daytime, a city rooftop at sunrise, Side tracking shot",
-      "environment": "a city rooftop at sunrise",
+      "visual": "Anatomy model running on a treadmill with highlighted cardiovascular and leg systems., Indoor running track, bright daytime., Side tracking shot",
+      "environment": "Indoor running track, bright daytime.",
       "composition": "Side tracking shot",
       "chars": [
        "anatomy_model"
@@ -872,8 +795,8 @@
       "text": "Endurance capacity improves regardless of the order you choose.",
       "scripture": "",
       "intro": "",
-      "visual": "Close-up of heart and lung cross-sections expanding rhythmically, soft blue light, dark cinematic background with warm glow",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "Close-up of heart and lung cross-sections expanding rhythmically., Clean clinical studio, soft blue light.",
+      "environment": "Clean clinical studio, soft blue light.",
       "composition": "Close-up",
       "chars": [],
       "camera": "push_in",
@@ -884,8 +807,8 @@
       "text": "Yet, doing cardio first might slightly enhance mitochondrial density inside the cells.",
       "scripture": "",
       "intro": "",
-      "visual": "Microscopic view of muscle cells multiplying small glowing mitochondria, glowing light, Macro shot, dark cinematic background with warm glow",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "Microscopic view of muscle cells multiplying small glowing mitochondria., Abstract cellular background, glowing light., Macro shot",
+      "environment": "Abstract cellular background, glowing light.",
       "composition": "Macro shot",
       "chars": [],
       "camera": "drift_right",
@@ -896,8 +819,8 @@
       "text": "Why do training logs consistently show higher total volume when weights lead?",
       "scripture": "",
       "intro": "",
-      "visual": "Over-the-shoulder view of the athlete writing in a gym notebook, Gym bench, afternoon light, a city rooftop at sunrise",
-      "environment": "a city rooftop at sunrise",
+      "visual": "Over-the-shoulder view of anatomy_model writing in a gym notebook., Gym bench, afternoon light.",
+      "environment": "Gym bench, afternoon light.",
       "composition": "Over-the-shoulder",
       "chars": [
        "anatomy_model"
@@ -910,8 +833,8 @@
       "text": "With fresh muscles, you lift heavier weights for more total repetitions.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete pressing a barbell overhead with fully highlighted shoulder muscles, Gym floor, bright lighting, a city rooftop at sunrise, Low angle shot",
-      "environment": "a city rooftop at sunrise",
+      "visual": "Anatomy_model pressing a barbell overhead with fully highlighted shoulder muscles., Gym floor, bright lighting., Low angle shot",
+      "environment": "Gym floor, bright lighting.",
       "composition": "Low angle shot",
       "chars": [
        "anatomy_model"
@@ -924,8 +847,8 @@
       "text": "Your results depend on training history, nutrition, intensity, and recovery.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete resting calmly on a bench with balanced lighting, Quiet gym corner, warm afternoon light, a city rooftop at sunrise, Medium shot",
-      "environment": "a city rooftop at sunrise",
+      "visual": "Anatomy_model resting calmly on a bench with balanced lighting., Quiet gym corner, warm afternoon light., Medium shot",
+      "environment": "Quiet gym corner, warm afternoon light.",
       "composition": "Medium shot",
       "chars": [
        "anatomy_model"
@@ -938,8 +861,8 @@
       "text": "Focus on consistency and proper nutrition to drive your long-term progress.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete standing tall with balanced muscle highlights across the entire physique, Wide establishing shot, a city rooftop at sunrise",
-      "environment": "a city rooftop at sunrise",
+      "visual": "Anatomy_model standing tall with balanced muscle highlights across the entire physique., Clean minimal studio, neutral gray background., Wide establishing shot",
+      "environment": "Clean minimal studio, neutral gray background.",
       "composition": "Wide establishing shot",
       "chars": [
        "anatomy_model"
@@ -957,8 +880,8 @@
       "text": "What does a month of consistent ordering actually change in your physique?",
       "scripture": "",
       "intro": "",
-      "visual": "A wide shot of the athlete standing in a brightly lit gym, holding a clipboard with a training log, Modern minimalist gym, a green park path in soft morning light, wide establishing shot",
-      "environment": "a green park path in soft morning light",
+      "visual": "A wide shot of the anatomy model standing in a brightly lit gym, holding a clipboard with a training log., Modern minimalist gym, daytime, soft natural light., wide establishing shot",
+      "environment": "Modern minimalist gym, daytime, soft natural light.",
       "composition": "wide establishing shot",
       "chars": [
        "anatomy_model"
@@ -971,8 +894,8 @@
       "text": "Meta-analyses show no clear superiority for overall body composition when comparing cardio-first versus weights-first routines.",
       "scripture": "",
       "intro": "",
-      "visual": "Modern gym interior, dark cinematic background with warm glow, close-up",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "A close-up of the anatomy model reviewing two side-by-side bar charts floating in mid-air., Modern gym interior, clean background, bright studio lighting.",
+      "environment": "Modern gym interior, clean background, bright studio lighting.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -985,8 +908,8 @@
       "text": "Over thirty-plus days, total muscle mass and fat loss respond primarily to your overall volume, nutrition, and consistency.",
       "scripture": "",
       "intro": "",
-      "visual": "Medium shot of the athlete performing a dumbbell press, muscles highlighted in glowing blue, Gym weight room, a green park path in soft morning light, medium shot",
-      "environment": "a green park path in soft morning light",
+      "visual": "Medium shot of the anatomy_model performing a dumbbell press, muscles highlighted in glowing blue., Gym weight room, afternoon, clean diffused light., medium shot",
+      "environment": "Gym weight room, afternoon, clean diffused light.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -999,8 +922,8 @@
       "text": "Specific goals matter. If your primary focus is raw strength, studies suggest putting weights first.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete squatting with a barbell, leg muscles glowing red under tension, Weightlifting platform, a green park path in soft morning light, low angle",
-      "environment": "a green park path in soft morning light",
+      "visual": "The anatomy_model squatting with a barbell, leg muscles glowing red under tension., Weightlifting platform, indoor gym, focused lighting., low angle",
+      "environment": "Weightlifting platform, indoor gym, focused lighting.",
       "composition": "low angle",
       "chars": [
        "anatomy_model"
@@ -1013,8 +936,8 @@
       "text": "This lets you lift with maximum central nervous system output before fatigue sets in.",
       "scripture": "",
       "intro": "",
-      "visual": "A close-up cross-section view of spine and leg muscle fibers contracting tightly under load, glowing blue fiber highlights, dark cinematic background with warm glow",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "A close-up cross-section view of spine and leg muscle fibers contracting tightly under load., Abstract medical-style dark studio, glowing blue fiber highlights.",
+      "environment": "Abstract medical-style dark studio, glowing blue fiber highlights.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -1027,8 +950,8 @@
       "text": "Conversely, endurance athletes training for a race may actually enjoy cardio-first training.",
       "scripture": "",
       "intro": "",
-      "visual": "Medium shot of the athlete running on a treadmill, leg and core muscles glowing yellow, Cardio area, a green park path in soft morning light, medium shot",
-      "environment": "a green park path in soft morning light",
+      "visual": "Medium shot of the anatomy_model running on a treadmill, leg and core muscles glowing yellow., Cardio area, large windows showing daylight., medium shot",
+      "environment": "Cardio area, large windows showing daylight.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -1041,8 +964,8 @@
       "text": "This prioritizes running mechanics and aerobic output when your energy levels are entirely fresh.",
       "scripture": "",
       "intro": "",
-      "visual": "Close-up of the athlete feet striking the treadmill belt, highlighting ankle and calf stabilization, Gym floor, a green park path in soft morning light, close-up",
-      "environment": "a green park path in soft morning light",
+      "visual": "Close-up of the anatomy_model feet striking the treadmill belt, highlighting ankle and calf stabilization., Gym floor, bright daylight., close-up",
+      "environment": "Gym floor, bright daylight.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -1055,8 +978,8 @@
       "text": "What about injuries after a month of stacking these modalities together week after week?",
       "scripture": "",
       "intro": "",
-      "visual": "Gym stretching area, clean modern lines, bright lighting, dark cinematic background with warm glow, wide shot",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "The anatomy_model standing tall and checking posture in a large studio mirror., Gym stretching area, clean modern lines, bright lighting., wide shot",
+      "environment": "Gym stretching area, clean modern lines, bright lighting.",
       "composition": "wide shot",
       "chars": [
        "anatomy_model"
@@ -1069,8 +992,8 @@
       "text": "Evidence shows injury risk stays remarkably low if your training technique remains strict.",
       "scripture": "",
       "intro": "",
-      "visual": "Medium shot of the athlete performing a controlled dumbbell row with perfect spinal alignment, Gym weight rack area, daylight, a green park path in soft morning light, medium shot",
-      "environment": "a green park path in soft morning light",
+      "visual": "Medium shot of the anatomy_model performing a controlled dumbbell row with perfect spinal alignment., Gym weight rack area, daylight., medium shot",
+      "environment": "Gym weight rack area, daylight.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -1083,8 +1006,8 @@
       "text": "Fatigue degrades form, so never let exhaustion override safe movement patterns during your sessions.",
       "scripture": "",
       "intro": "",
-      "visual": "Close-up of the athlete hands gripping a barbell securely with neutral wrists, Gym floor, close-up, a green park path in soft morning light",
-      "environment": "a green park path in soft morning light",
+      "visual": "Close-up of the anatomy_model hands gripping a barbell securely with neutral wrists., Gym floor, studio lighting., close-up",
+      "environment": "Gym floor, studio lighting.",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -1097,8 +1020,8 @@
       "text": "Match the sequence to your personal goals and let disciplined habits drive your progress forward.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete facing the camera with a confident, neutral posture, arms relaxed at the sides, a green park path in soft morning light, medium shot",
-      "environment": "a green park path in soft morning light",
+      "visual": "The anatomy_model facing the camera with a confident, neutral posture, arms relaxed at the sides., Clean gym background, soft natural lighting., medium shot",
+      "environment": "Clean gym background, soft natural lighting.",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -1116,8 +1039,8 @@
       "text": "What order works best for your goals? The science reveals that training sequence influences your short-term performance far more than long-term body changes.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete standing in a neutral gym setting, looking thoughtfully forward with highlighted muscles glowing softly, clean modern gym, a high-end boutique gym with warm wood and black steel, medium shot",
-      "environment": "a high-end boutique gym with warm wood and black steel",
+      "visual": "Anatomy model standing in a neutral gym setting, looking thoughtfully forward with highlighted muscles glowing softly., clean modern gym, daytime, natural window light, medium shot",
+      "environment": "clean modern gym, daytime, natural window light",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -1130,8 +1053,8 @@
       "text": "Your final results do not depend on sequencing alone. Instead, your genetics, sleep quality, daily nutrition, and total training volume dictate overall muscle growth.",
       "scripture": "",
       "intro": "",
-      "visual": "Close-up of the athlete showing overlapping layers of muscle fibers and nutritional balance concept, close-up, a high-end boutique gym with warm wood and black steel",
-      "environment": "a high-end boutique gym with warm wood and black steel",
+      "visual": "Close-up of the anatomy model showing overlapping layers of muscle fibers and nutritional balance concept., bright studio, neutral background, close-up",
+      "environment": "bright studio, neutral background",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -1144,8 +1067,8 @@
       "text": "Can you stick to just one routine forever? Your body adapts quickly to repeated demands, meaning plateaus are inevitable if you never change your approach.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete performing a barbell squat with proper form, muscles glowing in bright red and blue hues, gym floor, a high-end boutique gym with warm wood and black steel, medium wide shot",
-      "environment": "a high-end boutique gym with warm wood and black steel",
+      "visual": "Anatomy model performing a barbell squat with proper form, muscles glowing in bright red and blue hues., gym floor, bright overhead lighting, medium wide shot",
+      "environment": "gym floor, bright overhead lighting",
       "composition": "medium wide shot",
       "chars": [
        "anatomy_model"
@@ -1158,8 +1081,8 @@
       "text": "To keep progressing, combine both methods periodically. Alternate your training order across different training blocks to avoid unwanted physiological adaptation.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete transitioning from a running stance to a strength training posture seamlessly, daytime, wide shot, a high-end boutique gym with warm wood and black steel",
-      "environment": "a high-end boutique gym with warm wood and black steel",
+      "visual": "Anatomy model transitioning from a running stance to a strength training posture seamlessly., fitness studio, daytime, wide shot",
+      "environment": "fitness studio, daytime",
       "composition": "wide shot",
       "chars": [
        "anatomy_model"
@@ -1172,8 +1095,8 @@
       "text": "Remember that no specific cardio and lifting sequence can completely override poor recovery habits or inconsistent nutrition.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete resting calmly, with highlighted nervous system pathways slowly dimming into a state of recovery, quiet recovery room, a high-end boutique gym with warm wood and black steel, medium shot",
-      "environment": "a high-end boutique gym with warm wood and black steel",
+      "visual": "Anatomy model resting calmly, with highlighted nervous system pathways slowly dimming into a state of recovery., quiet recovery room, soft warm light, medium shot",
+      "environment": "quiet recovery room, soft warm light",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -1186,8 +1109,8 @@
       "text": "Science gives us broad guidelines, but individual response varies greatly from person to person based on daily life and training history.",
       "scripture": "",
       "intro": "",
-      "visual": "close-up, dark cinematic background with warm glow",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "Anatomy model looking at a transparent holographic overlay of physical data points in a clean space., minimalist studio, neutral light, close-up",
+      "environment": "minimalist studio, neutral light",
       "composition": "close-up",
       "chars": [
        "anatomy_model"
@@ -1200,8 +1123,8 @@
       "text": "If strength is your primary target, put weights first. If endurance rules your routine, prioritize your cardio sessions accordingly.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete holding a dumbbell in one hand while wearing running shoes, illustrating balanced choices, bright gym, a high-end boutique gym with warm wood and black steel, medium shot",
-      "environment": "a high-end boutique gym with warm wood and black steel",
+      "visual": "Anatomy model holding a dumbbell in one hand while wearing running shoes, illustrating balanced choices., bright gym, daytime, medium shot",
+      "environment": "bright gym, daytime",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -1214,8 +1137,8 @@
       "text": "What order works best for you? Test both approaches in your own training and see how your body responds over the coming weeks.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete smiling slightly, offering an open gesture inviting personal experimentation and physical test, gym setting, a high-end boutique gym with warm wood and black steel, medium close-up",
-      "environment": "a high-end boutique gym with warm wood and black steel",
+      "visual": "Anatomy model smiling slightly, offering an open gesture inviting personal experimentation and physical test., gym setting, soft natural lighting, medium close-up",
+      "environment": "gym setting, soft natural lighting",
       "composition": "medium close-up",
       "chars": [
        "anatomy_model"
@@ -1228,8 +1151,8 @@
       "text": "Every workout is an experiment in finding the right balance for your unique physiology, schedule, and long-term health goals.",
       "scripture": "",
       "intro": "",
-      "visual": "the athlete standing centered, arms relaxed, with a subtle glow across the entire muscular system, a high-end boutique gym with warm wood and black steel, wide establishing shot",
-      "environment": "a high-end boutique gym with warm wood and black steel",
+      "visual": "Anatomy model standing centered, arms relaxed, with a subtle glow across the entire muscular system., clean studio, neutral gray background, wide establishing shot",
+      "environment": "clean studio, neutral gray background",
       "composition": "wide establishing shot",
       "chars": [
        "anatomy_model"
@@ -1242,8 +1165,8 @@
       "text": "Subscribe to build your body.",
       "scripture": "",
       "intro": "",
-      "visual": "dramatic cinematic lighting, medium shot, dark cinematic background with warm glow",
-      "environment": "dark cinematic background with warm glow",
+      "visual": "Anatomy model standing strong and centered against a clean background with a final bright pulse of muscle illumination., gym studio, dramatic cinematic lighting, medium shot",
+      "environment": "gym studio, dramatic cinematic lighting",
       "composition": "medium shot",
       "chars": [
        "anatomy_model"
@@ -1270,7 +1193,7 @@
    }
   ],
   "thumbnail": {
-   "visual": "the athlete split‑screen: left side doing a sprint, right side bench‑pressing, with a bold red arrow pointing from cardio to weights, fit athlete in athletic wear, glowing red-orange x-ray muscle overlay, dark premium gym, dramatic warm rim light",
+   "visual": "Anatomy Model split‑screen: left side doing a sprint, right side bench‑pressing, with a bold red arrow pointing from cardio to weights",
    "text": "FIRST OR LAST?",
    "chars": [
     "anatomy_model"
@@ -1688,7 +1611,7 @@
    "playlist": "Muscle Science",
    "title": "Should You Do Cardio Before or After Lifting?"
   },
-  "style": "cinematic photorealistic fitness photography, real fit athletic person fully clothed in modest modern athletic wear, dramatic warm key light with teal shadows, shallow depth of field, 85mm lens, crisp detail, subtle glowing red-orange x-ray overlay on the working muscles, premium sports-commercial look, no text, no logos, clean digital illustration, neutral studio lighting, subtle cool‑blue palette",
+  "style": "photorealistic 3D anatomical render, muscular ecorche human figure, active muscles glowing red-orange, pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos, clean digital illustration, neutral studio lighting, subtle cool‑blue palette",
   "voice": "am_fenrir",
   "mood": "energy",
   "warnings": [
@@ -1698,86 +1621,7 @@
   "label_start": "",
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "language": "en",
-  "scripture_tag": "WEB",
-  "img_map": [
-   0,
-   1,
-   2,
-   3,
-   3,
-   5,
-   6,
-   7,
-   8,
-   8,
-   10,
-   11,
-   12,
-   12,
-   14,
-   15,
-   16,
-   17,
-   17,
-   19,
-   20,
-   21,
-   21,
-   23,
-   24,
-   25,
-   26,
-   26,
-   28,
-   29,
-   30,
-   30,
-   32,
-   33,
-   34,
-   35,
-   35,
-   37,
-   38,
-   39,
-   39,
-   41,
-   42,
-   43,
-   44,
-   44,
-   46,
-   47,
-   48,
-   48,
-   50,
-   51,
-   52,
-   53,
-   53,
-   55,
-   56,
-   57,
-   57,
-   59,
-   60,
-   61,
-   62,
-   62,
-   64,
-   65,
-   66,
-   66,
-   68,
-   69,
-   70,
-   71,
-   71,
-   73,
-   74,
-   74,
-   76
-  ]
+  "scripture_tag": "WEB"
  },
  "tts_engine": "kokoro",
  "chapters": [
@@ -1822,60 +1666,11 @@
  },
  "redo_narration": true,
  "also_upload": "bible-chronicles",
- "qa": {
-  "checked": "2026-12-07T19:06:42+00:00",
-  "long": [],
-  "shorts": {
-   "1": [],
-   "2": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-long.mp4",
-   "title": "Should You Do Cardio Before or After Lifting?",
-   "description": "Discover the science behind workout sequencing and whether doing cardio before or after weight training yields the best results for your body. We compare both approaches to help you optimize your strength and endurance routine safely.\n\nChapters\n00:00 Undefeated Surprise\n01:11 Cardio First?\n02:46 Weight First?\n04:31 First Days of Routine\n05:54 After a Few Weeks\n06:55 Month‑Long Outcomes\n08:11 Bottom Line & Call\n\nSources\n• Wikipedia: Terence Crawford — https://en.wikipedia.org/wiki/Terence_Crawford\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#WorkoutTips #FitnessScience #StrengthTraining",
-   "tags": "cardio before or after weights, cardio vs weights order, lifting before cardio, fitness science, workout sequencing, strength and endurance, muscle growth, exercise science, fitness, workout, human body, muscle, anatomy, health",
-   "thumbnail": "state/jobs/20261207-121652-bo-cardio-before-vs-after-weight-traini/thumb.jpg",
-   "titles": [
-    "Cardio Before or After Weights? The Science",
-    "Should You Do Cardio Before or After Lifting?",
-    "The Best Workout Order for Strength and Cardio"
-   ],
-   "pinned_comment": "Do you usually start your gym session with cardio or weights, and has this video changed your mind?",
-   "playlist": "Muscle Science"
-  },
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-short1.mp4",
-    "title": "Why Cardio First Makes You Weaker",
-    "description": "Ever feel weaker after a jog? Science explains why.\n\n▶ Full video: Should You Do Cardio Before or After Lifting?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #WorkoutTips #Gym",
-    "titles": [
-     "Why Cardio First Makes You Weaker",
-     "The Science of Cardio Before Weights",
-     "Why You Feel Weak After Jogging"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Should You Do Cardio Before or After Lifting?”."
-   },
-   {
-    "n": 2,
-    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-short2.mp4",
-    "title": "Break Your Plateau By Flipping This",
-    "description": "Stuck in a strength stall? Flip your cardio and watch the change.\n\n▶ Full video: Should You Do Cardio Before or After Lifting?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #WorkoutTips #StrengthTraining",
-    "titles": [
-     "Break Your Plateau By Flipping This",
-     "Cardio Before Or After Weights? The Real Fix",
-     "Why Your Strength Is Stalling"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Should You Do Cardio Before or After Lifting?”."
-   }
-  ]
- },
  "copied_to": "20261207-121652-bi-cardio-before-vs-after-weight-traini",
- "verify_tries": 2
+ "replaced_uploads": [
+  "QIWrwDHxPh8",
+  "0VOoXP5QyJE",
+  "dA3FF6ea3-4"
+ ],
+ "wipe_images": true
 }
