@@ -56,6 +56,7 @@ CF_ACCOUNT_ID = env("CF_ACCOUNT_ID")
 CF_API_TOKEN = env("CF_API_TOKEN")
 CF_IMAGE_MODEL = env("CF_IMAGE_MODEL", "@cf/black-forest-labs/flux-1-schnell")
 CF_IMAGE_STEPS = env_int("CF_IMAGE_STEPS", 4)
+CF_IMAGE_SIZE = tuple(int(x) for x in env("CF_IMAGE_SIZE", "1344x1344").lower().split("x"))  # FLUX.2 models only
 
 YT_CLIENT_ID = env("YT_CLIENT_ID")
 YT_CLIENT_SECRET = env("YT_CLIENT_SECRET")

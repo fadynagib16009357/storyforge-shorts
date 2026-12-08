@@ -108,15 +108,22 @@ def _cloudflare(story, scene, out_path):
     return _cloudflare_once(story, soften_scene(scene, 2), out_path)
 
 
-def _cloudflare_once(story, scene, out_path):
+def _cloudflare_once(story, scene, out_path, model=None, size=None):
     prompt = build_prompt(story, scene)
     until = state.paused_until("cloudflare")
     if until:
         raise QuotaExhausted("cloudflare", until, "still paused")
-    url = f"https://api.cloudflare.com/client/v4/accounts/{config.CF_ACCOUNT_ID}/ai/run/{config.CF_IMAGE_MODEL}"
-    payload = {"prompt": prompt, "steps": config.CF_IMAGE_STEPS}
+    model = model or config.CF_IMAGE_MODEL
+    url = f"https://api.cloudflare.com/client/v4/accounts/{config.CF_ACCOUNT_ID}/ai/run/{model}"
+    if "flux-2" in model:  # FLUX.2 models take multipart form data and a width/height (256-1920), fixed 4 steps
+        w, h = size or config.CF_IMAGE_SIZE
+        form = {"prompt": (None, prompt), "width": (None, str(w)), "height": (None, str(h)),
+                "seed": (None, str(story_seed(story) % 2_000_000_000))}
+        send = {"files": form}
+    else:
+        send = {"json": {"prompt": prompt, "steps": config.CF_IMAGE_STEPS}}
     for attempt in range(3):
-        r = requests.post(url, headers={"Authorization": f"Bearer {config.CF_API_TOKEN}"}, json=payload, timeout=120)
+        r = requests.post(url, headers={"Authorization": f"Bearer {config.CF_API_TOKEN}"}, timeout=120, **send)
         body = r.text
         low = body.lower()
         if r.status_code == 429 or (r.status_code >= 400 and ("4006" in body or "free allocation" in low or "neurons" in low)):

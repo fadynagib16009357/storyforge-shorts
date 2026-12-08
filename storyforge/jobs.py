@@ -395,6 +395,39 @@ def make_public(key, exclude=()):
     return f"set_public {key}: {len(done)} videos now public: " + "; ".join(f"{v} {t}" for v, t in done)
 
 
+def preview_images(req):
+    """Owner request: a few sample pictures from each image model, saved as assets on the channel's private draft
+    release (nothing is published). req: {"channel", "profile", "models": [...], "scenes": [visual, ...]}"""
+    from . import images, storage
+    key = req.get("channel") or "body-decoded"
+    prof = profiles.get(req.get("profile") or "fitness")
+    look = req.get("look") or ""
+    story = {"id": "preview-" + key, "style": prof["style"], "characters": [
+        {"id": "anatomy_model", "name": "Anatomical model", "look": look}] if look else []}
+    out = config.WORK_DIR / "preview"
+    out.mkdir(parents=True, exist_ok=True)
+    stamp = state.now().strftime("%Y%m%d-%H%M")
+    done = []
+    storage.use_channel(key)
+    try:
+        for model in req.get("models") or [config.CF_IMAGE_MODEL]:
+            tag = model.rsplit("/", 1)[-1]
+            for i, visual in enumerate(req.get("scenes") or []):
+                p = out / f"preview-{stamp}-{tag}-{i + 1}.jpg"
+                try:
+                    images._cloudflare_once(story, {"visual": visual, "chars": ["anatomy_model"] if look else []},
+                                            p, model=model)
+                    storage.put(p)
+                    done.append(p.name)
+                except QuotaExhausted:
+                    raise
+                except Exception as e:
+                    done.append(f"{p.name} failed: {str(e)[:150]}")
+    finally:
+        storage.use_channel(None)
+    return "preview_images: " + "; ".join(done)
+
+
 def handle_request(req):
     a = req.get("action")
     if a == "start":
@@ -435,6 +468,8 @@ def handle_request(req):
         from . import discover
         discover.refresh_analytics(req.get("channel"))
         return f"analytics refreshed for {req.get('channel')}"
+    if a == "preview_images":
+        return preview_images(req)
     job = load(str(req.get("id", "")))
     if not job:
         return f"{a}: unknown job {req.get('id')}"
