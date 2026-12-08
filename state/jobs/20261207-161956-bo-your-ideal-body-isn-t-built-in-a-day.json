@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -39,10 +39,21 @@
   "[2026-12-08T14:09:06+00:00] narration: 10.7 min at speed 1.00, 1185 timed words, voice am_fenrir (kokoro)",
   "[2026-12-08T14:09:09+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-work.tar",
   "[2026-12-08T14:20:47+00:00] long video rendered in 611s: 1920x1080, 10.7 min",
-  "[2026-12-08T14:20:50+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-work.tar"
+  "[2026-12-08T14:20:50+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-work.tar",
+  "[2026-12-08T14:20:52+00:00] thumbnail ready",
+  "[2026-12-08T14:22:44+00:00] Short 1 rendered: 51.5s — What Happens During a Sudden Routine Shift?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-short1.mp4",
+    "asset": "850790737",
+    "sha256": "710b3c2cdc3948cd03c0e377044130c965388801ff4382e6a8652e47559bfd0b",
+    "n": 1,
+    "duration": 51.5,
+    "title": "What Happens During a Sudden Routine Shift?"
+   }
+  ],
   "work": "850716527",
   "long": {
    "file": "20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-long.mp4",
@@ -54,7 +65,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T14:20:50+00:00",
+ "updated": "2026-12-08T14:22:44+00:00",
  "plan": {
   "title": "The Timeline of Endurance: How Long-Term Routines Change the Body",
   "logline": "Explore how the human body adapts to prolonged environments and routines over extended periods using historical timelines.",
@@ -1648,5 +1659,6 @@
    556.4,
    "Reflections on Time"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day/thumb.jpg"
 }
