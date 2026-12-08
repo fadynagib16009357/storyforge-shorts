@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,10 +29,21 @@
   "[2026-12-08T02:24:36+00:00] plan ready: 'Cold Shower vs Hot Shower: What Each Does to Your Body', 7 chapters, 72 scenes, 1121 words, 3 Shorts",
   "[2026-12-08T02:26:24+00:00] 61 images ready",
   "[2026-12-08T02:29:24+00:00] narration: 8.9 min at speed 1.00, 1121 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T02:40:17+00:00] long video rendered in 581s: 1920x1080, 8.9 min"
+  "[2026-12-08T02:40:17+00:00] long video rendered in 581s: 1920x1080, 8.9 min",
+  "[2026-12-08T02:40:22+00:00] thumbnail ready",
+  "[2026-12-08T02:42:05+00:00] Short 1 rendered: 39.6s — Why Cold Showers Wake You Up Instantly"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-121652-bo-cold-shower-vs-hot-shower-what-each--short1.mp4",
+    "asset": "848408611",
+    "sha256": "ef7c80a777d2b2f3a2116d1f044fea872d68c87f5a13cd5523a28d2a7d9f4d2e",
+    "n": 1,
+    "duration": 39.6,
+    "title": "Why Cold Showers Wake You Up Instantly"
+   }
+  ],
   "work": "848403620",
   "long": {
    "file": "20261207-121652-bo-cold-shower-vs-hot-shower-what-each--long.mp4",
@@ -44,7 +55,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T02:40:20+00:00",
+ "updated": "2026-12-08T02:42:05+00:00",
  "plan": {
   "title": "Cold Shower vs Hot Shower: What Each Really Does to Your Body",
   "logline": "Discover how daily temperature contrast fundamentally alters your circulation, nervous system, and muscle recovery.",
@@ -1722,5 +1733,6 @@
    457.5,
    "Building Your Routine"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-121652-bo-cold-shower-vs-hot-shower-what-each-/thumb.jpg"
 }
