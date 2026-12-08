@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "held",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
  "attempts": {},
  "errors": [
   {
@@ -31,6 +31,7 @@
   }
  ],
  "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
@@ -63,7 +64,9 @@
   "[2026-12-08T19:05:54+00:00] thumbnail ready",
   "[2026-12-08T19:07:46+00:00] Short 1 rendered: 38.7s — Why Morning Weight Is Always A Lie",
   "[2026-12-08T19:09:31+00:00] Short 2 rendered: 37.2s — Why Your Clothes Know Your Muscle Growth First",
-  "[2026-12-08T19:11:39+00:00] Short 3 rendered: 47.1s — Track this instead of body weight"
+  "[2026-12-08T19:11:39+00:00] Short 3 rendered: 47.1s — Track this instead of body weight",
+  "[2026-12-08T19:11:44+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
+  "[2026-12-08T19:11:44+00:00] quality checks passed"
  ],
  "assets": {
   "shorts": [
@@ -102,7 +105,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T19:11:39+00:00",
+ "updated": "2026-12-08T19:11:44+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -1836,5 +1839,72 @@
    "Confirmed Adaptation"
   ]
  ],
- "thumb_path": "state/jobs/20261207-161956-bo-how-to-track-progress-beyond-the-num/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-161956-bo-how-to-track-progress-beyond-the-num/thumb.jpg",
+ "qa": {
+  "checked": "2026-12-08T19:11:44+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-161956-bo-how-to-track-progress-beyond-the-num-long.mp4",
+   "title": "How To Track Fitness Progress Beyond The Scale",
+   "description": "Tired of letting a single number on the bathroom scale dictate your mood? Discover evidence-based methods to track your true body composition, strength gains, and physiological progress.\n\nChapters\n00:00 The Problem with Scales\n01:03 Detecting Real Signals\n02:26 Ruling Out Noise\n04:06 Visualizing Your Work\n05:31 Independent Markers\n07:06 Refining Your Metrics\n08:12 Confirmed Adaptation\n\nSources\n• Wikipedia: Confidence of Life Detection Scale — https://en.wikipedia.org/wiki/Confidence_of_Life_Detection_Scale\n• Wikipedia: Kanban (development) — https://en.wikipedia.org/wiki/Kanban_(development)\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#FitnessScience #BodyComposition #WorkoutTips",
+   "tags": "track fitness progress, how to measure fat loss, scale weight fluctuations, body composition tracking, fitness metrics, muscle gain tracking, fitness science, beyond the scale, progress photos measurements, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-161956-bo-how-to-track-progress-beyond-the-num/thumb.jpg",
+   "titles": [
+    "Why Your Bathroom Scale Is Lying To You",
+    "How To Track Fitness Progress Beyond The Scale",
+    "Stop Relying On The Scale To Measure Fitness"
+   ],
+   "pinned_comment": "What is your go-to method for tracking progress when the scale refuses to move? Let's discuss below!",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-161956-bo-how-to-track-progress-beyond-the-num-short1.mp4",
+    "title": "Why Morning Weight Is Always A Lie",
+    "description": "Why morning weight is always a lie.\n\n▶ Full video: How To Track Fitness Progress Beyond The Scale\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #WeightLoss #Bodybuilding",
+    "titles": [
+     "Why Morning Weight Is Always A Lie",
+     "Stop Trusting Your Daily Scale Weight",
+     "The Truth About Scale Weight Swings"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How To Track Fitness Progress Beyond The Scale”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-161956-bo-how-to-track-progress-beyond-the-num-short2.mp4",
+    "title": "Why Your Clothes Know Your Muscle Growth First",
+    "description": "Stop trusting the scale when your clothes fit completely differently.\n\n▶ Full video: How To Track Fitness Progress Beyond The Scale\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #MuscleGain #WorkoutTips",
+    "titles": [
+     "Why Your Clothes Know Your Muscle Growth First",
+     "Stop Trusting the Scale for Muscle Gain",
+     "The Garment Fit Test Explained"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How To Track Fitness Progress Beyond The Scale”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-161956-bo-how-to-track-progress-beyond-the-num-short3.mp4",
+    "title": "Track this instead of body weight",
+    "description": "Want to know if your workout worked without a scale?\n\n▶ Full video: How To Track Fitness Progress Beyond The Scale\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #WorkoutTips #MuscleGrowth",
+    "titles": [
+     "Why the scale lies to you",
+     "Track this instead of body weight",
+     "Is your workout actually working?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How To Track Fitness Progress Beyond The Scale”."
+   }
+  ]
+ }
 }
