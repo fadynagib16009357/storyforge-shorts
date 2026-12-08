@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.1-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,23 @@
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: How to track progress beyond the number on the scale (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T06:26:17+00:00] plan ready: 'Track Fitness Progress Without the Scale: Proven Methods', 7 chapters, 85 scenes, 1512 words, 3 Shorts",
   "[2026-12-08T06:28:18+00:00] 70 images ready",
-  "[2026-12-08T06:33:58+00:00] narration: 11.1 min at speed 1.00, 1512 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-08T06:33:58+00:00] narration: 11.1 min at speed 1.00, 1512 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T06:48:46+00:00] long video rendered in 798s: 1920x1080, 11.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "849114502"
+  "work": "849164695",
+  "long": {
+   "file": "20261207-161956-bo-how-to-track-progress-beyond-the-num-long.mp4",
+   "asset": "849163151",
+   "sha256": "13f12a095d02c0615983c655d07047a2bc33caea9e87ca9885d2c74d6adc78aa",
+   "duration": 665.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T06:35:28+00:00",
+ "updated": "2026-12-08T06:48:50+00:00",
  "plan": {
   "title": "Beyond the Scale: Smarter Ways to Track Fitness Progress",
   "logline": "Learn how to measure real improvement with proven frameworks from NASA and lean manufacturing, not just the bathroom scale.",
@@ -1898,5 +1905,35 @@
    84
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Weight Isn't Everything"
+  ],
+  [
+   95.8,
+   "What to Measure?"
+  ],
+  [
+   187.9,
+   "Confidence Scale Analogy"
+  ],
+  [
+   288.1,
+   "Kanban Your Gains"
+  ],
+  [
+   391.2,
+   "Data Over Time"
+  ],
+  [
+   481.9,
+   "Avoiding Common Traps"
+  ],
+  [
+   565.2,
+   "Putting It All Together"
+  ]
+ ]
 }
