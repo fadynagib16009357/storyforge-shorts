@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 78,
+ "detail": "Rendering Short 2 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,10 +29,30 @@
   "[2026-12-08T03:50:20+00:00] plan ready: 'What Happens to Your Body When You Quit Sugar for 30 Days', 7 chapters, 72 scenes, 1276 words, 3 Shorts",
   "[2026-12-08T03:52:37+00:00] 66 images ready",
   "[2026-12-08T03:55:14+00:00] narration: 10.4 min at speed 1.00, 1276 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T04:03:20+00:00] long video rendered in 428s: 1920x1080, 10.4 min"
+  "[2026-12-08T04:03:20+00:00] long video rendered in 428s: 1920x1080, 10.4 min",
+  "[2026-12-08T04:03:25+00:00] thumbnail ready",
+  "[2026-12-08T04:04:34+00:00] Short 1 rendered: 46.1s — What Happens in 24 Hours Without Sugar?",
+  "[2026-12-08T04:05:31+00:00] Short 2 rendered: 37.5s — Can Ditching Sugar Clear Your Skin?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short1.mp4",
+    "asset": "848657747",
+    "sha256": "e44472827fe38a4d68f0e08cf4548151e19a50da29e015b364342b14d62a1033",
+    "n": 1,
+    "duration": 46.1,
+    "title": "What Happens in 24 Hours Without Sugar?"
+   },
+   {
+    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-short2.mp4",
+    "asset": "848660580",
+    "sha256": "0028c39b1f99806348504e79d3e807892733702f892741c8bdce866d65dc0c9d",
+    "n": 2,
+    "duration": 37.5,
+    "title": "Can Ditching Sugar Clear Your Skin?"
+   }
+  ],
   "work": "848654708",
   "long": {
    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-long.mp4",
@@ -44,7 +64,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T04:03:23+00:00",
+ "updated": "2026-12-08T04:05:31+00:00",
  "plan": {
   "title": "30 Days Sugar‑Free: What Really Happens Inside Your Body",
   "logline": "Cutting added sugar for a month reshapes metabolism, skin and cravings – the science behind the change.",
@@ -1808,5 +1828,6 @@
    551.8,
    "Takeaway"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-121652-bo-what-happens-to-your-body-if-you-sto/thumb.jpg"
 }
