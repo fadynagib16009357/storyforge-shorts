@@ -88,6 +88,8 @@ another creator's lines, jokes or structure word for word.
 - End by looping back to the opening idea in one punchy line ("Boring? That's the point."), then the call to
   action.
 - Signposts that keep it moving: "Here's what happened.", "So let's kill that excuse.", "Go on, try it."
+- Use each device ONCE per video at most; never repeat a stock line ("your brain is looking for a way out") across
+  chapters. Every chapter must teach a concrete fact. No dangerous dares (no max lifts "right now").
 - No sponsor reads, product plugs, discount codes or "link in the description" (the channel has no sponsors).
 - Experts and studies are named for what they found; never put invented words in a real person's mouth.
 
