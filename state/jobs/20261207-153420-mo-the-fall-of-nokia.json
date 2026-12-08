@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T15:34:20+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -52,7 +52,9 @@
   "[2026-12-08T08:40:33+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dtVI2EdDB1s/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save.",
   "[2026-12-08T08:40:41+00:00] Short 3 uploaded: https://youtube.com/shorts/_Txe41jt5Sw (public). Related video: manual_required",
   "[2026-12-08T08:40:41+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/_Txe41jt5Sw/edit → 'Related video' → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne” (https://youtu.be/Td8iRYKSmkY) → Save.",
-  "[2026-12-08T08:42:25+00:00] restored saved work files from the previous run"
+  "[2026-12-08T08:42:25+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:42:31+00:00] publishing verified: Td8iRYKSmkY=public, 3MHXWB_m2IA=public, dtVI2EdDB1s=public, _Txe41jt5Sw=public",
+  "[2026-12-08T08:42:32+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -108,7 +110,7 @@
     "playlist": "Billion-Dollar Failures",
     "comment_id": "Ugy-QaSKUB6uRbCZyrp4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
     "is_short": true
    },
@@ -129,7 +131,7 @@
     "playlist": "Billion-Dollar Failures",
     "comment_id": "Ugz2wX5dZoV0SM8ypWN4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
     "is_short": true
    },
@@ -150,9 +152,9 @@
     "playlist": "Billion-Dollar Failures",
     "comment_id": "Ugz0SiOzLxeiXLDz3el4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -169,7 +171,7 @@
    "views": 0
   }
  },
- "updated": "2026-12-08T08:42:25+00:00",
+ "updated": "2026-12-08T08:42:32+00:00",
  "plan": {
   "title": "The Fall of Nokia: From Global Titan to Lost Giant",
   "logline": "How a Finnish powerhouse lost its throne to bureaucracy, missed trends, and a controversial deal with Microsoft.",
@@ -2094,5 +2096,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
