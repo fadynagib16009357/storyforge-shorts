@@ -19,13 +19,14 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
   "Short 1 skipped: 172 words / 12 scenes",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-a-simple-strength-plan-for-your-next-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-a-simple-strength-plan-for-your-next-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-a-simple-strength-plan-for-your-next-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-a-simple-strength-plan-for-your-next-work.tar"
@@ -51,15 +52,23 @@
   "[2026-12-08T15:49:04+00:00] 68 images ready",
   "[2026-12-08T15:49:07+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-a-simple-strength-plan-for-your-next-work.tar",
   "[2026-12-08T15:51:35+00:00] narration: 9.5 min at speed 1.00, 1326 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T15:51:38+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-a-simple-strength-plan-for-your-next-work.tar"
+  "[2026-12-08T15:51:38+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-a-simple-strength-plan-for-your-next-work.tar",
+  "[2026-12-08T15:59:48+00:00] long video rendered in 444s: 1920x1080, 9.5 min",
+  "[2026-12-08T15:59:51+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-a-simple-strength-plan-for-your-next-work.tar"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "file": "20261207-161956-bo-a-simple-strength-plan-for-your-next-long.mp4",
+   "asset": "851167216",
+   "sha256": "b12cffa4d8a17a6cb63213c697eff260200d4130d5ed020a80ca1fbb1d4f68d7",
+   "duration": 571.3
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T15:51:38+00:00",
+ "updated": "2026-12-08T15:59:51+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -1665,5 +1674,35 @@
    71,
    73
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "Day 1"
+  ],
+  [
+   75.0,
+   "Week 1"
+  ],
+  [
+   157.6,
+   "Week 2"
+  ],
+  [
+   239.4,
+   "Week 3"
+  ],
+  [
+   317.6,
+   "Week 4"
+  ],
+  [
+   407.1,
+   "Limits & Recovery"
+  ],
+  [
+   478.5,
+   "The Next Step"
+  ]
+ ]
 }
