@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -37,10 +37,21 @@
   "[2026-12-08T13:03:20+00:00] narration: 9.3 min at speed 1.00, 1164 timed words, voice am_fenrir (kokoro)",
   "[2026-12-08T13:03:23+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
   "[2026-12-08T13:11:58+00:00] long video rendered in 465s: 1920x1080, 9.3 min",
-  "[2026-12-08T13:12:01+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar"
+  "[2026-12-08T13:12:01+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
+  "[2026-12-08T13:12:03+00:00] thumbnail ready",
+  "[2026-12-08T13:13:46+00:00] Short 1 rendered: 57.6s — Why Your Muscles Ache Days After Training"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-short1.mp4",
+    "asset": "850529985",
+    "sha256": "ed951af775253b2864d86c4f4e4d10202c002d7424d05f537b0b42ded2739fb7",
+    "n": 1,
+    "duration": 57.6,
+    "title": "Why Your Muscles Ache Days After Training"
+   }
+  ],
   "work": "850472800",
   "long": {
    "file": "20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-long.mp4",
@@ -52,7 +63,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T13:12:01+00:00",
+ "updated": "2026-12-08T13:13:46+00:00",
  "plan": {
   "title": "Starting From Zero: Your First Gym Blueprint",
   "logline": "Discover what actually happens to your body when you build a brand new gym routine from absolute zero.",
@@ -1872,5 +1883,6 @@
    492.8,
    "Beyond the Gym Floor"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-what-to-focus-on-in-the-gym-when-you/thumb.jpg"
 }
