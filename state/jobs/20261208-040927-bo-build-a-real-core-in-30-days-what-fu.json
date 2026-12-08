@@ -19,12 +19,13 @@
  "also_upload": "",
  "created": "2026-12-08T04:09:27+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar"
  ],
@@ -35,16 +36,24 @@
   "[2026-12-08T14:32:22+00:00] 69 images ready",
   "[2026-12-08T14:32:24+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
   "[2026-12-08T14:35:57+00:00] narration: 9.1 min at speed 1.00, 1384 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T14:35:59+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar"
+  "[2026-12-08T14:35:59+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
+  "[2026-12-08T14:46:01+00:00] long video rendered in 546s: 1920x1080, 9.1 min",
+  "[2026-12-08T14:46:04+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar"
  ],
  "assets": {
   "shorts": [],
-  "work": "850822418"
+  "work": "850822418",
+  "long": {
+   "file": "20261208-040927-bo-build-a-real-core-in-30-days-what-fu-long.mp4",
+   "asset": "850885106",
+   "sha256": "430cee26160bdfc844c7df4b919f5faf56f1ea9fd5952e3734b8970a4ef9a440",
+   "duration": 548.4
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T14:35:59+00:00",
+ "updated": "2026-12-08T14:46:04+00:00",
  "plan": {
   "title": "Build a Real Core in 30 Days: What Happens to Your Body",
   "logline": "A 30-day timeline of full core training, from the deep muscles that brace you before you move to stronger, longer-lasting abs, with an honest look at back pain, belly fat and visible abs.",
@@ -1642,5 +1651,31 @@
    84
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Day 1"
+  ],
+  [
+   90.1,
+   "Week 1"
+  ],
+  [
+   190.2,
+   "Week 2"
+  ],
+  [
+   272.9,
+   "Weeks 3-4"
+  ],
+  [
+   388.0,
+   "What Most People Miss"
+  ],
+  [
+   473.0,
+   "Day 30"
+  ]
+ ]
 }
