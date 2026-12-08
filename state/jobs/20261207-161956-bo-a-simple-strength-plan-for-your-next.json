@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,10 +30,21 @@
   "[2026-12-08T04:14:03+00:00] plan ready: 'Your Next 4 Weeks of Strength Training', 7 chapters, 79 scenes, 1160 words, 3 Shorts",
   "[2026-12-08T04:15:49+00:00] 66 images ready",
   "[2026-12-08T04:20:36+00:00] narration: 9.3 min at speed 1.00, 1160 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T04:32:51+00:00] long video rendered in 656s: 1920x1080, 9.3 min"
+  "[2026-12-08T04:32:51+00:00] long video rendered in 656s: 1920x1080, 9.3 min",
+  "[2026-12-08T04:32:56+00:00] thumbnail ready",
+  "[2026-12-08T04:35:04+00:00] Short 1 rendered: 48.2s — Why Muscle Soreness Hits On Day Two"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-a-simple-strength-plan-for-your-next-short1.mp4",
+    "asset": "848748218",
+    "sha256": "40237b69d7d0f5922f0b0c3fce24af23f12ade1444771896f4c4e27a6b0ac9e5",
+    "n": 1,
+    "duration": 48.2,
+    "title": "Why Muscle Soreness Hits On Day Two"
+   }
+  ],
   "work": "848743219",
   "long": {
    "file": "20261207-161956-bo-a-simple-strength-plan-for-your-next-long.mp4",
@@ -45,7 +56,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T04:32:54+00:00",
+ "updated": "2026-12-08T04:35:04+00:00",
  "plan": {
   "title": "Your Next 4 Weeks of Strength",
   "logline": "Discover what physically happens to your body during a simple four-week strength training progression and how to build lasting muscle safely.",
@@ -1834,5 +1845,6 @@
    491.2,
    "Beyond Four Weeks"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-a-simple-strength-plan-for-your-next/thumb.jpg"
 }
