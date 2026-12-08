@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -37,10 +37,21 @@
   "[2026-12-08T11:36:23+00:00] narration: 9.9 min at speed 1.00, 1230 timed words, voice am_fenrir (kokoro)",
   "[2026-12-08T11:36:25+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-3-gym-sessions-a-week-can-look--work.tar",
   "[2026-12-08T11:49:38+00:00] long video rendered in 712s: 1920x1080, 9.9 min",
-  "[2026-12-08T11:49:40+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-3-gym-sessions-a-week-can-look--work.tar"
+  "[2026-12-08T11:49:40+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-3-gym-sessions-a-week-can-look--work.tar",
+  "[2026-12-08T11:49:43+00:00] thumbnail ready",
+  "[2026-12-08T11:52:04+00:00] Short 1 rendered: 54.0s — Gym Shortcuts vs. A Real Three-Day Routine"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-what-3-gym-sessions-a-week-can-look--short1.mp4",
+    "asset": "850233412",
+    "sha256": "a0bc16c64cf92402332886a308fbf2beb9a49057868b8428c9b2629da5ed8f9f",
+    "n": 1,
+    "duration": 54.0,
+    "title": "Gym Shortcuts vs. A Real Three-Day Routine"
+   }
+  ],
   "work": "850152110",
   "long": {
    "file": "20261207-161956-bo-what-3-gym-sessions-a-week-can-look--long.mp4",
@@ -52,7 +63,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T11:49:40+00:00",
+ "updated": "2026-12-08T11:52:04+00:00",
  "plan": {
   "title": "Three Gym Sessions a Week: What It Really Looks Like",
   "logline": "A realistic look at how three weekly workouts compare to the quick‑fix myths of steroid‑fueled bodies.",
@@ -1887,5 +1898,6 @@
    514.2,
    "Putting It All Together"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-what-3-gym-sessions-a-week-can-look-/thumb.jpg"
 }
