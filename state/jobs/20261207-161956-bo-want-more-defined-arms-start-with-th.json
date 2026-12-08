@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.4-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -32,6 +32,7 @@
  ],
  "warnings": [
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar"
  ],
  "log": [
@@ -41,16 +42,24 @@
   "[2026-12-08T10:52:53+00:00] 69 images ready",
   "[2026-12-08T10:52:55+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar",
   "[2026-12-08T10:58:28+00:00] narration: 12.4 min at speed 1.00, 1600 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T10:58:31+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar"
+  "[2026-12-08T10:58:31+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar",
+  "[2026-12-08T11:13:58+00:00] long video rendered in 835s: 1920x1080, 12.4 min",
+  "[2026-12-08T11:14:02+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar"
  ],
  "assets": {
   "shorts": [],
-  "work": "850008812"
+  "work": "850008812",
+  "long": {
+   "file": "20261207-161956-bo-want-more-defined-arms-start-with-th-long.mp4",
+   "asset": "850096178",
+   "sha256": "96446f94dbab2ec21765bc2949d7debb13c5c6afce768c0357c99ddacff00f04",
+   "duration": 746.4
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T11:00:03+00:00",
+ "updated": "2026-12-08T11:14:02+00:00",
  "plan": {
   "title": "Brothers in Arms: The Tactical Masterpiece of World War II",
   "logline": "Discover how Gearbox Software used real historical research and military tactics to create the groundbreaking tactical shooter Brothers in Arms.",
@@ -1799,5 +1808,35 @@
    80
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Behind Enemy Lines"
+  ],
+  [
+   102.2,
+   "Find, Fix, Flank, Finish"
+  ],
+  [
+   183.4,
+   "Jump Into Normandy"
+  ],
+  [
+   282.9,
+   "Dead Mans Corner"
+  ],
+  [
+   378.9,
+   "The Road to Carentan"
+  ],
+  [
+   479.2,
+   "Real Combat Decisions"
+  ],
+  [
+   681.8,
+   "The End of the Beginning"
+  ]
+ ]
 }
