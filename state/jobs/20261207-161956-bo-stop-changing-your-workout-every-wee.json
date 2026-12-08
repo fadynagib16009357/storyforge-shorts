@@ -19,14 +19,15 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "images",
- "progress": 22,
- "detail": "Generating images: 16/61",
+ "stage": "narrate",
+ "progress": 45,
+ "detail": "Recording the narration",
  "attempts": {},
  "errors": [],
  "warnings": [
   "chart dropped (chart needs 2-8 labelled values): Over 157 million workouts logged show the sheer power of rep",
   "Short 1 skipped: 68 words / 7 scenes",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar"
  ],
  "log": [
@@ -47,7 +48,9 @@
   "[2026-12-08T19:18:20+00:00] chart dropped (chart needs 2-8 labelled values): Over 157 million workouts logged show the sheer power of rep",
   "[2026-12-08T19:18:20+00:00] Short 1 skipped: 68 words / 7 scenes",
   "[2026-12-08T19:18:20+00:00] plan ready: 'Stop Changing Your Workout Every Week', 7 chapters, 75 scenes, 1132 words, 2 Shorts",
-  "[2026-12-08T19:18:22+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar"
+  "[2026-12-08T19:18:22+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar",
+  "[2026-12-08T19:20:03+00:00] 61 images ready",
+  "[2026-12-08T19:20:08+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-stop-changing-your-workout-every-wee-work.tar"
  ],
  "assets": {
   "shorts": []
@@ -55,7 +58,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T19:18:51+00:00",
+ "updated": "2026-12-08T19:20:08+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -1661,7 +1664,8 @@
    74
   ],
   "chart_imgs": [
-   "long_005.jpg"
+   "long_005.jpg",
+   "long_037.jpg"
   ]
  }
 }
