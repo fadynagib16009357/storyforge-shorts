@@ -18,24 +18,26 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "images",
- "progress": 26,
- "detail": "Generating images: 24/61",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: Cold Shower vs Hot Shower: What Each Really Does to Your Body (fitness, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-08T02:24:36+00:00] plan ready: 'Cold Shower vs Hot Shower: What Each Does to Your Body', 7 chapters, 72 scenes, 1121 words, 3 Shorts"
+  "[2026-12-08T02:24:36+00:00] plan ready: 'Cold Shower vs Hot Shower: What Each Does to Your Body', 7 chapters, 72 scenes, 1121 words, 3 Shorts",
+  "[2026-12-08T02:26:24+00:00] 61 images ready",
+  "[2026-12-08T02:29:24+00:00] narration: 8.9 min at speed 1.00, 1121 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "848356318"
+  "work": "848370737"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T02:25:17+00:00",
+ "updated": "2026-12-08T02:29:27+00:00",
  "plan": {
   "title": "Cold Shower vs Hot Shower: What Each Really Does to Your Body",
   "logline": "Discover how daily temperature contrast fundamentally alters your circulation, nervous system, and muscle recovery.",
@@ -1682,5 +1684,6 @@
    69,
    71
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
