@@ -16,10 +16,10 @@
  "auto": false,
  "script": "used/20261207-084324-costco-membership-machine.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "running",
+ "status": "waiting",
  "stage": "publish",
- "progress": 94,
- "detail": "Publishing as public",
+ "progress": 96,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
  "attempts": {
   "publish": 0
  },
@@ -47,7 +47,8 @@
   "[2026-12-07T09:14:57+00:00] Short 2 uploaded: https://youtube.com/shorts/9h6Y4QYNgv0 (public). Related video: manual_required",
   "[2026-12-07T09:14:57+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9h6Y4QYNgv0/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save.",
   "[2026-12-08T04:40:22+00:00] publish requested (public)",
-  "[2026-12-08T04:40:23+00:00] restored saved work files from the previous run"
+  "[2026-12-08T04:40:23+00:00] restored saved work files from the previous run",
+  "[2026-12-08T04:40:26+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -76,7 +77,7 @@
     "title": "Costco Raised Its Fees. Members Stayed."
    }
   ],
-  "work": "844771011",
+  "work": "848763561",
   "long": {
    "file": "20261207-084324-mo-how-costco-really-makes-money-the-me-long.mp4",
    "asset": "844744038",
@@ -135,7 +136,7 @@
    "captions": "uploaded"
   }
  },
- "updated": "2026-12-08T04:40:23+00:00",
+ "updated": "2026-12-08T04:40:29+00:00",
  "plan": {
   "title": "How Costco Really Makes Money (It's Not the Groceries)",
   "logline": "An investigation into how a store that earns about three cents per dollar of sales turns a $65 card, a $1.50 hot dog and fewer than 4,000 products into one of retail's most loyal customer bases.",
@@ -1674,5 +1675,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Costco Really Makes Money (It's Not the Groceries)”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-08T08:05:00+00:00"
 }
