@@ -18,15 +18,17 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "images",
- "progress": 37,
- "detail": "Generating images: 48/64",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/sddovWyem_g/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
   "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/oi5NcDw0E7g/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
-  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/B7L6nhD9vjE/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save."
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/B7L6nhD9vjE/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-dea-work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-dea-work.tar"
  ],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: What Happens to Your Body If You Dead Hang Every Day for 30 Days (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -57,7 +59,11 @@
   "[2026-12-08T16:17:47+00:00] redo requested from images",
   "[2026-12-08T16:39:27+00:00] plan patched before redo: style/characters + 0 scene visuals + 7 narration lines",
   "[2026-12-08T16:39:27+00:00] redo requested from images",
-  "[2026-12-08T16:57:26+00:00] restored saved work files from the previous run"
+  "[2026-12-08T16:57:26+00:00] restored saved work files from the previous run",
+  "[2026-12-08T16:59:13+00:00] 64 images ready",
+  "[2026-12-08T16:59:16+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-dea-work.tar",
+  "[2026-12-08T17:03:04+00:00] narration: 10.4 min at speed 1.00, 1319 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T17:03:07+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-dea-work.tar"
  ],
  "assets": {
   "shorts": [],
@@ -66,7 +72,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T16:58:44+00:00",
+ "updated": "2026-12-08T17:03:07+00:00",
  "plan": {
   "title": "30 Days of Dead Hangs: What Your Body Actually Does",
   "logline": "A day‑by‑day look at how a simple daily dead hang reshapes grip, forearms, and shoulders—and what it can’t magically fix.",
