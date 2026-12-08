@@ -16,10 +16,10 @@
  "auto": false,
  "script": "",
  "created": "2026-12-07T11:37:25+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -110,7 +110,9 @@
   "[2026-12-08T09:01:11+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/b0W9UE8pKPs/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/CJqtodcVbuE) → Save.",
   "[2026-12-08T09:01:16+00:00] Short 3 uploaded: https://youtube.com/shorts/rG4qVidlsE0 (public). Related video: manual_required",
   "[2026-12-08T09:01:16+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rG4qVidlsE0/edit → 'Related video' → choose “What Happens to Your Body When You Do Push-Ups Every Day” (https://youtu.be/CJqtodcVbuE) → Save.",
-  "[2026-12-08T09:02:49+00:00] restored saved work files from the previous run"
+  "[2026-12-08T09:02:49+00:00] restored saved work files from the previous run",
+  "[2026-12-08T09:02:55+00:00] publishing verified: CJqtodcVbuE=public, hsSLg-UW2Zg=public, b0W9UE8pKPs=public, rG4qVidlsE0=public",
+  "[2026-12-08T09:02:55+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -166,9 +168,9 @@
     "playlist": "30-Day Challenges",
     "comment_id": "UgywrWAR07fCG79bs6l4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -187,9 +189,9 @@
     "playlist": "30-Day Challenges",
     "comment_id": "UgyIMiwpXxv_AtrsjMF4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -208,9 +210,9 @@
     "playlist": "30-Day Challenges",
     "comment_id": "UgyC0m2ZBSlu3iANbY54AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -224,11 +226,11 @@
    "comment_id": "Ugz0GElrJU4mk_RsG7B4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "uploaded",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-08T09:02:49+00:00",
+ "updated": "2026-12-08T09:02:55+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Do Push-Ups Every Day",
   "logline": "Discover how daily push-ups impact your upper body strength and endurance based on scientific research.",
@@ -1932,5 +1934,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }

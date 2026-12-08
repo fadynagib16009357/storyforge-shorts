@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "queued",
+ "status": "waiting",
  "stage": "publish",
- "progress": 100,
- "detail": "Publishing the re-made videos",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -89,7 +89,10 @@
   "[2026-12-08T08:46:30+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dA3FF6ea3-4/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/QIWrwDHxPh8) → Save.",
   "[2026-12-08T08:46:31+00:00] publishing verified: QIWrwDHxPh8=private, 0VOoXP5QyJE=private, dA3FF6ea3-4=private",
   "[2026-12-08T08:46:31+00:00] job finished",
-  "[2026-12-08T08:56:12+00:00] redo requested from publish: re-made videos go up as new uploads"
+  "[2026-12-08T08:56:12+00:00] redo requested from publish: re-made videos go up as new uploads",
+  "[2026-12-08T09:02:55+00:00] restored saved work files from the previous run",
+  "[2026-12-08T09:03:02+00:00] long video uploaded: https://youtu.be/KqjD7Xqo5SQ (public)",
+  "[2026-12-08T09:03:06+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -110,7 +113,7 @@
     "title": "Break Your Plateau By Flipping This"
    }
   ],
-  "work": "848337192",
+  "work": "849634066",
   "long": {
    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-long.mp4",
    "asset": "848324528",
@@ -119,9 +122,20 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "KqjD7Xqo5SQ",
+   "url": "https://youtu.be/KqjD7Xqo5SQ",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-08T09:03:02+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "UgyHkt1SsQ2SMb0tVAh4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)"
+  }
  },
- "updated": "2026-12-08T08:56:12+00:00",
+ "updated": "2026-12-08T09:03:09+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
@@ -1853,5 +1867,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Should You Do Cardio Before or After Lifting?”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
