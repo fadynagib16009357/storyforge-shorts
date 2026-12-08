@@ -19,15 +19,22 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "images",
- "progress": 42,
- "detail": "Generating images: 56/61",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar"
+ ],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: What to do when you feel like your progress has stalled (fitness, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-08T12:08:38+00:00] plan ready: 'When Fitness Progress Stalls: The Law of Exponential Growth', 7 chapters, 76 scenes, 1215 words, 3 Shorts"
+  "[2026-12-08T12:08:38+00:00] plan ready: 'When Fitness Progress Stalls: The Law of Exponential Growth', 7 chapters, 76 scenes, 1215 words, 3 Shorts",
+  "[2026-12-08T12:10:25+00:00] 61 images ready",
+  "[2026-12-08T12:10:28+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar",
+  "[2026-12-08T12:15:49+00:00] narration: 10.5 min at speed 1.00, 1215 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T12:15:53+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-do-when-you-feel-like-your-p-work.tar"
  ],
  "assets": {
   "shorts": [],
@@ -36,7 +43,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T12:10:14+00:00",
+ "updated": "2026-12-08T12:15:53+00:00",
  "plan": {
   "title": "When Progress Stalls: The Law of Accelerating Returns",
   "logline": "Explore why breakthroughs feel flat at first and how exponential progress mirrors the human fitness journey.",
@@ -1791,5 +1798,6 @@
    73,
    75
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
