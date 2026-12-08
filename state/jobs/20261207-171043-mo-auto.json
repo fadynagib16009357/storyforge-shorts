@@ -8,21 +8,23 @@
  "short_seconds": 60,
  "visual_style": "cinematic",
  "voice": "",
- "publish": "auto",
+ "publish": "public",
  "use_seed": true,
  "passage": "",
  "channel": "money-mechanics",
- "spread": true,
+ "spread": false,
  "auto": false,
  "script": "",
  "first": false,
  "also_upload": "",
  "created": "2026-12-07T17:10:43+00:00",
- "status": "waiting",
+ "status": "queued",
  "stage": "publish",
  "progress": 90,
- "detail": "2 Shorts already published today; the next one goes out Tue 14:00 UTC",
- "attempts": {},
+ "detail": "Publishing as public",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [
   {
    "at": "2026-12-07T17:20:40+00:00",
@@ -46,7 +48,8 @@
   "[2026-12-07T18:07:04+00:00] Short 3 rendered: 49.1s — Why The Weekly left Ripponlea in 2018",
   "[2026-12-07T18:07:19+00:00] quality checks passed",
   "[2026-12-07T18:07:29+00:00] long video uploaded: https://youtu.be/ZiCjlVRHOoU (public)",
-  "[2026-12-07T18:07:34+00:00] subtitles (CC) for the long video: uploaded"
+  "[2026-12-07T18:07:34+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-08T04:40:22+00:00] publish requested (public)"
  ],
  "assets": {
   "shorts": [
@@ -97,7 +100,7 @@
    "captions": "uploaded"
   }
  },
- "updated": "2026-12-07T18:07:34+00:00",
+ "updated": "2026-12-08T04:40:22+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Weekly With Charlie Pickering: Anatomy of an Australian Satire Institution",
@@ -1781,6 +1784,5 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How KFC's Marketing Blunder Sparked a Chicken Shortage”."
    }
   ]
- },
- "retry_after": "2026-12-08T14:00:00+00:00"
+ }
 }

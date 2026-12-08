@@ -8,19 +8,21 @@
  "short_seconds": 60,
  "visual_style": "cinematic",
  "voice": "",
- "publish": "auto",
+ "publish": "public",
  "use_seed": true,
  "passage": "",
  "channel": "money-mechanics",
- "spread": true,
+ "spread": false,
  "auto": false,
  "script": "used/20261207-084324-costco-membership-machine.json",
  "created": "2026-12-07T08:43:24+00:00",
- "status": "waiting",
+ "status": "running",
  "stage": "publish",
  "progress": 94,
- "detail": "2 Shorts already published today; the next one goes out Tue 14:00 UTC",
- "attempts": {},
+ "detail": "Publishing as public",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [],
  "warnings": [
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3FSdkEsqVoQ/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save.",
@@ -43,7 +45,9 @@
   "[2026-12-07T09:14:52+00:00] Short 1 uploaded: https://youtube.com/shorts/3FSdkEsqVoQ (public). Related video: manual_required",
   "[2026-12-07T09:14:52+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3FSdkEsqVoQ/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save.",
   "[2026-12-07T09:14:57+00:00] Short 2 uploaded: https://youtube.com/shorts/9h6Y4QYNgv0 (public). Related video: manual_required",
-  "[2026-12-07T09:14:57+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9h6Y4QYNgv0/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save."
+  "[2026-12-07T09:14:57+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9h6Y4QYNgv0/edit → 'Related video' → choose “How Costco Really Makes Money (It's Not the Groceries)” (https://youtu.be/C07SxSH_b2g) → Save.",
+  "[2026-12-08T04:40:22+00:00] publish requested (public)",
+  "[2026-12-08T04:40:23+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [
@@ -131,7 +135,7 @@
    "captions": "uploaded"
   }
  },
- "updated": "2026-12-07T09:14:58+00:00",
+ "updated": "2026-12-08T04:40:23+00:00",
  "plan": {
   "title": "How Costco Really Makes Money (It's Not the Groceries)",
   "logline": "An investigation into how a store that earns about three cents per dollar of sales turns a $65 card, a $1.50 hot dog and fewer than 4,000 products into one of retail's most loyal customer bases.",
@@ -1670,6 +1674,5 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Costco Really Makes Money (It's Not the Groceries)”."
    }
   ]
- },
- "retry_after": "2026-12-08T14:00:00+00:00"
+ }
 }

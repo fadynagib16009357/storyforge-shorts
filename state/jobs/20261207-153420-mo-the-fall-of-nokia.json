@@ -8,20 +8,22 @@
  "short_seconds": 60,
  "visual_style": "cinematic",
  "voice": "",
- "publish": "auto",
+ "publish": "public",
  "use_seed": true,
  "passage": "",
  "channel": "money-mechanics",
- "spread": true,
+ "spread": false,
  "auto": false,
  "script": "",
  "first": false,
  "created": "2026-12-07T15:34:20+00:00",
- "status": "waiting",
+ "status": "queued",
  "stage": "publish",
  "progress": 90,
- "detail": "2 Shorts already published today; the next one goes out Tue 14:00 UTC",
- "attempts": {},
+ "detail": "Publishing as public",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [],
  "warnings": [],
  "log": [
@@ -37,7 +39,8 @@
   "[2026-12-07T17:17:41+00:00] Short 3 rendered: 43.2s — Did Microsoft Kill Nokia?",
   "[2026-12-07T17:17:53+00:00] quality checks passed",
   "[2026-12-07T17:18:00+00:00] long video uploaded: https://youtu.be/Td8iRYKSmkY (public)",
-  "[2026-12-07T17:18:04+00:00] subtitles (CC) for the long video: uploaded"
+  "[2026-12-07T17:18:04+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-08T04:40:22+00:00] publish requested (public)"
  ],
  "assets": {
   "shorts": [
@@ -88,7 +91,7 @@
    "captions": "uploaded"
   }
  },
- "updated": "2026-12-07T17:18:05+00:00",
+ "updated": "2026-12-08T04:40:22+00:00",
  "plan": {
   "title": "The Fall of Nokia: From Global Titan to Lost Giant",
   "logline": "How a Finnish powerhouse lost its throne to bureaucracy, missed trends, and a controversial deal with Microsoft.",
@@ -2012,6 +2015,5 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Fall of Nokia: How a Giant Lost the Mobile Throne”."
    }
   ]
- },
- "retry_after": "2026-12-08T14:00:00+00:00"
+ }
 }
