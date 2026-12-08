@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -34,7 +34,9 @@
   "[2026-12-08T04:32:56+00:00] thumbnail ready",
   "[2026-12-08T04:35:04+00:00] Short 1 rendered: 48.2s — Why Muscle Soreness Hits On Day Two",
   "[2026-12-08T04:36:51+00:00] Short 2 rendered: 39.6s — Why You're Lifting Heavier Before Getting Bigger",
-  "[2026-12-08T04:38:32+00:00] Short 3 rendered: 37.9s — Why Skipping Rest Days Destroys Muscle"
+  "[2026-12-08T04:38:32+00:00] Short 3 rendered: 37.9s — Why Skipping Rest Days Destroys Muscle",
+  "[2026-12-08T04:38:38+00:00] quality checks passed",
+  "[2026-12-08T04:38:39+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -63,7 +65,7 @@
     "title": "Why Skipping Rest Days Destroys Muscle"
    }
   ],
-  "work": "848743219",
+  "work": "848759003",
   "long": {
    "file": "20261207-161956-bo-a-simple-strength-plan-for-your-next-long.mp4",
    "asset": "848742021",
@@ -74,7 +76,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T04:38:32+00:00",
+ "updated": "2026-12-08T04:38:42+00:00",
  "plan": {
   "title": "Your Next 4 Weeks of Strength",
   "logline": "Discover what physically happens to your body during a simple four-week strength training progression and how to build lasting muscle safely.",
@@ -1864,5 +1866,82 @@
    "Beyond Four Weeks"
   ]
  ],
- "thumb_path": "state/jobs/20261207-161956-bo-a-simple-strength-plan-for-your-next/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-161956-bo-a-simple-strength-plan-for-your-next/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-08T04:38:38+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-161956-bo-a-simple-strength-plan-for-your-next-long.mp4",
+   "title": "Your Next 4 Weeks of Strength Training",
+   "description": "Discover the exact physical adaptations your body goes through during a four-week strength training progression. Learn how your nervous system, muscles, and recovery respond to a consistent routine over time.\n\nChapters\n00:00 Day 1: The Initial Shock\n01:13 Week 1: Managing the Soreness\n02:20 Week 2: Neurological Efficiency\n03:40 Week 3: Cellular Adaptation\n05:32 Week 4: Visible and Internal Shifts\n06:52 Limits and Recovery\n08:11 Beyond Four Weeks\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#StrengthTraining #FitnessScience #MuscleGrowth",
+   "tags": "strength training plan, 4 week workout progression, muscle science, fitness adaptation, neurological efficiency, muscle soreness recovery, how to build muscle safely, strength routine science, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-161956-bo-a-simple-strength-plan-for-your-next/thumb.jpg",
+   "titles": [
+    "Your Next 4 Weeks of Strength Training",
+    "What Happens to Your Body in 4 Weeks of Strength",
+    "The Science of a 4-Week Strength Routine"
+   ],
+   "pinned_comment": "What is your biggest challenge when sticking to a new strength routine?",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-161956-bo-a-simple-strength-plan-for-your-next-short1.mp4",
+    "title": "Why Muscle Soreness Hits On Day Two",
+    "description": "Why does muscle soreness always hit hardest on day two?\n\n▶ Full video: Your Next 4 Weeks of Strength Training\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #MuscleRecovery #Workout",
+    "titles": [
+     "Why Muscle Soreness Hits On Day Two",
+     "The Science Behind Delayed Muscle Soreness",
+     "Why You Ache Two Days After Lifting"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Your Next 4 Weeks of Strength Training”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-161956-bo-a-simple-strength-plan-for-your-next-short2.mp4",
+    "title": "Why You're Lifting Heavier Before Getting Bigger",
+    "description": "Why are you lifting heavier before your muscles actually look bigger?\n\n▶ Full video: Your Next 4 Weeks of Strength Training\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #StrengthTraining #FitnessScience #Workout",
+    "titles": [
+     "Why You're Lifting Heavier Before Getting Bigger",
+     "The Real Reason Your Strength Jumps So Fast",
+     "Why Strength Comes Before Size"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Your Next 4 Weeks of Strength Training”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-161956-bo-a-simple-strength-plan-for-your-next-short3.mp4",
+    "title": "Why Skipping Rest Days Destroys Muscle",
+    "description": "What actually happens to your muscle fibers when you never rest?\n\n▶ Full video: Your Next 4 Weeks of Strength Training\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #WorkoutRecovery #MuscleGrowth",
+    "titles": [
+     "Why Skipping Rest Days Destroys Muscle",
+     "The Danger of Never Resting Your Muscles",
+     "What Happens When You Skip Rest Days?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Your Next 4 Weeks of Strength Training”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-08T08:05:00+00:00"
 }
