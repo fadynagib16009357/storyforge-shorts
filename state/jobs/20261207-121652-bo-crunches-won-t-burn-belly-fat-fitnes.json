@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
  "attempts": {},
  "errors": [
   {
@@ -42,7 +42,9 @@
   "[2026-12-08T03:12:52+00:00] long video rendered in 530s: 1920x1080, 9.2 min",
   "[2026-12-08T03:12:57+00:00] thumbnail ready",
   "[2026-12-08T03:14:15+00:00] Short 1 rendered: 36.9s — Can You Spot Reduce Belly Fat?",
-  "[2026-12-08T03:15:57+00:00] Short 2 rendered: 47.7s — Where Does Your Fat Really Go?"
+  "[2026-12-08T03:15:57+00:00] Short 2 rendered: 47.7s — Where Does Your Fat Really Go?",
+  "[2026-12-08T03:16:03+00:00] quality checks passed",
+  "[2026-12-08T03:16:04+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -63,7 +65,7 @@
     "title": "Where Does Your Fat Really Go?"
    }
   ],
-  "work": "848502072",
+  "work": "848511849",
   "long": {
    "file": "20261207-121652-bo-crunches-won-t-burn-belly-fat-fitnes-long.mp4",
    "asset": "848500939",
@@ -74,7 +76,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T03:15:57+00:00",
+ "updated": "2026-12-08T03:16:07+00:00",
  "plan": {
   "title": "Crunches Won't Burn Belly Fat: Fitness Myths Busted",
   "logline": "Discover what really happens when you try to spot-reduce fat and why science shatters the biggest fitness myths.",
@@ -1723,5 +1725,69 @@
    "Beyond the Myth"
   ]
  ],
- "thumb_path": "state/jobs/20261207-121652-bo-crunches-won-t-burn-belly-fat-fitnes/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-121652-bo-crunches-won-t-burn-belly-fat-fitnes/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-08T03:16:03+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-121652-bo-crunches-won-t-burn-belly-fat-fitnes-long.mp4",
+   "title": "Why Crunches Won't Burn Belly Fat: Fitness Myths Busted",
+   "description": "Discover what really happens when you try to spot-reduce fat and why science shatters the biggest fitness myths. Learn the truth about core anatomy, energy balance, and effective training backed by evidence.\n\nChapters\n00:00 The Spot Reduction Illusion\n01:29 What Crunches Actually Do\n02:54 The Energy Balance Reality\n03:55 Anatomy of the Core\n05:12 Nutrition and Recovery\n06:22 Safe and Effective Training\n07:26 Beyond the Myth\n\nSources\n• Wikipedia: List of Dragons' Den (British TV programme) offers Series 11-20 — https://en.wikipedia.org/wiki/List_of_Dragons'_Den_(British_TV_programme)_offers_Series_11-20\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#FitnessMyths #BellyFat #CoreWorkout",
+   "tags": "fitness myths, spot reduction, belly fat, crunches myth, core anatomy, fat loss science, abdominal muscles, exercise myths, fitness science, weight loss truth, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-121652-bo-crunches-won-t-burn-belly-fat-fitnes/thumb.jpg",
+   "titles": [
+    "Why Crunches Won't Burn Belly Fat: Fitness Myths Busted",
+    "The Truth About Spot Reduction and Core Training",
+    "Fitness Myths Busted: What Science Says About Fat Loss"
+   ],
+   "pinned_comment": "What is the biggest fitness myth you used to believe before looking at the science? Let us know below!",
+   "playlist": "Myths Busted"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-121652-bo-crunches-won-t-burn-belly-fat-fitnes-short1.mp4",
+    "title": "Can You Spot Reduce Belly Fat?",
+    "description": "Doing a thousand crunches won't burn belly fat.\n\n▶ Full video: Why Crunches Won't Burn Belly Fat: Fitness Myths Busted\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessMyths #CoreWorkout #FatLoss",
+    "titles": [
+     "Can You Spot Reduce Belly Fat?",
+     "Why Crunches Don't Burn Belly Fat",
+     "The Truth About Spot Reduction"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Crunches Won't Burn Belly Fat: Fitness Myths Busted”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-121652-bo-crunches-won-t-burn-belly-fat-fitnes-short2.mp4",
+    "title": "Where Does Your Fat Really Go?",
+    "description": "Your belly fat isn’t burned where you feel the burn.\n\n▶ Full video: Why Crunches Won't Burn Belly Fat: Fitness Myths Busted\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessMyths #FatLoss #GymScience",
+    "titles": [
+     "Where Does Your Fat Really Go?",
+     "The Truth About Burning Belly Fat",
+     "Why Crunches Can't Melt Your Muffin Top"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Crunches Won't Burn Belly Fat: Fitness Myths Busted”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-08T08:05:00+00:00"
 }
