@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [
   {
@@ -59,10 +59,21 @@
   "[2026-12-08T18:51:49+00:00] narration: 9.6 min at speed 1.00, 1195 timed words, voice am_fenrir (kokoro)",
   "[2026-12-08T18:51:51+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
   "[2026-12-08T19:05:49+00:00] long video rendered in 751s: 1920x1080, 9.6 min",
-  "[2026-12-08T19:05:52+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar"
+  "[2026-12-08T19:05:52+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-how-to-track-progress-beyond-the-num-work.tar",
+  "[2026-12-08T19:05:54+00:00] thumbnail ready",
+  "[2026-12-08T19:07:46+00:00] Short 1 rendered: 38.7s — Why Morning Weight Is Always A Lie"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-how-to-track-progress-beyond-the-num-short1.mp4",
+    "asset": "851877493",
+    "sha256": "85f2de005e1e90dff9da89728dd5338c447dcbdb5743426c50945d24ceadff58",
+    "n": 1,
+    "duration": 38.7,
+    "title": "Why Morning Weight Is Always A Lie"
+   }
+  ],
   "long": {
    "file": "20261207-161956-bo-how-to-track-progress-beyond-the-num-long.mp4",
    "asset": "851869297",
@@ -73,7 +84,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T19:05:52+00:00",
+ "updated": "2026-12-08T19:07:46+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -1806,5 +1817,6 @@
    492.7,
    "Confirmed Adaptation"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-how-to-track-progress-beyond-the-num/thumb.jpg"
 }
