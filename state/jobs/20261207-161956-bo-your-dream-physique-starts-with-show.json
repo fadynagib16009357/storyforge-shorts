@@ -19,15 +19,22 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "images",
- "progress": 40,
- "detail": "Generating images: 56/66",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-dream-physique-starts-with-show-work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-dream-physique-starts-with-show-work.tar"
+ ],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: Your dream physique starts with showing up (fitness, 10 long min, 3 Shorts, publish=auto)",
-  "[2026-12-08T13:26:55+00:00] plan ready: 'What Happens to Your Body When You Just Show Up', 7 chapters, 78 scenes, 1238 words, 3 Shorts"
+  "[2026-12-08T13:26:55+00:00] plan ready: 'What Happens to Your Body When You Just Show Up', 7 chapters, 78 scenes, 1238 words, 3 Shorts",
+  "[2026-12-08T13:28:46+00:00] 66 images ready",
+  "[2026-12-08T13:28:48+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-dream-physique-starts-with-show-work.tar",
+  "[2026-12-08T13:33:43+00:00] narration: 9.8 min at speed 1.00, 1238 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T13:33:46+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-your-dream-physique-starts-with-show-work.tar"
  ],
  "assets": {
   "shorts": [],
@@ -36,7 +43,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T13:28:28+00:00",
+ "updated": "2026-12-08T13:33:46+00:00",
  "plan": {
   "title": "Your Dream Physique Starts With Showing Up",
   "logline": "Discover how simply stepping into the gym triggers real body changes and why consistency beats intensity, using the Property Brothers’ relentless schedule as a blueprint.",
@@ -1750,5 +1757,6 @@
    75,
    77
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
