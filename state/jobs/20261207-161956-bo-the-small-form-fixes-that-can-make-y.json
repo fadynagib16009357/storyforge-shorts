@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.4-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -50,16 +50,23 @@
   "[2026-12-08T21:37:05+00:00] plan ready: 'Tiny Form Fixes for Smoother Lifts', 7 chapters, 90 scenes, 1523 words, 3 Shorts",
   "[2026-12-08T21:39:12+00:00] 76 images ready",
   "[2026-12-08T21:42:05+00:00] narration: 11.4 min at speed 1.00, 1523 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T21:43:50+00:00] restored saved work files from the previous run"
+  "[2026-12-08T21:43:50+00:00] restored saved work files from the previous run",
+  "[2026-12-08T21:58:05+00:00] long video rendered in 779s: 1920x1080, 11.4 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "852426463"
+  "work": "852479699",
+  "long": {
+   "file": "20261207-161956-bo-the-small-form-fixes-that-can-make-y-long.mp4",
+   "asset": "852477778",
+   "sha256": "0c79368f17c11e633f2f2015442402a24598a66e86dcc30ceabab58ab34f6bf9",
+   "duration": 683.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T21:45:06+00:00",
+ "updated": "2026-12-08T21:58:09+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2072,5 +2079,35 @@
    "long_032.jpg",
    "long_045.jpg"
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "One Tiny Tweak"
+  ],
+  [
+   100.9,
+   "Grip Width Adjustment"
+  ],
+  [
+   194.2,
+   "Elbow Angle Check"
+  ],
+  [
+   299.1,
+   "Foot Placement"
+  ],
+  [
+   397.4,
+   "Breathing Rhythm"
+  ],
+  [
+   490.1,
+   "Bar Path Alignment"
+  ],
+  [
+   581.3,
+   "Wrap‑Up: Small Edits, Big Gains"
+  ]
+ ]
 }
