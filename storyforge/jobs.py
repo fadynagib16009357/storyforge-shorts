@@ -1326,6 +1326,9 @@ def add_captions(job, cconf):
     srt = work_dir(job) / "long.srt"
     if not cconf.get("playlists") or not rec.get("video_id") or rec.get("captions") == "uploaded":
         return
+    if not cconf.get("upload_captions", True) and not job.get("force_captions"):
+        rec.setdefault("captions", "skipped to save YouTube quota (burned-in captions)")
+        return
     if not srt.exists():
         rec["captions"] = "no subtitle file"
         return

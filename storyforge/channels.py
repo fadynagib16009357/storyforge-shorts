@@ -43,6 +43,8 @@ CHANNELS = {
         # owner's target: 3 long videos + 9 Shorts every day (the daily script writer feeds 3 scripts a day)
         "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 9},
         "playlists": True, "post_pinned_comment": True,
+        # owner 2026-12-08: save YouTube quota (about 450 units a long video); captions are already burned in
+        "upload_captions": False,
     }
 }
 
