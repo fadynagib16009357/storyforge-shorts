@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -33,10 +33,21 @@
   "[2026-12-08T04:58:20+00:00] plan ready: 'How to Build a Daily Habit That Actually Sticks', 7 chapters, 83 scenes, 1443 words, 3 Shorts",
   "[2026-12-08T05:00:37+00:00] 68 images ready",
   "[2026-12-08T05:06:22+00:00] narration: 11.5 min at speed 1.00, 1443 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T05:20:46+00:00] long video rendered in 786s: 1920x1080, 11.5 min"
+  "[2026-12-08T05:20:46+00:00] long video rendered in 786s: 1920x1080, 11.5 min",
+  "[2026-12-08T05:20:51+00:00] thumbnail ready",
+  "[2026-12-08T05:22:57+00:00] Short 1 rendered: 48.9s — Why Your Habits Get Stuck in a 4‑Year Queue"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-how-to-build-a-routine-you-can-actua-short1.mp4",
+    "asset": "848886754",
+    "sha256": "7c8a82a18665d45fe8da10e89407ae1b46d03e03051ec5e08084f6fb753bd8b0",
+    "n": 1,
+    "duration": 48.9,
+    "title": "Why Your Habits Get Stuck in a 4‑Year Queue"
+   }
+  ],
   "work": "848880476",
   "long": {
    "file": "20261207-161956-bo-how-to-build-a-routine-you-can-actua-long.mp4",
@@ -48,7 +59,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T05:20:50+00:00",
+ "updated": "2026-12-08T05:22:57+00:00",
  "plan": {
   "title": "Building a Routine That Sticks",
   "logline": "Discover how to construct an unshakeable daily habit using behavioral science and structured consistency.",
@@ -2049,5 +2060,6 @@
    588.2,
    "Long Term Mastery"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-how-to-build-a-routine-you-can-actua/thumb.jpg"
 }
