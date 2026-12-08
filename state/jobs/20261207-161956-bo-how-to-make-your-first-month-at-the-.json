@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Recording the narration",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -31,16 +31,17 @@
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: How to make your first month at the gym less intimidating (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T05:43:33+00:00] chart dropped (value 30.0 not found in the research notes): Studies show video feedback speeds technique improvement mor",
   "[2026-12-08T05:43:33+00:00] plan ready: 'Conquer Gym Anxiety: Your First 30 Days Made Easy', 7 chapters, 89 scenes, 1513 words, 3 Shorts",
-  "[2026-12-08T05:45:35+00:00] 75 images ready"
+  "[2026-12-08T05:45:35+00:00] 75 images ready",
+  "[2026-12-08T05:51:27+00:00] narration: 11.5 min at speed 1.00, 1513 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "848957422"
+  "work": "848977220"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T05:45:38+00:00",
+ "updated": "2026-12-08T05:51:31+00:00",
  "plan": {
   "title": "First Month at the Gym: Stop the Fear",
   "logline": "Turn the first 30 days into confidence, not anxiety, with proven habits and mindset tricks.",
@@ -2102,5 +2103,6 @@
    86,
    88
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
