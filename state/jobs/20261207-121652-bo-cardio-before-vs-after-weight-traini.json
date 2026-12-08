@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -40,8 +40,6 @@
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar"
  ],
  "log": [
-  "[2026-12-07T19:03:30+00:00] long video rendered in 526s: 1920x1080, 9.7 min",
-  "[2026-12-07T19:03:36+00:00] thumbnail ready",
   "[2026-12-07T19:05:19+00:00] Short 1 rendered: 51.2s — Why Cardio First Makes You Weaker",
   "[2026-12-07T19:06:37+00:00] Short 2 rendered: 38.5s — Break Your Plateau By Flipping This",
   "[2026-12-07T19:06:43+00:00] quality checks passed",
@@ -119,10 +117,21 @@
   "[2026-12-08T19:38:28+00:00] restored saved work files from the previous run",
   "[2026-12-08T19:40:30+00:00] 61 images ready",
   "[2026-12-08T19:44:59+00:00] narration: 9.7 min at speed 1.00, 1223 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T19:58:05+00:00] long video rendered in 691s: 1920x1080, 9.7 min"
+  "[2026-12-08T19:58:05+00:00] long video rendered in 691s: 1920x1080, 9.7 min",
+  "[2026-12-08T19:58:12+00:00] thumbnail ready",
+  "[2026-12-08T20:00:32+00:00] Short 1 rendered: 50.0s — Why Cardio First Makes You Weaker"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-short1.mp4",
+    "asset": "852070176",
+    "sha256": "d1e35ab20d9d2ba234083948dba0008c7a9ece860dd078461991cb0fd8fb8345",
+    "n": 1,
+    "duration": 50.0,
+    "title": "Why Cardio First Makes You Weaker"
+   }
+  ],
   "work": "852061522",
   "long": {
    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-long.mp4",
@@ -134,7 +143,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T19:58:10+00:00",
+ "updated": "2026-12-08T20:00:32+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
