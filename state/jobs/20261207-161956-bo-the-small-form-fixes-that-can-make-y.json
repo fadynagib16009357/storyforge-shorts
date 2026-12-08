@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-the-small-form-fixes-that-can-make-y-work.tar",
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-the-small-form-fixes-that-can-make-y-work.tar"
+ ],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: The small form fixes that can make your lifts feel better (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T09:41:55+00:00] plan ready: 'Small form fixes that instantly improve your lifts', 7 chapters, 76 scenes, 1274 words, 3 Shorts",
@@ -34,7 +37,11 @@
   "[2026-12-08T10:00:48+00:00] thumbnail ready",
   "[2026-12-08T10:02:45+00:00] Short 1 rendered: 44.7s — Are You Squatting On The Wrong Part Of Your Foot?",
   "[2026-12-08T10:04:37+00:00] Short 2 rendered: 42.8s — Stop Arching Your Lower Back On Presses",
-  "[2026-12-08T10:06:25+00:00] Short 3 rendered: 41.0s — Stop Dropping Your Lifts So Fast"
+  "[2026-12-08T10:06:25+00:00] Short 3 rendered: 41.0s — Stop Dropping Your Lifts So Fast",
+  "[2026-12-08T10:06:29+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-the-small-form-fixes-that-can-make-y-work.tar",
+  "[2026-12-08T10:06:30+00:00] quality checks passed",
+  "[2026-12-08T10:06:30+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+  "[2026-12-08T10:06:33+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-the-small-form-fixes-that-can-make-y-work.tar"
  ],
  "assets": {
   "shorts": [
@@ -74,7 +81,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T10:06:25+00:00",
+ "updated": "2026-12-08T10:06:33+00:00",
  "plan": {
   "title": "The Small Form Fixes That Change Your Lifts",
   "logline": "Discover how tiny adjustments to your lifting form can radically alter your biomechanics and protect your joints.",
@@ -1890,5 +1897,82 @@
    "Putting Form Into Practice"
   ]
  ],
- "thumb_path": "state/jobs/20261207-161956-bo-the-small-form-fixes-that-can-make-y/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-161956-bo-the-small-form-fixes-that-can-make-y/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-08T10:06:29+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-161956-bo-the-small-form-fixes-that-can-make-y-long.mp4",
+   "title": "Small form fixes that instantly improve your lifts",
+   "description": "Discover how tiny adjustments to your lifting form can radically alter your biomechanics and protect your joints. Learn actionable cues for foot pressure, spine alignment, and grip torque to make every rep feel stronger.\n\nChapters\n00:00 The Hidden Leverage Trap\n01:23 Foot Pressure and Balance\n02:37 Ribcage and Spine Alignment\n04:09 Scapular Control Basics\n05:31 Grip Width and Torque\n06:43 Tempo and Control\n08:00 Putting Form Into Practice\n\nSources\n• Wikipedia: Wikipedia — https://en.wikipedia.org/wiki/Wikipedia\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#Weightlifting #FitnessScience #WorkoutForm",
+   "tags": "lifting form, biomechanics, joint protection, exercise technique, strength training, gym tips, muscle activation, workout posture, lifting mechanics, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-161956-bo-the-small-form-fixes-that-can-make-y/thumb.jpg",
+   "titles": [
+    "Small form fixes that instantly improve your lifts",
+    "How tiny lifting adjustments protect your joints",
+    "The biomechanics of better lifts and form fixes"
+   ],
+   "pinned_comment": "Which of these form adjustments made the biggest difference in your lifts? Let us know below!",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-161956-bo-the-small-form-fixes-that-can-make-y-short1.mp4",
+    "title": "Are You Squatting On The Wrong Part Of Your Foot?",
+    "description": "Are you driving through the wrong part of your foot during squats?\n\n▶ Full video: Small form fixes that instantly improve your lifts\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #SquatForm #FitnessScience #LegDay",
+    "titles": [
+     "Fix Your Squat Foot Pressure Tripod",
+     "Are You Squatting On The Wrong Part Of Your Foot?",
+     "The Foot Tripod Setup For Heavier Lifts"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Small form fixes that instantly improve your lifts”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-161956-bo-the-small-form-fixes-that-can-make-y-short2.mp4",
+    "title": "Stop Arching Your Lower Back On Presses",
+    "description": "Stop arching your lower back on overhead presses right now.\n\n▶ Full video: Small form fixes that instantly improve your lifts\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #CoreStability #FitnessScience #WorkoutTips",
+    "titles": [
+     "Stop Arching Your Lower Back On Presses",
+     "The Ribcage Stack Fix For Core Stability",
+     "Why You Leak Power On Overhead Lifts"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Small form fixes that instantly improve your lifts”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-161956-bo-the-small-form-fixes-that-can-make-y-short3.mp4",
+    "title": "Stop Dropping Your Lifts So Fast",
+    "description": "Dropping the weight too fast ruins your gains.\n\n▶ Full video: Small form fixes that instantly improve your lifts\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #WorkoutTips #MuscleGrowth",
+    "titles": [
+     "Stop Dropping Your Lifts So Fast",
+     "The Secret To Eccentric Tempo Gains",
+     "Why Speed Ruins Your Muscle Growth"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Small form fixes that instantly improve your lifts”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
