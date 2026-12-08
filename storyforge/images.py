@@ -7,6 +7,7 @@ import base64
 import io
 import json
 import os
+import re
 import zlib
 
 import requests
@@ -77,7 +78,37 @@ def _local(story, scene, scene_index, out_path):
     return out_path
 
 
+_RISKY = re.compile(r"\b(?:bust|breasts?|chest|bra|bikini|lingerie|underwear|nude|naked|bare|shirtless|topless|skin|"
+                    r"curv\w*|hips?|hip bones?|waist\w*|thighs?|glutes?|gluteal|buttocks?|butt|pelvic|pelvis|groin|"
+                    r"ovar\w*|estrogen|testosterone|sexy|sensual|seductive|slender|fat (?:layers?|depots?|zones?|map))\b", re.I)
+SAFE_HINT = "non-sexual, family-friendly educational illustration, fully clothed or abstract anatomical figure"
+
+
+def soften_scene(scene, level):
+    """Prompt for a retry after Cloudflare's NSFW filter refused it. level 1: drop risky words; 2: generic shot."""
+    sc = dict(scene)
+    if level == 1:
+        sc["visual"] = re.sub(r"\s{2,}", " ", _RISKY.sub("body", scene.get("visual", ""))) + f", {SAFE_HINT}"
+    else:
+        sc["visual"] = f"the figure standing in a neutral pose, muscles softly glowing, {SAFE_HINT}"
+    return sc
+
+
 def _cloudflare(story, scene, out_path):
+    try:
+        return _cloudflare_once(story, scene, out_path)
+    except RuntimeError as e:
+        if "nsfw" not in str(e).lower():
+            raise
+    try:  # the safety filter refused the prompt: same scene without the words it reacts to
+        return _cloudflare_once(story, soften_scene(scene, 1), out_path)
+    except RuntimeError as e:
+        if "nsfw" not in str(e).lower():
+            raise
+    return _cloudflare_once(story, soften_scene(scene, 2), out_path)
+
+
+def _cloudflare_once(story, scene, out_path):
     prompt = build_prompt(story, scene)
     until = state.paused_until("cloudflare")
     if until:

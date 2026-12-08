@@ -315,7 +315,13 @@ def process_requests():
     for p in sorted(d.glob("*.json")) if d.exists() else []:
         try:
             req = json.loads(p.read_text())
+            if req.get("action") == "set_private" and state.paused_until("youtube"):
+                handled.append(f"{p.name}: YouTube quota paused; kept for the next run")
+                continue  # needs the YouTube API: keep the request until the pause ends
             handled.append(handle_request(req))
+        except QuotaExhausted as e:
+            handled.append(f"{p.name}: quota ({e}); kept for the next run")
+            continue
         except Exception as e:
             handled.append(f"bad request {p.name}: {e}")
         p.unlink()
@@ -336,6 +342,9 @@ def make_private(key, language, ids=None):
         for r in [ytj.get("long") or {}] + ytj.get("shorts", []):
             if r.get("video_id") and (not ids or r["video_id"] in ids):
                 recs[r["video_id"]] = (j, r)
+        for vid in j.get("replaced_uploads", []):  # old uploads of a re-made job (no longer in its youtube record)
+            if vid in ids and vid not in recs:
+                recs[vid] = (j, {"video_id": vid})
     if not recs:
         return f"set_private {key}/{language}: no videos"
     youtube.use_channel(key)
