@@ -133,15 +133,17 @@ PROFILES = {
 - Never promise guaranteed muscle growth, fat loss or transformations; never claim spot fat reduction; no dangerous
   challenges, steroids or supplement hype. Say results depend on training history, nutrition, intensity, genetics,
   sleep and recovery. Educational only, not medical advice; suggest seeing a professional for health conditions.
-- Visuals: one consistent 3D anatomical figure (character id "anatomy_model") shown in the exercise position with the
-  working muscles highlighted; cross-sections, muscle fibres, nerves and recovery visuals; correct technique.
+- Visuals: one consistent blue x-ray hologram figure (character id "anatomy_model") with the working muscles, nerves
+  and spine glowing red-orange, calm centered poses; cross-sections, muscle fibres, nerves and organ inserts. Never a
+  realistic person: no skin, hair, eyes or face close-ups (for skin or face topics show a skin cross-section insert).
 - Charts: only when the notes contain comparable numbers (e.g. results of a study), with the source.""",
         "research": ["papers", "wikipedia"], "clean_query": True,
         # Owner 2026-12-08: the x-ray hologram look of the best Shorts (blue see-through body, red-orange glow)
         "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible "
                  "skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, "
                  "symmetrical centered composition, calm static pose, deep black background with a soft red glow, "
-                 "cinematic rim lighting, anatomically correct, sharp high detail, no text, no logos",
+                 "cinematic rim lighting, anatomically correct, sharp high detail, never a realistic human face, no skin, "
+                 "no hair, no eyes, no close-up of the face, no text, no logos",
         # Owner 2026-12-08: no human faces; copies on other channels (also_upload) reuse the original 3D anatomy
         # images (the photo-real athlete copy look was removed).
         "voice": "am_fenrir", "short_voice": "am_fenrir", "mood": "energy", "category_id": "27",

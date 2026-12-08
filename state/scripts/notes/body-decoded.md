@@ -60,6 +60,8 @@ When the list runs out, pick new topics using the rules above.
   often a close crop (chest up, waist up, back and spine). For an exercise, show its simplest still moment
   (top of a push-up, bottom of a squat), never mid-air, twisting or fast action; these come out deformed.
 - Inserts: glowing organs, spine, nerves, muscle fibres, fat cells, blood vessels inside the blue body.
+- NEVER a realistic person (owner, 2026-12-08): no skin, hair, eyes or face close-ups, no "portrait" shots. For
+  skin, face or ageing topics use a glowing skin cross-section insert or the blue figure from the chest down.
 - No human faces (owner, 2026-12-08): the figure has a smooth, faceless head; never describe facial expressions.
 - No copies on Bible Chronicles any more: gym videos are published on Body Decoded only.
 
