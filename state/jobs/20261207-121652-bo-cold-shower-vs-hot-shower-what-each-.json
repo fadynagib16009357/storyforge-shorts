@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -28,16 +28,23 @@
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: Cold Shower vs Hot Shower: What Each Really Does to Your Body (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T02:24:36+00:00] plan ready: 'Cold Shower vs Hot Shower: What Each Does to Your Body', 7 chapters, 72 scenes, 1121 words, 3 Shorts",
   "[2026-12-08T02:26:24+00:00] 61 images ready",
-  "[2026-12-08T02:29:24+00:00] narration: 8.9 min at speed 1.00, 1121 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-08T02:29:24+00:00] narration: 8.9 min at speed 1.00, 1121 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-08T02:40:17+00:00] long video rendered in 581s: 1920x1080, 8.9 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "848370737"
+  "work": "848403620",
+  "long": {
+   "file": "20261207-121652-bo-cold-shower-vs-hot-shower-what-each--long.mp4",
+   "asset": "848402515",
+   "sha256": "d4d1547379fdee8c187e9fb01b493b1ddfda03580c6c1bbf37ec2ca01458e148",
+   "duration": 536.8
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T02:29:27+00:00",
+ "updated": "2026-12-08T02:40:20+00:00",
  "plan": {
   "title": "Cold Shower vs Hot Shower: What Each Really Does to Your Body",
   "logline": "Discover how daily temperature contrast fundamentally alters your circulation, nervous system, and muscle recovery.",
@@ -1685,5 +1692,35 @@
    71
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Temperature Shock"
+  ],
+  [
+   64.5,
+   "Blood Flow Shifts"
+  ],
+  [
+   161.5,
+   "The Heat Relaxation"
+  ],
+  [
+   216.0,
+   "Metabolic Activation"
+  ],
+  [
+   290.4,
+   "Immunity and Recovery"
+  ],
+  [
+   382.9,
+   "Limits and Risks"
+  ],
+  [
+   457.5,
+   "Building Your Routine"
+  ]
+ ]
 }
