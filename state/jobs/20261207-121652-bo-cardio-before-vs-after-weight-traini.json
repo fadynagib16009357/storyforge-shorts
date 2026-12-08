@@ -18,9 +18,9 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -67,10 +67,21 @@
   "[2026-12-08T01:58:06+00:00] restored saved work files from the previous run",
   "[2026-12-08T02:00:30+00:00] 61 images ready",
   "[2026-12-08T02:04:22+00:00] narration: 9.7 min at speed 1.00, 1221 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-08T02:15:01+00:00] long video rendered in 572s: 1920x1080, 9.7 min"
+  "[2026-12-08T02:15:01+00:00] long video rendered in 572s: 1920x1080, 9.7 min",
+  "[2026-12-08T02:15:06+00:00] thumbnail ready",
+  "[2026-12-08T02:16:55+00:00] Short 1 rendered: 51.2s — Why Cardio First Makes You Weaker"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-short1.mp4",
+    "asset": "848331554",
+    "sha256": "985c38896f6ac1c4506636cb6054486b4ca6d1fe3b66bb84e41689c92e300d43",
+    "n": 1,
+    "duration": 51.2,
+    "title": "Why Cardio First Makes You Weaker"
+   }
+  ],
   "work": "848325740",
   "long": {
    "file": "20261207-121652-bo-cardio-before-vs-after-weight-traini-long.mp4",
@@ -82,7 +93,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T02:15:04+00:00",
+ "updated": "2026-12-08T02:16:55+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
