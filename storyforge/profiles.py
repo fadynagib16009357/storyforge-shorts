@@ -137,8 +137,11 @@ PROFILES = {
   working muscles highlighted; cross-sections, muscle fibres, nerves and recovery visuals; correct technique.
 - Charts: only when the notes contain comparable numbers (e.g. results of a study), with the source.""",
         "research": ["papers", "wikipedia"], "clean_query": True,
-        "style": "photorealistic 3D anatomical render, muscular ecorche human figure with a smooth faceless head (no human face, no facial features), active muscles glowing red-orange, "
-                 "pure black background, cinematic rim lighting, high detail medical visualization, no text, no logos",
+        # Owner 2026-12-08: the x-ray hologram look of the best Shorts (blue see-through body, red-orange glow)
+        "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible "
+                 "skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, "
+                 "symmetrical centered composition, calm static pose, deep black background with a soft red glow, "
+                 "cinematic rim lighting, anatomically correct, sharp high detail, no text, no logos",
         # Owner 2026-12-08: no human faces; copies on other channels (also_upload) reuse the original 3D anatomy
         # images (the photo-real athlete copy look was removed).
         "voice": "am_fenrir", "short_voice": "am_fenrir", "mood": "energy", "category_id": "27",

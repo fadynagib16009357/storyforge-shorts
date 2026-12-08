@@ -51,10 +51,15 @@ When the list runs out, pick new topics using the rules above.
 - Long video: the very last line is "Subscribe to build your body."
 - Every Short: the very last line is "Go watch the whole video, and subscribe to build your body."
 
-## Look (owner, 2026-12-08: back to the original look; the photo-real athlete look of 2026-12-07 is dropped)
-- The "anatomy_model" character is the 3D anatomical figure (muscular ecorche figure on a black background) with the
-  working muscles glowing red-orange, shown in the exercise position. Not a photo-real person.
-- Cross-sections, muscle fibres, nerves and recovery visuals as inserts.
+## Look (owner, 2026-12-08, final): the x-ray hologram look of the best Shorts
+- The "anatomy_model" character is a translucent BLUE x-ray human body (faint skeleton visible) with the working
+  muscles, nerves and spine glowing RED-ORANGE inside it, on a deep black background. Use this exact look string:
+  "translucent blue x-ray human figure with a smooth featureless head (no face), athletic build, anatomically
+  correct, symmetrical, glowing red-orange muscles, nerves and spine".
+- Compose like those Shorts: centered and symmetrical, calm static poses, front, back or three-quarter view,
+  often a close crop (chest up, waist up, back and spine). For an exercise, show its simplest still moment
+  (top of a push-up, bottom of a squat), never mid-air, twisting or fast action; these come out deformed.
+- Inserts: glowing organs, spine, nerves, muscle fibres, fat cells, blood vessels inside the blue body.
 - No human faces (owner, 2026-12-08): the figure has a smooth, faceless head; never describe facial expressions.
 - No copies on Bible Chronicles any more: gym videos are published on Body Decoded only.
 
