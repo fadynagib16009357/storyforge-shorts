@@ -18,12 +18,16 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ji9oePirH24/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/RH7jnxqorPg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hR4BllTWjQg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save."
+ ],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: What Happens to Your Body If You Stop Eating Sugar for 30 Days (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T03:50:20+00:00] plan ready: 'What Happens to Your Body When You Quit Sugar for 30 Days', 7 chapters, 72 scenes, 1276 words, 3 Shorts",
@@ -35,7 +39,16 @@
   "[2026-12-08T04:05:31+00:00] Short 2 rendered: 37.5s — Can Ditching Sugar Clear Your Skin?",
   "[2026-12-08T04:07:13+00:00] Short 3 rendered: 57.1s — Why Diabetic Runners Swear by Low‑Sugar Before a Race",
   "[2026-12-08T04:07:19+00:00] quality checks passed",
-  "[2026-12-08T04:07:19+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)"
+  "[2026-12-08T04:07:19+00:00] Waiting for the free youtube quota (resets 2026-12-08 08:05 UTC)",
+  "[2026-12-08T08:52:35+00:00] restored saved work files from the previous run",
+  "[2026-12-08T08:52:59+00:00] long video uploaded: https://youtu.be/y6hDJl4Lv_I (public)",
+  "[2026-12-08T08:53:04+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-08T08:53:15+00:00] Short 1 uploaded: https://youtube.com/shorts/Ji9oePirH24 (public). Related video: manual_required",
+  "[2026-12-08T08:53:15+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ji9oePirH24/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
+  "[2026-12-08T08:53:25+00:00] Short 2 uploaded: https://youtube.com/shorts/RH7jnxqorPg (public). Related video: manual_required",
+  "[2026-12-08T08:53:25+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/RH7jnxqorPg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
+  "[2026-12-08T08:53:37+00:00] Short 3 uploaded: https://youtube.com/shorts/hR4BllTWjQg (public). Related video: manual_required",
+  "[2026-12-08T08:53:37+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hR4BllTWjQg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save."
  ],
  "assets": {
   "shorts": [
@@ -73,9 +86,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "Ji9oePirH24",
+    "url": "https://youtube.com/shorts/Ji9oePirH24",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:53:14+00:00",
+    "title": "What Happens in 24 Hours Without Sugar?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Ji9oePirH24",
+     "long_id": "y6hDJl4Lv_I",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ji9oePirH24/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Nutrition & Supplements",
+    "comment_id": "UgyYdIOyFQ9bKqpRu_54AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": true
+   },
+   {
+    "n": 2,
+    "video_id": "RH7jnxqorPg",
+    "url": "https://youtube.com/shorts/RH7jnxqorPg",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:53:24+00:00",
+    "title": "Can Ditching Sugar Clear Your Skin?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "RH7jnxqorPg",
+     "long_id": "y6hDJl4Lv_I",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/RH7jnxqorPg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Nutrition & Supplements",
+    "comment_id": "Ugyl0QB-5uHEXNsfdmR4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": true
+   },
+   {
+    "n": 3,
+    "video_id": "hR4BllTWjQg",
+    "url": "https://youtube.com/shorts/hR4BllTWjQg",
+    "privacy": "public",
+    "uploaded_at": "2026-12-08T08:53:36+00:00",
+    "title": "Why Diabetic Runners Swear by Low‑Sugar Before a Race",
+    "related": {
+     "status": "manual_required",
+     "short_id": "hR4BllTWjQg",
+     "long_id": "y6hDJl4Lv_I",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hR4BllTWjQg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Nutrition & Supplements",
+    "comment_id": "UgzPCiKapmQTTH7x4oJ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "y6hDJl4Lv_I",
+   "url": "https://youtu.be/y6hDJl4Lv_I",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-08T08:52:59+00:00",
+   "thumbnail": "set",
+   "playlist": "Nutrition & Supplements",
+   "comment_id": "UgztVvlBQwr8bvUtwRN4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "processed",
+   "views": 0
+  }
  },
- "updated": "2026-12-08T04:07:23+00:00",
+ "updated": "2026-12-08T08:53:39+00:00",
  "plan": {
   "title": "30 Days Sugar‑Free: What Really Happens Inside Your Body",
   "logline": "Cutting added sugar for a month reshapes metabolism, skin and cravings – the science behind the change.",
@@ -1917,5 +2008,5 @@
    }
   ]
  },
- "retry_after": "2026-12-08T08:05:00+00:00"
+ "verify_tries": 1
 }
