@@ -534,6 +534,7 @@ def handle_request(req):
             apply_plan_patch(job, req["plan_patch"])
         if req.get("first"):  # owner: re-make this one before every other job
             job["first"] = True
+            job.pop("retry_after", None)
         if frm == "plan" and not (job.get("youtube", {}).get("long") or {}).get("video_id") \
                 and not job.get("youtube", {}).get("shorts"):  # write a new script (e.g. research was wrong)
             job.pop("plan", None)
@@ -572,6 +573,7 @@ def handle_request(req):
             job.pop("upload_kit", None)
             job["stage"], job["status"], job["detail"] = frm, "queued", f"Re-making from: {STAGE_LABEL[frm]}"
             job["attempts"] = {}
+            job.pop("retry_after", None)  # an old quota wait must not hold back the re-make
             log(job, f"redo requested from {frm}")
     elif a == "manual_uploaded":  # you uploaded a video yourself: record its link (no API upload will happen for it)
         vid = video_id_from(req.get("url", ""))
