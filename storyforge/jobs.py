@@ -418,6 +418,9 @@ def handle_request(req):
         mode = req.get("mode", "public")
         if mode in ("public", "private") and job["stage"] in ("publish", "verify", "done"):
             job["publish"] = mode
+            if str(req.get("spread", "")).lower() in ("false", "0", "no"):
+                job["spread"] = False  # owner: release the waiting Shorts now instead of a few a day
+                job.pop("retry_after", None)
             job["stage"], job["status"], job["detail"] = "publish", "queued", f"Publishing as {mode}"
             job["attempts"]["publish"] = 0
             log(job, f"publish requested ({mode})")
