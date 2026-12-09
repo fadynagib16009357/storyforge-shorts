@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T03:57:15+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-09T08:44:57+00:00] using the hand-written production plan 'Walk 10,000 Steps Every Day and This Happens to Your Body' (seed)",
   "[2026-12-09T08:44:57+00:00] plan ready: 'Walk 10,000 Steps Every Day and This Happens to Your Body', 7 chapters, 80 scenes, 1329 words, 3 Shorts",
   "[2026-12-09T08:46:24+00:00] 61 images ready",
-  "[2026-12-09T08:51:29+00:00] narration: 9.8 min at speed 1.00, 1329 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T08:51:29+00:00] narration: 9.8 min at speed 1.00, 1329 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T09:04:40+00:00] long video rendered in 712s: 1920x1080, 9.8 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "854535060"
+  "work": "854577474",
+  "long": {
+   "file": "20261209-035715-bo-what-happens-to-your-body-if-you-wal-long.mp4",
+   "asset": "854575931",
+   "sha256": "d03852ec3f8d6c58211f65fdc604b2fc56681adb0a5f7d26e20f3b5074863261",
+   "duration": 588.6
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T08:51:33+00:00",
+ "updated": "2026-12-09T09:04:45+00:00",
  "plan": {
   "title": "Walk 10,000 Steps Every Day and This Happens to Your Body",
   "logline": "Day by day and month by month: what walking 10,000 steps a day really does, from smaller after-meal blood sugar rises on day one to blood pressure after a few months and long-term risk, plus why 10,000 came from a 1965 pedometer name and why benefits start well below it.",
@@ -1604,5 +1611,35 @@
    "long_060.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Day 1"
+  ],
+  [
+   94.0,
+   "The First Week"
+  ],
+  [
+   186.6,
+   "Day 30"
+  ],
+  [
+   268.7,
+   "After a Few Months"
+  ],
+  [
+   337.2,
+   "The Long Game"
+  ],
+  [
+   480.1,
+   "What Most People Miss"
+  ],
+  [
+   546.8,
+   "Your First 30 Days"
+  ]
+ ]
 }
