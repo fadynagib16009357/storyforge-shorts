@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T06:52:45+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,16 +31,23 @@
   "[2026-12-09T10:01:33+00:00] using the hand-written production plan 'Why Are Woody's Arms So Small? (Woody vs Ink vs Volt)' (seed)",
   "[2026-12-09T10:01:33+00:00] plan ready: 'Why Are Woody's Arms So Small? (3 Ways to Train Arms)', 8 chapters, 95 scenes, 1248 words, 3 Shorts",
   "[2026-12-09T10:06:05+00:00] 61 images ready",
-  "[2026-12-09T10:08:08+00:00] narration: 8.1 min at speed 1.00, 1248 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T10:08:08+00:00] narration: 8.1 min at speed 1.00, 1248 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T10:15:12+00:00] long video rendered in 380s: 1920x1080, 8.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "854798692"
+  "work": "854822547",
+  "long": {
+   "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--long.mp4",
+   "asset": "854821361",
+   "sha256": "87934c8ba737ecb1ce9b677532de18600418f9986059d59d75504522fcc175e8",
+   "duration": 486.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T10:08:13+00:00",
+ "updated": "2026-12-09T10:15:17+00:00",
  "plan": {
   "title": "Why Are Woody's Arms So Small? (Woody vs Ink vs Volt)",
   "logline": "Three friends trained arms for six months in three different ways. Woody's arms barely changed and Ink's nearly doubled. We follow one training day, one evening and one week of each to see why.",
@@ -1626,5 +1633,39 @@
    94
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Meet Woody, Ink and Volt"
+  ],
+  [
+   49.1,
+   "Woody's Training Session"
+  ],
+  [
+   120.4,
+   "Ink's Training Session"
+  ],
+  [
+   209.3,
+   "Volt: The Third Way"
+  ],
+  [
+   246.0,
+   "After the Gym"
+  ],
+  [
+   294.0,
+   "Rest Days"
+  ],
+  [
+   344.5,
+   "Ink's Simple Arm Plan"
+  ],
+  [
+   431.8,
+   "Back to Today"
+  ]
+ ]
 }
