@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-09T00:21:10+00:00] plan ready: 'Eat Healthy for 30 Days and This Happens to Your Body', 6 chapters, 77 scenes, 1376 words, 3 Shorts",
   "[2026-12-09T00:25:41+00:00] 65 images ready",
   "[2026-12-09T00:29:20+00:00] narration: 9.3 min at speed 1.00, 1376 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-09T00:39:53+00:00] long video rendered in 565s: 1920x1080, 9.3 min"
+  "[2026-12-09T00:39:53+00:00] long video rendered in 565s: 1920x1080, 9.3 min",
+  "[2026-12-09T00:39:58+00:00] thumbnail ready",
+  "[2026-12-09T00:41:43+00:00] Short 1 rendered: 50.4s — Real Food Makes You Eat Less Without Trying"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-e-short1.mp4",
+    "asset": "853000194",
+    "sha256": "ec00dbc07fd2796a300f4d80d836272083827304a01555d197288abd021f288e",
+    "n": 1,
+    "duration": 50.4,
+    "title": "Real Food Makes You Eat Less Without Trying"
+   }
+  ],
   "work": "852994948",
   "long": {
    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-e-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T00:39:57+00:00",
+ "updated": "2026-12-09T00:41:43+00:00",
  "plan": {
   "title": "Eat Healthy for 30 Days and This Happens to Your Body",
   "logline": "A stage-by-stage look at 30 days of swapping ultra-processed food for whole foods: gut bacteria on day one, appetite and fullness in week one, blood pressure in week two, LDL cholesterol by week four, and why consistency matters more than perfection.",
@@ -1553,5 +1564,6 @@
    454.2,
    "Day 30"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261208-135422-bo-what-happens-to-your-body-when-you-e/thumb.jpg"
 }
