@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-08T04:09:27+00:00",
- "status": "running",
+ "status": "waiting",
  "stage": "publish",
  "progress": 90,
- "detail": "Publishing the re-made videos",
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -63,7 +63,8 @@
   "[2026-12-08T23:21:34+00:00] Short 3 rendered: 51.6s — Why Older Legs Lose Power First (and the Fix)",
   "[2026-12-08T23:21:42+00:00] quality checks passed",
   "[2026-12-09T00:06:32+00:00] redo requested from publish: re-made videos go up as new uploads",
-  "[2026-12-09T00:08:37+00:00] restored saved work files from the previous run"
+  "[2026-12-09T00:08:37+00:00] restored saved work files from the previous run",
+  "[2026-12-09T00:08:45+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -92,7 +93,7 @@
     "title": "Why Older Legs Lose Power First (and the Fix)"
    }
   ],
-  "work": "852757977",
+  "work": "852902194",
   "long": {
    "file": "20261208-040927-bo-slow-twitch-vs-fast-twitch-muscle-ty-long.mp4",
    "asset": "852743679",
@@ -103,7 +104,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T00:08:37+00:00",
+ "updated": "2026-12-09T00:08:50+00:00",
  "plan": {
   "title": "Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?",
   "logline": "Slow-twitch and fast-twitch fibres go head to head on speed, stamina, which you have, trainability, genes and ageing, showing that you are both, muscle by muscle, and that training decides how they perform.",
@@ -1818,5 +1819,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Slow-Twitch vs Fast-Twitch: Which Muscle Do You Have More Of?”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
