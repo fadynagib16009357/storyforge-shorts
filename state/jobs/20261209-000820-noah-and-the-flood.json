@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T00:08:20+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.4-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -44,16 +44,23 @@
   "[2026-12-09T07:01:06+00:00] Short 1 skipped: 185 words / 10 scenes",
   "[2026-12-09T07:01:06+00:00] plan ready: 'Noah’s Flood: History, Myth, and Modern Meaning', 7 chapters, 83 scenes, 1588 words, 2 Shorts",
   "[2026-12-09T07:03:50+00:00] 71 images ready",
-  "[2026-12-09T07:07:27+00:00] narration: 12.4 min at speed 1.00, 1588 timed words, voice bm_george (kokoro)"
+  "[2026-12-09T07:07:27+00:00] narration: 12.4 min at speed 1.00, 1588 timed words, voice bm_george (kokoro)",
+  "[2026-12-09T07:20:31+00:00] long video rendered in 692s: 1920x1080, 12.4 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "854193862"
+  "work": "854239577",
+  "long": {
+   "file": "20261209-000820-noah-and-the-flood-long.mp4",
+   "asset": "854237279",
+   "sha256": "3ba0fec9bdbc38d5af18d92ab42a3f0cd19c77e26bff520ed991b3e142101ed7",
+   "duration": 743.3
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T07:08:59+00:00",
+ "updated": "2026-12-09T07:20:35+00:00",
  "plan": {
   "title": "Noah and the Flood: Truth, Myth, and Meaning",
   "logline": "Explore the ancient story of Noah’s Ark, its origins, contradictions, and what it teaches us today.",
@@ -1739,5 +1746,35 @@
    82
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "A World Under Water"
+  ],
+  [
+   101.6,
+   "Divine Judgment"
+  ],
+  [
+   208.2,
+   "Noah’s Call"
+  ],
+  [
+   311.1,
+   "Building the Ark"
+  ],
+  [
+   403.6,
+   "The Flood Arrives"
+  ],
+  [
+   518.6,
+   "Waters Recede & Covenant"
+  ],
+  [
+   598.1,
+   "Why It Matters"
+  ]
+ ]
 }
