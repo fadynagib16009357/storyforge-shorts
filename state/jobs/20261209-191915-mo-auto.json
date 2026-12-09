@@ -18,16 +18,25 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-09T19:19:15+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "plan",
  "progress": 2,
- "detail": "Writing: chapter 6",
- "attempts": {},
- "errors": [],
+ "detail": "'plan' failed; retrying in the next run",
+ "attempts": {
+  "plan": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-09T19:23:46+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 1/3): QualityRejected('no valid Shorts scripts')"
+  }
+ ],
  "warnings": [],
  "log": [
   "[2026-12-09T19:19:15+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
-  "[2026-12-09T19:19:36+00:00] topic chosen automatically: How Domino's Survived Its Worst Pizza Crisis With Radical Honesty"
+  "[2026-12-09T19:19:36+00:00] topic chosen automatically: How Domino's Survived Its Worst Pizza Crisis With Radical Honesty",
+  "[2026-12-09T19:23:46+00:00] plan failed (attempt 1/3): QualityRejected('no valid Shorts scripts')"
  ],
  "assets": {
   "shorts": []
@@ -35,7 +44,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T19:23:18+00:00",
+ "updated": "2026-12-09T19:23:46+00:00",
  "topic_auto": true,
  "plan_steps": {
   "research": {
@@ -184,7 +193,7 @@
     "sfx": "none"
    },
    {
-    "text": "Widespread complaints about taste and consistency piled up across local stores for years.",
+    "text": "Widespread complaints about taste and consistency piled up across local stores over several years.",
     "intro": "",
     "scripture": "",
     "visual": "A stack of crumpled paper complaint forms resting on a cluttered office desk.",
@@ -420,7 +429,7 @@
     "sfx": "drone"
    },
    {
-    "text": "CEO Patrick Doyle and marketing lead Chris Garrett faced a dangerous choice. They could issue the usual corporate denial, or do something unprecedented.",
+    "text": "CEO Patrick Doyle and his leadership team faced a dangerous choice. They could issue the usual corporate denial, or do something unprecedented.",
     "scripture": "",
     "intro": "",
     "visual": "Two silhouettes seated across a sleek wooden table, leaning forward in an intense discussion under warm overhead lights.",
@@ -447,7 +456,7 @@
     "sfx": "paper_rustle"
    },
    {
-    "text": "Yet Chris Garrett argued that hiding behind spin would only deepen the public's distrust. The internet smelled blood, and half-truths wouldn't work.",
+    "text": "Yet leadership argued that hiding behind spin would only deepen public distrust. The internet smelled blood, and half-truths wouldn't work.",
     "scripture": "",
     "intro": "",
     "visual": "A silhouette of a man gesturing toward a blank projection screen in a darkened conference room.",
@@ -1018,6 +1027,1168 @@
     "delivery": "warm",
     "sfx": "chime"
    }
-  ]
+  ],
+  "review": {
+   "plan": {
+    "title": "Domino’s Crisis: How Radical Honesty Saved a Pizza Empire",
+    "logline": "A viral video exposed Domino’s pizza flaws, and the brand’s daring admission turned disaster into a comeback.",
+    "source": "Wikipedia and public news archives",
+    "characters": [
+     {
+      "id": "tom_monaghan",
+      "name": "Tom Monaghan",
+      "look": "late‑forties, medium build, short dark hair, plain shirt, neutral colours"
+     },
+     {
+      "id": "patrick_doyle",
+      "name": "Patrick Doyle",
+      "look": "early‑fifties, lean, graying hair, blazer, subtle corporate tones"
+     },
+     {
+      "id": "chris_garrett",
+      "name": "Chris Garrett",
+      "look": "mid‑thirties, athletic, short hair, casual polo, bright accent colour"
+     }
+    ],
+    "style_extra": "bright modern palette, clean lines, corporate yet approachable",
+    "chapters": [
+     {
+      "title": "The Crisis Hits",
+      "scenes": [
+       {
+        "text": "A single online clip changed everything for a global pizza giant.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A smartphone resting on a dark wooden table displaying the faint glow of a video screen, cinematic side lighting., Dimly lit room at night, quiet atmosphere., Close-up macro shot focusing on the glowing screen.",
+        "environment": "Dimly lit room at night, quiet atmosphere.",
+        "composition": "Close-up macro shot focusing on the glowing screen.",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "tense",
+        "sfx": "static"
+       },
+       {
+        "text": "For years, customers had whispered about the taste. They called the crust cardboard and the sauce flavorless.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A generic cardboard pizza box left half-open on a kitchen counter, showing a dried-out slice inside., Empty home kitchen, harsh fluorescent ceiling light., Medium eye-level shot.",
+        "environment": "Empty home kitchen, harsh fluorescent ceiling light.",
+        "composition": "Medium eye-level shot.",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Widespread complaints about taste and consistency piled up across local stores over several years.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A stack of crumpled paper complaint forms resting on a cluttered office desk., Corporate office storage room, daytime, muted gray tones., Overhead flat lay shot.",
+        "environment": "Corporate office storage room, daytime, muted gray tones.",
+        "composition": "Overhead flat lay shot.",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "tense",
+        "sfx": "none"
+       },
+       {
+        "text": "Then came the digital era, and social media amplified that negative sentiment overnight.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A laptop screen reflecting abstract streaks of blue and red light in a dark workspace., Modern office after hours, cool ambient light., Wide angle shot.",
+        "environment": "Modern office after hours, cool ambient light.",
+        "composition": "Wide angle shot.",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "urgent",
+        "sfx": "whoosh"
+       },
+       {
+        "text": "The viral video spread across platforms faster than corporate communications could respond.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A silhouette of a person staring intently at the bright glare of a desktop monitor in a dark room., Office cubicle at night, cold glow from screens., Silhouette framing from behind the desk.",
+        "environment": "Office cubicle at night, cold glow from screens.",
+        "composition": "Silhouette framing from behind the desk.",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "tense",
+        "sfx": "drone"
+       },
+       {
+        "text": "Inside the headquarters, internal alarms sounded as sales figures began to slide downward.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A corporate hallway with closed office doors, shadows stretching across the polished floor., Executive floor of an office building, midday, sterile white light., Wide tracking shot down the corridor.",
+        "environment": "Executive floor of an office building, midday, sterile white light.",
+        "composition": "Wide tracking shot down the corridor.",
+        "chars": [],
+        "camera": "pan_down",
+        "delivery": "urgent",
+        "sfx": "footsteps"
+       },
+       {
+        "text": "Executives gathered behind closed doors to review the grim quarterly reports.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A sleek conference table with scattered binders and a muted projector screen casting a blue hue., Boardroom, overcast afternoon light filtering through large glass windows., Medium angle shot across the table.",
+        "environment": "Boardroom, overcast afternoon light filtering through large glass windows.",
+        "composition": "Medium angle shot across the table.",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "tense",
+        "sfx": "none"
+       },
+       {
+        "text": "Leadership recognized an immediate brand-image emergency that threatened the entire company.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A silhouette of a corporate leader standing by a window, looking out over a distant city skyline., Corner office, late afternoon, dramatic shadow play., Low angle wide shot.",
+        "environment": "Corner office, late afternoon, dramatic shadow play.",
+        "composition": "Low angle wide shot.",
+        "chars": [
+         "patrick_doyle"
+        ],
+        "camera": "pull_out",
+        "delivery": "tense",
+        "sfx": "heartbeat"
+       },
+       {
+        "text": "Ignoring the problem was no longer an option. The old recipes were failing in the court of public opinion.",
+        "intro": "",
+        "scripture": "",
+        "visual": "An unbranded metal pizza cutter resting on a stainless steel prep table., Commercial kitchen, stark white work lights., Close-up macro shot.",
+        "environment": "Commercial kitchen, stark white work lights.",
+        "composition": "Close-up macro shot.",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Customers wanted authenticity, and they were vocal about what was missing from the box.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A hand sliding a plain white evaluation form across a polished wooden desk., Corporate office, soft warm interior lighting., Over-the-shoulder shot.",
+        "environment": "Corporate office, soft warm interior lighting.",
+        "composition": "Over-the-shoulder shot.",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "The company stood at a dangerous crossroads, needing a radical shift to survive the fallout.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A modern corporate building exterior viewed from street level, standing tall against a gray evening sky., City downtown, dusk, ambient street lighting., Wide low angle shot looking up.",
+        "environment": "City downtown, dusk, ambient street lighting.",
+        "composition": "Wide low angle shot looking up.",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "urgent",
+        "sfx": "drone"
+       }
+      ]
+     },
+     {
+      "title": "The Viral Video",
+      "scenes": [
+       {
+        "text": "A frustrated customer opened a cardboard box. Inside sat a mangled, unrecognizable pizza. Cheese and toppings smeared across the lid.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Close-up of a damaged pizza box on a dark kitchen table, revealing crushed slices and smeared cheese, dimly lit apartment kitchen, night, quiet atmosphere, close-up",
+        "environment": "dimly lit apartment kitchen, night, quiet atmosphere",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "tense",
+        "sfx": "static"
+       },
+       {
+        "text": "The footage was raw and unpolished. It lacked professional editing or slick angles, making the mistake feel entirely real.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A glowing computer monitor displaying a blurry video player in a dark room, home office, night, cool ambient light from a screen, over-the-shoulder",
+        "environment": "home office, night, cool ambient light from a screen",
+        "composition": "over-the-shoulder",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Viewers across the internet clicked play. The clip spread across social media platforms like wildfire, capturing thousands of views.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A close-up of a smartphone screen showing rapidly increasing view counters and digital icons, dark room, illuminated only by a mobile device, macro shot",
+        "environment": "dark room, illuminated only by a mobile device",
+        "composition": "macro shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "urgent",
+        "sfx": "whoosh"
+       },
+       {
+        "text": "Authentic and unedited, the footage deeply resonated. People recognized their own past disappointments in the ruined meal.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Silhouetted hands holding a smartphone displaying glowing social media comment threads, modern living room, evening, soft lamplight, medium shot",
+        "environment": "modern living room, evening, soft lamplight",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Comments poured in by the hour. Users highlighted specific product flaws, complaining about rubbery cheese and missing toppings.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A computer keyboard under a desk lamp, with rapid typing shadows cast on the wall, office desk, night, warm task lighting, low angle",
+        "environment": "office desk, night, warm task lighting",
+        "composition": "low angle",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "tense",
+        "sfx": "tick"
+       },
+       {
+        "text": "Soon, the single clip sparked a massive flood of similar stories. Customers shared their own photos of terrible food.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Multiple discarded pizza boxes stacked on a kitchen counter next to a laptop, apartment kitchen, daytime, natural window light, wide establishing shot",
+        "environment": "apartment kitchen, daytime, natural window light",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "urgent",
+        "sfx": "none"
+       },
+       {
+        "text": "Public trust in the brand eroded quickly. Years of marketing efforts unravelled over the course of a single weekend.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A sleek corporate skyscraper exterior viewed from street level beneath a heavy gray sky, city financial district, overcast day, cool tones, tilt_up",
+        "environment": "city financial district, overcast day, cool tones",
+        "composition": "tilt_up",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "sad",
+        "sfx": "drone"
+       },
+       {
+        "text": "Corporate headquarters watched the metrics plummet. The digital mob grew louder, demanding answers for the declining quality.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An empty modern boardroom table reflecting a blank presentation screen on the wall, corporate office, daytime, sterile artificial lighting, wide shot",
+        "environment": "corporate office, daytime, sterile artificial lighting",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "tense",
+        "sfx": "heartbeat"
+       },
+       {
+        "text": "The company faced an unprecedented communication disaster. Ignoring the backlash was no longer an option for executives.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a manager standing by a large glass window overlooking a city street, high-rise office, dusk, city lights blurring below, medium wide shot",
+        "environment": "high-rise office, dusk, city lights blurring below",
+        "composition": "medium wide shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "urgent",
+        "sfx": "boom"
+       }
+      ]
+     },
+     {
+      "title": "Leadership’s Decision",
+      "scenes": [
+       {
+        "text": "Inside the corporate headquarters, the mood was tense. The viral video had triggered an emergency response meeting behind closed doors.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a man standing near a large glass window overlooking a city skyline at dusk, dramatic side lighting., Modern boardroom, evening, dim ambient light, empty coffee cups on the table., Wide establishing shot",
+        "environment": "Modern boardroom, evening, dim ambient light, empty coffee cups on the table.",
+        "composition": "Wide establishing shot",
+        "chars": [
+         "patrick_doyle"
+        ],
+        "camera": "drift_left",
+        "delivery": "tense",
+        "sfx": "drone"
+       },
+       {
+        "text": "CEO Patrick Doyle and his leadership team faced a dangerous choice. They could issue the usual corporate denial, or do something unprecedented.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Two silhouettes seated across a sleek wooden table, leaning forward in an intense discussion under warm overhead lights., Corporate meeting room, night, quiet atmosphere., Over-the-shoulder shot",
+        "environment": "Corporate meeting room, night, quiet atmosphere.",
+        "composition": "Over-the-shoulder shot",
+        "chars": [
+         "patrick_doyle",
+         "chris_garrett"
+        ],
+        "camera": "push_in",
+        "delivery": "urgent",
+        "sfx": "none"
+       },
+       {
+        "text": "The risk of admission terrified the old guard. Admitting the crust tasted like cardboard and the sauce like ketchup could destroy the company entirely.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A close-up of a hand resting on a stack of printed consumer complaint papers on a dark wooden desk., Office desk, indoor lighting, solitary working environment., Close-up",
+        "environment": "Office desk, indoor lighting, solitary working environment.",
+        "composition": "Close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "whisper",
+        "sfx": "none"
+       },
+       {
+        "text": "Yet leadership argued that hiding behind spin would only deepen public distrust. The internet smelled blood, and half-truths wouldn't work.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a man gesturing toward a blank projection screen in a darkened conference room., Meeting room, evening, cool blue tones from a monitor., Medium shot",
+        "environment": "Meeting room, evening, cool blue tones from a monitor.",
+        "composition": "Medium shot",
+        "chars": [
+         "chris_garrett"
+        ],
+        "camera": "pan_left",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Patrick Doyle listened carefully. He knew that survival required radical transparency, letting the brutal truth speak directly for the brand.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a man looking out a tall window, holding a pen, deep in thought., Private office, night, city lights blurring in the background., Medium wide shot",
+        "environment": "Private office, night, city lights blurring in the background.",
+        "composition": "Medium wide shot",
+        "chars": [
+         "patrick_doyle"
+        ],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Instead of burying the negative feedback, they gathered the worst customer comments to read them aloud on camera without any filter.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Printed index cards scattered across a dark desk under a harsh single desk lamp., Office desk, night, stark shadows., High-angle shot",
+        "environment": "Office desk, night, stark shadows.",
+        "composition": "High-angle shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "tense",
+        "sfx": "none"
+       },
+       {
+        "text": "Every focus group insight pointed to the same painful reality. The crust was criticized for lacking flavor, and the sauce needed a complete overhaul.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A closed white pizza box resting on an empty table under a dim spotlight., Bare room, moody lighting., Centered close-up",
+        "environment": "Bare room, moody lighting.",
+        "composition": "Centered close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "Preparation for the public apology began in strict confidence. The team drafted a script that owned every single mistake made in the kitchen.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a hand writing on a notepad with a fountain pen in dim light., Wooden desk, quiet room, late evening., Macro shot",
+        "environment": "Wooden desk, quiet room, late evening.",
+        "composition": "Macro shot",
+        "chars": [
+         "patrick_doyle"
+        ],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "They decided to meet the criticism head-on, betting the entire future of the pizza empire on a risky, unfiltered confession to their customers.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a corporate building exterior at night with a single lit window near the top., City street, dark, distant streetlamps., Low angle wide shot",
+        "environment": "City street, dark, distant streetlamps.",
+        "composition": "Low angle wide shot",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "urgent",
+        "sfx": "drone"
+       },
+       {
+        "text": "The stage was set for a confrontation unlike any other in fast-food history. There was no turning back from the path they chose.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An empty stage with a single chair and a microphone stand under a dramatic spotlight., Auditorium, dark, moody atmosphere., Wide symmetrical shot",
+        "environment": "Auditorium, dark, moody atmosphere.",
+        "composition": "Wide symmetrical shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "tense",
+        "sfx": "chime"
+       }
+      ]
+     },
+     {
+      "title": "The Apology Campaign",
+      "scenes": [
+       {
+        "text": "Domino’s decided to stop hiding behind glossy advertisements. They chose a path almost no major food brand had ever dared to walk.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A sleek silhouette of a corporate executive standing alone in a dimly lit studio, casting a long shadow against a stark concrete wall., Minimalist television studio, indoor, moody ambient lighting, wide establishing shot",
+        "environment": "Minimalist television studio, indoor, moody ambient lighting",
+        "composition": "wide establishing shot",
+        "chars": [
+         "patrick_doyle"
+        ],
+        "camera": "drift_left",
+        "delivery": "tense",
+        "sfx": "drone"
+       },
+       {
+        "text": "The company’s executive stepped in front of the cameras. He stood against a plain background, stripped of any corporate spin or defensive marketing.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A faceless figure in a simple dark blazer standing in front of a flat, neutral-colored wall under soft spotlight., Soundstage, indoor, neutral lighting, no props, medium shot",
+        "environment": "Soundstage, indoor, neutral lighting, no props",
+        "composition": "medium shot",
+        "chars": [
+         "patrick_doyle"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Instead of deflecting, he used direct language. He openly acknowledged the brutal consumer feedback, reading the harshest complaints directly off index cards.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A hand holding a stack of white index cards under a desk lamp, with blurred  visible on the top paper., Office desk, indoor, warm directional lighting, close-up",
+        "environment": "Office desk, indoor, warm directional lighting",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "urgent",
+        "sfx": "tick"
+       },
+       {
+        "text": "People across America watched in genuine disbelief. Executives never admitted their flagship product tasted like cardboard and ketchup. Yet here was Domino's doing exactly that.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An old television set glowing in a dark living room, casting a cool blue light on empty couch cushions., Living room, evening, dim ambient light, wide establishing shot",
+        "environment": "Living room, evening, dim ambient light",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "intrigue",
+        "sfx": "static"
+       },
+       {
+        "text": "The apology was absolute. They conceded that the crust was too bland, the sauce lacked character, and the cheese fell entirely flat.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A discarded, half-eaten pizza box resting on a kitchen counter under harsh fluorescent lighting., Kitchen, night, stark overhead light, medium shot",
+        "environment": "Kitchen, night, stark overhead light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "sad",
+        "sfx": "none"
+       },
+       {
+        "text": "Along with the heavy confessions came a clear promise. The leadership team swore a complete recipe overhaul from the crust up was already underway.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A wooden rolling pin resting on a dusted flour counter next to a bowl of fresh ingredients., Test kitchen, daytime, natural window light, close-up",
+        "environment": "Test kitchen, daytime, natural window light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "They invited skeptical customers into the process. Every complaint was treated not as an insult, but as a blueprint for survival.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A stack of printed customer feedback  scattered across a polished oak table., Corporate boardroom, daytime, soft natural light, over-the-shoulder",
+        "environment": "Corporate boardroom, daytime, soft natural light",
+        "composition": "over-the-shoulder",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "The reaction was immediate. Within hours, the candid video triggered massive media attention and sparked intense public conversation across the entire nation.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Multiple glowing computer screens displaying news headlines in a darkened home office., Office space, night, screen illumination, wide establishing shot",
+        "environment": "Office space, night, screen illumination",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "urgent",
+        "sfx": "whoosh"
+       },
+       {
+        "text": "Morning talk shows debated the gamble. Industry experts wondered if radical honesty would save the crumbling brand or finish it off entirely.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A modern broadcast studio desk with microphones silhouetted against a softly blurred background wall., Television studio, indoor, bright professional lighting, medium shot",
+        "environment": "Television studio, indoor, bright professional lighting",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "For the first time in years, people were talking about Domino's not with mockery, but with cautious curiosity about what would come next.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a person looking out a large glass window toward a bustling city street at dusk., High-rise office, evening, city glow, wide establishing shot",
+        "environment": "High-rise office, evening, city glow",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "drone"
+       }
+      ]
+     },
+     {
+      "title": "Rebuilding the Recipe",
+      "scenes": [
+       {
+        "text": "Inside a secure test kitchen, chefs began from scratch. They threw out decades of tradition to rethink the core of their business.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a baker kneading dough on a stainless steel prep table in a brightly lit industrial kitchen., Modern industrial test kitchen, daytime, bright clean lighting, flour dust in the air., Medium shot",
+        "environment": "Modern industrial test kitchen, daytime, bright clean lighting, flour dust in the air.",
+        "composition": "Medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Every ingredient faced intense scrutiny. The team tested dozens of variations of dough, garlic, and herbs to fix the flavor.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Rows of small bowls containing various spices and herbs arranged on a wooden countertop., Test kitchen pantry, indoor lighting, shelves of ingredients in the background., Close-up",
+        "environment": "Test kitchen pantry, indoor lighting, shelves of ingredients in the background.",
+        "composition": "Close-up",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "The old tomato sauce, often criticized as tasting like ketchup, was replaced with a richer, bolder recipe infused with garlic and red pepper.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A wooden spoon lifting a thick, textured red sauce from a metal pot., Commercial kitchen stove, warm overhead lighting, steam rising gently., Close-up",
+        "environment": "Commercial kitchen stove, warm overhead lighting, steam rising gently.",
+        "composition": "Close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Next came the crust. Bakers brushed garlic-herb oil over the edges, creating a golden finish that consumers noticed immediately.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Hands brushing oil onto the edge of a raw pizza dough disc., Prep station, clean lighting, baking pans stacked nearby., Over-the-shoulder shot",
+        "environment": "Prep station, clean lighting, baking pans stacked nearby.",
+        "composition": "Over-the-shoulder shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "To verify the changes, the company brought in everyday consumers for blind taste panels, comparing their pizza directly against top rivals.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Silhouettes of people seated at a long table tasting slices of pizza on plain paper plates., Neutral focus group room, bright fluorescent lighting, observation mirror on the wall., Wide establishing shot",
+        "environment": "Neutral focus group room, bright fluorescent lighting, observation mirror on the wall.",
+        "composition": "Wide establishing shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Participants sampled the new food without knowing the brand. For the first time in years, the feedback turned overwhelmingly positive.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person holding a clipboard and checking a box while looking down at a plate., Focus group room, indoor lighting, minimalist table setting., Close-up",
+        "environment": "Focus group room, indoor lighting, minimalist table setting.",
+        "composition": "Close-up",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "With the recipe finalized, management faced the massive logistical challenge of rolling out the new ingredients to thousands of stores simultaneously.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A delivery truck driving down a suburban street at dusk with headlights on., Suburban road, evening, soft streetlights., Wide tracking shot",
+        "environment": "Suburban road, evening, soft streetlights.",
+        "composition": "Wide tracking shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "tense",
+        "sfx": "drone"
+       },
+       {
+        "text": "Supply chains adjusted overnight. Regional distribution centers packed fresh dough ingredients and new sauce batches for every franchise.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Cardboard boxes stacked high inside a large warehouse logistics facility., Warehouse interior, industrial lighting, concrete floors., Low angle",
+        "environment": "Warehouse interior, industrial lighting, concrete floors.",
+        "composition": "Low angle",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Store operators received comprehensive training manuals and new prep guidelines to ensure absolute consistency across the entire system.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a worker looking at a recipe binder on a stainless steel counter., Pizzeria kitchen after hours, dim ambient light., Medium shot",
+        "environment": "Pizzeria kitchen after hours, dim ambient light.",
+        "composition": "Medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "The foundation was set. By admitting their flaws and rebuilding the product from the crust up, they prepared for their biggest gamble yet.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A freshly baked pizza resting in an open cardboard box on a dark wooden table., Warm restaurant booth, moody lighting, steam rising slowly., Close-up",
+        "environment": "Warm restaurant booth, moody lighting, steam rising slowly.",
+        "composition": "Close-up",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "chime"
+       }
+      ]
+     },
+     {
+      "title": "Marketing the New Truth",
+      "scenes": [
+       {
+        "text": "Domino's took an unprecedented gamble. They invited cameras straight into their kitchens to show the messy, unvarnished truth of how they made their pizzas.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Close-up of flour-dusted hands kneading dough on a stainless steel prep table., A brightly lit commercial kitchen interior, daytime, clean modern equipment., Close-up shot",
+        "environment": "A brightly lit commercial kitchen interior, daytime, clean modern equipment.",
+        "composition": "Close-up shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "New advertisements stripped away the usual corporate gloss. Employees prepped fresh dough and topped pies while acknowledging past failures directly to the viewers.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Silhouette of a kitchen worker tossing pizza dough in the air against a bright prep window., Busy commercial kitchen, daytime, warm overhead lights., Medium shot",
+        "environment": "Busy commercial kitchen, daytime, warm overhead lights.",
+        "composition": "Medium shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "The campaign drove home a central message. It relied on a tagline emphasizing real pizza and absolute honesty about the brand.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A minimalist white product packaging box resting on a dark wooden table., Simple indoor studio setting, soft diffused lighting., Medium establishing shot",
+        "environment": "Simple indoor studio setting, soft diffused lighting.",
+        "composition": "Medium establishing shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Instead of hiding from criticism, the company leaned into it. They launched social campaigns actively encouraging customers to share their feedback online.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A smartphone resting on a desk displaying glowing notification indicators on a dark screen., Modern office desk, indoor, evening ambient light., Close-up shot",
+        "environment": "Modern office desk, indoor, evening ambient light.",
+        "composition": "Close-up shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "People posted photos of their meals, both good and bad, creating an open dialogue that few major corporations had ever dared to attempt.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A modern computer monitor showing blurred digital graphs and community comment threads., Dimly lit home office, nighttime, screen glow illumination., Over-the-shoulder shot",
+        "environment": "Dimly lit home office, nighttime, screen glow illumination.",
+        "composition": "Over-the-shoulder shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "This radical transparency did something remarkable. It began to win back trust from a crucial group of consumers who had long abandoned the brand.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a person opening a front door to retrieve a delivered package., Residential porch, evening, warm porch light., Wide establishing shot",
+        "environment": "Residential porch, evening, warm porch light.",
+        "composition": "Wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Previous lapsed customers returned to test the revamped menu. They found that the company had actually delivered on its promise of a better recipe.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A freshly baked pizza sitting open in a cardboard box on a kitchen counter., Warm home kitchen, evening, cozy lighting., Medium shot",
+        "environment": "Warm home kitchen, evening, cozy lighting.",
+        "composition": "Medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "By owning their mistakes out in the open, the marketing team turned a public relations disaster into an engine for renewed customer loyalty.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A neon open sign glowing brightly inside a modern storefront window., City street corner, dusk, cool blue twilight with warm neon glow., Low angle shot",
+        "environment": "City street corner, dusk, cool blue twilight with warm neon glow.",
+        "composition": "Low angle shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "The strategy proved that admitting fault, when paired with genuine product improvement, could disarm skeptics and reshape public perception entirely.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A stack of folded cardboard pizza boxes resting against a clean industrial wall., Storage room interior, daytime, bright clean lighting., Close-up shot",
+        "environment": "Storage room interior, daytime, bright clean lighting.",
+        "composition": "Close-up shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Honesty had become their strongest marketing tool, setting a new standard for how corporations could handle widespread product failure.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a corporate executive looking out a large glass window toward a city skyline., High-rise office, daytime, natural window light., Wide establishing shot",
+        "environment": "High-rise office, daytime, natural window light.",
+        "composition": "Wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Lessons Learned",
+      "scenes": [
+       {
+        "text": "Domino's crisis proved a vital business truth. Radical transparency builds trust far faster than corporate denial ever could.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A sleek modern corporate boardroom with a glowing digital billboard reflecting confidence and clarity in the glass windows., Modern office interior, dusk, clean lighting, wide establishing shot",
+        "environment": "Modern office interior, dusk, clean lighting",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "When leadership actively listened to harsh customer feedback, product development shifted to what people actually wanted to eat.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a person reviewing sticky notes and customer sketches on a large glass wall., Bright design studio, daytime, medium shot",
+        "environment": "Bright design studio, daytime",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "This customer-centred approach secured deep, lasting loyalty. People respect a brand that admits its mistakes and fixes them.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A warm, rustic kitchen counter with a freshly baked golden pizza box resting under soft pendant lighting., Cozy kitchen, warm evening glow, close-up",
+        "environment": "Cozy kitchen, warm evening glow",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "A severe public relations crisis became the ultimate catalyst for total brand reinvention.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An exterior view of a brightly lit Domino's storefront bustling with evening delivery activity., City street, night, clear weather, wide establishing shot",
+        "environment": "City street, night, clear weather",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Instead of hiding behind PR spin, the pizza giant leaned into vulnerability and emerged fundamentally stronger.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a executive standing tall against a panoramic city skyline at sunrise., High-rise office, early morning, soft natural light, low angle",
+        "environment": "High-rise office, early morning, soft natural light",
+        "composition": "low angle",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Authenticity proved to be their greatest competitive advantage in a crowded fast-food marketplace.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A clean, minimalist podium with a single microphone under focused theatrical lighting., Audience hall, indoor, calm atmosphere, medium shot",
+        "environment": "Audience hall, indoor, calm atmosphere",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Patrick Doyle and his team showed that facing failure head-on can completely rewrite a company's destiny.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A silhouette of a man in a blazer walking down a polished corridor past large glass panels., Corporate hallway, bright daylight, over-the-shoulder",
+        "environment": "Corporate hallway, bright daylight",
+        "composition": "over-the-shoulder",
+        "chars": [
+         "patrick_doyle"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Every business faces moments of truth. The lesson here is simple: listen, adapt, and never stop improving.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An open notebook on a wooden desk with a pen resting beside a cup of steaming coffee., Quiet office desk, indoor, soft morning light, close-up",
+        "environment": "Quiet office desk, indoor, soft morning light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "If you enjoyed this deep dive into corporate turnaround strategies, make sure to subscribe for more business stories.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A glowing minimalist subscribe icon floating against a dark, elegant textured background., Studio setting, dark mood, subtle ambient glow, medium shot",
+        "environment": "Studio setting, dark mood, subtle ambient glow",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "chime"
+       }
+      ]
+     }
+    ],
+    "shorts_ideas": [
+     {
+      "angle": "Why Domino’s chose to admit its pizza was bad and how that confession sparked a comeback",
+      "hook": "What if admitting you’re terrible could actually save your business?"
+     }
+    ],
+    "thumbnail": {
+     "visual": "A cracked pizza box silhouette set against a bright background, with a bold speech bubble that reads “We’re sorry” emerging from the center of the box",
+     "text": "Honest Pizza",
+     "chars": [
+      "tom_monaghan",
+      "patrick_doyle"
+     ]
+    },
+    "sources": [],
+    "research_text": "",
+    "review": {
+     "score": 8,
+     "applied": 3,
+     "problems": [
+      "Repetitive with scene 1, redundant phrasing.",
+      "Check names against verified facts; Chris Garrett was not the marketing lead driving this, Russell Weiner was CMO.",
+      "Incorrect executive name reference."
+     ]
+    },
+    "shorts": [],
+    "yt": {
+     "titles": [
+      "How Domino's Survived Its Worst Pizza Crisis",
+      "Domino's Radical Honesty: Saving a Pizza Empire",
+      "When a Viral Video Forced Domino's to Change"
+     ],
+     "best": 1,
+     "why_best": "It clearly captures the core business strategy and the brand name without relying on cheap clickbait.",
+     "description_intro": "Discover how a devastating viral video exposed Domino's worst flaws and how radical honesty helped the company execute a historic brand comeback. Learn the key decisions behind their turnaround and the ultimate business lesson of owning your mistakes.",
+     "hashtags": [
+      "#Dominos",
+      "#BusinessTurnaround",
+      "#MarketingStrategy"
+     ],
+     "tags": [
+      "Domino's Pizza",
+      "business crisis management",
+      "radical honesty marketing",
+      "brand comeback",
+      "corporate turnaround",
+      "pizza empire",
+      "viral video crisis",
+      "business storytelling",
+      "marketing case study",
+      "fast food history"
+     ],
+     "pinned_comment": "Have you ever seen a brand successfully recover from a massive public relations disaster? Let us know your thoughts below!",
+     "playlist": "Marketing & Pricing",
+     "title": "Domino's Radical Honesty: Saving a Pizza Empire"
+    },
+    "style": "cinematic corporate documentary still, dramatic lighting, shallow depth of field, rich teal and amber grade, premium editorial look, people only as silhouettes or from behind, no faces, no logos, no brand marks, no signs, no readable text or letters anywhere, bright modern palette, clean lines, corporate yet approachable",
+    "voice": "am_michael",
+    "mood": "mystery",
+    "warnings": [
+     "Short 1 skipped: 63 words / 8 scenes"
+    ]
+   },
+   "result": {
+    "score": 8,
+    "applied": 3,
+    "problems": [
+     "Repetitive with scene 1, redundant phrasing.",
+     "Check names against verified facts; Chris Garrett was not the marketing lead driving this, Russell Weiner was CMO.",
+     "Incorrect executive name reference."
+    ]
+   }
+  },
+  "short_0": {
+   "angle": "Why Domino's chose to admit its pizza was bad and how that confession sparked a comeback.",
+   "scenes": [
+    {
+     "text": "Domino's once told millions that its pizza tasted like cardboard.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 1,
+     "visual": "",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "boom",
+     "delivery": "urgent",
+     "beat": "hook",
+     "emphasis": [
+      "cardboard"
+     ],
+     "source": "long-video"
+    },
+    {
+     "text": "Widespread complaints about the crust piled up across local stores.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 2,
+     "visual": "",
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "none",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "complaints"
+     ],
+     "source": "long-video"
+    },
+    {
+     "text": "Social media amplified negative sentiment overnight.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 3,
+     "visual": "",
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "static",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "amplified"
+     ],
+     "source": "long-video"
+    },
+    {
+     "text": "Executives gathered behind closed doors to review grim quarterly reports.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 6,
+     "visual": "",
+     "chars": [],
+     "camera": "pan_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "grim"
+     ],
+     "source": "long-video"
+    },
+    {
+     "text": "Patrick Doyle faced a dangerous choice.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 21,
+     "visual": "",
+     "chars": [
+      "patrick_doyle"
+     ],
+     "camera": "push_in",
+     "sfx": "riser",
+     "delivery": "intrigue",
+     "beat": "twist",
+     "emphasis": [
+      "dangerous choice"
+     ],
+     "source": "long-video"
+    },
+    {
+     "text": "They decided to meet criticism head-on.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 28,
+     "visual": "",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "head-on"
+     ],
+     "source": "long-video"
+    },
+    {
+     "text": "Radical honesty became their strongest marketing tool.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 59,
+     "visual": "",
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "chime",
+     "delivery": "calm",
+     "beat": "end",
+     "emphasis": [
+      "Radical honesty"
+     ],
+     "source": "long-video"
+    },
+    {
+     "text": "The full story is on our channel.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A glowing smartphone resting on a dark wooden table displaying a cinematic video thumbnail.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "whoosh",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "full story"
+     ],
+     "source": "long-video"
+    }
+   ],
+   "yt": {
+    "titles": [
+     "When Domino's Admitted Their Pizza Was Bad",
+     "How Radical Honesty Saved Domino's",
+     "The Day Domino's Confessed"
+    ],
+    "best": 0,
+    "hook_line": "What if admitting your worst flaws could save your business?",
+    "screen_hook": "Admitting Your Pizza Is Bad",
+    "hashtags": [
+     "#Shorts",
+     "#Dominos",
+     "#Business",
+     "#Marketing"
+    ],
+    "title": "When Domino's Admitted Their Pizza Was Bad"
+   }
+  },
+  "metadata": {
+   "titles": [
+    "How Domino's Survived Its Worst Pizza Crisis",
+    "Domino's Radical Honesty: Saving a Pizza Empire",
+    "When a Viral Video Forced Domino's to Change"
+   ],
+   "best": 1,
+   "why_best": "It clearly captures the core business strategy and the brand name without relying on cheap clickbait.",
+   "description_intro": "Discover how a devastating viral video exposed Domino's worst flaws and how radical honesty helped the company execute a historic brand comeback. Learn the key decisions behind their turnaround and the ultimate business lesson of owning your mistakes.",
+   "hashtags": [
+    "#Dominos",
+    "#BusinessTurnaround",
+    "#MarketingStrategy"
+   ],
+   "tags": [
+    "Domino's Pizza",
+    "business crisis management",
+    "radical honesty marketing",
+    "brand comeback",
+    "corporate turnaround",
+    "pizza empire",
+    "viral video crisis",
+    "business storytelling",
+    "marketing case study",
+    "fast food history"
+   ],
+   "pinned_comment": "Have you ever seen a brand successfully recover from a massive public relations disaster? Let us know your thoughts below!",
+   "playlist": "Marketing & Pricing",
+   "title": "Domino's Radical Honesty: Saving a Pizza Empire"
+  }
  }
 }
