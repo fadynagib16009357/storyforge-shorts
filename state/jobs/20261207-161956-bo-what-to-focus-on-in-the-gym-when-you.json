@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "shorts",
- "progress": 78,
- "detail": "Rendering Short 2 of 3",
+ "stage": "qa",
+ "progress": 88,
+ "detail": "Checking quality",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -61,7 +61,8 @@
   "[2026-12-09T03:36:37+00:00] long video rendered in 473s: 1920x1080, 11.2 min",
   "[2026-12-09T03:36:45+00:00] thumbnail ready",
   "[2026-12-09T03:38:00+00:00] Short 1 rendered: 49.8s — Why Your First Squat Feels Impossible",
-  "[2026-12-09T03:39:17+00:00] Short 2 rendered: 49.2s — Add One Plate Weekly, See Gains"
+  "[2026-12-09T03:39:17+00:00] Short 2 rendered: 49.2s — Add One Plate Weekly, See Gains",
+  "[2026-12-09T03:40:30+00:00] Short 3 rendered: 48.0s — Sleep vs Protein: What Beginners Need Most"
  ],
  "assets": {
   "shorts": [
@@ -80,9 +81,17 @@
     "n": 2,
     "duration": 49.2,
     "title": "Add One Plate Weekly, See Gains"
+   },
+   {
+    "file": "20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-short3.mp4",
+    "asset": "853559556",
+    "sha256": "1c7d6dab8a833be08900a5c8b07e7767ad33205039d0d1216761b79b5676eba4",
+    "n": 3,
+    "duration": 48.0,
+    "title": "Sleep vs Protein: What Beginners Need Most"
    }
   ],
-  "work": "853548553",
+  "work": "853560005",
   "long": {
    "file": "20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-long.mp4",
    "asset": "853547449",
@@ -93,7 +102,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T03:39:17+00:00",
+ "updated": "2026-12-09T03:40:36+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
