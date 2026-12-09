@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.0-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -33,17 +33,24 @@
   "[2026-12-09T05:06:26+00:00] plan ready: 'دانيال وجحر الأسود: قصة إيمان وشجاعة', 7 chapters, 54 scenes, 937 words, 3 Shorts",
   "[2026-12-09T05:08:48+00:00] 69 images ready",
   "[2026-12-09T05:09:16+00:00] narration: 12.0 min at speed 1.00, 937 timed words, voice ar-EG-ShakirNeural (piper)",
-  "[2026-12-09T05:11:10+00:00] restored saved work files from the previous run"
+  "[2026-12-09T05:11:10+00:00] restored saved work files from the previous run",
+  "[2026-12-09T05:28:02+00:00] long video rendered in 877s: 1920x1080, 12.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "853826378"
+  "work": "853882554",
+  "long": {
+   "file": "20261208-135422-daniel-in-the-lions-den-long.mp4",
+   "asset": "853880860",
+   "sha256": "d791c1d0224baad092950f71276ec51fb2b8847021491dc96821536cbea7b200",
+   "duration": 719.8
+  }
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T05:13:24+00:00",
+ "updated": "2026-12-09T05:28:05+00:00",
  "plan": {
   "title": "دانيال في جحر الأسود",
   "logline": "قصة إيمان دانيال الذي يواجه الأسود وتدخل الله، وما تعنيه لنا اليوم.",
@@ -1582,5 +1589,35 @@
    52,
    53
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "الفتنة الملكية"
+  ],
+  [
+   90.7,
+   "القرارات والصلوات"
+  ],
+  [
+   215.3,
+   "المؤامرة تُنفّذ"
+  ],
+  [
+   309.0,
+   "الليل في الجحر"
+  ],
+  [
+   411.9,
+   "الفجر المعجزة"
+  ],
+  [
+   508.8,
+   "العقاب للخصوم"
+  ],
+  [
+   621.0,
+   "العبرة والدعوة"
+  ]
+ ]
 }
