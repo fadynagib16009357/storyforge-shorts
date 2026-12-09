@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-09T03:55:39+00:00
+Updated: 2026-12-09T04:32:28+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -29,16 +29,16 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **What happens to your body if you walk 10,000 steps every day (30 days and beyond)** — queued · plan · 0% — Waiting to start
+- **Intermittent fasting vs eating less (daily calorie restriction)** — queued · plan · 0% — Waiting to start
+- **Eating late makes you fat (late-night eating myths)** — queued · plan · 0% — Waiting to start
 - **Noah and the Flood** — queued · plan · 0% — Waiting to start
 - **Moses and the Parting of the Red Sea** — queued · plan · 0% — Waiting to start
 - **David and Goliath** — queued · plan · 0% — Waiting to start
 - **Daniel in the Lions' Den** — queued · plan · 0% — Waiting to start
 - **What Is HIIT? HIIT vs Steady Cardio** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
-- **What happens to your body when you finally get enough sleep** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
-- **What happens to your body when you eat healthy for 30 days** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
-- **Gym vs Calisthenics: Which Builds More Muscle?** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
 
 ## Last run log
 ```
-[2026-12-09T03:55:39+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-09T04:32:28+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
