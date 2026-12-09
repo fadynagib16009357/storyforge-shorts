@@ -19,6 +19,13 @@ from .errors import QuotaExhausted, next_midnight_utc
 NEGATIVE_HINT = "no text, no letters, no watermark, no logo, no subtitles, no frame, no split screen"
 
 
+# owner 2026-12-10: drawn styles (cartoon / illustration) must not get the photorealistic suffix,
+# it turned a "flat 2D" script into shiny 3D dolls
+_DRAWN = re.compile(r"\b(?:cartoon|illustration|illustrated|comic|2D|hand-drawn|vector|anime)\b", re.I)
+DRAWN_HINT = ("clean 2D cartoon illustration, consistent character design, correct anatomy, "
+              "normal well-drawn hands and feet, only the characters named in the scene")
+
+
 def build_prompt(story, scene):
     looks = {c["id"]: f'{c["name"]}: {c["look"]}' for c in story.get("characters", [])}
     people = "; ".join(looks[c] for c in scene.get("chars", []) if c in looks)
@@ -27,7 +34,7 @@ def build_prompt(story, scene):
         scene["visual"],
         f"Characters — {people}" if people else "",
         story.get("framing", "single coherent scene, main subject centered in frame with headroom, vertical-friendly composition"),
-        "photorealistic, highly detailed, cinematic color grading",
+        DRAWN_HINT if _DRAWN.search(story.get("style", "")) else "photorealistic, highly detailed, cinematic color grading",
         NEGATIVE_HINT,
     ]
     return ". ".join(p for p in parts if p)[:2000]
