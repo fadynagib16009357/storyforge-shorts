@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T03:57:15+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 9.0-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-09T07:45:55+00:00] using the hand-written production plan 'Intermittent Fasting vs Eating Less: Which Loses More Fat?' (seed)",
   "[2026-12-09T07:45:55+00:00] plan ready: 'Intermittent Fasting vs Eating Less: Which Loses More Fat?', 8 chapters, 82 scenes, 1266 words, 3 Shorts",
   "[2026-12-09T07:48:00+00:00] 62 images ready",
-  "[2026-12-09T07:51:09+00:00] narration: 9.0 min at speed 1.00, 1266 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T07:51:09+00:00] narration: 9.0 min at speed 1.00, 1266 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T08:03:11+00:00] long video rendered in 636s: 1920x1080, 9.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "854335355"
+  "work": "854374761",
+  "long": {
+   "file": "20261209-035715-bo-intermittent-fasting-vs-eating-less--long.mp4",
+   "asset": "854372685",
+   "sha256": "7144d61ca4c62fbd988ac3288238ebc6fc3c2bd2738e4229591a934d6068cefb",
+   "duration": 542.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T07:52:35+00:00",
+ "updated": "2026-12-09T08:03:15+00:00",
  "plan": {
   "title": "Intermittent Fasting vs Eating Less: Which Loses More Fat?",
   "logline": "A round-by-round head to head of intermittent fasting and plain daily calorie restriction: what fasting is, fat loss, muscle, blood sugar, sticking with it and who should skip fasting, with a clear verdict for each goal.",
@@ -1659,5 +1666,39 @@
    "long_057.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Fasting vs Eating Less"
+  ],
+  [
+   45.6,
+   "Round One: What Fasting Really Is"
+  ],
+  [
+   118.6,
+   "Round Two: Which Loses More Fat?"
+  ],
+  [
+   230.8,
+   "Round Three: Keeping Your Muscle"
+  ],
+  [
+   304.6,
+   "Round Four: Blood Sugar and Health"
+  ],
+  [
+   377.2,
+   "Round Five: Sticking With It"
+  ],
+  [
+   443.2,
+   "Round Six: Who Should Skip Fasting"
+  ],
+  [
+   487.3,
+   "The Verdict"
+  ]
+ ]
 }
