@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.3-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,17 +29,24 @@
   "[2026-12-08T13:54:22+00:00] job created for bible-chronicles: Moses and the Parting of the Red Sea (bible, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-09T06:24:48+00:00] plan ready: 'معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر', 7 chapters, 57 scenes, 937 words, 3 Shorts",
   "[2026-12-09T06:27:43+00:00] 72 images ready",
-  "[2026-12-09T06:28:24+00:00] narration: 12.3 min at speed 1.00, 937 timed words, voice ar-EG-ShakirNeural (piper)"
+  "[2026-12-09T06:28:24+00:00] narration: 12.3 min at speed 1.00, 937 timed words, voice ar-EG-ShakirNeural (piper)",
+  "[2026-12-09T06:44:40+00:00] long video rendered in 883s: 1920x1080, 12.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "854062751"
+  "work": "854117438",
+  "long": {
+   "file": "20261208-135422-moses-and-the-parting-of-the-red-sea-long.mp4",
+   "asset": "854115639",
+   "sha256": "6206839666c32b67f26ec723b52423d3a5842ef7e4d6810e5f3dbe20575b1a7a",
+   "duration": 736.3
+  }
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T06:29:57+00:00",
+ "updated": "2026-12-09T06:44:43+00:00",
  "plan": {
   "title": "معجزة شقّ البحر الأحمر",
   "logline": "قصة موسى وانقسام مياه البحر الأحمر تُظهر قوة الإيمان والثقة في الله حين يواجه الإنسان مستحيلًا.",
@@ -1626,5 +1633,35 @@
    55,
    56
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "الافتتاح المثير"
+  ],
+  [
+   88.3,
+   "الطريق إلى البحر"
+  ],
+  [
+   185.4,
+   "مطاردة فرعون"
+  ],
+  [
+   286.8,
+   "صعود العصا"
+  ],
+  [
+   393.2,
+   "العبور على الأرض الجافة"
+  ],
+  [
+   500.6,
+   "عودة المياه"
+  ],
+  [
+   617.5,
+   "الأغنية والرسالة"
+  ]
+ ]
 }
