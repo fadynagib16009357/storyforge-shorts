@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T03:57:15+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-09T08:44:57+00:00] plan ready: 'Walk 10,000 Steps Every Day and This Happens to Your Body', 7 chapters, 80 scenes, 1329 words, 3 Shorts",
   "[2026-12-09T08:46:24+00:00] 61 images ready",
   "[2026-12-09T08:51:29+00:00] narration: 9.8 min at speed 1.00, 1329 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-09T09:04:40+00:00] long video rendered in 712s: 1920x1080, 9.8 min"
+  "[2026-12-09T09:04:40+00:00] long video rendered in 712s: 1920x1080, 9.8 min",
+  "[2026-12-09T09:04:47+00:00] thumbnail ready",
+  "[2026-12-09T09:07:40+00:00] Short 1 rendered: 54.5s — You Don't Need 10,000 Steps a Day (Here's the Number)"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261209-035715-bo-what-happens-to-your-body-if-you-wal-short1.mp4",
+    "asset": "854587515",
+    "sha256": "65e897144b610e5f9ade9610ba93129dcf3ee5e099cbf2c9601ca912b0e77d3f",
+    "n": 1,
+    "duration": 54.5,
+    "title": "You Don't Need 10,000 Steps a Day (Here's the Number)"
+   }
+  ],
   "work": "854577474",
   "long": {
    "file": "20261209-035715-bo-what-happens-to-your-body-if-you-wal-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T09:04:45+00:00",
+ "updated": "2026-12-09T09:07:40+00:00",
  "plan": {
   "title": "Walk 10,000 Steps Every Day and This Happens to Your Body",
   "logline": "Day by day and month by month: what walking 10,000 steps a day really does, from smaller after-meal blood sugar rises on day one to blood pressure after a few months and long-term risk, plus why 10,000 came from a 1965 pedometer name and why benefits start well below it.",
@@ -1641,5 +1652,6 @@
    546.8,
    "Your First 30 Days"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261209-035715-bo-what-happens-to-your-body-if-you-wal/thumb.jpg"
 }
