@@ -172,6 +172,8 @@ def test_hold_mode_and_auto_mode(monkeypatch, tmp_path):
     job = _ready_job(tmp_path)
     job["publish"] = "auto"
     monkeypatch.setattr(config, "AUDIT_PASSED", False)
+    assert jobs.publish_mode(job) == "public"  # owner 2026-12-09: Bible stories publish without waiting for the audit
+    job["profile"] = "history"  # other topics on the default channel still wait for the audit
     assert jobs.publish_mode(job) == "hold"
     with pytest.raises(jobs._Hold):
         jobs.stage_publish(job, time.time() + 3600)
