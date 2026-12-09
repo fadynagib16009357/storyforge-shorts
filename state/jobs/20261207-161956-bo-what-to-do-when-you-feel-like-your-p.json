@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "held",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -56,7 +56,8 @@
   "[2026-12-09T03:06:06+00:00] thumbnail ready",
   "[2026-12-09T03:08:17+00:00] Short 1 rendered: 50.7s — Why Your Muscles Feel Stuck After Weeks",
   "[2026-12-09T03:10:24+00:00] Short 2 rendered: 47.1s — The hidden S‑curve behind every workout",
-  "[2026-12-09T03:12:28+00:00] Short 3 rendered: 46.1s — 30‑Second Jumping Jack Reset"
+  "[2026-12-09T03:12:28+00:00] Short 3 rendered: 46.1s — 30‑Second Jumping Jack Reset",
+  "[2026-12-09T03:12:34+00:00] quality checks passed"
  ],
  "assets": {
   "shorts": [
@@ -85,7 +86,7 @@
     "title": "30‑Second Jumping Jack Reset"
    }
   ],
-  "work": "853450167",
+  "work": "853471696",
   "long": {
    "file": "20261207-161956-bo-what-to-do-when-you-feel-like-your-p-long.mp4",
    "asset": "853448645",
@@ -96,7 +97,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T03:12:28+00:00",
+ "updated": "2026-12-09T03:12:35+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2127,5 +2128,72 @@
    "Beyond the Plateau"
   ]
  ],
- "thumb_path": "state/jobs/20261207-161956-bo-what-to-do-when-you-feel-like-your-p/thumb.jpg"
+ "thumb_path": "state/jobs/20261207-161956-bo-what-to-do-when-you-feel-like-your-p/thumb.jpg",
+ "qa": {
+  "checked": "2026-12-09T03:12:34+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261207-161956-bo-what-to-do-when-you-feel-like-your-p-long.mp4",
+   "title": "Why Your Gains Stall and How to Break the Fitness Plateau",
+   "description": "In this video you’ll discover why your progress can suddenly flatten and how your brain’s expectations trick you. We break down three science‑backed steps to reset your training variables, boost recovery, and get growth moving again. Expect clear explanations, practical tips, and a fresh mindset for breaking plateaus.\n\nChapters\n00:00 Dare: Move Now\n01:34 Why Gains Slow\n03:03 The Exponential Mirage\n04:41 New Paradigm, New Gains\n06:28 Reset Your Variables\n07:55 Recovery as Engine\n09:45 Beyond the Plateau\n\nSources\n• Wikipedia: The Singularity Is Near — https://en.wikipedia.org/wiki/The_Singularity_Is_Near\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#FitnessPlateau #MuscleGrowth #ScienceBased",
+   "tags": "fitness plateau, why gains stall, muscle growth science, exponential expectations brain, break training plateau, reset workout variables, recovery as engine, science backed fitness tips, training stagnation solutions, muscle adaptation, fitness progress reset, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261207-161956-bo-what-to-do-when-you-feel-like-your-p/thumb.jpg",
+   "titles": [
+    "Why Your Gains Stall and How to Break the Fitness Plateau",
+    "The Exponential Mirage: Science‑Backed Steps to Restart Growth",
+    "Reset, Recover, Grow: Three Proven Ways to Beat a Training Plateau"
+   ],
+   "pinned_comment": "What’s the biggest sign you’ve noticed that your progress has stalled? Share your experience and any tricks you’ve tried!",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261207-161956-bo-what-to-do-when-you-feel-like-your-p-short1.mp4",
+    "title": "Why Your Muscles Feel Stuck After Weeks",
+    "description": "Your shoulders are mad—find out why.\n\n▶ Full video: Why Your Gains Stall and How to Break the Fitness Plateau\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Fitness #Plateau #GymTips",
+    "titles": [
+     "Why Your Muscles Feel Stuck After Weeks",
+     "Shoulder Complaint? The Real Reason Your Gains Stall",
+     "Plateau Explained: What Your Body Is Telling You"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Your Gains Stall and How to Break the Fitness Plateau”."
+   },
+   {
+    "n": 2,
+    "file": "20261207-161956-bo-what-to-do-when-you-feel-like-your-p-short2.mp4",
+    "title": "The hidden S‑curve behind every workout",
+    "description": "Your gains aren’t stuck—they’re waiting for the next curve.\n\n▶ Full video: Why Your Gains Stall and How to Break the Fitness Plateau\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Fitness #Progress #Training #Scurve",
+    "titles": [
+     "The hidden S‑curve behind every workout",
+     "Why progress stalls – it’s an S‑curve, not a curse",
+     "Unlock the secret S‑curve of training gains"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Your Gains Stall and How to Break the Fitness Plateau”."
+   },
+   {
+    "n": 3,
+    "file": "20261207-161956-bo-what-to-do-when-you-feel-like-your-p-short3.mp4",
+    "title": "30‑Second Jumping Jack Reset",
+    "description": "A 20‑second jumping‑jack burst can reboot your stalled gains.\n\n▶ Full video: Why Your Gains Stall and How to Break the Fitness Plateau\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Fitness #Plateau #JumpingJacks",
+    "titles": [
+     "30‑Second Jumping Jack Reset",
+     "Plateau‑Breaking 20‑Second Burst",
+     "Brain Reboot for Stalled Gains"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Your Gains Stall and How to Break the Fitness Plateau”."
+   }
+  ]
+ }
 }

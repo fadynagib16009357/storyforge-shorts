@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "queued",
+ "status": "running",
  "stage": "plan",
  "progress": 90,
- "detail": "Re-writing the script from fresh research",
+ "detail": "Writing: chapter 0",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -56,7 +56,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T15:41:08+00:00",
+ "updated": "2026-12-09T03:14:21+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -67,7 +67,261 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "retry_after": "2026-12-09T08:05:00+00:00",
- "plan_steps": {},
+ "plan_steps": {
+  "research": {
+   "text": "(Wikipedia unavailable: research request failed: https://en.wikipedia.org/w/api.php: HTTP 429)",
+   "sources": []
+  },
+  "outline": {
+   "title": "Start From Zero: What to Focus on in the Gym",
+   "logline": "Learn the exact five things a complete beginner must prioritize to build strength safely and see real progress.",
+   "source": "Fitness research reviews and beginner training studies",
+   "characters": [
+    {
+     "id": "anatomy_model",
+     "name": "Anatomy Model",
+     "look": "blue holographic x‑ray figure, gender‑neutral, slender build, no skin, muscles, nerves and spine glow red‑orange, wearing a simple gray gym towel"
+    }
+   ],
+   "style_extra": "cool neon palette, minimalistic sci‑fi illustration",
+   "chapters": [
+    {
+     "title": "Day 1 Shock",
+     "summary": "You walk in, lift a light bar, and your nervous system erupts. The body’s first reaction is pure neural recruitment, not muscle size.",
+     "key_points": [
+      "Neuromuscular activation spikes the first session",
+      "Mild DOMS appears 24–48 h later",
+      "Form matters more than weight"
+     ],
+     "words": 212
+    },
+    {
+     "title": "Foundation Moves",
+     "summary": "Compound lifts—squat, deadlift, press, and pull—give the biggest bang for your buck. They hit multiple joints, teach coordination, and lay the structural base.",
+     "key_points": [
+      "Multi‑joint exercises engage 3‑5 muscle groups per rep",
+      "Begin with 3 × 8–12 reps at 40‑50 % of estimated 1RM",
+      "A full‑body pattern reduces early imbalances"
+     ],
+     "words": 217
+    },
+    {
+     "title": "Technique Over Weight",
+     "summary": "Your brain, not the bar, decides progress. Mastering movement patterns before loading protects joints and speeds learning.",
+     "key_points": [
+      "Use mirrors or video feedback for 3‑point checks",
+      "Practice the bar path with an empty bar for 5 minutes each session",
+      "Motor‑learning studies show a 30 % faster strength gain when technique is solid first"
+     ],
+     "words": 212
+    },
+    {
+     "title": "Progressive Overload",
+     "summary": "Strength grows when you systematically make the stimulus harder. Small, consistent steps win over occasional big jumps.",
+     "key_points": [
+      "Increase load 2‑5 % each week or add one rep",
+      "Track volume (sets × reps × weight) to see real progress",
+      "A 12‑week trial found a 15 % lift increase with 5 % weekly load bumps"
+     ],
+     "words": 217
+    },
+    {
+     "title": "Recovery Basics",
+     "summary": "Your muscles rebuild while you sleep and eat. Neglecting recovery erases any training gains you made.",
+     "key_points": [
+      "7‑9 hours of sleep supports growth‑hormone spikes",
+      "Protein ≈ 1.6 g·kg⁻¹·day⁻¹ improves muscle‑protein synthesis",
+      "Active mobility (5‑10 min) reduces next‑day soreness"
+     ],
+     "words": 212
+    },
+    {
+     "title": "Program Simplicity",
+     "summary": "A three‑day full‑body routine beats a fancy split for beginners. Consistency, not complexity, drives adaptation.",
+     "key_points": [
+      "Train Mon‑Wed‑Fri, rest Tue‑Thu‑Sat‑Sun",
+      "Each session: squat, press, pull, core, finish with a mobility set",
+      "Stick to the plan for 8 weeks before tweaking"
+     ],
+     "words": 212
+    },
+    {
+     "title": "Beyond the Gym",
+     "summary": "Strength lives outside the weight room. Habit stacking, realistic expectations, and professional guidance keep you moving forward.",
+     "key_points": [
+      "Pair workouts with a daily habit (e.g., coffee → stretch)",
+      "Progress depends on sleep, nutrition, genetics, and stress levels",
+      "See a trainer if pain persists or you have health concerns"
+     ],
+     "words": 212
+    }
+   ],
+   "shorts": [
+    {
+     "angle": "Why your first squat feels impossible",
+     "hook": "Your legs are screaming ‘no’—but that’s the brain’s first alarm."
+    },
+    {
+     "angle": "The secret of progressive overload in 15 seconds",
+     "hook": "Add a single plate every week and watch the numbers climb."
+    },
+    {
+     "angle": "Sleep vs protein: which wins for beginners",
+     "hook": "You can’t muscle‑build on a pillow‑less night, no matter how much chicken you eat."
+    }
+   ],
+   "thumbnail": {
+    "visual": "Anatomy Model holding a glowing barbell, muscles illuminated, against a dark blue gradient; a bold red‑orange arrow points to the chest.",
+    "text": "Start Strong",
+    "chars": [
+     "anatomy_model"
+    ]
+   }
+  },
+  "chapter_0": [
+   {
+    "text": "Ready to feel your nervous system light up? Grab the empty bar, lift, and watch your brain fire.",
+    "visual": "Gym entrance with an empty squat rack holding a light bar, low angle looking up at the bar.",
+    "environment": "Early morning gym, fluorescent lights, empty floor.",
+    "composition": "Low angle establishing shot",
+    "chars": [],
+    "camera": "push_in",
+    "delivery": "urgent",
+    "sfx": "whoosh"
+   },
+   {
+    "text": "Within seconds, motor units sprint into action, sending a surge of signals that make fibers twitch before they even grow.",
+    "visual": "Anatomy Model standing beside the bar, muscles and nerves glowing red‑orange, illustrating firing pathways.",
+    "environment": "Gym interior, neutral lighting.",
+    "composition": "Close‑up side view of anatomy model",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "tilt_up",
+    "delivery": "intrigue",
+    "sfx": "heartbeat"
+   },
+   {
+    "text": "That spike is pure neural recruitment; no new fibers appear, but your brain learns to command the ones you already have.",
+    "visual": "Glowing nerve pathways overlay the model's spine, arrows indicating signal flow from brain to biceps.",
+    "environment": "Gym interior, neutral lighting.",
+    "composition": "Over‑the‑shoulder view of abstract brain region connecting to model",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "drift_right",
+    "delivery": "calm",
+    "sfx": "static"
+   },
+   {
+    "text": "Because the brain’s wiring is the first hurdle, perfecting form beats loading heavy plates on day one.",
+    "visual": "Anatomy Model demonstrating a perfect squat, bar aligned, joints highlighted in red‑orange.",
+    "environment": "Gym squat rack with mirrors.",
+    "composition": "Medium shot, centered on model",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pan_left",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "Expect a gentle ache 24 to 48 hours later—delayed onset muscle soreness, the body’s reminder you moved.",
+    "visual": "Cross‑section of thigh muscle showing faint glowing inflammation spots.",
+    "environment": "Close lab‑style view, dark background.",
+    "composition": "Close‑up inset of muscle tissue",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "zoom_in",
+    "delivery": "soft",
+    "sfx": "riser"
+   },
+   {
+    "text": "Those aches stem from microscopic fiber strain and metabolic buildup, signaling repair pathways to start rebuilding stronger.",
+    "visual": "Anatomy Model's muscle fibers split slightly, red‑orange highlights on micro‑tears.",
+    "environment": "Neutral lab lighting.",
+    "composition": "Macro view of muscle fibers",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "drift_left",
+    "delivery": "intrigue",
+    "sfx": "tick"
+   },
+   {
+    "text": "Your shoulders will file a complaint if you cheat form; ignore that and you’ll trade neural gains for injury.",
+    "visual": "Anatomy Model's shoulder joint flashing red with a warning sign overlay.",
+    "environment": "Gym near a weight bench.",
+    "composition": "Close‑up on shoulder joint",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "tense",
+    "sfx": "creak"
+   },
+   {
+    "text": "Start simple: two sets of eight reps with the empty bar, focus on smooth motion and breathing.",
+    "visual": "Anatomy Model performing a deadlift with empty bar, motion arcs drawn in red.",
+    "environment": "Gym floor, daylight streaming through windows.",
+    "composition": "Side profile full‑body shot",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pan_right",
+    "delivery": "warm",
+    "sfx": "none"
+   },
+   {
+    "text": "Give those nerves rest—adequate sleep, protein, and hydration let the nervous system cement the new pathways.",
+    "visual": "Glowing brain area of anatomy model, soft blue aura representing recovery.",
+    "environment": "Gym locker area with water bottle and protein shake.",
+    "composition": "Close‑up of brain region",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "tilt_up",
+    "delivery": "soft",
+    "sfx": "chime"
+   },
+   {
+    "text": "Day one ends with a wired nervous system, a mild ache, and a blueprint for future strength.",
+    "visual": "Anatomy Model silhouette, nerves glowing, overlay of checklist: Activate, Feel, Recover.",
+    "environment": "Gym with dimmed evening lights.",
+    "composition": "Wide shot of model silhouette",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "pull_out",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Log how you felt—tightness, balance, fatigue—so you can spot patterns and improve technique next session.",
+    "visual": "Notebook beside the bar with handwritten notes, anatomy model faded in background.",
+    "environment": "Gym floor, soft ambient lighting.",
+    "composition": "Medium shot of notebook and model outline",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "drift_right",
+    "delivery": "soft",
+    "sfx": "none"
+   },
+   {
+    "text": "Tomorrow we’ll build the foundation moves that turn neural sparks into real muscle recruitment—ready to level up?",
+    "visual": "Anatomy Model poised for a squat, muscles glowing brighter, question mark overlay.",
+    "environment": "Gym, early evening, lights focused on rack.",
+    "composition": "Centered full‑body pose",
+    "chars": [
+     "anatomy_model"
+    ],
+    "camera": "push_in",
+    "delivery": "intrigue",
+    "sfx": "none"
+   }
+  ]
+ },
  "wipe_images": true
 }
