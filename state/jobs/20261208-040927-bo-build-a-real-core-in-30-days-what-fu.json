@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-08T04:09:27+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -76,7 +76,9 @@
   "[2026-12-09T08:12:31+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/FkiuV82QIoY/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save.",
   "[2026-12-09T08:12:36+00:00] Short 3 uploaded: https://youtube.com/shorts/pGnIvljj6gk (public). Related video: manual_required",
   "[2026-12-09T08:12:36+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/pGnIvljj6gk/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save.",
-  "[2026-12-09T08:14:28+00:00] restored saved work files from the previous run"
+  "[2026-12-09T08:14:28+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:14:34+00:00] publishing verified: fWPNKpOdW9A=public, OFO-wDQSkZs=public, FkiuV82QIoY=public, pGnIvljj6gk=public",
+  "[2026-12-09T08:14:34+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -132,9 +134,9 @@
     "playlist": "30-Day Challenges",
     "comment_id": "UgzBJiABxj6HtQZEMuR4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -153,9 +155,9 @@
     "playlist": "30-Day Challenges",
     "comment_id": "UgzICqLU0d_ophDgR454AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -174,9 +176,9 @@
     "playlist": "30-Day Challenges",
     "comment_id": "UgwlBysfIV_yHdwQZUd4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -190,11 +192,11 @@
    "comment_id": "UgzfFVdE1jYXzlbnIg14AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-09T08:14:28+00:00",
+ "updated": "2026-12-09T08:14:34+00:00",
  "plan": {
   "title": "Build a Real Core in 30 Days: What Happens to Your Body",
   "logline": "A 30-day timeline of full core training, from the deep muscles that brace you before you move to stronger, longer-lasting abs, with an honest look at back pain, belly fat and visible abs.",
@@ -1897,5 +1899,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
