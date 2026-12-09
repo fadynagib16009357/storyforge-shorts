@@ -19,14 +19,17 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
   "dropped long scripture quote دانيال 6: 10-12",
-  "Short 2 was 67.4s: dropped a middle scene to fit (فَلَمَّا عَلِمَ دَانِيآلُ بِإِمْضَاءِ ٱلْكِتَابَةِ...)"
+  "Short 2 was 67.4s: dropped a middle scene to fit (فَلَمَّا عَلِمَ دَانِيآلُ بِإِمْضَاءِ ٱلْكِتَابَةِ...)",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rq3BDbenegk/edit → 'Related video' → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة” (https://youtu.be/thEGfnMPim4) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/1ylxHTPkGeA/edit → 'Related video' → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة” (https://youtu.be/thEGfnMPim4) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lTVHF7ZPi04/edit → 'Related video' → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة” (https://youtu.be/thEGfnMPim4) → Save."
  ],
  "log": [
   "[2026-12-08T13:54:22+00:00] job created for bible-chronicles: Daniel in the Lions' Den (bible, 10 long min, 3 Shorts, publish=auto)",
@@ -42,7 +45,15 @@
   "[2026-12-09T05:32:37+00:00] Short 2 rendered: 54.3s — كيف يبقى دانيال هادئًا بين أسود جائعة؟",
   "[2026-12-09T05:34:34+00:00] Short 3 rendered: 49.5s — إعلان الملك بعد معجزة: هل تصغي لإيمانك؟",
   "[2026-12-09T05:34:40+00:00] quality checks passed",
-  "[2026-12-09T05:34:41+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
+  "[2026-12-09T05:34:41+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+  "[2026-12-09T08:32:39+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:32:51+00:00] long video uploaded: https://youtu.be/thEGfnMPim4 (public)",
+  "[2026-12-09T08:32:59+00:00] Short 1 uploaded: https://youtube.com/shorts/rq3BDbenegk (public). Related video: manual_required",
+  "[2026-12-09T08:32:59+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rq3BDbenegk/edit → 'Related video' → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة” (https://youtu.be/thEGfnMPim4) → Save.",
+  "[2026-12-09T08:33:04+00:00] Short 2 uploaded: https://youtube.com/shorts/1ylxHTPkGeA (public). Related video: manual_required",
+  "[2026-12-09T08:33:04+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/1ylxHTPkGeA/edit → 'Related video' → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة” (https://youtu.be/thEGfnMPim4) → Save.",
+  "[2026-12-09T08:33:08+00:00] Short 3 uploaded: https://youtube.com/shorts/lTVHF7ZPi04 (public). Related video: manual_required",
+  "[2026-12-09T08:33:08+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lTVHF7ZPi04/edit → 'Related video' → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة” (https://youtu.be/thEGfnMPim4) → Save."
  ],
  "assets": {
   "shorts": [
@@ -80,10 +91,75 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "rq3BDbenegk",
+    "url": "https://youtube.com/shorts/rq3BDbenegk",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:32:59+00:00",
+    "title": "لماذا طلب داريوس عبادة نفسه فقط؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "rq3BDbenegk",
+     "long_id": "thEGfnMPim4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rq3BDbenegk/edit → 'Related video' → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة” (https://youtu.be/thEGfnMPim4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "1ylxHTPkGeA",
+    "url": "https://youtube.com/shorts/1ylxHTPkGeA",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:33:04+00:00",
+    "title": "كيف يبقى دانيال هادئًا بين أسود جائعة؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "1ylxHTPkGeA",
+     "long_id": "thEGfnMPim4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/1ylxHTPkGeA/edit → 'Related video' → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة” (https://youtu.be/thEGfnMPim4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "lTVHF7ZPi04",
+    "url": "https://youtube.com/shorts/lTVHF7ZPi04",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:33:08+00:00",
+    "title": "إعلان الملك بعد معجزة: هل تصغي لإيمانك؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "lTVHF7ZPi04",
+     "long_id": "thEGfnMPim4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lTVHF7ZPi04/edit → 'Related video' → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة” (https://youtu.be/thEGfnMPim4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "thEGfnMPim4",
+   "url": "https://youtu.be/thEGfnMPim4",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T08:32:51+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T05:34:44+00:00",
+ "updated": "2026-12-09T08:33:09+00:00",
  "plan": {
   "title": "دانيال في جحر الأسود",
   "logline": "قصة إيمان دانيال الذي يواجه الأسود وتدخل الله، وما تعنيه لنا اليوم.",
@@ -1731,5 +1807,5 @@
    }
   ]
  },
- "retry_after": "2026-12-09T08:05:00+00:00"
+ "verify_tries": 1
 }
