@@ -19,12 +19,16 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/JKuG7upXVco/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/BBQngl1YeoY/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9LmotWmqGkY/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save."
+ ],
  "log": [
   "[2026-12-08T13:54:22+00:00] job created for bible-chronicles: Moses and the Parting of the Red Sea (bible, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-09T06:24:48+00:00] plan ready: 'معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر', 7 chapters, 57 scenes, 937 words, 3 Shorts",
@@ -36,7 +40,15 @@
   "[2026-12-09T06:48:54+00:00] Short 2 rendered: 55.3s — سر الرياح الشرقية في شقّ البحر",
   "[2026-12-09T06:51:02+00:00] Short 3 rendered: 56.0s — كيف يفتح الإيمان طرقًا مستحيلة؟",
   "[2026-12-09T06:51:08+00:00] quality checks passed",
-  "[2026-12-09T06:51:09+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
+  "[2026-12-09T06:51:09+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+  "[2026-12-09T08:37:35+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:37:51+00:00] long video uploaded: https://youtu.be/S_fHmIrcWy8 (public)",
+  "[2026-12-09T08:38:01+00:00] Short 1 uploaded: https://youtube.com/shorts/JKuG7upXVco (public). Related video: manual_required",
+  "[2026-12-09T08:38:01+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/JKuG7upXVco/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
+  "[2026-12-09T08:38:07+00:00] Short 2 uploaded: https://youtube.com/shorts/BBQngl1YeoY (public). Related video: manual_required",
+  "[2026-12-09T08:38:07+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/BBQngl1YeoY/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
+  "[2026-12-09T08:38:14+00:00] Short 3 uploaded: https://youtube.com/shorts/9LmotWmqGkY (public). Related video: manual_required",
+  "[2026-12-09T08:38:14+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9LmotWmqGkY/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save."
  ],
  "assets": {
   "shorts": [
@@ -74,10 +86,75 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "JKuG7upXVco",
+    "url": "https://youtube.com/shorts/JKuG7upXVco",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:38:01+00:00",
+    "title": "هل كان عبور موسى عبر بحيرة القصب؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "JKuG7upXVco",
+     "long_id": "S_fHmIrcWy8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/JKuG7upXVco/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "BBQngl1YeoY",
+    "url": "https://youtube.com/shorts/BBQngl1YeoY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:38:07+00:00",
+    "title": "سر الرياح الشرقية في شقّ البحر",
+    "related": {
+     "status": "manual_required",
+     "short_id": "BBQngl1YeoY",
+     "long_id": "S_fHmIrcWy8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/BBQngl1YeoY/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "9LmotWmqGkY",
+    "url": "https://youtube.com/shorts/9LmotWmqGkY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:38:14+00:00",
+    "title": "كيف يفتح الإيمان طرقًا مستحيلة؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "9LmotWmqGkY",
+     "long_id": "S_fHmIrcWy8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9LmotWmqGkY/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "S_fHmIrcWy8",
+   "url": "https://youtu.be/S_fHmIrcWy8",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T08:37:51+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T06:51:12+00:00",
+ "updated": "2026-12-09T08:38:14+00:00",
  "plan": {
   "title": "معجزة شقّ البحر الأحمر",
   "logline": "قصة موسى وانقسام مياه البحر الأحمر تُظهر قوة الإيمان والثقة في الله حين يواجه الإنسان مستحيلًا.",
@@ -1773,5 +1850,5 @@
    }
   ]
  },
- "retry_after": "2026-12-09T08:05:00+00:00"
+ "verify_tries": 1
 }
