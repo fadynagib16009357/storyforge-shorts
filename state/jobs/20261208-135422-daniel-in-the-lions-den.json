@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -34,10 +34,21 @@
   "[2026-12-09T05:08:48+00:00] 69 images ready",
   "[2026-12-09T05:09:16+00:00] narration: 12.0 min at speed 1.00, 937 timed words, voice ar-EG-ShakirNeural (piper)",
   "[2026-12-09T05:11:10+00:00] restored saved work files from the previous run",
-  "[2026-12-09T05:28:02+00:00] long video rendered in 877s: 1920x1080, 12.0 min"
+  "[2026-12-09T05:28:02+00:00] long video rendered in 877s: 1920x1080, 12.0 min",
+  "[2026-12-09T05:28:07+00:00] thumbnail ready",
+  "[2026-12-09T05:30:22+00:00] Short 1 rendered: 57.3s — لماذا طلب داريوس عبادة نفسه فقط؟"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261208-135422-daniel-in-the-lions-den-short1.mp4",
+    "asset": "853889180",
+    "sha256": "6c35e01a353d6bdf9b31ebef8022176582f2136c1946cd42484d9904ece05894",
+    "n": 1,
+    "duration": 57.3,
+    "title": "لماذا طلب داريوس عبادة نفسه فقط؟"
+   }
+  ],
   "work": "853882554",
   "long": {
    "file": "20261208-135422-daniel-in-the-lions-den-long.mp4",
@@ -50,7 +61,7 @@
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T05:28:05+00:00",
+ "updated": "2026-12-09T05:30:22+00:00",
  "plan": {
   "title": "دانيال في جحر الأسود",
   "logline": "قصة إيمان دانيال الذي يواجه الأسود وتدخل الله، وما تعنيه لنا اليوم.",
@@ -1619,5 +1630,6 @@
    621.0,
    "العبرة والدعوة"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261208-135422-daniel-in-the-lions-den/thumb.jpg"
 }
