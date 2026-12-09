@@ -19,12 +19,10 @@
  "also_upload": "",
  "created": "2026-12-09T19:19:15+00:00",
  "status": "running",
- "stage": "images",
- "progress": 42,
- "detail": "Generating images: 56/62",
- "attempts": {
-  "images": 1
- },
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-09T19:23:46+00:00",
@@ -44,16 +42,18 @@
   "[2026-12-09T19:23:46+00:00] plan failed (attempt 1/3): QualityRejected('no valid Shorts scripts')",
   "[2026-12-09T19:25:30+00:00] plan ready: 'Domino's Radical Honesty: Saving a Pizza Empire', 7 chapters, 70 scenes, 1323 words, 1 Shorts",
   "[2026-12-09T19:26:21+00:00] images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (01d301d8-719d-4c47-816c-cdbba60acab0)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')",
-  "[2026-12-09T19:27:40+00:00] restored saved work files from the previous run"
+  "[2026-12-09T19:27:40+00:00] restored saved work files from the previous run",
+  "[2026-12-09T19:29:11+00:00] 62 images ready",
+  "[2026-12-09T19:32:03+00:00] narration: 11.1 min at speed 1.00, 1323 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "856892551"
+  "work": "856913900"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T19:28:58+00:00",
+ "updated": "2026-12-09T19:32:08+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Domino’s Crisis: How Radical Honesty Saved a Pizza Empire",
@@ -1281,5 +1281,6 @@
    67,
    69
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
