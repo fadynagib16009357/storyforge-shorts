@@ -17,13 +17,11 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
- "attempts": {
-  "publish": 0
- },
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
+ "attempts": {},
  "errors": [],
  "warnings": [
   "chart dropped (value 95.0 not found in the research notes): Studies suggest that strength gains plateau faster with card",
@@ -39,14 +37,11 @@
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar",
-  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar"
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IZ9mWg6GOlU/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/xAhELnQ7Qg8) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/_k_LXHEFRdc/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/xAhELnQ7Qg8) → Save."
  ],
  "log": [
-  "[2026-12-07T19:06:59+00:00] Short 2 uploaded: https://youtube.com/shorts/dA3FF6ea3-4 (public). Related video: manual_required",
-  "[2026-12-07T19:06:59+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dA3FF6ea3-4/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/QIWrwDHxPh8) → Save.",
-  "[2026-12-07T19:06:59+00:00] copy 20261207-121652-bi-cardio-before-vs-after-weight-traini created for Bible Chronicles",
-  "[2026-12-07T19:12:26+00:00] restored saved work files from the previous run",
-  "[2026-12-07T19:12:30+00:00] publishing verified: QIWrwDHxPh8=public, 0VOoXP5QyJE=public, dA3FF6ea3-4=public",
   "[2026-12-07T19:12:30+00:00] job finished",
   "[2026-12-08T00:35:01+00:00] earlier uploads are deleted or replaced on YouTube; this redo will publish new videos",
   "[2026-12-08T00:35:01+00:00] plan patched before redo: style/characters + 95 scene visuals",
@@ -121,7 +116,12 @@
   "[2026-12-09T01:38:44+00:00] restored saved work files from the previous run",
   "[2026-12-09T01:38:54+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
   "[2026-12-09T08:12:10+00:00] KqjD7Xqo5SQ set to private by owner request",
-  "[2026-12-09T08:26:14+00:00] restored saved work files from the previous run"
+  "[2026-12-09T08:26:14+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:26:25+00:00] long video uploaded: https://youtu.be/xAhELnQ7Qg8 (public)",
+  "[2026-12-09T08:26:35+00:00] Short 1 uploaded: https://youtube.com/shorts/IZ9mWg6GOlU (public). Related video: manual_required",
+  "[2026-12-09T08:26:35+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IZ9mWg6GOlU/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/xAhELnQ7Qg8) → Save.",
+  "[2026-12-09T08:26:41+00:00] Short 2 uploaded: https://youtube.com/shorts/_k_LXHEFRdc (public). Related video: manual_required",
+  "[2026-12-09T08:26:41+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/_k_LXHEFRdc/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/xAhELnQ7Qg8) → Save."
  ],
  "assets": {
   "shorts": [
@@ -151,9 +151,66 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "IZ9mWg6GOlU",
+    "url": "https://youtube.com/shorts/IZ9mWg6GOlU",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:26:34+00:00",
+    "title": "Why Cardio First Makes You Weaker",
+    "related": {
+     "status": "manual_required",
+     "short_id": "IZ9mWg6GOlU",
+     "long_id": "xAhELnQ7Qg8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IZ9mWg6GOlU/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/xAhELnQ7Qg8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "Ugxw-YwtA67ukOn5Dc94AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "_k_LXHEFRdc",
+    "url": "https://youtube.com/shorts/_k_LXHEFRdc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:26:40+00:00",
+    "title": "Break Your Plateau By Flipping This",
+    "related": {
+     "status": "manual_required",
+     "short_id": "_k_LXHEFRdc",
+     "long_id": "xAhELnQ7Qg8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/_k_LXHEFRdc/edit → 'Related video' → choose “Should You Do Cardio Before or After Lifting?” (https://youtu.be/xAhELnQ7Qg8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgwmPpXYYFsTtnhPw6J4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "xAhELnQ7Qg8",
+   "url": "https://youtu.be/xAhELnQ7Qg8",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T08:26:25+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "UgwUnIE8za8E62ERhLB4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-09T08:26:14+00:00",
+ "updated": "2026-12-09T08:26:42+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",
@@ -1886,5 +1943,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Should You Do Cardio Before or After Lifting?”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
