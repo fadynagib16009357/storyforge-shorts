@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T03:57:15+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-09T07:25:55+00:00] using the hand-written production plan 'Eating Late Won't Make You Fat (But It Does This Instead)' (seed)",
   "[2026-12-09T07:25:55+00:00] plan ready: 'Eating Late Won't Make You Fat (But It Does This Instead)', 8 chapters, 90 scenes, 1376 words, 3 Shorts",
   "[2026-12-09T07:27:35+00:00] 61 images ready",
-  "[2026-12-09T07:30:17+00:00] narration: 9.4 min at speed 1.00, 1376 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T07:30:17+00:00] narration: 9.4 min at speed 1.00, 1376 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T07:39:33+00:00] long video rendered in 502s: 1920x1080, 9.4 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "854270154"
+  "work": "854300190",
+  "long": {
+   "file": "20261209-035715-bo-eating-late-makes-you-fat-late-night-long.mp4",
+   "asset": "854298968",
+   "sha256": "a499c5fcbabfcf987ffb51865e4a324011be0206d1a02ace7c20ee6cf57422d2",
+   "duration": 565.2
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T07:30:22+00:00",
+ "updated": "2026-12-09T07:39:38+00:00",
  "plan": {
   "title": "Eating Late Won't Make You Fat (But It Does This Instead)",
   "logline": "Three late-night eating myths tested against the research: the 8pm fat switch, the night-time metabolism shutdown and the heavier night calorie, then where timing really matters: hunger, blood sugar, bedtime and the unplanned midnight snack.",
@@ -1681,5 +1688,39 @@
    "long_015.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The 8pm Panic"
+  ],
+  [
+   43.6,
+   "Myth 1: Food After 8pm Turns to Fat"
+  ],
+  [
+   110.9,
+   "Myth 2: Your Metabolism Shuts Down at Night"
+  ],
+  [
+   176.2,
+   "Myth 3: Calories Count More at Night"
+  ],
+  [
+   258.8,
+   "Where Timing Does Matter: Hunger"
+  ],
+  [
+   340.9,
+   "Where Timing Does Matter: Blood Sugar and Bed"
+  ],
+  [
+   404.2,
+   "The Real Villain: The Midnight Snack"
+  ],
+  [
+   486.5,
+   "What To Actually Do"
+  ]
+ ]
 }
