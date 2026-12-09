@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-09T00:08:20+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -48,7 +48,9 @@
   "[2026-12-09T07:20:31+00:00] long video rendered in 692s: 1920x1080, 12.4 min",
   "[2026-12-09T07:20:38+00:00] thumbnail ready",
   "[2026-12-09T07:22:40+00:00] Short 1 rendered: 54.5s — What Does the Rainbow Promise After the Flood?",
-  "[2026-12-09T07:24:22+00:00] Short 2 rendered: 49.2s — When Everyone Says No, Should You Build Anyway?"
+  "[2026-12-09T07:24:22+00:00] Short 2 rendered: 49.2s — When Everyone Says No, Should You Build Anyway?",
+  "[2026-12-09T07:24:29+00:00] quality checks passed",
+  "[2026-12-09T07:24:30+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -69,7 +71,7 @@
     "title": "When Everyone Says No, Should You Build Anyway?"
    }
   ],
-  "work": "854239577",
+  "work": "854252393",
   "long": {
    "file": "20261209-000820-noah-and-the-flood-long.mp4",
    "asset": "854237279",
@@ -80,7 +82,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T07:24:22+00:00",
+ "updated": "2026-12-09T07:24:34+00:00",
  "plan": {
   "title": "Noah and the Flood: Truth, Myth, and Meaning",
   "logline": "Explore the ancient story of Noah’s Ark, its origins, contradictions, and what it teaches us today.",
@@ -1797,5 +1799,70 @@
    "Why It Matters"
   ]
  ],
- "thumb_path": "state/jobs/20261209-000820-noah-and-the-flood/thumb.jpg"
+ "thumb_path": "state/jobs/20261209-000820-noah-and-the-flood/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "scripture": "World English Bible — public domain",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-09T07:24:28+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261209-000820-noah-and-the-flood-long.mp4",
+   "title": "Noah’s Flood: History, Myth, and Modern Meaning",
+   "description": "Join us as we travel through the ancient account of Noah’s Ark, examine its historical and scientific context, and consider what the story teaches today. We'll explore the biblical narrative, compare it with flood myths worldwide, and discuss its lasting moral and spiritual impact.\n\nChapters\n00:00 A World Under Water\n01:41 Divine Judgment\n03:28 Noah’s Call\n05:11 Building the Ark\n06:43 The Flood Arrives\n08:38 Waters Recede & Covenant\n09:58 Why It Matters\n\nSources\n• Wikipedia: Genesis flood narrative — https://en.wikipedia.org/wiki/Genesis_flood_narrative\n• Genesis 6-9 (World English Bible, public domain) — https://ebible.org/web/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Scripture quotations are from the World English Bible (public domain). Imagined details in the visuals and narration are illustrations of the biblical account, not additions to it.\n\n#NoahsArk #FloodMyth #BiblicalHistory",
+   "tags": "Noah's Ark, Biblical flood, Genesis flood narrative, ancient myths, Ark construction, covenant after flood, flood geology, religious symbolism, historical evidence flood, myth vs fact, ancient Near East, scripture interpretation, Flood story meaning, bible stories, bible, christian, faith, old testament",
+   "thumbnail": "state/jobs/20261209-000820-noah-and-the-flood/thumb.jpg",
+   "titles": [
+    "Noah’s Flood: History, Myth, and Modern Meaning",
+    "The Ark Story: From Scripture to Science",
+    "Unraveling the Flood: Truth, Legend, and Lessons"
+   ],
+   "pinned_comment": "Which part of the flood story speaks to you most, and why?",
+   "playlist": ""
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261209-000820-noah-and-the-flood-short1.mp4",
+    "title": "What Does the Rainbow Promise After the Flood?",
+    "description": "What promise does the rainbow hold after the flood?\n\n▶ Full video: Noah’s Flood: History, Myth, and Modern Meaning\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #RainbowCovenant #Faith #Hope",
+    "titles": [
+     "What Does the Rainbow Promise After the Flood?",
+     "The Covenant Behind Every Rainbow",
+     "God’s Rainbow Promise Explained"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Noah’s Flood: History, Myth, and Modern Meaning”."
+   },
+   {
+    "n": 2,
+    "file": "20261209-000820-noah-and-the-flood-short2.mp4",
+    "title": "When Everyone Says No, Should You Build Anyway?",
+    "description": "When the world says ‘no’, should you keep building?\n\n▶ Full video: Noah’s Flood: History, Myth, and Modern Meaning\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Faith #Obedience #Noah",
+    "titles": [
+     "When Everyone Says No, Should You Build Anyway?",
+     "Noah’s Secret: Waiting on God’s Timing",
+     "How Obedience Beats Doubt – Noah’s Lesson"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Noah’s Flood: History, Myth, and Modern Meaning”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
