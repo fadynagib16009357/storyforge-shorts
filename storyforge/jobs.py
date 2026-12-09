@@ -1133,8 +1133,8 @@ def publish_mode(job):
     from . import channels
     mode = job.get("publish", "auto")
     if mode == "auto":
-        if job.get("channel", channels.DEFAULT) != channels.DEFAULT:
-            mode = "public"  # business channel: upload as soon as QA passes (owner's instruction)
+        if job.get("channel", channels.DEFAULT) != channels.DEFAULT or job.get("profile") == "bible":
+            mode = "public"  # upload as soon as QA passes (owner: other channels, and Bible stories again 2026-12-09)
         else:
             mode = "public" if config.AUDIT_PASSED else "hold"
     return mode
