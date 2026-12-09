@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -106,7 +106,9 @@
   "[2026-12-09T08:28:54+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/EsbrbkV7VHA/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/cr_5WFxZnDs) → Save.",
   "[2026-12-09T08:28:58+00:00] Short 3 uploaded: https://youtube.com/shorts/uZwGaZgB_cQ (public). Related video: manual_required",
   "[2026-12-09T08:28:58+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/uZwGaZgB_cQ/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/cr_5WFxZnDs) → Save.",
-  "[2026-12-09T08:30:37+00:00] restored saved work files from the previous run"
+  "[2026-12-09T08:30:37+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:30:40+00:00] publishing verified: cr_5WFxZnDs=public, KHfTcYXDakk=public, EsbrbkV7VHA=public, uZwGaZgB_cQ=public",
+  "[2026-12-09T08:30:40+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -162,9 +164,9 @@
     "playlist": "30-Day Challenges",
     "comment_id": "Ugw6gkfDLuzSO2j9E_t4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": null
    },
    {
     "n": 2,
@@ -183,9 +185,9 @@
     "playlist": "30-Day Challenges",
     "comment_id": "UgwWK556gECVKpSgNFF4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": null
    },
    {
     "n": 3,
@@ -204,9 +206,9 @@
     "playlist": "30-Day Challenges",
     "comment_id": "Ugzn8c9wVyRqtX--kH14AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": null
    }
   ],
   "long": {
@@ -220,11 +222,11 @@
    "comment_id": "UgyXw2-vUCOUz1O59QJ4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-09T08:30:37+00:00",
+ "updated": "2026-12-09T08:30:40+00:00",
  "plan": {
   "title": "30 Days of Dead Hangs: What Your Body Actually Does",
   "logline": "A day‑by‑day look at how a simple daily dead hang reshapes grip, forearms, and shoulders—and what it can’t magically fix.",
@@ -2161,5 +2163,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }

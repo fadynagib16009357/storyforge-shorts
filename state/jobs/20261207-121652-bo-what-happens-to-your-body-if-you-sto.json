@@ -18,12 +18,10 @@
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
- "attempts": {
-  "publish": 0
- },
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
+ "attempts": {},
  "errors": [],
  "warnings": [
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ji9oePirH24/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
@@ -32,7 +30,10 @@
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-sto-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-sto-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-sto-work.tar",
-  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-sto-work.tar"
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-sto-work.tar",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J__OUK9wE-M/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/SFykrAgkc2M) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/NQ-xjfZWgTA/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/SFykrAgkc2M) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7Mj1T2b6Sgg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/SFykrAgkc2M) → Save."
  ],
  "log": [
   "[2026-12-07T12:16:52+00:00] job created for body-decoded: What Happens to Your Body If You Stop Eating Sugar for 30 Days (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -82,7 +83,15 @@
   "[2026-12-09T08:12:10+00:00] y6hDJl4Lv_I set to private by owner request",
   "[2026-12-09T08:12:10+00:00] Ji9oePirH24 set to private by owner request",
   "[2026-12-09T08:12:10+00:00] RH7jnxqorPg set to private by owner request",
-  "[2026-12-09T08:12:10+00:00] hR4BllTWjQg set to private by owner request"
+  "[2026-12-09T08:12:10+00:00] hR4BllTWjQg set to private by owner request",
+  "[2026-12-09T08:30:42+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:30:53+00:00] long video uploaded: https://youtu.be/SFykrAgkc2M (public)",
+  "[2026-12-09T08:31:03+00:00] Short 1 uploaded: https://youtube.com/shorts/J__OUK9wE-M (public). Related video: manual_required",
+  "[2026-12-09T08:31:03+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J__OUK9wE-M/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/SFykrAgkc2M) → Save.",
+  "[2026-12-09T08:31:09+00:00] Short 2 uploaded: https://youtube.com/shorts/NQ-xjfZWgTA (public). Related video: manual_required",
+  "[2026-12-09T08:31:09+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/NQ-xjfZWgTA/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/SFykrAgkc2M) → Save.",
+  "[2026-12-09T08:31:17+00:00] Short 3 uploaded: https://youtube.com/shorts/7Mj1T2b6Sgg (public). Related video: manual_required",
+  "[2026-12-09T08:31:17+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7Mj1T2b6Sgg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/SFykrAgkc2M) → Save."
  ],
  "assets": {
   "shorts": [
@@ -120,9 +129,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "J__OUK9wE-M",
+    "url": "https://youtube.com/shorts/J__OUK9wE-M",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:31:03+00:00",
+    "title": "What Happens in 24 Hours Without Sugar?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "J__OUK9wE-M",
+     "long_id": "SFykrAgkc2M",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J__OUK9wE-M/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/SFykrAgkc2M) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Nutrition & Supplements",
+    "comment_id": "UgzQ5aB3b91YLciUGTZ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": null
+   },
+   {
+    "n": 2,
+    "video_id": "NQ-xjfZWgTA",
+    "url": "https://youtube.com/shorts/NQ-xjfZWgTA",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:31:08+00:00",
+    "title": "Can Ditching Sugar Clear Your Skin?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "NQ-xjfZWgTA",
+     "long_id": "SFykrAgkc2M",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/NQ-xjfZWgTA/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/SFykrAgkc2M) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Nutrition & Supplements",
+    "comment_id": "UgyeAzXjSWvzG8Nx9f94AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": null
+   },
+   {
+    "n": 3,
+    "video_id": "7Mj1T2b6Sgg",
+    "url": "https://youtube.com/shorts/7Mj1T2b6Sgg",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:31:16+00:00",
+    "title": "Why Diabetic Runners Swear by Low‑Sugar Before a Race",
+    "related": {
+     "status": "manual_required",
+     "short_id": "7Mj1T2b6Sgg",
+     "long_id": "SFykrAgkc2M",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7Mj1T2b6Sgg/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/SFykrAgkc2M) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Nutrition & Supplements",
+    "comment_id": "Ugy2Rda_hbl_NLNd2-94AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": null
+   }
+  ],
+  "long": {
+   "video_id": "SFykrAgkc2M",
+   "url": "https://youtu.be/SFykrAgkc2M",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T08:30:53+00:00",
+   "thumbnail": "set",
+   "playlist": "Nutrition & Supplements",
+   "comment_id": "Ugx82khHLhYCh2OaE2N4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-09T08:12:10+00:00",
+ "updated": "2026-12-09T08:31:19+00:00",
  "plan": {
   "title": "30 Days Sugar‑Free: What Really Happens Inside Your Body",
   "logline": "Cutting added sugar for a month reshapes metabolism, skin and cravings – the science behind the change.",
@@ -1971,5 +2058,5 @@
    }
   ]
  },
- "retry_after": "2026-12-09T08:05:00+00:00"
+ "verify_tries": 1
 }
