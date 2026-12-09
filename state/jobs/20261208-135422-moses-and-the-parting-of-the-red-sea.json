@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -34,7 +34,9 @@
   "[2026-12-09T06:44:45+00:00] thumbnail ready",
   "[2026-12-09T06:46:49+00:00] Short 1 rendered: 56.9s — هل كان عبور موسى عبر بحيرة القصب؟",
   "[2026-12-09T06:48:54+00:00] Short 2 rendered: 55.3s — سر الرياح الشرقية في شقّ البحر",
-  "[2026-12-09T06:51:02+00:00] Short 3 rendered: 56.0s — كيف يفتح الإيمان طرقًا مستحيلة؟"
+  "[2026-12-09T06:51:02+00:00] Short 3 rendered: 56.0s — كيف يفتح الإيمان طرقًا مستحيلة؟",
+  "[2026-12-09T06:51:08+00:00] quality checks passed",
+  "[2026-12-09T06:51:09+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -63,7 +65,7 @@
     "title": "كيف يفتح الإيمان طرقًا مستحيلة؟"
    }
   ],
-  "work": "854117438",
+  "work": "854137922",
   "long": {
    "file": "20261208-135422-moses-and-the-parting-of-the-red-sea-long.mp4",
    "asset": "854115639",
@@ -75,7 +77,7 @@
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T06:51:02+00:00",
+ "updated": "2026-12-09T06:51:12+00:00",
  "plan": {
   "title": "معجزة شقّ البحر الأحمر",
   "logline": "قصة موسى وانقسام مياه البحر الأحمر تُظهر قوة الإيمان والثقة في الله حين يواجه الإنسان مستحيلًا.",
@@ -1693,5 +1695,83 @@
    "الأغنية والرسالة"
   ]
  ],
- "thumb_path": "state/jobs/20261208-135422-moses-and-the-parting-of-the-red-sea/thumb.jpg"
+ "thumb_path": "state/jobs/20261208-135422-moses-and-the-parting-of-the-red-sea/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "scripture": "World English Bible — public domain",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-09T06:51:07+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261208-135422-moses-and-the-parting-of-the-red-sea-long.mp4",
+   "title": "معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر",
+   "description": "في هذا الفيديو نستعرض تفاصيل شقّ البحر الأحمر على يد موسى بنعمة إيمانه. نتتبع الخطوات من هروب بني إسرائيل حتى عودة المياه، مع دروس عملية للثقة بالله في أوقات الصعاب.\n\nالفصول\n00:00 الافتتاح المثير\n01:28 الطريق إلى البحر\n03:05 مطاردة فرعون\n04:46 صعود العصا\n06:33 العبور على الأرض الجافة\n08:20 عودة المياه\n10:17 الأغنية والرسالة\n\nالمصادر\n• Wikipedia: Parting of the Red Sea — https://en.wikipedia.org/wiki/Parting_of_the_Red_Sea\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الاقتباسات من الكتاب المقدس من ترجمة سميث وفاندايك (ملكية عامة). التفاصيل المتخيَّلة في الصور والتعليق توضيح للقصة الكتابية وليست إضافة إليها.\n\n#موسى #معجزة_البحر_الأحمر #إيمان",
+   "tags": "موسى, شق البحر الأحمر, قصة الخروج, الفرعون, الإيمان في القرآن, معجزات الأنبياء, الكتاب المقدس, العبور على اليابسة, الآية القرآنية, تفسير قصة موسى, دروس إيمانية, العهد القديم, bible stories, bible, christian, faith, old testament",
+   "thumbnail": "state/jobs/20261208-135422-moses-and-the-parting-of-the-red-sea/thumb.jpg",
+   "titles": [
+    "معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر",
+    "كيف قطع موسى البحر الأحمر؟ دروس إيمان وثقة بالله",
+    "من فرعون إلى البحر: رحلة موسى عبر الماء المنشق"
+   ],
+   "pinned_comment": "ما هو الدرس الذي استخلصته من شقّ البحر الأحمر؟ شاركنا رأيك!",
+   "playlist": ""
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261208-135422-moses-and-the-parting-of-the-red-sea-short1.mp4",
+    "title": "هل كان عبور موسى عبر بحيرة القصب؟",
+    "description": "اكتشف إذا كان عبور موسى حدث في بحيرة عذبة أم بحر مالح\n\n▶ الفيديو الكامل: معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #تاريخ #عبر_الماء #بحر_القصب #الكتاب_المقدس",
+    "titles": [
+     "هل كان عبور موسى عبر بحيرة القصب؟",
+     "سر اسم «بحر القصب» وتفسيره الجغرافي",
+     "الموقع الحقيقي لعبور البحر الأحمر: نظرية جديدة"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر”."
+   },
+   {
+    "n": 2,
+    "file": "20261208-135422-moses-and-the-parting-of-the-red-sea-short2.mp4",
+    "title": "سر الرياح الشرقية في شقّ البحر",
+    "description": "هل الرياح الشرقية هي التي شقّت البحر؟\n\n▶ الفيديو الكامل: معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #معجزة #تفسير #علم #تاريخ",
+    "titles": [
+     "سر الرياح الشرقية في شقّ البحر",
+     "هل الرياح هي السبب العلمي للمعجزة؟",
+     "تفسير علمي لشقّ البحر الأحمر"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر”."
+   },
+   {
+    "n": 3,
+    "file": "20261208-135422-moses-and-the-parting-of-the-red-sea-short3.mp4",
+    "title": "كيف يفتح الإيمان طرقًا مستحيلة؟",
+    "description": "إيمانك قد يفتح لك طرقًا غير متوقعة\n\n▶ الفيديو الكامل: معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #إيمان #عبر_البحر_الأحمر #دروس_حياتية",
+    "titles": [
+     "كيف يفتح الإيمان طرقًا مستحيلة؟",
+     "الدرس الأعمق من شقّ البحر الأحمر",
+     "هل إيمانك قادر على تغيير مستحيلاتك؟"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
