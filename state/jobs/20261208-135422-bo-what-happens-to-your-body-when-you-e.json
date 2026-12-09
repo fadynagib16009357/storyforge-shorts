@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-09T00:21:10+00:00] using the hand-written production plan 'Eat Healthy for 30 Days and This Happens to Your Body' (seed)",
   "[2026-12-09T00:21:10+00:00] plan ready: 'Eat Healthy for 30 Days and This Happens to Your Body', 6 chapters, 77 scenes, 1376 words, 3 Shorts",
   "[2026-12-09T00:25:41+00:00] 65 images ready",
-  "[2026-12-09T00:29:20+00:00] narration: 9.3 min at speed 1.00, 1376 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T00:29:20+00:00] narration: 9.3 min at speed 1.00, 1376 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T00:39:53+00:00] long video rendered in 565s: 1920x1080, 9.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "852964120"
+  "work": "852994948",
+  "long": {
+   "file": "20261208-135422-bo-what-happens-to-your-body-when-you-e-long.mp4",
+   "asset": "852993808",
+   "sha256": "ea5286ef0fc5df742598d9b3dd49689df81c483dda948f4d8b17705d107dd20d",
+   "duration": 558.3
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T00:29:24+00:00",
+ "updated": "2026-12-09T00:39:57+00:00",
  "plan": {
   "title": "Eat Healthy for 30 Days and This Happens to Your Body",
   "logline": "A stage-by-stage look at 30 days of swapping ultra-processed food for whole foods: gut bacteria on day one, appetite and fullness in week one, blood pressure in week two, LDL cholesterol by week four, and why consistency matters more than perfection.",
@@ -1520,5 +1527,31 @@
    76
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Day 0: The Swap"
+  ],
+  [
+   74.3,
+   "Day 1"
+  ],
+  [
+   159.0,
+   "Week 1"
+  ],
+  [
+   272.1,
+   "Week 2"
+  ],
+  [
+   375.7,
+   "Weeks 3 and 4"
+  ],
+  [
+   454.2,
+   "Day 30"
+  ]
+ ]
 }
