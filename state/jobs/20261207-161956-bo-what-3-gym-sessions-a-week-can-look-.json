@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -51,16 +51,23 @@
   "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script",
   "[2026-12-09T02:03:17+00:00] plan ready: '3-Day Gym Blueprint: Real Gains Without Steroids', 7 chapters, 86 scenes, 1497 words, 3 Shorts",
   "[2026-12-09T02:06:03+00:00] 77 images ready",
-  "[2026-12-09T02:10:33+00:00] narration: 11.6 min at speed 1.00, 1497 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T02:10:33+00:00] narration: 11.6 min at speed 1.00, 1497 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T02:23:22+00:00] long video rendered in 692s: 1920x1080, 11.6 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "853274604"
+  "work": "853316917",
+  "long": {
+   "file": "20261207-161956-bo-what-3-gym-sessions-a-week-can-look--long.mp4",
+   "asset": "853315402",
+   "sha256": "1089e15be02166cede76c18ac202669bd1718f32774d442fdb64c9841f5d8acf",
+   "duration": 694.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T02:10:38+00:00",
+ "updated": "2026-12-09T02:23:26+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2010,5 +2017,35 @@
    83,
    85
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "Dare: 5‑Minute Warm‑Up"
+  ],
+  [
+   91.3,
+   "Why Three Days Works"
+  ],
+  [
+   192.0,
+   "Day 1 – Push Power"
+  ],
+  [
+   298.4,
+   "Day 2 – Pull Strength"
+  ],
+  [
+   393.9,
+   "Day 3 – Leg & Core"
+  ],
+  [
+   490.7,
+   "Pitfalls & Steroid Myth"
+  ],
+  [
+   596.2,
+   "Wrap‑Up & Call"
+  ]
+ ]
 }
