@@ -18,13 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-09T03:57:15+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/F9qT1cuhoJI/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/1g4FrGrc5LE/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Z1wn_BAI3H0/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save."
+ ],
  "log": [
   "[2026-12-09T03:57:15+00:00] job created for body-decoded: Intermittent fasting vs eating less (daily calorie restriction) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-09T07:45:55+00:00] using the hand-written production plan 'Intermittent Fasting vs Eating Less: Which Loses More Fat?' (seed)",
@@ -35,7 +39,15 @@
   "[2026-12-09T08:03:17+00:00] thumbnail ready",
   "[2026-12-09T08:05:38+00:00] Short 1 rendered: 53.4s — Fasting vs Eating Less: Which Burns More Fat?",
   "[2026-12-09T08:07:50+00:00] Short 2 rendered: 49.9s — Can Fasting Cost You Muscle?",
-  "[2026-12-09T08:10:08+00:00] Short 3 rendered: 51.9s — Can Eating Earlier Lower Your Blood Sugar?"
+  "[2026-12-09T08:10:08+00:00] Short 3 rendered: 51.9s — Can Eating Earlier Lower Your Blood Sugar?",
+  "[2026-12-09T08:10:15+00:00] quality checks passed",
+  "[2026-12-09T08:10:21+00:00] long video uploaded: https://youtu.be/IlK0s32XcM0 (public)",
+  "[2026-12-09T08:10:29+00:00] Short 1 uploaded: https://youtube.com/shorts/F9qT1cuhoJI (public). Related video: manual_required",
+  "[2026-12-09T08:10:29+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/F9qT1cuhoJI/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save.",
+  "[2026-12-09T08:10:33+00:00] Short 2 uploaded: https://youtube.com/shorts/1g4FrGrc5LE (public). Related video: manual_required",
+  "[2026-12-09T08:10:33+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/1g4FrGrc5LE/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save.",
+  "[2026-12-09T08:10:37+00:00] Short 3 uploaded: https://youtube.com/shorts/Z1wn_BAI3H0 (public). Related video: manual_required",
+  "[2026-12-09T08:10:37+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Z1wn_BAI3H0/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save."
  ],
  "assets": {
   "shorts": [
@@ -64,7 +76,7 @@
     "title": "Can Eating Earlier Lower Your Blood Sugar?"
    }
   ],
-  "work": "854374761",
+  "work": "854398827",
   "long": {
    "file": "20261209-035715-bo-intermittent-fasting-vs-eating-less--long.mp4",
    "asset": "854372685",
@@ -73,9 +85,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "F9qT1cuhoJI",
+    "url": "https://youtube.com/shorts/F9qT1cuhoJI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:10:28+00:00",
+    "title": "Fasting vs Eating Less: Which Burns More Fat?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "F9qT1cuhoJI",
+     "long_id": "IlK0s32XcM0",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/F9qT1cuhoJI/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Nutrition & Supplements",
+    "comment_id": "UgzrnFsxJSpMRn7a44x4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "1g4FrGrc5LE",
+    "url": "https://youtube.com/shorts/1g4FrGrc5LE",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:10:32+00:00",
+    "title": "Can Fasting Cost You Muscle?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "1g4FrGrc5LE",
+     "long_id": "IlK0s32XcM0",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/1g4FrGrc5LE/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Nutrition & Supplements",
+    "comment_id": "UgzphXK3FoNzZnLndSV4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "Z1wn_BAI3H0",
+    "url": "https://youtube.com/shorts/Z1wn_BAI3H0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:10:36+00:00",
+    "title": "Can Eating Earlier Lower Your Blood Sugar?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Z1wn_BAI3H0",
+     "long_id": "IlK0s32XcM0",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Z1wn_BAI3H0/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Nutrition & Supplements",
+    "comment_id": "UgyLak4se2_lQ6Ae26h4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "IlK0s32XcM0",
+   "url": "https://youtu.be/IlK0s32XcM0",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T08:10:21+00:00",
+   "thumbnail": "set",
+   "playlist": "Nutrition & Supplements",
+   "comment_id": "UgzpSWglapl7Q4H55tZ4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-09T08:10:08+00:00",
+ "updated": "2026-12-09T08:10:37+00:00",
  "plan": {
   "title": "Intermittent Fasting vs Eating Less: Which Loses More Fat?",
   "logline": "A round-by-round head to head of intermittent fasting and plain daily calorie restriction: what fasting is, fat loss, muscle, blood sugar, sticking with it and who should skip fasting, with a clear verdict for each goal.",
@@ -1730,5 +1820,82 @@
    "The Verdict"
   ]
  ],
- "thumb_path": "state/jobs/20261209-035715-bo-intermittent-fasting-vs-eating-less-/thumb.jpg"
+ "thumb_path": "state/jobs/20261209-035715-bo-intermittent-fasting-vs-eating-less-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-09T08:10:14+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261209-035715-bo-intermittent-fasting-vs-eating-less--long.mp4",
+   "title": "Intermittent Fasting vs Eating Less: Which Loses More Fat?",
+   "description": "Intermittent fasting vs plain eating less, round by round: fat loss, keeping muscle, blood sugar, sticking with it, and who should skip fasting, using year-long trials and a 2025 BMJ review of 99 trials. When calories match, fat loss comes out about the same; fasting is a tool that helps some people eat less. Educational only, not medical advice.\n\nChapters\n00:00 Fasting vs Eating Less\n00:45 Round One: What Fasting Really Is\n01:58 Round Two: Which Loses More Fat?\n03:50 Round Three: Keeping Your Muscle\n05:04 Round Four: Blood Sugar and Health\n06:17 Round Five: Sticking With It\n07:23 Round Six: Who Should Skip Fasting\n08:07 The Verdict\n\nSources\n• Trepanowski et al. 2017, JAMA Internal Medicine: alternate-day fasting vs daily calorie restriction (PubMed) — https://pubmed.ncbi.nlm.nih.gov/28459931/\n• Trepanowski et al. 2017, full text (PMC) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5680777\n• Liu et al. 2022, NEJM: Calorie restriction with or without time-restricted eating in weight loss — https://pubmed.ncbi.nlm.nih.gov/35443107/\n• Lin et al. 2023, Annals of Internal Medicine: time-restricted eating vs calorie restriction (PubMed) — https://pubmed.ncbi.nlm.nih.gov/37364268/\n• Lowe et al. 2020, JAMA Internal Medicine: TREAT randomized trial (PMC) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7522780\n• Moro et al. 2016, Journal of Translational Medicine: 8 weeks of 16/8 TRF in resistance-trained males (PMC) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5064803\n• Sutton et al. 2018, Cell Metabolism: early time-restricted feeding in men with prediabetes (PMC) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5990470/\n• Semnani-Azad et al. 2025, BMJ: intermittent fasting strategies, network meta-analysis (PMC) — https://pmc.ncbi.nlm.nih.gov/articles/PMC12175170/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#IntermittentFasting #FatLoss #FitnessScience",
+   "tags": "intermittent fasting, fasting vs calorie restriction, intermittent fasting vs eating less, 16:8 fasting, alternate day fasting, time restricted eating, fat loss, calorie deficit, does fasting burn fat, fasting muscle loss, blood sugar, fitness science, nutrition science, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261209-035715-bo-intermittent-fasting-vs-eating-less-/thumb.jpg",
+   "titles": [
+    "Intermittent Fasting vs Eating Less: Which Loses More Fat?",
+    "Fasting vs Calorie Cutting: The Winner for Every Goal",
+    "Does Intermittent Fasting Beat Eating Less? The Real Answer"
+   ],
+   "pinned_comment": "Team fasting or team smaller plate? And what eating window actually works for you?",
+   "playlist": "Nutrition & Supplements"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261209-035715-bo-intermittent-fasting-vs-eating-less--short1.mp4",
+    "title": "Fasting vs Eating Less: Which Burns More Fat?",
+    "description": "Does fasting burn more fat than just eating less?\n\n▶ Full video: Intermittent Fasting vs Eating Less: Which Loses More Fat?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #IntermittentFasting #FatLoss #FitnessScience",
+    "titles": [
+     "Fasting vs Eating Less: Which Burns More Fat?",
+     "Does Fasting Beat Eating Less? A Year-Long Test",
+     "Intermittent Fasting vs Calorie Cutting"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?”."
+   },
+   {
+    "n": 2,
+    "file": "20261209-035715-bo-intermittent-fasting-vs-eating-less--short2.mp4",
+    "title": "Can Fasting Cost You Muscle?",
+    "description": "Can fasting cost you muscle? One trial says it can.\n\n▶ Full video: Intermittent Fasting vs Eating Less: Which Loses More Fat?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #IntermittentFasting #Muscle #FitnessScience",
+    "titles": [
+     "Can Fasting Cost You Muscle?",
+     "65% of the Weight Lost Was Lean Mass",
+     "The Fasting Mistake That Eats Your Muscle"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?”."
+   },
+   {
+    "n": 3,
+    "file": "20261209-035715-bo-intermittent-fasting-vs-eating-less--short3.mp4",
+    "title": "Can Eating Earlier Lower Your Blood Sugar?",
+    "description": "Can eating earlier change your blood sugar? Same food, different clock.\n\n▶ Full video: Intermittent Fasting vs Eating Less: Which Loses More Fat?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #BloodSugar #IntermittentFasting #FitnessScience",
+    "titles": [
+     "Can Eating Earlier Lower Your Blood Sugar?",
+     "Same Food, Earlier Dinner, Lower Blood Pressure",
+     "Does Meal Timing Change Your Blood Sugar?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
