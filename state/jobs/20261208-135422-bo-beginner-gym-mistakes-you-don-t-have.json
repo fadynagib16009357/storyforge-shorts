@@ -21,7 +21,7 @@
  "status": "waiting",
  "stage": "publish",
  "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+ "detail": "9 Shorts already published today; the next one goes out Thu 14:00 UTC",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -40,7 +40,9 @@
   "[2026-12-08T23:45:48+00:00] quality checks passed",
   "[2026-12-09T00:06:32+00:00] redo requested from publish: re-made videos go up as new uploads",
   "[2026-12-09T00:10:31+00:00] restored saved work files from the previous run",
-  "[2026-12-09T00:10:36+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
+  "[2026-12-09T00:10:36+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+  "[2026-12-09T08:16:50+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:16:56+00:00] long video uploaded: https://youtu.be/IvwwbwZjVjQ (public)"
  ],
  "assets": {
   "shorts": [
@@ -78,9 +80,21 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "IvwwbwZjVjQ",
+   "url": "https://youtu.be/IvwwbwZjVjQ",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T08:16:56+00:00",
+   "thumbnail": "set",
+   "playlist": "Myths Busted",
+   "comment_id": "UgyBF77lsMHGHVJCk-l4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-09T00:10:40+00:00",
+ "updated": "2026-12-09T08:17:01+00:00",
  "plan": {
   "title": "5 Beginner Gym Mistakes You Don't Have to Make",
   "logline": "Five rules beginners treat as law (every set to failure, training every day, the 30-minute shake, never adding weight, stretching to stay injury-free) tested against meta-analyses and ACSM guidance, with a simple plan that works without the suffering.",
@@ -1885,5 +1899,5 @@
    }
   ]
  },
- "retry_after": "2026-12-09T08:05:00+00:00"
+ "retry_after": "2026-12-10T14:00:00+00:00"
 }
