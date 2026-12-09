@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
+ "status": "waiting",
  "stage": "publish",
  "progress": 90,
- "detail": "Publishing as public",
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {
   "publish": 0
  },
@@ -77,7 +77,8 @@
   "[2026-12-08T17:51:57+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-sto-work.tar",
   "[2026-12-08T17:51:58+00:00] quality checks passed",
   "[2026-12-09T00:06:32+00:00] publish requested (public)",
-  "[2026-12-09T01:42:26+00:00] restored saved work files from the previous run"
+  "[2026-12-09T01:42:26+00:00] restored saved work files from the previous run",
+  "[2026-12-09T01:42:34+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -106,7 +107,7 @@
     "title": "Why Diabetic Runners Swear by Low‑Sugar Before a Race"
    }
   ],
-  "work": "848665918",
+  "work": "853193316",
   "long": {
    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-sto-long.mp4",
    "asset": "851570609",
@@ -117,7 +118,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T01:42:26+00:00",
+ "updated": "2026-12-09T01:42:39+00:00",
  "plan": {
   "title": "30 Days Sugar‑Free: What Really Happens Inside Your Body",
   "logline": "Cutting added sugar for a month reshapes metabolism, skin and cravings – the science behind the change.",
@@ -1965,5 +1966,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Quit Sugar for 30 Days”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
