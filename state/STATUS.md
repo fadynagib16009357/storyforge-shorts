@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-09T08:33:09+00:00
+Updated: 2026-12-09T08:35:28+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -22,9 +22,9 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Eating late makes you fat (late-night eating myths)** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
 - **Noah and the Flood** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
 - **Moses and the Parting of the Red Sea** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
-- **David and Goliath** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
+- **David and Goliath** — waiting · verify · 97% — YouTube is still processing 4 video(s)
 
 ## Last run log
 ```
-[2026-12-09T08:33:09+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-09T08:35:28+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
