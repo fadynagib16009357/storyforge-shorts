@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T00:08:20+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -45,10 +45,21 @@
   "[2026-12-09T07:01:06+00:00] plan ready: 'Noah’s Flood: History, Myth, and Modern Meaning', 7 chapters, 83 scenes, 1588 words, 2 Shorts",
   "[2026-12-09T07:03:50+00:00] 71 images ready",
   "[2026-12-09T07:07:27+00:00] narration: 12.4 min at speed 1.00, 1588 timed words, voice bm_george (kokoro)",
-  "[2026-12-09T07:20:31+00:00] long video rendered in 692s: 1920x1080, 12.4 min"
+  "[2026-12-09T07:20:31+00:00] long video rendered in 692s: 1920x1080, 12.4 min",
+  "[2026-12-09T07:20:38+00:00] thumbnail ready",
+  "[2026-12-09T07:22:40+00:00] Short 1 rendered: 54.5s — What Does the Rainbow Promise After the Flood?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261209-000820-noah-and-the-flood-short1.mp4",
+    "asset": "854246458",
+    "sha256": "791d5e317cb44090ba22fc91e984cac823b1f085bcfbbcf4544c2e2605451e9e",
+    "n": 1,
+    "duration": 54.5,
+    "title": "What Does the Rainbow Promise After the Flood?"
+   }
+  ],
   "work": "854239577",
   "long": {
    "file": "20261209-000820-noah-and-the-flood-long.mp4",
@@ -60,7 +71,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T07:20:35+00:00",
+ "updated": "2026-12-09T07:22:40+00:00",
  "plan": {
   "title": "Noah and the Flood: Truth, Myth, and Meaning",
   "logline": "Explore the ancient story of Noah’s Ark, its origins, contradictions, and what it teaches us today.",
@@ -1776,5 +1787,6 @@
    598.1,
    "Why It Matters"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261209-000820-noah-and-the-flood/thumb.jpg"
 }
