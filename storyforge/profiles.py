@@ -173,7 +173,15 @@ VISUAL_STYLES = {
     "storybook": "soft watercolor storybook illustration, gentle palette, hand-painted texture",
     "dramatic": "high-contrast chiaroscuro, deep shadows, single strong light source, moody",
     "anime": "detailed anime film background art style, cinematic lighting, original characters",
+    # Owner 2026-12-09: Body Decoded character look "B" (wooden artist mannequins). Replaces the profile style.
+    "wooden": "clean flat 2D vector illustration, wooden artist's mannequin figures with smooth featureless "
+              "egg-shaped heads (no face, no eyes, no mouth), visible round ball joints at shoulders, elbows, hips "
+              "and knees, simple soft shading, plain warm beige background, the worked muscles shaded bright red, "
+              "clear uncluttered composition, educational fitness illustration, no text, no logos",
 }
+
+# Visual styles that replace the profile's own look instead of being added in front of it
+REPLACE_STYLES = {"wooden"}
 
 # Kokoro-82M voices (Apache-2.0). Only English voices are offered for now.
 VOICES = {
@@ -193,5 +201,7 @@ def get(name):
 
 def style_for(profile, visual_style):
     extra = VISUAL_STYLES.get(visual_style or "cinematic", "")
+    if visual_style in REPLACE_STYLES:
+        return extra
     base = get(profile)["style"]
     return f"{extra}, {base}" if extra else base
