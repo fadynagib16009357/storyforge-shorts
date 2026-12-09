@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -35,7 +35,9 @@
   "[2026-12-09T00:39:58+00:00] thumbnail ready",
   "[2026-12-09T00:41:43+00:00] Short 1 rendered: 50.4s — Real Food Makes You Eat Less Without Trying",
   "[2026-12-09T00:43:34+00:00] Short 2 rendered: 52.2s — Your Blood Pressure Can Drop in 2 Weeks With Food",
-  "[2026-12-09T00:45:20+00:00] Short 3 rendered: 49.4s — Your Gut Bacteria Change in One Day"
+  "[2026-12-09T00:45:20+00:00] Short 3 rendered: 49.4s — Your Gut Bacteria Change in One Day",
+  "[2026-12-09T00:45:27+00:00] quality checks passed",
+  "[2026-12-09T00:45:28+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -64,7 +66,7 @@
     "title": "Your Gut Bacteria Change in One Day"
    }
   ],
-  "work": "852994948",
+  "work": "853012410",
   "long": {
    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-e-long.mp4",
    "asset": "852993808",
@@ -75,7 +77,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T00:45:20+00:00",
+ "updated": "2026-12-09T00:45:33+00:00",
  "plan": {
   "title": "Eat Healthy for 30 Days and This Happens to Your Body",
   "logline": "A stage-by-stage look at 30 days of swapping ultra-processed food for whole foods: gut bacteria on day one, appetite and fullness in week one, blood pressure in week two, LDL cholesterol by week four, and why consistency matters more than perfection.",
@@ -1583,5 +1585,82 @@
    "Day 30"
   ]
  ],
- "thumb_path": "state/jobs/20261208-135422-bo-what-happens-to-your-body-when-you-e/thumb.jpg"
+ "thumb_path": "state/jobs/20261208-135422-bo-what-happens-to-your-body-when-you-e/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-09T00:45:27+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261208-135422-bo-what-happens-to-your-body-when-you-e-long.mp4",
+   "title": "Eat Healthy for 30 Days and This Happens to Your Body",
+   "description": "What happens when you swap ultra-processed food for mostly whole foods for 30 days? Stage by stage, from your gut bacteria on day one to appetite, blood pressure and cholesterol, using controlled studies from NIH, the DASH trial, Nature and The Lancet. Educational only, not medical advice.\n\nChapters\n00:00 Day 0: The Swap\n01:14 Day 1\n02:39 Week 1\n04:32 Week 2\n06:15 Weeks 3 and 4\n07:34 Day 30\n\nSources\n• NIH study finds heavily processed foods cause overeating and weight gain (Hall et al. 2019, Cell Metabolism) — https://www.nih.gov/news-events/news-releases/nih-study-finds-heavily-processed-foods-cause-overeating-weight-gain\n• Ultra-processed diets cause excess calorie intake and weight gain (Hall et al. 2019, full text) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7946062\n• A clinical trial of the effects of dietary patterns on blood pressure (Appel et al. 1997, NEJM) — https://dash.harvard.edu/bitstream/1/30147220/1/nejm199704173361601.pdf\n• Diet rapidly and reproducibly alters the human gut microbiome (David et al. 2014, Nature) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3957428\n• Portfolio diet vs lovastatin on LDL cholesterol (Jenkins et al. 2003, JAMA), AAFP summary — https://www.aafp.org/afp/2004/0201/p707a.html\n• High intake of dietary fibre and whole grain foods reduces risk of non-communicable diseases (Reynolds et al. 2019, The Lancet) — https://www.otago.ac.nz/news/newsroom/high-intake-of-dietary-fibre-and-whole-grain-foods-reduces-risk-of-non-communicable-diseases\n• WHO Healthy diet fact sheet — https://www.who.int/news-room/fact-sheets/detail/healthy-diet\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#HealthyEating #Nutrition #30DayChallenge",
+   "tags": "eat healthy for 30 days, what happens when you eat healthy, ultra processed food, whole foods diet, healthy eating, gut microbiome, blood pressure diet, DASH diet, lower cholesterol naturally, dietary fibre, nutrition science, human body, 30 day challenge, fitness, workout, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261208-135422-bo-what-happens-to-your-body-when-you-e/thumb.jpg",
+   "titles": [
+    "Eat Healthy for 30 Days and This Happens to Your Body",
+    "30 Days of Real Food: What Changes Inside Your Body",
+    "Swap Processed Food for Real Food and Your Body Changes"
+   ],
+   "pinned_comment": "If you swapped one processed meal a day for real food, which meal would you start with?",
+   "playlist": "Nutrition & Supplements"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-e-short1.mp4",
+    "title": "Real Food Makes You Eat Less Without Trying",
+    "description": "Real food made people eat 500 fewer calories a day, without trying.\n\n▶ Full video: Eat Healthy for 30 Days and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Nutrition #HealthyEating #BodyScience",
+    "titles": [
+     "Real Food Makes You Eat Less Without Trying",
+     "Why Processed Food Makes You Eat 500 More Calories",
+     "Same Sugar, Same Fat, 500 Fewer Calories"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Eat Healthy for 30 Days and This Happens to Your Body”."
+   },
+   {
+    "n": 2,
+    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-e-short2.mp4",
+    "title": "Your Blood Pressure Can Drop in 2 Weeks With Food",
+    "description": "Eating more plants can lower your blood pressure within two weeks.\n\n▶ Full video: Eat Healthy for 30 Days and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #BloodPressure #HealthyEating #Nutrition",
+    "titles": [
+     "Your Blood Pressure Can Drop in 2 Weeks With Food",
+     "Eat More Plants, Lower Blood Pressure Fast",
+     "The Diet That Lowers Blood Pressure in Weeks"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Eat Healthy for 30 Days and This Happens to Your Body”."
+   },
+   {
+    "n": 3,
+    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-e-short3.mp4",
+    "title": "Your Gut Bacteria Change in One Day",
+    "description": "Your gut bacteria start changing within a day of changing your food.\n\n▶ Full video: Eat Healthy for 30 Days and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #GutHealth #Microbiome #Nutrition",
+    "titles": [
+     "Your Gut Bacteria Change in One Day",
+     "Change Your Food, Change Your Gut in 24 Hours",
+     "Why One Healthy Week Isn't Enough for Your Gut"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Eat Healthy for 30 Days and This Happens to Your Body”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
