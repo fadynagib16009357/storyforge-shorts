@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 9.1-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-09T00:47:06+00:00] using the hand-written production plan 'What Happens to Your Body When You Finally Get Enough Sleep' (seed)",
   "[2026-12-09T00:47:06+00:00] plan ready: 'What Happens to Your Body When You Finally Get Enough Sleep', 7 chapters, 82 scenes, 1323 words, 3 Shorts",
   "[2026-12-09T00:48:54+00:00] 65 images ready",
-  "[2026-12-09T00:52:15+00:00] narration: 9.1 min at speed 1.00, 1323 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T00:52:15+00:00] narration: 9.1 min at speed 1.00, 1323 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T01:04:27+00:00] long video rendered in 646s: 1920x1080, 9.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "853032568"
+  "work": "853071773",
+  "long": {
+   "file": "20261208-135422-bo-what-happens-to-your-body-when-you-f-long.mp4",
+   "asset": "853070267",
+   "sha256": "0c9d8073f963fbe3ce34d976ed2166eabf53159a898b34ff2548f3d8324801a5",
+   "duration": 543.3
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T00:53:41+00:00",
+ "updated": "2026-12-09T01:04:31+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Finally Get Enough Sleep",
   "logline": "A night-by-night, week-by-week timeline of what changes when a short sleeper starts getting enough sleep: growth hormone and muscle repair, appetite hormones, eating less without dieting, blood pressure, immunity and athletic performance.",
@@ -1579,5 +1586,35 @@
    81
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Night 1"
+  ],
+  [
+   104.3,
+   "Days 2 to 7"
+  ],
+  [
+   181.9,
+   "Week 2"
+  ],
+  [
+   268.1,
+   "After a Few Weeks"
+  ],
+  [
+   347.5,
+   "After Five to Seven Weeks"
+  ],
+  [
+   418.3,
+   "What Most People Miss"
+  ],
+  [
+   469.9,
+   "For Good"
+  ]
+ ]
 }
