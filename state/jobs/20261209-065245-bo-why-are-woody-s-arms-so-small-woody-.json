@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-09T06:52:45+00:00",
- "status": "held",
- "stage": "publish",
+ "status": "running",
+ "stage": "images",
  "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
+ "detail": "Re-making from: Generating images",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -37,47 +37,19 @@
   "[2026-12-09T10:16:34+00:00] Short 1 rendered: 47.2s — Why Woody's Arms Don't Grow (Ego Curls)",
   "[2026-12-09T10:17:53+00:00] Short 2 rendered: 46.3s — The Muscle That's 2/3 of Your Arm",
   "[2026-12-09T10:19:05+00:00] Short 3 rendered: 43.2s — 100 Curls Every Day for 6 Months: What Happens",
-  "[2026-12-09T10:19:14+00:00] quality checks passed"
+  "[2026-12-09T10:19:14+00:00] quality checks passed",
+  "[2026-12-09T23:12:15+00:00] plan patched before redo: style/characters + 96 scene visuals + 0 narration lines",
+  "[2026-12-09T23:12:15+00:00] redo requested from images",
+  "[2026-12-09T23:12:17+00:00] restored saved work files from the previous run"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short1.mp4",
-    "asset": "854826733",
-    "sha256": "513d972ba6fec5acb3801eeb6916c98aed8727e315b5f9dc877a08b0c20a1212",
-    "n": 1,
-    "duration": 47.2,
-    "title": "Why Woody's Arms Don't Grow (Ego Curls)"
-   },
-   {
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short2.mp4",
-    "asset": "854830930",
-    "sha256": "6ebcc472033f372845891941e72a62439eab844c78ab3eb59c8c33d3c3bdd087",
-    "n": 2,
-    "duration": 46.3,
-    "title": "The Muscle That's 2/3 of Your Arm"
-   },
-   {
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short3.mp4",
-    "asset": "854835285",
-    "sha256": "010d77e62199fdb6a471e88d7f6f84e4a04b01ac98fd9a9d0cb2da6ebee91181",
-    "n": 3,
-    "duration": 43.2,
-    "title": "100 Curls Every Day for 6 Months: What Happens"
-   }
-  ],
-  "work": "854835764",
-  "long": {
-   "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--long.mp4",
-   "asset": "854821361",
-   "sha256": "87934c8ba737ecb1ce9b677532de18600418f9986059d59d75504522fcc175e8",
-   "duration": 486.1
-  }
+  "shorts": [],
+  "work": "854835764"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T10:19:14+00:00",
+ "updated": "2026-12-09T23:12:17+00:00",
  "plan": {
   "title": "Why Are Woody's Arms So Small? (Woody vs Ink vs Volt)",
   "logline": "Three friends trained arms for six months in three different ways. Woody's arms barely changed and Ink's nearly doubled. We follow one training day, one evening and one week of each to see why.",
@@ -87,17 +59,17 @@
    {
     "id": "woody",
     "name": "Woody",
-    "look": "pale light pine wooden artist's mannequin, slim build with thin skinny arms, smooth featureless egg-shaped head with no face, round ball joints"
+    "look": "very skinny pale white-grey cartoon man, thin small arms, narrow shoulders, short pale hair, simple cartoon face, black shorts and black sneakers"
    },
    {
     "id": "ink",
     "name": "Ink",
-    "look": "dark walnut wooden artist's mannequin, athletic build with thick muscular arms and big biceps and triceps, smooth featureless egg-shaped head with no face, round ball joints"
+    "look": "big muscular grey cartoon man, huge biceps and triceps, broad shoulders, bald head, simple calm cartoon face, black shorts and black sneakers"
    },
    {
     "id": "volt",
     "name": "Volt",
-    "look": "teal-painted wooden artist's mannequin, average build with normal arms, smooth featureless egg-shaped head with no face, round ball joints"
+    "look": "average-build blue-grey cartoon man, normal arms with light muscle lines, short dark hair, simple cartoon face, black shorts and black sneakers"
    }
   ],
   "chapters": [
@@ -106,7 +78,7 @@
     "scenes": [
      {
       "text": "Meet three friends. This is Volt.",
-      "visual": "the teal-painted wooden mannequin Volt standing relaxed, front view, full body, plain warm beige background",
+      "visual": "the blue-grey cartoon man Volt standing relaxed, front view, full body, plain flat pastel background",
       "chars": [
        "volt"
       ],
@@ -116,7 +88,7 @@
      },
      {
       "text": "This is Ink.",
-      "visual": "the dark walnut wooden mannequin Ink standing confidently, front view, full body, thick muscular arms, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink standing confidently, front view, full body, thick muscular arms, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -126,7 +98,7 @@
      },
      {
       "text": "And this is Woody.",
-      "visual": "the pale pine wooden mannequin Woody standing, front view, full body, thin skinny arms, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody standing, front view, full body, thin skinny arms, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -136,7 +108,7 @@
      },
      {
       "text": "All three started training on the same day, exactly six months ago.",
-      "visual": "three wooden mannequins standing side by side in a simple gym, teal Volt, dark walnut Ink and pale pine Woody, plain warm beige background",
+      "visual": "three cartoon figures standing side by side in a simple gym, blue-grey Volt, grey Ink and pale Woody, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -148,7 +120,7 @@
      },
      {
       "text": "Same gym. Same goal. Bigger arms.",
-      "visual": "three wooden mannequins side by side each holding a dumbbell, plain warm beige background",
+      "visual": "three cartoon figures side by side each holding a dumbbell, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -160,7 +132,7 @@
      },
      {
       "text": "Now look at their arms today.",
-      "visual": "close-up of two wooden mannequin upper arms side by side, one thin pale pine arm, one thick dark walnut arm with big biceps and triceps, plain warm beige background",
+      "visual": "close-up of two cartoon figure upper arms side by side, one thin pale arm, one thick grey arm with big biceps and triceps, plain flat pastel background",
       "chars": [
        "woody",
        "ink"
@@ -171,7 +143,7 @@
      },
      {
       "text": "Woody's arms look almost the same as on day one. Ink's are nearly twice the size.",
-      "visual": "the pale pine mannequin Woody with thin arms next to the dark walnut mannequin Ink with big muscular arms, front view, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody with thin arms next to the big muscular grey cartoon man Ink with big muscular arms, front view, plain flat pastel background",
       "chars": [
        "woody",
        "ink"
@@ -182,7 +154,7 @@
      },
      {
       "text": "And Woody is not happy about it.",
-      "visual": "the pale pine mannequin Woody looking down at his own thin arm, shoulders slumped, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody looking down at his own thin arm, shoulders slumped, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -192,7 +164,7 @@
      },
      {
       "text": "I train arms more than anyone. I'm in the gym every single day. So why are his arms bigger than mine?",
-      "visual": "the pale pine mannequin Woody throwing his hands up in frustration toward the dark walnut mannequin Ink, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody throwing his hands up in frustration toward the big muscular grey cartoon man Ink, plain flat pastel background",
       "chars": [
        "woody",
        "ink"
@@ -203,7 +175,7 @@
      },
      {
       "text": "It's a fair question, Woody. And the answer is not genetics.",
-      "visual": "the pale pine mannequin Woody scratching his head, puzzled pose, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody scratching his head, puzzled pose, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -213,7 +185,7 @@
      },
      {
       "text": "So let's go back and watch one training day from each of them, side by side.",
-      "visual": "three wooden mannequins walking into a simple gym together, side view, plain warm beige background",
+      "visual": "three cartoon figures walking into a simple gym together, side view, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -225,7 +197,7 @@
      },
      {
       "text": "By the end, you'll know exactly what went wrong for Woody, and what Ink did right.",
-      "visual": "the dark walnut mannequin Ink flexing both arms, biceps and triceps shaded bright red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink flexing both arms, biceps and triceps shaded bright red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -240,7 +212,7 @@
     "scenes": [
      {
       "text": "Woody walks straight past the warm-up and grabs the heaviest dumbbells on the rack.",
-      "visual": "the pale pine mannequin Woody reaching for a very large pair of dumbbells on a rack, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody reaching for a very large pair of dumbbells on a rack, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -250,7 +222,7 @@
      },
      {
       "text": "First exercise: standing curls with as much weight as he can possibly lift.",
-      "visual": "the pale pine mannequin Woody holding two huge dumbbells at his sides, straining, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody holding two huge dumbbells at his sides, straining, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -260,7 +232,7 @@
      },
      {
       "text": "Watch closely. His biceps lift the weight for maybe the first third of the movement.",
-      "visual": "side view of the pale pine mannequin Woody starting a dumbbell curl, biceps faintly red, plain warm beige background",
+      "visual": "side view of the skinny pale cartoon man Woody starting a dumbbell curl, biceps faintly red, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -270,7 +242,7 @@
      },
      {
       "text": "Then he leans back, his hips push forward, and the weight swings up on momentum.",
-      "visual": "side view of the pale pine mannequin Woody leaning far back and swinging a heavy dumbbell up with his hips, lower back shaded red, plain warm beige background",
+      "visual": "side view of the skinny pale cartoon man Woody leaning far back and swinging a heavy dumbbell up with his hips, lower back shaded red, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -280,7 +252,7 @@
      },
      {
       "text": "On the way down, he just lets it drop. The whole rep takes less than a second.",
-      "visual": "the pale pine mannequin Woody letting a heavy dumbbell fall down quickly, motion lines, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody letting a heavy dumbbell fall down quickly, motion lines, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -290,7 +262,7 @@
      },
      {
       "text": "Twelve reps! New record!",
-      "visual": "the pale pine mannequin Woody celebrating with both arms raised after a set, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody celebrating with both arms raised after a set, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -300,7 +272,7 @@
      },
      {
       "text": "But who did those twelve reps? His biceps, or his back, his hips and gravity?",
-      "visual": "anatomy-style illustration of the pale pine mannequin Woody mid-swing with the lower back, hips and front shoulder shaded red and the biceps barely red, plain warm beige background",
+      "visual": "anatomy-style illustration of the skinny pale cartoon man Woody mid-swing with the lower back, hips and front shoulder shaded red and the biceps barely red, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -310,7 +282,7 @@
      },
      {
       "text": "A muscle grows when it is forced to do hard work under control, especially while the weight is lowered slowly.",
-      "visual": "close-up of a wooden mannequin arm with the biceps shaded bright red, slow controlled movement arrows, plain warm beige background",
+      "visual": "close-up of a cartoon figure arm with the biceps shaded bright red, slow controlled movement arrows, plain flat pastel background",
       "chars": [],
       "camera": "push_in",
       "delivery": "calm",
@@ -318,7 +290,7 @@
      },
      {
       "text": "Woody skips both. The weight goes up fast, and comes down even faster.",
-      "visual": "the pale pine mannequin Woody swinging a dumbbell carelessly, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody swinging a dumbbell carelessly, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -328,7 +300,7 @@
      },
      {
       "text": "Next exercise: barbell curls. Then hammer curls. Then cable curls.",
-      "visual": "the pale pine mannequin Woody doing a barbell curl with a heavy barbell, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody doing a barbell curl with a heavy barbell, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -338,7 +310,7 @@
      },
      {
       "text": "Curls, more curls, and even more curls.",
-      "visual": "the pale pine mannequin Woody doing cable curls at a cable machine, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody doing cable curls at a cable machine, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -348,7 +320,7 @@
      },
      {
       "text": "Now notice what's missing from his whole workout.",
-      "visual": "the pale pine mannequin Woody resting between sets, back view of his thin arms, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody resting between sets, back view of his thin arms, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -358,7 +330,7 @@
      },
      {
       "text": "Not one single exercise for the back of the arm. Zero work for the triceps.",
-      "visual": "back view of a thin pale pine wooden mannequin arm with the triceps outlined and grey, untouched, plain warm beige background",
+      "visual": "back view of a thin skinny pale cartoon man arm with the triceps outlined and grey, untouched, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -368,7 +340,7 @@
      },
      {
       "text": "And one more thing. Woody trains his arms like this every single day.",
-      "visual": "a simple wall calendar with every day marked by a dumbbell symbol, beside the pale pine mannequin Woody, plain warm beige background",
+      "visual": "a simple wall calendar with every day marked by a dumbbell symbol, beside the skinny pale cartoon man Woody, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -383,7 +355,7 @@
     "scenes": [
      {
       "text": "Now let's watch Ink.",
-      "visual": "the dark walnut mannequin Ink walking into the gym, calm confident pose, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink walking into the gym, calm confident pose, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -393,7 +365,7 @@
      },
      {
       "text": "He starts with a short warm-up, then picks up a dumbbell that looks almost too light.",
-      "visual": "the dark walnut mannequin Ink picking up a medium dumbbell from a rack, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink picking up a medium dumbbell from a rack, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -403,7 +375,7 @@
      },
      {
       "text": "In the background, Woody laughs.",
-      "visual": "the pale pine mannequin Woody laughing and pointing in the background, the dark walnut mannequin Ink in the foreground holding a light dumbbell, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody laughing and pointing in the background, the big muscular grey cartoon man Ink in the foreground holding a light dumbbell, plain flat pastel background",
       "chars": [
        "woody",
        "ink"
@@ -414,7 +386,7 @@
      },
      {
       "text": "But watch how Ink moves. Two seconds up. A squeeze at the top. Three seconds down.",
-      "visual": "side view of the dark walnut mannequin Ink doing a slow strict dumbbell curl, elbow pinned to his side, biceps shaded bright red, plain warm beige background",
+      "visual": "side view of the big muscular grey cartoon man Ink doing a slow strict dumbbell curl, elbow pinned to his side, biceps shaded bright red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -424,7 +396,7 @@
      },
      {
       "text": "No swinging. No leaning back. His elbow stays pinned to his side.",
-      "visual": "close-up of the dark walnut mannequin Ink's elbow fixed at his side during a curl, plain warm beige background",
+      "visual": "close-up of the big muscular grey cartoon man Ink's elbow fixed at his side during a curl, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -434,7 +406,7 @@
      },
      {
       "text": "The weight is lighter than Woody's, but his biceps are doing all of the work.",
-      "visual": "anatomy-style close-up of a dark walnut wooden arm with the biceps glowing bright red during a curl, plain warm beige background",
+      "visual": "anatomy-style close-up of a grey cartoon arm with the biceps glowing bright red during a curl, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -444,7 +416,7 @@
      },
      {
       "text": "By rep ten, his arm is shaking. That struggle is exactly the signal that tells a muscle it needs to grow.",
-      "visual": "the dark walnut mannequin Ink straining on the last rep of a curl, small shake lines around the arm, biceps bright red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink straining on the last rep of a curl, small shake lines around the arm, biceps bright red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -454,7 +426,7 @@
      },
      {
       "text": "Then he moves to the cable machine, for the triceps.",
-      "visual": "the dark walnut mannequin Ink doing rope pushdowns at a cable machine, triceps shaded bright red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink doing rope pushdowns at a cable machine, triceps shaded bright red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -464,7 +436,7 @@
      },
      {
       "text": "Rope pushdowns first. Then overhead extensions, with a deep stretch at the bottom.",
-      "visual": "the dark walnut mannequin Ink doing an overhead cable triceps extension, triceps shaded bright red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink doing an overhead cable triceps extension, triceps shaded bright red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -474,7 +446,7 @@
      },
      {
       "text": "And here is the secret most people never think about.",
-      "visual": "close-up of the dark walnut mannequin Ink's upper arm from the side, plain warm beige background",
+      "visual": "close-up of the big muscular grey cartoon man Ink's upper arm from the side, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -484,7 +456,7 @@
      },
      {
       "text": "Your triceps make up roughly two thirds of your upper arm. Your biceps are only about one third.",
-      "visual": "educational diagram of a wooden mannequin upper arm from the side, the large triceps on the back shaded bright red and the smaller biceps on the front shaded light pink, plain warm beige background",
+      "visual": "educational diagram of a cartoon figure upper arm from the side, the large triceps on the back shaded bright red and the smaller biceps on the front shaded light pink, plain flat pastel background",
       "chars": [],
       "camera": "push_in",
       "delivery": "intrigue",
@@ -492,7 +464,7 @@
      },
      {
       "text": "Training only the biceps is like building one third of a house, and then wondering why it looks small.",
-      "visual": "the pale pine mannequin Woody looking at a small unfinished house made of wooden blocks, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody looking at a small unfinished house made of wooden blocks, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -502,7 +474,7 @@
      },
      {
       "text": "After the triceps, Ink does incline curls and hammer curls, two more angles for the front of the arm.",
-      "visual": "the dark walnut mannequin Ink doing hammer curls with dumbbells, forearms and biceps shaded red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink doing hammer curls with dumbbells, forearms and biceps shaded red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -512,7 +484,7 @@
      },
      {
       "text": "And then he does something Woody never does. He writes everything down.",
-      "visual": "the dark walnut mannequin Ink writing in a small notebook beside the dumbbell rack, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink writing in a small notebook beside the dumbbell rack, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -522,7 +494,7 @@
      },
      {
       "text": "Every exercise. Every weight. Every rep.",
-      "visual": "close-up of an open notebook with simple pencil marks and a small dumbbell doodle, no readable , plain warm beige background",
+      "visual": "close-up of an open notebook with simple pencil marks and a small dumbbell doodle, no readable , plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -532,7 +504,7 @@
      },
      {
       "text": "Next week, he'll add a little weight, or one more rep. Not a lot. Just a little.",
-      "visual": "a simple staircase of wooden blocks rising step by step, the dark walnut mannequin Ink climbing it, plain warm beige background",
+      "visual": "a simple staircase of wooden blocks rising step by step, the big muscular grey cartoon man Ink climbing it, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -542,7 +514,7 @@
      },
      {
       "text": "That small step every week has a name: progressive overload. It's the engine behind almost all muscle growth.",
-      "visual": "the dark walnut mannequin Ink at the top of a staircase of wooden blocks flexing, arms shaded red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink at the top of a staircase of wooden blocks flexing, arms shaded red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -557,7 +529,7 @@
     "scenes": [
      {
       "text": "And what about Volt?",
-      "visual": "the teal-painted wooden mannequin Volt holding a tiny pink dumbbell, plain warm beige background",
+      "visual": "the blue-grey cartoon man Volt holding a tiny pink dumbbell, plain flat pastel background",
       "chars": [
        "volt"
       ],
@@ -567,7 +539,7 @@
      },
      {
       "text": "Volt doesn't swing heavy weights like Woody. He does a hundred light curls, every single day.",
-      "visual": "the teal-painted mannequin Volt doing light dumbbell curls quickly, a counter of motion lines, plain warm beige background",
+      "visual": "the blue-grey cartoon man Volt doing light dumbbell curls quickly, a counter of motion lines, plain flat pastel background",
       "chars": [
        "volt"
       ],
@@ -577,7 +549,7 @@
      },
      {
       "text": "Same light dumbbell. Same hundred reps. For six whole months.",
-      "visual": "the teal-painted mannequin Volt doing the same light curl, three identical poses in a row like a repeating pattern, plain warm beige background",
+      "visual": "the blue-grey cartoon man Volt doing the same light curl, three identical poses in a row like a repeating pattern, plain flat pastel background",
       "chars": [
        "volt"
       ],
@@ -587,7 +559,7 @@
      },
      {
       "text": "In the first week, his body had to adapt. It was something new.",
-      "visual": "the teal-painted mannequin Volt with slightly pink biceps after a set, plain warm beige background",
+      "visual": "the blue-grey cartoon man Volt with slightly pink biceps after a set, plain flat pastel background",
       "chars": [
        "volt"
       ],
@@ -597,7 +569,7 @@
      },
      {
       "text": "But by the second month, a hundred light curls was easy. There was nothing new left to adapt to.",
-      "visual": "the teal-painted mannequin Volt yawning while curling a tiny dumbbell, plain warm beige background",
+      "visual": "the blue-grey cartoon man Volt yawning while curling a tiny dumbbell, plain flat pastel background",
       "chars": [
        "volt"
       ],
@@ -607,7 +579,7 @@
      },
      {
       "text": "No new challenge means no new muscle. His body simply stopped responding.",
-      "visual": "the teal-painted mannequin Volt looking at his unchanged arms in a mirror, plain warm beige background",
+      "visual": "the blue-grey cartoon man Volt looking at his unchanged arms in a mirror, plain flat pastel background",
       "chars": [
        "volt"
       ],
@@ -617,7 +589,7 @@
      },
      {
       "text": "He gets a pump every day, and it feels great. But a pump that fades within an hour is not growth.",
-      "visual": "the teal-painted mannequin Volt flexing with briefly red arms that are fading to normal, plain warm beige background",
+      "visual": "the blue-grey cartoon man Volt flexing with briefly red arms that are fading to normal, plain flat pastel background",
       "chars": [
        "volt"
       ],
@@ -632,7 +604,7 @@
     "scenes": [
      {
       "text": "But training is only half of the story.",
-      "visual": "a simple clock on a wall above a gym door at evening, plain warm beige background",
+      "visual": "a simple clock on a wall above a gym door at evening, plain flat pastel background",
       "chars": [],
       "camera": "push_in",
       "delivery": "intrigue",
@@ -640,7 +612,7 @@
      },
      {
       "text": "Here's something most beginners don't know. Muscle is not built in the gym. It's built after it.",
-      "visual": "anatomy-style illustration of a resting wooden mannequin arm with the muscle fibres glowing softly red as they repair, plain warm beige background",
+      "visual": "anatomy-style illustration of a resting cartoon figure arm with the muscle fibres glowing softly red as they repair, plain flat pastel background",
       "chars": [],
       "camera": "push_in",
       "delivery": "intrigue",
@@ -648,7 +620,7 @@
      },
      {
       "text": "Training creates tiny damage in the muscle. Food and sleep are what repair it, and make it a little bigger than before.",
-      "visual": "educational illustration of muscle fibres being repaired and thickening, simple red fibres, plain warm beige background",
+      "visual": "educational illustration of muscle fibres being repaired and thickening, simple red fibres, plain flat pastel background",
       "chars": [],
       "camera": "drift_right",
       "delivery": "calm",
@@ -656,7 +628,7 @@
      },
      {
       "text": "So let's follow all three of them home.",
-      "visual": "three wooden mannequins walking out of the gym in the evening, side view, plain warm beige background",
+      "visual": "three cartoon figures walking out of the gym in the evening, side view, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -668,7 +640,7 @@
      },
      {
       "text": "Woody skips dinner, drinks an energy drink, and plays video games until two in the morning.",
-      "visual": "the pale pine mannequin Woody on a sofa at night with a game controller and an energy drink can, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody on a sofa at night with a game controller and an energy drink can, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -678,7 +650,7 @@
      },
      {
       "text": "Volt barely eats, because he's trying to stay lean.",
-      "visual": "the teal-painted mannequin Volt sitting at a table with a nearly empty plate, plain warm beige background",
+      "visual": "the blue-grey cartoon man Volt sitting at a table with a nearly empty plate, plain flat pastel background",
       "chars": [
        "volt"
       ],
@@ -688,7 +660,7 @@
      },
      {
       "text": "And Ink eats a proper meal, with protein, and he's asleep by eleven.",
-      "visual": "the dark walnut mannequin Ink at a table with a plate of chicken, rice and vegetables, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink at a table with a plate of chicken, rice and vegetables, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -698,7 +670,7 @@
      },
      {
       "text": "While Ink sleeps, his body is busy repairing the muscle he trained and building it back stronger.",
-      "visual": "the dark walnut mannequin Ink sleeping peacefully in a simple bed, his arms faintly glowing red, night, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink sleeping peacefully in a simple bed, his arms faintly glowing red, night, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -708,7 +680,7 @@
      },
      {
       "text": "Woody and Volt give their bodies neither the building material, nor the time to use it.",
-      "visual": "split image: the pale pine mannequin Woody awake late with a screen, the teal mannequin Volt with an empty plate, plain warm beige background",
+      "visual": "split image: the skinny pale cartoon man Woody awake late with a screen, the blue-grey cartoon man Volt with an empty plate, plain flat pastel background",
       "chars": [
        "woody",
        "volt"
@@ -724,7 +696,7 @@
     "scenes": [
      {
       "text": "Then there's the thing Woody hates hearing about most. Rest.",
-      "visual": "the pale pine mannequin Woody crossing his arms stubbornly, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody crossing his arms stubbornly, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -734,7 +706,7 @@
      },
      {
       "text": "Rest days are for lazy people. I train arms every day.",
-      "visual": "the pale pine mannequin Woody pointing at himself proudly, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody pointing at himself proudly, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -744,7 +716,7 @@
      },
      {
       "text": "And that's exactly why his arms don't grow.",
-      "visual": "the pale pine mannequin Woody with thin arms, a small grey cloud above his head, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody with thin arms, a small grey cloud above his head, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -754,7 +726,7 @@
      },
      {
       "text": "A hard-trained muscle usually needs a day or two to recover before it's ready to be trained hard again.",
-      "visual": "a simple wooden calendar with a dumbbell on one day and a bed icon on the next two days, plain warm beige background",
+      "visual": "a simple wooden calendar with a dumbbell on one day and a bed icon on the next two days, plain flat pastel background",
       "chars": [],
       "camera": "drift_left",
       "delivery": "calm",
@@ -762,7 +734,7 @@
      },
      {
       "text": "Woody trains his arms while they're still sore, again and again. They never get the chance to finish repairing.",
-      "visual": "the pale pine mannequin Woody curling with arms shaded dark red from soreness, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody curling with arms shaded dark red from soreness, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -772,7 +744,7 @@
      },
      {
       "text": "And now his elbow hurts on every curl.",
-      "visual": "the pale pine mannequin Woody holding his elbow in pain, the elbow joint shaded red, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody holding his elbow in pain, the elbow joint shaded red, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -782,7 +754,7 @@
      },
      {
       "text": "Ink trains arms directly only twice a week.",
-      "visual": "the dark walnut mannequin Ink checking a simple weekly plan board with two arm days marked by dumbbells, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink checking a simple weekly plan board with two arm days marked by dumbbells, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -792,7 +764,7 @@
      },
      {
       "text": "On the other days he trains his back, his chest and his legs.",
-      "visual": "the dark walnut mannequin Ink doing pull-ups on a bar, lats and biceps shaded red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink doing pull-ups on a bar, lats and biceps shaded red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -802,7 +774,7 @@
      },
      {
       "text": "And here's the bonus. Pull-ups and rows work his biceps too. Presses and dips work his triceps.",
-      "visual": "the dark walnut mannequin Ink doing dips between two bars, triceps shaded bright red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink doing dips between two bars, triceps shaded bright red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -812,7 +784,7 @@
      },
      {
       "text": "So his arms get extra work all week long, without ever being trained into the ground.",
-      "visual": "the dark walnut mannequin Ink doing an overhead press with a barbell, shoulders and triceps shaded red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink doing an overhead press with a barbell, shoulders and triceps shaded red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -827,7 +799,7 @@
     "scenes": [
      {
       "text": "So what exactly does Ink's arm plan look like? It's simpler than you'd think.",
-      "visual": "the dark walnut mannequin Ink holding up his small notebook toward the viewer, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink holding up his small notebook toward the viewer, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -837,7 +809,7 @@
      },
      {
       "text": "Two arm sessions a week, with at least two days between them.",
-      "visual": "a simple wooden weekly calendar with two days marked by dumbbells, spaced apart, plain warm beige background",
+      "visual": "a simple wooden weekly calendar with two days marked by dumbbells, spaced apart, plain flat pastel background",
       "chars": [],
       "camera": "drift_right",
       "delivery": "calm",
@@ -845,7 +817,7 @@
      },
      {
       "text": "Each session has four exercises. Two for the triceps, and two for the biceps.",
-      "visual": "four simple pieces of gym equipment in a row: a cable rope, a bench, an incline bench and a pair of dumbbells, plain warm beige background",
+      "visual": "four simple pieces of gym equipment in a row: a cable rope, a bench, an incline bench and a pair of dumbbells, plain flat pastel background",
       "chars": [],
       "camera": "pan_right",
       "delivery": "calm",
@@ -853,7 +825,7 @@
      },
      {
       "text": "For the triceps: a pushdown, and an overhead extension that stretches the long head of the muscle.",
-      "visual": "the dark walnut mannequin Ink doing an overhead dumbbell triceps extension, triceps shaded bright red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink doing an overhead dumbbell triceps extension, triceps shaded bright red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -863,7 +835,7 @@
      },
      {
       "text": "For the biceps: an incline curl for the stretch, and a hammer curl for the forearm and the outer arm.",
-      "visual": "the dark walnut mannequin Ink doing an incline dumbbell curl on a bench, biceps shaded bright red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink doing an incline dumbbell curl on a bench, biceps shaded bright red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -873,7 +845,7 @@
      },
      {
       "text": "Three sets of each, usually between eight and fifteen reps.",
-      "visual": "the dark walnut mannequin Ink resting between sets, holding a dumbbell, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink resting between sets, holding a dumbbell, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -883,7 +855,7 @@
      },
      {
       "text": "Every set ends close to failure, when only one or two more clean reps would be possible.",
-      "visual": "the dark walnut mannequin Ink straining near the end of a set of hammer curls, arm shaded red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink straining near the end of a set of hammer curls, arm shaded red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -893,7 +865,7 @@
      },
      {
       "text": "Not past it. He doesn't grind out ugly reps with terrible form just to say he did.",
-      "visual": "the dark walnut mannequin Ink calmly putting a dumbbell down after a clean set, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink calmly putting a dumbbell down after a clean set, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -903,7 +875,7 @@
      },
      {
       "text": "When he can do fifteen clean reps, he moves up to a slightly heavier weight, and starts again at eight.",
-      "visual": "the dark walnut mannequin Ink switching to a slightly larger dumbbell on the rack, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink switching to a slightly larger dumbbell on the rack, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -913,7 +885,7 @@
      },
      {
       "text": "That's it. No secret exercise. No magic supplement. No hundred curls a day.",
-      "visual": "the teal-painted mannequin Volt and the pale pine mannequin Woody watching Ink in surprise, plain warm beige background",
+      "visual": "the blue-grey cartoon man Volt and the skinny pale cartoon man Woody watching Ink in surprise, plain flat pastel background",
       "chars": [
        "volt",
        "woody"
@@ -924,7 +896,7 @@
      },
      {
       "text": "Just the whole arm, trained with control, a little heavier over time, with real food and real sleep behind it.",
-      "visual": "the dark walnut mannequin Ink standing proudly with big arms, biceps and triceps shaded bright red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink standing proudly with big arms, biceps and triceps shaded bright red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -934,7 +906,7 @@
      },
      {
       "text": "And what about the first month? Honestly, not much shows in the mirror.",
-      "visual": "the dark walnut mannequin Ink looking at his arms in a simple mirror, a small change, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink looking at his arms in a simple mirror, a small change, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -944,7 +916,7 @@
      },
      {
       "text": "Early strength gains come mostly from the brain and nerves learning to use the muscle better.",
-      "visual": "educational illustration of a wooden mannequin arm with simple glowing nerve lines from the shoulder to the hand, biceps faintly red, plain warm beige background",
+      "visual": "educational illustration of a cartoon figure arm with simple glowing nerve lines from the shoulder to the hand, biceps faintly red, plain flat pastel background",
       "chars": [],
       "camera": "drift_right",
       "delivery": "intrigue",
@@ -952,7 +924,7 @@
      },
      {
       "text": "Visible size usually starts to show after about two or three months of consistent training.",
-      "visual": "three simple wooden mannequin arms in a row growing slightly bigger from left to right, plain warm beige background",
+      "visual": "three simple cartoon figure arms in a row growing slightly bigger from left to right, plain flat pastel background",
       "chars": [],
       "camera": "pan_right",
       "delivery": "calm",
@@ -960,7 +932,7 @@
      },
      {
       "text": "That's the point where most people quit, and exactly where Ink kept going.",
-      "visual": "the dark walnut mannequin Ink walking back into the gym in the rain with his gym bag, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink walking back into the gym in the rain with his gym bag, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -975,7 +947,7 @@
     "scenes": [
      {
       "text": "Six months later, we're back where we started.",
-      "visual": "three wooden mannequins standing side by side in the gym again, plain warm beige background",
+      "visual": "three cartoon figures standing side by side in the gym again, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -987,7 +959,7 @@
      },
      {
       "text": "So it wasn't my genetics?",
-      "visual": "the pale pine mannequin Woody looking hopefully at the dark walnut mannequin Ink, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody looking hopefully at the big muscular grey cartoon man Ink, plain flat pastel background",
       "chars": [
        "woody",
        "ink"
@@ -998,7 +970,7 @@
      },
      {
       "text": "Not even close, Woody. Here's what made the difference.",
-      "visual": "the dark walnut mannequin Ink putting a friendly hand on the pale pine mannequin Woody's shoulder, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink putting a friendly hand on the skinny pale cartoon man Woody's shoulder, plain flat pastel background",
       "chars": [
        "ink",
        "woody"
@@ -1009,7 +981,7 @@
      },
      {
       "text": "One. Control beats ego. The muscle has to do the work, not momentum.",
-      "visual": "side by side: a wooden mannequin doing a strict slow curl next to one swinging a heavy weight, plain warm beige background",
+      "visual": "side by side: a cartoon figure doing a strict slow curl next to one swinging a heavy weight, plain flat pastel background",
       "chars": [
        "ink",
        "woody"
@@ -1020,7 +992,7 @@
      },
      {
       "text": "Two. Train the triceps. They're about two thirds of your upper arm, and Woody skipped them completely.",
-      "visual": "educational diagram of a wooden mannequin upper arm with the large triceps shaded bright red, plain warm beige background",
+      "visual": "educational diagram of a cartoon figure upper arm with the large triceps shaded bright red, plain flat pastel background",
       "chars": [],
       "camera": "push_in",
       "delivery": "calm",
@@ -1028,7 +1000,7 @@
      },
      {
       "text": "Three. A little more every week. Ink kept progressing. Volt stood still.",
-      "visual": "the dark walnut mannequin Ink climbing a staircase of wooden blocks while the teal mannequin Volt stands still at the bottom, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink climbing a staircase of wooden blocks while the blue-grey cartoon man Volt stands still at the bottom, plain flat pastel background",
       "chars": [
        "ink",
        "volt"
@@ -1039,7 +1011,7 @@
      },
      {
       "text": "Four. Food and sleep. That's where the muscle is actually built.",
-      "visual": "the dark walnut mannequin Ink sleeping peacefully, a plate of food on a table beside the bed, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink sleeping peacefully, a plate of food on a table beside the bed, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -1049,7 +1021,7 @@
      },
      {
       "text": "Five. Rest. Muscles grow between workouts, not during them.",
-      "visual": "a simple wooden calendar with balanced training days and rest days, plain warm beige background",
+      "visual": "a simple wooden calendar with balanced training days and rest days, plain flat pastel background",
       "chars": [],
       "camera": "push_in",
       "delivery": "calm",
@@ -1057,7 +1029,7 @@
      },
      {
       "text": "Ink didn't train harder than Woody. He trained smarter, and he never stopped.",
-      "visual": "the dark walnut mannequin Ink flexing both arms, biceps and triceps shaded bright red, plain warm beige background",
+      "visual": "the big muscular grey cartoon man Ink flexing both arms, biceps and triceps shaded bright red, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -1067,7 +1039,7 @@
      },
      {
       "text": "So be honest. Are you a Woody, a Volt, or an Ink? Tell me in the comments.",
-      "visual": "three wooden mannequins facing the viewer side by side, teal Volt, dark walnut Ink and pale pine Woody, plain warm beige background",
+      "visual": "three cartoon figures facing the viewer side by side, blue-grey Volt, grey Ink and pale Woody, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -1079,7 +1051,7 @@
      },
      {
       "text": "And if you want to see what happens when Woody finally trains like Ink, subscribe. That's the next episode.",
-      "visual": "the pale pine mannequin Woody picking up a notebook and a lighter dumbbell, determined pose, plain warm beige background",
+      "visual": "the skinny pale cartoon man Woody picking up a notebook and a lighter dumbbell, determined pose, plain flat pastel background",
       "chars": [
        "woody"
       ],
@@ -1093,7 +1065,7 @@
   "research_text": "RESEARCH NOTES (educational, not medical advice). Triceps brachii is the larger muscle of the upper arm, commonly described as about two thirds of upper-arm muscle mass; biceps about one third. Muscle hypertrophy is driven by progressive overload (gradually increasing load or reps), training with sufficient effort near failure, and control of the movement including the eccentric (lowering) phase. Momentum (swinging) shifts work away from the target muscle. Adequate protein intake and sleep support muscle repair and growth. A hard-trained muscle commonly needs about 48 hours to recover; training each muscle about twice per week is a common evidence-based recommendation. Compound pulls (pull-ups, rows) involve the biceps; presses and dips involve the triceps. The characters Woody, Ink and Volt are fictional illustrations.",
   "sources": [],
   "thumbnail": {
-   "visual": "the pale pine mannequin Woody with thin arms looking shocked next to the dark walnut mannequin Ink flexing big muscular arms shaded bright red, front view, plain warm beige background",
+   "visual": "the skinny pale cartoon man Woody with thin arms looking shocked next to the big muscular grey cartoon man Ink flexing big muscular arms shaded bright red, front view, plain flat pastel background",
    "text": "WHY SO SMALL?",
    "chars": [
     "woody",
@@ -1557,111 +1529,14 @@
    "pinned_comment": "Be honest: are you a Woody, a Volt or an Ink? What's your arm day like?",
    "playlist": "Training Explained"
   },
-  "style": "clean flat 2D vector illustration, wooden artist's mannequin figures with smooth featureless egg-shaped heads (no face, no eyes, no mouth), visible round ball joints at shoulders, elbows, hips and knees, simple soft shading, plain warm beige background, the worked muscles shaded bright red, clear uncluttered composition, educational fitness illustration, no text, no logos",
+  "style": "hand-drawn 2D cartoon illustration, bold black outlines, simple cel shading, athletic cartoon men with simple friendly cartoon faces, muscles outlined and shaded, every figure wears plain black athletic shorts and simple black sneakers with normal well-drawn feet, flat solid pastel background, the worked muscles tinted red, clean uncluttered composition, family-friendly educational fitness cartoon, no text, no logos",
   "voice": "am_fenrir",
   "mood": "energy",
   "warnings": [],
   "label_start": "",
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "language": "en",
-  "scripture_tag": "WEB",
-  "img_map": [
-   0,
-   1,
-   1,
-   3,
-   4,
-   4,
-   6,
-   7,
-   7,
-   9,
-   9,
-   11,
-   12,
-   12,
-   14,
-   15,
-   15,
-   17,
-   17,
-   19,
-   20,
-   20,
-   22,
-   23,
-   23,
-   25,
-   26,
-   26,
-   28,
-   28,
-   30,
-   31,
-   31,
-   33,
-   34,
-   34,
-   36,
-   36,
-   38,
-   39,
-   39,
-   41,
-   42,
-   42,
-   44,
-   45,
-   45,
-   47,
-   47,
-   49,
-   50,
-   50,
-   52,
-   53,
-   53,
-   55,
-   55,
-   57,
-   58,
-   58,
-   60,
-   61,
-   61,
-   63,
-   64,
-   64,
-   66,
-   66,
-   68,
-   69,
-   69,
-   71,
-   72,
-   72,
-   74,
-   74,
-   76,
-   77,
-   77,
-   79,
-   80,
-   80,
-   82,
-   83,
-   83,
-   85,
-   85,
-   87,
-   88,
-   88,
-   90,
-   91,
-   91,
-   91,
-   94
-  ]
+  "scripture_tag": "WEB"
  },
  "tts_engine": "kokoro",
  "chapters": [
@@ -1708,71 +1583,6 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "qa": {
-  "checked": "2026-12-09T10:19:13+00:00",
-  "long": [],
-  "shorts": {
-   "1": [],
-   "2": [],
-   "3": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--long.mp4",
-   "title": "Why Are Woody's Arms So Small? (3 Ways to Train Arms)",
-   "description": "Woody, Ink and Volt started training arms on the same day. Six months later, Woody's arms barely changed and Ink's nearly doubled. Follow one training day of each to see why: ego curls vs controlled reps, the triceps (about two thirds of your upper arm), progressive overload, food, sleep and rest days. Illustrated story with fictional characters; educational only, not medical advice.\n\nChapters\n00:00 Meet Woody, Ink and Volt\n00:49 Woody's Training Session\n02:00 Ink's Training Session\n03:29 Volt: The Third Way\n04:06 After the Gym\n04:54 Rest Days\n05:44 Ink's Simple Arm Plan\n07:11 Back to Today\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#ArmWorkout #BiggerArms #BodyDecoded",
-   "tags": "bigger arms, arm workout, how to grow arms, biceps and triceps, triceps two thirds of arm, progressive overload, why my arms are not growing, ego lifting, cheat curls, arm training mistakes, muscle growth, rest days, fitness story, fitness, workout, human body, exercise science, muscle, anatomy, health",
-   "thumbnail": "state/jobs/20261209-065245-bo-why-are-woody-s-arms-so-small-woody-/thumb.jpg",
-   "titles": [
-    "Why Are Woody's Arms So Small? (3 Ways to Train Arms)",
-    "Same Gym, Same Goal: Why Only One Got Big Arms",
-    "3 Friends Trained Arms for 6 Months. Only One Grew."
-   ],
-   "pinned_comment": "Be honest: are you a Woody, a Volt or an Ink? What's your arm day like?",
-   "playlist": "Training Explained"
-  },
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short1.mp4",
-    "title": "Why Woody's Arms Don't Grow (Ego Curls)",
-    "description": "Woody curls the heaviest weight in the gym. So why are his arms so small?\n\n▶ Full video: Why Are Woody's Arms So Small? (3 Ways to Train Arms)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #ArmWorkout #Biceps #BodyDecoded",
-    "titles": [
-     "Why Woody's Arms Don't Grow (Ego Curls)",
-     "Heavy Curls vs Slow Curls: Which Builds Bigger Arms?",
-     "You're Curling Wrong If You Do This"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Are Woody's Arms So Small? (3 Ways to Train Arms)”."
-   },
-   {
-    "n": 2,
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short2.mp4",
-    "title": "The Muscle That's 2/3 of Your Arm",
-    "description": "Want bigger arms? You're probably training the wrong muscle.\n\n▶ Full video: Why Are Woody's Arms So Small? (3 Ways to Train Arms)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Triceps #BiggerArms #BodyDecoded",
-    "titles": [
-     "The Muscle That's 2/3 of Your Arm",
-     "Want Bigger Arms? Stop Training Only Biceps",
-     "Why Biceps Alone Won't Make Your Arms Big"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Are Woody's Arms So Small? (3 Ways to Train Arms)”."
-   },
-   {
-    "n": 3,
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short3.mp4",
-    "title": "100 Curls Every Day for 6 Months: What Happens",
-    "description": "Volt did 100 curls every day for six months. His arms didn't grow.\n\n▶ Full video: Why Are Woody's Arms So Small? (3 Ways to Train Arms)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #ArmWorkout #ProgressiveOverload #BodyDecoded",
-    "titles": [
-     "100 Curls Every Day for 6 Months: What Happens",
-     "Why 100 Curls a Day Won't Grow Your Arms",
-     "The Arm Workout That Stops Working After a Month"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Are Woody's Arms So Small? (3 Ways to Train Arms)”."
-   }
-  ]
- }
+ "wipe_images": true,
+ "redo_narration": true
 }
