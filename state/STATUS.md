@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-09T05:09:25+00:00
+Updated: 2026-12-09T05:34:44+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -35,10 +35,10 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Noah and the Flood** — queued · plan · 0% — Waiting to start
 - **Moses and the Parting of the Red Sea** — queued · plan · 0% — Waiting to start
 - **David and Goliath** — queued · plan · 0% — Waiting to start
-- **Daniel in the Lions' Den** — waiting · render_long · 55% — Paused: not enough time left in this run for rendering the 12-minute video (~15 min). Continues automatically in the next run.
+- **Daniel in the Lions' Den** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
 - **What Is HIIT? HIIT vs Steady Cardio** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
 
 ## Last run log
 ```
-[2026-12-09T05:09:25+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-09T05:34:44+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

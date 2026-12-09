@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -40,7 +40,9 @@
   "[2026-12-09T05:30:22+00:00] Short 1 rendered: 57.3s — لماذا طلب داريوس عبادة نفسه فقط؟",
   "[2026-12-09T05:30:33+00:00] Short 2 was 67.4s: dropped a middle scene to fit (فَلَمَّا عَلِمَ دَانِيآلُ بِإِمْضَاءِ ٱلْكِتَابَةِ...)",
   "[2026-12-09T05:32:37+00:00] Short 2 rendered: 54.3s — كيف يبقى دانيال هادئًا بين أسود جائعة؟",
-  "[2026-12-09T05:34:34+00:00] Short 3 rendered: 49.5s — إعلان الملك بعد معجزة: هل تصغي لإيمانك؟"
+  "[2026-12-09T05:34:34+00:00] Short 3 rendered: 49.5s — إعلان الملك بعد معجزة: هل تصغي لإيمانك؟",
+  "[2026-12-09T05:34:40+00:00] quality checks passed",
+  "[2026-12-09T05:34:41+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -69,7 +71,7 @@
     "title": "إعلان الملك بعد معجزة: هل تصغي لإيمانك؟"
    }
   ],
-  "work": "853882554",
+  "work": "853902298",
   "long": {
    "file": "20261208-135422-daniel-in-the-lions-den-long.mp4",
    "asset": "853880860",
@@ -81,7 +83,7 @@
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T05:34:34+00:00",
+ "updated": "2026-12-09T05:34:44+00:00",
  "plan": {
   "title": "دانيال في جحر الأسود",
   "logline": "قصة إيمان دانيال الذي يواجه الأسود وتدخل الله، وما تعنيه لنا اليوم.",
@@ -1651,5 +1653,83 @@
    "العبرة والدعوة"
   ]
  ],
- "thumb_path": "state/jobs/20261208-135422-daniel-in-the-lions-den/thumb.jpg"
+ "thumb_path": "state/jobs/20261208-135422-daniel-in-the-lions-den/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "scripture": "World English Bible — public domain",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-09T05:34:39+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261208-135422-daniel-in-the-lions-den-long.mp4",
+   "title": "دانيال وجحر الأسود: قصة إيمان وشجاعة",
+   "description": "ستشاهدون تفاصيل قصة دانيال في جحر الأسود، كيف واجه الفتنة بثقة وإيمان. نتعمق في الدروس التي تُستخلص من معجزة الله وتطبيقها على حياتنا اليوم.\n\nالفصول\n00:00 الفتنة الملكية\n01:30 القرارات والصلوات\n03:35 المؤامرة تُنفّذ\n05:09 الليل في الجحر\n06:51 الفجر المعجزة\n08:28 العقاب للخصوم\n10:21 العبرة والدعوة\n\nالمصادر\n• Wikipedia: Daniel in the lions' den — https://en.wikipedia.org/wiki/Daniel_in_the_lions'_den\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الاقتباسات من الكتاب المقدس من ترجمة سميث وفاندايك (ملكية عامة). التفاصيل المتخيَّلة في الصور والتعليق توضيح للقصة الكتابية وليست إضافة إليها.\n\n#دانيال #جحر_الأسود #إيمان",
+   "tags": "دانيال, جحر الأسود, قصة دانيال, الكتاب المقدس, إيمان, معجزة, صمود, صلوات, اختبار الإيمان, عبرة دانيال, أسد, دروس دينية, تاريخ دانيال, قوة الإيمان, bible stories, bible, christian, faith, old testament",
+   "thumbnail": "state/jobs/20261208-135422-daniel-in-the-lions-den/thumb.jpg",
+   "titles": [
+    "دانيال وجحر الأسود: قصة إيمان وشجاعة",
+    "كيف أنقذ الله دانيال من الأسود؟",
+    "دانيال في جحر الأسود: دروس للوقت الحاضر"
+   ],
+   "pinned_comment": "ما هو الجزء الذي ألهمك أكثر في قصة دانيال؟ شاركنا رأيك في التعليقات!",
+   "playlist": ""
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261208-135422-daniel-in-the-lions-den-short1.mp4",
+    "title": "لماذا طلب داريوس عبادة نفسه فقط؟",
+    "description": "هل تعلم أن المرسوم كان أداة للسلطة وليس عبادة حقيقية؟\n\n▶ الفيديو الكامل: دانيال وجحر الأسود: قصة إيمان وشجاعة\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #دانيال #داريوس #تاريخ #إيمان",
+    "titles": [
+     "لماذا طلب داريوس عبادة نفسه فقط؟",
+     "المرسوم الملكي: اختبار للسلطة وإيمان دانيال",
+     "المرسوم الذي كُشف عن دوافعه في قصة دانيال"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة”."
+   },
+   {
+    "n": 2,
+    "file": "20261208-135422-daniel-in-the-lions-den-short2.mp4",
+    "title": "كيف يبقى دانيال هادئًا بين أسود جائعة؟",
+    "description": "هل تستطيع الصمت عندما يحدق فيك أسد؟\n\n▶ الفيديو الكامل: دانيال وجحر الأسود: قصة إيمان وشجاعة\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #دانيال #الليل #الإيمان #الأسود",
+    "titles": [
+     "كيف يبقى دانيال هادئًا بين أسود جائعة؟",
+     "السر وراء صمت دانيال في الجحر الأسود",
+     "الليل، الأسود، والهدوء: درس من دانيال"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة”."
+   },
+   {
+    "n": 3,
+    "file": "20261208-135422-daniel-in-the-lions-den-short3.mp4",
+    "title": "إعلان الملك بعد معجزة: هل تصغي لإيمانك؟",
+    "description": "صوت الملك يعلو، فهل يرن صدى إيمانك؟\n\n▶ الفيديو الكامل: دانيال وجحر الأسود: قصة إيمان وشجاعة\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #دانيال #إيمان #تاريخ #معجزة",
+    "titles": [
+     "إعلان الملك بعد معجزة: هل تصغي لإيمانك؟",
+     "عندما يعلن حاكمك إلهًا غيرك… صدى الإيمان",
+     "ما معنى إعلان الملك لإله غير إله الشعب؟"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “دانيال وجحر الأسود: قصة إيمان وشجاعة”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
