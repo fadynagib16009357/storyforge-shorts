@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 13.2-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,17 +29,24 @@
   "[2026-12-08T13:54:22+00:00] job created for bible-chronicles: David and Goliath (bible, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-09T05:46:56+00:00] plan ready: 'ديفيد وجولياث: صراع الإيمان والشجاعة في الوادي', 7 chapters, 53 scenes, 1125 words, 3 Shorts",
   "[2026-12-09T05:49:24+00:00] 69 images ready",
-  "[2026-12-09T05:50:36+00:00] narration: 13.2 min at speed 1.15, 1125 timed words, voice ar-EG-ShakirNeural (piper)"
+  "[2026-12-09T05:50:36+00:00] narration: 13.2 min at speed 1.15, 1125 timed words, voice ar-EG-ShakirNeural (piper)",
+  "[2026-12-09T06:07:18+00:00] long video rendered in 881s: 1920x1080, 13.2 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "853949635"
+  "work": "853997218",
+  "long": {
+   "file": "20261208-135422-david-and-goliath-long.mp4",
+   "asset": "853995194",
+   "sha256": "61cfcf7b09721169f8945ca0580719093e45de03d9e09764a35e6ef0853ea38d",
+   "duration": 793.2
+  }
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T05:52:36+00:00",
+ "updated": "2026-12-09T06:07:22+00:00",
  "plan": {
   "title": "ديفيد وجولياث: صراع العملاق",
   "logline": "قصة شاب راعٍ يواجه عملاقًا في معركة واحدة تُظهر أن الإيمان والشجاعة يمكن أن يتغلبا على القوة الظاهرة.",
@@ -1563,5 +1570,35 @@
    51,
    52
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "مواجهة في الوادي"
+  ],
+  [
+   121.2,
+   "التحدي العملاق"
+  ],
+  [
+   194.7,
+   "ديفيد يتقدم"
+  ],
+  [
+   319.0,
+   "الدرع والمنجنيق"
+  ],
+  [
+   439.1,
+   "الصخرة والضربة"
+  ],
+  [
+   578.3,
+   "الهزيمة والهروب"
+  ],
+  [
+   704.9,
+   "العبرة والدروس"
+  ]
+ ]
 }
