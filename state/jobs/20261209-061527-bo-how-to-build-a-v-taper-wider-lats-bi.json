@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T06:15:27+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,23 @@
   "[2026-12-09T06:15:27+00:00] job created for body-decoded: How to Build a V-Taper: Wider Lats, Bigger Side Delts and Losing Fat So It Shows (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-09T10:34:25+00:00] plan ready: 'The Science of the V-Taper: Reshaping Your Silhouette', 7 chapters, 76 scenes, 1255 words, 3 Shorts",
   "[2026-12-09T10:35:54+00:00] 63 images ready",
-  "[2026-12-09T10:40:32+00:00] narration: 9.3 min at speed 1.00, 1255 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T10:40:32+00:00] narration: 9.3 min at speed 1.00, 1255 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T10:52:35+00:00] long video rendered in 649s: 1920x1080, 9.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "854908241"
+  "work": "854948910",
+  "long": {
+   "file": "20261209-061527-bo-how-to-build-a-v-taper-wider-lats-bi-long.mp4",
+   "asset": "854946764",
+   "sha256": "84ba562fd22f37a8f0b196ac189438f402e9b9a8e9ed9512448f2e80f68eba3b",
+   "duration": 557.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T10:40:37+00:00",
+ "updated": "2026-12-09T10:52:40+00:00",
  "plan": {
   "title": "The Science of the V-Taper: How to Reshape Your Silhouette",
   "logline": "A scientific breakdown of the biomechanics, hypertrophic anatomy, and caloric thresholds required to build wider lats, broader side deltoids, and a narrower waistline.",
@@ -1702,5 +1709,35 @@
    75
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Optical Illusion"
+  ],
+  [
+   74.4,
+   "Stage 1: Latissimus Mechanics"
+  ],
+  [
+   154.6,
+   "Stage 2: Side Delt Geometry"
+  ],
+  [
+   249.6,
+   "Stage 3: The Waist Constraint"
+  ],
+  [
+   327.4,
+   "Stage 4: Progressive Resistance"
+  ],
+  [
+   402.0,
+   "Stage 5: Metabolic Deficit Limits"
+  ],
+  [
+   464.7,
+   "The Biological Limits"
+  ]
+ ]
 }
