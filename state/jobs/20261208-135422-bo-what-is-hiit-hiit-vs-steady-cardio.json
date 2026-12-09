@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "images",
- "progress": 42,
- "detail": "Generating images: 56/62",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-08T13:54:22+00:00] job created for body-decoded: What Is HIIT? HIIT vs Steady Cardio (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-09T01:12:55+00:00] using the hand-written production plan 'What Is HIIT? HIIT vs Steady Cardio, Which Burns More Fat?' (seed)",
-  "[2026-12-09T01:12:55+00:00] plan ready: 'What Is HIIT? HIIT vs Steady Cardio, Which Burns More Fat?', 8 chapters, 87 scenes, 1279 words, 3 Shorts"
+  "[2026-12-09T01:12:55+00:00] plan ready: 'What Is HIIT? HIIT vs Steady Cardio, Which Burns More Fat?', 8 chapters, 87 scenes, 1279 words, 3 Shorts",
+  "[2026-12-09T01:14:29+00:00] 62 images ready",
+  "[2026-12-09T01:17:33+00:00] narration: 9.2 min at speed 1.00, 1279 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "853099216"
+  "work": "853112892"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T01:14:18+00:00",
+ "updated": "2026-12-09T01:17:37+00:00",
  "plan": {
   "title": "What Is HIIT? HIIT vs Steady Cardio, Which Burns More Fat?",
   "logline": "A round-by-round head to head of high-intensity interval training and steady moderate cardio: what HIIT really is, fat loss, heart and lung fitness, time, how it feels and safety, with a clear verdict for each goal.",
@@ -1666,5 +1668,6 @@
    "long_057.jpg",
    "long_071.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
