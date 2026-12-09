@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-08T04:09:27+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -29,7 +29,10 @@
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
-  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar"
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261208-040927-bo-build-a-real-core-in-30-days-what-fu-work.tar",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/OFO-wDQSkZs/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/FkiuV82QIoY/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/pGnIvljj6gk/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save."
  ],
  "log": [
   "[2026-12-08T04:09:27+00:00] job created for body-decoded: Build a real core in 30 days: what full core training does to your body (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -65,7 +68,14 @@
   "[2026-12-09T00:06:32+00:00] redo requested from publish: re-made videos go up as new uploads",
   "[2026-12-09T00:06:33+00:00] restored saved work files from the previous run",
   "[2026-12-09T00:06:40+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
-  "[2026-12-09T08:12:11+00:00] restored saved work files from the previous run"
+  "[2026-12-09T08:12:11+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:12:19+00:00] long video uploaded: https://youtu.be/fWPNKpOdW9A (public)",
+  "[2026-12-09T08:12:27+00:00] Short 1 uploaded: https://youtube.com/shorts/OFO-wDQSkZs (public). Related video: manual_required",
+  "[2026-12-09T08:12:27+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/OFO-wDQSkZs/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save.",
+  "[2026-12-09T08:12:31+00:00] Short 2 uploaded: https://youtube.com/shorts/FkiuV82QIoY (public). Related video: manual_required",
+  "[2026-12-09T08:12:31+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/FkiuV82QIoY/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save.",
+  "[2026-12-09T08:12:36+00:00] Short 3 uploaded: https://youtube.com/shorts/pGnIvljj6gk (public). Related video: manual_required",
+  "[2026-12-09T08:12:36+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/pGnIvljj6gk/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save."
  ],
  "assets": {
   "shorts": [
@@ -103,9 +113,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "OFO-wDQSkZs",
+    "url": "https://youtube.com/shorts/OFO-wDQSkZs",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:12:26+00:00",
+    "title": "Ab Workouts Won't Burn Belly Fat. Here's Proof",
+    "related": {
+     "status": "manual_required",
+     "short_id": "OFO-wDQSkZs",
+     "long_id": "fWPNKpOdW9A",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/OFO-wDQSkZs/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "comment_id": "UgzBJiABxj6HtQZEMuR4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "FkiuV82QIoY",
+    "url": "https://youtube.com/shorts/FkiuV82QIoY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:12:30+00:00",
+    "title": "Your Deepest Ab Muscle Fires Before You Move",
+    "related": {
+     "status": "manual_required",
+     "short_id": "FkiuV82QIoY",
+     "long_id": "fWPNKpOdW9A",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/FkiuV82QIoY/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "comment_id": "UgzICqLU0d_ophDgR454AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "pGnIvljj6gk",
+    "url": "https://youtube.com/shorts/pGnIvljj6gk",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:12:35+00:00",
+    "title": "Why Your Plank Gets Easier After Just Days",
+    "related": {
+     "status": "manual_required",
+     "short_id": "pGnIvljj6gk",
+     "long_id": "fWPNKpOdW9A",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/pGnIvljj6gk/edit → 'Related video' → choose “Build a Real Core in 30 Days: What Happens to Your Body” (https://youtu.be/fWPNKpOdW9A) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "30-Day Challenges",
+    "comment_id": "UgwlBysfIV_yHdwQZUd4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "fWPNKpOdW9A",
+   "url": "https://youtu.be/fWPNKpOdW9A",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T08:12:19+00:00",
+   "thumbnail": "set",
+   "playlist": "30-Day Challenges",
+   "comment_id": "UgzfFVdE1jYXzlbnIg14AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-09T08:12:11+00:00",
+ "updated": "2026-12-09T08:12:36+00:00",
  "plan": {
   "title": "Build a Real Core in 30 Days: What Happens to Your Body",
   "logline": "A 30-day timeline of full core training, from the deep muscles that brace you before you move to stronger, longer-lasting abs, with an honest look at back pain, belly fat and visible abs.",
@@ -1807,5 +1895,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Build a Real Core in 30 Days: What Happens to Your Body”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
