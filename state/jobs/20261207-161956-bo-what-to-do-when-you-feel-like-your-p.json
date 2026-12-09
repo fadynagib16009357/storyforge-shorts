@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -51,16 +51,23 @@
   "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script",
   "[2026-12-09T02:42:48+00:00] plan ready: 'Why Your Gains Stall and How to Break the Fitness Plateau', 7 chapters, 87 scenes, 1525 words, 3 Shorts",
   "[2026-12-09T02:45:18+00:00] 76 images ready",
-  "[2026-12-09T02:50:57+00:00] narration: 11.4 min at speed 1.00, 1525 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T02:50:57+00:00] narration: 11.4 min at speed 1.00, 1525 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T03:05:59+00:00] long video rendered in 824s: 1920x1080, 11.4 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "853402150"
+  "work": "853450167",
+  "long": {
+   "file": "20261207-161956-bo-what-to-do-when-you-feel-like-your-p-long.mp4",
+   "asset": "853448645",
+   "sha256": "17c7da5b38fd1c7a461e2ca52a61b4ffc1109c34b39772dbbf071f3d45bba085",
+   "duration": 683.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T02:51:01+00:00",
+ "updated": "2026-12-09T03:06:04+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2060,5 +2067,35 @@
   "chart_imgs": [
    "long_028.jpg"
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "Dare: Move Now"
+  ],
+  [
+   94.5,
+   "Why Gains Slow"
+  ],
+  [
+   183.0,
+   "The Exponential Mirage"
+  ],
+  [
+   281.8,
+   "New Paradigm, New Gains"
+  ],
+  [
+   388.0,
+   "Reset Your Variables"
+  ],
+  [
+   475.9,
+   "Recovery as Engine"
+  ],
+  [
+   585.5,
+   "Beyond the Plateau"
+  ]
+ ]
 }
