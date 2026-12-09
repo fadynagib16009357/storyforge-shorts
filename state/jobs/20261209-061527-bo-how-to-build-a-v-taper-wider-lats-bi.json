@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-09T06:15:27+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -47,7 +47,9 @@
   "[2026-12-09T10:58:57+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/mQlMo_LyYOU/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save.",
   "[2026-12-09T10:59:03+00:00] Short 3 uploaded: https://youtube.com/shorts/0_sjBCZXgak (public). Related video: manual_required",
   "[2026-12-09T10:59:03+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0_sjBCZXgak/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save.",
-  "[2026-12-09T11:00:50+00:00] restored saved work files from the previous run"
+  "[2026-12-09T11:00:50+00:00] restored saved work files from the previous run",
+  "[2026-12-09T11:00:58+00:00] publishing verified: w6urlIY_68I=public, KC0gURGPc28=public, mQlMo_LyYOU=public, 0_sjBCZXgak=public",
+  "[2026-12-09T11:00:58+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -103,7 +105,7 @@
     "playlist": "Muscle Science",
     "comment_id": "Ugx_flcNe7b0EPaGrVZ4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
     "is_short": true
    },
@@ -124,9 +126,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgzFgFvh9ejmMp6mK4R4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -145,9 +147,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgzfxVHe6km6EX3moqV4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -161,11 +163,11 @@
    "comment_id": "UgzZGG3I82S3nPQuLbB4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-09T11:00:50+00:00",
+ "updated": "2026-12-09T11:00:58+00:00",
  "plan": {
   "title": "The Science of the V-Taper: How to Reshape Your Silhouette",
   "logline": "A scientific breakdown of the biomechanics, hypertrophic anatomy, and caloric thresholds required to build wider lats, broader side deltoids, and a narrower waistline.",
@@ -1937,5 +1939,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
