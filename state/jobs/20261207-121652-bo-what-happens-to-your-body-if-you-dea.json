@@ -17,10 +17,10 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "running",
+ "status": "waiting",
  "stage": "publish",
  "progress": 90,
- "detail": "Publishing as public",
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {
   "publish": 0
  },
@@ -91,7 +91,8 @@
   "[2026-12-08T20:28:12+00:00] Short 3 rendered: 40.5s — Are Dead Hangs Safe For Your Shoulders?",
   "[2026-12-08T20:28:24+00:00] quality checks passed",
   "[2026-12-09T00:06:32+00:00] publish requested (public)",
-  "[2026-12-09T01:40:37+00:00] restored saved work files from the previous run"
+  "[2026-12-09T01:40:37+00:00] restored saved work files from the previous run",
+  "[2026-12-09T01:40:43+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -120,7 +121,7 @@
     "title": "Are Dead Hangs Safe For Your Shoulders?"
    }
   ],
-  "work": "852168724",
+  "work": "853187786",
   "long": {
    "file": "20261207-121652-bo-what-happens-to-your-body-if-you-dea-long.mp4",
    "asset": "852148265",
@@ -131,7 +132,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T01:40:37+00:00",
+ "updated": "2026-12-09T01:40:47+00:00",
  "plan": {
   "title": "30 Days of Dead Hangs: What Your Body Actually Does",
   "logline": "A day‑by‑day look at how a simple daily dead hang reshapes grip, forearms, and shoulders—and what it can’t magically fix.",
@@ -2067,5 +2068,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “30 Days of Dead Hangs: What Actually Happens to Your Body”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
