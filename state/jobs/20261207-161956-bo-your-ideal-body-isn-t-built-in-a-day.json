@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.6-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -59,16 +59,23 @@
   "[2026-12-09T04:26:04+00:00] plan ready: 'Why Your Dream Body Takes Time: A Real 6‑Month Plan', 7 chapters, 87 scenes, 1480 words, 3 Shorts",
   "[2026-12-09T04:27:58+00:00] 75 images ready",
   "[2026-12-09T04:32:17+00:00] narration: 11.6 min at speed 1.00, 1480 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-09T04:34:01+00:00] restored saved work files from the previous run"
+  "[2026-12-09T04:34:01+00:00] restored saved work files from the previous run",
+  "[2026-12-09T04:46:35+00:00] long video rendered in 643s: 1920x1080, 11.6 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "853716628"
+  "work": "853758593",
+  "long": {
+   "file": "20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-long.mp4",
+   "asset": "853757192",
+   "sha256": "e6f130a6637d598fa25bbf1ca479feeea6e155d428783e153be39ebdca22ffbb",
+   "duration": 697.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T04:35:53+00:00",
+ "updated": "2026-12-09T04:46:40+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2030,5 +2037,35 @@
    "long_054.jpg",
    "long_080.jpg"
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "Start With a Dare"
+  ],
+  [
+   89.2,
+   "Day 1–Week 1"
+  ],
+  [
+   180.0,
+   "Weeks 2–4"
+  ],
+  [
+   280.6,
+   "Month 1 Milestones"
+  ],
+  [
+   379.8,
+   "Months 2‑3"
+  ],
+  [
+   466.7,
+   "Six‑Month Checkpoint"
+  ],
+  [
+   564.4,
+   "Long‑Term Vision"
+  ]
+ ]
 }
