@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-09T09:45:10+00:00
+Updated: 2026-12-09T10:00:05+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -15,7 +15,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **How IKEA's Store Maze Psychologically Forces You to Spend Money** — waiting · render_long · 55% — Paused: not enough time left in this run for rendering the 11-minute video (~14 min). Continues automatically in the next run.
+- **How IKEA's Store Maze Psychologically Forces You to Spend Money** — waiting · verify · 97% — YouTube is still processing 2 video(s)
 - **Why Are Woody's Arms So Small? Woody vs Ink vs Volt** — queued · plan · 0% — Re-writing the script from fresh research
 - **How to Build a V-Taper: Wider Lats, Bigger Side Delts and Losing Fat So It Shows** — queued · plan · 0% — Waiting to start
 - **What happens to your body if you walk 10,000 steps every day (30 days and beyond)** — retrying · publish · 90% — 'publish' failed; retrying in the next run
@@ -26,5 +26,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-09T09:45:10+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-09T10:00:05+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
