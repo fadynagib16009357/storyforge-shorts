@@ -8,7 +8,7 @@
  "short_seconds": 60,
  "visual_style": "cinematic",
  "voice": "",
- "publish": "hold",
+ "publish": "public",
  "use_seed": true,
  "passage": "",
  "channel": "body-decoded",
@@ -17,11 +17,13 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "held",
+ "status": "queued",
  "stage": "publish",
  "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
- "attempts": {},
+ "detail": "Publishing as public",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [],
  "warnings": [
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Ji9oePirH24/edit → 'Related video' → choose “What Happens to Your Body When You Quit Sugar for 30 Days” (https://youtu.be/y6hDJl4Lv_I) → Save.",
@@ -73,7 +75,8 @@
   "[2026-12-08T17:48:57+00:00] Short 2 rendered: 35.8s — Can Ditching Sugar Clear Your Skin?",
   "[2026-12-08T17:51:53+00:00] Short 3 rendered: 57.1s — Why Diabetic Runners Swear by Low‑Sugar Before a Race",
   "[2026-12-08T17:51:57+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-what-happens-to-your-body-if-you-sto-work.tar",
-  "[2026-12-08T17:51:58+00:00] quality checks passed"
+  "[2026-12-08T17:51:58+00:00] quality checks passed",
+  "[2026-12-09T00:06:32+00:00] publish requested (public)"
  ],
  "assets": {
   "shorts": [
@@ -113,7 +116,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T17:51:58+00:00",
+ "updated": "2026-12-09T00:06:32+00:00",
  "plan": {
   "title": "30 Days Sugar‑Free: What Really Happens Inside Your Body",
   "logline": "Cutting added sugar for a month reshapes metabolism, skin and cravings – the science behind the change.",

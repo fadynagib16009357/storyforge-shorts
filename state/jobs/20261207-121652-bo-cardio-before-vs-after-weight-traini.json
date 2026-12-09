@@ -8,7 +8,7 @@
  "short_seconds": 60,
  "visual_style": "cinematic",
  "voice": "",
- "publish": "hold",
+ "publish": "public",
  "use_seed": true,
  "passage": "",
  "channel": "body-decoded",
@@ -17,11 +17,13 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "held",
+ "status": "queued",
  "stage": "publish",
  "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
- "attempts": {},
+ "detail": "Publishing as public",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [],
  "warnings": [
   "chart dropped (value 95.0 not found in the research notes): Studies suggest that strength gains plateau faster with card",
@@ -40,7 +42,6 @@
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-121652-bo-cardio-before-vs-after-weight-traini-work.tar"
  ],
  "log": [
-  "[2026-12-07T19:06:43+00:00] quality checks passed",
   "[2026-12-07T19:06:48+00:00] long video uploaded: https://youtu.be/QIWrwDHxPh8 (public)",
   "[2026-12-07T19:06:52+00:00] subtitles (CC) for the long video: uploaded",
   "[2026-12-07T19:06:56+00:00] Short 1 uploaded: https://youtube.com/shorts/0VOoXP5QyJE (public). Related video: manual_required",
@@ -119,7 +120,8 @@
   "[2026-12-08T19:58:12+00:00] thumbnail ready",
   "[2026-12-08T20:00:32+00:00] Short 1 rendered: 50.0s — Why Cardio First Makes You Weaker",
   "[2026-12-08T20:02:21+00:00] Short 2 rendered: 37.8s — Break Your Plateau By Flipping This",
-  "[2026-12-08T20:02:27+00:00] quality checks passed"
+  "[2026-12-08T20:02:27+00:00] quality checks passed",
+  "[2026-12-09T00:06:32+00:00] publish requested (public)"
  ],
  "assets": {
   "shorts": [
@@ -151,7 +153,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T20:02:27+00:00",
+ "updated": "2026-12-09T00:06:32+00:00",
  "plan": {
   "title": "Cardio Before or After Weights? The Science Behind the Order",
   "logline": "We compare cardio‑first vs weight‑first workouts, explore what happens to your body, and reveal the best strategy for strength and endurance.",

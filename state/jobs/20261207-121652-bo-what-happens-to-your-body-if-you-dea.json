@@ -8,7 +8,7 @@
  "short_seconds": 60,
  "visual_style": "cinematic",
  "voice": "",
- "publish": "hold",
+ "publish": "public",
  "use_seed": true,
  "passage": "",
  "channel": "body-decoded",
@@ -17,11 +17,13 @@
  "script": "",
  "first": false,
  "created": "2026-12-07T12:16:52+00:00",
- "status": "held",
+ "status": "queued",
  "stage": "publish",
  "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
- "attempts": {},
+ "detail": "Publishing as public",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [],
  "warnings": [
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/sddovWyem_g/edit → 'Related video' → choose “30 Days of Dead Hangs: What Actually Happens to Your Body” (https://youtu.be/h9WUO94acsM) → Save.",
@@ -87,7 +89,8 @@
   "[2026-12-08T20:25:54+00:00] Short 1 rendered: 42.5s — Why Your Forearms Feel Sore After Dead Hangs",
   "[2026-12-08T20:27:01+00:00] Short 2 rendered: 35.7s — Can Dead Hangs Boost Your Pull-Ups?",
   "[2026-12-08T20:28:12+00:00] Short 3 rendered: 40.5s — Are Dead Hangs Safe For Your Shoulders?",
-  "[2026-12-08T20:28:24+00:00] quality checks passed"
+  "[2026-12-08T20:28:24+00:00] quality checks passed",
+  "[2026-12-09T00:06:32+00:00] publish requested (public)"
  ],
  "assets": {
   "shorts": [
@@ -127,7 +130,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-08T20:28:24+00:00",
+ "updated": "2026-12-09T00:06:32+00:00",
  "plan": {
   "title": "30 Days of Dead Hangs: What Your Body Actually Does",
   "logline": "A day‑by‑day look at how a simple daily dead hang reshapes grip, forearms, and shoulders—and what it can’t magically fix.",
