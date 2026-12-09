@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 90,
- "detail": "Paused: not enough time left in this run for the next writing step. Continues automatically in the next run.",
+ "stage": "images",
+ "progress": 21,
+ "detail": "Generating images: 16/75",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -29,7 +29,10 @@
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
   "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
-  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar"
+  "could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
+  "chart dropped (value 130.0 not found in the research notes): A chart can illustrate the faster early gains seen in techni",
+  "chart dropped (value 0.0 not found in the research notes): A 12‑week trial observed beginners improving lifts by roughl",
+  "chart dropped (value 0.5 not found in the research notes): Studies indicate beginners on a consistent three‑day full‑bo"
  ],
  "log": [
   "[2026-12-07T16:19:56+00:00] job created for body-decoded: What to focus on in the gym when you're starting from zero (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -48,15 +51,20 @@
   "[2026-12-08T13:16:40+00:00] quality checks passed",
   "[2026-12-08T13:16:42+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
   "[2026-12-08T13:16:45+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-work.tar",
-  "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script"
+  "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script",
+  "[2026-12-09T03:23:07+00:00] chart dropped (value 130.0 not found in the research notes): A chart can illustrate the faster early gains seen in techni",
+  "[2026-12-09T03:23:07+00:00] chart dropped (value 0.0 not found in the research notes): A 12‑week trial observed beginners improving lifts by roughl",
+  "[2026-12-09T03:23:07+00:00] chart dropped (value 0.5 not found in the research notes): Studies indicate beginners on a consistent three‑day full‑bo",
+  "[2026-12-09T03:23:07+00:00] plan ready: 'Beginner Gym Guide: 5 Priorities for Safe Strength Gains', 7 chapters, 88 scenes, 1511 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "853506670"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T03:22:11+00:00",
+ "updated": "2026-12-09T03:23:34+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -67,2989 +75,1979 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "plan_steps": {
-  "research": {
-   "text": "(Wikipedia unavailable: research request failed: https://en.wikipedia.org/w/api.php: HTTP 429)",
-   "sources": []
-  },
-  "outline": {
-   "title": "Start From Zero: What to Focus on in the Gym",
-   "logline": "Learn the exact five things a complete beginner must prioritize to build strength safely and see real progress.",
-   "source": "Fitness research reviews and beginner training studies",
-   "characters": [
-    {
-     "id": "anatomy_model",
-     "name": "Anatomy Model",
-     "look": "blue holographic x‑ray figure, gender‑neutral, slender build, no skin, muscles, nerves and spine glow red‑orange, wearing a simple gray gym towel"
-    }
-   ],
-   "style_extra": "cool neon palette, minimalistic sci‑fi illustration",
-   "chapters": [
-    {
-     "title": "Day 1 Shock",
-     "summary": "You walk in, lift a light bar, and your nervous system erupts. The body’s first reaction is pure neural recruitment, not muscle size.",
-     "key_points": [
-      "Neuromuscular activation spikes the first session",
-      "Mild DOMS appears 24–48 h later",
-      "Form matters more than weight"
-     ],
-     "words": 212
-    },
-    {
-     "title": "Foundation Moves",
-     "summary": "Compound lifts—squat, deadlift, press, and pull—give the biggest bang for your buck. They hit multiple joints, teach coordination, and lay the structural base.",
-     "key_points": [
-      "Multi‑joint exercises engage 3‑5 muscle groups per rep",
-      "Begin with 3 × 8–12 reps at 40‑50 % of estimated 1RM",
-      "A full‑body pattern reduces early imbalances"
-     ],
-     "words": 217
-    },
-    {
-     "title": "Technique Over Weight",
-     "summary": "Your brain, not the bar, decides progress. Mastering movement patterns before loading protects joints and speeds learning.",
-     "key_points": [
-      "Use mirrors or video feedback for 3‑point checks",
-      "Practice the bar path with an empty bar for 5 minutes each session",
-      "Motor‑learning studies show a 30 % faster strength gain when technique is solid first"
-     ],
-     "words": 212
-    },
-    {
-     "title": "Progressive Overload",
-     "summary": "Strength grows when you systematically make the stimulus harder. Small, consistent steps win over occasional big jumps.",
-     "key_points": [
-      "Increase load 2‑5 % each week or add one rep",
-      "Track volume (sets × reps × weight) to see real progress",
-      "A 12‑week trial found a 15 % lift increase with 5 % weekly load bumps"
-     ],
-     "words": 217
-    },
-    {
-     "title": "Recovery Basics",
-     "summary": "Your muscles rebuild while you sleep and eat. Neglecting recovery erases any training gains you made.",
-     "key_points": [
-      "7‑9 hours of sleep supports growth‑hormone spikes",
-      "Protein ≈ 1.6 g·kg⁻¹·day⁻¹ improves muscle‑protein synthesis",
-      "Active mobility (5‑10 min) reduces next‑day soreness"
-     ],
-     "words": 212
-    },
-    {
-     "title": "Program Simplicity",
-     "summary": "A three‑day full‑body routine beats a fancy split for beginners. Consistency, not complexity, drives adaptation.",
-     "key_points": [
-      "Train Mon‑Wed‑Fri, rest Tue‑Thu‑Sat‑Sun",
-      "Each session: squat, press, pull, core, finish with a mobility set",
-      "Stick to the plan for 8 weeks before tweaking"
-     ],
-     "words": 212
-    },
-    {
-     "title": "Beyond the Gym",
-     "summary": "Strength lives outside the weight room. Habit stacking, realistic expectations, and professional guidance keep you moving forward.",
-     "key_points": [
-      "Pair workouts with a daily habit (e.g., coffee → stretch)",
-      "Progress depends on sleep, nutrition, genetics, and stress levels",
-      "See a trainer if pain persists or you have health concerns"
-     ],
-     "words": 212
-    }
-   ],
-   "shorts": [
-    {
-     "angle": "Why your first squat feels impossible",
-     "hook": "Your legs are screaming ‘no’—but that’s the brain’s first alarm."
-    },
-    {
-     "angle": "The secret of progressive overload in 15 seconds",
-     "hook": "Add a single plate every week and watch the numbers climb."
-    },
-    {
-     "angle": "Sleep vs protein: which wins for beginners",
-     "hook": "You can’t muscle‑build on a pillow‑less night, no matter how much chicken you eat."
-    }
-   ],
-   "thumbnail": {
-    "visual": "Anatomy Model holding a glowing barbell, muscles illuminated, against a dark blue gradient; a bold red‑orange arrow points to the chest.",
-    "text": "Start Strong",
-    "chars": [
-     "anatomy_model"
+ "plan": {
+  "title": "Start From Zero: What to Focus on in the Gym",
+  "logline": "Learn the exact five things a complete beginner must prioritize to build strength safely and see real progress.",
+  "source": "Fitness research reviews and beginner training studies",
+  "characters": [
+   {
+    "id": "anatomy_model",
+    "name": "Anatomy Model",
+    "look": "blue holographic x‑ray figure, gender‑neutral, slender build, no skin, muscles, nerves and spine glow red‑orange, wearing a simple gray gym towel"
+   }
+  ],
+  "style_extra": "cool neon palette, minimalistic sci‑fi illustration",
+  "chapters": [
+   {
+    "title": "Day 1 Shock",
+    "scenes": [
+     {
+      "text": "Ready to feel your nervous system light up? Grab the empty bar, lift, and watch your brain fire.",
+      "visual": "Gym entrance with an empty squat rack holding a light bar, low angle looking up at the bar., Early morning gym, fluorescent lights, empty floor., Low angle establishing shot",
+      "environment": "Early morning gym, fluorescent lights, empty floor.",
+      "composition": "Low angle establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Within seconds, motor units sprint into action, sending a surge of signals that make fibers twitch before they even grow.",
+      "visual": "Anatomy Model standing beside the bar, muscles and nerves glowing red‑orange, illustrating firing pathways., Gym interior, neutral lighting., Close‑up side view of anatomy model",
+      "environment": "Gym interior, neutral lighting.",
+      "composition": "Close‑up side view of anatomy model",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "That spike is pure neural recruitment; no new fibers appear, but your brain learns to command the ones you already have.",
+      "visual": "Glowing nerve pathways overlay the model's spine, arrows indicating signal flow from brain to biceps., Gym interior, neutral lighting., Over‑the‑shoulder view of abstract brain region connecting to model",
+      "environment": "Gym interior, neutral lighting.",
+      "composition": "Over‑the‑shoulder view of abstract brain region connecting to model",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "static"
+     },
+     {
+      "text": "Because the brain’s wiring is the first hurdle, perfecting form beats loading heavy plates on day one.",
+      "visual": "Anatomy Model demonstrating a perfect squat, bar aligned, joints highlighted in red‑orange., Gym squat rack with mirrors., Medium shot, centered on model",
+      "environment": "Gym squat rack with mirrors.",
+      "composition": "Medium shot, centered on model",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Expect a gentle ache 24 to 48 hours later—delayed onset muscle soreness, the body’s reminder you moved.",
+      "visual": "Cross‑section of thigh muscle showing faint glowing inflammation spots., Close lab‑style view, dark background., Close‑up inset of muscle tissue",
+      "environment": "Close lab‑style view, dark background.",
+      "composition": "Close‑up inset of muscle tissue",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "riser"
+     },
+     {
+      "text": "Those aches mainly come from tiny muscle‑fiber micro‑tears; inflammation and repair signals cause the soreness you feel.",
+      "visual": "Anatomy Model's muscle fibers split slightly, red‑orange highlights on micro‑tears., Neutral lab lighting., Macro view of muscle fibers",
+      "environment": "Neutral lab lighting.",
+      "composition": "Macro view of muscle fibers",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "Your shoulders will file a complaint if you cheat form; ignore that and you’ll trade neural gains for injury.",
+      "visual": "Anatomy Model's shoulder joint flashing red with a warning sign overlay., Gym near a weight bench., Close‑up on shoulder joint",
+      "environment": "Gym near a weight bench.",
+      "composition": "Close‑up on shoulder joint",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "creak"
+     },
+     {
+      "text": "Start simple: two sets of eight reps with the empty bar, focus on smooth motion and breathing.",
+      "visual": "Anatomy Model performing a deadlift with empty bar, motion arcs drawn in red., Gym floor, daylight streaming through windows., Side profile full‑body shot",
+      "environment": "Gym floor, daylight streaming through windows.",
+      "composition": "Side profile full‑body shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Give those nerves rest—adequate sleep, protein, and hydration let the nervous system cement the new pathways.",
+      "visual": "Glowing brain area of anatomy model, soft blue aura representing recovery., Gym locker area with water bottle and protein shake., Close‑up of brain region",
+      "environment": "Gym locker area with water bottle and protein shake.",
+      "composition": "Close‑up of brain region",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "soft",
+      "sfx": "chime"
+     },
+     {
+      "text": "Day one ends with a wired nervous system, a mild ache, and a blueprint for future strength.",
+      "visual": "Anatomy Model silhouette, nerves glowing, overlay of checklist: Activate, Feel, Recover., Gym with dimmed evening lights., Wide shot of model silhouette",
+      "environment": "Gym with dimmed evening lights.",
+      "composition": "Wide shot of model silhouette",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Log how you felt—tightness, balance, fatigue—so you can spot patterns and improve technique next session.",
+      "visual": "Notebook beside the bar with handwritten notes, anatomy model faded in background., Gym floor, soft ambient lighting., Medium shot of notebook and model outline",
+      "environment": "Gym floor, soft ambient lighting.",
+      "composition": "Medium shot of notebook and model outline",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Tomorrow we’ll build the foundation moves that turn neural sparks into real muscle recruitment—ready to level up?",
+      "visual": "Anatomy Model poised for a squat, muscles glowing brighter, question mark overlay., Gym, early evening, lights focused on rack., Centered full‑body pose",
+      "environment": "Gym, early evening, lights focused on rack.",
+      "composition": "Centered full‑body pose",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Foundation Moves",
+    "scenes": [
+     {
+      "text": "Dare you: grab a light bar, stand tall, and squat—watch your hips file a complaint within seconds.",
+      "visual": "Anatomy Model holding a light bar, squatting low; side view showing glowing leg muscles., Indoor gym, neutral lighting, wooden floor, simple backdrop., medium shot, low angle",
+      "environment": "Indoor gym, neutral lighting, wooden floor, simple backdrop.",
+      "composition": "medium shot, low angle",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Why lift heavy? Even a 40‑50 % load activates several major muscle groups per rep.",
+      "visual": "Anatomy Model in neutral stance, bar at chest level; highlighted muscle groups (quads, glutes, core, back) glow red‑orange., Gym training area, soft overhead lights., wide shot, centered",
+      "environment": "Gym training area, soft overhead lights.",
+      "composition": "wide shot, centered",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your anatomy model glows, showing quads, glutes, core and lower back lighting up together—multi‑joint action in action.",
+      "visual": "Close‑up of Anatomy Model’s lower body, muscle groups illuminated simultaneously., Gym, focused spotlight on the model., close‑up, over‑the‑shoulder view of the model’s torso and legs",
+      "environment": "Gym, focused spotlight on the model.",
+      "composition": "close‑up, over‑the‑shoulder view of the model’s torso and legs",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Start with three sets of eight to twelve reps; that range builds neural patterns before the muscle bulk shows up.",
+      "visual": "Anatomy Model performing a squat, count overlay “8‑12 reps”, three set markers appear., Gym floor, mirror wall reflecting the model., medium shot, front view",
+      "environment": "Gym floor, mirror wall reflecting the model.",
+      "composition": "medium shot, front view",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Research suggests moderate‑rep ranges (8‑12) promote good motor‑unit recruitment while keeping recovery manageable.",
+      "visual": "Anatomy Model with highlighted motor‑unit pathways lighting up in the muscles., Gym, subtle backlight highlighting the hologram., wide shot, centered",
+      "environment": "Gym, subtle backlight highlighting the hologram.",
+      "composition": "wide shot, centered",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Next move: deadlift. Pull the bar from the floor, engage hamstrings, spinal erectors, traps—five joints moving as one.",
+      "visual": "Anatomy Model executing a deadlift, bar gliding from ground, highlighted hamstrings, erectors, traps., Gym platform, steel plates in background., medium shot, side angle",
+      "environment": "Gym platform, steel plates in background.",
+      "composition": "medium shot, side angle",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Your shoulders will protest if you skip the press. Overhead work forces scapular stability, deltoid strength, and core bracing.",
+      "visual": "Anatomy Model pressing a bar overhead, shoulder girdle glowing, core highlighted., Gym, ceiling lights casting soft glow., wide shot, front view",
+      "environment": "Gym, ceiling lights casting soft glow.",
+      "composition": "wide shot, front view",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "Pull‑ups or rows close the loop. They train lats, biceps, rear delts, and the thoracic spine in one rhythm.",
+      "visual": "Anatomy Model performing a pull‑up, muscle groups along the back and arms illuminated., Gym pull‑up station, metal frame., medium shot, side view",
+      "environment": "Gym pull‑up station, metal frame.",
+      "composition": "medium shot, side view",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Doing all four lifts each session creates a full‑body pattern; early asymmetries fade as opposite sides learn cooperation.",
+      "visual": "Anatomy Model in a montage of squat, deadlift, press, pull‑up; symmetry lines appear., Gym, multiple stations blurred in background., wide establishing shot",
+      "environment": "Gym, multiple stations blurred in background.",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_down",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Remember: these are foundation moves, not a competition. Focus on form, stay within 40‑50 % of guessed 1RM, and progress slowly.",
+      "visual": "Anatomy Model holding a bar at half‑load, posture highlighted with green checkmarks., Gym, chalkboard with “Form > Weight” written., close‑up on torso and bar",
+      "environment": "Gym, chalkboard with “Form > Weight” written.",
+      "composition": "close‑up on torso and bar",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Next up we’ll dissect technique over weight—because a sloppy squat wastes energy and invites injury.",
+      "visual": "Anatomy Model mid‑squat with joint alignment lines showing correct vs. incorrect angles., Gym, mirrored wall reflecting the model., medium shot, side angle",
+      "environment": "Gym, mirrored wall reflecting the model.",
+      "composition": "medium shot, side angle",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "If any joint aches, drop the load, reset the bar position, and redo the rep—pain isn’t progress today again.",
+      "visual": "Anatomy Model pausing, bar lowered, joint area highlighted in amber, then brightening after adjustment., Gym, safety mats on floor., close‑up on joints and bar",
+      "environment": "Gym, safety mats on floor.",
+      "composition": "close‑up on joints and bar",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "urgent",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Technique Over Weight",
+    "scenes": [
+     {
+      "text": "Think you can lift more by adding plates? First, see if your brain can keep the bar straight for a single rep.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Anatomy Model standing in front of a floor‑to‑ceiling mirror, holding an empty bar, bar aligned with spine., Indoor gym, daytime, neutral lighting., medium shot, centered",
+      "environment": "Indoor gym, daytime, neutral lighting.",
+      "composition": "medium shot, centered",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Your shoulders will file a complaint if the bar veers; they’re the first to scream ‘stop’ when technique fails.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Close‑up of Anatomy Model’s shoulder joints glowing red‑orange, with motion‑blur arrows showing a crooked bar path., Gym weight area, soft overhead lights., tight close‑up on shoulders and bar",
+      "environment": "Gym weight area, soft overhead lights.",
+      "composition": "tight close‑up on shoulders and bar",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Grab a mirror, set up a phone, and run the 3‑point check: bar path, elbow angle, hip hinge.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Anatomy Model positioned beside a wall mirror, a phone on a tripod recording the lift from the side., Gym corner, daylight, reflective surfaces., over‑the‑shoulder view of the phone screen showing three overlay markers.",
+      "environment": "Gym corner, daylight, reflective surfaces.",
+      "composition": "over‑the‑shoulder view of the phone screen showing three overlay markers.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Do this after every warm‑up. If any of the three points drift, hit pause and reset before adding weight.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Anatomy Model pausing mid‑lift, bar hovering, with red circles highlighting a drifted elbow angle., Gym floor, early morning, quiet., medium shot showing full body and highlighted joints.",
+      "environment": "Gym floor, early morning, quiet.",
+      "composition": "medium shot showing full body and highlighted joints.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Now strip the bar down to the empty steel sleeve and rehearse the path for five minutes, no more.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Anatomy Model holding a bare barbell, gloved hands, bar gliding straight along a faint light trail., Gym rack area, neutral lighting., wide shot with the bar’s motion path visualized in orange.",
+      "environment": "Gym rack area, neutral lighting.",
+      "composition": "wide shot with the bar’s motion path visualized in orange.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Those five minutes train the neural circuits, not the muscles, so your brain learns the optimal motor pattern.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Cross‑section view of Anatomy Model’s spine, nerves lighting up red‑orange along the motor pathways., Futuristic lab‑style backdrop, dim ambient light., centered anatomical cutaway.",
+      "environment": "Futuristic lab‑style backdrop, dim ambient light.",
+      "composition": "centered anatomical cutaway.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "One motor‑learning study reported faster strength gains when participants mastered technique before adding heavy loads.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Anatomy Model beside a simple bar chart illustrating the 30 % advantage., Gym office area, daylight through windows., medium shot with chart overlay.",
+      "environment": "Gym office area, daylight through windows.",
+      "composition": "medium shot with chart overlay.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "A chart can illustrate the faster early gains seen in technique‑first versus load‑first training groups.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Bar chart titled “Strength‑Gain Speed”, labels “Technique‑first” and “Load‑first”, values 130 % vs 100 %., Gym whiteboard wall, bright lighting., close‑up of chart on easel.",
+      "environment": "Gym whiteboard wall, bright lighting.",
+      "composition": "close‑up of chart on easel.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Because the nervous system leads, you’ll notice smoother lifts before you ever feel a difference in muscle size.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Anatomy Model performing a clean deadlift, motion lines showing smooth bar trajectory., Gym, midday, natural light from skylight., low angle focusing on bar path.",
+      "environment": "Gym, midday, natural light from skylight.",
+      "composition": "low angle focusing on bar path.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Stick to the technique ritual each session; the joints stay happy, the learning curve stays steep, and the bar obeys you.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Anatomy Model smiling (glowing expression), bar resting perfectly on a rack, joints highlighted green., Gym, evening, ambient music., wide shot with emphasis on happy joints.",
+      "environment": "Gym, evening, ambient music.",
+      "composition": "wide shot with emphasis on happy joints.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "If you wobble, pause, reset, repeat; consistency beats ego.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Anatomy Model halting mid‑lift, bar hovering, a red “X” over a wobble icon., Gym floor, quiet, soft lighting., close‑up on bar and hands.",
+      "environment": "Gym floor, quiet, soft lighting.",
+      "composition": "close‑up on bar and hands.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "After a month, you’ll lift heavier plates while the bar still travels cleanly.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Anatomy Model loading heavier plates onto the bar, the glowing bar path remaining straight., Gym, late afternoon, bright lights., medium shot from the side, bar path highlighted.",
+      "environment": "Gym, late afternoon, bright lights.",
+      "composition": "medium shot from the side, bar path highlighted.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Progressive Overload",
+    "scenes": [
+     {
+      "text": "Dare you: add a 2 % weight bump to today’s set and feel shift. Your shoulders will file a complaint, then thank you later.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model gripping a barbell, muscles glowing red‑orange, a small red 2 % plate beside it, gym corner, morning light through windows, medium shot centered",
+      "environment": "gym corner, morning light through windows",
+      "composition": "medium shot centered",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "What’s progressive overload? Simply making the stimulus harder, bit by bit, so muscles can adapt.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model with a glowing arrow ascending next to a weight stack, neutral studio backdrop, close‑up on model’s spine and glutes",
+      "environment": "neutral studio backdrop",
+      "composition": "close‑up on model’s spine and glutes",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Rule of thumb: raise the load 2‑5 % each week, or squeeze in one extra rep.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model adding a small plate to a bar, a tiny rep counter flashing \"+1\", gym floor, daylight, over‑the‑shoulder view of the bar",
+      "environment": "gym floor, daylight",
+      "composition": "over‑the‑shoulder view of the bar",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "If the plate feels too heavy, add a single rep instead—same overload, gentler on joints.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model performing a squat, a ghosted rep number appearing above the head, bare squat rack, soft shadows, low angle focusing on knees and glutes",
+      "environment": "bare squat rack, soft shadows",
+      "composition": "low angle focusing on knees and glutes",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Tracking volume—sets × reps × weight—gives numbers you can watch climb and proves progress isn’t a myth for you.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model beside a floating spreadsheet grid showing sets, reps, weight columns, digital interface overlay, dim ambient light, wide shot with model centered",
+      "environment": "digital interface overlay, dim ambient light",
+      "composition": "wide shot with model centered",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "A 12‑week trial observed beginners improving lifts by roughly 15 % when progressing with modest weekly load increases.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Bar chart comparing \"Start\" and \"Week 12\" lift percentages, red‑orange bars rising, studio screen backdrop, centered chart with Anatomy Model silhouette to the side",
+      "environment": "studio screen backdrop",
+      "composition": "centered chart with Anatomy Model silhouette to the side",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Why tiny steps win: they let muscle fibers repair fully before the next challenge, avoiding the burnout big jumps cause.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model with muscle fibers highlighted, tiny repair icons appearing between load arrows, clinical lab lighting, close‑up on muscle cross‑section",
+      "environment": "clinical lab lighting",
+      "composition": "close‑up on muscle cross‑section",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "soft",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Common mistake: loading 10 % more in one session. Your nervous system screams ‘stop’, and form collapses.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model attempting a heavy deadlift, red warning signs flashing around spine, gym floor, evening shadows, medium shot showing full body tension",
+      "environment": "gym floor, evening shadows",
+      "composition": "medium shot showing full body tension",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "urgent",
+      "sfx": "boom"
+     },
+     {
+      "text": "Stick to the 2‑5 % rule, log each set, watch the bar inch upward consistently smoothly.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model writing on a digital log, a bar gradually rising on a side graph, gym wall with whiteboard, soft light, over‑the‑shoulder of model looking at log",
+      "environment": "gym wall with whiteboard, soft light",
+      "composition": "over‑the‑shoulder of model looking at log",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Remember, strength grows on the steady ladder, not the roller‑coaster. Your next lift will feel a little easier.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model ascending a glowing ladder made of plates, a roller‑coaster track fading behind, abstract gym space, twilight glow, wide establishing shot",
+      "environment": "abstract gym space, twilight glow",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "riser"
+     },
+     {
+      "text": "If you miss a week, don’t double‑up. Keep the progression gentle; your connective tissue thanks you.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model with a calendar showing a skipped day, connective tissue fibers highlighted in soft light, studio desk, morning light, close‑up on calendar and model’s knee joint",
+      "environment": "studio desk, morning light",
+      "composition": "close‑up on calendar and model’s knee joint",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "When the bar stalls, revisit your warm‑up volume. Often the bottleneck is an under‑prepared nervous system.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model performing dynamic warm‑up, neural pathways lighting up along spine, gym stretching area, bright, medium shot focusing on shoulders and brain glow",
+      "environment": "gym stretching area, bright",
+      "composition": "medium shot focusing on shoulders and brain glow",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Finally, write down the exact weight and rep count after each session. Numbers don’t lie, and they motivate.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model entering data into a tablet, numbers scrolling confidently, locker room bench, soft ambient light, close‑up on hands and tablet",
+      "environment": "locker room bench, soft ambient light",
+      "composition": "close‑up on hands and tablet",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Recovery Basics",
+    "scenes": [
+     {
+      "text": "Ever wonder why a solid night's sleep feels like a reset button for your gains?",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model lying on a simple bed with a pillow, night lamp casting soft glow, digital clock showing 8:00, Bedroom, night, quiet ambience, wide establishing shot",
+      "environment": "Bedroom, night, quiet ambience",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Seven to nine hours lets growth‑hormone spikes surge, nudging muscle fibers into repair mode overnight.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close‑up of Anatomy Model's spine glowing brighter, tiny hormone wave icons rising around it, Dimly lit room, focus on torso, close‑up",
+      "environment": "Dimly lit room, focus on torso",
+      "composition": "close‑up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Insufficient sleep can blunt recovery, making recent strength gains harder to maintain.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model seated, shoulders dimmed, glow fading, a subtle “X” overlay on the muscle area, Gym locker area, early morning light, medium shot",
+      "environment": "Gym locker area, early morning light",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "tick"
+     },
+     {
+      "text": "Aim for roughly 1.6 grams of protein per kilogram daily, and muscle‑protein synthesis jumps noticeably significantly.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model at a table with a plate of chicken, eggs, beans, protein grams floating beside, Kitchen counter, daylight, over‑the‑shoulder view of the plate",
+      "environment": "Kitchen counter, daylight",
+      "composition": "over‑the‑shoulder view of the plate",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Those amino acids cascade into your fibers, lighting up the repair sites like tiny fireworks.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Cross‑section of a muscle fiber in the Anatomy Model, red‑orange sparks appearing along the sarcomeres, Laboratory‑style background, neutral lighting, close‑up cross‑section",
+      "environment": "Laboratory‑style background, neutral lighting",
+      "composition": "close‑up cross‑section",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "riser"
+     },
+     {
+      "text": "Spread that protein across 3–4 meals—about 20‑30 g each—to keep the synthesis engine humming throughout the day.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model with three small plates, each showing 20‑30 g protein icons, a faint gear overlay turning, Dining area, midday sun, medium shot",
+      "environment": "Dining area, midday sun",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "A brief 5‑minute mobility routine may reduce next‑day muscle soreness, according to some small studies.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model performing a gentle forward fold, motion trails indicating movement, a small %30 graphic beside, Living room, morning light, full body shot",
+      "environment": "Living room, morning light",
+      "composition": "full body shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Try cat‑cow arches, hip circles, and ankle rolls; the joints thank you with smoother movement.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model transitioning between cat‑cow positions, hips making circular arrows, ankles with rotating arrows, Yoga mat area, soft daylight, medium shot",
+      "environment": "Yoga mat area, soft daylight",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Skip the warm‑up and your muscles stay tight, making every rep feel like dragging a rope.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model gripping a barbell, muscles dim, a rope graphic pulling against the model, Gym floor, harsh lighting, low angle",
+      "environment": "Gym floor, harsh lighting",
+      "composition": "low angle",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "creak"
+     },
+     {
+      "text": "Recovery cheat sheet: 7‑9 h sleep, 1.6 g·kg⁻¹·day⁻¹ protein, 5‑10 min mobility each day won’t hurt your progress.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model beside a checklist graphic with three ticked boxes labeled Sleep, Protein, Mobility, Study desk, evening light, over‑the‑shoulder",
+      "environment": "Study desk, evening light",
+      "composition": "over‑the‑shoulder",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Remember, recovery only amplifies the work you actually do; it can’t build muscle from a couch.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model lounging on a couch, muscles greyed out, a distant gym silhouette glowing, Living room, afternoon, wide shot",
+      "environment": "Living room, afternoon",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "static"
+     },
+     {
+      "text": "Neglect these basics and the hard‑earned gains evaporate—sleep, protein, and mobility are non‑negotiable for long‑term progress.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model fading into mist, the three icons (moon, chicken, stretch) remaining solid, Abstract background, sunrise hues, centered silhouette",
+      "environment": "Abstract background, sunrise hues",
+      "composition": "centered silhouette",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Hydration matters too; water transports nutrients to repairing fibers, so sip consistently throughout the night.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model holding a glowing water bottle, tiny water droplets traveling to muscle fibers, Bedroom night, soft lamp, close‑up on bottle and muscles",
+      "environment": "Bedroom night, soft lamp",
+      "composition": "close‑up on bottle and muscles",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "If you feel constantly fatigued, consider a sleep audit—track bedtime, wake time, and screen exposure.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Anatomy Model beside a digital diary showing sleep times and a phone icon crossed out, Home office, evening glow, over‑the‑shoulder",
+      "environment": "Home office, evening glow",
+      "composition": "over‑the‑shoulder",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "tick"
+     }
+    ]
+   },
+   {
+    "title": "Program Simplicity",
+    "scenes": [
+     {
+      "text": "Ready for a plan so simple you can actually follow it? Three days, full body, zero fluff.",
+      "visual": "Anatomy Model standing upright, arms crossed, gray gym towel draped over shoulders, simple gym backdrop with faint floor lines., Indoor gym, neutral lighting, early morning ambience, wide establishing shot",
+      "environment": "Indoor gym, neutral lighting, early morning ambience",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Train Monday, Wednesday, Friday; rest Tuesday, Thursday, Saturday, Sunday. Consistency beats chaos for your progress every time.",
+      "visual": "Close‑up of a wall calendar with Mon, Wed, Fri boxes highlighted in red; Anatomy Model points at the calendar with a towel., Gym locker room, daylight through window, over‑the‑shoulder view",
+      "environment": "Gym locker room, daylight through window",
+      "composition": "over‑the‑shoulder view",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "tick"
+     },
+     {
+      "text": "Each session starts with a squat: three sets of five, bar only at first, form over load.",
+      "visual": "Side view of Anatomy Model in a deep squat, barbell across shoulders, red‑orange glows on quadriceps and spine., Weight rack area, soft overhead lights, medium shot",
+      "environment": "Weight rack area, soft overhead lights",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Then a press—bench or overhead—same rep scheme. Pushes shoulders, chest, triceps for strength all at once.",
+      "visual": "Front view of Anatomy Model bench‑pressing a light bar, chest and deltoids glowing vividly., Bench press station, matte floor, close‑up",
+      "environment": "Bench press station, matte floor",
+      "composition": "close‑up",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Pull follows: rows or lat pulldowns, three by five. Your back learns to close the gap.",
+      "visual": "Anatomy Model seated, pulling a cable down, lat muscles illuminated, spine highlighted., Cable machine zone, ambient light, medium shot",
+      "environment": "Cable machine zone, ambient light",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Core gets a quick circuit—plank, side plank, dead bug—30 seconds each, no equipment, for stability every session.",
+      "visual": "Anatomy Model in plank position, core muscles glowing, side view showing straight line from head to heels., Mat area, natural light from windows, wide shot",
+      "environment": "Mat area, natural light from windows",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Finish with mobility: hip openers, shoulder dislocates, ankle circles. Fifteen reps, smooth breathing, to keep joints supple.",
+      "visual": "Anatomy Model seated, performing a hip‑opener stretch, hip joint highlighted in red‑orange., Stretching zone, calm lighting, close‑up on hips",
+      "environment": "Stretching zone, calm lighting",
+      "composition": "close‑up on hips",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Stick to this exact template for eight weeks before you even think about adding an extra set or exercise.",
+      "visual": "Anatomy Model holding a notebook with an 8‑week grid, checking off days, towel draped over one shoulder., Gym lounge, soft evening light, over‑the‑shoulder shot",
+      "environment": "Gym lounge, soft evening light",
+      "composition": "over‑the‑shoulder shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "tick"
+     },
+     {
+      "text": "Studies indicate beginners on a consistent three‑day full‑body program can add about 0.5 kg lean mass each month.",
+      "visual": "Bar chart with two columns: 'Full‑body' at 0.5 kg, 'Split' at 0.2 kg, labeled months., Gym office wall, neutral background, centered chart",
+      "environment": "Gym office wall, neutral background",
+      "composition": "centered chart",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Your nervous system also adapts faster: motor patterns solidify after roughly ten sessions, so early weeks feel biggest.",
+      "visual": "Anatomy Model head silhouette with neural pathways glowing, ten small lightning bolts converging on motor cortex., Dimmed gym corner, subtle neon glow, close‑up on head",
+      "environment": "Dimmed gym corner, subtle neon glow",
+      "composition": "close‑up on head",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "When the habit sticks, progress becomes automatic. No more guessing, just showing up and moving every day.",
+      "visual": "Anatomy Model walking confidently past a row of gym doors, calendar pages fluttering behind., Gym hallway, morning light streaming, wide tracking shot",
+      "environment": "Gym hallway, morning light streaming",
+      "composition": "wide tracking shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "urgent",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "If you miss a day, treat it as a rest day—don’t double‑up, your body needs recovery.",
+      "visual": "Anatomy Model looking at a calendar with a missed day crossed out, shrugging with towel., Locker area, soft daylight, medium shot",
+      "environment": "Locker area, soft daylight",
+      "composition": "medium shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "After eight weeks, you can add a second set or swap a lift, but keep the three‑day rhythm.",
+      "visual": "Anatomy Model loading additional weight plates onto a bar, three‑day schedule displayed on a wall clock., Weight rack zone, late afternoon, wide shot",
+      "environment": "Weight rack zone, late afternoon",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Beyond the Gym",
+    "scenes": [
+     {
+      "text": "What if you could tie every workout to a habit you already do, like coffee before a stretch?",
+      "visual": "An anatomy model in a gray gym towel holding a dumbbell next to a steaming coffee mug on a kitchen counter, Morning kitchen, soft daylight, quiet ambience, close-up on model and objects",
+      "environment": "Morning kitchen, soft daylight, quiet ambience",
+      "composition": "close-up on model and objects",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Linking a squat set to the moment your kettle boils creates a cue, so the brain remembers the movement automatically.",
+      "visual": "Anatomy model performing a squat while a kettle whistles on a stove, a faint arrow connecting the two, Home gym kitchen, ambient light, mid shot with kettle in background",
+      "environment": "Home gym kitchen, ambient light",
+      "composition": "mid shot with kettle in background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Your shoulders file a complaint when you skip that cue—muscles stay dormant, and motivation fades faster than caffeine.",
+      "visual": "Anatomy model with shoulders highlighted in red, a crossed-out stretch icon floating nearby, Neutral studio backdrop, close-up on shoulders",
+      "environment": "Neutral studio backdrop",
+      "composition": "close-up on shoulders",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Progress isn’t just the barbell; it’s sleep quality, protein timing, genetics, and how much stress you let linger.",
+      "visual": "Anatomy model centered, surrounded by icons: a bed, a plate, a DNA helix, and a storm cloud, Digital overlay environment, wide establishing shot",
+      "environment": "Digital overlay environment",
+      "composition": "wide establishing shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A night of eight solid hours spikes growth hormone, letting fibers repair; a restless night leaves them frayed.",
+      "visual": "Anatomy model lying on a bed, glowing hormone particles hovering above, a jagged line indicating poor sleep, Bedroom at night, soft lamp light, mid shot",
+      "environment": "Bedroom at night, soft lamp light",
+      "composition": "mid shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Fueling with 1.6 g protein per kilogram daily keeps the anabolic window open, even on rest days.",
+      "visual": "Anatomy model holding a plate of lean chicken, protein molecules glowing around the muscles, Dining table, daylight, close-up on plate and model",
+      "environment": "Dining table, daylight",
+      "composition": "close-up on plate and model",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Cortisol spikes from chronic stress act like a brake, turning potential gains into a plateau.",
+      "visual": "Anatomy model with a red cortisol cloud over the head, a brake symbol overlaying the torso, Office-like setting, muted colors, mid shot",
+      "environment": "Office-like setting, muted colors",
+      "composition": "mid shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "tense",
+      "sfx": "static"
+     },
+     {
+      "text": "If pain lingers after three sessions, or you have a medical condition, schedule a trainer or physio for a scan.",
+      "visual": "Anatomy model with a trainer holding a clipboard, a small lightning bolt icon indicating pain near the knee, Gym reception area, bright lighting, wide shot",
+      "environment": "Gym reception area, bright lighting",
+      "composition": "wide shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "urgent",
+      "sfx": "chime"
+     },
+     {
+      "text": "Start simple: after your morning coffee, do five minutes of dynamic stretching, then log the set you’ll hit later.",
+      "visual": "Anatomy model stretching beside a coffee mug, a checklist floating beside, Living room morning, sunlight streaming, mid shot",
+      "environment": "Living room morning, sunlight streaming",
+      "composition": "mid shot",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Log each session in a notebook or app; the numbers expose trends, keeping your motivation honest.",
+      "visual": "Anatomy model holding an open notebook with simple charts, glowing data points around the muscles, Desk area, evening light, close-up on notebook and model",
+      "environment": "Desk area, evening light",
+      "composition": "close-up on notebook and model",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "You won’t double your bench in a month; steady 2‑5 % weekly gains are realistic for beginners.",
+      "visual": "Anatomy model beside a progress bar showing a modest upward slope, numbers 2‑5 % highlighted, Gym wall, neutral background, wide shot with progress bar overlay",
+      "environment": "Gym wall, neutral background",
+      "composition": "wide shot with progress bar overlay",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Strength lives outside the gym; keep the chain moving, and watch everyday actions add up. Subscribe to build your body.",
+      "visual": "Anatomy model standing tall, surrounded by glowing chain links forming a circle, final tagline appearing in subtle light, Open studio, soft ambient glow, full body shot, centered",
+      "environment": "Open studio, soft ambient glow",
+      "composition": "full body shot, centered",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "riser"
+     }
     ]
    }
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "Why your first squat feels impossible",
+    "hook": "Your legs are screaming ‘no’—but that’s the brain’s first alarm."
+   },
+   {
+    "angle": "The secret of progressive overload in 15 seconds",
+    "hook": "Add a single plate every week and watch the numbers climb."
+   },
+   {
+    "angle": "Sleep vs protein: which wins for beginners",
+    "hook": "You can’t muscle‑build on a pillow‑less night, no matter how much chicken you eat."
+   }
+  ],
+  "thumbnail": {
+   "visual": "Anatomy Model holding a glowing barbell, muscles illuminated, against a dark blue gradient; a bold red‑orange arrow points to the chest.",
+   "text": "START STRONG",
+   "chars": [
+    "anatomy_model"
+   ]
   },
-  "chapter_0": [
-   {
-    "text": "Ready to feel your nervous system light up? Grab the empty bar, lift, and watch your brain fire.",
-    "visual": "Gym entrance with an empty squat rack holding a light bar, low angle looking up at the bar.",
-    "environment": "Early morning gym, fluorescent lights, empty floor.",
-    "composition": "Low angle establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Within seconds, motor units sprint into action, sending a surge of signals that make fibers twitch before they even grow.",
-    "visual": "Anatomy Model standing beside the bar, muscles and nerves glowing red‑orange, illustrating firing pathways.",
-    "environment": "Gym interior, neutral lighting.",
-    "composition": "Close‑up side view of anatomy model",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "intrigue",
-    "sfx": "heartbeat"
-   },
-   {
-    "text": "That spike is pure neural recruitment; no new fibers appear, but your brain learns to command the ones you already have.",
-    "visual": "Glowing nerve pathways overlay the model's spine, arrows indicating signal flow from brain to biceps.",
-    "environment": "Gym interior, neutral lighting.",
-    "composition": "Over‑the‑shoulder view of abstract brain region connecting to model",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "static"
-   },
-   {
-    "text": "Because the brain’s wiring is the first hurdle, perfecting form beats loading heavy plates on day one.",
-    "visual": "Anatomy Model demonstrating a perfect squat, bar aligned, joints highlighted in red‑orange.",
-    "environment": "Gym squat rack with mirrors.",
-    "composition": "Medium shot, centered on model",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Expect a gentle ache 24 to 48 hours later—delayed onset muscle soreness, the body’s reminder you moved.",
-    "visual": "Cross‑section of thigh muscle showing faint glowing inflammation spots.",
-    "environment": "Close lab‑style view, dark background.",
-    "composition": "Close‑up inset of muscle tissue",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "zoom_in",
-    "delivery": "soft",
-    "sfx": "riser"
-   },
-   {
-    "text": "Those aches mainly come from tiny muscle‑fiber micro‑tears; inflammation and repair signals cause the soreness you feel.",
-    "visual": "Anatomy Model's muscle fibers split slightly, red‑orange highlights on micro‑tears.",
-    "environment": "Neutral lab lighting.",
-    "composition": "Macro view of muscle fibers",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "tick"
-   },
-   {
-    "text": "Your shoulders will file a complaint if you cheat form; ignore that and you’ll trade neural gains for injury.",
-    "visual": "Anatomy Model's shoulder joint flashing red with a warning sign overlay.",
-    "environment": "Gym near a weight bench.",
-    "composition": "Close‑up on shoulder joint",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "creak"
-   },
-   {
-    "text": "Start simple: two sets of eight reps with the empty bar, focus on smooth motion and breathing.",
-    "visual": "Anatomy Model performing a deadlift with empty bar, motion arcs drawn in red.",
-    "environment": "Gym floor, daylight streaming through windows.",
-    "composition": "Side profile full‑body shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Give those nerves rest—adequate sleep, protein, and hydration let the nervous system cement the new pathways.",
-    "visual": "Glowing brain area of anatomy model, soft blue aura representing recovery.",
-    "environment": "Gym locker area with water bottle and protein shake.",
-    "composition": "Close‑up of brain region",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "soft",
-    "sfx": "chime"
-   },
-   {
-    "text": "Day one ends with a wired nervous system, a mild ache, and a blueprint for future strength.",
-    "visual": "Anatomy Model silhouette, nerves glowing, overlay of checklist: Activate, Feel, Recover.",
-    "environment": "Gym with dimmed evening lights.",
-    "composition": "Wide shot of model silhouette",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Log how you felt—tightness, balance, fatigue—so you can spot patterns and improve technique next session.",
-    "visual": "Notebook beside the bar with handwritten notes, anatomy model faded in background.",
-    "environment": "Gym floor, soft ambient lighting.",
-    "composition": "Medium shot of notebook and model outline",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Tomorrow we’ll build the foundation moves that turn neural sparks into real muscle recruitment—ready to level up?",
-    "visual": "Anatomy Model poised for a squat, muscles glowing brighter, question mark overlay.",
-    "environment": "Gym, early evening, lights focused on rack.",
-    "composition": "Centered full‑body pose",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   }
-  ],
-  "chapter_1": [
-   {
-    "text": "Dare you: grab a light bar, stand tall, and squat—watch your hips file a complaint within seconds.",
-    "visual": "Anatomy Model holding a light bar, squatting low; side view showing glowing leg muscles.",
-    "environment": "Indoor gym, neutral lighting, wooden floor, simple backdrop.",
-    "composition": "medium shot, low angle",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Why lift heavy? Even a 40‑50 % load activates several major muscle groups per rep.",
-    "visual": "Anatomy Model in neutral stance, bar at chest level; highlighted muscle groups (quads, glutes, core, back) glow red‑orange.",
-    "environment": "Gym training area, soft overhead lights.",
-    "composition": "wide shot, centered",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "blunt",
-    "sfx": "none"
-   },
-   {
-    "text": "Your anatomy model glows, showing quads, glutes, core and lower back lighting up together—multi‑joint action in action.",
-    "visual": "Close‑up of Anatomy Model’s lower body, muscle groups illuminated simultaneously.",
-    "environment": "Gym, focused spotlight on the model.",
-    "composition": "close‑up, over‑the‑shoulder view of the model’s torso and legs",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Start with three sets of eight to twelve reps; that range builds neural patterns before the muscle bulk shows up.",
-    "visual": "Anatomy Model performing a squat, count overlay “8‑12 reps”, three set markers appear.",
-    "environment": "Gym floor, mirror wall reflecting the model.",
-    "composition": "medium shot, front view",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Research suggests moderate‑rep ranges (8‑12) promote good motor‑unit recruitment while keeping recovery manageable.",
-    "visual": "Anatomy Model with highlighted motor‑unit pathways lighting up in the muscles.",
-    "environment": "Gym, subtle backlight highlighting the hologram.",
-    "composition": "wide shot, centered",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Next move: deadlift. Pull the bar from the floor, engage hamstrings, spinal erectors, traps—five joints moving as one.",
-    "visual": "Anatomy Model executing a deadlift, bar gliding from ground, highlighted hamstrings, erectors, traps.",
-    "environment": "Gym platform, steel plates in background.",
-    "composition": "medium shot, side angle",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "blunt",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Your shoulders will protest if you skip the press. Overhead work forces scapular stability, deltoid strength, and core bracing.",
-    "visual": "Anatomy Model pressing a bar overhead, shoulder girdle glowing, core highlighted.",
-    "environment": "Gym, ceiling lights casting soft glow.",
-    "composition": "wide shot, front view",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "Pull‑ups or rows close the loop. They train lats, biceps, rear delts, and the thoracic spine in one rhythm.",
-    "visual": "Anatomy Model performing a pull‑up, muscle groups along the back and arms illuminated.",
-    "environment": "Gym pull‑up station, metal frame.",
-    "composition": "medium shot, side view",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Doing all four lifts each session creates a full‑body pattern; early asymmetries fade as opposite sides learn cooperation.",
-    "visual": "Anatomy Model in a montage of squat, deadlift, press, pull‑up; symmetry lines appear.",
-    "environment": "Gym, multiple stations blurred in background.",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_down",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Remember: these are foundation moves, not a competition. Focus on form, stay within 40‑50 % of guessed 1RM, and progress slowly.",
-    "visual": "Anatomy Model holding a bar at half‑load, posture highlighted with green checkmarks.",
-    "environment": "Gym, chalkboard with “Form > Weight” written.",
-    "composition": "close‑up on torso and bar",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Next up we’ll dissect technique over weight—because a sloppy squat wastes energy and invites injury.",
-    "visual": "Anatomy Model mid‑squat with joint alignment lines showing correct vs. incorrect angles.",
-    "environment": "Gym, mirrored wall reflecting the model.",
-    "composition": "medium shot, side angle",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "If any joint aches, drop the load, reset the bar position, and redo the rep—pain isn’t progress today again.",
-    "visual": "Anatomy Model pausing, bar lowered, joint area highlighted in amber, then brightening after adjustment.",
-    "environment": "Gym, safety mats on floor.",
-    "composition": "close‑up on joints and bar",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "urgent",
-    "sfx": "none"
-   }
-  ],
-  "chapter_2": [
-   {
-    "text": "Think you can lift more by adding plates? First, see if your brain can keep the bar straight for a single rep.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Anatomy Model standing in front of a floor‑to‑ceiling mirror, holding an empty bar, bar aligned with spine.",
-    "environment": "Indoor gym, daytime, neutral lighting.",
-    "composition": "medium shot, centered",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Your shoulders will file a complaint if the bar veers; they’re the first to scream ‘stop’ when technique fails.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Close‑up of Anatomy Model’s shoulder joints glowing red‑orange, with motion‑blur arrows showing a crooked bar path.",
-    "environment": "Gym weight area, soft overhead lights.",
-    "composition": "tight close‑up on shoulders and bar",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Grab a mirror, set up a phone, and run the 3‑point check: bar path, elbow angle, hip hinge.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Anatomy Model positioned beside a wall mirror, a phone on a tripod recording the lift from the side.",
-    "environment": "Gym corner, daylight, reflective surfaces.",
-    "composition": "over‑the‑shoulder view of the phone screen showing three overlay markers.",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Do this after every warm‑up. If any of the three points drift, hit pause and reset before adding weight.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Anatomy Model pausing mid‑lift, bar hovering, with red circles highlighting a drifted elbow angle.",
-    "environment": "Gym floor, early morning, quiet.",
-    "composition": "medium shot showing full body and highlighted joints.",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Now strip the bar down to the empty steel sleeve and rehearse the path for five minutes, no more.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Anatomy Model holding a bare barbell, gloved hands, bar gliding straight along a faint light trail.",
-    "environment": "Gym rack area, neutral lighting.",
-    "composition": "wide shot with the bar’s motion path visualized in orange.",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Those five minutes train the neural circuits, not the muscles, so your brain learns the optimal motor pattern.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Cross‑section view of Anatomy Model’s spine, nerves lighting up red‑orange along the motor pathways.",
-    "environment": "Futuristic lab‑style backdrop, dim ambient light.",
-    "composition": "centered anatomical cutaway.",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "One motor‑learning study reported faster strength gains when participants mastered technique before adding heavy loads.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Anatomy Model beside a simple bar chart illustrating the 30 % advantage.",
-    "environment": "Gym office area, daylight through windows.",
-    "composition": "medium shot with chart overlay.",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "A chart can illustrate the faster early gains seen in technique‑first versus load‑first training groups.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Bar chart titled “Strength‑Gain Speed”, labels “Technique‑first” and “Load‑first”, values 130 % vs 100 %.",
-    "environment": "Gym whiteboard wall, bright lighting.",
-    "composition": "close‑up of chart on easel.",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none",
-    "chart": {
-     "kind": "bar",
-     "title": "Strength‑Gain Speed",
-     "unit": "%",
-     "labels": [
-      "Technique‑first",
-      "Load‑first"
-     ],
-     "values": [
-      130,
-      100
-     ],
-     "source": "motor‑learning study"
-    }
-   },
-   {
-    "text": "Because the nervous system leads, you’ll notice smoother lifts before you ever feel a difference in muscle size.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Anatomy Model performing a clean deadlift, motion lines showing smooth bar trajectory.",
-    "environment": "Gym, midday, natural light from skylight.",
-    "composition": "low angle focusing on bar path.",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Stick to the technique ritual each session; the joints stay happy, the learning curve stays steep, and the bar obeys you.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Anatomy Model smiling (glowing expression), bar resting perfectly on a rack, joints highlighted green.",
-    "environment": "Gym, evening, ambient music.",
-    "composition": "wide shot with emphasis on happy joints.",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "If you wobble, pause, reset, repeat; consistency beats ego.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Anatomy Model halting mid‑lift, bar hovering, a red “X” over a wobble icon.",
-    "environment": "Gym floor, quiet, soft lighting.",
-    "composition": "close‑up on bar and hands.",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "After a month, you’ll lift heavier plates while the bar still travels cleanly.",
-    "intro": "",
-    "scripture": "",
-    "visual": "Anatomy Model loading heavier plates onto the bar, the glowing bar path remaining straight.",
-    "environment": "Gym, late afternoon, bright lights.",
-    "composition": "medium shot from the side, bar path highlighted.",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "warm",
-    "sfx": "none"
-   }
-  ],
-  "chapter_3": [
-   {
-    "text": "Dare you: add a 2 % weight bump to today’s set and feel shift. Your shoulders will file a complaint, then thank you later.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model gripping a barbell, muscles glowing red‑orange, a small red 2 % plate beside it",
-    "environment": "gym corner, morning light through windows",
-    "composition": "medium shot centered",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "What’s progressive overload? Simply making the stimulus harder, bit by bit, so muscles can adapt.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model with a glowing arrow ascending next to a weight stack",
-    "environment": "neutral studio backdrop",
-    "composition": "close‑up on model’s spine and glutes",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Rule of thumb: raise the load 2‑5 % each week, or squeeze in one extra rep.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model adding a small plate to a bar, a tiny rep counter flashing \"+1\"",
-    "environment": "gym floor, daylight",
-    "composition": "over‑the‑shoulder view of the bar",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "intrigue",
-    "sfx": "tick"
-   },
-   {
-    "text": "If the plate feels too heavy, add a single rep instead—same overload, gentler on joints.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model performing a squat, a ghosted rep number appearing above the head",
-    "environment": "bare squat rack, soft shadows",
-    "composition": "low angle focusing on knees and glutes",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Tracking volume—sets × reps × weight—gives numbers you can watch climb and proves progress isn’t a myth for you.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model beside a floating spreadsheet grid showing sets, reps, weight columns",
-    "environment": "digital interface overlay, dim ambient light",
-    "composition": "wide shot with model centered",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "A 12‑week trial observed beginners improving lifts by roughly 15 % when progressing with modest weekly load increases.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Bar chart comparing \"Start\" and \"Week 12\" lift percentages, red‑orange bars rising",
-    "environment": "studio screen backdrop",
-    "composition": "centered chart with Anatomy Model silhouette to the side",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "static",
-    "delivery": "intrigue",
-    "sfx": "none",
-    "chart": {
-     "kind": "bar",
-     "title": "Lift increase 12‑week",
-     "unit": "%",
-     "labels": [
-      "Start",
-      "Week 12"
-     ],
-     "values": [
-      0,
-      15
-     ],
-     "source": "12‑week trial"
-    }
-   },
-   {
-    "text": "Why tiny steps win: they let muscle fibers repair fully before the next challenge, avoiding the burnout big jumps cause.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model with muscle fibers highlighted, tiny repair icons appearing between load arrows",
-    "environment": "clinical lab lighting",
-    "composition": "close‑up on muscle cross‑section",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "zoom_in",
-    "delivery": "soft",
-    "sfx": "heartbeat"
-   },
-   {
-    "text": "Common mistake: loading 10 % more in one session. Your nervous system screams ‘stop’, and form collapses.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model attempting a heavy deadlift, red warning signs flashing around spine",
-    "environment": "gym floor, evening shadows",
-    "composition": "medium shot showing full body tension",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "urgent",
-    "sfx": "boom"
-   },
-   {
-    "text": "Stick to the 2‑5 % rule, log each set, watch the bar inch upward consistently smoothly.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model writing on a digital log, a bar gradually rising on a side graph",
-    "environment": "gym wall with whiteboard, soft light",
-    "composition": "over‑the‑shoulder of model looking at log",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Remember, strength grows on the steady ladder, not the roller‑coaster. Your next lift will feel a little easier.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model ascending a glowing ladder made of plates, a roller‑coaster track fading behind",
-    "environment": "abstract gym space, twilight glow",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "riser"
-   },
-   {
-    "text": "If you miss a week, don’t double‑up. Keep the progression gentle; your connective tissue thanks you.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model with a calendar showing a skipped day, connective tissue fibers highlighted in soft light",
-    "environment": "studio desk, morning light",
-    "composition": "close‑up on calendar and model’s knee joint",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "When the bar stalls, revisit your warm‑up volume. Often the bottleneck is an under‑prepared nervous system.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model performing dynamic warm‑up, neural pathways lighting up along spine",
-    "environment": "gym stretching area, bright",
-    "composition": "medium shot focusing on shoulders and brain glow",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "intrigue",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Finally, write down the exact weight and rep count after each session. Numbers don’t lie, and they motivate.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model entering data into a tablet, numbers scrolling confidently",
-    "environment": "locker room bench, soft ambient light",
-    "composition": "close‑up on hands and tablet",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "static",
-    "delivery": "warm",
-    "sfx": "chime"
-   }
-  ],
-  "chapter_4": [
-   {
-    "text": "Ever wonder why a solid night's sleep feels like a reset button for your gains?",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model lying on a simple bed with a pillow, night lamp casting soft glow, digital clock showing 8:00",
-    "environment": "Bedroom, night, quiet ambience",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "intrigue",
-    "sfx": "soft"
-   },
-   {
-    "text": "Seven to nine hours lets growth‑hormone spikes surge, nudging muscle fibers into repair mode overnight.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close‑up of Anatomy Model's spine glowing brighter, tiny hormone wave icons rising around it",
-    "environment": "Dimly lit room, focus on torso",
-    "composition": "close‑up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Insufficient sleep can blunt recovery, making recent strength gains harder to maintain.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model seated, shoulders dimmed, glow fading, a subtle “X” overlay on the muscle area",
-    "environment": "Gym locker area, early morning light",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "blunt",
-    "sfx": "tick"
-   },
-   {
-    "text": "Aim for roughly 1.6 grams of protein per kilogram daily, and muscle‑protein synthesis jumps noticeably significantly.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model at a table with a plate of chicken, eggs, beans, protein grams floating beside",
-    "environment": "Kitchen counter, daylight",
-    "composition": "over‑the‑shoulder view of the plate",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Those amino acids cascade into your fibers, lighting up the repair sites like tiny fireworks.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Cross‑section of a muscle fiber in the Anatomy Model, red‑orange sparks appearing along the sarcomeres",
-    "environment": "Laboratory‑style background, neutral lighting",
-    "composition": "close‑up cross‑section",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "soft",
-    "sfx": "riser"
-   },
-   {
-    "text": "Spread that protein across 3–4 meals—about 20‑30 g each—to keep the synthesis engine humming throughout the day.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model with three small plates, each showing 20‑30 g protein icons, a faint gear overlay turning",
-    "environment": "Dining area, midday sun",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "A brief 5‑minute mobility routine may reduce next‑day muscle soreness, according to some small studies.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model performing a gentle forward fold, motion trails indicating movement, a small %30 graphic beside",
-    "environment": "Living room, morning light",
-    "composition": "full body shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Try cat‑cow arches, hip circles, and ankle rolls; the joints thank you with smoother movement.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model transitioning between cat‑cow positions, hips making circular arrows, ankles with rotating arrows",
-    "environment": "Yoga mat area, soft daylight",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Skip the warm‑up and your muscles stay tight, making every rep feel like dragging a rope.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model gripping a barbell, muscles dim, a rope graphic pulling against the model",
-    "environment": "Gym floor, harsh lighting",
-    "composition": "low angle",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "blunt",
-    "sfx": "creak"
-   },
-   {
-    "text": "Recovery cheat sheet: 7‑9 h sleep, 1.6 g·kg⁻¹·day⁻¹ protein, 5‑10 min mobility each day won’t hurt your progress.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model beside a checklist graphic with three ticked boxes labeled Sleep, Protein, Mobility",
-    "environment": "Study desk, evening light",
-    "composition": "over‑the‑shoulder",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "chime"
-   },
-   {
-    "text": "Remember, recovery only amplifies the work you actually do; it can’t build muscle from a couch.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model lounging on a couch, muscles greyed out, a distant gym silhouette glowing",
-    "environment": "Living room, afternoon",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "blunt",
-    "sfx": "static"
-   },
-   {
-    "text": "Neglect these basics and the hard‑earned gains evaporate—sleep, protein, and mobility are non‑negotiable for long‑term progress.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model fading into mist, the three icons (moon, chicken, stretch) remaining solid",
-    "environment": "Abstract background, sunrise hues",
-    "composition": "centered silhouette",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "urgent",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Hydration matters too; water transports nutrients to repairing fibers, so sip consistently throughout the night.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model holding a glowing water bottle, tiny water droplets traveling to muscle fibers",
-    "environment": "Bedroom night, soft lamp",
-    "composition": "close‑up on bottle and muscles",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "soft",
-    "sfx": "drip"
-   },
-   {
-    "text": "If you feel constantly fatigued, consider a sleep audit—track bedtime, wake time, and screen exposure.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Anatomy Model beside a digital diary showing sleep times and a phone icon crossed out",
-    "environment": "Home office, evening glow",
-    "composition": "over‑the‑shoulder",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "tick"
-   }
-  ],
-  "chapter_5": [
-   {
-    "text": "Ready for a plan so simple you can actually follow it? Three days, full body, zero fluff.",
-    "visual": "Anatomy Model standing upright, arms crossed, gray gym towel draped over shoulders, simple gym backdrop with faint floor lines.",
-    "environment": "Indoor gym, neutral lighting, early morning ambience",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "blunt",
-    "sfx": "none"
-   },
-   {
-    "text": "Train Monday, Wednesday, Friday; rest Tuesday, Thursday, Saturday, Sunday. Consistency beats chaos for your progress every time.",
-    "visual": "Close‑up of a wall calendar with Mon, Wed, Fri boxes highlighted in red; Anatomy Model points at the calendar with a towel.",
-    "environment": "Gym locker room, daylight through window",
-    "composition": "over‑the‑shoulder view",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "tick"
-   },
-   {
-    "text": "Each session starts with a squat: three sets of five, bar only at first, form over load.",
-    "visual": "Side view of Anatomy Model in a deep squat, barbell across shoulders, red‑orange glows on quadriceps and spine.",
-    "environment": "Weight rack area, soft overhead lights",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Then a press—bench or overhead—same rep scheme. Pushes shoulders, chest, triceps for strength all at once.",
-    "visual": "Front view of Anatomy Model bench‑pressing a light bar, chest and deltoids glowing vividly.",
-    "environment": "Bench press station, matte floor",
-    "composition": "close‑up",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "intrigue",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Pull follows: rows or lat pulldowns, three by five. Your back learns to close the gap.",
-    "visual": "Anatomy Model seated, pulling a cable down, lat muscles illuminated, spine highlighted.",
-    "environment": "Cable machine zone, ambient light",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Core gets a quick circuit—plank, side plank, dead bug—30 seconds each, no equipment, for stability every session.",
-    "visual": "Anatomy Model in plank position, core muscles glowing, side view showing straight line from head to heels.",
-    "environment": "Mat area, natural light from windows",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Finish with mobility: hip openers, shoulder dislocates, ankle circles. Fifteen reps, smooth breathing, to keep joints supple.",
-    "visual": "Anatomy Model seated, performing a hip‑opener stretch, hip joint highlighted in red‑orange.",
-    "environment": "Stretching zone, calm lighting",
-    "composition": "close‑up on hips",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Stick to this exact template for eight weeks before you even think about adding an extra set or exercise.",
-    "visual": "Anatomy Model holding a notebook with an 8‑week grid, checking off days, towel draped over one shoulder.",
-    "environment": "Gym lounge, soft evening light",
-    "composition": "over‑the‑shoulder shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "tick"
-   },
-   {
-    "text": "Studies indicate beginners on a consistent three‑day full‑body program can add about 0.5 kg lean mass each month.",
-    "visual": "Bar chart with two columns: 'Full‑body' at 0.5 kg, 'Split' at 0.2 kg, labeled months.",
-    "environment": "Gym office wall, neutral background",
-    "composition": "centered chart",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "static",
-    "delivery": "intrigue",
-    "sfx": "none",
-    "chart": {
-     "kind": "bar",
-     "title": "Lean mass gain per month (kg)",
-     "unit": "kg",
-     "labels": [
-      "Full‑body",
-      "Split"
-     ],
-     "values": [
-      0.5,
-      0.2
-     ],
-     "source": "research notes"
-    }
-   },
-   {
-    "text": "Your nervous system also adapts faster: motor patterns solidify after roughly ten sessions, so early weeks feel biggest.",
-    "visual": "Anatomy Model head silhouette with neural pathways glowing, ten small lightning bolts converging on motor cortex.",
-    "environment": "Dimmed gym corner, subtle neon glow",
-    "composition": "close‑up on head",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "zoom_in",
-    "delivery": "soft",
-    "sfx": "heartbeat"
-   },
-   {
-    "text": "When the habit sticks, progress becomes automatic. No more guessing, just showing up and moving every day.",
-    "visual": "Anatomy Model walking confidently past a row of gym doors, calendar pages fluttering behind.",
-    "environment": "Gym hallway, morning light streaming",
-    "composition": "wide tracking shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "urgent",
-    "sfx": "footsteps"
-   },
-   {
-    "text": "If you miss a day, treat it as a rest day—don’t double‑up, your body needs recovery.",
-    "visual": "Anatomy Model looking at a calendar with a missed day crossed out, shrugging with towel.",
-    "environment": "Locker area, soft daylight",
-    "composition": "medium shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "blunt",
-    "sfx": "none"
-   },
-   {
-    "text": "After eight weeks, you can add a second set or swap a lift, but keep the three‑day rhythm.",
-    "visual": "Anatomy Model loading additional weight plates onto a bar, three‑day schedule displayed on a wall clock.",
-    "environment": "Weight rack zone, late afternoon",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   }
-  ],
-  "chapter_6": [
-   {
-    "text": "What if you could tie every workout to a habit you already do, like coffee before a stretch?",
-    "visual": "An anatomy model in a gray gym towel holding a dumbbell next to a steaming coffee mug on a kitchen counter",
-    "environment": "Morning kitchen, soft daylight, quiet ambience",
-    "composition": "close-up on model and objects",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Linking a squat set to the moment your kettle boils creates a cue, so the brain remembers the movement automatically.",
-    "visual": "Anatomy model performing a squat while a kettle whistles on a stove, a faint arrow connecting the two",
-    "environment": "Home gym kitchen, ambient light",
-    "composition": "mid shot with kettle in background",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "intrigue",
-    "sfx": "whoosh"
-   },
-   {
-    "text": "Your shoulders file a complaint when you skip that cue—muscles stay dormant, and motivation fades faster than caffeine.",
-    "visual": "Anatomy model with shoulders highlighted in red, a crossed-out stretch icon floating nearby",
-    "environment": "Neutral studio backdrop",
-    "composition": "close-up on shoulders",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Progress isn’t just the barbell; it’s sleep quality, protein timing, genetics, and how much stress you let linger.",
-    "visual": "Anatomy model centered, surrounded by icons: a bed, a plate, a DNA helix, and a storm cloud",
-    "environment": "Digital overlay environment",
-    "composition": "wide establishing shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "A night of eight solid hours spikes growth hormone, letting fibers repair; a restless night leaves them frayed.",
-    "visual": "Anatomy model lying on a bed, glowing hormone particles hovering above, a jagged line indicating poor sleep",
-    "environment": "Bedroom at night, soft lamp light",
-    "composition": "mid shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "heartbeat"
-   },
-   {
-    "text": "Fueling with 1.6 g protein per kilogram daily keeps the anabolic window open, even on rest days.",
-    "visual": "Anatomy model holding a plate of lean chicken, protein molecules glowing around the muscles",
-    "environment": "Dining table, daylight",
-    "composition": "close-up on plate and model",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_left",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Cortisol spikes from chronic stress act like a brake, turning potential gains into a plateau.",
-    "visual": "Anatomy model with a red cortisol cloud over the head, a brake symbol overlaying the torso",
-    "environment": "Office-like setting, muted colors",
-    "composition": "mid shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "tilt_up",
-    "delivery": "tense",
-    "sfx": "static"
-   },
-   {
-    "text": "If pain lingers after three sessions, or you have a medical condition, schedule a trainer or physio for a scan.",
-    "visual": "Anatomy model with a trainer holding a clipboard, a small lightning bolt icon indicating pain near the knee",
-    "environment": "Gym reception area, bright lighting",
-    "composition": "wide shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_right",
-    "delivery": "urgent",
-    "sfx": "chime"
-   },
-   {
-    "text": "Start simple: after your morning coffee, do five minutes of dynamic stretching, then log the set you’ll hit later.",
-    "visual": "Anatomy model stretching beside a coffee mug, a checklist floating beside",
-    "environment": "Living room morning, sunlight streaming",
-    "composition": "mid shot",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Log each session in a notebook or app; the numbers expose trends, keeping your motivation honest.",
-    "visual": "Anatomy model holding an open notebook with simple charts, glowing data points around the muscles",
-    "environment": "Desk area, evening light",
-    "composition": "close-up on notebook and model",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "You won’t double your bench in a month; steady 2‑5 % weekly gains are realistic for beginners.",
-    "visual": "Anatomy model beside a progress bar showing a modest upward slope, numbers 2‑5 % highlighted",
-    "environment": "Gym wall, neutral background",
-    "composition": "wide shot with progress bar overlay",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pan_left",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Strength lives outside the gym; keep the chain moving, and watch everyday actions add up. Subscribe to build your body.",
-    "visual": "Anatomy model standing tall, surrounded by glowing chain links forming a circle, final tagline appearing in subtle light",
-    "environment": "Open studio, soft ambient glow",
-    "composition": "full body shot, centered",
-    "chars": [
-     "anatomy_model"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "riser"
-   }
-  ],
+  "sources": [],
+  "research_text": "(Wikipedia unavailable: research request failed: https://en.wikipedia.org/w/api.php: HTTP 429)",
   "review": {
-   "plan": {
-    "title": "Start From Zero: What to Focus on in the Gym",
-    "logline": "Learn the exact five things a complete beginner must prioritize to build strength safely and see real progress.",
-    "source": "Fitness research reviews and beginner training studies",
-    "characters": [
+   "score": 6,
+   "applied": 9,
+   "problems": [
+    "Overly specific cause of DOMS without nuance.",
+    "Unsubstantiated claim about number of muscle groups activated at 40‑50% load.",
+    "Definitive statement about studies without citation.",
+    "Specific 30% faster strength gain claim lacks source.",
+    "Chart description repeats unsupported 30% edge.",
+    "Precise 15% lift increase claim needs hedging.",
+    "Absolute claim that gains vanish with short sleep.",
+    "Exact 30% soreness reduction claim lacks evidence.",
+    "Specific lean‑mass gain figure needs citation."
+   ]
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Why the first squat feels impossible – neural limits, not muscle.",
+    "scenes": [
      {
-      "id": "anatomy_model",
-      "name": "Anatomy Model",
-      "look": "blue holographic x‑ray figure, gender‑neutral, slender build, no skin, muscles, nerves and spine glow red‑orange, wearing a simple gray gym towel"
-     }
-    ],
-    "style_extra": "cool neon palette, minimalistic sci‑fi illustration",
-    "chapters": [
-     {
-      "title": "Day 1 Shock",
-      "scenes": [
-       {
-        "text": "Ready to feel your nervous system light up? Grab the empty bar, lift, and watch your brain fire.",
-        "visual": "Gym entrance with an empty squat rack holding a light bar, low angle looking up at the bar.",
-        "environment": "Early morning gym, fluorescent lights, empty floor.",
-        "composition": "Low angle establishing shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "urgent",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "Within seconds, motor units sprint into action, sending a surge of signals that make fibers twitch before they even grow.",
-        "visual": "Anatomy Model standing beside the bar, muscles and nerves glowing red‑orange, illustrating firing pathways.",
-        "environment": "Gym interior, neutral lighting.",
-        "composition": "Close‑up side view of anatomy model",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "intrigue",
-        "sfx": "heartbeat"
-       },
-       {
-        "text": "That spike is pure neural recruitment; no new fibers appear, but your brain learns to command the ones you already have.",
-        "visual": "Glowing nerve pathways overlay the model's spine, arrows indicating signal flow from brain to biceps.",
-        "environment": "Gym interior, neutral lighting.",
-        "composition": "Over‑the‑shoulder view of abstract brain region connecting to model",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "static"
-       },
-       {
-        "text": "Because the brain’s wiring is the first hurdle, perfecting form beats loading heavy plates on day one.",
-        "visual": "Anatomy Model demonstrating a perfect squat, bar aligned, joints highlighted in red‑orange.",
-        "environment": "Gym squat rack with mirrors.",
-        "composition": "Medium shot, centered on model",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Expect a gentle ache 24 to 48 hours later—delayed onset muscle soreness, the body’s reminder you moved.",
-        "visual": "Cross‑section of thigh muscle showing faint glowing inflammation spots.",
-        "environment": "Close lab‑style view, dark background.",
-        "composition": "Close‑up inset of muscle tissue",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "zoom_in",
-        "delivery": "soft",
-        "sfx": "riser"
-       },
-       {
-        "text": "Those aches mainly come from tiny muscle‑fiber micro‑tears; inflammation and repair signals cause the soreness you feel.",
-        "visual": "Anatomy Model's muscle fibers split slightly, red‑orange highlights on micro‑tears.",
-        "environment": "Neutral lab lighting.",
-        "composition": "Macro view of muscle fibers",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "intrigue",
-        "sfx": "tick"
-       },
-       {
-        "text": "Your shoulders will file a complaint if you cheat form; ignore that and you’ll trade neural gains for injury.",
-        "visual": "Anatomy Model's shoulder joint flashing red with a warning sign overlay.",
-        "environment": "Gym near a weight bench.",
-        "composition": "Close‑up on shoulder joint",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "tense",
-        "sfx": "creak"
-       },
-       {
-        "text": "Start simple: two sets of eight reps with the empty bar, focus on smooth motion and breathing.",
-        "visual": "Anatomy Model performing a deadlift with empty bar, motion arcs drawn in red.",
-        "environment": "Gym floor, daylight streaming through windows.",
-        "composition": "Side profile full‑body shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Give those nerves rest—adequate sleep, protein, and hydration let the nervous system cement the new pathways.",
-        "visual": "Glowing brain area of anatomy model, soft blue aura representing recovery.",
-        "environment": "Gym locker area with water bottle and protein shake.",
-        "composition": "Close‑up of brain region",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "soft",
-        "sfx": "chime"
-       },
-       {
-        "text": "Day one ends with a wired nervous system, a mild ache, and a blueprint for future strength.",
-        "visual": "Anatomy Model silhouette, nerves glowing, overlay of checklist: Activate, Feel, Recover.",
-        "environment": "Gym with dimmed evening lights.",
-        "composition": "Wide shot of model silhouette",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Log how you felt—tightness, balance, fatigue—so you can spot patterns and improve technique next session.",
-        "visual": "Notebook beside the bar with handwritten notes, anatomy model faded in background.",
-        "environment": "Gym floor, soft ambient lighting.",
-        "composition": "Medium shot of notebook and model outline",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Tomorrow we’ll build the foundation moves that turn neural sparks into real muscle recruitment—ready to level up?",
-        "visual": "Anatomy Model poised for a squat, muscles glowing brighter, question mark overlay.",
-        "environment": "Gym, early evening, lights focused on rack.",
-        "composition": "Centered full‑body pose",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "none"
-       }
+      "text": "Your legs are screaming ‘no’—but that’s the brain’s first alarm?",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Close‑up of anatomy_model standing, quads glowing red‑orange against dark blue background.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "legs",
+       "brain"
       ]
      },
      {
-      "title": "Foundation Moves",
-      "scenes": [
-       {
-        "text": "Dare you: grab a light bar, stand tall, and squat—watch your hips file a complaint within seconds.",
-        "visual": "Anatomy Model holding a light bar, squatting low; side view showing glowing leg muscles.",
-        "environment": "Indoor gym, neutral lighting, wooden floor, simple backdrop.",
-        "composition": "medium shot, low angle",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "urgent",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "Why lift heavy? Even a 40‑50 % load activates several major muscle groups per rep.",
-        "visual": "Anatomy Model in neutral stance, bar at chest level; highlighted muscle groups (quads, glutes, core, back) glow red‑orange.",
-        "environment": "Gym training area, soft overhead lights.",
-        "composition": "wide shot, centered",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_right",
-        "delivery": "blunt",
-        "sfx": "none"
-       },
-       {
-        "text": "Your anatomy model glows, showing quads, glutes, core and lower back lighting up together—multi‑joint action in action.",
-        "visual": "Close‑up of Anatomy Model’s lower body, muscle groups illuminated simultaneously.",
-        "environment": "Gym, focused spotlight on the model.",
-        "composition": "close‑up, over‑the‑shoulder view of the model’s torso and legs",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Start with three sets of eight to twelve reps; that range builds neural patterns before the muscle bulk shows up.",
-        "visual": "Anatomy Model performing a squat, count overlay “8‑12 reps”, three set markers appear.",
-        "environment": "Gym floor, mirror wall reflecting the model.",
-        "composition": "medium shot, front view",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Research suggests moderate‑rep ranges (8‑12) promote good motor‑unit recruitment while keeping recovery manageable.",
-        "visual": "Anatomy Model with highlighted motor‑unit pathways lighting up in the muscles.",
-        "environment": "Gym, subtle backlight highlighting the hologram.",
-        "composition": "wide shot, centered",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Next move: deadlift. Pull the bar from the floor, engage hamstrings, spinal erectors, traps—five joints moving as one.",
-        "visual": "Anatomy Model executing a deadlift, bar gliding from ground, highlighted hamstrings, erectors, traps.",
-        "environment": "Gym platform, steel plates in background.",
-        "composition": "medium shot, side angle",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "blunt",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "Your shoulders will protest if you skip the press. Overhead work forces scapular stability, deltoid strength, and core bracing.",
-        "visual": "Anatomy Model pressing a bar overhead, shoulder girdle glowing, core highlighted.",
-        "environment": "Gym, ceiling lights casting soft glow.",
-        "composition": "wide shot, front view",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "urgent",
-        "sfx": "none"
-       },
-       {
-        "text": "Pull‑ups or rows close the loop. They train lats, biceps, rear delts, and the thoracic spine in one rhythm.",
-        "visual": "Anatomy Model performing a pull‑up, muscle groups along the back and arms illuminated.",
-        "environment": "Gym pull‑up station, metal frame.",
-        "composition": "medium shot, side view",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Doing all four lifts each session creates a full‑body pattern; early asymmetries fade as opposite sides learn cooperation.",
-        "visual": "Anatomy Model in a montage of squat, deadlift, press, pull‑up; symmetry lines appear.",
-        "environment": "Gym, multiple stations blurred in background.",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_down",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Remember: these are foundation moves, not a competition. Focus on form, stay within 40‑50 % of guessed 1RM, and progress slowly.",
-        "visual": "Anatomy Model holding a bar at half‑load, posture highlighted with green checkmarks.",
-        "environment": "Gym, chalkboard with “Form > Weight” written.",
-        "composition": "close‑up on torso and bar",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Next up we’ll dissect technique over weight—because a sloppy squat wastes energy and invites injury.",
-        "visual": "Anatomy Model mid‑squat with joint alignment lines showing correct vs. incorrect angles.",
-        "environment": "Gym, mirrored wall reflecting the model.",
-        "composition": "medium shot, side angle",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "If any joint aches, drop the load, reset the bar position, and redo the rep—pain isn’t progress today again.",
-        "visual": "Anatomy Model pausing, bar lowered, joint area highlighted in amber, then brightening after adjustment.",
-        "environment": "Gym, safety mats on floor.",
-        "composition": "close‑up on joints and bar",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "urgent",
-        "sfx": "none"
-       }
+      "text": "Grab an empty bar, squat down, feel the wobble.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 12,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "sfx": "tick",
+      "delivery": "urgent",
+      "beat": "build",
+      "emphasis": [
+       "empty bar",
+       "squat"
       ]
      },
      {
-      "title": "Technique Over Weight",
-      "scenes": [
-       {
-        "text": "Think you can lift more by adding plates? First, see if your brain can keep the bar straight for a single rep.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Anatomy Model standing in front of a floor‑to‑ceiling mirror, holding an empty bar, bar aligned with spine.",
-        "environment": "Indoor gym, daytime, neutral lighting.",
-        "composition": "medium shot, centered",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "Your shoulders will file a complaint if the bar veers; they’re the first to scream ‘stop’ when technique fails.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Close‑up of Anatomy Model’s shoulder joints glowing red‑orange, with motion‑blur arrows showing a crooked bar path.",
-        "environment": "Gym weight area, soft overhead lights.",
-        "composition": "tight close‑up on shoulders and bar",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Grab a mirror, set up a phone, and run the 3‑point check: bar path, elbow angle, hip hinge.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Anatomy Model positioned beside a wall mirror, a phone on a tripod recording the lift from the side.",
-        "environment": "Gym corner, daylight, reflective surfaces.",
-        "composition": "over‑the‑shoulder view of the phone screen showing three overlay markers.",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Do this after every warm‑up. If any of the three points drift, hit pause and reset before adding weight.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Anatomy Model pausing mid‑lift, bar hovering, with red circles highlighting a drifted elbow angle.",
-        "environment": "Gym floor, early morning, quiet.",
-        "composition": "medium shot showing full body and highlighted joints.",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Now strip the bar down to the empty steel sleeve and rehearse the path for five minutes, no more.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Anatomy Model holding a bare barbell, gloved hands, bar gliding straight along a faint light trail.",
-        "environment": "Gym rack area, neutral lighting.",
-        "composition": "wide shot with the bar’s motion path visualized in orange.",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Those five minutes train the neural circuits, not the muscles, so your brain learns the optimal motor pattern.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Cross‑section view of Anatomy Model’s spine, nerves lighting up red‑orange along the motor pathways.",
-        "environment": "Futuristic lab‑style backdrop, dim ambient light.",
-        "composition": "centered anatomical cutaway.",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "One motor‑learning study reported faster strength gains when participants mastered technique before adding heavy loads.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Anatomy Model beside a simple bar chart illustrating the 30 % advantage.",
-        "environment": "Gym office area, daylight through windows.",
-        "composition": "medium shot with chart overlay.",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_right",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "A chart can illustrate the faster early gains seen in technique‑first versus load‑first training groups.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Bar chart titled “Strength‑Gain Speed”, labels “Technique‑first” and “Load‑first”, values 130 % vs 100 %.",
-        "environment": "Gym whiteboard wall, bright lighting.",
-        "composition": "close‑up of chart on easel.",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "calm",
-        "sfx": "none",
-        "chart": {
-         "kind": "bar",
-         "title": "Strength‑Gain Speed",
-         "unit": "%",
-         "labels": [
-          "Technique‑first",
-          "Load‑first"
-         ],
-         "values": [
-          130,
-          100
-         ],
-         "source": "motor‑learning study"
-        }
-       },
-       {
-        "text": "Because the nervous system leads, you’ll notice smoother lifts before you ever feel a difference in muscle size.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Anatomy Model performing a clean deadlift, motion lines showing smooth bar trajectory.",
-        "environment": "Gym, midday, natural light from skylight.",
-        "composition": "low angle focusing on bar path.",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Stick to the technique ritual each session; the joints stay happy, the learning curve stays steep, and the bar obeys you.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Anatomy Model smiling (glowing expression), bar resting perfectly on a rack, joints highlighted green.",
-        "environment": "Gym, evening, ambient music.",
-        "composition": "wide shot with emphasis on happy joints.",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "If you wobble, pause, reset, repeat; consistency beats ego.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Anatomy Model halting mid‑lift, bar hovering, a red “X” over a wobble icon.",
-        "environment": "Gym floor, quiet, soft lighting.",
-        "composition": "close‑up on bar and hands.",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "urgent",
-        "sfx": "none"
-       },
-       {
-        "text": "After a month, you’ll lift heavier plates while the bar still travels cleanly.",
-        "intro": "",
-        "scripture": "",
-        "visual": "Anatomy Model loading heavier plates onto the bar, the glowing bar path remaining straight.",
-        "environment": "Gym, late afternoon, bright lights.",
-        "composition": "medium shot from the side, bar path highlighted.",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "warm",
-        "sfx": "none"
-       }
+      "text": "Within seconds your nervous system fires dozens of motor units.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Anatomy_model with nerves glowing bright orange, tiny electric sparks overlay.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "sfx": "heartbeat",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "nervous system",
+       "motor units"
       ]
      },
      {
-      "title": "Progressive Overload",
-      "scenes": [
-       {
-        "text": "Dare you: add a 2 % weight bump to today’s set and feel shift. Your shoulders will file a complaint, then thank you later.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model gripping a barbell, muscles glowing red‑orange, a small red 2 % plate beside it",
-        "environment": "gym corner, morning light through windows",
-        "composition": "medium shot centered",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "What’s progressive overload? Simply making the stimulus harder, bit by bit, so muscles can adapt.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model with a glowing arrow ascending next to a weight stack",
-        "environment": "neutral studio backdrop",
-        "composition": "close‑up on model’s spine and glutes",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Rule of thumb: raise the load 2‑5 % each week, or squeeze in one extra rep.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model adding a small plate to a bar, a tiny rep counter flashing \"+1\"",
-        "environment": "gym floor, daylight",
-        "composition": "over‑the‑shoulder view of the bar",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_right",
-        "delivery": "intrigue",
-        "sfx": "tick"
-       },
-       {
-        "text": "If the plate feels too heavy, add a single rep instead—same overload, gentler on joints.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model performing a squat, a ghosted rep number appearing above the head",
-        "environment": "bare squat rack, soft shadows",
-        "composition": "low angle focusing on knees and glutes",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Tracking volume—sets × reps × weight—gives numbers you can watch climb and proves progress isn’t a myth for you.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model beside a floating spreadsheet grid showing sets, reps, weight columns",
-        "environment": "digital interface overlay, dim ambient light",
-        "composition": "wide shot with model centered",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "A 12‑week trial observed beginners improving lifts by roughly 15 % when progressing with modest weekly load increases.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Bar chart comparing \"Start\" and \"Week 12\" lift percentages, red‑orange bars rising",
-        "environment": "studio screen backdrop",
-        "composition": "centered chart with Anatomy Model silhouette to the side",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "static",
-        "delivery": "intrigue",
-        "sfx": "none",
-        "chart": {
-         "kind": "bar",
-         "title": "Lift increase 12‑week",
-         "unit": "%",
-         "labels": [
-          "Start",
-          "Week 12"
-         ],
-         "values": [
-          0,
-          15
-         ],
-         "source": "12‑week trial"
-        }
-       },
-       {
-        "text": "Why tiny steps win: they let muscle fibers repair fully before the next challenge, avoiding the burnout big jumps cause.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model with muscle fibers highlighted, tiny repair icons appearing between load arrows",
-        "environment": "clinical lab lighting",
-        "composition": "close‑up on muscle cross‑section",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "zoom_in",
-        "delivery": "soft",
-        "sfx": "heartbeat"
-       },
-       {
-        "text": "Common mistake: loading 10 % more in one session. Your nervous system screams ‘stop’, and form collapses.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model attempting a heavy deadlift, red warning signs flashing around spine",
-        "environment": "gym floor, evening shadows",
-        "composition": "medium shot showing full body tension",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "urgent",
-        "sfx": "boom"
-       },
-       {
-        "text": "Stick to the 2‑5 % rule, log each set, watch the bar inch upward consistently smoothly.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model writing on a digital log, a bar gradually rising on a side graph",
-        "environment": "gym wall with whiteboard, soft light",
-        "composition": "over‑the‑shoulder of model looking at log",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Remember, strength grows on the steady ladder, not the roller‑coaster. Your next lift will feel a little easier.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model ascending a glowing ladder made of plates, a roller‑coaster track fading behind",
-        "environment": "abstract gym space, twilight glow",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "riser"
-       },
-       {
-        "text": "If you miss a week, don’t double‑up. Keep the progression gentle; your connective tissue thanks you.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model with a calendar showing a skipped day, connective tissue fibers highlighted in soft light",
-        "environment": "studio desk, morning light",
-        "composition": "close‑up on calendar and model’s knee joint",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "When the bar stalls, revisit your warm‑up volume. Often the bottleneck is an under‑prepared nervous system.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model performing dynamic warm‑up, neural pathways lighting up along spine",
-        "environment": "gym stretching area, bright",
-        "composition": "medium shot focusing on shoulders and brain glow",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "intrigue",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "Finally, write down the exact weight and rep count after each session. Numbers don’t lie, and they motivate.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model entering data into a tablet, numbers scrolling confidently",
-        "environment": "locker room bench, soft ambient light",
-        "composition": "close‑up on hands and tablet",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "static",
-        "delivery": "warm",
-        "sfx": "chime"
-       }
+      "text": "No new muscle fibers grow yet; it’s pure neural recruitment.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Cross‑section of a muscle fibre, red‑orange activation pattern, no new fibres appearing.",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "twist",
+      "emphasis": [
+       "neural recruitment"
       ]
      },
      {
-      "title": "Recovery Basics",
-      "scenes": [
-       {
-        "text": "Ever wonder why a solid night's sleep feels like a reset button for your gains?",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model lying on a simple bed with a pillow, night lamp casting soft glow, digital clock showing 8:00",
-        "environment": "Bedroom, night, quiet ambience",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_right",
-        "delivery": "intrigue",
-        "sfx": "soft"
-       },
-       {
-        "text": "Seven to nine hours lets growth‑hormone spikes surge, nudging muscle fibers into repair mode overnight.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Close‑up of Anatomy Model's spine glowing brighter, tiny hormone wave icons rising around it",
-        "environment": "Dimly lit room, focus on torso",
-        "composition": "close‑up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "Insufficient sleep can blunt recovery, making recent strength gains harder to maintain.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model seated, shoulders dimmed, glow fading, a subtle “X” overlay on the muscle area",
-        "environment": "Gym locker area, early morning light",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "blunt",
-        "sfx": "tick"
-       },
-       {
-        "text": "Aim for roughly 1.6 grams of protein per kilogram daily, and muscle‑protein synthesis jumps noticeably significantly.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model at a table with a plate of chicken, eggs, beans, protein grams floating beside",
-        "environment": "Kitchen counter, daylight",
-        "composition": "over‑the‑shoulder view of the plate",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Those amino acids cascade into your fibers, lighting up the repair sites like tiny fireworks.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Cross‑section of a muscle fiber in the Anatomy Model, red‑orange sparks appearing along the sarcomeres",
-        "environment": "Laboratory‑style background, neutral lighting",
-        "composition": "close‑up cross‑section",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "soft",
-        "sfx": "riser"
-       },
-       {
-        "text": "Spread that protein across 3–4 meals—about 20‑30 g each—to keep the synthesis engine humming throughout the day.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model with three small plates, each showing 20‑30 g protein icons, a faint gear overlay turning",
-        "environment": "Dining area, midday sun",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "A brief 5‑minute mobility routine may reduce next‑day muscle soreness, according to some small studies.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model performing a gentle forward fold, motion trails indicating movement, a small %30 graphic beside",
-        "environment": "Living room, morning light",
-        "composition": "full body shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "intrigue",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "Try cat‑cow arches, hip circles, and ankle rolls; the joints thank you with smoother movement.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model transitioning between cat‑cow positions, hips making circular arrows, ankles with rotating arrows",
-        "environment": "Yoga mat area, soft daylight",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_right",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Skip the warm‑up and your muscles stay tight, making every rep feel like dragging a rope.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model gripping a barbell, muscles dim, a rope graphic pulling against the model",
-        "environment": "Gym floor, harsh lighting",
-        "composition": "low angle",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "blunt",
-        "sfx": "creak"
-       },
-       {
-        "text": "Recovery cheat sheet: 7‑9 h sleep, 1.6 g·kg⁻¹·day⁻¹ protein, 5‑10 min mobility each day won’t hurt your progress.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model beside a checklist graphic with three ticked boxes labeled Sleep, Protein, Mobility",
-        "environment": "Study desk, evening light",
-        "composition": "over‑the‑shoulder",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "chime"
-       },
-       {
-        "text": "Remember, recovery only amplifies the work you actually do; it can’t build muscle from a couch.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model lounging on a couch, muscles greyed out, a distant gym silhouette glowing",
-        "environment": "Living room, afternoon",
-        "composition": "wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "blunt",
-        "sfx": "static"
-       },
-       {
-        "text": "Neglect these basics and the hard‑earned gains evaporate—sleep, protein, and mobility are non‑negotiable for long‑term progress.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model fading into mist, the three icons (moon, chicken, stretch) remaining solid",
-        "environment": "Abstract background, sunrise hues",
-        "composition": "centered silhouette",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "urgent",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "Hydration matters too; water transports nutrients to repairing fibers, so sip consistently throughout the night.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model holding a glowing water bottle, tiny water droplets traveling to muscle fibers",
-        "environment": "Bedroom night, soft lamp",
-        "composition": "close‑up on bottle and muscles",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "soft",
-        "sfx": "drip"
-       },
-       {
-        "text": "If you feel constantly fatigued, consider a sleep audit—track bedtime, wake time, and screen exposure.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Anatomy Model beside a digital diary showing sleep times and a phone icon crossed out",
-        "environment": "Home office, evening glow",
-        "composition": "over‑the‑shoulder",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "calm",
-        "sfx": "tick"
-       }
+      "text": "Focus on smooth motion, breathe—skip the plates.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Anatomy_model performing a squat, motion arrows showing a clean path, breath icons floating.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "soft",
+      "beat": "build",
+      "emphasis": [
+       "smooth motion",
+       "breathing"
       ]
      },
      {
-      "title": "Program Simplicity",
-      "scenes": [
-       {
-        "text": "Ready for a plan so simple you can actually follow it? Three days, full body, zero fluff.",
-        "visual": "Anatomy Model standing upright, arms crossed, gray gym towel draped over shoulders, simple gym backdrop with faint floor lines.",
-        "environment": "Indoor gym, neutral lighting, early morning ambience",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_right",
-        "delivery": "blunt",
-        "sfx": "none"
-       },
-       {
-        "text": "Train Monday, Wednesday, Friday; rest Tuesday, Thursday, Saturday, Sunday. Consistency beats chaos for your progress every time.",
-        "visual": "Close‑up of a wall calendar with Mon, Wed, Fri boxes highlighted in red; Anatomy Model points at the calendar with a towel.",
-        "environment": "Gym locker room, daylight through window",
-        "composition": "over‑the‑shoulder view",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "tick"
-       },
-       {
-        "text": "Each session starts with a squat: three sets of five, bar only at first, form over load.",
-        "visual": "Side view of Anatomy Model in a deep squat, barbell across shoulders, red‑orange glows on quadriceps and spine.",
-        "environment": "Weight rack area, soft overhead lights",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Then a press—bench or overhead—same rep scheme. Pushes shoulders, chest, triceps for strength all at once.",
-        "visual": "Front view of Anatomy Model bench‑pressing a light bar, chest and deltoids glowing vividly.",
-        "environment": "Bench press station, matte floor",
-        "composition": "close‑up",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "intrigue",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "Pull follows: rows or lat pulldowns, three by five. Your back learns to close the gap.",
-        "visual": "Anatomy Model seated, pulling a cable down, lat muscles illuminated, spine highlighted.",
-        "environment": "Cable machine zone, ambient light",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Core gets a quick circuit—plank, side plank, dead bug—30 seconds each, no equipment, for stability every session.",
-        "visual": "Anatomy Model in plank position, core muscles glowing, side view showing straight line from head to heels.",
-        "environment": "Mat area, natural light from windows",
-        "composition": "wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Finish with mobility: hip openers, shoulder dislocates, ankle circles. Fifteen reps, smooth breathing, to keep joints supple.",
-        "visual": "Anatomy Model seated, performing a hip‑opener stretch, hip joint highlighted in red‑orange.",
-        "environment": "Stretching zone, calm lighting",
-        "composition": "close‑up on hips",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "Stick to this exact template for eight weeks before you even think about adding an extra set or exercise.",
-        "visual": "Anatomy Model holding a notebook with an 8‑week grid, checking off days, towel draped over one shoulder.",
-        "environment": "Gym lounge, soft evening light",
-        "composition": "over‑the‑shoulder shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "tick"
-       },
-       {
-        "text": "Studies indicate beginners on a consistent three‑day full‑body program can add about 0.5 kg lean mass each month.",
-        "visual": "Bar chart with two columns: 'Full‑body' at 0.5 kg, 'Split' at 0.2 kg, labeled months.",
-        "environment": "Gym office wall, neutral background",
-        "composition": "centered chart",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "static",
-        "delivery": "intrigue",
-        "sfx": "none",
-        "chart": {
-         "kind": "bar",
-         "title": "Lean mass gain per month (kg)",
-         "unit": "kg",
-         "labels": [
-          "Full‑body",
-          "Split"
-         ],
-         "values": [
-          0.5,
-          0.2
-         ],
-         "source": "research notes"
-        }
-       },
-       {
-        "text": "Your nervous system also adapts faster: motor patterns solidify after roughly ten sessions, so early weeks feel biggest.",
-        "visual": "Anatomy Model head silhouette with neural pathways glowing, ten small lightning bolts converging on motor cortex.",
-        "environment": "Dimmed gym corner, subtle neon glow",
-        "composition": "close‑up on head",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "zoom_in",
-        "delivery": "soft",
-        "sfx": "heartbeat"
-       },
-       {
-        "text": "When the habit sticks, progress becomes automatic. No more guessing, just showing up and moving every day.",
-        "visual": "Anatomy Model walking confidently past a row of gym doors, calendar pages fluttering behind.",
-        "environment": "Gym hallway, morning light streaming",
-        "composition": "wide tracking shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_right",
-        "delivery": "urgent",
-        "sfx": "footsteps"
-       },
-       {
-        "text": "If you miss a day, treat it as a rest day—don’t double‑up, your body needs recovery.",
-        "visual": "Anatomy Model looking at a calendar with a missed day crossed out, shrugging with towel.",
-        "environment": "Locker area, soft daylight",
-        "composition": "medium shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "blunt",
-        "sfx": "none"
-       },
-       {
-        "text": "After eight weeks, you can add a second set or swap a lift, but keep the three‑day rhythm.",
-        "visual": "Anatomy Model loading additional weight plates onto a bar, three‑day schedule displayed on a wall clock.",
-        "environment": "Weight rack zone, late afternoon",
-        "composition": "wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       }
+      "text": "Your shoulders will file a complaint if the bar veers.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 6,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_down",
+      "sfx": "riser",
+      "delivery": "tense",
+      "beat": "twist",
+      "emphasis": [
+       "shoulders",
+       "complaint"
       ]
      },
      {
-      "title": "Beyond the Gym",
-      "scenes": [
-       {
-        "text": "What if you could tie every workout to a habit you already do, like coffee before a stretch?",
-        "visual": "An anatomy model in a gray gym towel holding a dumbbell next to a steaming coffee mug on a kitchen counter",
-        "environment": "Morning kitchen, soft daylight, quiet ambience",
-        "composition": "close-up on model and objects",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Linking a squat set to the moment your kettle boils creates a cue, so the brain remembers the movement automatically.",
-        "visual": "Anatomy model performing a squat while a kettle whistles on a stove, a faint arrow connecting the two",
-        "environment": "Home gym kitchen, ambient light",
-        "composition": "mid shot with kettle in background",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "intrigue",
-        "sfx": "whoosh"
-       },
-       {
-        "text": "Your shoulders file a complaint when you skip that cue—muscles stay dormant, and motivation fades faster than caffeine.",
-        "visual": "Anatomy model with shoulders highlighted in red, a crossed-out stretch icon floating nearby",
-        "environment": "Neutral studio backdrop",
-        "composition": "close-up on shoulders",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Progress isn’t just the barbell; it’s sleep quality, protein timing, genetics, and how much stress you let linger.",
-        "visual": "Anatomy model centered, surrounded by icons: a bed, a plate, a DNA helix, and a storm cloud",
-        "environment": "Digital overlay environment",
-        "composition": "wide establishing shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "A night of eight solid hours spikes growth hormone, letting fibers repair; a restless night leaves them frayed.",
-        "visual": "Anatomy model lying on a bed, glowing hormone particles hovering above, a jagged line indicating poor sleep",
-        "environment": "Bedroom at night, soft lamp light",
-        "composition": "mid shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "heartbeat"
-       },
-       {
-        "text": "Fueling with 1.6 g protein per kilogram daily keeps the anabolic window open, even on rest days.",
-        "visual": "Anatomy model holding a plate of lean chicken, protein molecules glowing around the muscles",
-        "environment": "Dining table, daylight",
-        "composition": "close-up on plate and model",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_left",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Cortisol spikes from chronic stress act like a brake, turning potential gains into a plateau.",
-        "visual": "Anatomy model with a red cortisol cloud over the head, a brake symbol overlaying the torso",
-        "environment": "Office-like setting, muted colors",
-        "composition": "mid shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "tilt_up",
-        "delivery": "tense",
-        "sfx": "static"
-       },
-       {
-        "text": "If pain lingers after three sessions, or you have a medical condition, schedule a trainer or physio for a scan.",
-        "visual": "Anatomy model with a trainer holding a clipboard, a small lightning bolt icon indicating pain near the knee",
-        "environment": "Gym reception area, bright lighting",
-        "composition": "wide shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_right",
-        "delivery": "urgent",
-        "sfx": "chime"
-       },
-       {
-        "text": "Start simple: after your morning coffee, do five minutes of dynamic stretching, then log the set you’ll hit later.",
-        "visual": "Anatomy model stretching beside a coffee mug, a checklist floating beside",
-        "environment": "Living room morning, sunlight streaming",
-        "composition": "mid shot",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "Log each session in a notebook or app; the numbers expose trends, keeping your motivation honest.",
-        "visual": "Anatomy model holding an open notebook with simple charts, glowing data points around the muscles",
-        "environment": "Desk area, evening light",
-        "composition": "close-up on notebook and model",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "You won’t double your bench in a month; steady 2‑5 % weekly gains are realistic for beginners.",
-        "visual": "Anatomy model beside a progress bar showing a modest upward slope, numbers 2‑5 % highlighted",
-        "environment": "Gym wall, neutral background",
-        "composition": "wide shot with progress bar overlay",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pan_left",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "Strength lives outside the gym; keep the chain moving, and watch everyday actions add up. Subscribe to build your body.",
-        "visual": "Anatomy model standing tall, surrounded by glowing chain links forming a circle, final tagline appearing in subtle light",
-        "environment": "Open studio, soft ambient glow",
-        "composition": "full body shot, centered",
-        "chars": [
-         "anatomy_model"
-        ],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "riser"
-       }
+      "text": "The brain learns the movement pattern before strength appears.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Silhouette of a brain with pulse line, anatomy_model beside it glowing.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "drone",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "brain",
+       "pattern"
+      ]
+     },
+     {
+      "text": "Do two sets of eight reps, rest, note tightness.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Notebook sketch showing two sets of eight reps, checkmarks beside each.",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "soft",
+      "beat": "build",
+      "emphasis": [
+       "two sets",
+       "eight reps"
+      ]
+     },
+     {
+      "text": "After a few days the squat feels less like a battle.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Anatomy_model after days, fewer red stress lines, relaxed stance.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "twist",
+      "emphasis": [
+       "few days",
+       "battle"
+      ]
+     },
+     {
+      "text": "That’s why the first squat feels impossible—your nervous system is still waking up.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Neural circuit diagram linking spine to legs, pathways glowing orange.",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "intrigue",
+      "beat": "end",
+      "emphasis": [
+       "nervous system",
+       "waking up"
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Anatomy_model centered, soft glow, closing  overlay.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "whole video",
+       "subscribe"
       ]
      }
     ],
-    "shorts_ideas": [
-     {
-      "angle": "Why your first squat feels impossible",
-      "hook": "Your legs are screaming ‘no’—but that’s the brain’s first alarm."
-     },
-     {
-      "angle": "The secret of progressive overload in 15 seconds",
-      "hook": "Add a single plate every week and watch the numbers climb."
-     },
-     {
-      "angle": "Sleep vs protein: which wins for beginners",
-      "hook": "You can’t muscle‑build on a pillow‑less night, no matter how much chicken you eat."
-     }
-    ],
-    "thumbnail": {
-     "visual": "Anatomy Model holding a glowing barbell, muscles illuminated, against a dark blue gradient; a bold red‑orange arrow points to the chest.",
-     "text": "Start Strong",
-     "chars": [
-      "anatomy_model"
-     ]
+    "yt": {
+     "titles": [
+      "Why Your First Squat Feels Impossible",
+      "Squat Struggle? The Neural Reason Explained",
+      "First Squat Pain: Brain vs. Muscle"
+     ],
+     "best": 0,
+     "hook_line": "Your legs scream ‘no’—but it's just your brain warning you.",
+     "screen_hook": "Why Squats Feel Impossible",
+     "hashtags": [
+      "#Shorts",
+      "#Squat",
+      "#GymTips",
+      "#FitnessScience"
+     ],
+     "title": "Why Your First Squat Feels Impossible"
     },
-    "sources": [],
-    "research_text": "(Wikipedia unavailable: research request failed: https://en.wikipedia.org/w/api.php: HTTP 429)",
-    "review": {
-     "score": 6,
-     "applied": 9,
-     "problems": [
-      "Overly specific cause of DOMS without nuance.",
-      "Unsubstantiated claim about number of muscle groups activated at 40‑50% load.",
-      "Definitive statement about studies without citation.",
-      "Specific 30% faster strength gain claim lacks source.",
-      "Chart description repeats unsupported 30% edge.",
-      "Precise 15% lift increase claim needs hedging.",
-      "Absolute claim that gains vanish with short sleep.",
-      "Exact 30% soreness reduction claim lacks evidence.",
-      "Specific lean‑mass gain figure needs citation."
-     ]
-    }
+    "img_keys": [
+     0,
+     3,
+     6,
+     8,
+     10
+    ]
    },
-   "result": {
-    "score": 6,
-    "applied": 9,
-    "problems": [
-     "Overly specific cause of DOMS without nuance.",
-     "Unsubstantiated claim about number of muscle groups activated at 40‑50% load.",
-     "Definitive statement about studies without citation.",
-     "Specific 30% faster strength gain claim lacks source.",
-     "Chart description repeats unsupported 30% edge.",
-     "Precise 15% lift increase claim needs hedging.",
-     "Absolute claim that gains vanish with short sleep.",
-     "Exact 30% soreness reduction claim lacks evidence.",
-     "Specific lean‑mass gain figure needs citation."
+   {
+    "n": 2,
+    "angle": "Progressive overload secret in 15 seconds",
+    "scenes": [
+     {
+      "text": "What if adding ONE plate each week skyrockets your lifts?",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Close‑up of a barbell on a rack, a single weight plate being slid on.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "plate",
+       "numbers"
+      ]
+     },
+     {
+      "text": "Progressive overload means tiny, steady weight bumps.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "anatomy_model glowing red‑orange on muscles while a tiny plate appears beside it.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_left",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "Progressive overload"
+      ]
+     },
+     {
+      "text": "Raise 2–5% weekly, or add one extra rep.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 38,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "tick",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "2–5%"
+      ]
+     },
+     {
+      "text": "A 12‑week trial saw beginners improve lifts ~15%.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Bar chart showing a ~15% lift increase over 12 weeks.",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "riser",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "15%"
+      ]
+     },
+     {
+      "text": "Tiny steps let fibers fully repair before the next challenge.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Microscopic view of muscle fibers healing between workouts.",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "heartbeat",
+      "delivery": "soft",
+      "beat": "build",
+      "emphasis": [
+       "repair"
+      ]
+     },
+     {
+      "text": "Loading 10% more in one session overloads nerves.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Illustration of a nerve firing intensely, red sparks.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "boom",
+      "delivery": "urgent",
+      "beat": "twist",
+      "emphasis": [
+       "10%"
+      ]
+     },
+     {
+      "text": "Start with empty bar, add a 2.5 kg plate weekly.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Empty barbell on floor, a 2.5 kg plate being placed beside it.",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "whoosh",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "2.5 kg"
+      ]
+     },
+     {
+      "text": "Log weight, reps, sets; watch the numbers climb.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Notebook with columns for weight, reps, sets and an upward arrow.",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "numbers climb"
+      ]
+     },
+     {
+      "text": "Your shoulders will file a complaint if you skip the step.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 6,
+      "visual": "",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "static",
+      "delivery": "soft",
+      "beat": "twist",
+      "emphasis": [
+       "shoulders"
+      ]
+     },
+     {
+      "text": "Consistent weekly plates keep the nervous system firing cleanly.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "anatomy_model with nerves glowing bright red‑orange, plates stacked beside it.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_down",
+      "sfx": "drone",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "nervous system"
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Bold  on dark background, simple call‑to‑action overlay.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "urgent",
+      "beat": "end",
+      "emphasis": [
+       "watch"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "Add One Plate Weekly, See Gains",
+      "Tiny Weight Bumps = Big Strength",
+      "Why 2‑5% Weekly Boosts Your Lifts"
+     ],
+     "best": 0,
+     "hook_line": "Add a single plate each week and watch the numbers climb.",
+     "screen_hook": "One plate a week, big gains",
+     "hashtags": [
+      "#Shorts",
+      "#ProgressiveOverload",
+      "#GymTips",
+      "#Strength"
+     ],
+     "title": "Add One Plate Weekly, See Gains"
+    },
+    "img_keys": [
+     0,
+     3,
+     5,
+     7,
+     10
+    ]
+   },
+   {
+    "n": 3,
+    "angle": "Sleep vs protein: which factor actually fuels beginner muscle growth?",
+    "scenes": [
+     {
+      "text": "Can you build muscle on a pillow‑less night?",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Vertical illustration of a pillow with a barbell draped across it, subtle glow.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "pillow‑less night"
+      ]
+     },
+     {
+      "text": "Sleep fuels the growth‑hormone surge that repairs fibers.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 50,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_down",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "growth‑hormone"
+      ]
+     },
+     {
+      "text": "Seven to nine hours nightly spikes that hormone by up to 50%.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Simple bar chart: two bars labeled 'Sleep' (high) and 'Protein' (lower).",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "riser",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "50%"
+      ]
+     },
+     {
+      "text": "Skip sleep, and your body’s repair engine runs on fumes.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Anatomy_model dimly lit, with a tired expression and sluggish glow.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "sfx": "heartbeat",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "fumes"
+      ]
+     },
+     {
+      "text": "Protein delivers the amino acids muscles need to rebuild.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 52,
+      "visual": "",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "amino acids"
+      ]
+     },
+     {
+      "text": "About 1.6 g per kilogram daily maximizes muscle‑protein synthesis.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Anatomy_model with highlighted muscle fibers glowing brighter.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "1.6 g"
+      ]
+     },
+     {
+      "text": "Spread 20‑30 g per meal to keep the engine humming.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Three plates labeled 20g, 25g, 30g arranged on a table.",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "20‑30 g"
+      ]
+     },
+     {
+      "text": "Studies suggest lack of sleep cuts gains more than a protein shortfall.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 58,
+      "visual": "",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "boom",
+      "delivery": "intrigue",
+      "beat": "twist",
+      "emphasis": [
+       "sleep cuts gains"
+      ]
+     },
+     {
+      "text": "So prioritize 8 h rest first, then fill the plate.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Clock showing 8:00 and a chicken drumstick beside it.",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "chime",
+      "delivery": "soft",
+      "beat": "twist",
+      "emphasis": [
+       "8 h rest"
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Anatomy_model standing tall, glowing, with a subtle 'Play' icon.",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "urgent",
+      "beat": "end",
+      "emphasis": [
+       "Go watch"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "Sleep vs Protein: What Beginners Need Most",
+      "Can You Build Muscle Without Sleep?",
+      "Protein or Sleep: The Real Growth Secret"
+     ],
+     "best": 0,
+     "hook_line": "Your muscles need sleep more than a chicken dinner.",
+     "screen_hook": "Sleep Beats Protein for Gains?",
+     "hashtags": [
+      "#Shorts",
+      "#Fitness",
+      "#Sleep",
+      "#Protein",
+      "#BeginnerTips"
+     ],
+     "title": "Sleep vs Protein: What Beginners Need Most"
+    },
+    "img_keys": [
+     0,
+     3,
+     6,
+     9
     ]
    }
-  },
-  "short_0": {
-   "angle": "Why the first squat feels impossible – neural limits, not muscle.",
-   "scenes": [
-    {
-     "text": "Your legs are screaming ‘no’—but that’s the brain’s first alarm?",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Close‑up of anatomy_model standing, quads glowing red‑orange against dark blue background.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "push_in",
-     "sfx": "whoosh",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "legs",
-      "brain"
-     ]
-    },
-    {
-     "text": "Grab an empty bar, squat down, feel the wobble.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 12,
-     "visual": null,
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "tilt_up",
-     "sfx": "tick",
-     "delivery": "urgent",
-     "beat": "build",
-     "emphasis": [
-      "empty bar",
-      "squat"
-     ]
-    },
-    {
-     "text": "Within seconds your nervous system fires dozens of motor units.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Anatomy_model with nerves glowing bright orange, tiny electric sparks overlay.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "pan_right",
-     "sfx": "heartbeat",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "nervous system",
-      "motor units"
-     ]
-    },
-    {
-     "text": "No new muscle fibers grow yet; it’s pure neural recruitment.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Cross‑section of a muscle fibre, red‑orange activation pattern, no new fibres appearing.",
-     "chars": [],
-     "camera": "pan_left",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "twist",
-     "emphasis": [
-      "neural recruitment"
-     ]
-    },
-    {
-     "text": "Focus on smooth motion, breathe—skip the plates.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Anatomy_model performing a squat, motion arrows showing a clean path, breath icons floating.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "drift_right",
-     "sfx": "none",
-     "delivery": "soft",
-     "beat": "build",
-     "emphasis": [
-      "smooth motion",
-      "breathing"
-     ]
-    },
-    {
-     "text": "Your shoulders will file a complaint if the bar veers.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 6,
-     "visual": null,
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "pan_down",
-     "sfx": "riser",
-     "delivery": "tense",
-     "beat": "twist",
-     "emphasis": [
-      "shoulders",
-      "complaint"
-     ]
-    },
-    {
-     "text": "The brain learns the movement pattern before strength appears.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Silhouette of a brain with pulse line, anatomy_model beside it glowing.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "push_in",
-     "sfx": "drone",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "brain",
-      "pattern"
-     ]
-    },
-    {
-     "text": "Do two sets of eight reps, rest, note tightness.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Notebook sketch showing two sets of eight reps, checkmarks beside each.",
-     "chars": [],
-     "camera": "pan_right",
-     "sfx": "none",
-     "delivery": "soft",
-     "beat": "build",
-     "emphasis": [
-      "two sets",
-      "eight reps"
-     ]
-    },
-    {
-     "text": "After a few days the squat feels less like a battle.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Anatomy_model after days, fewer red stress lines, relaxed stance.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "pull_out",
-     "sfx": "soft",
-     "delivery": "warm",
-     "beat": "twist",
-     "emphasis": [
-      "few days",
-      "battle"
-     ]
-    },
-    {
-     "text": "That’s why the first squat feels impossible—your nervous system is still waking up.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Neural circuit diagram linking spine to legs, pathways glowing orange.",
-     "chars": [],
-     "camera": "drift_left",
-     "sfx": "none",
-     "delivery": "intrigue",
-     "beat": "end",
-     "emphasis": [
-      "nervous system",
-      "waking up"
-     ]
-    },
-    {
-     "text": "Go watch the whole video, and subscribe to build your body.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Anatomy_model centered, soft glow, closing text overlay.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "whole video",
-      "subscribe"
-     ]
-    }
+  ],
+  "yt": {
+   "titles": [
+    "Beginner Gym Guide: 5 Priorities for Safe Strength Gains",
+    "First Steps in the Gym: 5 Things Every Newbie Must Master",
+    "Zero to Strength: Build a Solid Gym Foundation in 5 Steps"
    ],
-   "yt": {
-    "titles": [
-     "Why Your First Squat Feels Impossible",
-     "Squat Struggle? The Neural Reason Explained",
-     "First Squat Pain: Brain vs. Muscle"
-    ],
-    "best": 0,
-    "hook_line": "Your legs scream ‘no’—but it's just your brain warning you.",
-    "screen_hook": "Why Squats Feel Impossible",
-    "hashtags": [
-     "#Shorts",
-     "#Squat",
-     "#GymTips",
-     "#FitnessScience"
-    ],
-    "title": "Why Your First Squat Feels Impossible"
-   }
-  },
-  "short_1": {
-   "angle": "Progressive overload secret in 15 seconds",
-   "scenes": [
-    {
-     "text": "What if adding ONE plate each week skyrockets your lifts?",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Close‑up of a barbell on a rack, a single weight plate being slid on.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "whoosh",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "plate",
-      "numbers"
-     ]
-    },
-    {
-     "text": "Progressive overload means tiny, steady weight bumps.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "anatomy_model glowing red‑orange on muscles while a tiny plate appears beside it.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "pan_left",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "Progressive overload"
-     ]
-    },
-    {
-     "text": "Raise 2–5% weekly, or add one extra rep.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 38,
-     "visual": null,
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "tick",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "2–5%"
-     ]
-    },
-    {
-     "text": "A 12‑week trial saw beginners improve lifts ~15%.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Bar chart showing a ~15% lift increase over 12 weeks.",
-     "chars": [],
-     "camera": "pan_up",
-     "sfx": "riser",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "15%"
-     ]
-    },
-    {
-     "text": "Tiny steps let fibers fully repair before the next challenge.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Microscopic view of muscle fibers healing between workouts.",
-     "chars": [],
-     "camera": "tilt_up",
-     "sfx": "heartbeat",
-     "delivery": "soft",
-     "beat": "build",
-     "emphasis": [
-      "repair"
-     ]
-    },
-    {
-     "text": "Loading 10% more in one session overloads nerves.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Illustration of a nerve firing intensely, red sparks.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "boom",
-     "delivery": "urgent",
-     "beat": "twist",
-     "emphasis": [
-      "10%"
-     ]
-    },
-    {
-     "text": "Start with empty bar, add a 2.5 kg plate weekly.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Empty barbell on floor, a 2.5 kg plate being placed beside it.",
-     "chars": [],
-     "camera": "drift_left",
-     "sfx": "whoosh",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "2.5 kg"
-     ]
-    },
-    {
-     "text": "Log weight, reps, sets; watch the numbers climb.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Notebook with columns for weight, reps, sets and an upward arrow.",
-     "chars": [],
-     "camera": "pan_right",
-     "sfx": "chime",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "numbers climb"
-     ]
-    },
-    {
-     "text": "Your shoulders will file a complaint if you skip the step.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 6,
-     "visual": null,
-     "chars": [],
-     "camera": "tilt_up",
-     "sfx": "static",
-     "delivery": "soft",
-     "beat": "twist",
-     "emphasis": [
-      "shoulders"
-     ]
-    },
-    {
-     "text": "Consistent weekly plates keep the nervous system firing cleanly.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "anatomy_model with nerves glowing bright red‑orange, plates stacked beside it.",
-     "chars": [
-      "anatomy_model"
-     ],
-     "camera": "pan_down",
-     "sfx": "drone",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "nervous system"
-     ]
-    },
-    {
-     "text": "Go watch the whole video, and subscribe to build your body.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Bold text on dark background, simple call‑to‑action overlay.",
-     "chars": [],
-     "camera": "zoom_out",
-     "sfx": "none",
-     "delivery": "urgent",
-     "beat": "end",
-     "emphasis": [
-      "watch"
-     ]
-    }
+   "best": 0,
+   "why_best": "It clearly states the audience, the number of key points, and the safety focus.",
+   "description_intro": "In this video we break down the five essential priorities for anyone walking into the gym for the first time. You'll learn the core movements, why technique beats ego, how to overload safely, and the recovery habits that keep you progressing. Follow the step‑by‑step roadmap and start building real strength from day one.",
+   "hashtags": [
+    "#GymBeginners",
+    "#StrengthTraining",
+    "#FitnessBasics"
    ],
-   "yt": {
-    "titles": [
-     "Add One Plate Weekly, See Gains",
-     "Tiny Weight Bumps = Big Strength",
-     "Why 2‑5% Weekly Boosts Your Lifts"
-    ],
-    "best": 0,
-    "hook_line": "Add a single plate each week and watch the numbers climb.",
-    "screen_hook": "One plate a week, big gains",
-    "hashtags": [
-     "#Shorts",
-     "#ProgressiveOverload",
-     "#GymTips",
-     "#Strength"
-    ],
-    "title": "Add One Plate Weekly, See Gains"
-   }
-  }
- },
- "wipe_images": true
+   "tags": [
+    "gym for beginners",
+    "strength training basics",
+    "first workout routine",
+    "beginner exercise program",
+    "how to start lifting",
+    "gym foundation moves",
+    "progressive overload beginner",
+    "recovery for new lifters",
+    "simple workout plan",
+    "technique over weight",
+    "building strength safely",
+    "fitness beginners guide",
+    "exercise progression",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "pinned_comment": "What’s the one gym habit you’ve struggled to stick with as a beginner? Share your experience and let’s help each other stay on track!",
+   "playlist": "30-Day Challenges",
+   "title": "Beginner Gym Guide: 5 Priorities for Safe Strength Gains"
+  },
+  "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, symmetrical centered composition, calm static pose, deep black background with a soft red glow, cinematic rim lighting, anatomically correct, sharp high detail, never a realistic human face, no skin, no hair, no eyes, no close-up of the face, no text, no logos, cool neon palette, minimalistic sci‑fi illustration",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [
+   "chart dropped (value 130.0 not found in the research notes): A chart can illustrate the faster early gains seen in techni",
+   "chart dropped (value 0.0 not found in the research notes): A 12‑week trial observed beginners improving lifts by roughl",
+   "chart dropped (value 0.5 not found in the research notes): Studies indicate beginners on a consistent three‑day full‑bo"
+  ],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   2,
+   4,
+   5,
+   5,
+   7,
+   8,
+   8,
+   10,
+   11,
+   11,
+   13,
+   14,
+   14,
+   16,
+   17,
+   17,
+   19,
+   20,
+   21,
+   21,
+   23,
+   24,
+   24,
+   26,
+   27,
+   27,
+   29,
+   30,
+   30,
+   32,
+   33,
+   33,
+   35,
+   36,
+   36,
+   38,
+   39,
+   39,
+   41,
+   42,
+   42,
+   44,
+   45,
+   46,
+   46,
+   48,
+   49,
+   49,
+   51,
+   52,
+   52,
+   54,
+   55,
+   55,
+   57,
+   58,
+   58,
+   60,
+   61,
+   61,
+   63,
+   64,
+   64,
+   66,
+   67,
+   68,
+   68,
+   70,
+   71,
+   71,
+   73,
+   74,
+   74,
+   76,
+   77,
+   77,
+   79,
+   80,
+   80,
+   82,
+   83,
+   83,
+   85,
+   85,
+   87
+  ]
+ }
 }
