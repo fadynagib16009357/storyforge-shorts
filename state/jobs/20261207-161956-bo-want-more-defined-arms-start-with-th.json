@@ -18,12 +18,12 @@
  "first": false,
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "plan",
  "progress": 90,
- "detail": "Writing: short 1",
+ "detail": "'plan' failed; retrying in the next run",
  "attempts": {
-  "plan": 1
+  "plan": 2
  },
  "errors": [
   {
@@ -35,6 +35,11 @@
    "at": "2026-12-08T22:47:46+00:00",
    "stage": "plan",
    "message": "plan failed (attempt 1/3): QualityRejected('chapter 3 returned too few scenes')"
+  },
+  {
+   "at": "2026-12-09T01:51:47+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 2/3): AttributeError(\"'dict' object has no attribute 'strip'\")"
   }
  ],
  "warnings": [
@@ -63,7 +68,8 @@
   "[2026-12-08T11:19:41+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
   "[2026-12-08T11:19:44+00:00] could not back up work files: 422 Client Error: Unprocessable Entity for url: https://uploads.github.com/repos/fadynagib16009357/storyforge-shorts/releases/469753740/assets?name=job-20261207-161956-bo-want-more-defined-arms-start-with-th-work.tar",
   "[2026-12-08T15:41:08+00:00] redo requested from plan: new research and script",
-  "[2026-12-08T22:47:46+00:00] plan failed (attempt 1/3): QualityRejected('chapter 3 returned too few scenes')"
+  "[2026-12-08T22:47:46+00:00] plan failed (attempt 1/3): QualityRejected('chapter 3 returned too few scenes')",
+  "[2026-12-09T01:51:47+00:00] plan failed (attempt 2/3): AttributeError(\"'dict' object has no attribute 'strip'\")"
  ],
  "assets": {
   "shorts": []
@@ -71,7 +77,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T01:51:12+00:00",
+ "updated": "2026-12-09T01:51:47+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2669,7 +2675,652 @@
       "Stress effect described inaccurately.",
       "Vague filler line; replace with concrete statement."
      ]
-    }
+    },
+    "shorts": [
+     {
+      "angle": "Surprising muscle burn explained",
+      "scenes": [
+       {
+        "text": "Ever wonder why your muscles feel like a furnace?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Close‑up of the anatomy_model with a glowing question mark floating above its chest.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "push_in",
+        "sfx": "whoosh",
+        "delivery": "intrigue",
+        "beat": "hook",
+        "emphasis": [
+         "burn",
+         "furnace"
+        ]
+       },
+       {
+        "text": "That burn is metabolic stress, not damage.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 13,
+        "visual": null,
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "pan_down",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "metabolic stress"
+        ]
+       },
+       {
+        "text": "When you lift, glycolysis spikes, producing lactate.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Diagram of glycolysis pathway overlaying the anatomy_model’s muscle fibers, arrows pulsing red.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "tilt_up",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "glycolysis"
+        ]
+       },
+       {
+        "text": "Lactate and hydrogen ions irritate nerve endings, causing the sting.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Nerve endings on the anatomy_model glow orange as tiny red dots (lactate) swirl around them.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "drift_right",
+        "sfx": "none",
+        "delivery": "intrigue",
+        "beat": "build",
+        "emphasis": [
+         "irritate"
+        ]
+       },
+       {
+        "text": "Your brain interprets it as fatigue, urging you to pause.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "The spine of the anatomy_model lights up, a faint pulse travels to a stylized brain silhouette.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "pan_left",
+        "sfx": "heartbeat",
+        "delivery": "soft",
+        "beat": "build",
+        "emphasis": [
+         "brain"
+        ]
+       },
+       {
+        "text": "But that signal triggers adaptation: more capillaries, stronger fibers.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Capillary network expands around the anatomy_model’s biceps, fibers thickening gradually.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "adaptation"
+        ]
+       },
+       {
+        "text": "In the first week, strength can jump 5‑10% from neural gains.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 44,
+        "visual": null,
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "drift_left",
+        "sfx": "riser",
+        "delivery": "urgent",
+        "beat": "twist",
+        "emphasis": [
+         "5‑10%"
+        ]
+       },
+       {
+        "text": "The burn fades as mitochondria become more efficient.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Mitochondria icons glow brighter inside the anatomy_model’s muscle cells, then settle to a steady hue.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "tilt_up",
+        "sfx": "none",
+        "delivery": "soft",
+        "beat": "build",
+        "emphasis": [
+         "burn fades"
+        ]
+       },
+       {
+        "text": "If the pain sharpens or lasts hours, it might be injury.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A red warning triangle overlays the anatomy_model’s arm, with a jagged lightning bolt.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "pull_out",
+        "sfx": "chime",
+        "delivery": "urgent",
+        "beat": "twist",
+        "emphasis": [
+         "injury"
+        ]
+       },
+       {
+        "text": "Start with two sets of 12 reps, rest 45 seconds.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Timer graphic beside the anatomy_model, showing 12 → 12 → 45s break.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "pan_right",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "two sets"
+        ]
+       },
+       {
+        "text": "Go watch the whole video, and subscribe to build your body.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 0,
+        "visual": "Thumbnail of the full‑length arm‑definition video fades in.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "subscribe"
+        ]
+       }
+      ],
+      "yt": {
+       "titles": [
+        "Why Your Muscles Burn When You Lift",
+        "The Real Reason Behind That Gym Burn",
+        "Burning Muscles? Here’s the Science"
+       ],
+       "best": 0,
+       "hook_line": "Your muscles burning isn’t injury – it’s a growth signal.",
+       "screen_hook": "Muscle Burn: What’s Really Happening?",
+       "hashtags": [
+        "#Shorts",
+        "#FitnessScience",
+        "#GymTips",
+        "#MuscleGrowth"
+       ],
+       "title": "Why Your Muscles Burn When You Lift"
+      }
+     },
+     {
+      "angle": "Progressive overload explained in bite‑size steps",
+      "scenes": [
+       {
+        "text": "Want arms that actually get stronger, not just sore?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Anatomy_model hologram, biceps glowing bright red against blue background.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "push_in",
+        "sfx": "whoosh",
+        "delivery": "intrigue",
+        "beat": "hook",
+        "emphasis": [
+         "arms",
+         "stronger"
+        ]
+       },
+       {
+        "text": "Progressive overload is the secret to real gains.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 41,
+        "visual": null,
+        "chars": [],
+        "camera": "pan_left",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "Progressive overload"
+        ]
+       },
+       {
+        "text": "Add 2‑5% more weight or one extra rep every 2‑3 sessions.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 45,
+        "visual": null,
+        "chars": [],
+        "camera": "tilt_up",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "2‑5%"
+        ]
+       },
+       {
+        "text": "Your nervous system learns, recruiting more motor units for smoother lifts.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Anatomy_model showing glowing nerve pathways firing across arms.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "drift_right",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "nervous system",
+         "motor units"
+        ]
+       },
+       {
+        "text": "Micro‑damage spikes protein synthesis; fibers rebuild slightly thicker.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 42,
+        "visual": null,
+        "chars": [],
+        "camera": "pan_right",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "Micro‑damage"
+        ]
+       },
+       {
+        "text": "By day 30, beginners typically see a 5‑10% strength jump.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 44,
+        "visual": null,
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "5‑10%"
+        ]
+       },
+       {
+        "text": "Muscle size lags; strength improves first, then the mirror follows.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Cross‑section of arm muscle fibers, slight increase in diameter.",
+        "chars": [],
+        "camera": "tilt_up",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "strength",
+         "mirror"
+        ]
+       },
+       {
+        "text": "Never jump pounds—your joints will file a complaint first.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Anatomy_model highlighting elbow joint with red warning overlay.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "drift_left",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "joints"
+        ]
+       },
+       {
+        "text": "Give each arm at least 48 hours to recover and grow.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Clock icon superimposed on anatomy_model, 48h highlighted.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "pan_down",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "48 hours"
+        ]
+       },
+       {
+        "text": "Track reps and weight; tiny steps stack into massive progress.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Simple line chart showing gradual increase in reps over weeks.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "tiny steps"
+        ]
+       },
+       {
+        "text": "Go watch the whole video, and subscribe to build your body.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Anatomy_model in neutral pose, bright glow, call‑to‑action text overlay.",
+        "chars": [
+         "anatomy_model"
+        ],
+        "camera": "pull_out",
+        "sfx": "riser",
+        "delivery": "urgent",
+        "beat": "end",
+        "emphasis": [
+         "subscribe"
+        ]
+       }
+      ],
+      "yt": {
+       "titles": [
+        "Progressive Overload: Tiny Gains, Big Arms",
+        "How Adding a Pound Boosts Arm Strength",
+        "Arm Power Grows With Small Load Increases"
+       ],
+       "best": 0,
+       "hook_line": "Add a tiny weight each workout and watch strength soar.",
+       "screen_hook": "Stronger Arms, Simple Trick",
+       "hashtags": [
+        "#Shorts",
+        "#ProgressiveOverload",
+        "#ArmGain",
+        "#FitnessTips"
+       ],
+       "title": "Progressive Overload: Tiny Gains, Big Arms"
+      }
+     },
+     {
+      "angle": "Common arm‑building mistakes that sabotage growth",
+      "scenes": [
+       {
+        "text": "Ever wonder why your arms stay sore but don’t grow?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Blue hologram arm with a large question mark floating above it.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "whoosh",
+        "delivery": "intrigue",
+        "beat": "hook",
+        "emphasis": [
+         "arms",
+         "grow"
+        ]
+       },
+       {
+        "text": "Skipping the warm‑up freezes your connective tissue.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Anatomy model showing tendons and ligaments in blue, highlighted with a frosty overlay.",
+        "chars": [],
+        "camera": "pan_down",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "warm‑up"
+        ]
+       },
+       {
+        "text": "Bad form? Elbows flare and your shoulders file a complaint.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 52,
+        "visual": "",
+        "chars": [],
+        "camera": "drift_right",
+        "sfx": "riser",
+        "delivery": "urgent",
+        "beat": "build",
+        "emphasis": [
+         "elbows",
+         "shoulders"
+        ]
+       },
+       {
+        "text": "Heavy ego lifts overload wrists, sparking nerve tingles.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 53,
+        "visual": "",
+        "chars": [],
+        "camera": "drift_left",
+        "sfx": "riser",
+        "delivery": "urgent",
+        "beat": "build",
+        "emphasis": [
+         "wrists",
+         "tingles"
+        ]
+       },
+       {
+        "text": "Only doing curls leaves triceps under‑trained, creating imbalance.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 54,
+        "visual": "",
+        "chars": [],
+        "camera": "pan_left",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "triceps"
+        ]
+       },
+       {
+        "text": "Neglecting rest piles micro‑tears, turning growth into injury.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 56,
+        "visual": "",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "boom",
+        "delivery": "urgent",
+        "beat": "build",
+        "emphasis": [
+         "rest",
+         "injury"
+        ]
+       },
+       {
+        "text": "Skipping grip variation strains forearms; neutral grip saves them.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Close‑up of hands gripping a dumbbell with a neutral grip, highlighted in blue.",
+        "chars": [],
+        "camera": "tilt_up",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "grip",
+         "forearms"
+        ]
+       },
+       {
+        "text": "Add a rowing motion to curls; you’ll recruit more fibers.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 55,
+        "visual": "",
+        "chars": [],
+        "camera": "pan_right",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "rowing",
+         "fibers"
+        ]
+       },
+       {
+        "text": "Track reps, not just plates; numbers reveal true progress.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 62,
+        "visual": "",
+        "chars": [],
+        "camera": "drift_right",
+        "sfx": "tick",
+        "delivery": "soft",
+        "beat": "build",
+        "emphasis": [
+         "reps",
+         "progress"
+        ]
+       },
+       {
+        "text": "Fix these slip‑ups now, and your arms will thank you.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Anatomy model with arms glowing brighter, indicating improved function.",
+        "chars": [],
+        "camera": "pull_out",
+        "sfx": "chime",
+        "delivery": "soft",
+        "beat": "twist",
+        "emphasis": [
+         "slip‑ups",
+         "thank"
+        ]
+       },
+       {
+        "text": "Go watch the whole video, and subscribe to build your body.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Play button overlay on the full‑video thumbnail with a bold \"Watch Now\" tag.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "urgent",
+        "beat": "end",
+        "emphasis": [
+         "watch",
+         "subscribe"
+        ]
+       }
+      ],
+      "yt": {
+       "titles": [
+        "Arm Gains: Avoid These Rookie Mistakes",
+        "Why Your Biceps Stay Stuck – Common Errors",
+        "Stop Sabotaging Arm Growth Today"
+       ],
+       "best": 0,
+       "hook_line": "Your arms are working overtime, but you’re ruining the results",
+       "screen_hook": "Stop These Arm Mistakes",
+       "hashtags": [
+        "#Shorts",
+        "#ArmTraining",
+        "#FitnessTips",
+        "#GymMistakes"
+       ],
+       "title": "Arm Gains: Avoid These Rookie Mistakes"
+      }
+     }
+    ],
+    "yt": {
+     "titles": [
+      "Define Your Arms: Science‑Backed Moves for Stronger Biceps & Triceps",
+      "Arm Definition Blueprint: What Happens After 8 Weeks of Overload",
+      "From Shock to Shape: Timeline of Arm Gains in 8 Weeks"
+     ],
+     "best": 0,
+     "why_best": "It directly mentions the scientific basis, the specific moves, and the result of defined arms.",
+     "description_intro": "In this video we break down the exact timeline your arms go through when you start a progressive overload program. You’ll see the science behind each phase, learn the key exercises, and avoid the most common mistakes that stall growth.",
+     "hashtags": [
+      "#ArmWorkout",
+      "#MuscleScience",
+      "#ProgressiveOverload"
+     ],
+     "tags": [
+      "arm definition exercises",
+      "biceps training",
+      "triceps workout",
+      "progressive overload",
+      "muscle hypertrophy",
+      "8 week arm program",
+      "science of muscle growth",
+      "common arm training mistakes",
+      "how to build defined arms",
+      "muscle building timeline",
+      "strength training tips",
+      "fitness science",
+      "arm workout routine"
+     ],
+     "pinned_comment": "Which arm move are you most excited to try, and how will you track your progress?",
+     "playlist": "Muscle Science",
+     "title": "Define Your Arms: Science‑Backed Moves for Stronger Biceps & Triceps"
+    },
+    "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, symmetrical centered composition, calm static pose, deep black background with a soft red glow, cinematic rim lighting, anatomically correct, sharp high detail, never a realistic human face, no skin, no hair, no eyes, no close-up of the face, no text, no logos",
+    "voice": "am_fenrir",
+    "mood": "energy",
+    "warnings": [
+     "dropped scripture scene 'Day 1: Shocked by a New Feeling' (could not fetch the exact verse text)"
+    ]
    },
    "result": {
     "score": 6,
@@ -3096,6 +3747,235 @@
     ],
     "title": "Progressive Overload: Tiny Gains, Big Arms"
    }
+  },
+  "short_2": {
+   "angle": "Common arm‑building mistakes that sabotage growth",
+   "scenes": [
+    {
+     "text": "Ever wonder why your arms stay sore but don’t grow?",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Blue hologram arm with a large question mark floating above it.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "whoosh",
+     "delivery": "intrigue",
+     "beat": "hook",
+     "emphasis": [
+      "arms",
+      "grow"
+     ]
+    },
+    {
+     "text": "Skipping the warm‑up freezes your connective tissue.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Anatomy model showing tendons and ligaments in blue, highlighted with a frosty overlay.",
+     "chars": [],
+     "camera": "pan_down",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "warm‑up"
+     ]
+    },
+    {
+     "text": "Bad form? Elbows flare and your shoulders file a complaint.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 52,
+     "visual": "",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "riser",
+     "delivery": "urgent",
+     "beat": "build",
+     "emphasis": [
+      "elbows",
+      "shoulders"
+     ]
+    },
+    {
+     "text": "Heavy ego lifts overload wrists, sparking nerve tingles.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 53,
+     "visual": "",
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "riser",
+     "delivery": "urgent",
+     "beat": "build",
+     "emphasis": [
+      "wrists",
+      "tingles"
+     ]
+    },
+    {
+     "text": "Only doing curls leaves triceps under‑trained, creating imbalance.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 54,
+     "visual": "",
+     "chars": [],
+     "camera": "pan_left",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "triceps"
+     ]
+    },
+    {
+     "text": "Neglecting rest piles micro‑tears, turning growth into injury.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 56,
+     "visual": "",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "boom",
+     "delivery": "urgent",
+     "beat": "build",
+     "emphasis": [
+      "rest",
+      "injury"
+     ]
+    },
+    {
+     "text": "Skipping grip variation strains forearms; neutral grip saves them.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Close‑up of hands gripping a dumbbell with a neutral grip, highlighted in blue.",
+     "chars": [],
+     "camera": "tilt_up",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "grip",
+      "forearms"
+     ]
+    },
+    {
+     "text": "Add a rowing motion to curls; you’ll recruit more fibers.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 55,
+     "visual": "",
+     "chars": [],
+     "camera": "pan_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "rowing",
+      "fibers"
+     ]
+    },
+    {
+     "text": "Track reps, not just plates; numbers reveal true progress.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 62,
+     "visual": "",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "tick",
+     "delivery": "soft",
+     "beat": "build",
+     "emphasis": [
+      "reps",
+      "progress"
+     ]
+    },
+    {
+     "text": "Fix these slip‑ups now, and your arms will thank you.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Anatomy model with arms glowing brighter, indicating improved function.",
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "chime",
+     "delivery": "soft",
+     "beat": "twist",
+     "emphasis": [
+      "slip‑ups",
+      "thank"
+     ]
+    },
+    {
+     "text": "Go watch the whole video, and subscribe to build your body.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Play button overlay on the full‑video thumbnail with a bold \"Watch Now\" tag.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "urgent",
+     "beat": "end",
+     "emphasis": [
+      "watch",
+      "subscribe"
+     ]
+    }
+   ],
+   "yt": {
+    "titles": [
+     "Arm Gains: Avoid These Rookie Mistakes",
+     "Why Your Biceps Stay Stuck – Common Errors",
+     "Stop Sabotaging Arm Growth Today"
+    ],
+    "best": 0,
+    "hook_line": "Your arms are working overtime, but you’re ruining the results",
+    "screen_hook": "Stop These Arm Mistakes",
+    "hashtags": [
+     "#Shorts",
+     "#ArmTraining",
+     "#FitnessTips",
+     "#GymMistakes"
+    ],
+    "title": "Arm Gains: Avoid These Rookie Mistakes"
+   }
+  },
+  "metadata": {
+   "titles": [
+    "Define Your Arms: Science‑Backed Moves for Stronger Biceps & Triceps",
+    "Arm Definition Blueprint: What Happens After 8 Weeks of Overload",
+    "From Shock to Shape: Timeline of Arm Gains in 8 Weeks"
+   ],
+   "best": 0,
+   "why_best": "It directly mentions the scientific basis, the specific moves, and the result of defined arms.",
+   "description_intro": "In this video we break down the exact timeline your arms go through when you start a progressive overload program. You’ll see the science behind each phase, learn the key exercises, and avoid the most common mistakes that stall growth.",
+   "hashtags": [
+    "#ArmWorkout",
+    "#MuscleScience",
+    "#ProgressiveOverload"
+   ],
+   "tags": [
+    "arm definition exercises",
+    "biceps training",
+    "triceps workout",
+    "progressive overload",
+    "muscle hypertrophy",
+    "8 week arm program",
+    "science of muscle growth",
+    "common arm training mistakes",
+    "how to build defined arms",
+    "muscle building timeline",
+    "strength training tips",
+    "fitness science",
+    "arm workout routine"
+   ],
+   "pinned_comment": "Which arm move are you most excited to try, and how will you track your progress?",
+   "playlist": "Muscle Science",
+   "title": "Define Your Arms: Science‑Backed Moves for Stronger Biceps & Triceps"
   }
  },
  "wipe_images": true
