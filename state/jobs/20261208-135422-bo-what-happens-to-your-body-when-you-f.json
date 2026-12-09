@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-09T00:47:06+00:00] plan ready: 'What Happens to Your Body When You Finally Get Enough Sleep', 7 chapters, 82 scenes, 1323 words, 3 Shorts",
   "[2026-12-09T00:48:54+00:00] 65 images ready",
   "[2026-12-09T00:52:15+00:00] narration: 9.1 min at speed 1.00, 1323 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-09T01:04:27+00:00] long video rendered in 646s: 1920x1080, 9.1 min"
+  "[2026-12-09T01:04:27+00:00] long video rendered in 646s: 1920x1080, 9.1 min",
+  "[2026-12-09T01:04:33+00:00] thumbnail ready",
+  "[2026-12-09T01:06:43+00:00] Short 1 rendered: 48.5s — Sleep More, Eat Less: 270 Fewer Calories a Day"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-f-short1.mp4",
+    "asset": "853079148",
+    "sha256": "95a8023b070af9d663a4ff2137130f9ba3667290d84e2c56ff2ca792b80c59a2",
+    "n": 1,
+    "duration": 48.5,
+    "title": "Sleep More, Eat Less: 270 Fewer Calories a Day"
+   }
+  ],
   "work": "853071773",
   "long": {
    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-f-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T01:04:31+00:00",
+ "updated": "2026-12-09T01:06:43+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Finally Get Enough Sleep",
   "logline": "A night-by-night, week-by-week timeline of what changes when a short sleeper starts getting enough sleep: growth hormone and muscle repair, appetite hormones, eating less without dieting, blood pressure, immunity and athletic performance.",
@@ -1616,5 +1627,6 @@
    469.9,
    "For Good"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261208-135422-bo-what-happens-to-your-body-when-you-f/thumb.jpg"
 }
