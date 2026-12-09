@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T19:19:15+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Uploading long: 94%",
  "attempts": {},
  "errors": [
   {
@@ -45,11 +45,25 @@
   "[2026-12-09T19:27:40+00:00] restored saved work files from the previous run",
   "[2026-12-09T19:29:11+00:00] 62 images ready",
   "[2026-12-09T19:32:03+00:00] narration: 11.1 min at speed 1.00, 1323 timed words, voice am_michael (kokoro)",
-  "[2026-12-09T19:41:15+00:00] long video rendered in 499s: 1920x1080, 11.1 min"
+  "[2026-12-09T19:41:15+00:00] long video rendered in 499s: 1920x1080, 11.1 min",
+  "[2026-12-09T19:41:24+00:00] thumbnail ready",
+  "[2026-12-09T19:42:27+00:00] Short 1 rendered: 39.6s — Why Domino’s Admitted Its Pizza Was Bad",
+  "[2026-12-09T19:42:32+00:00] quality checks passed",
+  "[2026-12-09T19:43:05+00:00] long video uploaded: https://youtu.be/fuzJWtfqbpc (public)",
+  "[2026-12-09T19:43:10+00:00] subtitles (CC) for the long video: uploaded"
  ],
  "assets": {
-  "shorts": [],
-  "work": "856945973",
+  "shorts": [
+   {
+    "file": "20261209-191915-mo-auto-short1.mp4",
+    "asset": "856949788",
+    "sha256": "be4a1113e631c01524d3fed0f98c7afa6cac15da45c792147aaa5b75b54927d0",
+    "n": 1,
+    "duration": 39.6,
+    "title": "Why Domino’s Admitted Its Pizza Was Bad"
+   }
+  ],
+  "work": "856950276",
   "long": {
    "file": "20261209-191915-mo-auto-long.mp4",
    "asset": "856944662",
@@ -58,9 +72,21 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "fuzJWtfqbpc",
+   "url": "https://youtu.be/fuzJWtfqbpc",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T19:43:05+00:00",
+   "thumbnail": "set",
+   "playlist": "Marketing & Pricing",
+   "comment_id": "UgyLVeusSOYMFPYgPyF4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded"
+  }
  },
- "updated": "2026-12-09T19:41:21+00:00",
+ "updated": "2026-12-09T19:43:10+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Domino’s Crisis: How Radical Honesty Saved a Pizza Empire",
@@ -1319,5 +1345,56 @@
    580.2,
    "Lessons Learned"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261209-191915-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-09T19:42:31+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261209-191915-mo-auto-long.mp4",
+   "title": "Domino's Radical Honesty: Saving a Pizza Empire",
+   "description": "Discover how a devastating viral video exposed Domino's worst flaws and how radical honesty helped the company execute a historic brand comeback. Learn the key decisions behind their turnaround and the ultimate business lesson of owning your mistakes.\n\nChapters\n00:00 The Crisis Hits\n01:20 The Viral Video\n02:43 Leadership’s Decision\n04:28 The Apology Campaign\n06:13 Rebuilding the Recipe\n07:53 Marketing the New Truth\n09:40 Lessons Learned\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#Dominos #BusinessTurnaround #MarketingStrategy",
+   "tags": "Domino's Pizza, business crisis management, radical honesty marketing, brand comeback, corporate turnaround, pizza empire, viral video crisis, business storytelling, marketing case study, fast food history, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261209-191915-mo-auto/thumb.jpg",
+   "titles": [
+    "How Domino's Survived Its Worst Pizza Crisis",
+    "Domino's Radical Honesty: Saving a Pizza Empire",
+    "When a Viral Video Forced Domino's to Change"
+   ],
+   "pinned_comment": "Have you ever seen a brand successfully recover from a massive public relations disaster? Let us know your thoughts below!",
+   "playlist": "Marketing & Pricing"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261209-191915-mo-auto-short1.mp4",
+    "title": "Why Domino’s Admitted Its Pizza Was Bad",
+    "description": "What if admitting you’re terrible could actually save your business?\n\n▶ Full video: Domino's Radical Honesty: Saving a Pizza Empire\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice.\n\n#Shorts #Dominos #Business #Marketing",
+    "titles": [
+     "Why Domino’s Admitted Its Pizza Was Bad",
+     "How Radical Honesty Saved Domino's",
+     "The Day Domino's Confessed"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Domino's Radical Honesty: Saving a Pizza Empire”."
+   }
+  ]
+ }
 }
