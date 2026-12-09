@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-08T23:25:15+00:00
+Updated: 2026-12-09T00:05:03+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -35,10 +35,10 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **What Is HIIT? HIIT vs Steady Cardio** — queued · plan · 0% — Waiting to start
 - **What happens to your body when you finally get enough sleep** — queued · plan · 0% — Waiting to start
 - **What happens to your body when you eat healthy for 30 days** — queued · plan · 0% — Waiting to start
-- **Gym vs Calisthenics: Which Builds More Muscle?** — queued · plan · 0% — Waiting to start
-- **Beginner gym mistakes you don't have to make** — waiting · render_long · 55% — Paused: not enough time left in this run for rendering the 9-minute video (~12 min). Continues automatically in the next run.
+- **Gym vs Calisthenics: Which Builds More Muscle?** — waiting · shorts · 73% — Paused: not enough time left in this run for Short 1. Continues automatically in the next run.
+- **Beginner gym mistakes you don't have to make** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 
 ## Last run log
 ```
-[2026-12-08T23:25:15+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-09T00:05:03+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
