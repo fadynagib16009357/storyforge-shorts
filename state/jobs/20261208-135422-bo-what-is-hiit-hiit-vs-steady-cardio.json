@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 9.2-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-09T01:12:55+00:00] using the hand-written production plan 'What Is HIIT? HIIT vs Steady Cardio, Which Burns More Fat?' (seed)",
   "[2026-12-09T01:12:55+00:00] plan ready: 'What Is HIIT? HIIT vs Steady Cardio, Which Burns More Fat?', 8 chapters, 87 scenes, 1279 words, 3 Shorts",
   "[2026-12-09T01:14:29+00:00] 62 images ready",
-  "[2026-12-09T01:17:33+00:00] narration: 9.2 min at speed 1.00, 1279 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T01:17:33+00:00] narration: 9.2 min at speed 1.00, 1279 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T01:30:16+00:00] long video rendered in 628s: 1920x1080, 9.2 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "853112892"
+  "work": "853154504",
+  "long": {
+   "file": "20261208-135422-bo-what-is-hiit-hiit-vs-steady-cardio-long.mp4",
+   "asset": "853152830",
+   "sha256": "182bbc60577ded27182e972299a562514205e05a49ee2976caa1412c179cd56b",
+   "duration": 551.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T01:19:48+00:00",
+ "updated": "2026-12-09T01:30:20+00:00",
  "plan": {
   "title": "What Is HIIT? HIIT vs Steady Cardio, Which Burns More Fat?",
   "logline": "A round-by-round head to head of high-intensity interval training and steady moderate cardio: what HIIT really is, fat loss, heart and lung fitness, time, how it feels and safety, with a clear verdict for each goal.",
@@ -1669,5 +1676,39 @@
    "long_071.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "What Is HIIT?"
+  ],
+  [
+   45.2,
+   "Round One: What Counts as HIIT"
+  ],
+  [
+   131.3,
+   "Round Two: Which Burns More Fat?"
+  ],
+  [
+   232.5,
+   "Round Three: Heart and Lungs"
+  ],
+  [
+   307.8,
+   "Round Four: Time"
+  ],
+  [
+   375.8,
+   "Round Five: How It Feels"
+  ],
+  [
+   429.1,
+   "Round Six: Safety"
+  ],
+  [
+   507.1,
+   "The Verdict"
+  ]
+ ]
 }
