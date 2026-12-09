@@ -1,8 +1,16 @@
 # StoryForge status
-Updated: 2026-12-09T10:19:29+00:00
+Updated: 2026-12-09T10:59:04+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
+- gemini:gemini-flash-latest paused until 2026-12-10T08:05:00+00:00 ({
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,)
+- gemini:gemini-3.8-flash paused until 2026-12-10T08:05:00+00:00 ({
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -17,7 +25,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 - **How IKEA's Store Maze Psychologically Forces You to Spend Money** — done · done · 100% — Finished — see the related-video step for each Short
 - **Why Are Woody's Arms So Small? Woody vs Ink vs Volt** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
-- **How to Build a V-Taper: Wider Lats, Bigger Side Delts and Losing Fat So It Shows** — queued · plan · 0% — Waiting to start
+- **How to Build a V-Taper: Wider Lats, Bigger Side Delts and Losing Fat So It Shows** — waiting · verify · 97% — YouTube is still processing 4 video(s)
 - **What happens to your body if you walk 10,000 steps every day (30 days and beyond)** — waiting · publish · 90% — 9 Shorts already published today; the next one goes out Thu 14:00 UTC
 - **Intermittent fasting vs eating less (daily calorie restriction)** — done · done · 100% — Finished — see the related-video step for each Short
 - **Eating late makes you fat (late-night eating myths)** — waiting · publish · 90% — 9 Shorts already published today; the next one goes out Thu 14:00 UTC
@@ -26,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-09T10:19:29+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-09T10:59:04+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

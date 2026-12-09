@@ -18,13 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-09T06:15:27+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/KC0gURGPc28/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/mQlMo_LyYOU/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0_sjBCZXgak/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save."
+ ],
  "log": [
   "[2026-12-09T06:15:27+00:00] job created for body-decoded: How to Build a V-Taper: Wider Lats, Bigger Side Delts and Losing Fat So It Shows (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-09T10:34:25+00:00] plan ready: 'The Science of the V-Taper: Reshaping Your Silhouette', 7 chapters, 76 scenes, 1255 words, 3 Shorts",
@@ -34,7 +38,15 @@
   "[2026-12-09T10:52:42+00:00] thumbnail ready",
   "[2026-12-09T10:54:26+00:00] Short 1 rendered: 34.6s — Stop Pulling With Your Hands",
   "[2026-12-09T10:56:27+00:00] Short 2 rendered: 45.8s — Why Your Lateral Raises Aren't Working",
-  "[2026-12-09T10:58:28+00:00] Short 3 rendered: 45.8s — The Oblique Mistake Ruining Your V-Taper"
+  "[2026-12-09T10:58:28+00:00] Short 3 rendered: 45.8s — The Oblique Mistake Ruining Your V-Taper",
+  "[2026-12-09T10:58:36+00:00] quality checks passed",
+  "[2026-12-09T10:58:44+00:00] long video uploaded: https://youtu.be/w6urlIY_68I (public)",
+  "[2026-12-09T10:58:52+00:00] Short 1 uploaded: https://youtube.com/shorts/KC0gURGPc28 (public). Related video: manual_required",
+  "[2026-12-09T10:58:52+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/KC0gURGPc28/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save.",
+  "[2026-12-09T10:58:57+00:00] Short 2 uploaded: https://youtube.com/shorts/mQlMo_LyYOU (public). Related video: manual_required",
+  "[2026-12-09T10:58:57+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/mQlMo_LyYOU/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save.",
+  "[2026-12-09T10:59:03+00:00] Short 3 uploaded: https://youtube.com/shorts/0_sjBCZXgak (public). Related video: manual_required",
+  "[2026-12-09T10:59:03+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0_sjBCZXgak/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save."
  ],
  "assets": {
   "shorts": [
@@ -63,7 +75,7 @@
     "title": "The Oblique Mistake Ruining Your V-Taper"
    }
   ],
-  "work": "854948910",
+  "work": "854970613",
   "long": {
    "file": "20261209-061527-bo-how-to-build-a-v-taper-wider-lats-bi-long.mp4",
    "asset": "854946764",
@@ -72,9 +84,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "KC0gURGPc28",
+    "url": "https://youtube.com/shorts/KC0gURGPc28",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T10:58:51+00:00",
+    "title": "Stop Pulling With Your Hands",
+    "related": {
+     "status": "manual_required",
+     "short_id": "KC0gURGPc28",
+     "long_id": "w6urlIY_68I",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/KC0gURGPc28/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "Ugx_flcNe7b0EPaGrVZ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": true
+   },
+   {
+    "n": 2,
+    "video_id": "mQlMo_LyYOU",
+    "url": "https://youtube.com/shorts/mQlMo_LyYOU",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T10:58:56+00:00",
+    "title": "Why Your Lateral Raises Aren't Working",
+    "related": {
+     "status": "manual_required",
+     "short_id": "mQlMo_LyYOU",
+     "long_id": "w6urlIY_68I",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/mQlMo_LyYOU/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgzFgFvh9ejmMp6mK4R4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "0_sjBCZXgak",
+    "url": "https://youtube.com/shorts/0_sjBCZXgak",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T10:59:02+00:00",
+    "title": "The Oblique Mistake Ruining Your V-Taper",
+    "related": {
+     "status": "manual_required",
+     "short_id": "0_sjBCZXgak",
+     "long_id": "w6urlIY_68I",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0_sjBCZXgak/edit → 'Related video' → choose “The Science of the V-Taper: Reshaping Your Silhouette” (https://youtu.be/w6urlIY_68I) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgzfxVHe6km6EX3moqV4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "w6urlIY_68I",
+   "url": "https://youtu.be/w6urlIY_68I",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T10:58:44+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "UgzZGG3I82S3nPQuLbB4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-09T10:58:28+00:00",
+ "updated": "2026-12-09T10:59:04+00:00",
  "plan": {
   "title": "The Science of the V-Taper: How to Reshape Your Silhouette",
   "logline": "A scientific breakdown of the biomechanics, hypertrophic anatomy, and caloric thresholds required to build wider lats, broader side deltoids, and a narrower waistline.",
@@ -1769,5 +1859,82 @@
    "The Biological Limits"
   ]
  ],
- "thumb_path": "state/jobs/20261209-061527-bo-how-to-build-a-v-taper-wider-lats-bi/thumb.jpg"
+ "thumb_path": "state/jobs/20261209-061527-bo-how-to-build-a-v-taper-wider-lats-bi/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-09T10:58:35+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261209-061527-bo-how-to-build-a-v-taper-wider-lats-bi-long.mp4",
+   "title": "The Science of the V-Taper: Reshaping Your Silhouette",
+   "description": "Discover the biomechanics, hypertrophic anatomy, and caloric thresholds required to build wider lats, broader side deltoids, and a narrower waistline. We break down the exact science of reshaping your upper body silhouette.\n\nChapters\n00:00 The Optical Illusion\n01:14 Stage 1: Latissimus Mechanics\n02:34 Stage 2: Side Delt Geometry\n04:09 Stage 3: The Waist Constraint\n05:27 Stage 4: Progressive Resistance\n06:42 Stage 5: Metabolic Deficit Limits\n07:44 The Biological Limits\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#FitnessScience #MuscleAnatomy #WorkoutScience",
+   "tags": "v-taper workout, latissimus dorsi anatomy, side delts exercise, how to get a wider back, fitness science, muscle hypertrophy, waist to shoulder ratio, bodybuilding biomechanics, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261209-061527-bo-how-to-build-a-v-taper-wider-lats-bi/thumb.jpg",
+   "titles": [
+    "The Science of the V-Taper: Reshaping Your Silhouette",
+    "How to Build a V-Taper: Lats, Delts, and Waist Science",
+    "The Biomechanics of a Wider V-Taper Physique"
+   ],
+   "pinned_comment": "Which part of the V-Taper do you find hardest to grow: your lats, your side delts, or tightening the waist?",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261209-061527-bo-how-to-build-a-v-taper-wider-lats-bi-short1.mp4",
+    "title": "Stop Pulling With Your Hands",
+    "description": "Stop pulling with your hands if you want your back to look wider.\n\n▶ Full video: The Science of the V-Taper: Reshaping Your Silhouette\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #BackWorkout #Bodybuilding",
+    "titles": [
+     "Stop Pulling With Your Hands",
+     "The Elbow Secret For A Wider Back",
+     "Fix Your Lats Instantly"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Science of the V-Taper: Reshaping Your Silhouette”."
+   },
+   {
+    "n": 2,
+    "file": "20261209-061527-bo-how-to-build-a-v-taper-wider-lats-bi-short2.mp4",
+    "title": "Why Your Lateral Raises Aren't Working",
+    "description": "Lifting straight out to your sides is quietly shredding your rotator cuff.\n\n▶ Full video: The Science of the V-Taper: Reshaping Your Silhouette\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #ShoulderWorkout #Anatomy",
+    "titles": [
+     "Why Your Lateral Raises Aren't Working",
+     "Stop Hurting Your Shoulders on Lateral Raises",
+     "The Correct Way to Build Wide Shoulders"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Science of the V-Taper: Reshaping Your Silhouette”."
+   },
+   {
+    "n": 3,
+    "file": "20261209-061527-bo-how-to-build-a-v-taper-wider-lats-bi-short3.mp4",
+    "title": "The Oblique Mistake Ruining Your V-Taper",
+    "description": "Holding heavy dumbbells while doing side bends is actually destroying your V-taper.\n\n▶ Full video: The Science of the V-Taper: Reshaping Your Silhouette\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FitnessScience #WorkoutTips #CoreWorkout",
+    "titles": [
+     "The Oblique Mistake Ruining Your V-Taper",
+     "Why Side Bends Destroy Your Waistline",
+     "Stop Doing Heavy Side Bends For Your Core"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Science of the V-Taper: Reshaping Your Silhouette”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
