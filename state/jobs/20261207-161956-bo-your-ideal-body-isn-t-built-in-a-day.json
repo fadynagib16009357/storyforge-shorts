@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -60,10 +60,21 @@
   "[2026-12-09T04:27:58+00:00] 75 images ready",
   "[2026-12-09T04:32:17+00:00] narration: 11.6 min at speed 1.00, 1480 timed words, voice am_fenrir (kokoro)",
   "[2026-12-09T04:34:01+00:00] restored saved work files from the previous run",
-  "[2026-12-09T04:46:35+00:00] long video rendered in 643s: 1920x1080, 11.6 min"
+  "[2026-12-09T04:46:35+00:00] long video rendered in 643s: 1920x1080, 11.6 min",
+  "[2026-12-09T04:46:42+00:00] thumbnail ready",
+  "[2026-12-09T04:48:31+00:00] Short 1 rendered: 50.3s — 5‑Minute Brain Hack Beats Any Diet"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-short1.mp4",
+    "asset": "853763757",
+    "sha256": "09247ee5c6a9b190259d3e590b76cb2febc782da433402f998115646efce3663",
+    "n": 1,
+    "duration": 50.3,
+    "title": "5‑Minute Brain Hack Beats Any Diet"
+   }
+  ],
   "work": "853758593",
   "long": {
    "file": "20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day-long.mp4",
@@ -75,7 +86,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T04:46:40+00:00",
+ "updated": "2026-12-09T04:48:31+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2067,5 +2078,6 @@
    564.4,
    "Long‑Term Vision"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-your-ideal-body-isn-t-built-in-a-day/thumb.jpg"
 }
