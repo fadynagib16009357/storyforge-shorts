@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-09T03:57:15+00:00",
  "status": "running",
- "stage": "images",
- "progress": 38,
- "detail": "Generating images: 48/61",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-09T03:57:15+00:00] job created for body-decoded: Eating late makes you fat (late-night eating myths) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-09T07:25:55+00:00] using the hand-written production plan 'Eating Late Won't Make You Fat (But It Does This Instead)' (seed)",
-  "[2026-12-09T07:25:55+00:00] plan ready: 'Eating Late Won't Make You Fat (But It Does This Instead)', 8 chapters, 90 scenes, 1376 words, 3 Shorts"
+  "[2026-12-09T07:25:55+00:00] plan ready: 'Eating Late Won't Make You Fat (But It Does This Instead)', 8 chapters, 90 scenes, 1376 words, 3 Shorts",
+  "[2026-12-09T07:27:35+00:00] 61 images ready",
+  "[2026-12-09T07:30:17+00:00] narration: 9.4 min at speed 1.00, 1376 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "854256792"
+  "work": "854270154"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T07:27:13+00:00",
+ "updated": "2026-12-09T07:30:22+00:00",
  "plan": {
   "title": "Eating Late Won't Make You Fat (But It Does This Instead)",
   "logline": "Three late-night eating myths tested against the research: the 8pm fat switch, the night-time metabolism shutdown and the heavier night calorie, then where timing really matters: hunger, blood sugar, bedtime and the unplanned midnight snack.",
@@ -1678,5 +1680,6 @@
   "chart_imgs": [
    "long_015.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
