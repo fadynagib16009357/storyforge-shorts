@@ -20,11 +20,13 @@
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
  "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 3",
+ "progress": 78,
+ "detail": "Rendering Short 2 of 3",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "Short 2 was 59.8s: dropped a middle scene to fit (المنجنيق الفلسطيني كان لا يتقن رمي الحجارة...)"
+ ],
  "log": [
   "[2026-12-08T13:54:22+00:00] job created for bible-chronicles: David and Goliath (bible, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-09T05:46:56+00:00] plan ready: 'ديفيد وجولياث: صراع الإيمان والشجاعة في الوادي', 7 chapters, 53 scenes, 1125 words, 3 Shorts",
@@ -32,7 +34,9 @@
   "[2026-12-09T05:50:36+00:00] narration: 13.2 min at speed 1.15, 1125 timed words, voice ar-EG-ShakirNeural (piper)",
   "[2026-12-09T06:07:18+00:00] long video rendered in 881s: 1920x1080, 13.2 min",
   "[2026-12-09T06:07:24+00:00] thumbnail ready",
-  "[2026-12-09T06:09:17+00:00] Short 1 rendered: 49.3s — من هو جولياث؟ حقيقة حجمه حسب الكتاب"
+  "[2026-12-09T06:09:17+00:00] Short 1 rendered: 49.3s — من هو جولياث؟ حقيقة حجمه حسب الكتاب",
+  "[2026-12-09T06:09:23+00:00] Short 2 was 59.8s: dropped a middle scene to fit (المنجنيق الفلسطيني كان لا يتقن رمي الحجارة...)",
+  "[2026-12-09T06:11:36+00:00] Short 2 rendered: 56.0s — كيف حطمت الحصاة جولياث؟"
  ],
  "assets": {
   "shorts": [
@@ -43,6 +47,14 @@
     "n": 1,
     "duration": 49.3,
     "title": "من هو جولياث؟ حقيقة حجمه حسب الكتاب"
+   },
+   {
+    "file": "20261208-135422-david-and-goliath-short2.mp4",
+    "asset": "854009281",
+    "sha256": "0ebd4624d4d1d9871c212524c98401029b8cd58e93d9db9d1b3df5b77db535cc",
+    "n": 2,
+    "duration": 56.0,
+    "title": "كيف حطمت الحصاة جولياث؟"
    }
   ],
   "work": "853997218",
@@ -57,7 +69,7 @@
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T06:09:17+00:00",
+ "updated": "2026-12-09T06:11:36+00:00",
  "plan": {
   "title": "ديفيد وجولياث: صراع العملاق",
   "logline": "قصة شاب راعٍ يواجه عملاقًا في معركة واحدة تُظهر أن الإيمان والشجاعة يمكن أن يتغلبا على القوة الظاهرة.",
