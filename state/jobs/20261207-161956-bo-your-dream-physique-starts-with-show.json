@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -53,10 +53,21 @@
   "[2026-12-09T03:53:00+00:00] 74 images ready",
   "[2026-12-09T03:55:25+00:00] narration: 11.1 min at speed 1.00, 1469 timed words, voice am_fenrir (kokoro)",
   "[2026-12-09T03:57:16+00:00] restored saved work files from the previous run",
-  "[2026-12-09T04:09:01+00:00] long video rendered in 641s: 1920x1080, 11.1 min"
+  "[2026-12-09T04:09:01+00:00] long video rendered in 641s: 1920x1080, 11.1 min",
+  "[2026-12-09T04:09:07+00:00] thumbnail ready",
+  "[2026-12-09T04:11:10+00:00] Short 1 rendered: 53.9s — Walk In, Fire Up: Why Showing Up Wins"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-your-dream-physique-starts-with-show-short1.mp4",
+    "asset": "853650721",
+    "sha256": "639f6430cfe79092da45abdf64c36a227c84bcbae431627e85fbee8d295d7fe3",
+    "n": 1,
+    "duration": 53.9,
+    "title": "Walk In, Fire Up: Why Showing Up Wins"
+   }
+  ],
   "work": "853644058",
   "long": {
    "file": "20261207-161956-bo-your-dream-physique-starts-with-show-long.mp4",
@@ -68,7 +79,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T04:09:05+00:00",
+ "updated": "2026-12-09T04:11:10+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2127,5 +2138,6 @@
    573.3,
    "Conclusion: Loop Back"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-your-dream-physique-starts-with-show/thumb.jpg"
 }
