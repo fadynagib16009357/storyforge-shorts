@@ -2,7 +2,7 @@ name: preview characters
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   preview:
     runs-on: ubuntu-latest
@@ -18,7 +18,9 @@ jobs:
           python-version: "3.11"
       - run: pip install requests pillow
       - run: python tools/preview_characters.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: character-preview
-          path: preview/
+      - name: store the pictures on the private draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd preview && for f in *.png; do mv "$f" "character-preview-$f"; done
+          gh release upload body-decoded-queue character-preview-*.png --clobber

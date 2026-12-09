@@ -6,9 +6,9 @@ from PIL import Image
 ACC, TOK = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
 MODEL = os.environ.get("CF_IMAGE_MODEL") or "@cf/black-forest-labs/flux-1-schnell"
 STYLE = ("hand-drawn 2D comic illustration, bold black ink outlines, cel shading, "
-         "stylised muscular anatomy figures whose skin shows every muscle outlined and shaded like an anatomy chart, "
+         "stylised athletic cartoon figures drawn like an anatomy chart, every muscle outlined and shaded, each figure wears plain black athletic shorts, "
          "smooth rounded helmet-like head with no face and no markings, flat solid colour background, "
-         "clean educational fitness cartoon, no text, no letters, no logo, no watermark")
+         "clean family-friendly educational fitness cartoon, no text, no letters, no logo, no watermark")
 CHARS = {
     "woody": "Woody, a very skinny light-grey muscle-outline figure with thin small arms and narrow shoulders",
     "ink": "Ink, a big muscular dark-grey muscle-outline figure with huge biceps, triceps and broad shoulders",
