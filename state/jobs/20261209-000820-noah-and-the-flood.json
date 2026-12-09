@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-09T00:08:20+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -59,7 +59,9 @@
   "[2026-12-09T08:40:52+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/GRFJ0uUsKsI/edit → 'Related video' → choose “Noah’s Flood: History, Myth, and Modern Meaning” (https://youtu.be/4fs9wEctGjI) → Save.",
   "[2026-12-09T08:40:56+00:00] Short 2 uploaded: https://youtube.com/shorts/6evEWzHTUus (public). Related video: manual_required",
   "[2026-12-09T08:40:56+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6evEWzHTUus/edit → 'Related video' → choose “Noah’s Flood: History, Myth, and Modern Meaning” (https://youtu.be/4fs9wEctGjI) → Save.",
-  "[2026-12-09T08:42:33+00:00] restored saved work files from the previous run"
+  "[2026-12-09T08:42:33+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:42:39+00:00] publishing verified: 4fs9wEctGjI=public, GRFJ0uUsKsI=public, 6evEWzHTUus=public",
+  "[2026-12-09T08:42:39+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -104,9 +106,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/GRFJ0uUsKsI/edit → 'Related video' → choose “Noah’s Flood: History, Myth, and Modern Meaning” (https://youtu.be/4fs9wEctGjI) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -122,9 +124,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6evEWzHTUus/edit → 'Related video' → choose “Noah’s Flood: History, Myth, and Modern Meaning” (https://youtu.be/4fs9wEctGjI) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -134,11 +136,11 @@
    "requested": "public",
    "uploaded_at": "2026-12-09T08:40:46+00:00",
    "thumbnail": "set",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-09T08:42:33+00:00",
+ "updated": "2026-12-09T08:42:39+00:00",
  "plan": {
   "title": "Noah and the Flood: Truth, Myth, and Meaning",
   "logline": "Explore the ancient story of Noah’s Ark, its origins, contradictions, and what it teaches us today.",
@@ -1920,5 +1922,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }

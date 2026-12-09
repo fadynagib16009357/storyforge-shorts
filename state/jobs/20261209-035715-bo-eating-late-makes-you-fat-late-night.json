@@ -21,7 +21,7 @@
  "status": "waiting",
  "stage": "publish",
  "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+ "detail": "9 Shorts already published today; the next one goes out Thu 14:00 UTC",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -37,7 +37,9 @@
   "[2026-12-09T07:42:43+00:00] Short 2 rendered: 51.3s — Your Metabolism Doesn't Shut Down at Night",
   "[2026-12-09T07:44:09+00:00] Short 3 rendered: 49.1s — Eating Late Makes You Hungrier (Here's Why)",
   "[2026-12-09T07:44:16+00:00] quality checks passed",
-  "[2026-12-09T07:44:17+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
+  "[2026-12-09T07:44:17+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+  "[2026-12-09T08:42:40+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:43:03+00:00] long video uploaded: https://youtu.be/TqZrJX6oRtM (public)"
  ],
  "assets": {
   "shorts": [
@@ -75,9 +77,21 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "TqZrJX6oRtM",
+   "url": "https://youtu.be/TqZrJX6oRtM",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T08:43:03+00:00",
+   "thumbnail": "set",
+   "playlist": "Myths Busted",
+   "comment_id": "Ugxy0CeMwE-7qy5AvmB4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-09T07:44:21+00:00",
+ "updated": "2026-12-09T08:43:07+00:00",
  "plan": {
   "title": "Eating Late Won't Make You Fat (But It Does This Instead)",
   "logline": "Three late-night eating myths tested against the research: the 8pm fat switch, the night-time metabolism shutdown and the heavier night calorie, then where timing really matters: hunger, blood sugar, bedtime and the unplanned midnight snack.",
@@ -1831,5 +1845,5 @@
    }
   ]
  },
- "retry_after": "2026-12-09T08:05:00+00:00"
+ "retry_after": "2026-12-10T14:00:00+00:00"
 }
