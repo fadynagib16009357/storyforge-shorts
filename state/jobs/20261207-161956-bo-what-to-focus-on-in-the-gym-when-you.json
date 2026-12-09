@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -57,16 +57,23 @@
   "[2026-12-09T03:23:07+00:00] chart dropped (value 0.5 not found in the research notes): Studies indicate beginners on a consistent three‑day full‑bo",
   "[2026-12-09T03:23:07+00:00] plan ready: 'Beginner Gym Guide: 5 Priorities for Safe Strength Gains', 7 chapters, 88 scenes, 1511 words, 3 Shorts",
   "[2026-12-09T03:25:17+00:00] 75 images ready",
-  "[2026-12-09T03:27:59+00:00] narration: 11.2 min at speed 1.00, 1511 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-09T03:27:59+00:00] narration: 11.2 min at speed 1.00, 1511 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-09T03:36:37+00:00] long video rendered in 473s: 1920x1080, 11.2 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "853522644"
+  "work": "853548553",
+  "long": {
+   "file": "20261207-161956-bo-what-to-focus-on-in-the-gym-when-you-long.mp4",
+   "asset": "853547449",
+   "sha256": "6c7d7f9aaaa38a07b3fca70c6828bd58564d393b7d63d2cf49bc7f98f7324d09",
+   "duration": 671.3
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T03:28:04+00:00",
+ "updated": "2026-12-09T03:36:43+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2051,5 +2058,35 @@
    85,
    87
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "Day 1 Shock"
+  ],
+  [
+   92.0,
+   "Foundation Moves"
+  ],
+  [
+   188.3,
+   "Technique Over Weight"
+  ],
+  [
+   272.5,
+   "Progressive Overload"
+  ],
+  [
+   371.6,
+   "Recovery Basics"
+  ],
+  [
+   478.7,
+   "Program Simplicity"
+  ],
+  [
+   577.7,
+   "Beyond the Gym"
+  ]
+ ]
 }
