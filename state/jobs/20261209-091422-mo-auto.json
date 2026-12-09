@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T09:14:22+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.3-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,16 +31,23 @@
   "[2026-12-09T09:39:25+00:00] plan ready: 'How IKEA's Store Maze Forces You to Spend Money', 7 chapters, 72 scenes, 1360 words, 1 Shorts",
   "[2026-12-09T09:41:45+00:00] 65 images ready",
   "[2026-12-09T09:45:02+00:00] narration: 11.3 min at speed 1.00, 1360 timed words, voice am_michael (kokoro)",
-  "[2026-12-09T09:46:56+00:00] restored saved work files from the previous run"
+  "[2026-12-09T09:46:56+00:00] restored saved work files from the previous run",
+  "[2026-12-09T09:58:01+00:00] long video rendered in 584s: 1920x1080, 11.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "854719665"
+  "work": "854762204",
+  "long": {
+   "file": "20261209-091422-mo-auto-long.mp4",
+   "asset": "854760776",
+   "sha256": "78ab87332307cfbe369af4d74e4d8429596e66e530530d0f9991e3583e5b2c7c",
+   "duration": 679.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T09:48:17+00:00",
+ "updated": "2026-12-09T09:58:06+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Psychology Behind IKEA's Giant Maze",
@@ -1280,5 +1287,35 @@
    71
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Disorienting Arrow"
+  ],
+  [
+   91.5,
+   "Origins of the Box"
+  ],
+  [
+   194.0,
+   "The Gruen Effect"
+  ],
+  [
+   295.5,
+   "The Showroom Fantasy"
+  ],
+  [
+   391.9,
+   "The Meatball Strategy"
+  ],
+  [
+   488.9,
+   "The Self-Assembly Trap"
+  ],
+  [
+   595.4,
+   "The Architecture of Desire"
+  ]
+ ]
 }
