@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -52,10 +52,21 @@
   "[2026-12-09T02:42:48+00:00] plan ready: 'Why Your Gains Stall and How to Break the Fitness Plateau', 7 chapters, 87 scenes, 1525 words, 3 Shorts",
   "[2026-12-09T02:45:18+00:00] 76 images ready",
   "[2026-12-09T02:50:57+00:00] narration: 11.4 min at speed 1.00, 1525 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-09T03:05:59+00:00] long video rendered in 824s: 1920x1080, 11.4 min"
+  "[2026-12-09T03:05:59+00:00] long video rendered in 824s: 1920x1080, 11.4 min",
+  "[2026-12-09T03:06:06+00:00] thumbnail ready",
+  "[2026-12-09T03:08:17+00:00] Short 1 rendered: 50.7s — Why Your Muscles Feel Stuck After Weeks"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261207-161956-bo-what-to-do-when-you-feel-like-your-p-short1.mp4",
+    "asset": "853457627",
+    "sha256": "c96c80ebcf08801a3b6bb56231cd1b3428d6f38def8702008f12fac74b942e73",
+    "n": 1,
+    "duration": 50.7,
+    "title": "Why Your Muscles Feel Stuck After Weeks"
+   }
+  ],
   "work": "853450167",
   "long": {
    "file": "20261207-161956-bo-what-to-do-when-you-feel-like-your-p-long.mp4",
@@ -67,7 +78,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T03:06:04+00:00",
+ "updated": "2026-12-09T03:08:17+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2097,5 +2108,6 @@
    585.5,
    "Beyond the Plateau"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261207-161956-bo-what-to-do-when-you-feel-like-your-p/thumb.jpg"
 }
