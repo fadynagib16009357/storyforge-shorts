@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -35,7 +35,9 @@
   "[2026-12-09T01:04:33+00:00] thumbnail ready",
   "[2026-12-09T01:06:43+00:00] Short 1 rendered: 48.5s — Sleep More, Eat Less: 270 Fewer Calories a Day",
   "[2026-12-09T01:08:50+00:00] Short 2 rendered: 47.1s — Short Sleepers Were 4x Likelier to Catch a Cold",
-  "[2026-12-09T01:10:59+00:00] Short 3 rendered: 47.5s — More Sleep Made Athletes Faster and More Accurate"
+  "[2026-12-09T01:10:59+00:00] Short 3 rendered: 47.5s — More Sleep Made Athletes Faster and More Accurate",
+  "[2026-12-09T01:11:07+00:00] quality checks passed",
+  "[2026-12-09T01:11:08+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -64,7 +66,7 @@
     "title": "More Sleep Made Athletes Faster and More Accurate"
    }
   ],
-  "work": "853071773",
+  "work": "853094151",
   "long": {
    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-f-long.mp4",
    "asset": "853070267",
@@ -75,7 +77,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T01:10:59+00:00",
+ "updated": "2026-12-09T01:11:13+00:00",
  "plan": {
   "title": "What Happens to Your Body When You Finally Get Enough Sleep",
   "logline": "A night-by-night, week-by-week timeline of what changes when a short sleeper starts getting enough sleep: growth hormone and muscle repair, appetite hormones, eating less without dieting, blood pressure, immunity and athletic performance.",
@@ -1646,5 +1648,82 @@
    "For Good"
   ]
  ],
- "thumb_path": "state/jobs/20261208-135422-bo-what-happens-to-your-body-when-you-f/thumb.jpg"
+ "thumb_path": "state/jobs/20261208-135422-bo-what-happens-to-your-body-when-you-f/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-09T01:11:06+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261208-135422-bo-what-happens-to-your-body-when-you-f-long.mp4",
+   "title": "What Happens to Your Body When You Finally Get Enough Sleep",
+   "description": "Night 1 to Day 30: what changes inside your body when you stop running on short sleep, from growth hormone and muscle repair to appetite hormones, blood pressure, immunity and athletic performance. Based on real sleep-extension trials and the AASM/Sleep Research Society recommendation. Educational only, not medical advice.\n\nChapters\n00:00 Night 1\n01:44 Days 2 to 7\n03:01 Week 2\n04:28 After a Few Weeks\n05:47 After Five to Seven Weeks\n06:58 What Most People Miss\n07:49 For Good\n\nSources\n• Effect of Sleep Extension on Objectively Assessed Energy Intake (Tasali et al. 2022, JAMA Intern Med) — https://pmc.ncbi.nlm.nih.gov/articles/PMC8822469\n• Getting more sleep reduces caloric intake (UChicago Medicine, 2022) — https://www.uchicagomedicine.org/forefront/research-and-discoveries-articles/getting-more-sleep-reduces-caloric-intake\n• The Effects of Sleep Extension on the Athletic Performance of Collegiate Basketball Players (Mah et al. 2011, Sleep) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3119836\n• Sleep loss boosts appetite, may encourage weight gain (Spiegel et al. 2004) — https://www.uchicagomedicine.org/forefront/news/2004/december/sleep-loss-boosts-appetite-may-encourage-weight-gain\n• Sleep and sickness: short sleepers more likely to catch a cold (Prather et al. 2015) — https://www.cmu.edu/news/stories/archives/2015/august/sleep-and-sickness.html\n• The effect of acute sleep deprivation on skeletal muscle protein synthesis (Lamon et al. 2021) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7785053\n• Neurobehavioral dynamics following chronic sleep restriction: one night for recovery (Banks et al. 2010) — https://pmc.ncbi.nlm.nih.gov/articles/PMC2910531\n• Recommended Amount of Sleep for a Healthy Adult (AASM/SRS consensus, 2015) — https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#Sleep #Recovery #BodyScience",
+   "tags": "benefits of sleep, what happens when you sleep more, sleep extension, sleep and weight loss, sleep and appetite, sleep and muscle recovery, growth hormone sleep, sleep and immune system, how much sleep do I need, sleep and athletic performance, body science, human body, recovery, fitness, workout, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261208-135422-bo-what-happens-to-your-body-when-you-f/thumb.jpg",
+   "titles": [
+    "What Happens to Your Body When You Finally Get Enough Sleep",
+    "Sleep More for 30 Days: Your Body Will Change",
+    "Get Enough Sleep and Your Body Rebuilds Itself"
+   ],
+   "pinned_comment": "How many hours do you actually sleep on a normal weeknight, and what keeps you up?",
+   "playlist": "Recovery & Sleep"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-f-short1.mp4",
+    "title": "Sleep More, Eat Less: 270 Fewer Calories a Day",
+    "description": "Sleeping one extra hour made people eat about 270 fewer calories.\n\n▶ Full video: What Happens to Your Body When You Finally Get Enough Sleep\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Sleep #WeightLoss #BodyScience",
+    "titles": [
+     "Sleep More, Eat Less: 270 Fewer Calories a Day",
+     "More Sleep Cut Calories With No Diet",
+     "The Easiest Appetite Fix Is Sleep"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Finally Get Enough Sleep”."
+   },
+   {
+    "n": 2,
+    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-f-short2.mp4",
+    "title": "Short Sleepers Were 4x Likelier to Catch a Cold",
+    "description": "Sleep under six hours and you're four times likelier to catch a cold.\n\n▶ Full video: What Happens to Your Body When You Finally Get Enough Sleep\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Sleep #ImmuneSystem #BodyScience",
+    "titles": [
+     "Short Sleepers Were 4x Likelier to Catch a Cold",
+     "They Gave People a Cold Virus. Sleep Decided Who Got Sick",
+     "Sleep Less Than 6 Hours? Your Immune System Pays"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Finally Get Enough Sleep”."
+   },
+   {
+    "n": 3,
+    "file": "20261208-135422-bo-what-happens-to-your-body-when-you-f-short3.mp4",
+    "title": "More Sleep Made Athletes Faster and More Accurate",
+    "description": "More sleep made college athletes sprint faster and shoot more accurately.\n\n▶ Full video: What Happens to Your Body When You Finally Get Enough Sleep\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Sleep #Athlete #BodyScience",
+    "titles": [
+     "More Sleep Made Athletes Faster and More Accurate",
+     "The Free Performance Boost Athletes Ignore",
+     "10 Hours in Bed Changed This Team's Game"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Happens to Your Body When You Finally Get Enough Sleep”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
