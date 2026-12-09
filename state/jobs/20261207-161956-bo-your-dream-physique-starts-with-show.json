@@ -19,9 +19,9 @@
  "also_upload": "bible-chronicles",
  "created": "2026-12-07T16:19:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Paused: not enough time left in this run for rendering the 11-minute video (~14 min). Continues automatically in the next run.",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -52,16 +52,23 @@
   "[2026-12-09T03:51:11+00:00] plan ready: 'Show Up, Transform: The First Step to Your Dream Physique', 7 chapters, 84 scenes, 1469 words, 3 Shorts",
   "[2026-12-09T03:53:00+00:00] 74 images ready",
   "[2026-12-09T03:55:25+00:00] narration: 11.1 min at speed 1.00, 1469 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-09T03:57:16+00:00] restored saved work files from the previous run"
+  "[2026-12-09T03:57:16+00:00] restored saved work files from the previous run",
+  "[2026-12-09T04:09:01+00:00] long video rendered in 641s: 1920x1080, 11.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "853603454"
+  "work": "853644058",
+  "long": {
+   "file": "20261207-161956-bo-your-dream-physique-starts-with-show-long.mp4",
+   "asset": "853642476",
+   "sha256": "a7bae031aa01daa8bc7354fbeef8071c6ab06f39c8d02554da9442fcd49e339e",
+   "duration": 667.6
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T03:57:16+00:00",
+ "updated": "2026-12-09T04:09:05+00:00",
  "tts_engine": "kokoro",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
@@ -2090,5 +2097,35 @@
    81,
    83
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "Dare: Show Up Now"
+  ],
+  [
+   81.2,
+   "First Days: The Hidden Hobby"
+  ],
+  [
+   174.8,
+   "Week One: Invitation"
+  ],
+  [
+   270.2,
+   "Week Two: Building Skill"
+  ],
+  [
+   372.8,
+   "Month One: Confidence Grows"
+  ],
+  [
+   476.9,
+   "Limits: Need More Than Presence"
+  ],
+  [
+   573.3,
+   "Conclusion: Loop Back"
+  ]
+ ]
 }
