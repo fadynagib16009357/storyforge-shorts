@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T00:08:20+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -31,7 +31,9 @@
   "dropped long scripture quote Genesis 7:17-24",
   "dropped long scripture quote Genesis 8:1-4",
   "dropped long scripture quote Genesis 9:8-17",
-  "Short 1 skipped: 185 words / 10 scenes"
+  "Short 1 skipped: 185 words / 10 scenes",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/GRFJ0uUsKsI/edit → 'Related video' → choose “Noah’s Flood: History, Myth, and Modern Meaning” (https://youtu.be/4fs9wEctGjI) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6evEWzHTUus/edit → 'Related video' → choose “Noah’s Flood: History, Myth, and Modern Meaning” (https://youtu.be/4fs9wEctGjI) → Save."
  ],
  "log": [
   "[2026-12-09T00:08:20+00:00] job created for bible-chronicles: Noah and the Flood (bible, 10 long min, 3 Shorts, publish=public)",
@@ -50,7 +52,13 @@
   "[2026-12-09T07:22:40+00:00] Short 1 rendered: 54.5s — What Does the Rainbow Promise After the Flood?",
   "[2026-12-09T07:24:22+00:00] Short 2 rendered: 49.2s — When Everyone Says No, Should You Build Anyway?",
   "[2026-12-09T07:24:29+00:00] quality checks passed",
-  "[2026-12-09T07:24:30+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
+  "[2026-12-09T07:24:30+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
+  "[2026-12-09T08:40:37+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:40:46+00:00] long video uploaded: https://youtu.be/4fs9wEctGjI (public)",
+  "[2026-12-09T08:40:52+00:00] Short 1 uploaded: https://youtube.com/shorts/GRFJ0uUsKsI (public). Related video: manual_required",
+  "[2026-12-09T08:40:52+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/GRFJ0uUsKsI/edit → 'Related video' → choose “Noah’s Flood: History, Myth, and Modern Meaning” (https://youtu.be/4fs9wEctGjI) → Save.",
+  "[2026-12-09T08:40:56+00:00] Short 2 uploaded: https://youtube.com/shorts/6evEWzHTUus (public). Related video: manual_required",
+  "[2026-12-09T08:40:56+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6evEWzHTUus/edit → 'Related video' → choose “Noah’s Flood: History, Myth, and Modern Meaning” (https://youtu.be/4fs9wEctGjI) → Save."
  ],
  "assets": {
   "shorts": [
@@ -80,9 +88,56 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "GRFJ0uUsKsI",
+    "url": "https://youtube.com/shorts/GRFJ0uUsKsI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:40:51+00:00",
+    "title": "What Does the Rainbow Promise After the Flood?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "GRFJ0uUsKsI",
+     "long_id": "4fs9wEctGjI",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/GRFJ0uUsKsI/edit → 'Related video' → choose “Noah’s Flood: History, Myth, and Modern Meaning” (https://youtu.be/4fs9wEctGjI) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "6evEWzHTUus",
+    "url": "https://youtube.com/shorts/6evEWzHTUus",
+    "privacy": "public",
+    "uploaded_at": "2026-12-09T08:40:56+00:00",
+    "title": "When Everyone Says No, Should You Build Anyway?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "6evEWzHTUus",
+     "long_id": "4fs9wEctGjI",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6evEWzHTUus/edit → 'Related video' → choose “Noah’s Flood: History, Myth, and Modern Meaning” (https://youtu.be/4fs9wEctGjI) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "4fs9wEctGjI",
+   "url": "https://youtu.be/4fs9wEctGjI",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-09T08:40:46+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-09T07:24:34+00:00",
+ "updated": "2026-12-09T08:40:56+00:00",
  "plan": {
   "title": "Noah and the Flood: Truth, Myth, and Meaning",
   "logline": "Explore the ancient story of Noah’s Ark, its origins, contradictions, and what it teaches us today.",
@@ -1864,5 +1919,5 @@
    }
   ]
  },
- "retry_after": "2026-12-09T08:05:00+00:00"
+ "verify_tries": 1
 }

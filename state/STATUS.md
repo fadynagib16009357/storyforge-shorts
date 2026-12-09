@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-09T08:38:14+00:00
+Updated: 2026-12-09T08:40:56+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -20,11 +20,11 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **What happens to your body if you walk 10,000 steps every day (30 days and beyond)** — queued · plan · 0% — Waiting to start
 - **Intermittent fasting vs eating less (daily calorie restriction)** — waiting · verify · 97% — YouTube is still processing 4 video(s)
 - **Eating late makes you fat (late-night eating myths)** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
-- **Noah and the Flood** — waiting · publish · 90% — Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)
-- **Moses and the Parting of the Red Sea** — waiting · verify · 97% — YouTube is still processing 4 video(s)
+- **Noah and the Flood** — waiting · verify · 97% — YouTube is still processing 3 video(s)
+- **Moses and the Parting of the Red Sea** — done · done · 100% — Finished — see the related-video step for each Short
 - **David and Goliath** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-09T08:38:14+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-09T08:40:56+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

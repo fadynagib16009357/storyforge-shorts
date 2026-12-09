@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -49,7 +49,9 @@
   "[2026-12-09T08:38:07+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/BBQngl1YeoY/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
   "[2026-12-09T08:38:14+00:00] Short 3 uploaded: https://youtube.com/shorts/9LmotWmqGkY (public). Related video: manual_required",
   "[2026-12-09T08:38:14+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9LmotWmqGkY/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
-  "[2026-12-09T08:40:28+00:00] restored saved work files from the previous run"
+  "[2026-12-09T08:40:28+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:40:36+00:00] publishing verified: S_fHmIrcWy8=public, JKuG7upXVco=public, BBQngl1YeoY=public, 9LmotWmqGkY=public",
+  "[2026-12-09T08:40:36+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -102,9 +104,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/JKuG7upXVco/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -120,9 +122,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/BBQngl1YeoY/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -138,9 +140,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9LmotWmqGkY/edit → 'Related video' → choose “معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر” (https://youtu.be/S_fHmIrcWy8) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -150,12 +152,12 @@
    "requested": "public",
    "uploaded_at": "2026-12-09T08:37:51+00:00",
    "thumbnail": "set",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T08:40:28+00:00",
+ "updated": "2026-12-09T08:40:36+00:00",
  "plan": {
   "title": "معجزة شقّ البحر الأحمر",
   "logline": "قصة موسى وانقسام مياه البحر الأحمر تُظهر قوة الإيمان والثقة في الله حين يواجه الإنسان مستحيلًا.",
@@ -1851,5 +1853,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
