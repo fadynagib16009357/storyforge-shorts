@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-09T03:57:15+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -48,7 +48,9 @@
   "[2026-12-09T08:10:33+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/1g4FrGrc5LE/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save.",
   "[2026-12-09T08:10:37+00:00] Short 3 uploaded: https://youtube.com/shorts/Z1wn_BAI3H0 (public). Related video: manual_required",
   "[2026-12-09T08:10:37+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Z1wn_BAI3H0/edit → 'Related video' → choose “Intermittent Fasting vs Eating Less: Which Loses More Fat?” (https://youtu.be/IlK0s32XcM0) → Save.",
-  "[2026-12-09T08:44:50+00:00] restored saved work files from the previous run"
+  "[2026-12-09T08:44:50+00:00] restored saved work files from the previous run",
+  "[2026-12-09T08:44:57+00:00] publishing verified: IlK0s32XcM0=public, F9qT1cuhoJI=public, 1g4FrGrc5LE=public, Z1wn_BAI3H0=public",
+  "[2026-12-09T08:44:57+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -104,9 +106,9 @@
     "playlist": "Nutrition & Supplements",
     "comment_id": "UgzrnFsxJSpMRn7a44x4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -125,9 +127,9 @@
     "playlist": "Nutrition & Supplements",
     "comment_id": "UgzphXK3FoNzZnLndSV4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -146,9 +148,9 @@
     "playlist": "Nutrition & Supplements",
     "comment_id": "UgyLak4se2_lQ6Ae26h4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -162,11 +164,11 @@
    "comment_id": "UgzpSWglapl7Q4H55tZ4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-09T08:44:50+00:00",
+ "updated": "2026-12-09T08:44:57+00:00",
  "plan": {
   "title": "Intermittent Fasting vs Eating Less: Which Loses More Fat?",
   "logline": "A round-by-round head to head of intermittent fasting and plain daily calorie restriction: what fasting is, fat loss, muscle, blood sugar, sticking with it and who should skip fasting, with a clear verdict for each goal.",
@@ -1898,5 +1900,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
