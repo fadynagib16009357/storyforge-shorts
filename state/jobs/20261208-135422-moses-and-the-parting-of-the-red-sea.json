@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,10 +30,21 @@
   "[2026-12-09T06:24:48+00:00] plan ready: 'معجزة شقّ البحر الأحمر: قصة موسى وإيمان لا يُقهر', 7 chapters, 57 scenes, 937 words, 3 Shorts",
   "[2026-12-09T06:27:43+00:00] 72 images ready",
   "[2026-12-09T06:28:24+00:00] narration: 12.3 min at speed 1.00, 937 timed words, voice ar-EG-ShakirNeural (piper)",
-  "[2026-12-09T06:44:40+00:00] long video rendered in 883s: 1920x1080, 12.3 min"
+  "[2026-12-09T06:44:40+00:00] long video rendered in 883s: 1920x1080, 12.3 min",
+  "[2026-12-09T06:44:45+00:00] thumbnail ready",
+  "[2026-12-09T06:46:49+00:00] Short 1 rendered: 56.9s — هل كان عبور موسى عبر بحيرة القصب؟"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261208-135422-moses-and-the-parting-of-the-red-sea-short1.mp4",
+    "asset": "854123938",
+    "sha256": "30c4dc043d17986eaeb34dcb6ca081ba7983b6e491b5b5e2d7ce89b85cb2b00f",
+    "n": 1,
+    "duration": 56.9,
+    "title": "هل كان عبور موسى عبر بحيرة القصب؟"
+   }
+  ],
   "work": "854117438",
   "long": {
    "file": "20261208-135422-moses-and-the-parting-of-the-red-sea-long.mp4",
@@ -46,7 +57,7 @@
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-09T06:44:43+00:00",
+ "updated": "2026-12-09T06:46:49+00:00",
  "plan": {
   "title": "معجزة شقّ البحر الأحمر",
   "logline": "قصة موسى وانقسام مياه البحر الأحمر تُظهر قوة الإيمان والثقة في الله حين يواجه الإنسان مستحيلًا.",
@@ -1663,5 +1674,6 @@
    617.5,
    "الأغنية والرسالة"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261208-135422-moses-and-the-parting-of-the-red-sea/thumb.jpg"
 }
