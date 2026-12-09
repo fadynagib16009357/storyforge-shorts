@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -36,7 +36,9 @@
   "[2026-12-09T00:12:13+00:00] restored saved work files from the previous run",
   "[2026-12-09T00:14:44+00:00] Short 1 rendered: 53.8s — Push-Ups Built as Much Chest as Bench Press",
   "[2026-12-09T00:17:14+00:00] Short 2 rendered: 55.7s — Heavy vs Light Weights: Which Makes You Stronger?",
-  "[2026-12-09T00:19:24+00:00] Short 3 rendered: 49.4s — Why Air Squats Stop Building Your Legs"
+  "[2026-12-09T00:19:24+00:00] Short 3 rendered: 49.4s — Why Air Squats Stop Building Your Legs",
+  "[2026-12-09T00:19:32+00:00] quality checks passed",
+  "[2026-12-09T00:19:34+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)"
  ],
  "assets": {
   "shorts": [
@@ -65,7 +67,7 @@
     "title": "Why Air Squats Stop Building Your Legs"
    }
   ],
-  "work": "852890872",
+  "work": "852935084",
   "long": {
    "file": "20261208-135422-bo-gym-vs-calisthenics-which-builds-mor-long.mp4",
    "asset": "852888899",
@@ -76,7 +78,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T00:19:24+00:00",
+ "updated": "2026-12-09T00:19:38+00:00",
  "plan": {
   "title": "Gym vs Calisthenics: Which Builds More Muscle?",
   "logline": "A round-by-round fight between gym lifting and bodyweight training, showing that muscle growth is a tie when sets are hard and progressed, heavy loads win for max strength and legs, and calisthenics wins on cost and convenience.",
@@ -1637,5 +1639,82 @@
    "The Final Verdict"
   ]
  ],
- "thumb_path": "state/jobs/20261208-135422-bo-gym-vs-calisthenics-which-builds-mor/thumb.jpg"
+ "thumb_path": "state/jobs/20261208-135422-bo-gym-vs-calisthenics-which-builds-mor/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-09T00:19:29+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261208-135422-bo-gym-vs-calisthenics-which-builds-mor-long.mp4",
+   "title": "Gym vs Calisthenics: Which Builds More Muscle?",
+   "description": "Gym lifting and calisthenics, head to head: muscle growth, max strength, legs, fat loss, cost and beginners, using controlled studies and meta-analyses. Push-ups can match the bench press for muscle when every set is hard, heavy loads win for max strength, and calisthenics wins on cost and convenience. Educational only, not medical advice.\n\nChapters\n00:00 The Fight\n00:55 Round 1: Building Muscle\n02:36 Round 2: Max Strength\n04:08 Round 3: Legs\n05:19 Round 4: Fat Loss\n06:20 Round 5: Cost, Convenience and Beginners\n07:29 The Final Verdict\n\nSources\n• Low-load bench press and push-up induce similar muscle hypertrophy and strength gain (Kikuchi & Nakazato 2017) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864\n• Bench press and push-up at comparable levels of muscle activity results in similar strength gains (Calatayud et al. 2015) — https://roderic.uv.es/bitstreams/9b37d667-9048-4ecb-81de-33572f0f9d02/download\n• Loading Recommendations for Muscle Strength, Hypertrophy, and Local Endurance: A Re-Examination of the Repetition Continuum (Schoenfeld et al. 2021) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7927075/\n• Effects of Resistance Training Performed with Different Loads in Untrained and Trained Male Adult Individuals (Lacio et al. 2021) — https://pmc.ncbi.nlm.nih.gov/articles/PMC8582674\n• Are the Hypertrophic Adaptations to High and Low-Load Resistance Training Muscle Fiber Type Specific? (Grgic & Schoenfeld 2018) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5915697\n• NHS: Physical activity guidelines for adults aged 19 to 64 — https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#Calisthenics #GymVsCalisthenics #MuscleScience",
+   "tags": "gym vs calisthenics, calisthenics vs weights, push-ups vs bench press, bodyweight training, can you build muscle with calisthenics, home workout vs gym, muscle growth, strength training, progressive overload, leg training at home, fitness science, exercise science, fitness, workout, human body, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261208-135422-bo-gym-vs-calisthenics-which-builds-mor/thumb.jpg",
+   "titles": [
+    "Gym vs Calisthenics: Which Builds More Muscle?",
+    "Gym vs Calisthenics: The Clear Winner for Every Goal",
+    "Bodyweight vs Weights: What the Studies Really Show"
+   ],
+   "pinned_comment": "Team gym, team calisthenics, or both? Which exercise do you find hardest to progress without weights?",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261208-135422-bo-gym-vs-calisthenics-which-builds-mor-short1.mp4",
+    "title": "Push-Ups Built as Much Chest as Bench Press",
+    "description": "Push-ups matched the bench press for chest growth in an eight-week study.\n\n▶ Full video: Gym vs Calisthenics: Which Builds More Muscle?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Calisthenics #PushUps #MuscleScience",
+    "titles": [
+     "Push-Ups Built as Much Chest as Bench Press",
+     "Push-Ups vs Bench Press: The Chest Study",
+     "Do Push-Ups Really Build Muscle?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Gym vs Calisthenics: Which Builds More Muscle?”."
+   },
+   {
+    "n": 2,
+    "file": "20261208-135422-bo-gym-vs-calisthenics-which-builds-mor-short2.mp4",
+    "title": "Heavy vs Light Weights: Which Makes You Stronger?",
+    "description": "Want your biggest max lift? Heavy weights win, 35.4 percent to 28.\n\n▶ Full video: Gym vs Calisthenics: Which Builds More Muscle?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #StrengthTraining #Gym #MuscleScience",
+    "titles": [
+     "Heavy vs Light Weights: Which Makes You Stronger?",
+     "Want Max Strength? Lift Heavy",
+     "Light Weights Build Muscle, But Not This"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Gym vs Calisthenics: Which Builds More Muscle?”."
+   },
+   {
+    "n": 3,
+    "file": "20261208-135422-bo-gym-vs-calisthenics-which-builds-mor-short3.mp4",
+    "title": "Why Air Squats Stop Building Your Legs",
+    "description": "Train your legs too light, and your muscle gains can drop by half.\n\n▶ Full video: Gym vs Calisthenics: Which Builds More Muscle?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #LegDay #Calisthenics #MuscleScience",
+    "titles": [
+     "Why Air Squats Stop Building Your Legs",
+     "Too Light to Grow? The Leg Training Rule",
+     "Bodyweight Legs: Make Them Grow"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Gym vs Calisthenics: Which Builds More Muscle?”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-09T08:05:00+00:00"
 }
