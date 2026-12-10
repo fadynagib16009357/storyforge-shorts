@@ -41,8 +41,9 @@ def prepare(path, mood, motion, raw=False):
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
-def plan_shots(scene_images, timing, total):
-    """Merge consecutive scenes that share an image into one shot; alternate push-in / pull-out."""
+def plan_shots(scene_images, timing, total, fast_cuts=False):
+    """Merge consecutive scenes that share an image into one shot; alternate push-in / pull-out.
+    fast_cuts: a shot longer than ~4.5 s is cut in two: wide, then a closer framing of the same picture."""
     starts = [0.0] + [s["start"] for s in timing["scenes"][1:]]
     ends = starts[1:] + [total]
     shots = []
@@ -53,14 +54,27 @@ def plan_shots(scene_images, timing, total):
             continue
         shots.append({"key": key, "path": scene_images[i], "start": a, "end": b,
                       "dir": 1 if len(shots) % 2 == 0 else -1, "scene": i})
+    if fast_cuts:
+        out = []
+        for sh in shots:
+            if sh["end"] - sh["start"] > 4.5:
+                mid = (sh["start"] + sh["end"]) / 2
+                out.append(dict(sh, end=mid))
+                out.append(dict(sh, start=mid, close=True, dir=-sh["dir"]))
+            else:
+                out.append(sh)
+        shots = out
     return shots
 
 
-def render_long(plan, scene_images, timing, wav_path, ass_path, out_path, total, motion=None, fps=None):
+def render_long(plan, scene_images, timing, wav_path, ass_path, out_path, total, motion=None, fps=None, living=None):
+    """living: image paths (str) whose characters are cut out and gently animated (see living.py)."""
+    from . import living as lv
     motion = config.LONG_MOTION if motion is None else motion
     fps = fps or config.LONG_FPS
     mood = plan.get("mood", "lesson")
-    shots = plan_shots(scene_images, timing, total)
+    shots = plan_shots(scene_images, timing, total, fast_cuts=bool(plan.get("fast_cuts")))
+    living = set(living or [])
     cache = {}
 
     def src(shot):
@@ -68,20 +82,40 @@ def render_long(plan, scene_images, timing, wav_path, ass_path, out_path, total,
         if k not in cache:
             if len(cache) > 6:  # keep memory small on long videos
                 cache.pop(next(iter(cache)))
-            cache[k] = prepare(shot["path"], mood, motion, raw=Path(shot["path"]).name in plan.get("chart_imgs", []))
+            raw = Path(shot["path"]).name in plan.get("chart_imgs", [])
+            img = prepare(shot["path"], mood, motion, raw=raw)
+            entry = {"img": img, "layers": None}
+            if motion and not raw and k in living:
+                m = lv.get_mask(shot["path"])
+                if m is not None:
+                    try:
+                        entry["layers"] = lv.layers(img, m)
+                    except Exception as e:
+                        print(f"living: skipped {Path(shot['path']).name}: {e}")
+            cache[k] = entry
         return cache[k]
 
     def frame_of(shot, t):
-        img = src(shot)
+        e = src(shot)
+        img = e["img"]
         if not motion:
             return img
         rel = min(max((t - shot["start"]) / max(0.001, shot["end"] - shot["start"]), 0), 1)
         rel = rel * rel * (3 - 2 * rel)
         z = 1 + ZOOM * rel if shot["dir"] > 0 else (1 + ZOOM) - ZOOM * rel  # growing z = push in
+        cx, cy = img.width / 2, None
+        if e["layers"]:
+            bg, fg, pos, amp = e["layers"]
+            img = lv.compose(bg, fg, pos, t - shot["start"], seed=shot["scene"],
+                             parallax=10 * amp * shot["dir"] * (rel - 0.5), amp=amp)
+            if shot.get("close"):
+                cx = pos[0] + fg.width / 2
+        if shot.get("close"):
+            z *= 1.14  # the cut to a closer framing of the same picture
         bw = img.width / z
         bh = bw * H / W
-        x0 = (img.width - bw) / 2
-        y0 = (img.height - bh) * 0.45
+        x0 = min(max(cx - bw / 2, 0), img.width - bw)
+        y0 = (img.height - bh) * (0.35 if shot.get("close") else 0.45)
         return img.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + bw, y0 + bh))
 
     fonts = str(config.FONTS_DIR).replace(":", r"\:")

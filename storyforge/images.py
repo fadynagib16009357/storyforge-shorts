@@ -25,7 +25,9 @@ _DRAWN = re.compile(r"\b(?:cartoon|illustration|illustrated|comic|2D|hand-drawn|
 _HUMAN = re.compile(r"\b(?:man|men|woman|person|people|figure|character|characters|arm|arms|hand|body)\b", re.I)
 NO_PEOPLE = "objects only, no people, no faces, no words or numbers"
 DRAWN_HINT = ("clean 2D cartoon illustration, consistent character design, correct anatomy, "
-              "normal well-drawn hands and feet, only the characters named in the scene")
+              "normal well-drawn hands and feet, only the characters named in the scene, "
+              "no readable text, letters or numbers anywhere, any red highlight only on the one muscle named, "
+              "never a whole red body")
 
 
 _PEOPLE_CLAUSE = re.compile(r"\b(?:face|faces|shorts|sneakers|man|men|people|person|character|characters)\b", re.I)
@@ -67,7 +69,15 @@ def generate(story, scene_index, out_path, allow_local=None):
         return _placeholder(story, scene_index, out_path)
     if config.CF_API_TOKEN and not state.paused_until("cloudflare"):
         try:
-            if _scene_refs(story, scene):
+            refs = _scene_refs(story, scene)
+            if len(refs) >= 3:  # three people in one picture get mixed up: draw each alone, then compose
+                try:
+                    return _group_from_singles(story, scene, out_path, refs)
+                except QuotaExhausted:
+                    raise
+                except Exception as e:
+                    print(f"group picture fell back to one drawing: {e}")
+            if refs:
                 return _cloudflare_refs(story, scene, out_path)
             return _cloudflare(story, scene, out_path)
         except QuotaExhausted:
@@ -137,6 +147,57 @@ def ref_prompt(story, scene, refs):
             f"no extra people. {who}. Keep each one's face, body shape and colours exactly as in their picture")
     parts = [head, scene["visual"], "full head and face visible", story.get("style", ""), DRAWN_HINT, NEGATIVE_HINT]
     return ". ".join(p for p in parts if p)[:2000]
+
+
+def _group_from_singles(story, scene, out_path, refs):
+    """A scene with 3+ characters: each character drawn on their own from their reference picture, cut out,
+    and placed side by side on an empty background of the same setting. Keeps every face and body right."""
+    import tempfile
+    from pathlib import Path
+    from . import living
+    w, h = story.get("ref_size") or (1280, 720)
+    tmp = Path(tempfile.mkdtemp(prefix="group-"))
+    m = re.search(r"\b(?:in|at|into|out of) (?:a |an |the )?([a-z ,-]{3,40}?)(?:,|$)", scene.get("visual", ""), re.I)
+    setting = m.group(1).strip() if m else "simple room"
+    bg_scene = {"visual": f"empty {setting}, objects only, no people, wide shot", "chars": []}
+    _cloudflare(story, bg_scene, tmp / "bg.jpg")
+    bg = Image.open(tmp / "bg.jpg").convert("RGB")
+    s = max(w / bg.width, h / bg.height)
+    bg = bg.resize((round(bg.width * s), round(bg.height * s)), Image.LANCZOS)
+    bg = bg.crop(((bg.width - w) // 2, (bg.height - h) // 2, (bg.width - w) // 2 + w, (bg.height - h) // 2 + h))
+    action = re.sub(r"\b(three|four|all) (characters|people|friends|men)\b", "", scene.get("visual", ""), flags=re.I)
+    solo_story = dict(story, ref_size=(576, 1024))
+    cuts = []
+    for i, (c, _p) in enumerate(refs):
+        solo = {"visual": f"only {c['name']}, full body from head to feet, front view, {action}, "
+                          f"plain flat light background", "chars": [c["id"]]}
+        f = tmp / f"c{i}.jpg"
+        _cloudflare_refs(solo_story, solo, f)
+        mask = living.get_mask(f)
+        if mask is None:
+            raise RuntimeError(f"no clean cut-out of {c['name']}")
+        im = Image.open(f).convert("RGB")
+        a = mask.resize(im.size)
+        box = a.point(lambda v: 255 if v > 40 else 0).getbbox()
+        if not box:
+            raise RuntimeError(f"empty cut-out of {c['name']}")
+        piece = im.crop(box)
+        piece.putalpha(a.crop(box))
+        cuts.append(piece)
+    target_h = int(h * 0.80)
+    floor = int(h * 0.93)
+    canvas = bg.convert("RGBA")
+    n = len(cuts)
+    for i, piece in enumerate(cuts):
+        k = min(target_h / piece.height, (w / n) * 0.92 / piece.width)  # never overlap the neighbours
+        piece = piece.resize((max(1, round(piece.width * k)), max(1, round(piece.height * k))), Image.LANCZOS)
+        cx = int(w * (i + 1) / (n + 1))
+        shadow = Image.new("RGBA", (int(piece.width * 0.8), 26), (0, 0, 0, 0))
+        ImageDraw.Draw(shadow).ellipse((0, 0, shadow.width - 1, 25), fill=(0, 0, 0, 45))
+        canvas.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(6)), (cx - shadow.width // 2, floor - 13))
+        canvas.alpha_composite(piece, (cx - piece.width // 2, floor - piece.height))
+    canvas.convert("RGB").save(out_path, quality=95)
+    return out_path
 
 
 def _cloudflare_refs(story, scene, out_path):

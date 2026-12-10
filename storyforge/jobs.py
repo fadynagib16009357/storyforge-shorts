@@ -267,7 +267,7 @@ def apply_plan_patch(job, patch):
     """patch: {"style", "style_extra", "characters", "char_refs": {id: repo path}, "hard_cuts",
     "visuals": {"/path/to/scene": [visual, environment]}}."""
     plan = job["plan"]
-    for k in ("style", "style_extra", "characters", "char_refs", "hard_cuts"):
+    for k in ("style", "style_extra", "characters", "char_refs", "hard_cuts", "living", "fast_cuts"):
         if k in patch:
             plan[k] = patch[k]
     n = 0
@@ -963,6 +963,8 @@ def stage_render_long(job, deadline):
     timing = json.loads((wd / "long_timing.json").read_text())
     total = timing["total"]
     est = total * (1.1 if config.LONG_MOTION else 0.5) + 120
+    if job["plan"].get("living"):
+        est = total * 2.0 + 300  # cut-outs + compositing every frame
     _need(deadline, est, f"rendering the {total / 60:.0f}-minute video (~{est / 60:.0f} min)")
     _disk_check(4)
     scenes = long_scenes(job)
@@ -977,7 +979,9 @@ def stage_render_long(job, deadline):
     t0 = time.time()
     job["detail"] = f"Rendering the {total / 60:.1f}-minute video"
     save(job, push=True)
-    render_long.render_long(job["plan"], paths, timing, wd / "long.wav", wd / "long.ass", out, total)
+    living = ({str(paths[i]) for i, sc in enumerate(scenes) if sc.get("chars")}
+              if job["plan"].get("living") else set())  # owner 2026-12-10: characters gently move (living.py)
+    render_long.render_long(job["plan"], paths, timing, wd / "long.wav", wd / "long.ass", out, total, living=living)
     (wd / "long.wav").unlink(missing_ok=True)
     job["chapters"] = [[round(t, 1), title] for t, title in marks]
     info = store_video(job, out)
