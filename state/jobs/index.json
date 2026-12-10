@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:23:20+00:00",
+ "updated": "2026-12-10T05:24:39+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -96,13 +96,13 @@
    "topic": "Noah's Ark and the Flood",
    "profile": "bible",
    "channel": "bible-chronicles",
-   "title": null,
+   "title": "قصة نوح عليه السلام والفلك العظيم",
    "status": "running",
-   "stage": "plan",
-   "progress": 2,
-   "detail": "'plan' failed; retrying in the next run",
+   "stage": "images",
+   "progress": 39,
+   "detail": "Generating images: 40/49",
    "created": "2026-12-10T04:55:31+00:00",
-   "updated": "2026-12-10T05:23:20+00:00",
+   "updated": "2026-12-10T05:24:39+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -125,7 +125,14 @@
      "message": "plan failed (attempt 2/3): QualityRejected('Short 3 has too few scenes')"
     }
    ],
-   "warnings": [],
+   "warnings": [
+    "dropped scripture scene 'نوح 7:71-8:71' (could not fetch the exact verse text)",
+    "dropped scripture scene 'Hud 11:40' (could not fetch the exact verse text)",
+    "dropped scripture scene 'سورة هود: 40' (could not fetch the exact verse text)",
+    "dropped scripture scene 'Quran 11:44' (could not fetch the exact verse text)",
+    "dropped scripture scene 'هود: 40' (could not fetch the exact verse text)",
+    "dropped scripture scene 'Hud 11:44' (could not fetch the exact verse text)"
+   ],
    "qa": null,
    "upload_kit": null
   },

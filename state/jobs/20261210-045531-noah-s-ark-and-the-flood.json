@@ -19,12 +19,10 @@
  "also_upload": "",
  "created": "2026-12-10T04:55:31+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 2,
- "detail": "'plan' failed; retrying in the next run",
- "attempts": {
-  "plan": 2
- },
+ "stage": "images",
+ "progress": 39,
+ "detail": "Generating images: 40/49",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-10T05:19:38+00:00",
@@ -37,1649 +35,1120 @@
    "message": "plan failed (attempt 2/3): QualityRejected('Short 3 has too few scenes')"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "dropped scripture scene 'نوح 7:71-8:71' (could not fetch the exact verse text)",
+  "dropped scripture scene 'Hud 11:40' (could not fetch the exact verse text)",
+  "dropped scripture scene 'سورة هود: 40' (could not fetch the exact verse text)",
+  "dropped scripture scene 'Quran 11:44' (could not fetch the exact verse text)",
+  "dropped scripture scene 'هود: 40' (could not fetch the exact verse text)",
+  "dropped scripture scene 'Hud 11:44' (could not fetch the exact verse text)"
+ ],
  "log": [
   "[2026-12-10T04:55:31+00:00] job created for bible-chronicles: Noah's Ark and the Flood (bible, 10 long min, 3 Shorts, publish=public)",
   "[2026-12-10T05:19:38+00:00] plan failed (attempt 1/3): QualityRejected('Short 1 has too few scenes')",
-  "[2026-12-10T05:21:40+00:00] plan failed (attempt 2/3): QualityRejected('Short 3 has too few scenes')"
+  "[2026-12-10T05:21:40+00:00] plan failed (attempt 2/3): QualityRejected('Short 3 has too few scenes')",
+  "[2026-12-10T05:23:28+00:00] dropped scripture scene 'نوح 7:71-8:71' (could not fetch the exact verse text)",
+  "[2026-12-10T05:23:28+00:00] dropped scripture scene 'Hud 11:40' (could not fetch the exact verse text)",
+  "[2026-12-10T05:23:28+00:00] dropped scripture scene 'سورة هود: 40' (could not fetch the exact verse text)",
+  "[2026-12-10T05:23:28+00:00] dropped scripture scene 'Quran 11:44' (could not fetch the exact verse text)",
+  "[2026-12-10T05:23:28+00:00] dropped scripture scene 'هود: 40' (could not fetch the exact verse text)",
+  "[2026-12-10T05:23:28+00:00] dropped scripture scene 'Hud 11:44' (could not fetch the exact verse text)",
+  "[2026-12-10T05:23:28+00:00] plan ready: 'قصة نوح عليه السلام والفلك العظيم', 7 chapters, 38 scenes, 719 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "858820240"
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-10T05:23:20+00:00",
- "plan_steps": {
-  "research": {
-   "text": "### Ark Encounter\nArk Encounter is a Christian theme park that opened in Williamstown, Kentucky, United States, in 2016. The centerpiece of the park is a large representation of Noah's Ark, based on the Genesis flood narrative contained in the Bible. It is 510 feet (155.4 m) long, 85 feet (25.9 m) wide, and 51 feet (15.5 m) high.\nArk Encounter is operated by Answers in Genesis (AiG), a young Earth creationist organization that also operates the Creation Museum 45 miles (70 km) away in Petersburg, Kentucky. Australian creationist and CEO of AiG Ken Ham founded the park. The theme park promotes faith-based, pseudoscientific young Earth creationist beliefs about the age of the universe, age of the Earth, and co-existence of humans and non-avian dinosaurs.\nA dispute over AiG's hiring practices was adjudicated in U.S. Federal court, which found in 2016 that the organization could require Ark Encounter employees to sign a statement of faith as a condition of their employment, prompting criticism of the park's hiring practices.\n\n== Visitor experience ==\nThe ark contains 132 bays, each standing about 18 feet (5.5 m) high, arranged into three decks. Visitors enter on the lowest deck and move between decks on ramps constructed through the center of the ark. Bays on the first deck contain models of some animals that AiG believes could have been on the ark. The models are meant to represent \"kinds\" of animals, which AiG says gave rise to modern animals after the flood. Prior to the Ark's opening, media outlets reported it would feature models of dinosaurs and \"Biblical unicorns\".\n\nThe second deck contains more animal models, along with dioramas of Noah's workshop and a blacksmith. Bays on the third deck contain displays presenting what AiG believes might have happened inside and outside the ark during the flood. Displays in three of the bays include artifacts from the Green Collection and promote the Museum of the Bible, a Washington, D.C. attraction constructed by the Green family, who donated to the Ark Encounter's construction.\nRoadsideAmerica.com rated the displays depicting the sinful state of the world before the flood, including a priest sacrificing an infant to an unnamed snake god and people fighting a giant and a dinosaur in a gladiatorial arena, as among the most memorable exhibits in the attraction. Visiting scientists, however, find the juxtaposition of humans and dinosaurs not only ridiculous, but also harmful to young guests. In an interview discussing her tour of the Ark Encounter, Bailey Harris states that, while she was impressed with the size of the attraction, she found it “all much sillier than I expected. The dinosaurs that are everywhere in displays with humans, like in the Flintstones, gets old really fast...The antiscience represented along with this magnificence is so dangerous to children...It is designed to overwhelm children with its size and beauty to then present untruths from beginning to end.”\nThe ark is held 15 feet (4.6 m) off the ground by a series of concrete towers. The starboard side of the hull merges into three 80-foot (24 m) masonry towers containing stairwells, elevators, and restrooms.\nBesides the Ark Encounter itself, there are a handful of other attractions within the theme park, including Emzara's Kitchen, a two-story, buffet-style restaurant with a capacity of 1,500 guests, making it one of the largest restaurants in the world. The park also has ziplining and a virtual reality theater. There is also a zoo, called Ararat Ridge Zoo, on the grounds. Live animals are sometimes brought into the Ark exhibit from the zoo.\n\n== History ==\n\n=== Planning ===\nOn December 1, 2010, the young Earth creationism group Answers in Genesis (AiG) and the for-profit corporation Ark Encounter, LLC announced that they would partner to build a theme park called Ark Encounter that, as they claimed, would \"lend credence to the biblical account of a catastrophic flood and to dispel doubts that Noah could have fit two of every kind of animal onto a 500-foot-long ark\". The partners projected that the fully completed park would cost $150 million, which they intended to raise privately.\nUnder a program enacted by the Kentucky General Assembly in 2010, Ark Encounter investors applied for Economic Development Incentives that would allow them to recoup 25 percent of the project's construction costs by keeping a portion of the park's sales taxes during its first ten years of operation. Receipt of the incentives would be contingent upon Ark Encounter meeting established performance goals upon opening. A press release from Kentucky Governor Steve Beshear's office cited a feasibility study commissioned by Ark Encounter, LLC and conducted by consumer research corporation America's Research Group Limited, Inc.\nThe company had also conducted the feasibility study for AiG's Ark Encounter and an attitudinal survey included in Ken Ham's book Already Gone; ARC founder C. Britt Beemer was credited as a co-author of the book. This projected the park could employ 900 people, attract as many as 1.6 million visitors in its first year of operation, and generate a $214 million economic impact for the region. The group selected an 800-acre (320 ha) parcel near Interstate 75 in Grant County, Kentucky, near the city of Williamstown and about 45 miles (70 km) from AiG's Creation Museum in Petersburg, Kentucky.\nThe city of Williamstown designated a 1.25-mile (2.01 km) radius around the Ark Encounter site as a tax increment financing district, meaning 75 percent of sales and property taxes collected in the district would return to Ark Encounter for a period of 30 years. Employees working in the district would also pay a 2 percent employment tax over the same time frame that would go to the Ark Encounter.\nThe Grant County Industrial Development Authority paid Ark Encounter, LLC $195,000 to compensate the corporation for the fact that word of their interest in building the attraction in Grant County had leaked early, causing land prices to double in the area. Further, the Grant County Fiscal Court discounted the sale price of 100 acres (40 ha) of the site to influence the final selection.\nCiting the proffered incentives, Ark Encounter, LLC made the Grant County site their final selection and scheduled groundbreaking for August 2011. Plans for additional phases of the park include a model of the Tower of Babel, along with replicas of an ancient walled city and a first-century Middle Eastern village.\n\n=== Purchase of site ===\n\nArk Encounter, LLC finalized the purchase of the entire Ark Encounter site in February 2012. At that time, AiG announced the decision to construct the park in phases, saying it had raised only $5 million of the $24 million needed to begin construction. The first phase included a full-scale model of Noah's Ark and a petting zoo. Plans for five subsequent phases included replicas of an ancient walled city, a first-century Middle Eastern village, and the Tower of Babel; an aviary; and a 500-seat special effects theater.\n\nIn December 2013, the city of Williamstown offered $62 million using tax increment financing of bonds to jump-start construction on the Ark Encounter. The unrated bonds were backed by the Ark Encounter's projected future revenues, but the city was not liable for repaying them in the event that the revenues did not materialize. At the time of the offering, Ark Encounter, LLC had raised approximately $14 million toward construction of the park.\nA group of atheist objectors to the Ark Encounter attempted to disrupt the offering by registering for the sale themselves and conducting a public relations campaign against the bonds. In early January 2014, only $26.5 million in bonds had been sold; if at least $55 million in bonds were not sold by February 6, all of the bonds would be automatically redeemed.\nOn February 27, 2014, AiG founder Ken Ham announced that his February 4 debate on the viability of creationism with TV personality Bill Nye \"the Science Guy\" spurred bond sales, and that the Ark Encounter raised enough money to begin construction. AiG officials said the final cost of the park at its opening exceeded $100 million, including $62 million from the Williamstown bond offering and $36 million from individual donations. The second phase of the park construction was projected to commence in 2018 or 2019.\nThe 2014 Kentucky General Assembly allocated $1.15 million to Grant County for road improvements to accommodate the heavier traffic expected to be generated by the Ark Encounter. The Assembly also projected the need for $9.1 million in 2017 to improve the Interstate 75 interchange at Williamstown, but this allocation was beyond the scope of the state's two-year road funding plan. The 2016 General Assembly allocated $10 million to create a new interchange between Kentucky Route 36 (KY 36) and Interstate 75.\nUntil the improvements are completed, AiG is paying for workers to direct traffic on KY 36 near the Ark Encounter. After the initi\n\nWorld English Bible, opening verses of each chapter:\nGenesis 6:1-3: When men began to multiply on the surface of the ground, and daughters were born to them, God’s sons saw that men’s daughters were beautiful, and they took any that they wanted for themselves as wives. Yahweh said, “My Spirit will not strive with man forever, because he also is flesh; so his days will be one hundred twenty years.”\nGenesis 7:1-3: Yahweh said to Noah, “Come with all of your household into the ship, for I have seen your righteousness before me in this generation. You shall take seven pairs of every clean animal with you, the male and his female. Of the animals that are not clean, take two, the male and his female. Also of the birds of the sky, seven and seven, male and female, to keep seed alive on the surface of all the earth.\nGenesis 8:1-3: God remembered Noah, all the animals, and all the livestock that were with him in the ship; and God made a wind to pass over the earth. The waters subsided. The deep’s fountains and the sky’s windows were also stopped, and the rain from the sky was restrained. The waters continually receded from the earth. After the end of one hundred fifty days the waters decreased.\nGenesis 9:1-3: God blessed Noah and his sons, and said to them, “Be fruitful, multiply, and replenish the earth. The fear of you and the dread of you will be on every animal of the earth, and on every bird of the sky. Everything that moves along the ground, and all the fish of the sea, are delivered into your hand. Every moving thing that lives will be food for you. As I gave you the green herb, I have given everything to you.",
-   "sources": [
-    {
-     "title": "Wikipedia: Ark Encounter",
-     "url": "https://en.wikipedia.org/wiki/Ark_Encounter"
-    },
-    {
-     "title": "Genesis 6-9 (ترجمة سميث وفاندايك، ملكية عامة)",
-     "url": "https://www.getbible.net/arabicsv"
-    }
+ "updated": "2026-12-10T05:24:39+00:00",
+ "plan": {
+  "title": "قصة نوح عليه السلام والفلك العظيم",
+  "logline": "رحلة إيمانية وعلمية عبر قصة الطوفان العظيم وتجسيدها المعاصر في متنزه الفلك بكينتاكي.",
+  "source": "سفر التكوين ووقائع إنشاء متنزه أرك إنكونتر",
+  "characters": [
+   {
+    "id": "noah",
+    "name": "نوح",
+    "look": "elderly man with a long white beard, kind weathered face, wearing simple earth-toned ancient robes"
+   }
+  ],
+  "style_extra": "cinematic documentary lighting, realistic textures, highly detailed, dramatic atmosphere",
+  "chapters": [
+   {
+    "title": "بداية الطوفان",
+    "scenes": [
+     {
+      "text": "بدأت الأرض تموج بالظلم والفساد بعد أن ابتعد البشر عن طريق الحق والهدوء، وسادت شريعة القوي، ونسي الناس خالقهم وسط زحام الحياة المادية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A wide view of a vast ancient valley under a heavy, overcast dark sky, suggesting moral decay and looming sorrow, cinematic lighting., Ancient valley, dramatic dark clouds, daytime, windy, wide establishing shot",
+      "environment": "Ancient valley, dramatic dark clouds, daytime, windy",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "wind"
+     },
+     {
+      "text": "وسط هذا الظلام المعنوي، عاش رجل واحد بقلب نقي وصبر طويل، وهو نبي الله نوح عليه السلام، يدعو قومه بالرفق والحكمة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An elderly man with a long white beard standing on a small hill, looking thoughtfully toward a gloomy horizon., Grassy hill, overcast light, afternoon, medium shot",
+      "environment": "Grassy hill, overcast light, afternoon",
+      "composition": "medium shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "لكن الاستكبار كان سيد المواقف، ورفض الملأ من قومه الإيمان، مستهزئين بدعوته ومتماديين في الطغيان والعداء السافر.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Silhouettes of indifferent people walking away under heavy dark storm clouds, symbolizing rejection of the prophetic call., Barren plain, stormy sky, late afternoon, wide shot",
+      "environment": "Barren plain, stormy sky, late afternoon",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "وهكذا، بعد سنوات طوال من الصبر والدعوة، حان الوقت الإلهي لإنهاء الظلم وتهيئة الأرض لبداية جديدة تطهر الوجود من الفساد.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A dramatic beam of light breaking through dark, heavy storm clouds over a still, ancient landscape, signaling divine intervention., Mountainous horizon, stormy sky, dramatic lighting, wide establishing shot",
+      "environment": "Mountainous horizon, stormy sky, dramatic lighting",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "بدأ التمهيد لأعظم أمر في تاريخ البشرية، بأمر من الله لصنع الفلك، في خطوة ستغير وجه الأرض وتبقى علامة فاصلة للأجيال القادمة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An elderly man holding a wooden tool, looking steadily toward the horizon with a resolute and faithful expression., Rustic workshop area, soft daylight, calm atmosphere, medium close-up",
+      "environment": "Rustic workshop area, soft daylight, calm atmosphere",
+      "composition": "medium close-up",
+      "chars": [
+       "noah"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "أمر الله لنوح",
+    "scenes": [
+     {
+      "text": "جاء الأمر الإلهي لنوح عليه السلام بالاستعداد التام للحدث الجلل، وبناء السفينة التي ستكون طوق نجاة للمؤمنين ومن معهم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A wide shot of Prophet Noah standing in a dry valley, looking up at the sky with profound concentration, warm sunlight casting long shadows., An open desert valley, daytime, clear sky, ancient wooden tools scattered nearby., wide establishing shot",
+      "environment": "An open desert valley, daytime, clear sky, ancient wooden tools scattered nearby.",
+      "composition": "wide establishing shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "wind"
+     },
+     {
+      "text": "بدأ نوح عليه السلام بدعوة عائلته المقربة وأهله للالتفاف حول رسالة الحق، استعداداً لما هو آتٍ من أمر عظيم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Medium shot of an elderly man with a long white beard speaking gently to his family members gathered around him under a large tree., Shaded outdoor area near a simple ancient dwelling, afternoon light., medium eye-level shot",
+      "environment": "Shaded outdoor area near a simple ancient dwelling, afternoon light.",
+      "composition": "medium eye-level shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "وتلقى نبي الله التوجيه الإلهي الدقيق بحمل زوجين من كل نوع من الحيوانات، لحفظ النسل واستمرار الحياة على الأرض.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of an elderly man holding old parchment scrolls, looking down with intense focus and dedication., Interior of a humble rustic workshop, soft natural light streaming through a small window., close-up",
+      "environment": "Interior of a humble rustic workshop, soft natural light streaming through a small window.",
+      "composition": "close-up",
+      "chars": [
+       "noah"
+      ],
+      "camera": "pan_down",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "تسلح نوح بالصبر والثبات، ونفذ أمر ربه بكل إخلاص، مستعداً للمهمة الكبرى التي تنتظره لتغيير وجه التاريخ البشري.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A full-length shot of Noah walking purposefully toward a large timber yard, holding a measuring tool., A vast cleared plot of land near a riverbed, bright morning light., wide tracking shot",
+      "environment": "A vast cleared plot of land near a riverbed, bright morning light.",
+      "composition": "wide tracking shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "هكذا استعد النبي الكريم وأهله لتلك اللحظة الفارقة، متوكلين على الله وحده في مواجهة الطوفان القادم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An atmospheric shot of the valley as gathering clouds begin to appear on the distant horizon, casting a dramatic shadow., Open valley landscape, late afternoon, dramatic lighting., wide landscape shot",
+      "environment": "Open valley landscape, late afternoon, dramatic lighting.",
+      "composition": "wide landscape shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "wind"
+     }
+    ]
+   },
+   {
+    "title": "بناء الفلك العظيم",
+    "scenes": [
+     {
+      "text": "بدأ نوح ومن معه العمل الجاد لبناء الفلك الضخم، وفق الأبعاد الدقيقة التي أمر بها الله تعالى، متوسمين خيراً في طاعته.",
+      "scripture": "",
+      "intro": "",
+      "visual": "elderly Noah with a long white beard cutting timber with a crude wooden saw, outdoor construction site, wide shot, open dry land under a bright sun, piles of timber, wood shavings on the ground, wide establishing shot",
+      "environment": "open dry land under a bright sun, piles of timber, wood shavings on the ground",
+      "composition": "wide establishing shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "كانت السفينة عملاقة، مصممة بطول وعرض وارتفاع هائلين لتستوعب ما وعد الله به من نجاح، وسط جهود شاقة ومضنية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "the massive wooden skeleton of the ark rising against the horizon, workers lifting heavy beams, side angle, vast open valley, midday lighting, dust in the air, low angle",
+      "environment": "vast open valley, midday lighting, dust in the air",
+      "composition": "low angle",
+      "chars": [
+       "noah"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "creak"
+     },
+     {
+      "text": "استمر العمل طويلاً، وكانت الأيام تثقلها أتعاب البناء المتواصلة وثقل الخشب والعمل اليدوي المضني تحت حرارة الشمس الشديدة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Noah wiping sweat from his forehead with a cloth, resting against a massive wooden pillar, close-up shot, interior of the half-built wooden hull, soft sunlight filtering through beams",
+      "environment": "interior of the half-built wooden hull, soft sunlight filtering through beams",
+      "composition": "close-up",
+      "chars": [
+       "noah"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "wind"
+     },
+     {
+      "text": "ومع كل خطوة في البناء، كان القوم يمرون ويسخرون من نوح ومن معه، مستنكرين بناء سفينة ضخمة في صحراء بعيدة عن البحر.",
+      "scripture": "",
+      "intro": "",
+      "visual": "group of ancient villagers pointing and laughing at the construction site, distant figures, warm evening light, dusty path near the construction site, dry hills, over-the-shoulder",
+      "environment": "dusty path near the construction site, dry hills",
+      "composition": "over-the-shoulder",
+      "chars": [
+       "noah"
+      ],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "صبر نوح على أذى قومه واستهزائهم المتكرر، ولم يزده كلامهم إلا إصراراً على إتمام ما أمر به خالقه بيقين تام.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Noah calmly working on a wooden beam, ignoring jeering figures in the background, soft golden hour glow, construction site at sunset, long shadows, medium shot",
+      "environment": "construction site at sunset, long shadows",
+      "composition": "medium shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "هكذا استمر العمل يوماً بعد يوم، حتى اقترب الفلك العظيم من الاكتمال، استعداداً للموعد الحق الذي لا ريب فيه.",
+      "scripture": "",
+      "intro": "",
+      "visual": "the nearly completed massive wooden ark towering against a twilight sky, majestic and sturdy, wide framing, open field, dusk, calm atmosphere, wide shot",
+      "environment": "open field, dusk, calm atmosphere",
+      "composition": "wide shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "wind"
+     }
+    ]
+   },
+   {
+    "title": "دخول الفلك",
+    "scenes": [
+     {
+      "text": "اكتملت الاستعدادات الكبرى، وثبتت دعائم الفلك العظيم في مكانها، بانتظار أمر السماء الحاسم بعد سنوات طويلة من العمل الشاق.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Wide establishing shot of the massive wooden ark resting on solid ground under an overcast sky, surrounded by scattered tools., vast valley, overcast daylight, quiet atmosphere, heavy wooden planks, wide establishing shot",
+      "environment": "vast valley, overcast daylight, quiet atmosphere, heavy wooden planks",
+      "composition": "wide establishing shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "wind"
+     },
+     {
+      "text": "بدأت أزواج الحيوانات تقبل من كل فج عميق، تتوافد في تنظيم دقيق لم يتدخل البشر في صنعه، ثنائيات من كل جنس.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Medium shot of pairs of animals walking in an orderly line toward the massive open door of the wooden vessel., open plains, dusty ground, warm afternoon light, medium shot",
+      "environment": "open plains, dusty ground, warm afternoon light",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "دخل نوح عليه السلام ومن آمن معه إلى جوف السفينة، مطمئنين بوعد الله، حاملين معهم الأمانة وثمار الدعوة الصابرة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of Noah with his long white beard stepping through the towering wooden doorway of the ark, looking back with a serene expression., dark interior contrasting with bright exterior light, close-up",
+      "environment": "dark interior contrasting with bright exterior light",
+      "composition": "close-up",
+      "chars": [
+       "noah"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "creak"
+     },
+     {
+      "text": "وأغلق الباب الكبير بإحكام، لينعزل من في الداخل عن عالم يوشك أن يواجه مصيره المحتوم تحت وطأة الطوفان القادم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Medium shot of the thick, heavy wooden door of the ark slowly swinging shut, sealing off the interior completely., dimly lit exterior, heavy wooden textures, shadows lengthening, medium shot",
+      "environment": "dimly lit exterior, heavy wooden textures, shadows lengthening",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "door"
+     },
+     {
+      "text": "سكنت الأنفاس داخل الفلك، وانتهى زمن الإنذار، ليبدأ الفصل الأعظم في تاريخ الأرض وبداية اختبار الصبر واليقين.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Interior medium shot of Noah standing quietly inside the wooden corridor, lit by a single beam of light from above., enclosed wooden interior, calm atmosphere, dust motes in the air",
+      "environment": "enclosed wooden interior, calm atmosphere, dust motes in the air",
+      "composition": "medium shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "طوفان الماء",
+    "scenes": [
+     {
+      "text": "انفتحت ينابيع الأرض العظيمة وتفجرت المياه بغزارة هائلة، بينما فتحت أبواب السماء بمطر لم يشهد له التاريخ البشري مثيلاً.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A massive cracked earth floor with powerful geysers of water erupting violently upwards under a dark, stormy sky., Barren valley floor, torrential rain, dark overcast day, Wide establishing shot",
+      "environment": "Barren valley floor, torrential rain, dark overcast day",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "ارتفعت المياه سريعاً لتغطي الوديان والسهول الواسعة، ولم ينجُ سوى من اختارهم الله وسكنوا داخل الفلك المحصن.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A large ancient wooden ark floating safely upon dark, turbulent floodwaters that cover the surrounding lowlands., Open waters, heavy rain, stormy weather, Wide shot",
+      "environment": "Open waters, heavy rain, stormy weather",
+      "composition": "Wide shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "pan_right",
+      "delivery": "urgent",
+      "sfx": "wind"
+     },
+     {
+      "text": "تصاعدت الأمواج العاتية حتى غطت المياه قمم الجبال الشامخة، ولم يتبقَ أثر للحياة على وجه الأرض إلا ما حواه السفينة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "High mountain peaks barely visible above a boundless, raging ocean under black storm clouds., High altitude, torrential downpour, dark gray light, High angle shot",
+      "environment": "High altitude, torrential downpour, dark gray light",
+      "composition": "High angle shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "وفي جوف الفلك، كان نوح ومن معه في أمان تام برعاية الله وحفظه، بينما غرقت الأرض في طوفان عظيم لا مفر منه.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An elderly man with a long white beard looking calmly through a small wooden window of the ark out at the stormy sea., Inside the ark, dim warm lantern light, sound of rain outside, Medium close-up",
+      "environment": "Inside the ark, dim warm lantern light, sound of rain outside",
+      "composition": "Medium close-up",
+      "chars": [
+       "noah"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "creak"
+     },
+     {
+      "text": "شمل الطوفان كوكب الأرض بأكمله، تنفيذاً لأمر الله الحق، ليعبر عن عدل المطلق وإرادته النافذة في خلقه.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A vast expanse of endless dark water stretching to the horizon under heavy gray clouds, completely swallowing the world., Global flood, overcast day, heavy rain, Wide panoramic shot",
+      "environment": "Global flood, overcast day, heavy rain",
+      "composition": "Wide panoramic shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "sad",
+      "sfx": "wind"
+     },
+     {
+      "text": "هكذا استمرت المياه تعلو وتغمر كل ذرة تراب، بينما بقي الفلك يموج بهم في بحر لجيّ هائل يحمل مستقبل البشرية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The ark cutting steadily through massive dark waves under a relentless downpour of rain., Open stormy sea, dark gloomy day, Low angle tracking shot",
+      "environment": "Open stormy sea, dark gloomy day",
+      "composition": "Low angle tracking shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "boom"
+     }
+    ]
+   },
+   {
+    "title": "استقرار السفينة",
+    "scenes": [
+     {
+      "text": "هدأت الرياح العاتية وتوقف المطر المنهمر من السماء بعد أشهر طويلة من الطوفان المدمر.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A massive wooden ark resting steadily on a solid, rocky mountain slope as the stormy gray clouds begin to part and golden sunlight breaks through., Mount Judi, daytime, post-storm clearing sky, calm atmosphere, wide establishing shot",
+      "environment": "Mount Judi, daytime, post-storm clearing sky, calm atmosphere",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "wind"
+     },
+     {
+      "text": "بدأت المياه تنحسر تدريجياً عن وجه الأرض، وتكشفت القمم والجبال التي غمرتها الأمواج سابقاً.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A high-angle view showing vast expanses of muddy ground and receding water pooling in valleys around a towering mountain., mountainous terrain, morning, damp earth, receding water, high angle shot",
+      "environment": "mountainous terrain, morning, damp earth, receding water",
+      "composition": "high angle shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "فتح نوح عليه السلام باب السفينة الكبير، ونظر إلى العالم الواسع النظيف الذي يحيط به من كل جانب.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Noah standing at the large open doorway of the ark, looking out at the vast, newly washed landscape under a bright sky., doorway of the ark, morning, bright peaceful light, over-the-shoulder shot",
+      "environment": "doorway of the ark, morning, bright peaceful light",
+      "composition": "over-the-shoulder shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "خرج نوح ومن معه من المؤمنين والحيوانات إلى اليابسة، لتبدأ الحياة تسير وتدب من جديد على الأرض.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Noah and a small group of people walking down the wooden ramp of the ark onto solid green land, with pairs of animals following., green valley below Mount Judi, daytime, fresh grass, wide tracking shot",
+      "environment": "green valley below Mount Judi, daytime, fresh grass",
+      "composition": "wide tracking shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "سجد نوح ومن معه شاكرين للخالق سبحانه وتعالى على النجاة العظيمة والرعاية الكريمة في عمق المحنة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Noah kneeling in prayer on the fresh soil with his hands raised in gratitude, surrounded by a peaceful and serene landscape., grassy plain near the mountain, warm sunlight, gentle breeze, medium shot",
+      "environment": "grassy plain near the mountain, warm sunlight, gentle breeze",
+      "composition": "medium shot",
+      "chars": [
+       "noah"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "العبرة والتجسيد الحديث",
+    "scenes": [
+     {
+      "text": "تبقى قصة نوح عليه السلام والفلك العظيم عبرة خالدة للبشرية، تذكرنا دائماً بأهمية الصبر والتوكل على الله في أشد المحن والظروف.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A massive wooden ark resting peacefully on a green mountain slope under a dramatic golden sunset sky, wide establishing shot, cinematic lighting., Green mountainside, late afternoon, clear sky with warm golden light, scattered wildflowers.",
+      "environment": "Green mountainside, late afternoon, clear sky with warm golden light, scattered wildflowers.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "wind"
+     },
+     {
+      "text": "تلك القصة الخالدة تبقى شاهداً على قدرة الله وحكمته، وتدبرنا في عواقب المكذبين ونجاة الصادقين في كل زمان ومكان.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A gigantic wooden ark structure built to scale, towering over visitors walking on a paved path below, low angle shot, bright daylight., Modern theme park grounds, daytime, sunny, wooden structure and lush trees.",
+      "environment": "Modern theme park grounds, daytime, sunny, wooden structure and lush trees.",
+      "composition": "low angle",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "نتعلم من هذه الملحمة العظيمة أن الإيمان الحقيقي يثبت وقت المحن، وأن نصر الله يأتي للمؤمنين ولو بعد حين.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Small groups of diverse visitors walking inside a vast wooden hall with towering curved ribs and beams, medium shot, soft indoor lighting., Interior of a massive wooden ship replica, daytime, warm ambient lighting.",
+      "environment": "Interior of a massive wooden ship replica, daytime, warm ambient lighting.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "تدعونا هذه القصص الخالدة لنتفكر في آيات الله، وندرك أن العاقبة دائماً تكون للصابرين المؤمنين مهما اشتدت الكروب وغلبت الأمواج.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An elderly man with a long white beard standing on a high hill, looking out calmly toward a peaceful horizon, close-up profile, soft morning light., Hilltop overlooking a calm valley, early morning, soft diffused light.",
+      "environment": "Hilltop overlooking a calm valley, early morning, soft diffused light.",
+      "composition": "close-up",
+      "chars": [
+       "noah"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "wind"
+     },
+     {
+      "text": "إنها تذكرة بأن النجاة الحقيقية تكمن في التمسك بالحق واليقين المطلق بوعد الخالق، فلكل عسر يسر ولكل بلاء نهاية رحيمة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A single beam of golden sunlight breaking through dark clouds over a serene river valley, wide cinematic shot, peaceful atmosphere., River valley, dramatic sky with breaking clouds, morning light., wide establishing shot",
+      "environment": "River valley, dramatic sky with breaking clouds, morning light.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "نشكركم على حسن المتابعة، وندعوكم للاشتراك في القناة ومشاركة هذا الفيديو لتعم الفائدة والتفكر في قصص الأنبياء العظيمة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A serene open book resting on a wooden table with soft warm light illuminating the pages, close-up shot, quiet and reflective mood., Cozy indoor room, warm ambient light, wooden table.",
+      "environment": "Cozy indoor room, warm ambient light, wooden table.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   }
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "هل كان الفلك يتسع لجميع الحيوانات؟",
+    "hook": "كيف استطاعت سفينة واحدة أن تضم كل هذه الكائنات؟"
+   },
+   {
+    "angle": "أين استقرت السفينة حقاً؟",
+    "hook": "الحقيقة خلف موقع استقرار الفلك بعد الطوفان."
+   },
+   {
+    "angle": "تجربة أرك إنكونتر المعاصرة",
+    "hook": "شاهد كيف تجسدت قصة نوح في ضخامة هذا المجسم الحديث."
+   }
+  ],
+  "thumbnail": {
+   "visual": "a massive wooden ark floating on turbulent dark waters under a dramatic stormy sky with a single beam of light breaking through",
+   "text": "سفينة نوح العظيمة",
+   "chars": [
+    "noah"
    ]
   },
-  "outline": {
-   "title": "قصة نوح عليه السلام والفلك العظيم",
-   "logline": "رحلة إيمانية وعلمية عبر قصة الطوفان العظيم وتجسيدها المعاصر في متنزه الفلك بكينتاكي.",
-   "source": "سفر التكوين ووقائع إنشاء متنزه أرك إنكونتر",
-   "characters": [
-    {
-     "id": "noah",
-     "name": "نوح",
-     "look": "elderly man with a long white beard, kind weathered face, wearing simple earth-toned ancient robes"
-    }
-   ],
-   "style_extra": "cinematic documentary lighting, realistic textures, highly detailed, dramatic atmosphere",
-   "chapters": [
-    {
-     "title": "بداية الطوفان",
-     "summary": "نظرة على بداية الخليقة وتفسير الآراء حول الطوفان.",
-     "key_points": [
-      "انتشار الفساد في الأرض",
-      "صدور الأمر الإلهي",
-      "التمهيد لبناء السفينة"
-     ],
-     "words": 130
-    },
-    {
-     "title": "أمر الله لنوح",
-     "summary": "تلقي نوح عليه السلام للأمر الإلهي ببناء الفلك.",
-     "key_points": [
-      "دعوة نوح لعائلته",
-      "اختيار الأزواج من الحيوانات",
-      "الاستعداد للحدث الجلل"
-     ],
-     "words": 130
-    },
-    {
-     "title": "بناء الفلك العظيم",
-     "summary": "تفاصيل بناء السفينة الضخمة وتحديات العمل.",
-     "key_points": [
-      "الأبعاد الحقيقية للفلك",
-      "جهود نوح ومن معه",
-      "الصبر على الاستهزاء"
-     ],
-     "words": 130
-    },
-    {
-     "title": "دخول الفلك",
-     "summary": "لحظة دخول نوح وأهله ومن آمن معه إلى السفينة.",
-     "key_points": [
-      "اكتمال الاستعدادات",
-      "دخول الحيوانات ثنائيات",
-      "إغلاق باب الفلك"
-     ],
-     "words": 130
-    },
-    {
-     "title": "طوفان الماء",
-     "summary": "انفجار ينابيع الأرض وانهمار السماء بالمطر.",
-     "key_points": [
-      "ارتفاع المياه فوق الجبال",
-      "نجاة من في الفلك",
-      "شمول الطوفان للأرض"
-     ],
-     "words": 130
-    },
-    {
-     "title": "استقرار السفينة",
-     "summary": "انحسار المياه واستقرار الفلك على جودي.",
-     "key_points": [
-      "هدوء الرياح والأمطار",
-      "خروج نوح ومن معه",
-      "شكر الخالق سبحانه"
-     ],
-     "words": 130
-    },
-    {
-     "title": "العبرة والتجسيد الحديث",
-     "summary": "تأملات في الخاتمة واستعراض متحف أرك إنكونتر في أمريكا.",
-     "key_points": [
-      "تفسير العهد الجديد",
-      "متنزه أرك إنكونتر في كنتاكي",
-      "الدعوة للتفكر والاعتبار"
-     ],
-     "words": 140
-    }
-   ],
-   "shorts": [
-    {
-     "angle": "هل كان الفلك يتسع لجميع الحيوانات؟",
-     "hook": "كيف استطاعت سفينة واحدة أن تضم كل هذه الكائنات؟"
-    },
-    {
-     "angle": "أين استقرت السفينة حقاً؟",
-     "hook": "الحقيقة خلف موقع استقرار الفلك بعد الطوفان."
-    },
-    {
-     "angle": "تجربة أرك إنكونتر المعاصرة",
-     "hook": "شاهد كيف تجسدت قصة نوح في ضخامة هذا المجسم الحديث."
-    }
-   ],
-   "thumbnail": {
-    "visual": "a massive wooden ark floating on turbulent dark waters under a dramatic stormy sky with a single beam of light breaking through",
-    "text": "سفينة نوح العظيمة",
-    "chars": [
-     "noah"
-    ]
-   }
-  },
-  "chapter_0": [
+  "sources": [
    {
-    "text": "بدأت الأرض تموج بالظلم والفساد بعد أن ابتعد البشر عن طريق الحق والهدوء، وسادت شريعة القوي، ونسي الناس خالقهم وسط زحام الحياة المادية.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A wide view of a vast ancient valley under a heavy, overcast dark sky, suggesting moral decay and looming sorrow, cinematic lighting.",
-    "environment": "Ancient valley, dramatic dark clouds, daytime, windy",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "tense",
-    "sfx": "wind"
+    "title": "Wikipedia: Ark Encounter",
+    "url": "https://en.wikipedia.org/wiki/Ark_Encounter"
    },
    {
-    "text": "وسط هذا الظلام المعنوي، عاش رجل واحد بقلب نقي وصبر طويل، وهو نبي الله نوح عليه السلام، يدعو قومه بالرفق والحكمة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An elderly man with a long white beard standing on a small hill, looking thoughtfully toward a gloomy horizon.",
-    "environment": "Grassy hill, overcast light, afternoon",
-    "composition": "medium shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "لقد ظل نوح يدعو قومه ليلا ونهارا، سرًّا وعلانية، صابرا على الأذى والإعراض، طالبا لهم النجاة من الهلاك المحتوم.",
-    "scripture": "نوح 7:71-8:71",
-    "intro": "",
-    "visual": "An elderly bearded man raising his hand gently in a plea, standing among ancient rustic stone dwellings under a dim sky.",
-    "environment": "Ancient village, dusk, calm",
-    "composition": "close-up",
-    "chars": [
-     "noah"
-    ],
-    "camera": "tilt_up",
-    "delivery": "sad",
-    "sfx": "wind"
-   },
-   {
-    "text": "لكن الاستكبار كان سيد المواقف، ورفض الملأ من قومه الإيمان، مستهزئين بدعوته ومتماديين في الطغيان والعداء السافر.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Silhouettes of indifferent people walking away under heavy dark storm clouds, symbolizing rejection of the prophetic call.",
-    "environment": "Barren plain, stormy sky, late afternoon",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "tense",
-    "sfx": "drone"
-   },
-   {
-    "text": "وهكذا، بعد سنوات طوال من الصبر والدعوة، حان الوقت الإلهي لإنهاء الظلم وتهيئة الأرض لبداية جديدة تطهر الوجود من الفساد.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A dramatic beam of light breaking through dark, heavy storm clouds over a still, ancient landscape, signaling divine intervention.",
-    "environment": "Mountainous horizon, stormy sky, dramatic lighting",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "intrigue",
-    "sfx": "boom"
-   },
-   {
-    "text": "بدأ التمهيد لأعظم أمر في تاريخ البشرية، بأمر من الله لصنع الفلك، في خطوة ستغير وجه الأرض وتبقى علامة فاصلة للأجيال القادمة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An elderly man holding a wooden tool, looking steadily toward the horizon with a resolute and faithful expression.",
-    "environment": "Rustic workshop area, soft daylight, calm atmosphere",
-    "composition": "medium close-up",
-    "chars": [
-     "noah"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
+    "title": "Genesis 6-9 (ترجمة سميث وفاندايك، ملكية عامة)",
+    "url": "https://www.getbible.net/arabicsv"
    }
   ],
-  "chapter_1": [
-   {
-    "text": "جاء الأمر الإلهي لنوح عليه السلام بالاستعداد التام للحدث الجلل، وبناء السفينة التي ستكون طوق نجاة للمؤمنين ومن معهم.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A wide shot of Prophet Noah standing in a dry valley, looking up at the sky with profound concentration, warm sunlight casting long shadows.",
-    "environment": "An open desert valley, daytime, clear sky, ancient wooden tools scattered nearby.",
-    "composition": "wide establishing shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "wind"
-   },
-   {
-    "text": "بدأ نوح عليه السلام بدعوة عائلته المقربة وأهله للالتفاف حول رسالة الحق، استعداداً لما هو آتٍ من أمر عظيم.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Medium shot of an elderly man with a long white beard speaking gently to his family members gathered around him under a large tree.",
-    "environment": "Shaded outdoor area near a simple ancient dwelling, afternoon light.",
-    "composition": "medium eye-level shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "وتلقى نبي الله التوجيه الإلهي الدقيق بحمل زوجين من كل نوع من الحيوانات، لحفظ النسل واستمرار الحياة على الأرض.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up of an elderly man holding old parchment scrolls, looking down with intense focus and dedication.",
-    "environment": "Interior of a humble rustic workshop, soft natural light streaming through a small window.",
-    "composition": "close-up",
-    "chars": [
-     "noah"
-    ],
-    "camera": "pan_down",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "تسلح نوح بالصبر والثبات، ونفذ أمر ربه بكل إخلاص، مستعداً للمهمة الكبرى التي تنتظره لتغيير وجه التاريخ البشري.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A full-length shot of Noah walking purposefully toward a large timber yard, holding a measuring tool.",
-    "environment": "A vast cleared plot of land near a riverbed, bright morning light.",
-    "composition": "wide tracking shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "footsteps"
-   },
-   {
-    "text": "هكذا استعد النبي الكريم وأهله لتلك اللحظة الفارقة، متوكلين على الله وحده في مواجهة الطوفان القادم.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An atmospheric shot of the valley as gathering clouds begin to appear on the distant horizon, casting a dramatic shadow.",
-    "environment": "Open valley landscape, late afternoon, dramatic lighting.",
-    "composition": "wide landscape shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "tense",
-    "sfx": "wind"
-   },
-   {
-    "text": "قال الله تعالى في كتابه الكريم:",
-    "scripture": "Hud 11:40",
-    "intro": "",
-    "visual": "A serene shot of ancient wooden beams resting on the ground, illuminated by a single ray of sunlight breaking through clouds.",
-    "environment": "A construction site in a quiet valley, dramatic lighting.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   }
-  ],
-  "chapter_2": [
-   {
-    "text": "بدأ نوح ومن معه العمل الجاد لبناء الفلك الضخم، وفق الأبعاد الدقيقة التي أمر بها الله تعالى، متوسمين خيراً في طاعته.",
-    "scripture": "",
-    "intro": "",
-    "visual": "elderly Noah with a long white beard cutting timber with a crude wooden saw, outdoor construction site, wide shot",
-    "environment": "open dry land under a bright sun, piles of timber, wood shavings on the ground",
-    "composition": "wide establishing shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "كانت السفينة عملاقة، مصممة بطول وعرض وارتفاع هائلين لتستوعب ما وعد الله به من نجاح، وسط جهود شاقة ومضنية.",
-    "scripture": "",
-    "intro": "",
-    "visual": "the massive wooden skeleton of the ark rising against the horizon, workers lifting heavy beams, side angle",
-    "environment": "vast open valley, midday lighting, dust in the air",
-    "composition": "low angle",
-    "chars": [
-     "noah"
-    ],
-    "camera": "pan_right",
-    "delivery": "warm",
-    "sfx": "creak"
-   },
-   {
-    "text": "استمر العمل طويلاً، وكانت الأيام تثقلها أتعاب البناء المتواصلة وثقل الخشب والعمل اليدوي المضني تحت حرارة الشمس الشديدة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Noah wiping sweat from his forehead with a cloth, resting against a massive wooden pillar, close-up shot",
-    "environment": "interior of the half-built wooden hull, soft sunlight filtering through beams",
-    "composition": "close-up",
-    "chars": [
-     "noah"
-    ],
-    "camera": "drift_left",
-    "delivery": "soft",
-    "sfx": "wind"
-   },
-   {
-    "text": "ومع كل خطوة في البناء، كان القوم يمرون ويسخرون من نوح ومن معه، مستنكرين بناء سفينة ضخمة في صحراء بعيدة عن البحر.",
-    "scripture": "",
-    "intro": "",
-    "visual": "group of ancient villagers pointing and laughing at the construction site, distant figures, warm evening light",
-    "environment": "dusty path near the construction site, dry hills",
-    "composition": "over-the-shoulder",
-    "chars": [
-     "noah"
-    ],
-    "camera": "pan_left",
-    "delivery": "tense",
-    "sfx": "none"
-   },
-   {
-    "text": "صبر نوح على أذى قومه واستهزائهم المتكرر، ولم يزده كلامهم إلا إصراراً على إتمام ما أمر به خالقه بيقين تام.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Noah calmly working on a wooden beam, ignoring jeering figures in the background, soft golden hour glow",
-    "environment": "construction site at sunset, long shadows",
-    "composition": "medium shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "هكذا استمر العمل يوماً بعد يوم، حتى اقترب الفلك العظيم من الاكتمال، استعداداً للموعد الحق الذي لا ريب فيه.",
-    "scripture": "",
-    "intro": "",
-    "visual": "the nearly completed massive wooden ark towering against a twilight sky, majestic and sturdy, wide framing",
-    "environment": "open field, dusk, calm atmosphere",
-    "composition": "wide shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "wind"
-   }
-  ],
-  "chapter_3": [
-   {
-    "text": "اكتملت الاستعدادات الكبرى، وثبتت دعائم الفلك العظيم في مكانها، بانتظار أمر السماء الحاسم بعد سنوات طويلة من العمل الشاق.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Wide establishing shot of the massive wooden ark resting on solid ground under an overcast sky, surrounded by scattered tools.",
-    "environment": "vast valley, overcast daylight, quiet atmosphere, heavy wooden planks",
-    "composition": "wide establishing shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "wind"
-   },
-   {
-    "text": "بدأت أزواج الحيوانات تقبل من كل فج عميق، تتوافد في تنظيم دقيق لم يتدخل البشر في صنعه، ثنائيات من كل جنس.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Medium shot of pairs of animals walking in an orderly line toward the massive open door of the wooden vessel.",
-    "environment": "open plains, dusty ground, warm afternoon light",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "warm",
-    "sfx": "footsteps"
-   },
-   {
-    "text": "دخل نوح عليه السلام ومن آمن معه إلى جوف السفينة، مطمئنين بوعد الله، حاملين معهم الأمانة وثمار الدعوة الصابرة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up of Noah with his long white beard stepping through the towering wooden doorway of the ark, looking back with a serene expression.",
-    "environment": "dark interior contrasting with bright exterior light",
-    "composition": "close-up",
-    "chars": [
-     "noah"
-    ],
-    "camera": "drift_right",
-    "delivery": "soft",
-    "sfx": "creak"
-   },
-   {
-    "text": "ويخبرنا القرآن الكريم عن هذه اللحظة الفارقة وحين حان الوعد الحق ودخل الجميع بأمان واستقرار تام.",
-    "scripture": "سورة هود: 40",
-    "intro": "قال تعالى:",
-    "visual": "Low angle shot looking up at the colossal wooden hull of the ark, emphasizing its immense size and protective strength.",
-    "environment": "exterior of the ark, dramatic lighting breaking through clouds",
-    "composition": "low angle",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "drone"
-   },
-   {
-    "text": "وأغلق الباب الكبير بإحكام، لينعزل من في الداخل عن عالم يوشك أن يواجه مصيره المحتوم تحت وطأة الطوفان القادم.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Medium shot of the thick, heavy wooden door of the ark slowly swinging shut, sealing off the interior completely.",
-    "environment": "dimly lit exterior, heavy wooden textures, shadows lengthening",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "door"
-   },
-   {
-    "text": "سكنت الأنفاس داخل الفلك، وانتهى زمن الإنذار، ليبدأ الفصل الأعظم في تاريخ الأرض وبداية اختبار الصبر واليقين.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Interior medium shot of Noah standing quietly inside the wooden corridor, lit by a single beam of light from above.",
-    "environment": "enclosed wooden interior, calm atmosphere, dust motes in the air",
-    "composition": "medium shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "chime"
-   }
-  ],
-  "chapter_4": [
-   {
-    "text": "انفتحت ينابيع الأرض العظيمة وتفجرت المياه بغزارة هائلة، بينما فتحت أبواب السماء بمطر لم يشهد له التاريخ البشري مثيلاً.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A massive cracked earth floor with powerful geysers of water erupting violently upwards under a dark, stormy sky.",
-    "environment": "Barren valley floor, torrential rain, dark overcast day",
-    "composition": "Wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "boom"
-   },
-   {
-    "text": "ارتفعت المياه سريعاً لتغطي الوديان والسهول الواسعة، ولم ينجُ سوى من اختارهم الله وسكنوا داخل الفلك المحصن.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A large ancient wooden ark floating safely upon dark, turbulent floodwaters that cover the surrounding lowlands.",
-    "environment": "Open waters, heavy rain, stormy weather",
-    "composition": "Wide shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "pan_right",
-    "delivery": "urgent",
-    "sfx": "wind"
-   },
-   {
-    "text": "تصاعدت الأمواج العاتية حتى غطت المياه قمم الجبال الشامخة، ولم يتبقَ أثر للحياة على وجه الأرض إلا ما حواه السفينة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "High mountain peaks barely visible above a boundless, raging ocean under black storm clouds.",
-    "environment": "High altitude, torrential downpour, dark gray light",
-    "composition": "High angle shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "tense",
-    "sfx": "drone"
-   },
-   {
-    "text": "وفي جوف الفلك، كان نوح ومن معه في أمان تام برعاية الله وحفظه، بينما غرقت الأرض في طوفان عظيم لا مفر منه.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An elderly man with a long white beard looking calmly through a small wooden window of the ark out at the stormy sea.",
-    "environment": "Inside the ark, dim warm lantern light, sound of rain outside",
-    "composition": "Medium close-up",
-    "chars": [
-     "noah"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "creak"
-   },
-   {
-    "text": "شمل الطوفان كوكب الأرض بأكمله، تنفيذاً لأمر الله الحق، ليعبر عن عدل المطلق وإرادته النافذة في خلقه.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A vast expanse of endless dark water stretching to the horizon under heavy gray clouds, completely swallowing the world.",
-    "environment": "Global flood, overcast day, heavy rain",
-    "composition": "Wide panoramic shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "sad",
-    "sfx": "wind"
-   },
-   {
-    "text": "هكذا استمرت المياه تعلو وتغمر كل ذرة تراب، بينما بقي الفلك يموج بهم في بحر لجيّ هائل يحمل مستقبل البشرية.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The ark cutting steadily through massive dark waves under a relentless downpour of rain.",
-    "environment": "Open stormy sea, dark gloomy day",
-    "composition": "Low angle tracking shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "push_in",
-    "delivery": "soft",
-    "sfx": "boom"
-   }
-  ],
-  "chapter_5": [
-   {
-    "text": "هدأت الرياح العاتية وتوقف المطر المنهمر من السماء بعد أشهر طويلة من الطوفان المدمر.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A massive wooden ark resting steadily on a solid, rocky mountain slope as the stormy gray clouds begin to part and golden sunlight breaks through.",
-    "environment": "Mount Judi, daytime, post-storm clearing sky, calm atmosphere",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "wind"
-   },
-   {
-    "text": "بدأت المياه تنحسر تدريجياً عن وجه الأرض، وتكشفت القمم والجبال التي غمرتها الأمواج سابقاً.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A high-angle view showing vast expanses of muddy ground and receding water pooling in valleys around a towering mountain.",
-    "environment": "mountainous terrain, morning, damp earth, receding water",
-    "composition": "high angle shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "استقر الفلك العظيم بثبات على جبل جودي، معلناً نهاية الرحلة الطويلة وبداية عهد جديد للبشرية.",
-    "scripture": "Quran 11:44",
-    "intro": "وقيل:",
-    "visual": "Close-up of the massive wooden hull of the ark touching the solid rock of Mount Judi, with weathered planks showing ancient grain.",
-    "environment": "Mount Judi, clear day, rocky ground",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "creak"
-   },
-   {
-    "text": "فتح نوح عليه السلام باب السفينة الكبير، ونظر إلى العالم الواسع النظيف الذي يحيط به من كل جانب.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Noah standing at the large open doorway of the ark, looking out at the vast, newly washed landscape under a bright sky.",
-    "environment": "doorway of the ark, morning, bright peaceful light",
-    "composition": "over-the-shoulder shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "خرج نوح ومن معه من المؤمنين والحيوانات إلى اليابسة، لتبدأ الحياة تسير وتدب من جديد على الأرض.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Noah and a small group of people walking down the wooden ramp of the ark onto solid green land, with pairs of animals following.",
-    "environment": "green valley below Mount Judi, daytime, fresh grass",
-    "composition": "wide tracking shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "footsteps"
-   },
-   {
-    "text": "سجد نوح ومن معه شاكرين للخالق سبحانه وتعالى على النجاة العظيمة والرعاية الكريمة في عمق المحنة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Noah kneeling in prayer on the fresh soil with his hands raised in gratitude, surrounded by a peaceful and serene landscape.",
-    "environment": "grassy plain near the mountain, warm sunlight, gentle breeze",
-    "composition": "medium shot",
-    "chars": [
-     "noah"
-    ],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "chime"
-   }
-  ],
-  "chapter_6": [
-   {
-    "text": "تبقى قصة نوح عليه السلام والفلك العظيم عبرة خالدة للبشرية، تذكرنا دائماً بأهمية الصبر والتوكل على الله في أشد المحن والظروف.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A massive wooden ark resting peacefully on a green mountain slope under a dramatic golden sunset sky, wide establishing shot, cinematic lighting.",
-    "environment": "Green mountainside, late afternoon, clear sky with warm golden light, scattered wildflowers.",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "wind"
-   },
-   {
-    "text": "تلك القصة الخالدة تبقى شاهداً على قدرة الله وحكمته، وتدبرنا في عواقب المكذبين ونجاة الصادقين في كل زمان ومكان.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A gigantic wooden ark structure built to scale, towering over visitors walking on a paved path below, low angle shot, bright daylight.",
-    "environment": "Modern theme park grounds, daytime, sunny, wooden structure and lush trees.",
-    "composition": "low angle",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "نتعلم من هذه الملحمة العظيمة أن الإيمان الحقيقي يثبت وقت المحن، وأن نصر الله يأتي للمؤمنين ولو بعد حين.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Small groups of diverse visitors walking inside a vast wooden hall with towering curved ribs and beams, medium shot, soft indoor lighting.",
-    "environment": "Interior of a massive wooden ship replica, daytime, warm ambient lighting.",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "تدعونا هذه القصص الخالدة لنتفكر في آيات الله، وندرك أن العاقبة دائماً تكون للصابرين المؤمنين مهما اشتدت الكروب وغلبت الأمواج.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An elderly man with a long white beard standing on a high hill, looking out calmly toward a peaceful horizon, close-up profile, soft morning light.",
-    "environment": "Hilltop overlooking a calm valley, early morning, soft diffused light.",
-    "composition": "close-up",
-    "chars": [
-     "noah"
-    ],
-    "camera": "pull_out",
-    "delivery": "soft",
-    "sfx": "wind"
-   },
-   {
-    "text": "إنها تذكرة بأن النجاة الحقيقية تكمن في التمسك بالحق واليقين المطلق بوعد الخالق، فلكل عسر يسر ولكل بلاء نهاية رحيمة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A single beam of golden sunlight breaking through dark clouds over a serene river valley, wide cinematic shot, peaceful atmosphere.",
-    "environment": "River valley, dramatic sky with breaking clouds, morning light.",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "chime"
-   },
-   {
-    "text": "نشكركم على حسن المتابعة، وندعوكم للاشتراك في القناة ومشاركة هذا الفيديو لتعم الفائدة والتفكر في قصص الأنبياء العظيمة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A serene open book resting on a wooden table with soft warm light illuminating the pages, close-up shot, quiet and reflective mood.",
-    "environment": "Cozy indoor room, warm ambient light, wooden table.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "none"
-   }
-  ],
+  "research_text": "### Ark Encounter\nArk Encounter is a Christian theme park that opened in Williamstown, Kentucky, United States, in 2016. The centerpiece of the park is a large representation of Noah's Ark, based on the Genesis flood narrative contained in the Bible. It is 510 feet (155.4 m) long, 85 feet (25.9 m) wide, and 51 feet (15.5 m) high.\nArk Encounter is operated by Answers in Genesis (AiG), a young Earth creationist organization that also operates the Creation Museum 45 miles (70 km) away in Petersburg, Kentucky. Australian creationist and CEO of AiG Ken Ham founded the park. The theme park promotes faith-based, pseudoscientific young Earth creationist beliefs about the age of the universe, age of the Earth, and co-existence of humans and non-avian dinosaurs.\nA dispute over AiG's hiring practices was adjudicated in U.S. Federal court, which found in 2016 that the organization could require Ark Encounter employees to sign a statement of faith as a condition of their employment, prompting criticism of the park's hiring practices.\n\n== Visitor experience ==\nThe ark contains 132 bays, each standing about 18 feet (5.5 m) high, arranged into three decks. Visitors enter on the lowest deck and move between decks on ramps constructed through the center of the ark. Bays on the first deck contain models of some animals that AiG believes could have been on the ark. The models are meant to represent \"kinds\" of animals, which AiG says gave rise to modern animals after the flood. Prior to the Ark's opening, media outlets reported it would feature models of dinosaurs and \"Biblical unicorns\".\n\nThe second deck contains more animal models, along with dioramas of Noah's workshop and a blacksmith. Bays on the third deck contain displays presenting what AiG believes might have happened inside and outside the ark during the flood. Displays in three of the bays include artifacts from the Green Collection and promote the Museum of the Bible, a Washington, D.C. attraction constructed by the Green family, who donated to the Ark Encounter's construction.\nRoadsideAmerica.com rated the displays depicting the sinful state of the world before the flood, including a priest sacrificing an infant to an unnamed snake god and people fighting a giant and a dinosaur in a gladiatorial arena, as among the most memorable exhibits in the attraction. Visiting scientists, however, find the juxtaposition of humans and dinosaurs not only ridiculous, but also harmful to young guests. In an interview discussing her tour of the Ark Encounter, Bailey Harris states that, while she was impressed with the size of the attraction, she found it “all much sillier than I expected. The dinosaurs that are everywhere in displays with humans, like in the Flintstones, gets old really fast...The antiscience represented along with this magnificence is so dangerous to children...It is designed to overwhelm children with its size and beauty to then present untruths from beginning to end.”\nThe ark is held 15 feet (4.6 m) off the ground by a series of concrete towers. The starboard side of the hull merges into three 80-foot (24 m) masonry towers containing stairwells, elevators, and restrooms.\nBesides the Ark Encounter itself, there are a handful of other attractions within the theme park, including Emzara's Kitchen, a two-story, buffet-style restaurant with a capacity of 1,500 guests, making it one of the largest restaurants in the world. The park also has ziplining and a virtual reality theater. There is also a zoo, called Ararat Ridge Zoo, on the grounds. Live animals are sometimes brought into the Ark exhibit from the zoo.\n\n== History ==\n\n=== Planning ===\nOn December 1, 2010, the young Earth creationism group Answers in Genesis (AiG) and the for-profit corporation Ark Encounter, LLC announced that they would partner to build a theme park called Ark Encounter that, as they claimed, would \"lend credence to the biblical account of a catastrophic flood and to dispel doubts that Noah could have fit two of every kind of animal onto a 500-foot-long ark\". The partners projected that the fully completed park would cost $150 million, which they intended to raise privately.\nUnder a program enacted by the Kentucky General Assembly in 2010, Ark Encounter investors applied for Economic Development Incentives that would allow them to recoup 25 percent of the project's construction costs by keeping a portion of the park's sales taxes during its first ten years of operation. Receipt of the incentives would be contingent upon Ark Encounter meeting established performance goals upon opening. A press release from Kentucky Governor Steve Beshear's office cited a feasibility study commissioned by Ark Encounter, LLC and conducted by consumer research corporation America's Research Group Limited, Inc.\nThe company had also conducted the feasibility study for AiG's Ark Encounter and an attitudinal survey included in Ken Ham's book Already Gone; ARC founder C. Britt Beemer was credited as a co-author of the book. This projected the park could employ 900 people, attract as many as 1.6 million visitors in its first year of operation, and generate a $214 million economic impact for the region. The group selected an 800-acre (320 ha) parcel near Interstate 75 in Grant County, Kentucky, near the city of Williamstown and about 45 miles (70 km) from AiG's Creation Museum in Petersburg, Kentucky.\nThe city of Williamstown designated a 1.25-mile (2.01 km) radius around the Ark Encounter site as a tax increment financing district, meaning 75 percent of sales and property taxes collected in the district would return to Ark Encounter for a period of 30 years. Employees working in the district would also pay a 2 percent employment tax over the same time frame that would go to the Ark Encounter.\nThe Grant County Industrial Development Authority paid Ark Encounter, LLC $195,000 to compensate the corporation for the fact that word of their interest in building the attraction in Grant County had leaked early, causing land prices to double in the area. Further, the Grant County Fiscal Court discounted the sale price of 100 acres (40 ha) of the site to influence the final selection.\nCiting the proffered incentives, Ark Encounter, LLC made the Grant County site their final selection and scheduled groundbreaking for August 2011. Plans for additional phases of the park include a model of the Tower of Babel, along with replicas of an ancient walled city and a first-century Middle Eastern village.\n\n=== Purchase of site ===\n\nArk Encounter, LLC finalized the purchase of the entire Ark Encounter site in February 2012. At that time, AiG announced the decision to construct the park in phases, saying it had raised only $5 million of the $24 million needed to begin construction. The first phase included a full-scale model of Noah's Ark and a petting zoo. Plans for five subsequent phases included replicas of an ancient walled city, a first-century Middle Eastern village, and the Tower of Babel; an aviary; and a 500-seat special effects theater.\n\nIn December 2013, the city of Williamstown offered $62 million using tax increment financing of bonds to jump-start construction on the Ark Encounter. The unrated bonds were backed by the Ark Encounter's projected future revenues, but the city was not liable for repaying them in the event that the revenues did not materialize. At the time of the offering, Ark Encounter, LLC had raised approximately $14 million toward construction of the park.\nA group of atheist objectors to the Ark Encounter attempted to disrupt the offering by registering for the sale themselves and conducting a public relations campaign against the bonds. In early January 2014, only $26.5 million in bonds had been sold; if at least $55 million in bonds were not sold by February 6, all of the bonds would be automatically redeemed.\nOn February 27, 2014, AiG founder Ken Ham announced that his February 4 debate on the viability of creationism with TV personality Bill Nye \"the Science Guy\" spurred bond sales, and that the Ark Encounter raised enough money to begin construction. AiG officials said the final cost of the park at its opening exceeded $100 million, including $62 million from the Williamstown bond offering and $36 million from individual donations. The second phase of the park construction was projected to commence in 2018 or 2019.\nThe 2014 Kentucky General Assembly allocated $1.15 million to Grant County for road improvements to accommodate the heavier traffic expected to be generated by the Ark Encounter. The Assembly also projected the need for $9.1 million in 2017 to improve the Interstate 75 interchange at Williamstown, but this allocation was beyond the scope of the state's two-year road funding plan. The 2016 General Assembly allocated $10 million to create a new interchange between Kentucky Route 36 (KY 36) and Interstate 75.\nUntil the improvements are completed, AiG is paying for workers to direct traffic on KY 36 near the Ark Encounter. After the initi\n\nWorld English Bible, opening verses of each chapter:\nGenesis 6:1-3: When men began to multiply on the surface of the ground, and daughters were born to them, God’s sons saw that men’s daughters were beautiful, and they took any that they wanted for themselves as wives. Yahweh said, “My Spirit will not strive with man forever, because he also is flesh; so his days will be one hundred twenty years.”\nGenesis 7:1-3: Yahweh said to Noah, “Come with all of your household into the ship, for I have seen your righteousness before me in this generation. You shall take seven pairs of every clean animal with you, the male and his female. Of the animals that are not clean, take two, the male and his female. Also of the birds of the sky, seven and seven, male and female, to keep seed alive on the surface of all the earth.\nGenesis 8:1-3: God remembered Noah, all the animals, and all the livestock that were with him in the ship; and God made a wind to pass over the earth. The waters subsided. The deep’s fountains and the sky’s windows were also stopped, and the rain from the sky was restrained. The waters continually receded from the earth. After the end of one hundred fifty days the waters decreased.\nGenesis 9:1-3: God blessed Noah and his sons, and said to them, “Be fruitful, multiply, and replenish the earth. The fear of you and the dread of you will be on every animal of the earth, and on every bird of the sky. Everything that moves along the ground, and all the fish of the sea, are delivered into your hand. Every moving thing that lives will be food for you. As I gave you the green herb, I have given everything to you.",
   "review": {
-   "plan": {
-    "title": "قصة نوح عليه السلام والفلك العظيم",
-    "logline": "رحلة إيمانية وعلمية عبر قصة الطوفان العظيم وتجسيدها المعاصر في متنزه الفلك بكينتاكي.",
-    "source": "سفر التكوين ووقائع إنشاء متنزه أرك إنكونتر",
-    "characters": [
+   "score": 8,
+   "applied": 2,
+   "problems": [
+    "References modern tourist attraction instead of focusing on the biblical narrative and spiritual lesson.",
+    "Focuses on modern visitors rather than the moral and spiritual reflection of the story."
+   ]
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "هل كان الفلك يتسع لجميع الحيوانات؟",
+    "scenes": [
      {
-      "id": "noah",
-      "name": "نوح",
-      "look": "elderly man with a long white beard, kind weathered face, wearing simple earth-toned ancient robes"
-     }
-    ],
-    "style_extra": "cinematic documentary lighting, realistic textures, highly detailed, dramatic atmosphere",
-    "chapters": [
-     {
-      "title": "بداية الطوفان",
-      "scenes": [
-       {
-        "text": "بدأت الأرض تموج بالظلم والفساد بعد أن ابتعد البشر عن طريق الحق والهدوء، وسادت شريعة القوي، ونسي الناس خالقهم وسط زحام الحياة المادية.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A wide view of a vast ancient valley under a heavy, overcast dark sky, suggesting moral decay and looming sorrow, cinematic lighting.",
-        "environment": "Ancient valley, dramatic dark clouds, daytime, windy",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "tense",
-        "sfx": "wind"
-       },
-       {
-        "text": "وسط هذا الظلام المعنوي، عاش رجل واحد بقلب نقي وصبر طويل، وهو نبي الله نوح عليه السلام، يدعو قومه بالرفق والحكمة.",
-        "scripture": "",
-        "intro": "",
-        "visual": "An elderly man with a long white beard standing on a small hill, looking thoughtfully toward a gloomy horizon.",
-        "environment": "Grassy hill, overcast light, afternoon",
-        "composition": "medium shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "لقد ظل نوح يدعو قومه ليلا ونهارا، سرًّا وعلانية، صابرا على الأذى والإعراض، طالبا لهم النجاة من الهلاك المحتوم.",
-        "scripture": "نوح 7:71-8:71",
-        "intro": "",
-        "visual": "An elderly bearded man raising his hand gently in a plea, standing among ancient rustic stone dwellings under a dim sky.",
-        "environment": "Ancient village, dusk, calm",
-        "composition": "close-up",
-        "chars": [
-         "noah"
-        ],
-        "camera": "tilt_up",
-        "delivery": "sad",
-        "sfx": "wind"
-       },
-       {
-        "text": "لكن الاستكبار كان سيد المواقف، ورفض الملأ من قومه الإيمان، مستهزئين بدعوته ومتماديين في الطغيان والعداء السافر.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Silhouettes of indifferent people walking away under heavy dark storm clouds, symbolizing rejection of the prophetic call.",
-        "environment": "Barren plain, stormy sky, late afternoon",
-        "composition": "wide shot",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "tense",
-        "sfx": "drone"
-       },
-       {
-        "text": "وهكذا، بعد سنوات طوال من الصبر والدعوة، حان الوقت الإلهي لإنهاء الظلم وتهيئة الأرض لبداية جديدة تطهر الوجود من الفساد.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A dramatic beam of light breaking through dark, heavy storm clouds over a still, ancient landscape, signaling divine intervention.",
-        "environment": "Mountainous horizon, stormy sky, dramatic lighting",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "intrigue",
-        "sfx": "boom"
-       },
-       {
-        "text": "بدأ التمهيد لأعظم أمر في تاريخ البشرية، بأمر من الله لصنع الفلك، في خطوة ستغير وجه الأرض وتبقى علامة فاصلة للأجيال القادمة.",
-        "scripture": "",
-        "intro": "",
-        "visual": "An elderly man holding a wooden tool, looking steadily toward the horizon with a resolute and faithful expression.",
-        "environment": "Rustic workshop area, soft daylight, calm atmosphere",
-        "composition": "medium close-up",
-        "chars": [
-         "noah"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       }
+      "text": "كيف استطاعت سفينة واحدة أن تضم كل هذه الكائنات؟",
+      "scripture": "",
+      "intro": "",
+      "image_from": 19,
+      "visual": "A massive wooden ship interior with rows of various animals standing calmly in pairs under warm light.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "drone",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "سفينة واحدة",
+       "كل هذه الكائنات"
       ]
      },
      {
-      "title": "أمر الله لنوح",
-      "scenes": [
-       {
-        "text": "جاء الأمر الإلهي لنوح عليه السلام بالاستعداد التام للحدث الجلل، وبناء السفينة التي ستكون طوق نجاة للمؤمنين ومن معهم.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A wide shot of Prophet Noah standing in a dry valley, looking up at the sky with profound concentration, warm sunlight casting long shadows.",
-        "environment": "An open desert valley, daytime, clear sky, ancient wooden tools scattered nearby.",
-        "composition": "wide establishing shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "wind"
-       },
-       {
-        "text": "بدأ نوح عليه السلام بدعوة عائلته المقربة وأهله للالتفاف حول رسالة الحق، استعداداً لما هو آتٍ من أمر عظيم.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Medium shot of an elderly man with a long white beard speaking gently to his family members gathered around him under a large tree.",
-        "environment": "Shaded outdoor area near a simple ancient dwelling, afternoon light.",
-        "composition": "medium eye-level shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "وتلقى نبي الله التوجيه الإلهي الدقيق بحمل زوجين من كل نوع من الحيوانات، لحفظ النسل واستمرار الحياة على الأرض.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Close-up of an elderly man holding old parchment scrolls, looking down with intense focus and dedication.",
-        "environment": "Interior of a humble rustic workshop, soft natural light streaming through a small window.",
-        "composition": "close-up",
-        "chars": [
-         "noah"
-        ],
-        "camera": "pan_down",
-        "delivery": "urgent",
-        "sfx": "none"
-       },
-       {
-        "text": "تسلح نوح بالصبر والثبات، ونفذ أمر ربه بكل إخلاص، مستعداً للمهمة الكبرى التي تنتظره لتغيير وجه التاريخ البشري.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A full-length shot of Noah walking purposefully toward a large timber yard, holding a measuring tool.",
-        "environment": "A vast cleared plot of land near a riverbed, bright morning light.",
-        "composition": "wide tracking shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "footsteps"
-       },
-       {
-        "text": "هكذا استعد النبي الكريم وأهله لتلك اللحظة الفارقة، متوكلين على الله وحده في مواجهة الطوفان القادم.",
-        "scripture": "",
-        "intro": "",
-        "visual": "An atmospheric shot of the valley as gathering clouds begin to appear on the distant horizon, casting a dramatic shadow.",
-        "environment": "Open valley landscape, late afternoon, dramatic lighting.",
-        "composition": "wide landscape shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "tense",
-        "sfx": "wind"
-       },
-       {
-        "text": "قال الله تعالى في كتابه الكريم:",
-        "scripture": "Hud 11:40",
-        "intro": "",
-        "visual": "A serene shot of ancient wooden beams resting on the ground, illuminated by a single ray of sunlight breaking through clouds.",
-        "environment": "A construction site in a quiet valley, dramatic lighting.",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       }
+      "text": "تلقى نبي الله نوح عليه السلام أمراً دقيقاً بحمل زوجين من كل نوع.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 8,
+      "visual": "An elderly man with a white beard looking thoughtfully at blueprints of a large ship.",
+      "chars": [
+       "noah"
+      ],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "زوجين من كل نوع"
       ]
      },
      {
-      "title": "بناء الفلك العظيم",
-      "scenes": [
-       {
-        "text": "بدأ نوح ومن معه العمل الجاد لبناء الفلك الضخم، وفق الأبعاد الدقيقة التي أمر بها الله تعالى، متوسمين خيراً في طاعته.",
-        "scripture": "",
-        "intro": "",
-        "visual": "elderly Noah with a long white beard cutting timber with a crude wooden saw, outdoor construction site, wide shot",
-        "environment": "open dry land under a bright sun, piles of timber, wood shavings on the ground",
-        "composition": "wide establishing shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "كانت السفينة عملاقة، مصممة بطول وعرض وارتفاع هائلين لتستوعب ما وعد الله به من نجاح، وسط جهود شاقة ومضنية.",
-        "scripture": "",
-        "intro": "",
-        "visual": "the massive wooden skeleton of the ark rising against the horizon, workers lifting heavy beams, side angle",
-        "environment": "vast open valley, midday lighting, dust in the air",
-        "composition": "low angle",
-        "chars": [
-         "noah"
-        ],
-        "camera": "pan_right",
-        "delivery": "warm",
-        "sfx": "creak"
-       },
-       {
-        "text": "استمر العمل طويلاً، وكانت الأيام تثقلها أتعاب البناء المتواصلة وثقل الخشب والعمل اليدوي المضني تحت حرارة الشمس الشديدة.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Noah wiping sweat from his forehead with a cloth, resting against a massive wooden pillar, close-up shot",
-        "environment": "interior of the half-built wooden hull, soft sunlight filtering through beams",
-        "composition": "close-up",
-        "chars": [
-         "noah"
-        ],
-        "camera": "drift_left",
-        "delivery": "soft",
-        "sfx": "wind"
-       },
-       {
-        "text": "ومع كل خطوة في البناء، كان القوم يمرون ويسخرون من نوح ومن معه، مستنكرين بناء سفينة ضخمة في صحراء بعيدة عن البحر.",
-        "scripture": "",
-        "intro": "",
-        "visual": "group of ancient villagers pointing and laughing at the construction site, distant figures, warm evening light",
-        "environment": "dusty path near the construction site, dry hills",
-        "composition": "over-the-shoulder",
-        "chars": [
-         "noah"
-        ],
-        "camera": "pan_left",
-        "delivery": "tense",
-        "sfx": "none"
-       },
-       {
-        "text": "صبر نوح على أذى قومه واستهزائهم المتكرر، ولم يزده كلامهم إلا إصراراً على إتمام ما أمر به خالقه بيقين تام.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Noah calmly working on a wooden beam, ignoring jeering figures in the background, soft golden hour glow",
-        "environment": "construction site at sunset, long shadows",
-        "composition": "medium shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "هكذا استمر العمل يوماً بعد يوم، حتى اقترب الفلك العظيم من الاكتمال، استعداداً للموعد الحق الذي لا ريب فيه.",
-        "scripture": "",
-        "intro": "",
-        "visual": "the nearly completed massive wooden ark towering against a twilight sky, majestic and sturdy, wide framing",
-        "environment": "open field, dusk, calm atmosphere",
-        "composition": "wide shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "wind"
-       }
+      "text": "لحفظ النسل واستمرار الحياة على الأرض بعد الطوفان.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Pairs of diverse animals entering a large wooden ark gracefully as soft sunlight streams down.",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "wind",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "لحفظ النسل",
+       "استمرار الحياة"
       ]
      },
      {
-      "title": "دخول الفلك",
-      "scenes": [
-       {
-        "text": "اكتملت الاستعدادات الكبرى، وثبتت دعائم الفلك العظيم في مكانها، بانتظار أمر السماء الحاسم بعد سنوات طويلة من العمل الشاق.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Wide establishing shot of the massive wooden ark resting on solid ground under an overcast sky, surrounded by scattered tools.",
-        "environment": "vast valley, overcast daylight, quiet atmosphere, heavy wooden planks",
-        "composition": "wide establishing shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "wind"
-       },
-       {
-        "text": "بدأت أزواج الحيوانات تقبل من كل فج عميق، تتوافد في تنظيم دقيق لم يتدخل البشر في صنعه، ثنائيات من كل جنس.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Medium shot of pairs of animals walking in an orderly line toward the massive open door of the wooden vessel.",
-        "environment": "open plains, dusty ground, warm afternoon light",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "warm",
-        "sfx": "footsteps"
-       },
-       {
-        "text": "دخل نوح عليه السلام ومن آمن معه إلى جوف السفينة، مطمئنين بوعد الله، حاملين معهم الأمانة وثمار الدعوة الصابرة.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Close-up of Noah with his long white beard stepping through the towering wooden doorway of the ark, looking back with a serene expression.",
-        "environment": "dark interior contrasting with bright exterior light",
-        "composition": "close-up",
-        "chars": [
-         "noah"
-        ],
-        "camera": "drift_right",
-        "delivery": "soft",
-        "sfx": "creak"
-       },
-       {
-        "text": "ويخبرنا القرآن الكريم عن هذه اللحظة الفارقة وحين حان الوعد الحق ودخل الجميع بأمان واستقرار تام.",
-        "scripture": "سورة هود: 40",
-        "intro": "قال تعالى:",
-        "visual": "Low angle shot looking up at the colossal wooden hull of the ark, emphasizing its immense size and protective strength.",
-        "environment": "exterior of the ark, dramatic lighting breaking through clouds",
-        "composition": "low angle",
-        "chars": [],
-        "camera": "tilt_up",
-        "delivery": "calm",
-        "sfx": "drone"
-       },
-       {
-        "text": "وأغلق الباب الكبير بإحكام، لينعزل من في الداخل عن عالم يوشك أن يواجه مصيره المحتوم تحت وطأة الطوفان القادم.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Medium shot of the thick, heavy wooden door of the ark slowly swinging shut, sealing off the interior completely.",
-        "environment": "dimly lit exterior, heavy wooden textures, shadows lengthening",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "tense",
-        "sfx": "door"
-       },
-       {
-        "text": "سكنت الأنفاس داخل الفلك، وانتهى زمن الإنذار، ليبدأ الفصل الأعظم في تاريخ الأرض وبداية اختبار الصبر واليقين.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Interior medium shot of Noah standing quietly inside the wooden corridor, lit by a single beam of light from above.",
-        "environment": "enclosed wooden interior, calm atmosphere, dust motes in the air",
-        "composition": "medium shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "chime"
-       }
+      "text": "ويخبرنا القرآن الكريم عن هذه اللحظة العظيمة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 21,
+      "visual": "Open ancient Arabic manuscript pages with golden illumination glowing gently in dim light.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "القرآن الكريم"
       ]
      },
      {
-      "title": "طوفان الماء",
-      "scenes": [
-       {
-        "text": "انفتحت ينابيع الأرض العظيمة وتفجرت المياه بغزارة هائلة، بينما فتحت أبواب السماء بمطر لم يشهد له التاريخ البشري مثيلاً.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A massive cracked earth floor with powerful geysers of water erupting violently upwards under a dark, stormy sky.",
-        "environment": "Barren valley floor, torrential rain, dark overcast day",
-        "composition": "Wide establishing shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "tense",
-        "sfx": "boom"
-       },
-       {
-        "text": "ارتفعت المياه سريعاً لتغطي الوديان والسهول الواسعة، ولم ينجُ سوى من اختارهم الله وسكنوا داخل الفلك المحصن.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A large ancient wooden ark floating safely upon dark, turbulent floodwaters that cover the surrounding lowlands.",
-        "environment": "Open waters, heavy rain, stormy weather",
-        "composition": "Wide shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "pan_right",
-        "delivery": "urgent",
-        "sfx": "wind"
-       },
-       {
-        "text": "تصاعدت الأمواج العاتية حتى غطت المياه قمم الجبال الشامخة، ولم يتبقَ أثر للحياة على وجه الأرض إلا ما حواه السفينة.",
-        "scripture": "",
-        "intro": "",
-        "visual": "High mountain peaks barely visible above a boundless, raging ocean under black storm clouds.",
-        "environment": "High altitude, torrential downpour, dark gray light",
-        "composition": "High angle shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "tense",
-        "sfx": "drone"
-       },
-       {
-        "text": "وفي جوف الفلك، كان نوح ومن معه في أمان تام برعاية الله وحفظه، بينما غرقت الأرض في طوفان عظيم لا مفر منه.",
-        "scripture": "",
-        "intro": "",
-        "visual": "An elderly man with a long white beard looking calmly through a small wooden window of the ark out at the stormy sea.",
-        "environment": "Inside the ark, dim warm lantern light, sound of rain outside",
-        "composition": "Medium close-up",
-        "chars": [
-         "noah"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "creak"
-       },
-       {
-        "text": "شمل الطوفان كوكب الأرض بأكمله، تنفيذاً لأمر الله الحق، ليعبر عن عدل المطلق وإرادته النافذة في خلقه.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A vast expanse of endless dark water stretching to the horizon under heavy gray clouds, completely swallowing the world.",
-        "environment": "Global flood, overcast day, heavy rain",
-        "composition": "Wide panoramic shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "sad",
-        "sfx": "wind"
-       },
-       {
-        "text": "هكذا استمرت المياه تعلو وتغمر كل ذرة تراب، بينما بقي الفلك يموج بهم في بحر لجيّ هائل يحمل مستقبل البشرية.",
-        "scripture": "",
-        "intro": "",
-        "visual": "The ark cutting steadily through massive dark waves under a relentless downpour of rain.",
-        "environment": "Open stormy sea, dark gloomy day",
-        "composition": "Low angle tracking shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "push_in",
-        "delivery": "soft",
-        "sfx": "boom"
-       }
+      "text": "حمل الفلك العظيم أزواج الكائنات بحكمة إلهية ومعجزة عظيمة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 27,
+      "visual": "Interior view of the ark showing orderly partitions holding different animals safely.",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "drone",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "بحكمة إلهية",
+       "معجزة عظيمة"
       ]
      },
      {
-      "title": "استقرار السفينة",
-      "scenes": [
-       {
-        "text": "هدأت الرياح العاتية وتوقف المطر المنهمر من السماء بعد أشهر طويلة من الطوفان المدمر.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A massive wooden ark resting steadily on a solid, rocky mountain slope as the stormy gray clouds begin to part and golden sunlight breaks through.",
-        "environment": "Mount Judi, daytime, post-storm clearing sky, calm atmosphere",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "wind"
-       },
-       {
-        "text": "بدأت المياه تنحسر تدريجياً عن وجه الأرض، وتكشفت القمم والجبال التي غمرتها الأمواج سابقاً.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A high-angle view showing vast expanses of muddy ground and receding water pooling in valleys around a towering mountain.",
-        "environment": "mountainous terrain, morning, damp earth, receding water",
-        "composition": "high angle shot",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "استقر الفلك العظيم بثبات على جبل جودي، معلناً نهاية الرحلة الطويلة وبداية عهد جديد للبشرية.",
-        "scripture": "Quran 11:44",
-        "intro": "وقيل:",
-        "visual": "Close-up of the massive wooden hull of the ark touching the solid rock of Mount Judi, with weathered planks showing ancient grain.",
-        "environment": "Mount Judi, clear day, rocky ground",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "creak"
-       },
-       {
-        "text": "فتح نوح عليه السلام باب السفينة الكبير، ونظر إلى العالم الواسع النظيف الذي يحيط به من كل جانب.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Noah standing at the large open doorway of the ark, looking out at the vast, newly washed landscape under a bright sky.",
-        "environment": "doorway of the ark, morning, bright peaceful light",
-        "composition": "over-the-shoulder shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "خرج نوح ومن معه من المؤمنين والحيوانات إلى اليابسة، لتبدأ الحياة تسير وتدب من جديد على الأرض.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Noah and a small group of people walking down the wooden ramp of the ark onto solid green land, with pairs of animals following.",
-        "environment": "green valley below Mount Judi, daytime, fresh grass",
-        "composition": "wide tracking shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "pan_left",
-        "delivery": "calm",
-        "sfx": "footsteps"
-       },
-       {
-        "text": "سجد نوح ومن معه شاكرين للخالق سبحانه وتعالى على النجاة العظيمة والرعاية الكريمة في عمق المحنة.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Noah kneeling in prayer on the fresh soil with his hands raised in gratitude, surrounded by a peaceful and serene landscape.",
-        "environment": "grassy plain near the mountain, warm sunlight, gentle breeze",
-        "composition": "medium shot",
-        "chars": [
-         "noah"
-        ],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "chime"
-       }
-      ]
-     },
-     {
-      "title": "العبرة والتجسيد الحديث",
-      "scenes": [
-       {
-        "text": "تبقى قصة نوح عليه السلام والفلك العظيم عبرة خالدة للبشرية، تذكرنا دائماً بأهمية الصبر والتوكل على الله في أشد المحن والظروف.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A massive wooden ark resting peacefully on a green mountain slope under a dramatic golden sunset sky, wide establishing shot, cinematic lighting.",
-        "environment": "Green mountainside, late afternoon, clear sky with warm golden light, scattered wildflowers.",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "wind"
-       },
-       {
-        "text": "تلك القصة الخالدة تبقى شاهداً على قدرة الله وحكمته، وتدبرنا في عواقب المكذبين ونجاة الصادقين في كل زمان ومكان.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A gigantic wooden ark structure built to scale, towering over visitors walking on a paved path below, low angle shot, bright daylight.",
-        "environment": "Modern theme park grounds, daytime, sunny, wooden structure and lush trees.",
-        "composition": "low angle",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "نتعلم من هذه الملحمة العظيمة أن الإيمان الحقيقي يثبت وقت المحن، وأن نصر الله يأتي للمؤمنين ولو بعد حين.",
-        "scripture": "",
-        "intro": "",
-        "visual": "Small groups of diverse visitors walking inside a vast wooden hall with towering curved ribs and beams, medium shot, soft indoor lighting.",
-        "environment": "Interior of a massive wooden ship replica, daytime, warm ambient lighting.",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "تدعونا هذه القصص الخالدة لنتفكر في آيات الله، وندرك أن العاقبة دائماً تكون للصابرين المؤمنين مهما اشتدت الكروب وغلبت الأمواج.",
-        "scripture": "",
-        "intro": "",
-        "visual": "An elderly man with a long white beard standing on a high hill, looking out calmly toward a peaceful horizon, close-up profile, soft morning light.",
-        "environment": "Hilltop overlooking a calm valley, early morning, soft diffused light.",
-        "composition": "close-up",
-        "chars": [
-         "noah"
-        ],
-        "camera": "pull_out",
-        "delivery": "soft",
-        "sfx": "wind"
-       },
-       {
-        "text": "إنها تذكرة بأن النجاة الحقيقية تكمن في التمسك بالحق واليقين المطلق بوعد الخالق، فلكل عسر يسر ولكل بلاء نهاية رحيمة.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A single beam of golden sunlight breaking through dark clouds over a serene river valley, wide cinematic shot, peaceful atmosphere.",
-        "environment": "River valley, dramatic sky with breaking clouds, morning light.",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "chime"
-       },
-       {
-        "text": "نشكركم على حسن المتابعة، وندعوكم للاشتراك في القناة ومشاركة هذا الفيديو لتعم الفائدة والتفكر في قصص الأنبياء العظيمة.",
-        "scripture": "",
-        "intro": "",
-        "visual": "A serene open book resting on a wooden table with soft warm light illuminating the pages, close-up shot, quiet and reflective mood.",
-        "environment": "Cozy indoor room, warm ambient light, wooden table.",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "warm",
-        "sfx": "none"
-       }
+      "text": "القصة الكاملة تنتظرك على قناتنا لمتابعة التفاصيل.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "The majestic ark resting peacefully on a green mountain under a clear blue sky.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "القصة الكاملة",
+       "على قناتنا"
       ]
      }
     ],
-    "shorts_ideas": [
-     {
-      "angle": "هل كان الفلك يتسع لجميع الحيوانات؟",
-      "hook": "كيف استطاعت سفينة واحدة أن تضم كل هذه الكائنات؟"
-     },
-     {
-      "angle": "أين استقرت السفينة حقاً؟",
-      "hook": "الحقيقة خلف موقع استقرار الفلك بعد الطوفان."
-     },
-     {
-      "angle": "تجربة أرك إنكونتر المعاصرة",
-      "hook": "شاهد كيف تجسدت قصة نوح في ضخامة هذا المجسم الحديث."
-     }
-    ],
-    "thumbnail": {
-     "visual": "a massive wooden ark floating on turbulent dark waters under a dramatic stormy sky with a single beam of light breaking through",
-     "text": "سفينة نوح العظيمة",
-     "chars": [
-      "noah"
-     ]
+    "yt": {
+     "titles": [
+      "هل اتسعت سفينة نوح لجميع حيوانات الأرض؟",
+      "معجزة سفينة نوح وحمل جميع الكائنات",
+      "كيف استوعب فلك نوح كل هذه الحيوانات؟"
+     ],
+     "best": 0,
+     "hook_line": "كيف استطاعت سفينة واحدة أن تضم كل هذه الكائنات؟",
+     "screen_hook": "هل اتسعت سفينة نوح لكل الحيوانات؟",
+     "hashtags": [
+      "#Shorts",
+      "#قصة_نوح",
+      "#قصص_الأنبياء",
+      "#السفينة",
+      "#معجزة"
+     ],
+     "title": "هل اتسعت سفينة نوح لجميع حيوانات الأرض؟"
     },
-    "sources": [
+    "img_keys": [
+     2,
+     5
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "الحقيقة حول موقع استقرار سفينة نوح عليه السلام على جبل الجودي.",
+    "scenes": [
      {
-      "title": "Wikipedia: Ark Encounter",
-      "url": "https://en.wikipedia.org/wiki/Ark_Encounter"
+      "text": "الحقيقة خلف موقع استقرار الفلك بعد الطوفان!",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A massive ancient wooden ark resting firmly on a rugged mountain peak under dramatic grey morning light.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "drone",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "استقرار",
+       "الفلك"
+      ]
      },
      {
-      "title": "Genesis 6-9 (ترجمة سميث وفاندايك، ملكية عامة)",
-      "url": "https://www.getbible.net/arabicsv"
+      "text": "بعد أشهر طويلة من الطوفان العظيم، هدأت الرياح وتوقف المطر المنهمر.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 30,
+      "visual": "",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "wind",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "الطوفان",
+       "العظيم"
+      ]
+     },
+     {
+      "text": "بدأت المياه تنحسر تدريجياً عن وجه الأرض وتكشفت القمم.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 31,
+      "visual": "",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "soft",
+      "beat": "build",
+      "emphasis": [
+       "تنحسر",
+       "تدريجياً"
+      ]
+     },
+     {
+      "text": "قال الله تعالى في كتابه الكريم:",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A close-up of a weathered ancient wooden plank on the ark, touched by warm sunlight breaking through clouds.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "كتابه",
+       "الكريم"
+      ]
+     },
+     {
+      "text": "استقر الفلك العظيم بثبات على جبل جودي.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 32,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "boom",
+      "delivery": "calm",
+      "beat": "twist",
+      "emphasis": [
+       "جبل",
+       "جودي"
+      ]
+     },
+     {
+      "text": "يعتبر جبل الجودي المعلم الحقيقي الذي حفظته كتب التاريخ والسماء.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Sunlight illuminating a steep rocky mountain range known historically as Al-Judi.",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "wind",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "الجودي",
+       "التاريخ"
+      ]
+     },
+     {
+      "text": "هناك بدأت مسيرة بشرية جديدة لتعمر الأرض بالإيمان والعمل.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 34,
+      "visual": "",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "بشریة",
+       "جديدة"
+      ]
+     },
+     {
+      "text": "القصة الكاملة تنتظركم على قناتنا.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A cinematic golden hour shot of the ark overlooking a peaceful, renewed valley.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "القصة",
+       "الكاملة"
+      ]
      }
     ],
-    "research_text": "### Ark Encounter\nArk Encounter is a Christian theme park that opened in Williamstown, Kentucky, United States, in 2016. The centerpiece of the park is a large representation of Noah's Ark, based on the Genesis flood narrative contained in the Bible. It is 510 feet (155.4 m) long, 85 feet (25.9 m) wide, and 51 feet (15.5 m) high.\nArk Encounter is operated by Answers in Genesis (AiG), a young Earth creationist organization that also operates the Creation Museum 45 miles (70 km) away in Petersburg, Kentucky. Australian creationist and CEO of AiG Ken Ham founded the park. The theme park promotes faith-based, pseudoscientific young Earth creationist beliefs about the age of the universe, age of the Earth, and co-existence of humans and non-avian dinosaurs.\nA dispute over AiG's hiring practices was adjudicated in U.S. Federal court, which found in 2016 that the organization could require Ark Encounter employees to sign a statement of faith as a condition of their employment, prompting criticism of the park's hiring practices.\n\n== Visitor experience ==\nThe ark contains 132 bays, each standing about 18 feet (5.5 m) high, arranged into three decks. Visitors enter on the lowest deck and move between decks on ramps constructed through the center of the ark. Bays on the first deck contain models of some animals that AiG believes could have been on the ark. The models are meant to represent \"kinds\" of animals, which AiG says gave rise to modern animals after the flood. Prior to the Ark's opening, media outlets reported it would feature models of dinosaurs and \"Biblical unicorns\".\n\nThe second deck contains more animal models, along with dioramas of Noah's workshop and a blacksmith. Bays on the third deck contain displays presenting what AiG believes might have happened inside and outside the ark during the flood. Displays in three of the bays include artifacts from the Green Collection and promote the Museum of the Bible, a Washington, D.C. attraction constructed by the Green family, who donated to the Ark Encounter's construction.\nRoadsideAmerica.com rated the displays depicting the sinful state of the world before the flood, including a priest sacrificing an infant to an unnamed snake god and people fighting a giant and a dinosaur in a gladiatorial arena, as among the most memorable exhibits in the attraction. Visiting scientists, however, find the juxtaposition of humans and dinosaurs not only ridiculous, but also harmful to young guests. In an interview discussing her tour of the Ark Encounter, Bailey Harris states that, while she was impressed with the size of the attraction, she found it “all much sillier than I expected. The dinosaurs that are everywhere in displays with humans, like in the Flintstones, gets old really fast...The antiscience represented along with this magnificence is so dangerous to children...It is designed to overwhelm children with its size and beauty to then present untruths from beginning to end.”\nThe ark is held 15 feet (4.6 m) off the ground by a series of concrete towers. The starboard side of the hull merges into three 80-foot (24 m) masonry towers containing stairwells, elevators, and restrooms.\nBesides the Ark Encounter itself, there are a handful of other attractions within the theme park, including Emzara's Kitchen, a two-story, buffet-style restaurant with a capacity of 1,500 guests, making it one of the largest restaurants in the world. The park also has ziplining and a virtual reality theater. There is also a zoo, called Ararat Ridge Zoo, on the grounds. Live animals are sometimes brought into the Ark exhibit from the zoo.\n\n== History ==\n\n=== Planning ===\nOn December 1, 2010, the young Earth creationism group Answers in Genesis (AiG) and the for-profit corporation Ark Encounter, LLC announced that they would partner to build a theme park called Ark Encounter that, as they claimed, would \"lend credence to the biblical account of a catastrophic flood and to dispel doubts that Noah could have fit two of every kind of animal onto a 500-foot-long ark\". The partners projected that the fully completed park would cost $150 million, which they intended to raise privately.\nUnder a program enacted by the Kentucky General Assembly in 2010, Ark Encounter investors applied for Economic Development Incentives that would allow them to recoup 25 percent of the project's construction costs by keeping a portion of the park's sales taxes during its first ten years of operation. Receipt of the incentives would be contingent upon Ark Encounter meeting established performance goals upon opening. A press release from Kentucky Governor Steve Beshear's office cited a feasibility study commissioned by Ark Encounter, LLC and conducted by consumer research corporation America's Research Group Limited, Inc.\nThe company had also conducted the feasibility study for AiG's Ark Encounter and an attitudinal survey included in Ken Ham's book Already Gone; ARC founder C. Britt Beemer was credited as a co-author of the book. This projected the park could employ 900 people, attract as many as 1.6 million visitors in its first year of operation, and generate a $214 million economic impact for the region. The group selected an 800-acre (320 ha) parcel near Interstate 75 in Grant County, Kentucky, near the city of Williamstown and about 45 miles (70 km) from AiG's Creation Museum in Petersburg, Kentucky.\nThe city of Williamstown designated a 1.25-mile (2.01 km) radius around the Ark Encounter site as a tax increment financing district, meaning 75 percent of sales and property taxes collected in the district would return to Ark Encounter for a period of 30 years. Employees working in the district would also pay a 2 percent employment tax over the same time frame that would go to the Ark Encounter.\nThe Grant County Industrial Development Authority paid Ark Encounter, LLC $195,000 to compensate the corporation for the fact that word of their interest in building the attraction in Grant County had leaked early, causing land prices to double in the area. Further, the Grant County Fiscal Court discounted the sale price of 100 acres (40 ha) of the site to influence the final selection.\nCiting the proffered incentives, Ark Encounter, LLC made the Grant County site their final selection and scheduled groundbreaking for August 2011. Plans for additional phases of the park include a model of the Tower of Babel, along with replicas of an ancient walled city and a first-century Middle Eastern village.\n\n=== Purchase of site ===\n\nArk Encounter, LLC finalized the purchase of the entire Ark Encounter site in February 2012. At that time, AiG announced the decision to construct the park in phases, saying it had raised only $5 million of the $24 million needed to begin construction. The first phase included a full-scale model of Noah's Ark and a petting zoo. Plans for five subsequent phases included replicas of an ancient walled city, a first-century Middle Eastern village, and the Tower of Babel; an aviary; and a 500-seat special effects theater.\n\nIn December 2013, the city of Williamstown offered $62 million using tax increment financing of bonds to jump-start construction on the Ark Encounter. The unrated bonds were backed by the Ark Encounter's projected future revenues, but the city was not liable for repaying them in the event that the revenues did not materialize. At the time of the offering, Ark Encounter, LLC had raised approximately $14 million toward construction of the park.\nA group of atheist objectors to the Ark Encounter attempted to disrupt the offering by registering for the sale themselves and conducting a public relations campaign against the bonds. In early January 2014, only $26.5 million in bonds had been sold; if at least $55 million in bonds were not sold by February 6, all of the bonds would be automatically redeemed.\nOn February 27, 2014, AiG founder Ken Ham announced that his February 4 debate on the viability of creationism with TV personality Bill Nye \"the Science Guy\" spurred bond sales, and that the Ark Encounter raised enough money to begin construction. AiG officials said the final cost of the park at its opening exceeded $100 million, including $62 million from the Williamstown bond offering and $36 million from individual donations. The second phase of the park construction was projected to commence in 2018 or 2019.\nThe 2014 Kentucky General Assembly allocated $1.15 million to Grant County for road improvements to accommodate the heavier traffic expected to be generated by the Ark Encounter. The Assembly also projected the need for $9.1 million in 2017 to improve the Interstate 75 interchange at Williamstown, but this allocation was beyond the scope of the state's two-year road funding plan. The 2016 General Assembly allocated $10 million to create a new interchange between Kentucky Route 36 (KY 36) and Interstate 75.\nUntil the improvements are completed, AiG is paying for workers to direct traffic on KY 36 near the Ark Encounter. After the initi\n\nWorld English Bible, opening verses of each chapter:\nGenesis 6:1-3: When men began to multiply on the surface of the ground, and daughters were born to them, God’s sons saw that men’s daughters were beautiful, and they took any that they wanted for themselves as wives. Yahweh said, “My Spirit will not strive with man forever, because he also is flesh; so his days will be one hundred twenty years.”\nGenesis 7:1-3: Yahweh said to Noah, “Come with all of your household into the ship, for I have seen your righteousness before me in this generation. You shall take seven pairs of every clean animal with you, the male and his female. Of the animals that are not clean, take two, the male and his female. Also of the birds of the sky, seven and seven, male and female, to keep seed alive on the surface of all the earth.\nGenesis 8:1-3: God remembered Noah, all the animals, and all the livestock that were with him in the ship; and God made a wind to pass over the earth. The waters subsided. The deep’s fountains and the sky’s windows were also stopped, and the rain from the sky was restrained. The waters continually receded from the earth. After the end of one hundred fifty days the waters decreased.\nGenesis 9:1-3: God blessed Noah and his sons, and said to them, “Be fruitful, multiply, and replenish the earth. The fear of you and the dread of you will be on every animal of the earth, and on every bird of the sky. Everything that moves along the ground, and all the fish of the sea, are delivered into your hand. Every moving thing that lives will be food for you. As I gave you the green herb, I have given everything to you.",
-    "review": {
-     "score": 8,
-     "applied": 2,
-     "problems": [
-      "References modern tourist attraction instead of focusing on the biblical narrative and spiritual lesson.",
-      "Focuses on modern visitors rather than the moral and spiritual reflection of the story."
-     ]
-    }
+    "yt": {
+     "titles": [
+      "أين استقرت سفينة نوح حقاً؟",
+      "الحقيقة الكاملة لموقع استقرار الفلك",
+      "جبل الجودي ونهاية الطوفان العظيم"
+     ],
+     "best": 0,
+     "hook_line": "الحقيقة خلف موقع استقرار الفلك بعد الطوفان.",
+     "screen_hook": "أين استقرت سفينة نوح حقاً؟",
+     "hashtags": [
+      "#Shorts",
+      "#قصة_نوح",
+      "#سفينة_نوح",
+      "#تاريخ",
+      "#قصص_الأنبياء"
+     ],
+     "title": "أين استقرت سفينة نوح حقاً؟"
+    },
+    "img_keys": [
+     0,
+     3,
+     5,
+     7
+    ]
    },
-   "result": {
-    "score": 8,
-    "applied": 2,
-    "problems": [
-     "References modern tourist attraction instead of focusing on the biblical narrative and spiritual lesson.",
-     "Focuses on modern visitors rather than the moral and spiritual reflection of the story."
+   {
+    "n": 3,
+    "angle": "تجربة أرك إنكونتر المعاصرة وضخامة الفلك",
+    "scenes": [
+     {
+      "text": "شاهد كيف تجسدت قصة نوح في ضخامة هذا المجسم الحديث.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A massive wooden ark structure built to scale in a modern green valley, cinematic overcast light, wide shot.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "drone",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "ضخامة",
+       "المجسم"
+      ]
+     },
+     {
+      "text": "في ولاية كنتكي الأمريكية، بُني نموذج مطابق بالحجم الحقيقي لسفينة نوح.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Exterior view of the giant wooden ark showing its towering height and massive wooden ribs, sunny day.",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "الحجم",
+       "الحقيقي"
+      ]
+     },
+     {
+      "text": "يبلغ طول السفينة مئة وخمسين متراً، لتجسد الأبعاد المذكورة في التاريخ.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 13,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "مئة",
+       "خمسين"
+      ]
+     },
+     {
+      "text": "الزائر من الداخل يرى قفصاً هندسياً هائلاً يظهر مدى اتساع الفلك.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Interior wooden beams and multi-level decks stretching far into the distance, warm ambient lighting.",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "creak",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "قفصاً",
+       "هندسياً"
+      ]
+     },
+     {
+      "text": "هذا الصرح يترجم تفاصيل الطوفان العظيم وقصة النجاة التاريخية.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 37,
+      "visual": "",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "الطوفان",
+       "الظيم"
+      ]
+     },
+     {
+      "text": "القصة الكاملة تنتظرك على قناتنا.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A scenic sunset over the wooden ark structure, peaceful and majestic atmosphere.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "القصة",
+       "الكاملة"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "شاهد سفينة نوح الحقيقية!",
+      "ضخامة فلك نوح في العصر الحديث",
+      "تجربة أرك إنكونتر المذهلة"
+     ],
+     "best": 0,
+     "hook_line": "شاهد كيف تجسدت قصة نوح في ضخامة هذا المجسم الحديث.",
+     "screen_hook": "سفينة نوح بحجمها الحقيقي!",
+     "hashtags": [
+      "#Shorts",
+      "#قصة_نوح",
+      "#الفلك",
+      "#تاريخ"
+     ],
+     "title": "شاهد سفينة نوح الحقيقية!"
+    },
+    "img_keys": [
+     0,
+     1,
+     3,
+     5
     ]
    }
-  },
-  "short_0": {
-   "angle": "هل كان الفلك يتسع لجميع الحيوانات؟",
-   "scenes": [
-    {
-     "text": "كيف استطاعت سفينة واحدة أن تضم كل هذه الكائنات؟",
-     "scripture": "",
-     "intro": "",
-     "image_from": 19,
-     "visual": "A massive wooden ship interior with rows of various animals standing calmly in pairs under warm light.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "drone",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "سفينة واحدة",
-      "كل هذه الكائنات"
-     ]
-    },
-    {
-     "text": "تلقى نبي الله نوح عليه السلام أمراً دقيقاً بحمل زوجين من كل نوع.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 8,
-     "visual": "An elderly man with a white beard looking thoughtfully at blueprints of a large ship.",
-     "chars": [
-      "noah"
-     ],
-     "camera": "drift_right",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "زوجين من كل نوع"
-     ]
-    },
-    {
-     "text": "لحفظ النسل واستمرار الحياة على الأرض بعد الطوفان.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Pairs of diverse animals entering a large wooden ark gracefully as soft sunlight streams down.",
-     "chars": [],
-     "camera": "pan_left",
-     "sfx": "wind",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "لحفظ النسل",
-      "استمرار الحياة"
-     ]
-    },
-    {
-     "text": "ويخبرنا القرآن الكريم عن هذه اللحظة العظيمة.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 21,
-     "visual": "Open ancient Arabic manuscript pages with golden illumination glowing gently in dim light.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "القرآن الكريم"
-     ]
-    },
-    {
-     "text": "",
-     "scripture": "هود: 40",
-     "intro": "",
-     "image_from": null,
-     "visual": "The towering wooden hull of a massive ark viewed from below against a dramatic evening sky.",
-     "chars": [],
-     "camera": "tilt_up",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": []
-    },
-    {
-     "text": "حمل الفلك العظيم أزواج الكائنات بحكمة إلهية ومعجزة عظيمة.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 27,
-     "visual": "Interior view of the ark showing orderly partitions holding different animals safely.",
-     "chars": [],
-     "camera": "drift_left",
-     "sfx": "drone",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "بحكمة إلهية",
-      "معجزة عظيمة"
-     ]
-    },
-    {
-     "text": "القصة الكاملة تنتظرك على قناتنا لمتابعة التفاصيل.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 41,
-     "visual": "The majestic ark resting peacefully on a green mountain under a clear blue sky.",
-     "chars": [],
-     "camera": "pull_out",
-     "sfx": "chime",
-     "delivery": "calm",
-     "beat": "end",
-     "emphasis": [
-      "القصة الكاملة",
-      "على قناتنا"
-     ]
-    }
+  ],
+  "yt": {
+   "titles": [
+    "قصة نوح عليه السلام والفلك العظيم",
+    "رحلة الطوفان العظيم وبناء سفينة نوح",
+    "قصة نوح والطوفان: العبرة والتاريخ"
    ],
-   "yt": {
-    "titles": [
-     "هل اتسعت سفينة نوح لجميع حيوانات الأرض؟",
-     "معجزة سفينة نوح وحمل جميع الكائنات",
-     "كيف استوعب فلك نوح كل هذه الحيوانات؟"
-    ],
-    "best": 0,
-    "hook_line": "كيف استطاعت سفينة واحدة أن تضم كل هذه الكائنات؟",
-    "screen_hook": "هل اتسعت سفينة نوح لكل الحيوانات؟",
-    "hashtags": [
-     "#Shorts",
-     "#قصة_نوح",
-     "#قصص_الأنبياء",
-     "#السفينة",
-     "#معجزة"
-    ],
-    "title": "هل اتسعت سفينة نوح لجميع حيوانات الأرض؟"
-   }
-  },
-  "short_1": {
-   "angle": "الحقيقة حول موقع استقرار سفينة نوح عليه السلام على جبل الجودي.",
-   "scenes": [
-    {
-     "text": "الحقيقة خلف موقع استقرار الفلك بعد الطوفان!",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A massive ancient wooden ark resting firmly on a rugged mountain peak under dramatic grey morning light.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "drone",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "استقرار",
-      "الفلك"
-     ]
-    },
-    {
-     "text": "بعد أشهر طويلة من الطوفان العظيم، هدأت الرياح وتوقف المطر المنهمر.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 30,
-     "visual": "",
-     "chars": [],
-     "camera": "pan_left",
-     "sfx": "wind",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "الطوفان",
-      "العظيم"
-     ]
-    },
-    {
-     "text": "بدأت المياه تنحسر تدريجياً عن وجه الأرض وتكشفت القمم.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 31,
-     "visual": "",
-     "chars": [],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "soft",
-     "beat": "build",
-     "emphasis": [
-      "تنحسر",
-      "تدريجياً"
-     ]
-    },
-    {
-     "text": "قال الله تعالى في كتابه الكريم:",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A close-up of a weathered ancient wooden plank on the ark, touched by warm sunlight breaking through clouds.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "كتابه",
-      "الكريم"
-     ]
-    },
-    {
-     "text": "",
-     "scripture": "Hud 11:44",
-     "intro": "",
-     "image_from": null,
-     "visual": "A wide aerial view of majestic mountain peaks emerging from a receding sea of mist.",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "drone",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": []
-    },
-    {
-     "text": "استقر الفلك العظيم بثبات على جبل جودي.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 32,
-     "visual": "",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "boom",
-     "delivery": "calm",
-     "beat": "twist",
-     "emphasis": [
-      "جبل",
-      "جودي"
-     ]
-    },
-    {
-     "text": "يعتبر جبل الجودي المعلم الحقيقي الذي حفظته كتب التاريخ والسماء.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Sunlight illuminating a steep rocky mountain range known historically as Al-Judi.",
-     "chars": [],
-     "camera": "pan_right",
-     "sfx": "wind",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "الجودي",
-      "التاريخ"
-     ]
-    },
-    {
-     "text": "هناك بدأت مسيرة بشرية جديدة لتعمر الأرض بالإيمان والعمل.",
-     "scripture": "",
-     "intro": "",
-     "image_from": 34,
-     "visual": "",
-     "chars": [],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "end",
-     "emphasis": [
-      "بشریة",
-      "جديدة"
-     ]
-    },
-    {
-     "text": "القصة الكاملة تنتظركم على قناتنا.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A cinematic golden hour shot of the ark overlooking a peaceful, renewed valley.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "القصة",
-      "الكاملة"
-     ]
-    }
+   "best": 0,
+   "why_best": "العنوان واضح ودقيق يعبر عن موضوع الفيديو بشكل مباشر دون مبالغة.",
+   "description_intro": "نأخذكم في رحلة إيمانية وتاريخية لاستعراض قصة نوح عليه السلام وبناء الفلك العظيم، مع تسليط الضوء على تفاصيل الطوفان والعبر المستفادة منه.",
+   "hashtags": [
+    "#قصة_نوح",
+    "#الطوفان_العظيم",
+    "#قصص_الأنبياء"
    ],
-   "yt": {
-    "titles": [
-     "أين استقرت سفينة نوح حقاً؟",
-     "الحقيقة الكاملة لموقع استقرار الفلك",
-     "جبل الجودي ونهاية الطوفان العظيم"
-    ],
-    "best": 0,
-    "hook_line": "الحقيقة خلف موقع استقرار الفلك بعد الطوفان.",
-    "screen_hook": "أين استقرت سفينة نوح حقاً؟",
-    "hashtags": [
-     "#Shorts",
-     "#قصة_نوح",
-     "#سفينة_نوح",
-     "#تاريخ",
-     "#قصص_الأنبياء"
-    ],
-    "title": "أين استقرت سفينة نوح حقاً؟"
-   }
-  }
+   "tags": [
+    "قصة نوح",
+    "سفينة نوح",
+    "الطوفان العظيم",
+    "قصص الأنبياء",
+    "نوح عليه السلام",
+    "الفلك العظيم",
+    "التاريخ الإسلامي",
+    "عبر ووعظ",
+    "bible stories",
+    "bible",
+    "christian",
+    "faith",
+    "old testament"
+   ],
+   "pinned_comment": "ما هي أكثر عبرة أثرت في نفسك من قصة نبي الله نوح عليه السلام؟ شاركنا برأيك في التعليقات.",
+   "playlist": "",
+   "title": "قصة نوح عليه السلام والفلك العظيم"
+  },
+  "style": "epic cinematic biblical-era film still, warm golden-hour light, ancient Near East setting, historically plausible clothing and architecture, painterly realism, 35mm, rich earth tones, cinematic documentary lighting, realistic textures, highly detailed, dramatic atmosphere",
+  "voice": "ar-EG-ShakirNeural",
+  "mood": "emotional",
+  "warnings": [
+   "dropped scripture scene 'نوح 7:71-8:71' (could not fetch the exact verse text)",
+   "dropped scripture scene 'Hud 11:40' (could not fetch the exact verse text)",
+   "dropped scripture scene 'سورة هود: 40' (could not fetch the exact verse text)",
+   "dropped scripture scene 'Quran 11:44' (could not fetch the exact verse text)",
+   "dropped scripture scene 'هود: 40' (could not fetch the exact verse text)",
+   "dropped scripture scene 'Hud 11:44' (could not fetch the exact verse text)"
+  ],
+  "label_start": "إعادة سرد درامية لـ سفر التكوين ووقائع إنشاء متنزه أرك إنكونتر",
+  "label_end": "صور وتعليق صوتي مولّدة بالذكاء الاصطناعي",
+  "language": "ar",
+  "scripture_tag": "ترجمة فاندايك",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37
+  ]
  }
 }
