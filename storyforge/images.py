@@ -22,6 +22,8 @@ NEGATIVE_HINT = "no text, no letters, no watermark, no logo, no subtitles, no fr
 # owner 2026-12-10: drawn styles (cartoon / illustration) must not get the photorealistic suffix,
 # it turned a "flat 2D" script into shiny 3D dolls
 _DRAWN = re.compile(r"\b(?:cartoon|illustration|illustrated|comic|2D|hand-drawn|vector|anime)\b", re.I)
+_HUMAN = re.compile(r"\b(?:man|men|woman|person|people|figure|character|characters|arm|arms|hand|body)\b", re.I)
+NO_PEOPLE = "objects only, no people, no faces, no words or numbers"
 DRAWN_HINT = ("clean 2D cartoon illustration, consistent character design, correct anatomy, "
               "normal well-drawn hands and feet, only the characters named in the scene")
 
@@ -35,6 +37,7 @@ def build_prompt(story, scene):
         f"Characters — {people}" if people else "",
         story.get("framing", "single coherent scene, main subject centered in frame with headroom, vertical-friendly composition"),
         DRAWN_HINT if _DRAWN.search(story.get("style", "")) else "photorealistic, highly detailed, cinematic color grading",
+        NO_PEOPLE if _DRAWN.search(story.get("style", "")) and not scene.get("chars") and not _HUMAN.search(scene["visual"]) else "",
         NEGATIVE_HINT,
     ]
     return ". ".join(p for p in parts if p)[:2000]
@@ -116,12 +119,11 @@ def _scene_refs(story, scene):
 
 
 def ref_prompt(story, scene, refs):
-    names = ", ".join(f"image {i} is {c['name']}" for i, (c, _p) in enumerate(refs))
-    bodies = "; ".join(f"{c['name']}: {c['look']}" for c, _p in refs)
     n = len(refs)
-    count = f"exactly {n} {'person' if n == 1 else 'people'} in the picture, only the characters named"
-    parts = [f"{names}. Draw the same characters, keeping each face, body shape and colours exactly as in their picture",
-             scene["visual"], f"Body types — {bodies}", count, story.get("style", ""), DRAWN_HINT, NEGATIVE_HINT]
+    who = "; ".join(f"{c['name']} is the person in image {i} ({c['look']})" for i, (c, _p) in enumerate(refs))
+    head = (f"Exactly {n} different {'person' if n == 1 else 'people'} in the picture, each appearing only once, "
+            f"no extra people. {who}. Keep each one's face, body shape and colours exactly as in their picture")
+    parts = [head, scene["visual"], "full head and face visible", story.get("style", ""), DRAWN_HINT, NEGATIVE_HINT]
     return ". ".join(p for p in parts if p)[:2000]
 
 

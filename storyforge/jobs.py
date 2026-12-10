@@ -560,7 +560,9 @@ def handle_request(req):
             job["stage"], job["status"], job["detail"] = "publish", "queued", "Publishing the re-made videos"
             job["attempts"] = {}
             log(job, "redo requested from publish: re-made videos go up as new uploads")
-        if frm == "images":
+        if frm == "images" and req.get("only_images"):  # owner: re-draw just these long-video pictures (+ "thumb")
+            job["redraw_images"] = list(req["only_images"])
+        elif frm == "images":
             job["wipe_images"] = True
             job["plan"].pop("img_map", None)
         if frm in ("images", "narrate", "render_long", "thumbnail", "shorts") and not (job.get("youtube", {}).get("long") or {}).get("video_id"):
@@ -836,6 +838,9 @@ def stage_images(job, deadline):
         (wd / "img").mkdir(parents=True, exist_ok=True)
         for f in ("long_voice.npz", "long_timing.json"):
             (wd / f).unlink(missing_ok=True)
+    for k in job.pop("redraw_images", []):  # re-draw only these pictures; every other image is kept
+        name = "thumb_src.jpg" if k == "thumb" else f"long_{int(k):03d}.jpg"
+        (wd / "img" / name).unlink(missing_ok=True)
     must = [i for i, s in enumerate(scenes) if s.get("ref") or s.get("chart")]
     if scenes:
         job["plan"]["img_map"] = imap = job["plan"].get("img_map") or image_map(len(scenes), config.MAX_IMAGES_LONG, must[:16])
