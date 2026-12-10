@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-10T09:06:08+00:00
+Updated: 2026-12-10T19:20:52+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,6 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **auto** — queued · plan · 0% — Waiting to start
 - **What Happens to Your Body If You Drink 3 Liters Water Daily** — done · done · 100% — Finished — see the related-video step for each Short
 - **How LEGO Saved Itself From Bankruptcy With One Tiny Brick** — done · done · 100% — Finished — see the related-video step for each Short
 - **Noah's Ark and the Flood** — done · done · 100% — Finished — see the related-video step for each Short
@@ -30,9 +31,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **100 Squats a Day for 30 Days: What Really Happens to Your Body** — done · done · 100% — Finished
 - **Chest day mistakes** — done · done · 100% — Finished
 - **How Domino's Survived Its Worst Pizza Crisis With Radical Honesty** — done · done · 100% — Finished — see the related-video step for each Short
-- **How IKEA's Store Maze Psychologically Forces You to Spend Money** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-10T09:06:08+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-10T19:20:52+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

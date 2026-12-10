@@ -18,13 +18,17 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "9 Shorts already published today; the next one goes out Thu 14:00 UTC",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/fLRMMVCPMk8/edit → 'Related video' → choose “5 Beginner Gym Mistakes You Don't Have to Make” (https://youtu.be/IvwwbwZjVjQ) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3aUJvbQrJkU/edit → 'Related video' → choose “5 Beginner Gym Mistakes You Don't Have to Make” (https://youtu.be/IvwwbwZjVjQ) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/XEDjmPASvws/edit → 'Related video' → choose “5 Beginner Gym Mistakes You Don't Have to Make” (https://youtu.be/IvwwbwZjVjQ) → Save."
+ ],
  "log": [
   "[2026-12-08T13:54:22+00:00] job created for body-decoded: Beginner gym mistakes you don't have to make (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T23:21:42+00:00] using the hand-written production plan '5 Beginner Gym Mistakes You Don't Have to Make' (seed)",
@@ -43,7 +47,13 @@
   "[2026-12-09T00:10:36+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
   "[2026-12-09T08:16:50+00:00] restored saved work files from the previous run",
   "[2026-12-09T08:16:56+00:00] long video uploaded: https://youtu.be/IvwwbwZjVjQ (public)",
-  "[2026-12-10T19:20:32+00:00] restored saved work files from the previous run"
+  "[2026-12-10T19:20:32+00:00] restored saved work files from the previous run",
+  "[2026-12-10T19:20:41+00:00] Short 1 uploaded: https://youtube.com/shorts/fLRMMVCPMk8 (public). Related video: manual_required",
+  "[2026-12-10T19:20:41+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/fLRMMVCPMk8/edit → 'Related video' → choose “5 Beginner Gym Mistakes You Don't Have to Make” (https://youtu.be/IvwwbwZjVjQ) → Save.",
+  "[2026-12-10T19:20:46+00:00] Short 2 uploaded: https://youtube.com/shorts/3aUJvbQrJkU (public). Related video: manual_required",
+  "[2026-12-10T19:20:46+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3aUJvbQrJkU/edit → 'Related video' → choose “5 Beginner Gym Mistakes You Don't Have to Make” (https://youtu.be/IvwwbwZjVjQ) → Save.",
+  "[2026-12-10T19:20:51+00:00] Short 3 uploaded: https://youtube.com/shorts/XEDjmPASvws (public). Related video: manual_required",
+  "[2026-12-10T19:20:51+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/XEDjmPASvws/edit → 'Related video' → choose “5 Beginner Gym Mistakes You Don't Have to Make” (https://youtu.be/IvwwbwZjVjQ) → Save."
  ],
  "assets": {
   "shorts": [
@@ -81,7 +91,71 @@
   }
  },
  "youtube": {
-  "shorts": [],
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "fLRMMVCPMk8",
+    "url": "https://youtube.com/shorts/fLRMMVCPMk8",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T19:20:39+00:00",
+    "title": "You Don't Have to Train to Failure to Grow",
+    "related": {
+     "status": "manual_required",
+     "short_id": "fLRMMVCPMk8",
+     "long_id": "IvwwbwZjVjQ",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/fLRMMVCPMk8/edit → 'Related video' → choose “5 Beginner Gym Mistakes You Don't Have to Make” (https://youtu.be/IvwwbwZjVjQ) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "Ugw9ta7KwBezjgJc4Wx4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "3aUJvbQrJkU",
+    "url": "https://youtube.com/shorts/3aUJvbQrJkU",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T19:20:45+00:00",
+    "title": "The 30-Minute Protein Window Is a Myth",
+    "related": {
+     "status": "manual_required",
+     "short_id": "3aUJvbQrJkU",
+     "long_id": "IvwwbwZjVjQ",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3aUJvbQrJkU/edit → 'Related video' → choose “5 Beginner Gym Mistakes You Don't Have to Make” (https://youtu.be/IvwwbwZjVjQ) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgzFDs61LG6-wEcX9iN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "XEDjmPASvws",
+    "url": "https://youtube.com/shorts/XEDjmPASvws",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T19:20:50+00:00",
+    "title": "Stretching Didn't Prevent Injuries. Lifting Did.",
+    "related": {
+     "status": "manual_required",
+     "short_id": "XEDjmPASvws",
+     "long_id": "IvwwbwZjVjQ",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/XEDjmPASvws/edit → 'Related video' → choose “5 Beginner Gym Mistakes You Don't Have to Make” (https://youtu.be/IvwwbwZjVjQ) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgwZTUg_CLxIy7491xd4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
   "long": {
    "video_id": "IvwwbwZjVjQ",
    "url": "https://youtu.be/IvwwbwZjVjQ",
@@ -92,10 +166,12 @@
    "playlist": "Myths Busted",
    "comment_id": "UgyBF77lsMHGHVJCk-l4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "skipped to save YouTube quota (burned-in captions)"
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "processed",
+   "views": 2
   }
  },
- "updated": "2026-12-10T19:20:32+00:00",
+ "updated": "2026-12-10T19:20:51+00:00",
  "plan": {
   "title": "5 Beginner Gym Mistakes You Don't Have to Make",
   "logline": "Five rules beginners treat as law (every set to failure, training every day, the 30-minute shake, never adding weight, stretching to stay injury-free) tested against meta-analyses and ACSM guidance, with a simple plan that works without the suffering.",
@@ -1899,5 +1975,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “5 Beginner Gym Mistakes You Don't Have to Make”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
