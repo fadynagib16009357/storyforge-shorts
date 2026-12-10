@@ -12,18 +12,19 @@
  "auto": false,
  "also_upload": "",
  "created": "2026-12-10T04:14:35+00:00",
- "updated": "2026-12-10T04:17:33+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "Ready-made video: publishing",
+ "updated": "2026-12-10T04:17:38+00:00",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-10T04:14:35+00:00] ready-made Short added at the owner's request",
   "[2026-12-10T04:15:21+00:00] cancelled by the owner before upload",
-  "[2026-12-10T04:16:14+00:00] re-queued: the owner wants this Short released"
+  "[2026-12-10T04:16:14+00:00] re-queued: the owner wants this Short released",
+  "[2026-12-10T04:17:38+00:00] Short 1 uploaded: https://youtube.com/shorts/hLCvrJkXxOk (public). Related video: none"
  ],
  "plan": {
   "yt": {
@@ -66,6 +67,22 @@
   ]
  },
  "youtube": {
-  "shorts": []
- }
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "hLCvrJkXxOk",
+    "url": "https://youtube.com/shorts/hLCvrJkXxOk",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T04:17:38+00:00",
+    "title": "Stop Making These Chest Day Mistakes",
+    "related": {
+     "status": "none"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ]
+ },
+ "verify_tries": 1
 }
