@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T04:55:31+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -32,16 +32,23 @@
   "[2026-12-10T04:56:48+00:00] dropped long scripture quote Jonah 4:9-11",
   "[2026-12-10T04:56:48+00:00] plan ready: 'Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace', 7 chapters, 74 scenes, 1586 words, 3 Shorts",
   "[2026-12-10T04:58:43+00:00] 65 images ready",
-  "[2026-12-10T05:01:50+00:00] narration: 11.3 min at speed 1.00, 1586 timed words, voice bm_george (kokoro)"
+  "[2026-12-10T05:01:50+00:00] narration: 11.3 min at speed 1.00, 1586 timed words, voice bm_george (kokoro)",
+  "[2026-12-10T05:12:56+00:00] long video rendered in 598s: 1920x1080, 11.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "858755120"
+  "work": "858786801",
+  "long": {
+   "file": "20261210-045531-jonah-and-the-great-fish-long.mp4",
+   "asset": "858785182",
+   "sha256": "2e13f2cab324f8a461275a7b09e695d862203a80eb4896a10e87756583694d62",
+   "duration": 678.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T05:01:55+00:00",
+ "updated": "2026-12-10T05:13:00+00:00",
  "plan": {
   "title": "Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace",
   "logline": "Explore the dramatic true-to-text account of Jonah, a reluctant prophet who learned that God's mercy extends to everyone, even our greatest enemies.",
@@ -1739,5 +1746,35 @@
    73
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Running From God"
+  ],
+  [
+   108.0,
+   "The Storm at Sea"
+  ],
+  [
+   211.8,
+   "Into the Depths"
+  ],
+  [
+   303.3,
+   "Prayer From the Deep"
+  ],
+  [
+   393.7,
+   "Nineveh Repents"
+  ],
+  [
+   483.9,
+   "The Prophet's Anger"
+  ],
+  [
+   576.7,
+   "The Lesson of the Vine"
+  ]
+ ]
 }
