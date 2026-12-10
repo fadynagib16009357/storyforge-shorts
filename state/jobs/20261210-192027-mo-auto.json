@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T19:20:27+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-10T19:41:36+00:00] plan ready: 'How Trent Reznor Built And Lost Nothing Records', 7 chapters, 75 scenes, 1408 words, 1 Shorts",
   "[2026-12-10T19:43:26+00:00] 61 images ready",
   "[2026-12-10T19:47:43+00:00] narration: 12.3 min at speed 1.00, 1408 timed words, voice am_michael (kokoro)",
-  "[2026-12-10T20:02:24+00:00] long video rendered in 769s: 1920x1080, 12.3 min"
+  "[2026-12-10T20:02:24+00:00] long video rendered in 769s: 1920x1080, 12.3 min",
+  "[2026-12-10T20:02:30+00:00] thumbnail ready",
+  "[2026-12-10T20:04:08+00:00] Short 1 rendered: 39.2s — Why Trent Reznor Used A Fake Name"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261210-192027-mo-auto-short1.mp4",
+    "asset": "862103714",
+    "sha256": "ed4c0389827247e2900095543de9b962ff6d96e006a4ff1b07a41ec51ab224f7",
+    "n": 1,
+    "duration": 39.2,
+    "title": "Why Trent Reznor Used A Fake Name"
+   }
+  ],
   "work": "862097352",
   "long": {
    "file": "20261210-192027-mo-auto-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T20:02:28+00:00",
+ "updated": "2026-12-10T20:04:08+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Trent Reznor Built And Lost Nothing Records",
@@ -1248,5 +1259,6 @@
    616.9,
    "The End Of An Era"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261210-192027-mo-auto/thumb.jpg"
 }
