@@ -1,13 +1,13 @@
 # StoryForge status
-Updated: 2026-12-10T07:44:34+00:00
+Updated: 2026-12-10T09:04:12+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
-- gemini:gemini-flash-latest paused until 2026-12-10T08:05:00+00:00 ({
+- gemini:gemini-flash-latest paused until 2026-12-11T08:05:00+00:00 ({
   "error": {
     "code": 429,
     "message": "You exceeded your current quota,)
-- gemini:gemini-3.8-flash paused until 2026-12-10T08:05:00+00:00 ({
+- gemini:gemini-3.8-flash paused until 2026-12-11T08:05:00+00:00 ({
   "error": {
     "code": 429,
     "message": "You exceeded your current quota,)
@@ -23,6 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **What Happens to Your Body If You Drink 3 Liters Water Daily** — waiting · verify · 97% — YouTube is still processing 3 video(s)
 - **How LEGO Saved Itself From Bankruptcy With One Tiny Brick** — done · done · 100% — Finished — see the related-video step for each Short
 - **Noah's Ark and the Flood** — done · done · 100% — Finished — see the related-video step for each Short
 - **Jonah and the Great Fish** — done · done · 100% — Finished — see the related-video step for each Short
@@ -30,9 +31,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Chest day mistakes** — done · done · 100% — Finished
 - **How Domino's Survived Its Worst Pizza Crisis With Radical Honesty** — done · done · 100% — Finished — see the related-video step for each Short
 - **How IKEA's Store Maze Psychologically Forces You to Spend Money** — done · done · 100% — Finished — see the related-video step for each Short
-- **Why Are Woody's Arms So Small? Woody vs Ink vs Volt** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 
 ## Last run log
 ```
-[2026-12-10T07:44:34+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-10T09:04:12+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

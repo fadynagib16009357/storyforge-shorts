@@ -18,14 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-10T08:25:56+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
-  "Short 3 skipped: 61 words / 6 scenes"
+  "Short 3 skipped: 61 words / 6 scenes",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Yj2TaM0gbeg/edit → 'Related video' → choose “What Drinking 3 Liters of Water Daily Actually Does to Your Body” (https://youtu.be/YSWUHbEd2EE) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hx0OJ0olOl4/edit → 'Related video' → choose “What Drinking 3 Liters of Water Daily Actually Does to Your Body” (https://youtu.be/YSWUHbEd2EE) → Save."
  ],
  "log": [
   "[2026-12-10T08:25:56+00:00] job created for body-decoded: auto (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -37,7 +39,13 @@
   "[2026-12-10T08:59:40+00:00] long video rendered in 729s: 1920x1080, 9.9 min",
   "[2026-12-10T08:59:48+00:00] thumbnail ready",
   "[2026-12-10T09:01:50+00:00] Short 1 rendered: 44.1s — Can Water Cure Headaches?",
-  "[2026-12-10T09:03:36+00:00] Short 2 rendered: 39.5s — Why Deep Water Changes Hydration"
+  "[2026-12-10T09:03:36+00:00] Short 2 rendered: 39.5s — Why Deep Water Changes Hydration",
+  "[2026-12-10T09:03:44+00:00] quality checks passed",
+  "[2026-12-10T09:03:55+00:00] long video uploaded: https://youtu.be/YSWUHbEd2EE (public)",
+  "[2026-12-10T09:04:06+00:00] Short 1 uploaded: https://youtube.com/shorts/Yj2TaM0gbeg (public). Related video: manual_required",
+  "[2026-12-10T09:04:06+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Yj2TaM0gbeg/edit → 'Related video' → choose “What Drinking 3 Liters of Water Daily Actually Does to Your Body” (https://youtu.be/YSWUHbEd2EE) → Save.",
+  "[2026-12-10T09:04:11+00:00] Short 2 uploaded: https://youtube.com/shorts/hx0OJ0olOl4 (public). Related video: manual_required",
+  "[2026-12-10T09:04:11+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hx0OJ0olOl4/edit → 'Related video' → choose “What Drinking 3 Liters of Water Daily Actually Does to Your Body” (https://youtu.be/YSWUHbEd2EE) → Save."
  ],
  "assets": {
   "shorts": [
@@ -58,7 +66,7 @@
     "title": "Why Deep Water Changes Hydration"
    }
   ],
-  "work": "859514950",
+  "work": "859529841",
   "long": {
    "file": "20261210-082556-bo-auto-long.mp4",
    "asset": "859513230",
@@ -67,9 +75,66 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "Yj2TaM0gbeg",
+    "url": "https://youtube.com/shorts/Yj2TaM0gbeg",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T09:04:04+00:00",
+    "title": "Can Water Cure Headaches?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Yj2TaM0gbeg",
+     "long_id": "YSWUHbEd2EE",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Yj2TaM0gbeg/edit → 'Related video' → choose “What Drinking 3 Liters of Water Daily Actually Does to Your Body” (https://youtu.be/YSWUHbEd2EE) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "UgzZdIAm31NlkdDOyQl4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "hx0OJ0olOl4",
+    "url": "https://youtube.com/shorts/hx0OJ0olOl4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T09:04:10+00:00",
+    "title": "Why Deep Water Changes Hydration",
+    "related": {
+     "status": "manual_required",
+     "short_id": "hx0OJ0olOl4",
+     "long_id": "YSWUHbEd2EE",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hx0OJ0olOl4/edit → 'Related video' → choose “What Drinking 3 Liters of Water Daily Actually Does to Your Body” (https://youtu.be/YSWUHbEd2EE) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "UgyTWqa5soMtfakaPPR4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "YSWUHbEd2EE",
+   "url": "https://youtu.be/YSWUHbEd2EE",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-10T09:03:55+00:00",
+   "thumbnail": "set",
+   "playlist": "What Happens If...",
+   "comment_id": "UgwIkb_FIBJQejXM7rN4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-10T09:03:36+00:00",
+ "updated": "2026-12-10T09:04:12+00:00",
  "topic_auto": true,
  "plan": {
   "title": "What Drinking 3 Liters of Water Daily Actually Does to Your Body",
@@ -1777,5 +1842,69 @@
    "The True Baseline"
   ]
  ],
- "thumb_path": "state/jobs/20261210-082556-bo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261210-082556-bo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-10T09:03:43+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261210-082556-bo-auto-long.mp4",
+   "title": "What Drinking 3 Liters of Water Daily Actually Does to Your Body",
+   "description": "Ever wonder what really happens to your fluid balance and kidneys when you down three liters of water every day? We track the progressive scientific timeline from the first hour to day 30, exploring actual physiological adaptations and limits.\n\nChapters\n00:00 The First Hour\n01:40 Day 1: The Filtration Spike\n03:05 Week 1: Fluid Shifts and Myths\n04:41 Week 2: Exercise and Pressure\n06:13 Week 3: The Danger Threshold\n07:28 Day 30: Realistic Adaptations\n08:37 The True Baseline\n\nSources\n• International society of sports nutrition position stand: nutrition and weight cut strategies for mixed martia (Ricci AA et al.,  (2025)) — https://doi.org/10.1080/15502783.2025.2467909\n• A review of nutritional recommendations for scuba divers. (Brenner RJ et al.,  (2024)) — https://doi.org/10.1080/15502783.2024.2402386\n• Oral fluid supplementation for the prevention of post-dural puncture headache: A noninferiority randomized con (Cartron E et al.,  (2025)) — https://doi.org/10.1371/journal.pone.0319481\n• Estimating carbon and water footprints associated with commercial milk formula production and use: development (Smith JP et al.,  (2024)) — https://doi.org/10.3389/fnut.2024.1371036\n• Do ginger footbaths improve symptoms of insomnia more than footbaths with warm water only? - A randomized cont (Kuderer S et al.,  (2022)) — https://doi.org/10.1016/j.ctim.2022.102834\n• Wikipedia: Water pouring puzzle — https://en.wikipedia.org/wiki/Water_pouring_puzzle\n• Wikipedia: Residential water use in the U.S. and Canada — https://en.wikipedia.org/wiki/Residential_water_use_in_the_U.S._and_Canada\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#HydrationScience #FitnessScience #BodyAdaptation",
+   "tags": "drinking 3 liters of water, hydration science, water intake benefits, kidney filtration, fluid balance, daily water challenge, body water adaptation, hydration myths, exercise endurance water, science of hydration, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261210-082556-bo-auto/thumb.jpg",
+   "titles": [
+    "What Drinking 3 Liters of Water Daily Actually Does to Your Body",
+    "Here Is What Happens When You Drink 3 Liters of Water Every Day",
+    "The Science of Drinking 3 Liters of Water Daily for 30 Days"
+   ],
+   "pinned_comment": "How much water do you realistically drink on an average day, and did any of these biological limits surprise you?",
+   "playlist": "What Happens If..."
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261210-082556-bo-auto-short1.mp4",
+    "title": "Can Water Cure Headaches?",
+    "description": "Can drinking excess water actually cure post-puncture headaches?\n\n▶ Full video: What Drinking 3 Liters of Water Daily Actually Does to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Hydration #Science #Health",
+    "titles": [
+     "Can Water Cure Headaches?",
+     "The Hydration Myth Explained",
+     "Does Extra Water Fix Pain?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Drinking 3 Liters of Water Daily Actually Does to Your Body”."
+   },
+   {
+    "n": 2,
+    "file": "20261210-082556-bo-auto-short2.mp4",
+    "title": "Why Deep Water Changes Hydration",
+    "description": "Deep underwater, your body refuses to absorb water the normal way.\n\n▶ Full video: What Drinking 3 Liters of Water Daily Actually Does to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Hydration #Science #FitnessScience",
+    "titles": [
+     "Why Deep Water Changes Hydration",
+     "The Physics of Fluid Absorption",
+     "How Pressure Alters Your Tissues"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Drinking 3 Liters of Water Daily Actually Does to Your Body”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
