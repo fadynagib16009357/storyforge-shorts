@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T19:20:27+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.3-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-10T19:37:48+00:00] topic chosen automatically: How Polaroid Ignored Digital Photography and Went Bankrupt",
   "[2026-12-10T19:41:36+00:00] plan ready: 'How Trent Reznor Built And Lost Nothing Records', 7 chapters, 75 scenes, 1408 words, 1 Shorts",
   "[2026-12-10T19:43:26+00:00] 61 images ready",
-  "[2026-12-10T19:47:43+00:00] narration: 12.3 min at speed 1.00, 1408 timed words, voice am_michael (kokoro)"
+  "[2026-12-10T19:47:43+00:00] narration: 12.3 min at speed 1.00, 1408 timed words, voice am_michael (kokoro)",
+  "[2026-12-10T20:02:24+00:00] long video rendered in 769s: 1920x1080, 12.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "862039369"
+  "work": "862097352",
+  "long": {
+   "file": "20261210-192027-mo-auto-long.mp4",
+   "asset": "862095570",
+   "sha256": "5dfb8fef375eca89a51897d1cd01c3f590c518d045f6385da0191cd42bc80782",
+   "duration": 737.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T19:49:35+00:00",
+ "updated": "2026-12-10T20:02:28+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Trent Reznor Built And Lost Nothing Records",
@@ -1211,5 +1218,35 @@
    74
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Trapped By A Contract"
+  ],
+  [
+   95.8,
+   "The Brutal Broken Era"
+  ],
+  [
+   182.1,
+   "Industrial Empire Begins"
+  ],
+  [
+   286.9,
+   "A Haven For Outcasts"
+  ],
+  [
+   406.0,
+   "The Tensions Build"
+  ],
+  [
+   523.9,
+   "Lawsuit And Collapse"
+  ],
+  [
+   616.9,
+   "The End Of An Era"
+  ]
+ ]
 }
