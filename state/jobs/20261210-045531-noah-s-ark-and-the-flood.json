@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T04:55:31+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 9.0-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -55,17 +55,24 @@
   "[2026-12-10T05:23:28+00:00] dropped scripture scene 'Hud 11:44' (could not fetch the exact verse text)",
   "[2026-12-10T05:23:28+00:00] plan ready: 'قصة نوح عليه السلام والفلك العظيم', 7 chapters, 38 scenes, 719 words, 3 Shorts",
   "[2026-12-10T05:24:56+00:00] 49 images ready",
-  "[2026-12-10T05:25:27+00:00] narration: 9.0 min at speed 1.00, 719 timed words, voice ar-EG-ShakirNeural (piper)"
+  "[2026-12-10T05:25:27+00:00] narration: 9.0 min at speed 1.00, 719 timed words, voice ar-EG-ShakirNeural (piper)",
+  "[2026-12-10T05:38:24+00:00] long video rendered in 645s: 1920x1080, 9.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "858826232"
+  "work": "858863733",
+  "long": {
+   "file": "20261210-045531-noah-s-ark-and-the-flood-long.mp4",
+   "asset": "858862416",
+   "sha256": "e0fa155feb087bf3cc92d920a4a97f2a651c00b27b7420a0a09edf688a8b6cca",
+   "duration": 539.9
+  }
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-10T05:27:39+00:00",
+ "updated": "2026-12-10T05:38:28+00:00",
  "plan": {
   "title": "قصة نوح عليه السلام والفلك العظيم",
   "logline": "رحلة إيمانية وعلمية عبر قصة الطوفان العظيم وتجسيدها المعاصر في متنزه الفلك بكينتاكي.",
@@ -1152,5 +1159,35 @@
    36,
    37
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "بداية الطوفان"
+  ],
+  [
+   81.2,
+   "أمر الله لنوح"
+  ],
+  [
+   148.1,
+   "بناء الفلك العظيم"
+  ],
+  [
+   235.2,
+   "دخول الفلك"
+  ],
+  [
+   307.8,
+   "طوفان الماء"
+  ],
+  [
+   391.4,
+   "استقرار السفينة"
+  ],
+  [
+   448.7,
+   "العبرة والتجسيد الحديث"
+  ]
+ ]
 }
