@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-10T20:25:16+00:00",
  "status": "running",
- "stage": "images",
- "progress": 32,
- "detail": "Generating images: 40/67",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-10T20:25:16+00:00] job created for body-decoded: auto (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-10T20:27:13+00:00] topic chosen automatically: What Happens to Your Body If You Stretch Every Day for 30 Days",
-  "[2026-12-10T20:31:04+00:00] plan ready: 'What Happens to Your Body If You Stretch Every Day for 30 Days', 7 chapters, 73 scenes, 1158 words, 3 Shorts"
+  "[2026-12-10T20:31:04+00:00] plan ready: 'What Happens to Your Body If You Stretch Every Day for 30 Days', 7 chapters, 73 scenes, 1158 words, 3 Shorts",
+  "[2026-12-10T20:33:08+00:00] 67 images ready",
+  "[2026-12-10T20:35:56+00:00] narration: 9.6 min at speed 1.00, 1158 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "862205060"
+  "work": "862222785"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T20:32:19+00:00",
+ "updated": "2026-12-10T20:36:00+00:00",
  "topic_auto": true,
  "plan": {
   "title": "What Happens to Your Body If You Stretch Every Day for 30 Days",
@@ -1839,7 +1841,9 @@
   ],
   "chart_imgs": [
    "long_035.jpg",
-   "long_046.jpg"
+   "long_046.jpg",
+   "long_055.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
