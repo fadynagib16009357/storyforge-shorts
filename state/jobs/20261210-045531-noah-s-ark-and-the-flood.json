@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-10T04:55:31+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [
   {
@@ -41,7 +41,10 @@
   "dropped scripture scene 'سورة هود: 40' (could not fetch the exact verse text)",
   "dropped scripture scene 'Quran 11:44' (could not fetch the exact verse text)",
   "dropped scripture scene 'هود: 40' (could not fetch the exact verse text)",
-  "dropped scripture scene 'Hud 11:44' (could not fetch the exact verse text)"
+  "dropped scripture scene 'Hud 11:44' (could not fetch the exact verse text)",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/1YI9UARYSC0/edit → 'Related video' → choose “قصة نوح عليه السلام والفلك العظيم” (https://youtu.be/DBM3XjafJ1Q) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/LNP6QbYl76g/edit → 'Related video' → choose “قصة نوح عليه السلام والفلك العظيم” (https://youtu.be/DBM3XjafJ1Q) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/REo_ki0GRYY/edit → 'Related video' → choose “قصة نوح عليه السلام والفلك العظيم” (https://youtu.be/DBM3XjafJ1Q) → Save."
  ],
  "log": [
   "[2026-12-10T04:55:31+00:00] job created for bible-chronicles: Noah's Ark and the Flood (bible, 10 long min, 3 Shorts, publish=public)",
@@ -60,7 +63,15 @@
   "[2026-12-10T05:38:31+00:00] thumbnail ready",
   "[2026-12-10T05:40:15+00:00] Short 1 rendered: 42.2s — هل اتسعت سفينة نوح لجميع حيوانات الأرض؟",
   "[2026-12-10T05:42:31+00:00] Short 2 rendered: 53.9s — أين استقرت سفينة نوح حقاً؟",
-  "[2026-12-10T05:44:28+00:00] Short 3 rendered: 46.2s — شاهد سفينة نوح الحقيقية!"
+  "[2026-12-10T05:44:28+00:00] Short 3 rendered: 46.2s — شاهد سفينة نوح الحقيقية!",
+  "[2026-12-10T05:44:35+00:00] quality checks passed",
+  "[2026-12-10T05:44:47+00:00] long video uploaded: https://youtu.be/DBM3XjafJ1Q (public)",
+  "[2026-12-10T05:44:55+00:00] Short 1 uploaded: https://youtube.com/shorts/1YI9UARYSC0 (public). Related video: manual_required",
+  "[2026-12-10T05:44:55+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/1YI9UARYSC0/edit → 'Related video' → choose “قصة نوح عليه السلام والفلك العظيم” (https://youtu.be/DBM3XjafJ1Q) → Save.",
+  "[2026-12-10T05:45:00+00:00] Short 2 uploaded: https://youtube.com/shorts/LNP6QbYl76g (public). Related video: manual_required",
+  "[2026-12-10T05:45:00+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/LNP6QbYl76g/edit → 'Related video' → choose “قصة نوح عليه السلام والفلك العظيم” (https://youtu.be/DBM3XjafJ1Q) → Save.",
+  "[2026-12-10T05:45:05+00:00] Short 3 uploaded: https://youtube.com/shorts/REo_ki0GRYY (public). Related video: manual_required",
+  "[2026-12-10T05:45:05+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/REo_ki0GRYY/edit → 'Related video' → choose “قصة نوح عليه السلام والفلك العظيم” (https://youtu.be/DBM3XjafJ1Q) → Save."
  ],
  "assets": {
   "shorts": [
@@ -89,7 +100,7 @@
     "title": "شاهد سفينة نوح الحقيقية!"
    }
   ],
-  "work": "858863733",
+  "work": "858883204",
   "long": {
    "file": "20261210-045531-noah-s-ark-and-the-flood-long.mp4",
    "asset": "858862416",
@@ -98,10 +109,75 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "1YI9UARYSC0",
+    "url": "https://youtube.com/shorts/1YI9UARYSC0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T05:44:55+00:00",
+    "title": "هل اتسعت سفينة نوح لجميع حيوانات الأرض؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "1YI9UARYSC0",
+     "long_id": "DBM3XjafJ1Q",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/1YI9UARYSC0/edit → 'Related video' → choose “قصة نوح عليه السلام والفلك العظيم” (https://youtu.be/DBM3XjafJ1Q) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "LNP6QbYl76g",
+    "url": "https://youtube.com/shorts/LNP6QbYl76g",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T05:45:00+00:00",
+    "title": "أين استقرت سفينة نوح حقاً؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "LNP6QbYl76g",
+     "long_id": "DBM3XjafJ1Q",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/LNP6QbYl76g/edit → 'Related video' → choose “قصة نوح عليه السلام والفلك العظيم” (https://youtu.be/DBM3XjafJ1Q) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "REo_ki0GRYY",
+    "url": "https://youtube.com/shorts/REo_ki0GRYY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T05:45:05+00:00",
+    "title": "شاهد سفينة نوح الحقيقية!",
+    "related": {
+     "status": "manual_required",
+     "short_id": "REo_ki0GRYY",
+     "long_id": "DBM3XjafJ1Q",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/REo_ki0GRYY/edit → 'Related video' → choose “قصة نوح عليه السلام والفلك العظيم” (https://youtu.be/DBM3XjafJ1Q) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "DBM3XjafJ1Q",
+   "url": "https://youtu.be/DBM3XjafJ1Q",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-10T05:44:47+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "tts_engine": "piper",
- "updated": "2026-12-10T05:44:28+00:00",
+ "updated": "2026-12-10T05:45:05+00:00",
  "plan": {
   "title": "قصة نوح عليه السلام والفلك العظيم",
   "logline": "رحلة إيمانية وعلمية عبر قصة الطوفان العظيم وتجسيدها المعاصر في متنزه الفلك بكينتاكي.",
@@ -1219,5 +1295,83 @@
    "العبرة والتجسيد الحديث"
   ]
  ],
- "thumb_path": "state/jobs/20261210-045531-noah-s-ark-and-the-flood/thumb.jpg"
+ "thumb_path": "state/jobs/20261210-045531-noah-s-ark-and-the-flood/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "scripture": "World English Bible — public domain",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-10T05:44:35+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261210-045531-noah-s-ark-and-the-flood-long.mp4",
+   "title": "قصة نوح عليه السلام والفلك العظيم",
+   "description": "نأخذكم في رحلة إيمانية وتاريخية لاستعراض قصة نوح عليه السلام وبناء الفلك العظيم، مع تسليط الضوء على تفاصيل الطوفان والعبر المستفادة منه.\n\nالفصول\n00:00 بداية الطوفان\n01:21 أمر الله لنوح\n02:28 بناء الفلك العظيم\n03:55 دخول الفلك\n05:07 طوفان الماء\n06:31 استقرار السفينة\n07:28 العبرة والتجسيد الحديث\n\nالمصادر\n• Wikipedia: Ark Encounter — https://en.wikipedia.org/wiki/Ark_Encounter\n• Genesis 6-9 (ترجمة سميث وفاندايك، ملكية عامة) — https://www.getbible.net/arabicsv\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الاقتباسات من الكتاب المقدس من ترجمة سميث وفاندايك (ملكية عامة). التفاصيل المتخيَّلة في الصور والتعليق توضيح للقصة الكتابية وليست إضافة إليها.\n\n#قصة_نوح #الطوفان_العظيم #قصص_الأنبياء",
+   "tags": "قصة نوح, سفينة نوح, الطوفان العظيم, قصص الأنبياء, نوح عليه السلام, الفلك العظيم, التاريخ الإسلامي, عبر ووعظ, bible stories, bible, christian, faith, old testament",
+   "thumbnail": "state/jobs/20261210-045531-noah-s-ark-and-the-flood/thumb.jpg",
+   "titles": [
+    "قصة نوح عليه السلام والفلك العظيم",
+    "رحلة الطوفان العظيم وبناء سفينة نوح",
+    "قصة نوح والطوفان: العبرة والتاريخ"
+   ],
+   "pinned_comment": "ما هي أكثر عبرة أثرت في نفسك من قصة نبي الله نوح عليه السلام؟ شاركنا برأيك في التعليقات.",
+   "playlist": ""
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261210-045531-noah-s-ark-and-the-flood-short1.mp4",
+    "title": "هل اتسعت سفينة نوح لجميع حيوانات الأرض؟",
+    "description": "كيف استطاعت سفينة واحدة أن تضم كل هذه الكائنات؟\n\n▶ الفيديو الكامل: قصة نوح عليه السلام والفلك العظيم\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #قصة_نوح #قصص_الأنبياء #السفينة #معجزة",
+    "titles": [
+     "هل اتسعت سفينة نوح لجميع حيوانات الأرض؟",
+     "معجزة سفينة نوح وحمل جميع الكائنات",
+     "كيف استوعب فلك نوح كل هذه الحيوانات؟"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “قصة نوح عليه السلام والفلك العظيم”."
+   },
+   {
+    "n": 2,
+    "file": "20261210-045531-noah-s-ark-and-the-flood-short2.mp4",
+    "title": "أين استقرت سفينة نوح حقاً؟",
+    "description": "الحقيقة خلف موقع استقرار الفلك بعد الطوفان.\n\n▶ الفيديو الكامل: قصة نوح عليه السلام والفلك العظيم\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #قصة_نوح #سفينة_نوح #تاريخ #قصص_الأنبياء",
+    "titles": [
+     "أين استقرت سفينة نوح حقاً؟",
+     "الحقيقة الكاملة لموقع استقرار الفلك",
+     "جبل الجودي ونهاية الطوفان العظيم"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “قصة نوح عليه السلام والفلك العظيم”."
+   },
+   {
+    "n": 3,
+    "file": "20261210-045531-noah-s-ark-and-the-flood-short3.mp4",
+    "title": "شاهد سفينة نوح الحقيقية!",
+    "description": "شاهد كيف تجسدت قصة نوح في ضخامة هذا المجسم الحديث.\n\n▶ الفيديو الكامل: قصة نوح عليه السلام والفلك العظيم\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #قصة_نوح #الفلك #تاريخ",
+    "titles": [
+     "شاهد سفينة نوح الحقيقية!",
+     "ضخامة فلك نوح في العصر الحديث",
+     "تجربة أرك إنكونتر المذهلة"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “قصة نوح عليه السلام والفلك العظيم”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
