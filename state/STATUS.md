@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-10T22:31:04+00:00
+Updated: 2026-12-10T22:52:35+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-10T22:31:04+00:00] production paused: queue full (25 ready)
+[2026-12-10T22:52:35+00:00] production paused: queue full (25 ready)
 ```
