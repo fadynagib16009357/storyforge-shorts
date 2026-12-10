@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T04:55:31+00:00",
  "status": "running",
- "stage": "images",
- "progress": 37,
- "detail": "Generating images: 48/65",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -30,16 +30,18 @@
  "log": [
   "[2026-12-10T04:55:31+00:00] job created for bible-chronicles: Jonah and the Great Fish (bible, 10 long min, 3 Shorts, publish=public)",
   "[2026-12-10T04:56:48+00:00] dropped long scripture quote Jonah 4:9-11",
-  "[2026-12-10T04:56:48+00:00] plan ready: 'Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace', 7 chapters, 74 scenes, 1586 words, 3 Shorts"
+  "[2026-12-10T04:56:48+00:00] plan ready: 'Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace', 7 chapters, 74 scenes, 1586 words, 3 Shorts",
+  "[2026-12-10T04:58:43+00:00] 65 images ready",
+  "[2026-12-10T05:01:50+00:00] narration: 11.3 min at speed 1.00, 1586 timed words, voice bm_george (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "858741113"
+  "work": "858755120"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T04:58:07+00:00",
+ "updated": "2026-12-10T05:01:55+00:00",
  "plan": {
   "title": "Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace",
   "logline": "Explore the dramatic true-to-text account of Jonah, a reluctant prophet who learned that God's mercy extends to everyone, even our greatest enemies.",
@@ -1736,5 +1738,6 @@
    70,
    73
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
