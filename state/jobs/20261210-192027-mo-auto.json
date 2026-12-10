@@ -18,13 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-10T19:20:27+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/JzJrX5sQzX0/edit → 'Related video' → choose “How Trent Reznor Built And Lost Nothing Records” (https://youtu.be/EbZoFJiRmh8) → Save."
+ ],
  "log": [
   "[2026-12-10T19:20:27+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-10T19:37:48+00:00] topic chosen automatically: How Polaroid Ignored Digital Photography and Went Bankrupt",
@@ -33,7 +35,12 @@
   "[2026-12-10T19:47:43+00:00] narration: 12.3 min at speed 1.00, 1408 timed words, voice am_michael (kokoro)",
   "[2026-12-10T20:02:24+00:00] long video rendered in 769s: 1920x1080, 12.3 min",
   "[2026-12-10T20:02:30+00:00] thumbnail ready",
-  "[2026-12-10T20:04:08+00:00] Short 1 rendered: 39.2s — Why Trent Reznor Used A Fake Name"
+  "[2026-12-10T20:04:08+00:00] Short 1 rendered: 39.2s — Why Trent Reznor Used A Fake Name",
+  "[2026-12-10T20:04:14+00:00] quality checks passed",
+  "[2026-12-10T20:04:20+00:00] long video uploaded: https://youtu.be/EbZoFJiRmh8 (public)",
+  "[2026-12-10T20:04:24+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-10T20:04:28+00:00] Short 1 uploaded: https://youtube.com/shorts/JzJrX5sQzX0 (public). Related video: manual_required",
+  "[2026-12-10T20:04:28+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/JzJrX5sQzX0/edit → 'Related video' → choose “How Trent Reznor Built And Lost Nothing Records” (https://youtu.be/EbZoFJiRmh8) → Save."
  ],
  "assets": {
   "shorts": [
@@ -46,7 +53,7 @@
     "title": "Why Trent Reznor Used A Fake Name"
    }
   ],
-  "work": "862097352",
+  "work": "862104398",
   "long": {
    "file": "20261210-192027-mo-auto-long.mp4",
    "asset": "862095570",
@@ -55,9 +62,45 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "JzJrX5sQzX0",
+    "url": "https://youtube.com/shorts/JzJrX5sQzX0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T20:04:27+00:00",
+    "title": "Why Trent Reznor Used A Fake Name",
+    "related": {
+     "status": "manual_required",
+     "short_id": "JzJrX5sQzX0",
+     "long_id": "EbZoFJiRmh8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/JzJrX5sQzX0/edit → 'Related video' → choose “How Trent Reznor Built And Lost Nothing Records” (https://youtu.be/EbZoFJiRmh8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Company Origins",
+    "comment_id": "Ugy_ShZkoJzBCke_TOl4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "EbZoFJiRmh8",
+   "url": "https://youtu.be/EbZoFJiRmh8",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-10T20:04:20+00:00",
+   "thumbnail": "set",
+   "playlist": "Company Origins",
+   "comment_id": "UgyytB8UFlKgm0PcwkV4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-10T20:04:08+00:00",
+ "updated": "2026-12-10T20:04:28+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Trent Reznor Built And Lost Nothing Records",
@@ -1260,5 +1303,56 @@
    "The End Of An Era"
   ]
  ],
- "thumb_path": "state/jobs/20261210-192027-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261210-192027-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-10T20:04:14+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261210-192027-mo-auto-long.mp4",
+   "title": "How Trent Reznor Built And Lost Nothing Records",
+   "description": "Discover the story of how Nine Inch Nails frontman Trent Reznor founded Nothing Records to escape a toxic major label contract. Watch how the vanity label ultimately imploded through internal lawsuits and betrayal.\n\nChapters\n00:00 Trapped By A Contract\n01:35 The Brutal Broken Era\n03:02 Industrial Empire Begins\n04:46 A Haven For Outcasts\n06:46 The Tensions Build\n08:43 Lawsuit And Collapse\n10:16 The End Of An Era\n\nSources\n• Wikipedia: Nothing Records — https://en.wikipedia.org/wiki/Nothing_Records\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#TrentReznor #NothingRecords #MusicBusiness",
+   "tags": "Trent Reznor, Nothing Records, Nine Inch Nails, music label history, Interscope Records, music industry, record label bankruptcy, industrial rock, Jimmy Iovine, music business history, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261210-192027-mo-auto/thumb.jpg",
+   "titles": [
+    "How Trent Reznor Built And Lost Nothing Records",
+    "Inside Trent Reznor's Failed Record Label",
+    "The Rise and Fall of Nothing Records"
+   ],
+   "pinned_comment": "What is your favorite album released under the Nothing Records roster? Let us know in the comments below!",
+   "playlist": "Company Origins"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261210-192027-mo-auto-short1.mp4",
+    "title": "Why Trent Reznor Used A Fake Name",
+    "description": "When your record label refuses to let you release music, you start recording under a fake name.\n\n▶ Full video: How Trent Reznor Built And Lost Nothing Records\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: Nothing Records\n\n#Shorts #TrentReznor #NineInchNails #MusicHistory #BusinessStory",
+    "titles": [
+     "Why Trent Reznor Used A Fake Name",
+     "When Your Label Won't Let You Release Music",
+     "How Trent Reznor Outsmarted His Record Label"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Trent Reznor Built And Lost Nothing Records”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
