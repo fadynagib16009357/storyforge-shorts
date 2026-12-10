@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T08:25:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 9.9-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -33,16 +33,23 @@
   "[2026-12-10T08:38:44+00:00] Short 3 skipped: 61 words / 6 scenes",
   "[2026-12-10T08:38:44+00:00] plan ready: 'What Drinking 3 Liters of Water Daily Actually Does to Your Body', 7 chapters, 77 scenes, 1249 words, 2 Shorts",
   "[2026-12-10T08:41:08+00:00] 63 images ready",
-  "[2026-12-10T08:46:08+00:00] narration: 9.9 min at speed 1.00, 1249 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-10T08:46:08+00:00] narration: 9.9 min at speed 1.00, 1249 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-10T08:59:40+00:00] long video rendered in 729s: 1920x1080, 9.9 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "859468322"
+  "work": "859514950",
+  "long": {
+   "file": "20261210-082556-bo-auto-long.mp4",
+   "asset": "859513230",
+   "sha256": "365fd453abdb735be20840412c96ad7fbe35d593b09482c6e9f31de8d673e378",
+   "duration": 596.6
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T08:47:31+00:00",
+ "updated": "2026-12-10T08:59:45+00:00",
  "topic_auto": true,
  "plan": {
   "title": "What Drinking 3 Liters of Water Daily Actually Does to Your Body",
@@ -1719,5 +1726,35 @@
    "long_028.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The First Hour"
+  ],
+  [
+   100.9,
+   "Day 1: The Filtration Spike"
+  ],
+  [
+   185.2,
+   "Week 1: Fluid Shifts and Myths"
+  ],
+  [
+   281.4,
+   "Week 2: Exercise and Pressure"
+  ],
+  [
+   373.2,
+   "Week 3: The Danger Threshold"
+  ],
+  [
+   448.9,
+   "Day 30: Realistic Adaptations"
+  ],
+  [
+   517.8,
+   "The True Baseline"
+  ]
+ ]
 }
