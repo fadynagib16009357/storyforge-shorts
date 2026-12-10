@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T07:19:23+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-10T07:19:27+00:00] topic chosen automatically: How LEGO Saved Itself From Bankruptcy With One Tiny Brick",
   "[2026-12-10T07:20:03+00:00] plan ready: 'The Tiny Brick That Saved LEGO', 7 chapters, 71 scenes, 1343 words, 1 Shorts",
   "[2026-12-10T07:23:22+00:00] 66 images ready",
-  "[2026-12-10T07:28:11+00:00] narration: 11.7 min at speed 1.00, 1343 timed words, voice am_michael (kokoro)"
+  "[2026-12-10T07:28:11+00:00] narration: 11.7 min at speed 1.00, 1343 timed words, voice am_michael (kokoro)",
+  "[2026-12-10T07:41:09+00:00] long video rendered in 703s: 1920x1080, 11.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "859201920"
+  "work": "859242578",
+  "long": {
+   "file": "20261210-071923-mo-auto-long.mp4",
+   "asset": "859241170",
+   "sha256": "3633ee4032fba7dac7619fd9c243c4a54ebda35aca530ad06ce2354203fb82f7",
+   "duration": 701.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T07:28:15+00:00",
+ "updated": "2026-12-10T07:41:13+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How LEGO Saved Itself From Bankruptcy With One Tiny Brick",
@@ -1248,5 +1255,35 @@
    70
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Sparks in the Workshop"
+  ],
+  [
+   110.4,
+   "The Birth of LEGO"
+  ],
+  [
+   203.6,
+   "The Automatic Binding Brick"
+  ],
+  [
+   300.7,
+   "Flames and New Horizons"
+  ],
+  [
+   401.9,
+   "Scaling the System"
+  ],
+  [
+   497.3,
+   "The Modern Legacy"
+  ],
+  [
+   605.1,
+   "The Power of One Brick"
+  ]
+ ]
 }
