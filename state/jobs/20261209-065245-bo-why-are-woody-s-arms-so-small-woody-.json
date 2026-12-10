@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-09T06:52:45+00:00",
- "status": "held",
- "stage": "publish",
+ "status": "running",
+ "stage": "images",
  "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
+ "detail": "Re-making from: Generating images",
  "attempts": {},
  "errors": [
   {
@@ -91,47 +91,19 @@
   "[2026-12-10T01:12:56+00:00] Short 1 rendered: 47.2s — Why Woody's Arms Don't Grow (Ego Curls)",
   "[2026-12-10T01:14:56+00:00] Short 2 rendered: 46.3s — The Muscle That's 2/3 of Your Arm",
   "[2026-12-10T01:16:47+00:00] Short 3 rendered: 43.2s — 100 Curls Every Day for 6 Months: What Happens",
-  "[2026-12-10T01:16:53+00:00] quality checks passed"
+  "[2026-12-10T01:16:53+00:00] quality checks passed",
+  "[2026-12-10T01:58:15+00:00] plan patched before redo: style/characters + 0 scene visuals + 0 narration lines",
+  "[2026-12-10T01:58:15+00:00] redo requested from images",
+  "[2026-12-10T01:58:16+00:00] restored saved work files from the previous run"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short1.mp4",
-    "asset": "858063832",
-    "sha256": "9be28f8a2fbb05bb851c2cb90aa9e00de31a3467de329d7292ea0b3b06209945",
-    "n": 1,
-    "duration": 47.2,
-    "title": "Why Woody's Arms Don't Grow (Ego Curls)"
-   },
-   {
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short2.mp4",
-    "asset": "858070158",
-    "sha256": "f778943e0298c45c866a8640523247adea0fb6b5a24abf4d5f3284a120102b5f",
-    "n": 2,
-    "duration": 46.3,
-    "title": "The Muscle That's 2/3 of Your Arm"
-   },
-   {
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short3.mp4",
-    "asset": "858076283",
-    "sha256": "fa60f84047bfb65b887412ee7a6ca7649b785803ef5fd68b787cb5342fca8616",
-    "n": 3,
-    "duration": 43.2,
-    "title": "100 Curls Every Day for 6 Months: What Happens"
-   }
-  ],
-  "work": "858076770",
-  "long": {
-   "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--long.mp4",
-   "asset": "858056285",
-   "sha256": "8f4e87db1138c61cd3d420461a156bce0b73e5d1801db51f1a16757952388d80",
-   "duration": 486.1
-  }
+  "shorts": [],
+  "work": "858076770"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T01:16:53+00:00",
+ "updated": "2026-12-10T01:58:16+00:00",
  "plan": {
   "title": "Why Are Woody's Arms So Small? (Woody vs Ink vs Volt)",
   "logline": "Three friends trained arms for six months in three different ways. Woody's arms barely changed and Ink's nearly doubled. We follow one training day, one evening and one week of each to see why.",
@@ -146,7 +118,7 @@
    {
     "id": "ink",
     "name": "Ink",
-    "look": "huge muscular grey cartoon man, big biceps and triceps, broad shoulders, bald grey head, calm face, black shorts, black sneakers"
+    "look": "huge muscular cartoon man with flat cool-grey skin (grey like concrete, never tan, never brown), big biceps and triceps, broad shoulders, bald grey head, calm face, black shorts, black sneakers"
    },
    {
     "id": "volt",
@@ -1625,103 +1597,8 @@
    "volt": "assets/characters/arms/volt.png"
   },
   "hard_cuts": true,
-  "img_map": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8,
-   9,
-   10,
-   11,
-   12,
-   13,
-   14,
-   15,
-   16,
-   17,
-   18,
-   19,
-   20,
-   21,
-   22,
-   23,
-   24,
-   25,
-   26,
-   27,
-   28,
-   29,
-   30,
-   31,
-   32,
-   33,
-   34,
-   35,
-   36,
-   37,
-   38,
-   39,
-   40,
-   41,
-   42,
-   43,
-   44,
-   45,
-   46,
-   47,
-   48,
-   49,
-   50,
-   51,
-   52,
-   53,
-   54,
-   55,
-   56,
-   57,
-   58,
-   59,
-   60,
-   61,
-   62,
-   63,
-   64,
-   65,
-   66,
-   67,
-   68,
-   69,
-   70,
-   71,
-   72,
-   73,
-   74,
-   75,
-   76,
-   77,
-   78,
-   79,
-   80,
-   81,
-   82,
-   83,
-   84,
-   85,
-   86,
-   87,
-   88,
-   89,
-   90,
-   91,
-   92,
-   93,
-   94
-  ]
+  "living": true,
+  "fast_cuts": true
  },
  "tts_engine": "kokoro",
  "chapters": [
@@ -1769,71 +1646,5 @@
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
  "redo_narration": true,
- "qa": {
-  "checked": "2026-12-10T01:16:52+00:00",
-  "long": [],
-  "shorts": {
-   "1": [],
-   "2": [],
-   "3": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--long.mp4",
-   "title": "Why Are Woody's Arms So Small? (3 Ways to Train Arms)",
-   "description": "Woody, Ink and Volt started training arms on the same day. Six months later, Woody's arms barely changed and Ink's nearly doubled. Follow one training day of each to see why: ego curls vs controlled reps, the triceps (about two thirds of your upper arm), progressive overload, food, sleep and rest days. Illustrated story with fictional characters; educational only, not medical advice.\n\nChapters\n00:00 Meet Woody, Ink and Volt\n00:49 Woody's Training Session\n02:00 Ink's Training Session\n03:29 Volt: The Third Way\n04:06 After the Gym\n04:54 Rest Days\n05:44 Ink's Simple Arm Plan\n07:11 Back to Today\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#ArmWorkout #BiggerArms #BodyDecoded",
-   "tags": "bigger arms, arm workout, how to grow arms, biceps and triceps, triceps two thirds of arm, progressive overload, why my arms are not growing, ego lifting, cheat curls, arm training mistakes, muscle growth, rest days, fitness story, fitness, workout, human body, exercise science, muscle, anatomy, health",
-   "thumbnail": "state/jobs/20261209-065245-bo-why-are-woody-s-arms-so-small-woody-/thumb.jpg",
-   "titles": [
-    "Why Are Woody's Arms So Small? (3 Ways to Train Arms)",
-    "Same Gym, Same Goal: Why Only One Got Big Arms",
-    "3 Friends Trained Arms for 6 Months. Only One Grew."
-   ],
-   "pinned_comment": "Be honest: are you a Woody, a Volt or an Ink? What's your arm day like?",
-   "playlist": "Training Explained"
-  },
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short1.mp4",
-    "title": "Why Woody's Arms Don't Grow (Ego Curls)",
-    "description": "Woody curls the heaviest weight in the gym. So why are his arms so small?\n\n▶ Full video: Why Are Woody's Arms So Small? (3 Ways to Train Arms)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #ArmWorkout #Biceps #BodyDecoded",
-    "titles": [
-     "Why Woody's Arms Don't Grow (Ego Curls)",
-     "Heavy Curls vs Slow Curls: Which Builds Bigger Arms?",
-     "You're Curling Wrong If You Do This"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Are Woody's Arms So Small? (3 Ways to Train Arms)”."
-   },
-   {
-    "n": 2,
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short2.mp4",
-    "title": "The Muscle That's 2/3 of Your Arm",
-    "description": "Want bigger arms? You're probably training the wrong muscle.\n\n▶ Full video: Why Are Woody's Arms So Small? (3 Ways to Train Arms)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Triceps #BiggerArms #BodyDecoded",
-    "titles": [
-     "The Muscle That's 2/3 of Your Arm",
-     "Want Bigger Arms? Stop Training Only Biceps",
-     "Why Biceps Alone Won't Make Your Arms Big"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Are Woody's Arms So Small? (3 Ways to Train Arms)”."
-   },
-   {
-    "n": 3,
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short3.mp4",
-    "title": "100 Curls Every Day for 6 Months: What Happens",
-    "description": "Volt did 100 curls every day for six months. His arms didn't grow.\n\n▶ Full video: Why Are Woody's Arms So Small? (3 Ways to Train Arms)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #ArmWorkout #ProgressiveOverload #BodyDecoded",
-    "titles": [
-     "100 Curls Every Day for 6 Months: What Happens",
-     "Why 100 Curls a Day Won't Grow Your Arms",
-     "The Arm Workout That Stops Working After a Month"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Are Woody's Arms So Small? (3 Ways to Train Arms)”."
-   }
-  ]
- }
+ "wipe_images": true
 }
