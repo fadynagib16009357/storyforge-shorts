@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T04:55:31+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 78,
+ "detail": "Rendering Short 2 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -33,10 +33,30 @@
   "[2026-12-10T04:56:48+00:00] plan ready: 'Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace', 7 chapters, 74 scenes, 1586 words, 3 Shorts",
   "[2026-12-10T04:58:43+00:00] 65 images ready",
   "[2026-12-10T05:01:50+00:00] narration: 11.3 min at speed 1.00, 1586 timed words, voice bm_george (kokoro)",
-  "[2026-12-10T05:12:56+00:00] long video rendered in 598s: 1920x1080, 11.3 min"
+  "[2026-12-10T05:12:56+00:00] long video rendered in 598s: 1920x1080, 11.3 min",
+  "[2026-12-10T05:13:02+00:00] thumbnail ready",
+  "[2026-12-10T05:14:15+00:00] Short 1 rendered: 40.1s — Why Did Jonah Hate Nineveh So Much?",
+  "[2026-12-10T05:15:26+00:00] Short 2 rendered: 39.1s — What Was It Really Like Inside Jonah's Fish?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261210-045531-jonah-and-the-great-fish-short1.mp4",
+    "asset": "858790086",
+    "sha256": "03f9f3cc3e927169553a03fc31632dcea8448d00fd66753b203a38f7eb734d07",
+    "n": 1,
+    "duration": 40.1,
+    "title": "Why Did Jonah Hate Nineveh So Much?"
+   },
+   {
+    "file": "20261210-045531-jonah-and-the-great-fish-short2.mp4",
+    "asset": "858793711",
+    "sha256": "a145c10bf2ea774be3781a8b0e04fce5dc67c2782087a21d79f55e95ea5f9bd7",
+    "n": 2,
+    "duration": 39.1,
+    "title": "What Was It Really Like Inside Jonah's Fish?"
+   }
+  ],
   "work": "858786801",
   "long": {
    "file": "20261210-045531-jonah-and-the-great-fish-long.mp4",
@@ -48,7 +68,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T05:13:00+00:00",
+ "updated": "2026-12-10T05:15:26+00:00",
  "plan": {
   "title": "Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace",
   "logline": "Explore the dramatic true-to-text account of Jonah, a reluctant prophet who learned that God's mercy extends to everyone, even our greatest enemies.",
@@ -1776,5 +1796,6 @@
    576.7,
    "The Lesson of the Vine"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261210-045531-jonah-and-the-great-fish/thumb.jpg"
 }
