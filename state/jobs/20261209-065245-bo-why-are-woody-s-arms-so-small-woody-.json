@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-09T06:52:45+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -79,16 +79,23 @@
   "[2026-12-10T00:32:39+00:00] redo requested from images",
   "[2026-12-10T00:32:40+00:00] could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/857920767); missing files will be regenerated",
   "[2026-12-10T00:36:54+00:00] 61 images ready",
-  "[2026-12-10T00:38:57+00:00] narration: 8.1 min at speed 1.00, 1248 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-10T00:38:57+00:00] narration: 8.1 min at speed 1.00, 1248 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-10T00:45:19+00:00] long video rendered in 343s: 1920x1080, 8.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "857961033"
+  "work": "857979762",
+  "long": {
+   "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--long.mp4",
+   "asset": "857978951",
+   "sha256": "5f323f9b1c4f6d4c1f1590c12aad18560924f584271322cd8e7308e928149a5c",
+   "duration": 486.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T00:39:01+00:00",
+ "updated": "2026-12-10T00:45:24+00:00",
  "plan": {
   "title": "Why Are Woody's Arms So Small? (Woody vs Ink vs Volt)",
   "logline": "Three friends trained arms for six months in three different ways. Woody's arms barely changed and Ink's nearly doubled. We follow one training day, one evening and one week of each to see why.",
