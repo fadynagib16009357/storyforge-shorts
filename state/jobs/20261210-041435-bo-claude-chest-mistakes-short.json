@@ -12,11 +12,11 @@
  "auto": false,
  "also_upload": "",
  "created": "2026-12-10T04:14:35+00:00",
- "updated": "2026-12-10T04:19:31+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "updated": "2026-12-10T04:19:35+00:00",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -24,7 +24,9 @@
   "[2026-12-10T04:14:35+00:00] ready-made Short added at the owner's request",
   "[2026-12-10T04:15:21+00:00] cancelled by the owner before upload",
   "[2026-12-10T04:16:14+00:00] re-queued: the owner wants this Short released",
-  "[2026-12-10T04:17:38+00:00] Short 1 uploaded: https://youtube.com/shorts/hLCvrJkXxOk (public). Related video: none"
+  "[2026-12-10T04:17:38+00:00] Short 1 uploaded: https://youtube.com/shorts/hLCvrJkXxOk (public). Related video: none",
+  "[2026-12-10T04:19:35+00:00] publishing verified: hLCvrJkXxOk=public",
+  "[2026-12-10T04:19:35+00:00] job finished"
  ],
  "plan": {
   "yt": {
@@ -78,11 +80,11 @@
     "related": {
      "status": "none"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
