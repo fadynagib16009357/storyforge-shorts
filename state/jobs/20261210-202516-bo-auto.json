@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T20:25:16+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-10T20:31:04+00:00] plan ready: 'What Happens to Your Body If You Stretch Every Day for 30 Days', 7 chapters, 73 scenes, 1158 words, 3 Shorts",
   "[2026-12-10T20:33:08+00:00] 67 images ready",
   "[2026-12-10T20:35:56+00:00] narration: 9.6 min at speed 1.00, 1158 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-10T20:46:13+00:00] long video rendered in 545s: 1920x1080, 9.6 min"
+  "[2026-12-10T20:46:13+00:00] long video rendered in 545s: 1920x1080, 9.6 min",
+  "[2026-12-10T20:46:20+00:00] thumbnail ready",
+  "[2026-12-10T20:48:29+00:00] Short 1 rendered: 55.2s — Can Stretching Actually Build Muscle Size?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261210-202516-bo-auto-short1.mp4",
+    "asset": "862266712",
+    "sha256": "e31686f07e2bfdcfde877334a9543aeefb08aed9699a352d1a4a8ae1de19a99d",
+    "n": 1,
+    "duration": 55.2,
+    "title": "Can Stretching Actually Build Muscle Size?"
+   }
+  ],
   "work": "862259170",
   "long": {
    "file": "20261210-202516-bo-auto-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T20:46:17+00:00",
+ "updated": "2026-12-10T20:48:29+00:00",
  "topic_auto": true,
  "plan": {
   "title": "What Happens to Your Body If You Stretch Every Day for 30 Days",
@@ -1882,5 +1893,6 @@
    484.6,
    "Beyond 30 Days"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261210-202516-bo-auto/thumb.jpg"
 }
