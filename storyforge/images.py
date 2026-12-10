@@ -136,13 +136,18 @@ def _scene_refs(story, scene):
     for cid in scene.get("chars", []) or []:
         path = refs.get(cid)
         if isinstance(path, dict):  # owner 2026-12-11: one picture per angle, e.g. {"default": ..., "back": ...}
-            path = path.get("back") if is_back_view(scene) and path.get("back") else path.get("default")
+            v = scene.get("visual", "")
+            if LINEUP.search(v) and path.get("lineup"):  # front / side / back line-up: the 3-view sheet
+                path = path["lineup"]
+            else:
+                path = path.get("back") if is_back_view(scene) and path.get("back") else path.get("default")
         if path and cid in chars and (config.ROOT / path).exists():
             out.append((chars[cid], config.ROOT / path))
     return out[:3]
 
 
 BACK_VIEW = re.compile(r"\b(?:back view|rear view|from behind|seen from behind|from the back)\b", re.I)
+LINEUP = re.compile(r"\b(?:three times|side by side|line-?up)\b", re.I)
 OTHER_VIEW = re.compile(r"\b(?:front view|side view|three-quarter view|three times)\b", re.I)
 
 
