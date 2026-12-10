@@ -18,14 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-10T04:55:31+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
-  "dropped long scripture quote Jonah 4:9-11"
+  "dropped long scripture quote Jonah 4:9-11",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZXGZZR8lS8o/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/EBYBdiVTYDE/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Fvu0wsZ8pLA/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save."
  ],
  "log": [
   "[2026-12-10T04:55:31+00:00] job created for bible-chronicles: Jonah and the Great Fish (bible, 10 long min, 3 Shorts, publish=public)",
@@ -37,7 +40,15 @@
   "[2026-12-10T05:13:02+00:00] thumbnail ready",
   "[2026-12-10T05:14:15+00:00] Short 1 rendered: 40.1s — Why Did Jonah Hate Nineveh So Much?",
   "[2026-12-10T05:15:26+00:00] Short 2 rendered: 39.1s — What Was It Really Like Inside Jonah's Fish?",
-  "[2026-12-10T05:17:00+00:00] Short 3 rendered: 52.0s — The Real Ending of Jonah Will Shock You"
+  "[2026-12-10T05:17:00+00:00] Short 3 rendered: 52.0s — The Real Ending of Jonah Will Shock You",
+  "[2026-12-10T05:17:07+00:00] quality checks passed",
+  "[2026-12-10T05:17:15+00:00] long video uploaded: https://youtu.be/_vUsv0qHlbY (public)",
+  "[2026-12-10T05:17:21+00:00] Short 1 uploaded: https://youtube.com/shorts/ZXGZZR8lS8o (public). Related video: manual_required",
+  "[2026-12-10T05:17:21+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZXGZZR8lS8o/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save.",
+  "[2026-12-10T05:17:24+00:00] Short 2 uploaded: https://youtube.com/shorts/EBYBdiVTYDE (public). Related video: manual_required",
+  "[2026-12-10T05:17:24+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/EBYBdiVTYDE/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save.",
+  "[2026-12-10T05:17:27+00:00] Short 3 uploaded: https://youtube.com/shorts/Fvu0wsZ8pLA (public). Related video: manual_required",
+  "[2026-12-10T05:17:27+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Fvu0wsZ8pLA/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save."
  ],
  "assets": {
   "shorts": [
@@ -66,7 +77,7 @@
     "title": "The Real Ending of Jonah Will Shock You"
    }
   ],
-  "work": "858786801",
+  "work": "858798999",
   "long": {
    "file": "20261210-045531-jonah-and-the-great-fish-long.mp4",
    "asset": "858785182",
@@ -75,9 +86,74 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "ZXGZZR8lS8o",
+    "url": "https://youtube.com/shorts/ZXGZZR8lS8o",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T05:17:21+00:00",
+    "title": "Why Did Jonah Hate Nineveh So Much?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "ZXGZZR8lS8o",
+     "long_id": "_vUsv0qHlbY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZXGZZR8lS8o/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "EBYBdiVTYDE",
+    "url": "https://youtube.com/shorts/EBYBdiVTYDE",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T05:17:24+00:00",
+    "title": "What Was It Really Like Inside Jonah's Fish?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "EBYBdiVTYDE",
+     "long_id": "_vUsv0qHlbY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/EBYBdiVTYDE/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "Fvu0wsZ8pLA",
+    "url": "https://youtube.com/shorts/Fvu0wsZ8pLA",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T05:17:27+00:00",
+    "title": "The Real Ending of Jonah Will Shock You",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Fvu0wsZ8pLA",
+     "long_id": "_vUsv0qHlbY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Fvu0wsZ8pLA/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "_vUsv0qHlbY",
+   "url": "https://youtu.be/_vUsv0qHlbY",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-10T05:17:15+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-10T05:17:00+00:00",
+ "updated": "2026-12-10T05:17:28+00:00",
  "plan": {
   "title": "Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace",
   "logline": "Explore the dramatic true-to-text account of Jonah, a reluctant prophet who learned that God's mercy extends to everyone, even our greatest enemies.",
@@ -1806,5 +1882,83 @@
    "The Lesson of the Vine"
   ]
  ],
- "thumb_path": "state/jobs/20261210-045531-jonah-and-the-great-fish/thumb.jpg"
+ "thumb_path": "state/jobs/20261210-045531-jonah-and-the-great-fish/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "scripture": "World English Bible — public domain",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-10T05:17:06+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261210-045531-jonah-and-the-great-fish-long.mp4",
+   "title": "Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace",
+   "description": "Explore the dramatic, true-to-text account of Jonah, a reluctant prophet who discovered that divine mercy extends even to our greatest enemies. Journey through the storm, the depths of the sea, and the unexpected repentance of Nineveh.\n\nChapters\n00:00 Running From God\n01:48 The Storm at Sea\n03:31 Into the Depths\n05:03 Prayer From the Deep\n06:33 Nineveh Repents\n08:03 The Prophet's Anger\n09:36 The Lesson of the Vine\n\nSources\n• Wikipedia: Jonah — https://en.wikipedia.org/wiki/Jonah\n• Jonah 1-4 (World English Bible, public domain) — https://ebible.org/web/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Scripture quotations are from the World English Bible (public domain). Imagined details in the visuals and narration are illustrations of the biblical account, not additions to it.\n\n#Jonah #BibleHistory #BiblicalNarrative",
+   "tags": "Jonah and the Great Fish, Book of Jonah, Jonah the prophet, Nineveh repentance, Bible stories, biblical narrative, Old Testament stories, Jonah and the whale, bible stories, bible, christian, faith, old testament",
+   "thumbnail": "state/jobs/20261210-045531-jonah-and-the-great-fish/thumb.jpg",
+   "titles": [
+    "Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace",
+    "Why Jonah Ran: The Real Story of the Reluctant Prophet",
+    "Mercy for Nineveh: The True Account of Jonah and the Storm"
+   ],
+   "pinned_comment": "How do you usually respond when God asks you to show grace to someone difficult? Share your thoughts below!",
+   "playlist": ""
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261210-045531-jonah-and-the-great-fish-short1.mp4",
+    "title": "Why Did Jonah Hate Nineveh So Much?",
+    "description": "Discover the brutal historical empire that made Jonah run in absolute terror.\n\n▶ Full video: Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Jonah #BibleHistory #Prophet",
+    "titles": [
+     "Why Did Jonah Hate Nineveh So Much?",
+     "The Brutal Empire That Terrified Jonah",
+     "Why Jonah Ran From God's Mercy"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace”."
+   },
+   {
+    "n": 2,
+    "file": "20261210-045531-jonah-and-the-great-fish-short2.mp4",
+    "title": "What Was It Really Like Inside Jonah's Fish?",
+    "description": "Step inside the dark mystery of Jonah's time in the deep.\n\n▶ Full video: Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Jonah #Bible #Faith",
+    "titles": [
+     "Inside the Belly of the Great Fish",
+     "What Was It Really Like Inside Jonah's Fish?",
+     "Jonah's Prayer From the Deep"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace”."
+   },
+   {
+    "n": 3,
+    "file": "20261210-045531-jonah-and-the-great-fish-short3.mp4",
+    "title": "The Real Ending of Jonah Will Shock You",
+    "description": "Most people think Jonah's story ends when the fish spits him out. They are wrong.\n\n▶ Full video: Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #Jonah #History #Faith",
+    "titles": [
+     "The Real Ending of Jonah Will Shock You",
+     "Why Jonah Was Mad At God's Mercy",
+     "The Ending Everyone Misses in Jonah"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
