@@ -428,7 +428,11 @@ def preview_images(req):
     # optional "style" / "name": try a new look without touching the channel's profile
     story = {"id": "preview-" + key + (("-" + req["name"]) if req.get("name") else ""),
              "style": req.get("style") or prof["style"], "characters": [
-        {"id": "anatomy_model", "name": "Anatomical model", "look": look}] if look else []}
+        {"id": "anatomy_model", "name": "Anatomical model", "look": look}] if look else [],
+             # optional reference picture (repo path) for the anatomy_model, drawn with the reference model
+             "char_refs": {"anatomy_model": req["ref"]} if req.get("ref") and look else {}}
+    if req.get("ref_size"):
+        story["ref_size"] = tuple(req["ref_size"])
     out = config.WORK_DIR / "preview"
     out.mkdir(parents=True, exist_ok=True)
     stamp = state.now().strftime("%Y%m%d-%H%M")
@@ -440,8 +444,11 @@ def preview_images(req):
             for i, visual in enumerate(req.get("scenes") or []):
                 p = out / f"preview-{stamp}-{req.get('name') or tag}-{i + 1}.jpg"
                 try:
-                    images._cloudflare_once(story, {"visual": visual, "chars": ["anatomy_model"] if look else []},
-                                            p, model=model)
+                    scene = {"visual": visual, "chars": ["anatomy_model"] if look else []}
+                    if story["char_refs"]:
+                        images._cloudflare_refs_once(story, scene, p)
+                    else:
+                        images._cloudflare_once(story, scene, p, model=model)
                     storage.put(p)
                     done.append(p.name)
                 except QuotaExhausted:
