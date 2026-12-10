@@ -19,20 +19,1327 @@
  "also_upload": "",
  "created": "2026-12-10T23:01:20+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "images",
+ "progress": 24,
+ "detail": "Generating images: 24/75",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-10T23:01:20+00:00] job created for body-decoded: Every major muscle group explained and how to train each one (fitness, 10 long min, 3 Shorts, publish=hold)"
+  "[2026-12-10T23:01:20+00:00] job created for body-decoded: Every major muscle group explained and how to train each one (fitness, 10 long min, 3 Shorts, publish=hold)",
+  "[2026-12-10T23:01:22+00:00] using the hand-written production plan 'Every Major Muscle Group Explained (and How to Train Each One)' (seed)",
+  "[2026-12-10T23:01:22+00:00] plan ready: 'Every Major Muscle Group Explained (and How to Train Each One)', 8 chapters, 74 scenes, 1213 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "862725824"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T23:01:20+00:00"
+ "updated": "2026-12-10T23:02:59+00:00",
+ "plan": {
+  "title": "Every Major Muscle Group Explained (and How to Train Each One)",
+  "logline": "A map of the eight main muscle groups: where each sits, what it does, and the best moves to train it, with the studies behind the less obvious tips.",
+  "source": "Standard anatomy; Maeo et al. 2023; Maeo et al. 2021; Vispute et al. 2011; Schoenfeld et al. 2016, 2017; WHO 2020",
+  "style_extra": "",
+  "characters": [
+   {
+    "id": "anatomy_model",
+    "name": "The athlete",
+    "look": "athletic muscular young man with short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   }
+  ],
+  "char_refs": {
+   "anatomy_model": {
+    "default": "assets/characters/anatomy-guy/sheet.png",
+    "back": "assets/characters/anatomy-guy/back.png"
+   }
+  },
+  "chapters": [
+   {
+    "title": "Your Muscle Map",
+    "scenes": [
+     {
+      "text": "How many muscles do you actually need to train? Not six hundred. About eight groups.",
+      "visual": "the man, front view, full body, standing straight, no muscle highlighted, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Your body has more than six hundred muscles. Most of them you'll never think about.",
+      "visual": "the same man shown three times side by side, full body: front view, side view and back view, a thin glowing purple horizontal beam of light across the chests, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The ones that move you, lift things and shape how you look? They come in a handful of teams.",
+      "visual": "the man, front view, waist up, arms relaxed, only the chest and shoulder muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Shoulders. Chest. Back. Arms. Core. Glutes. Thighs. Calves.",
+      "visual": "the same man shown three times side by side, full body, front view, side view and back view, faint purple glow on all the big muscles, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Today you get the map. Where each one sits, what it really does, and the one move that trains it best.",
+      "visual": "the man, three-quarter view, waist up, calm confident pose, only the shoulder muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And at least one of them is doing far more work than you give it credit for.",
+      "visual": "the man, back view, full body, standing straight, only the glute muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Quick test before we start. Stand up and lift your arm straight out to the side. Hold it.",
+      "visual": "the man, front view, full body, one arm raised straight out to the side at shoulder height, only the deltoid shoulder muscle of the raised arm highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Feel that burn creeping in on top of your shoulder? Good. That's where we start.",
+      "visual": "the man, side view close-up of the upper body, arm raised straight out to the side, only the deltoid shoulder muscle highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Shoulders: Three Muscles in One",
+    "scenes": [
+     {
+      "text": "Muscle group one. Your shoulders.",
+      "visual": "the man, side view close-up of the upper body, head turned away, only the deltoid shoulder muscle highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The big round cap on top is the deltoid. And it's not one muscle. It's three parts in one.",
+      "visual": "the man, side view close-up of the upper body, head turned away, only the deltoid shoulder muscle highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The front part lifts your arm forward. The side part lifts it out to the side. The rear part pulls it back.",
+      "visual": "anatomy drawing of a shoulder deltoid muscle split into its three parts, front, side and rear, each part a different shade of purple, dark navy-black background",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Every pressing move hammers the front part. Push-ups, bench press, overhead press.",
+      "visual": "the man, side view, at the top of a push-up, arms straight, only the front of the shoulder highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The side part is what makes shoulders look wide. Lateral raises are its best friend.",
+      "visual": "the man, front view, waist up, both arms raised out to the sides at shoulder height, only the side of the shoulders highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And the rear part? Most people forget it exists. Then their shoulders roll forward and their posture files a complaint.",
+      "visual": "the man, back view, waist up, only the rear of the shoulders highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Train it with reverse flyes or face pulls. Light weight, slow, and squeeze at the back.",
+      "visual": "the man, back view, waist up, both arms pulled back and out to the sides, only the rear shoulder muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "One shoulder, three jobs. Train all three, and your shoulders look round from every angle.",
+      "visual": "the same man shown three times side by side, full body: front view, side view and back view, only the shoulders glowing purple, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Chest: The Pushing Engine",
+    "scenes": [
+     {
+      "text": "Muscle group two. Your chest.",
+      "visual": "the man, front view, waist up, only the two chest muscles (pectorals) highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The main muscle here is the pectoralis major. A big fan-shaped muscle on each side.",
+      "visual": "the man, front view, waist up, only the two chest muscles (pectorals) highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "It has an upper part that starts at your collarbone, and a bigger lower part that starts at your breastbone.",
+      "visual": "anatomy drawing of the chest muscles, front view, upper collarbone part in light purple, larger lower part in deeper purple, dark navy-black background",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Its job is simple. It brings your arms in front of you and across your body. Hugging, pushing, throwing.",
+      "visual": "the man, front view, waist up, arms reaching forward together, only the two chest muscles (pectorals) highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Flat push-ups and flat bench press train the whole thing.",
+      "visual": "the man, side view, at the bottom of a push-up, chest near the floor, only the chest muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Tilt the bench up, or put your feet up on a step for push-ups, and you lean on the upper part a bit more.",
+      "visual": "the man, side view, at the top of a decline push-up with feet raised on a low box, only the upper chest muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Chest day three times a week, and no back day? Your posture is about to send a strongly worded letter.",
+      "visual": "the man, side view, standing with shoulders slightly rounded forward, only the chest muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Every push needs a pull to balance it. Which brings us to the muscles you can't see in the mirror.",
+      "visual": "the man, back view, waist up, only the upper back muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Back: The Muscles You Can't See",
+    "scenes": [
+     {
+      "text": "Muscle group three. Your back.",
+      "visual": "the man, back view, waist up, only the latissimus dorsi, the two wide wing-shaped muscles on the sides of the upper back below the armpits forming a V shape highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The biggest one is the latissimus dorsi. Lats, for short. The name literally means the widest muscle of the back.",
+      "visual": "the man, back view, waist up, only the latissimus dorsi, the two wide wing-shaped muscles on the sides of the upper back below the armpits forming a V shape highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "They run from your lower back all the way up into your upper arm. That's what creates the V shape.",
+      "visual": "the man, back view, full body, standing straight, only the latissimus dorsi, the two wide wing-shaped muscles on the sides of the upper back forming a V shape highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Their job is pulling your arms down and back. Every pull-up, every row, every time you climb out of a pool.",
+      "visual": "the man, back view, hanging from a pull-up bar at the top of a pull-up, only the latissimus dorsi on the sides of the upper back highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Above them sits the trapezius. A big diamond-shaped muscle from your neck to the middle of your back.",
+      "visual": "the man, back view, waist up, only the trapezius, the diamond-shaped muscle from the neck to the middle of the back highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The top part shrugs your shoulders up. The middle and lower parts pull your shoulder blades back and down.",
+      "visual": "anatomy drawing of the upper back, back view, the diamond-shaped trapezius muscle in purple with its upper, middle and lower parts in different shades, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So if you sit hunched over a phone all day, these are the muscles that quietly hold you together.",
+      "visual": "the man, side view, sitting upright on a plain stool, only the upper back muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Best moves? Pull-ups or lat pulldowns for width. Rows for thickness. Do both.",
+      "visual": "the man, side view, in a bent-over row position holding a dumbbell, back flat, only the upper back muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Can't do a pull-up yet? Totally normal. Start with rows, and you'll be surprised how fast that changes.",
+      "visual": "the man, back view, waist up, arms pulling back, only the latissimus dorsi on the sides of the upper back highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Arms: The Biceps Get the Fame",
+    "scenes": [
+     {
+      "text": "Muscle group four. Your arms. And here's the plot twist.",
+      "visual": "the man, front view, waist up, one arm flexed in a classic biceps pose, only the biceps of the flexed arm highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Everyone wants big biceps. But the biceps are the smaller part of your upper arm.",
+      "visual": "the man, front view close-up of one arm, elbow bent, only the biceps on the front of the upper arm highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The biceps sit at the front. Two heads. They bend your elbow, and they turn your palm up, like turning a key.",
+      "visual": "the man, front view close-up of one arm bending at the elbow, palm up, only the biceps on the front of the upper arm highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The triceps sit at the back. Three heads. They straighten your elbow.",
+      "visual": "the man, back view, waist up, arms relaxed, only the triceps on the back of both upper arms highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And they make up roughly two thirds of your upper arm. So if you want bigger arms, the back of your arm is the real prize.",
+      "visual": "anatomy drawing of an upper arm from the side, the triceps on the back glowing purple and clearly larger than the smaller biceps at the front, dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "One of those three heads, the long head, also crosses your shoulder. That matters for how you train it.",
+      "visual": "the man, side view close-up of the upper body, arm raised overhead with the elbow bent, only the long head of the triceps on the back of the upper arm highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "In a 2023 study, people did the same triceps exercise two ways for twelve weeks. Arms overhead, or arms down by their sides.",
+      "visual": "the man, side view, holding one dumbbell overhead with both hands, elbows bent behind the head, only the triceps on the back of the upper arms highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The overhead version grew the triceps noticeably more. About one and a half times as much for the long head.",
+      "visual": "the man, side view, holding one dumbbell overhead with both hands, arms straight, only the triceps on the back of the upper arms highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So keep your curls. But give the overhead triceps extension a permanent spot in your plan.",
+      "visual": "the man, front view, waist up, both arms flexed, only the biceps and triceps of both arms highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Core: More Than a Six-Pack",
+    "scenes": [
+     {
+      "text": "Muscle group five. Your core.",
+      "visual": "the man, front view, waist up, only the stomach muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The six-pack muscle is the rectus abdominis. It runs down the front of your belly and curls your spine forward.",
+      "visual": "the man, front view, waist up, only the six-pack stomach muscle (rectus abdominis) highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "On the sides are your obliques. They twist you and stop you from tipping over sideways.",
+      "visual": "the man, three-quarter view, waist up, only the side stomach muscles (obliques) highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And under all of that sits the transversus abdominis. A deep muscle that wraps around your middle like a weight belt.",
+      "visual": "anatomy drawing of the torso, front view, a deep belt-like abdominal muscle wrapping around the waist glowing purple under the outer muscles, dark navy-black background",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here's the honest bit. Crunches won't burn the fat on top of your stomach.",
+      "visual": "the man, side view, lying on the floor at the top of a crunch, only the stomach muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "In a six-week study, people who added ab exercises lost no more belly fat than people who didn't.",
+      "visual": "the man, front view, waist up, only the stomach muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your abs show when your overall body fat comes down. Food, sleep and steps do that job.",
+      "visual": "the man, front view, full body, standing straight, only the stomach muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Train the core so it holds you strong. Planks, dead bugs and carries are a great start.",
+      "visual": "the man, side view, holding a straight forearm plank, only the stomach and side core muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Glutes and Thighs: The Engine Room",
+    "scenes": [
+     {
+      "text": "Muscle group six. Your glutes.",
+      "visual": "the man, back view, full body, standing straight, only the glute muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The gluteus maximus is the biggest single muscle in your entire body. Yes, the one you sit on.",
+      "visual": "the man, back view, full body, standing straight, only the glute muscles (gluteus maximus) highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "It drives your hips forward. Every time you stand up, climb stairs or sprint, it's doing the heavy lifting.",
+      "visual": "the man, side view, standing up from a deep squat halfway, only the glute muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Above it sits a smaller muscle, the gluteus medius. It keeps your hips level every time you stand on one leg.",
+      "visual": "the man, back view, full body, standing on one leg, only the upper side glute muscle (gluteus medius) highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Spend all day sitting, and your glutes basically clock out. Wake them up with squats, lunges and hip thrusts.",
+      "visual": "the man, side view, at the top of a glute bridge lying on the floor, hips raised, only the glute muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Muscle group seven. Your thighs.",
+      "visual": "the man, front view, full body, standing straight, only the front thigh muscles (quadriceps) highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "On the front, the quadriceps. Four muscles that straighten your knee. Squats and lunges train them well.",
+      "visual": "the man, side view, at the bottom of a bodyweight squat, back straight, only the front thigh muscles (quadriceps) highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "On the back, the hamstrings. Three muscles that bend your knee and pull your hip back.",
+      "visual": "the man, back view, full body, standing straight, only the hamstrings on the back of the thighs highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Like the triceps, they cross two joints. So position matters again.",
+      "visual": "anatomy drawing of the back of the thigh, the three hamstring muscles glowing purple, running from the hip to below the knee, dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "In a 2021 study, seated leg curls built more hamstring muscle than lying leg curls over twelve weeks.",
+      "visual": "the man, side view, sitting upright on a plain bench with knees bent, only the hamstrings on the back of the thighs highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Sitting puts the hamstrings on a stretch, and training them stretched seems to pay off.",
+      "visual": "the man, side view, sitting upright on a plain bench with legs straight out in front, only the hamstrings on the back of the thighs highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Add Romanian deadlifts, and your hamstrings are covered.",
+      "visual": "the man, side view, hinged forward at the hips holding a barbell near the knees, back flat, only the hamstrings on the back of the thighs highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Calves, and How to Train It All",
+    "scenes": [
+     {
+      "text": "Muscle group eight. Your calves.",
+      "visual": "the man, back view, full body, standing on tiptoes, only the calf muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The calf is two muscles. The gastrocnemius is the diamond-shaped one you can see. The soleus sits flat underneath.",
+      "visual": "anatomy drawing of the lower leg from behind, the diamond-shaped gastrocnemius in light purple and the flat soleus underneath in deeper purple, dark navy-black background",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Standing calf raises with straight knees hit both. Bent-knee calf raises shift the work to the soleus.",
+      "visual": "the man, side view, standing on tiptoes on a low step, knees straight, only the calf muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your calves carry you through thousands of steps a day. That's why they need real effort to grow.",
+      "visual": "the man, side view, walking in a calm mid-stride still, only the calf muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So that's the map. Eight groups. Now, how do you train all of them without living at the gym?",
+      "visual": "the same man shown three times side by side, full body: front view, side view and back view, a thin glowing purple horizontal beam of light across the chests, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "The World Health Organization says adults should train all the major muscle groups at least two days a week.",
+      "visual": "the man, front view, full body, standing confidently, only the all major muscle groups faintly highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And a big review found that training each muscle twice a week builds more than hitting it once.",
+      "visual": "the man, front view, waist up, arms relaxed, only the chest and shoulder muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Easiest version: two full-body sessions a week. A squat, a push, a pull, a hinge and a core move.",
+      "visual": "the man, side view, at the bottom of a bodyweight squat, back straight, only the glute and thigh muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Want more? Three sessions. Add a triceps extension, a lateral raise and a calf raise.",
+      "visual": "the man, front view, waist up, both arms raised out to the sides at shoulder height, only the side of the shoulders highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Aim for roughly ten hard sets per muscle group each week, and add a little weight or a rep when it gets easy.",
+      "visual": "the man, side view, holding a pair of dumbbells at his sides, standing tall, only the forearms and shoulders highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Remember that burn on top of your shoulder from the start? That was your deltoid. Now you know its name and its job.",
+      "visual": "the man, side view close-up of the upper body, head turned away, only the deltoid shoulder muscle highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Eight groups. One map. Train them all, and your whole body changes. Subscribe to build your body.",
+      "visual": "the man, back view, full body, standing straight, faint purple glow around the whole figure, no muscle highlighted, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "anatomy_model"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "riser"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: Every major muscle group explained (anatomy is standard textbook knowledge; training findings from the studies in plan.sources). Educational, not medical advice.\n1) The human body has more than 600 skeletal muscles (MedlinePlus).\n2) Deltoid: one muscle with three parts (anterior/front, lateral/side, posterior/rear). Front flexes the arm forward, side abducts it out to the side, rear extends it back. Pressing works the front part; lateral raises target the side part; reverse flyes and face pulls target the rear part.\n3) Pectoralis major: fan-shaped, clavicular (upper, from the collarbone) and sternocostal (larger lower, from the breastbone) parts; brings the arm forward and across the body (horizontal adduction, flexion). Incline pressing shifts some emphasis to the clavicular part.\n4) Latissimus dorsi: name means widest (muscle) of the back; runs from the lower and mid back and pelvis to the upper arm (humerus); pulls the arm down and back (adduction, extension). Trapezius: diamond-shaped from the base of the skull/neck to the mid back; upper part elevates the shoulder blades, middle part retracts them, lower part depresses them.\n5) Biceps brachii: two heads; flexes the elbow and supinates the forearm (turns the palm up). Triceps brachii: three heads (long, lateral, medial); extends the elbow; the long head also crosses the shoulder joint. Triceps make up roughly two thirds of upper-arm muscle.\n6) Maeo et al. 2023, European Journal of Sport Science: 12 weeks of cable elbow extensions, overhead vs neutral (arms down) position; overhead produced greater triceps hypertrophy, about 1.5 times for the long head and about 1.4 times for the other heads.\n7) Rectus abdominis flexes the spine (the six-pack); external and internal obliques rotate and side-bend the trunk and resist sideways tipping; transversus abdominis is the deep, belt-like layer. Vispute et al. 2011, Journal of Strength and Conditioning Research: 6 weeks of abdominal exercise did not reduce abdominal fat compared with a control group (no spot reduction).\n8) Gluteus maximus is the largest single muscle in the body; extends the hip (standing up, climbing stairs, sprinting). Gluteus medius abducts the hip and keeps the pelvis level when standing on one leg.\n9) Quadriceps: four muscles (rectus femoris, vastus lateralis, vastus medialis, vastus intermedius) that extend the knee. Hamstrings: three muscles (biceps femoris, semitendinosus, semimembranosus) that flex the knee and extend the hip; most cross both joints.\n10) Maeo et al. 2021, Medicine and Science in Sports and Exercise: 12 weeks; seated leg curls (hamstrings trained at longer lengths) produced greater hamstring hypertrophy than lying (prone) leg curls.\n11) Calf: gastrocnemius (two heads, crosses the knee) and soleus (underneath, does not cross the knee); bent-knee calf raises shift work toward the soleus.\n12) WHO 2020 guidelines: adults should do muscle-strengthening activities involving all major muscle groups on 2 or more days a week.\n13) Schoenfeld, Ogborn and Krieger 2016, Sports Medicine meta-analysis: training a muscle group twice a week produced more hypertrophy than once a week. Schoenfeld, Ogborn and Krieger 2017, Journal of Sports Sciences: a dose-response relationship between weekly sets and hypertrophy; about 10 or more sets per muscle per week produced more growth than fewer.\nCaveats: results depend on training history, nutrition, sleep and genetics; see a professional for pain or injury.",
+  "sources": [
+   {
+    "title": "Muscles (MedlinePlus, US National Library of Medicine)",
+    "url": "https://medlineplus.gov/ency/article/002288.htm"
+   },
+   {
+    "title": "Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position (Maeo et al. 2023, European Journal of Sport Science)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35819335/"
+   },
+   {
+    "title": "Greater hamstrings muscle hypertrophy but similar damage protection after training at long versus short muscle lengths (Maeo et al. 2021, Medicine and Science in Sports and Exercise)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33009197/"
+   },
+   {
+    "title": "The effect of abdominal exercise on abdominal fat (Vispute et al. 2011, Journal of Strength and Conditioning Research)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21804427/"
+   },
+   {
+    "title": "Effects of resistance training frequency on measures of muscle hypertrophy: a systematic review and meta-analysis (Schoenfeld et al. 2016, Sports Medicine)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27102172/"
+   },
+   {
+    "title": "Dose-response relationship between weekly resistance training volume and increases in muscle mass (Schoenfeld et al. 2017, Journal of Sports Sciences)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27433992/"
+   },
+   {
+    "title": "WHO guidelines on physical activity and sedentary behaviour (2020)",
+    "url": "https://www.who.int/publications/i/item/9789240015128"
+   }
+  ],
+  "thumbnail": {
+   "visual": "the man, front view, waist up, confident pose, the shoulders, chest, arms and stomach muscles highlighted in glowing purple, dramatic rim light, dark navy-black background",
+   "text": "EVERY MUSCLE",
+   "chars": [
+    "anatomy_model"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "Triceps are roughly two thirds of the upper arm; overhead extensions grew the long head about 1.5x more (Maeo 2023)",
+    "hook": "Want bigger arms? Stop staring at your biceps."
+   },
+   {
+    "angle": "The deltoid is three parts; the rear part is the one most people skip",
+    "hook": "Why do your shoulders look flat? You're probably training one third of them."
+   },
+   {
+    "angle": "Seated leg curls built more hamstring muscle than lying leg curls (Maeo 2021)",
+    "hook": "Lying leg curls or seated leg curls? One built more muscle."
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Triceps are roughly two thirds of the upper arm; overhead extensions grew the long head about 1.5x more (Maeo 2023)",
+    "scenes": [
+     {
+      "text": "Want bigger arms? Stop staring at your biceps.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "biceps"
+      ],
+      "image_from": 33,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The biceps are the smaller part of your upper arm.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [],
+      "image_from": 34,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The triceps, on the back, make up roughly two thirds of it.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "two thirds"
+      ],
+      "image_from": 37,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "One head of the triceps also crosses your shoulder.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 38,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "In a 2023 study, people trained triceps with arms overhead or arms down, for twelve weeks.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 39,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Overhead grew the long head about one and a half times as much.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "one and a half"
+      ],
+      "image_from": 40,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "So keep your curls. Just add overhead extensions.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 41,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 35,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Your Triceps Matter More Than Your Biceps",
+     "titles": [
+      "Your Triceps Matter More Than Your Biceps",
+      "Want Bigger Arms? Train the Back of Them",
+      "The Arm Exercise That Beat Pushdowns"
+     ],
+     "best": 0,
+     "hook_line": "Want bigger arms? Stop staring at your biceps.",
+     "screen_hook": "Want bigger arms?",
+     "hashtags": [
+      "#Shorts",
+      "#Triceps",
+      "#ArmWorkout",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": []
+   },
+   {
+    "n": 2,
+    "angle": "The deltoid is three parts; the rear part is the one most people skip",
+    "scenes": [
+     {
+      "text": "Why do your shoulders look flat? You're probably training one third of them.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "one third"
+      ],
+      "image_from": 8,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Your shoulder cap, the deltoid, is three parts in one.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [],
+      "image_from": 9,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Front, side and rear. Each one moves your arm a different way.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 10,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Push-ups and presses already hammer the front part.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 11,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Lateral raises build the side part. That's your width.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "width"
+      ],
+      "image_from": 12,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "The rear part is the one almost everyone forgets.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [],
+      "image_from": 13,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Reverse flyes or face pulls. Light, slow, squeeze.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 14,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 15,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Your Shoulder Is 3 Muscles, Not 1",
+     "titles": [
+      "Your Shoulder Is 3 Muscles, Not 1",
+      "Why Your Shoulders Look Flat",
+      "The Shoulder Muscle Everyone Forgets"
+     ],
+     "best": 0,
+     "hook_line": "Why do your shoulders look flat? You're probably training one third of them.",
+     "screen_hook": "Why flat shoulders?",
+     "hashtags": [
+      "#Shorts",
+      "#Shoulders",
+      "#Deltoids",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": []
+   },
+   {
+    "n": 3,
+    "angle": "Seated leg curls built more hamstring muscle than lying leg curls (Maeo 2021)",
+    "scenes": [
+     {
+      "text": "Lying leg curls or seated leg curls? One built more muscle.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "seated"
+      ],
+      "image_from": 57,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Your hamstrings cross two joints, the hip and the knee.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 58,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "In a 2021 study, people trained one way or the other for twelve weeks.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 59,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Seated leg curls built more hamstring muscle.",
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "more"
+      ],
+      "image_from": 59,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Sitting puts them on a stretch, and training them stretched seems to pay off.",
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 60,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Pair it with Romanian deadlifts, and you're covered.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 61,
+      "visual": "",
+      "chars": []
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 55,
+      "visual": "",
+      "chars": []
+     }
+    ],
+    "yt": {
+     "title": "Seated vs Lying Leg Curls: One Built More Muscle",
+     "titles": [
+      "Seated vs Lying Leg Curls: One Built More Muscle",
+      "The Better Hamstring Exercise (Study)",
+      "Why Seated Leg Curls Win"
+     ],
+     "best": 0,
+     "hook_line": "Lying leg curls or seated leg curls? One built more muscle.",
+     "screen_hook": "Seated or lying curls?",
+     "hashtags": [
+      "#Shorts",
+      "#Hamstrings",
+      "#LegDay",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": []
+   }
+  ],
+  "yt": {
+   "title": "Every Major Muscle Group Explained (and How to Train Each One)",
+   "titles": [
+    "Every Major Muscle Group Explained (and How to Train Each One)",
+    "Your 8 Muscle Groups Explained in 10 Minutes",
+    "The Muscle Map: What Every Muscle Does and How to Train It"
+   ],
+   "best": 0,
+   "description_intro": "How many muscles do you actually need to train? Not 600, about eight groups. Shoulders, chest, back, arms, core, glutes, thighs and calves: where each one sits, what it really does, and the best moves to train it, plus what studies found about overhead triceps work, seated leg curls, ab exercises and how often to train. Educational only, not medical advice.",
+   "tags": [
+    "muscle groups explained",
+    "every muscle explained",
+    "muscle anatomy",
+    "how to train every muscle",
+    "deltoid",
+    "triceps vs biceps",
+    "lats",
+    "glutes",
+    "hamstrings",
+    "calves",
+    "core muscles",
+    "full body workout",
+    "beginner gym",
+    "human body",
+    "fitness science",
+    "fitness",
+    "workout",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#MuscleAnatomy",
+    "#Fitness",
+    "#BodyScience"
+   ],
+   "pinned_comment": "Which muscle group do you skip the most? Be honest.",
+   "playlist": "Muscle Science"
+  },
+  "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey shading, white skin with grey shading, plain dark navy-black background, the named muscle filled with soft glowing purple-violet colour, everything else black and white except the dark green shorts, educational fitness illustration, no text, no logos",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73
+  ]
+ }
 }
