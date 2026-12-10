@@ -18,13 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-10T07:19:23+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/OupSFDElEUs/edit → 'Related video' → choose “The Tiny Brick That Saved LEGO” (https://youtu.be/A-xC6GtCyWE) → Save."
+ ],
  "log": [
   "[2026-12-10T07:19:23+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-10T07:19:27+00:00] topic chosen automatically: How LEGO Saved Itself From Bankruptcy With One Tiny Brick",
@@ -33,7 +35,12 @@
   "[2026-12-10T07:28:11+00:00] narration: 11.7 min at speed 1.00, 1343 timed words, voice am_michael (kokoro)",
   "[2026-12-10T07:41:09+00:00] long video rendered in 703s: 1920x1080, 11.7 min",
   "[2026-12-10T07:41:14+00:00] thumbnail ready",
-  "[2026-12-10T07:42:48+00:00] Short 1 rendered: 43.5s — The Fire That Forced Lego To Abandon Wood"
+  "[2026-12-10T07:42:48+00:00] Short 1 rendered: 43.5s — The Fire That Forced Lego To Abandon Wood",
+  "[2026-12-10T07:42:53+00:00] quality checks passed",
+  "[2026-12-10T07:42:58+00:00] long video uploaded: https://youtu.be/A-xC6GtCyWE (public)",
+  "[2026-12-10T07:43:02+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-10T07:43:05+00:00] Short 1 uploaded: https://youtube.com/shorts/OupSFDElEUs (public). Related video: manual_required",
+  "[2026-12-10T07:43:05+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/OupSFDElEUs/edit → 'Related video' → choose “The Tiny Brick That Saved LEGO” (https://youtu.be/A-xC6GtCyWE) → Save."
  ],
  "assets": {
   "shorts": [
@@ -46,7 +53,7 @@
     "title": "The Fire That Forced Lego To Abandon Wood"
    }
   ],
-  "work": "859242578",
+  "work": "859249073",
   "long": {
    "file": "20261210-071923-mo-auto-long.mp4",
    "asset": "859241170",
@@ -55,9 +62,45 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "OupSFDElEUs",
+    "url": "https://youtube.com/shorts/OupSFDElEUs",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T07:43:04+00:00",
+    "title": "The Fire That Forced Lego To Abandon Wood",
+    "related": {
+     "status": "manual_required",
+     "short_id": "OupSFDElEUs",
+     "long_id": "A-xC6GtCyWE",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/OupSFDElEUs/edit → 'Related video' → choose “The Tiny Brick That Saved LEGO” (https://youtu.be/A-xC6GtCyWE) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Company Origins",
+    "comment_id": "UgzEp_FvGiX8gw-pxE94AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "A-xC6GtCyWE",
+   "url": "https://youtu.be/A-xC6GtCyWE",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-10T07:42:58+00:00",
+   "thumbnail": "set",
+   "playlist": "Company Origins",
+   "comment_id": "Ugw2GZxpDyK7YIN7qt54AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-10T07:42:48+00:00",
+ "updated": "2026-12-10T07:43:05+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How LEGO Saved Itself From Bankruptcy With One Tiny Brick",
@@ -1297,5 +1340,56 @@
    "The Power of One Brick"
   ]
  ],
- "thumb_path": "state/jobs/20261210-071923-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261210-071923-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-10T07:42:53+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261210-071923-mo-auto-long.mp4",
+   "title": "The Tiny Brick That Saved LEGO",
+   "description": "Discover how a small Danish carpentry workshop survived the Great Depression, pioneered a revolutionary plastic toy system, and ultimately pulled itself back from the brink of bankruptcy. Learn the fascinating history behind the world's most famous toy brick.\n\nChapters\n00:00 Sparks in the Workshop\n01:50 The Birth of LEGO\n03:23 The Automatic Binding Brick\n05:00 Flames and New Horizons\n06:41 Scaling the System\n08:17 The Modern Legacy\n10:05 The Power of One Brick\n\nSources\n• Wikipedia: History of Lego — https://en.wikipedia.org/wiki/History_of_Lego\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#LEGO #BusinessHistory #Entrepreneurship",
+   "tags": "LEGO history, how LEGO started, LEGO bankruptcy turnaround, business documentary, company origins, LEGO brick, corporate turnaround, business strategy, toy industry history, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261210-071923-mo-auto/thumb.jpg",
+   "titles": [
+    "How LEGO Saved Itself From Bankruptcy",
+    "The Tiny Brick That Saved LEGO",
+    "How LEGO Built an Empire Out of Plastic"
+   ],
+   "pinned_comment": "What was your favorite LEGO set growing up, and do you still build with them today?",
+   "playlist": "Company Origins"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261210-071923-mo-auto-short1.mp4",
+    "title": "The Fire That Forced Lego To Abandon Wood",
+    "description": "When a devastating fire destroyed their wooden toys, Lego made a radical gamble.\n\n▶ Full video: The Tiny Brick That Saved LEGO\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: History of Lego\n\n#Shorts #Lego #BusinessHistory #Entrepreneurship",
+    "titles": [
+     "The Fire That Forced Lego To Abandon Wood",
+     "How A Fire Created The Modern Lego Empire",
+     "The Risky Lego Gamble After The Fire"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Tiny Brick That Saved LEGO”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
