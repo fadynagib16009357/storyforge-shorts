@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-10T07:43:06+00:00
+Updated: 2026-12-10T07:44:34+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **How LEGO Saved Itself From Bankruptcy With One Tiny Brick** — waiting · verify · 97% — YouTube is still processing 2 video(s)
+- **How LEGO Saved Itself From Bankruptcy With One Tiny Brick** — done · done · 100% — Finished — see the related-video step for each Short
 - **Noah's Ark and the Flood** — done · done · 100% — Finished — see the related-video step for each Short
 - **Jonah and the Great Fish** — done · done · 100% — Finished — see the related-video step for each Short
 - **100 Squats a Day for 30 Days: What Really Happens to Your Body** — done · done · 100% — Finished
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-10T07:43:06+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-10T07:44:34+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
