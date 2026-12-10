@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-10T04:19:31+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -37,11 +37,14 @@
   "[2026-12-10T04:20:03+00:00] plan ready: '100 Squats a Day for 30 Days: What Really Happens', 4 chapters, 36 scenes, 605 words, 0 Shorts",
   "[2026-12-10T04:21:05+00:00] 37 images ready",
   "[2026-12-10T04:22:26+00:00] narration: 4.7 min at speed 1.00, 605 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-10T04:27:33+00:00] long video rendered in 266s: 1920x1080, 4.7 min"
+  "[2026-12-10T04:27:33+00:00] long video rendered in 266s: 1920x1080, 4.7 min",
+  "[2026-12-10T04:27:39+00:00] thumbnail ready",
+  "[2026-12-10T04:27:43+00:00] quality checks passed",
+  "[2026-12-10T04:27:47+00:00] long video uploaded: https://youtu.be/8FanA5VXQn8 (public)"
  ],
  "assets": {
   "shorts": [],
-  "work": "858654802",
+  "work": "858655067",
   "long": {
    "file": "20261210-041931-bo-100-squats-a-day-for-30-days-what-re-long.mp4",
    "asset": "858654237",
@@ -50,9 +53,23 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "8FanA5VXQn8",
+   "url": "https://youtu.be/8FanA5VXQn8",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-10T04:27:47+00:00",
+   "thumbnail": "set",
+   "playlist": "30-Day Challenges",
+   "comment_id": "UgySJKI7ZlAP5WIk7wV4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-10T04:27:37+00:00",
+ "updated": "2026-12-10T04:27:51+00:00",
  "plan": {
   "title": "100 Squats a Day for 30 Days: What Really Happens",
   "logline": "Discover the exact physiological adaptations, muscular mechanics, and cognitive demands of committing to 100 squats a day for a month.",
@@ -730,5 +747,42 @@
    207.4,
    "Day 30: The Adaptation Limit"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261210-041931-bo-100-squats-a-day-for-30-days-what-re/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-10T04:27:43+00:00",
+  "long": [],
+  "shorts": {},
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261210-041931-bo-100-squats-a-day-for-30-days-what-re-long.mp4",
+   "title": "100 Squats a Day for 30 Days: What Really Happens",
+   "description": "Ever wondered what actually happens to your muscles and joints when you commit to 100 squats a day for a month? Discover the exact physiological adaptations, muscular mechanics, and limits behind this popular 30-day fitness challenge.\n\nChapters\n00:00 Day 1: The First Drop\n01:11 Week 1: Brain and Balance\n02:23 Week 2 to 3: Form and Friction\n03:27 Day 30: The Adaptation Limit\n\nSources\n• Assessment of the reporting quality of resistance training interventions in randomised controlled trials for l (Burton I et al.,  (2022)) — https://doi.org/10.1177/02692155221088767\n• Does squatting need attention?-A dual-task study on cognitive resources in resistance exercise. (Herold F et al.,  (2020)) — https://doi.org/10.1371/journal.pone.0226431\n• Resistance Training Interventions for Lower Limb Tendinopathies: A Scoping Review of Resistance Training Repor (Burton I et al.,  (2022)) — https://doi.org/10.1155/2022/2561142\n• A systematic review of randomized controlled trials on exercise parameters in the treatment of patellofemoral  (Harvie D et al.,  (2011)) — https://doi.org/10.2147/jmdh.s24595\n• Wikipedia: Squat (exercise) — https://en.wikipedia.org/wiki/Squat_(exercise)\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#FitnessScience #SquatChallenge #WorkoutScience",
+   "tags": "100 squats a day, squat challenge results, what happens if you squat everyday, fitness science, muscle adaptation, lower body workout, exercise physiology, 30 day fitness challenge, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261210-041931-bo-100-squats-a-day-for-30-days-what-re/thumb.jpg",
+   "titles": [
+    "100 Squats a Day for 30 Days: What Really Happens",
+    "What Happens to Your Body Doing 100 Squats Every Day",
+    "The Science of Doing 100 Squats a Day for a Month"
+   ],
+   "pinned_comment": "Did you notice your legs adapting after the first week, or did your joints start filing complaints? Let us know your experience below!",
+   "playlist": "30-Day Challenges"
+  },
+  "shorts": []
+ },
+ "verify_tries": 1
 }
