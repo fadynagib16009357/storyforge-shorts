@@ -45,8 +45,9 @@ woody, ink = f"{REF_DIR}/woody.png", f"{REF_DIR}/ink.png"
 volt = f"{REF_DIR}/volt.png"
 if not os.path.exists(volt):  # make Volt's reference in the same style as Ink's
     v = draw("0-volt-reference",
-             "image 0 shows the art style. Draw a new, different cartoon man in exactly that style: average athletic build, "
-             "normal arms with light muscle lines, blue-grey skin colour, short dark hair, simple friendly cartoon face, "
+             "image 0 shows the art style only. Draw a new, different cartoon man in exactly that style but much less muscular "
+             "than image 0: ordinary average build like a normal person, medium-size normal arms, flat stomach with only faint lines, "
+             "no bodybuilder muscles, blue-grey skin colour, short dark hair, simple friendly cartoon face, "
              "black athletic shorts, black sneakers, standing front view, full body, single character, plain light background, "
              "no text", [ink], 576, 1024)
     if v:
@@ -54,7 +55,8 @@ if not os.path.exists(volt):  # make Volt's reference in the same style as Ink's
 
 SHOTS = [
     ("1-three-friends", "image 0 is Woody, image 1 is Ink, image 2 is Volt. The same three characters standing side by side "
-     "in a simple gym, front view, full body, exactly three people", [woody, ink, volt]),
+     "in a simple gym, front view, full body, exactly three people. Keep each body exactly as in its picture: "
+     "Woody very skinny with thin stick arms, Ink huge and very muscular, Volt ordinary average build", [woody, ink, volt]),
     ("2-woody-curl", "image 0 is Woody. The same character Woody swinging a dumbbell curl with bad form, leaning back, "
      "side view, full body, only Woody in the picture", [woody]),
     ("3-ink-sleeping", "image 0 is Ink. The same character Ink sleeping peacefully in a simple bed at night, "
