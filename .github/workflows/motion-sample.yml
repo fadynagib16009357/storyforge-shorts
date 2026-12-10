@@ -26,6 +26,13 @@ jobs:
       - run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q -r requirements.txt
+      - name: reuse the pictures from the last sample
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p motion_sample && cd motion_sample
+          gh release download body-decoded-queue -p 'motion-sample-*.png' --clobber || true
+          for f in motion-sample-*.png; do [ -e "$f" ] && mv "$f" "${f#motion-sample-}"; done; ls
       - run: python tools/motion_sample.py images
       - run: python tools/motion_sample.py render
       - name: store the sample on the private draft release

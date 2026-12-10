@@ -48,9 +48,9 @@ SCENES = [
      "text": "Under the surface, your deep core wraps your spine like a belt, "
              "your glutes lock your hips, and your shoulders hold it all up.",
      "fx": [{"type": "callouts", "items": [
-         {"text": "Deep core", "at": "core", "x": 0.50, "y": 0.52, "lx": 0.54, "ly": 0.84},
-         {"text": "Glutes", "at": "glutes", "x": 0.41, "y": 0.45, "lx": 0.24, "ly": 0.24},
-         {"text": "Shoulders", "at": "shoulders", "x": 0.63, "y": 0.46, "lx": 0.78, "ly": 0.24}]}]},
+         {"text": "Deep core", "at": "core", "x": 0.53, "y": 0.50, "lx": 0.50, "ly": 0.84},
+         {"text": "Glutes", "at": "glutes", "x": 0.63, "y": 0.47, "lx": 0.80, "ly": 0.26},
+         {"text": "Shoulders", "at": "shoulders", "x": 0.39, "y": 0.39, "lx": 0.20, "ly": 0.26}]}]},
     {"label": "STAY TILL THE END", "image": "hourglass", "place": "right",
      "text": "But the last part changes how you plank.",
      "fx": [{"type": "headline", "kicker": "Stay till the end", "text": "The last part changes how you plank",
@@ -62,6 +62,8 @@ def draw_pictures():
     acc, tok = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
     url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
     for name, what in PICTURES.items():
+        if (OUT / f"{name}.png").exists():  # keep pictures already approved / used
+            continue
         for seed in (4242, 777, 9001):  # the safety filter is flaky: try another seed before giving up
             form = {"prompt": (None, f"{what}. {INK}"), "width": (None, "1024"), "height": (None, "1024"),
                     "seed": (None, str(seed))}
