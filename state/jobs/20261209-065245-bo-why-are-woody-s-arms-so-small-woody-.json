@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-09T06:52:45+00:00",
- "status": "held",
- "stage": "publish",
+ "status": "running",
+ "stage": "images",
  "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
+ "detail": "Re-making from: Generating images",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -48,47 +48,19 @@
   "[2026-12-09T23:27:07+00:00] Short 1 rendered: 47.2s — Why Woody's Arms Don't Grow (Ego Curls)",
   "[2026-12-09T23:28:45+00:00] Short 2 rendered: 46.3s — The Muscle That's 2/3 of Your Arm",
   "[2026-12-09T23:30:13+00:00] Short 3 rendered: 43.2s — 100 Curls Every Day for 6 Months: What Happens",
-  "[2026-12-09T23:30:18+00:00] quality checks passed"
+  "[2026-12-09T23:30:18+00:00] quality checks passed",
+  "[2026-12-10T00:06:50+00:00] plan patched before redo: style/characters + 23 scene visuals + 0 narration lines",
+  "[2026-12-10T00:06:50+00:00] redo requested from images",
+  "[2026-12-10T00:06:52+00:00] restored saved work files from the previous run"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short1.mp4",
-    "asset": "857734109",
-    "sha256": "d9354c3698a9043dc3e0b046f54dff75c513534b084e9684e04625985071e36a",
-    "n": 1,
-    "duration": 47.2,
-    "title": "Why Woody's Arms Don't Grow (Ego Curls)"
-   },
-   {
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short2.mp4",
-    "asset": "857739079",
-    "sha256": "2e7b74886b73837be40b57b2d272da32d43c1320fe82b3a49f897244b4084540",
-    "n": 2,
-    "duration": 46.3,
-    "title": "The Muscle That's 2/3 of Your Arm"
-   },
-   {
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short3.mp4",
-    "asset": "857743786",
-    "sha256": "273b48e94f5e597a5538e26a7aab46eefcb82fd955d38666b6fb396c9aa0290f",
-    "n": 3,
-    "duration": 43.2,
-    "title": "100 Curls Every Day for 6 Months: What Happens"
-   }
-  ],
-  "work": "857744192",
-  "long": {
-   "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--long.mp4",
-   "asset": "857727594",
-   "sha256": "a6804a19ec18dc7739c6d84b4a0e37d78ddd037058527841fd4da86f426a3f47",
-   "duration": 486.1
-  }
+  "shorts": [],
+  "work": "857744192"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-09T23:30:18+00:00",
+ "updated": "2026-12-10T00:06:52+00:00",
  "plan": {
   "title": "Why Are Woody's Arms So Small? (Woody vs Ink vs Volt)",
   "logline": "Three friends trained arms for six months in three different ways. Woody's arms barely changed and Ink's nearly doubled. We follow one training day, one evening and one week of each to see why.",
@@ -98,17 +70,17 @@
    {
     "id": "woody",
     "name": "Woody",
-    "look": "very skinny pale white-grey cartoon man, thin small arms, narrow shoulders, short pale hair, simple cartoon face, black shorts and black sneakers"
+    "look": "very skinny pale cartoon man with thin stick arms, narrow shoulders, bald pale head, worried cartoon face, black shorts"
    },
    {
     "id": "ink",
     "name": "Ink",
-    "look": "big muscular grey cartoon man, huge biceps and triceps, broad shoulders, bald head, simple calm cartoon face, black shorts and black sneakers"
+    "look": "huge muscular grey cartoon man, big biceps and triceps, broad shoulders, bald grey head, calm face, black shorts, black sneakers"
    },
    {
     "id": "volt",
     "name": "Volt",
-    "look": "average-build blue-grey cartoon man, normal arms with light muscle lines, short dark hair, simple cartoon face, black shorts and black sneakers"
+    "look": "ordinary average-build blue-grey cartoon man, normal arms, short dark hair, friendly face, black shorts, black sneakers"
    }
   ],
   "chapters": [
@@ -147,7 +119,7 @@
      },
      {
       "text": "All three started training on the same day, exactly six months ago.",
-      "visual": "three cartoon figures standing side by side in a simple gym, blue-grey Volt, grey Ink and pale Woody, plain flat pastel background",
+      "visual": "three characters standing side by side in a simple gym, blue-grey Volt, grey Ink and pale Woody, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -159,7 +131,7 @@
      },
      {
       "text": "Same gym. Same goal. Bigger arms.",
-      "visual": "three cartoon figures side by side each holding a dumbbell, plain flat pastel background",
+      "visual": "three characters side by side each holding a dumbbell, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -224,7 +196,7 @@
      },
      {
       "text": "So let's go back and watch one training day from each of them, side by side.",
-      "visual": "three cartoon figures walking into a simple gym together, side view, plain flat pastel background",
+      "visual": "three characters walking into a simple gym together, side view, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -236,7 +208,7 @@
      },
      {
       "text": "By the end, you'll know exactly what went wrong for Woody, and what Ink did right.",
-      "visual": "the big muscular grey cartoon man Ink flexing both arms, biceps and triceps shaded bright red, plain flat pastel background",
+      "visual": "the big muscular grey cartoon man Ink flexing both arms, biceps and triceps with a soft red highlight on only that muscle, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -321,7 +293,7 @@
      },
      {
       "text": "A muscle grows when it is forced to do hard work under control, especially while the weight is lowered slowly.",
-      "visual": "close-up of a cartoon figure arm with the biceps shaded bright red, slow controlled movement arrows, plain flat pastel background",
+      "visual": "close-up of a cartoon arm with the biceps with a soft red highlight on only that muscle, slow controlled movement arrows, plain flat pastel background",
       "chars": [],
       "camera": "push_in",
       "delivery": "calm",
@@ -425,7 +397,7 @@
      },
      {
       "text": "But watch how Ink moves. Two seconds up. A squeeze at the top. Three seconds down.",
-      "visual": "side view of the big muscular grey cartoon man Ink doing a slow strict dumbbell curl, elbow pinned to his side, biceps shaded bright red, plain flat pastel background",
+      "visual": "side view of the big muscular grey cartoon man Ink doing a slow strict dumbbell curl, elbow pinned to his side, biceps with a soft red highlight on only that muscle, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -445,7 +417,7 @@
      },
      {
       "text": "The weight is lighter than Woody's, but his biceps are doing all of the work.",
-      "visual": "anatomy-style close-up of a grey cartoon arm with the biceps glowing bright red during a curl, plain flat pastel background",
+      "visual": "anatomy-style close-up of a grey cartoon arm with the biceps with a soft red highlight on only that muscle during a curl, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -465,7 +437,7 @@
      },
      {
       "text": "Then he moves to the cable machine, for the triceps.",
-      "visual": "the big muscular grey cartoon man Ink doing rope pushdowns at a cable machine, triceps shaded bright red, plain flat pastel background",
+      "visual": "the big muscular grey cartoon man Ink doing rope pushdowns at a cable machine, triceps with a soft red highlight on only that muscle, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -475,7 +447,7 @@
      },
      {
       "text": "Rope pushdowns first. Then overhead extensions, with a deep stretch at the bottom.",
-      "visual": "the big muscular grey cartoon man Ink doing an overhead cable triceps extension, triceps shaded bright red, plain flat pastel background",
+      "visual": "the big muscular grey cartoon man Ink doing an overhead cable triceps extension, triceps with a soft red highlight on only that muscle, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -495,7 +467,7 @@
      },
      {
       "text": "Your triceps make up roughly two thirds of your upper arm. Your biceps are only about one third.",
-      "visual": "educational diagram of a cartoon figure upper arm from the side, the large triceps on the back shaded bright red and the smaller biceps on the front shaded light pink, plain flat pastel background",
+      "visual": "educational diagram of a cartoon figure upper arm from the side, the large triceps on the back with a soft red highlight on only that muscle and the smaller biceps on the front shaded light pink, plain flat pastel background",
       "chars": [],
       "camera": "push_in",
       "delivery": "intrigue",
@@ -651,7 +623,7 @@
      },
      {
       "text": "Here's something most beginners don't know. Muscle is not built in the gym. It's built after it.",
-      "visual": "anatomy-style illustration of a resting cartoon figure arm with the muscle fibres glowing softly red as they repair, plain flat pastel background",
+      "visual": "anatomy-style illustration of a resting cartoon arm with the muscle fibres glowing softly red as they repair, plain flat pastel background",
       "chars": [],
       "camera": "push_in",
       "delivery": "intrigue",
@@ -667,7 +639,7 @@
      },
      {
       "text": "So let's follow all three of them home.",
-      "visual": "three cartoon figures walking out of the gym in the evening, side view, plain flat pastel background",
+      "visual": "three characters walking out of the gym in the evening, side view, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -813,7 +785,7 @@
      },
      {
       "text": "And here's the bonus. Pull-ups and rows work his biceps too. Presses and dips work his triceps.",
-      "visual": "the big muscular grey cartoon man Ink doing dips between two bars, triceps shaded bright red, plain flat pastel background",
+      "visual": "the big muscular grey cartoon man Ink doing dips between two bars, triceps with a soft red highlight on only that muscle, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -864,7 +836,7 @@
      },
      {
       "text": "For the triceps: a pushdown, and an overhead extension that stretches the long head of the muscle.",
-      "visual": "the big muscular grey cartoon man Ink doing an overhead dumbbell triceps extension, triceps shaded bright red, plain flat pastel background",
+      "visual": "the big muscular grey cartoon man Ink doing an overhead dumbbell triceps extension, triceps with a soft red highlight on only that muscle, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -874,7 +846,7 @@
      },
      {
       "text": "For the biceps: an incline curl for the stretch, and a hammer curl for the forearm and the outer arm.",
-      "visual": "the big muscular grey cartoon man Ink doing an incline dumbbell curl on a bench, biceps shaded bright red, plain flat pastel background",
+      "visual": "the big muscular grey cartoon man Ink doing an incline dumbbell curl on a bench, biceps with a soft red highlight on only that muscle, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -935,7 +907,7 @@
      },
      {
       "text": "Just the whole arm, trained with control, a little heavier over time, with real food and real sleep behind it.",
-      "visual": "the big muscular grey cartoon man Ink standing proudly with big arms, biceps and triceps shaded bright red, plain flat pastel background",
+      "visual": "the big muscular grey cartoon man Ink standing proudly with big arms, biceps and triceps with a soft red highlight on only that muscle, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -955,7 +927,7 @@
      },
      {
       "text": "Early strength gains come mostly from the brain and nerves learning to use the muscle better.",
-      "visual": "educational illustration of a cartoon figure arm with simple glowing nerve lines from the shoulder to the hand, biceps faintly red, plain flat pastel background",
+      "visual": "educational illustration of a cartoon arm with simple glowing nerve lines from the shoulder to the hand, biceps faintly red, plain flat pastel background",
       "chars": [],
       "camera": "drift_right",
       "delivery": "intrigue",
@@ -963,7 +935,7 @@
      },
      {
       "text": "Visible size usually starts to show after about two or three months of consistent training.",
-      "visual": "three simple cartoon figure arms in a row growing slightly bigger from left to right, plain flat pastel background",
+      "visual": "three simple cartoon arms in a row growing slightly bigger from left to right, plain flat pastel background",
       "chars": [],
       "camera": "pan_right",
       "delivery": "calm",
@@ -986,7 +958,7 @@
     "scenes": [
      {
       "text": "Six months later, we're back where we started.",
-      "visual": "three cartoon figures standing side by side in the gym again, plain flat pastel background",
+      "visual": "three characters standing side by side in the gym again, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -1031,7 +1003,7 @@
      },
      {
       "text": "Two. Train the triceps. They're about two thirds of your upper arm, and Woody skipped them completely.",
-      "visual": "educational diagram of a cartoon figure upper arm with the large triceps shaded bright red, plain flat pastel background",
+      "visual": "educational diagram of a cartoon figure upper arm with the large triceps with a soft red highlight on only that muscle, plain flat pastel background",
       "chars": [],
       "camera": "push_in",
       "delivery": "calm",
@@ -1068,7 +1040,7 @@
      },
      {
       "text": "Ink didn't train harder than Woody. He trained smarter, and he never stopped.",
-      "visual": "the big muscular grey cartoon man Ink flexing both arms, biceps and triceps shaded bright red, plain flat pastel background",
+      "visual": "the big muscular grey cartoon man Ink flexing both arms, biceps and triceps with a soft red highlight on only that muscle, plain flat pastel background",
       "chars": [
        "ink"
       ],
@@ -1078,7 +1050,7 @@
      },
      {
       "text": "So be honest. Are you a Woody, a Volt, or an Ink? Tell me in the comments.",
-      "visual": "three cartoon figures facing the viewer side by side, blue-grey Volt, grey Ink and pale Woody, plain flat pastel background",
+      "visual": "three characters facing the viewer side by side, blue-grey Volt, grey Ink and pale Woody, plain flat pastel background",
       "chars": [
        "volt",
        "ink",
@@ -1104,7 +1076,7 @@
   "research_text": "RESEARCH NOTES (educational, not medical advice). Triceps brachii is the larger muscle of the upper arm, commonly described as about two thirds of upper-arm muscle mass; biceps about one third. Muscle hypertrophy is driven by progressive overload (gradually increasing load or reps), training with sufficient effort near failure, and control of the movement including the eccentric (lowering) phase. Momentum (swinging) shifts work away from the target muscle. Adequate protein intake and sleep support muscle repair and growth. A hard-trained muscle commonly needs about 48 hours to recover; training each muscle about twice per week is a common evidence-based recommendation. Compound pulls (pull-ups, rows) involve the biceps; presses and dips involve the triceps. The characters Woody, Ink and Volt are fictional illustrations.",
   "sources": [],
   "thumbnail": {
-   "visual": "the skinny pale cartoon man Woody with thin arms looking shocked next to the big muscular grey cartoon man Ink flexing big muscular arms shaded bright red, front view, plain flat pastel background",
+   "visual": "the skinny pale cartoon man Woody with thin arms looking shocked next to the big muscular grey cartoon man Ink flexing big muscular arms with a soft red highlight on only that muscle, front view, plain flat pastel background",
    "text": "WHY SO SMALL?",
    "chars": [
     "woody",
@@ -1568,7 +1540,7 @@
    "pinned_comment": "Be honest: are you a Woody, a Volt or an Ink? What's your arm day like?",
    "playlist": "Training Explained"
   },
-  "style": "hand-drawn 2D cartoon illustration, bold black outlines, simple cel shading, athletic cartoon men with simple friendly cartoon faces, muscles outlined and shaded, every figure wears plain black athletic shorts and simple black sneakers with normal well-drawn feet, flat solid pastel background, the worked muscles tinted red, clean uncluttered composition, family-friendly educational fitness cartoon, no text, no logos",
+  "style": "flat 2D cartoon illustration, bold black outlines, simple cel shading, simple friendly cartoon faces, black athletic shorts, plain flat pastel background, clean uncluttered composition, family-friendly educational fitness cartoon, no text, no logos",
   "voice": "am_fenrir",
   "mood": "energy",
   "warnings": [],
@@ -1576,103 +1548,12 @@
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "language": "en",
   "scripture_tag": "WEB",
-  "img_map": [
-   0,
-   1,
-   1,
-   3,
-   4,
-   4,
-   6,
-   7,
-   7,
-   9,
-   9,
-   11,
-   12,
-   12,
-   14,
-   15,
-   15,
-   17,
-   17,
-   19,
-   20,
-   20,
-   22,
-   23,
-   23,
-   25,
-   26,
-   26,
-   28,
-   28,
-   30,
-   31,
-   31,
-   33,
-   34,
-   34,
-   36,
-   36,
-   38,
-   39,
-   39,
-   41,
-   42,
-   42,
-   44,
-   45,
-   45,
-   47,
-   47,
-   49,
-   50,
-   50,
-   52,
-   53,
-   53,
-   55,
-   55,
-   57,
-   58,
-   58,
-   60,
-   61,
-   61,
-   63,
-   64,
-   64,
-   66,
-   66,
-   68,
-   69,
-   69,
-   71,
-   72,
-   72,
-   74,
-   74,
-   76,
-   77,
-   77,
-   79,
-   80,
-   80,
-   82,
-   83,
-   83,
-   85,
-   85,
-   87,
-   88,
-   88,
-   90,
-   91,
-   91,
-   91,
-   94
-  ]
+  "char_refs": {
+   "woody": "assets/characters/arms/woody.png",
+   "ink": "assets/characters/arms/ink.png",
+   "volt": "assets/characters/arms/volt.png"
+  },
+  "hard_cuts": true
  },
  "tts_engine": "kokoro",
  "chapters": [
@@ -1720,71 +1601,5 @@
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
  "redo_narration": true,
- "qa": {
-  "checked": "2026-12-09T23:30:18+00:00",
-  "long": [],
-  "shorts": {
-   "1": [],
-   "2": [],
-   "3": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--long.mp4",
-   "title": "Why Are Woody's Arms So Small? (3 Ways to Train Arms)",
-   "description": "Woody, Ink and Volt started training arms on the same day. Six months later, Woody's arms barely changed and Ink's nearly doubled. Follow one training day of each to see why: ego curls vs controlled reps, the triceps (about two thirds of your upper arm), progressive overload, food, sleep and rest days. Illustrated story with fictional characters; educational only, not medical advice.\n\nChapters\n00:00 Meet Woody, Ink and Volt\n00:49 Woody's Training Session\n02:00 Ink's Training Session\n03:29 Volt: The Third Way\n04:06 After the Gym\n04:54 Rest Days\n05:44 Ink's Simple Arm Plan\n07:11 Back to Today\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#ArmWorkout #BiggerArms #BodyDecoded",
-   "tags": "bigger arms, arm workout, how to grow arms, biceps and triceps, triceps two thirds of arm, progressive overload, why my arms are not growing, ego lifting, cheat curls, arm training mistakes, muscle growth, rest days, fitness story, fitness, workout, human body, exercise science, muscle, anatomy, health",
-   "thumbnail": "state/jobs/20261209-065245-bo-why-are-woody-s-arms-so-small-woody-/thumb.jpg",
-   "titles": [
-    "Why Are Woody's Arms So Small? (3 Ways to Train Arms)",
-    "Same Gym, Same Goal: Why Only One Got Big Arms",
-    "3 Friends Trained Arms for 6 Months. Only One Grew."
-   ],
-   "pinned_comment": "Be honest: are you a Woody, a Volt or an Ink? What's your arm day like?",
-   "playlist": "Training Explained"
-  },
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short1.mp4",
-    "title": "Why Woody's Arms Don't Grow (Ego Curls)",
-    "description": "Woody curls the heaviest weight in the gym. So why are his arms so small?\n\n▶ Full video: Why Are Woody's Arms So Small? (3 Ways to Train Arms)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #ArmWorkout #Biceps #BodyDecoded",
-    "titles": [
-     "Why Woody's Arms Don't Grow (Ego Curls)",
-     "Heavy Curls vs Slow Curls: Which Builds Bigger Arms?",
-     "You're Curling Wrong If You Do This"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Are Woody's Arms So Small? (3 Ways to Train Arms)”."
-   },
-   {
-    "n": 2,
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short2.mp4",
-    "title": "The Muscle That's 2/3 of Your Arm",
-    "description": "Want bigger arms? You're probably training the wrong muscle.\n\n▶ Full video: Why Are Woody's Arms So Small? (3 Ways to Train Arms)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Triceps #BiggerArms #BodyDecoded",
-    "titles": [
-     "The Muscle That's 2/3 of Your Arm",
-     "Want Bigger Arms? Stop Training Only Biceps",
-     "Why Biceps Alone Won't Make Your Arms Big"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Are Woody's Arms So Small? (3 Ways to Train Arms)”."
-   },
-   {
-    "n": 3,
-    "file": "20261209-065245-bo-why-are-woody-s-arms-so-small-woody--short3.mp4",
-    "title": "100 Curls Every Day for 6 Months: What Happens",
-    "description": "Volt did 100 curls every day for six months. His arms didn't grow.\n\n▶ Full video: Why Are Woody's Arms So Small? (3 Ways to Train Arms)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #ArmWorkout #ProgressiveOverload #BodyDecoded",
-    "titles": [
-     "100 Curls Every Day for 6 Months: What Happens",
-     "Why 100 Curls a Day Won't Grow Your Arms",
-     "The Arm Workout That Stops Working After a Month"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Are Woody's Arms So Small? (3 Ways to Train Arms)”."
-   }
-  ]
- }
+ "wipe_images": true
 }
