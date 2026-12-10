@@ -19,12 +19,10 @@
  "also_upload": "",
  "created": "2026-12-10T23:01:20+00:00",
  "status": "running",
- "stage": "images",
- "progress": 43,
- "detail": "Generating images: 72/75",
- "attempts": {
-  "images": 1
- },
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-10T23:04:25+00:00",
@@ -38,16 +36,18 @@
   "[2026-12-10T23:01:22+00:00] using the hand-written production plan 'Every Major Muscle Group Explained (and How to Train Each One)' (seed)",
   "[2026-12-10T23:01:22+00:00] plan ready: 'Every Major Muscle Group Explained (and How to Train Each One)', 8 chapters, 74 scenes, 1213 words, 3 Shorts",
   "[2026-12-10T23:04:25+00:00] images failed (attempt 1/3): RuntimeError('Cloudflare 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (e685d68d-f55f-4a55-bc3f-90e72a28520f)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}')",
-  "[2026-12-10T23:06:10+00:00] restored saved work files from the previous run"
+  "[2026-12-10T23:06:10+00:00] restored saved work files from the previous run",
+  "[2026-12-10T23:08:15+00:00] 75 images ready",
+  "[2026-12-10T23:10:20+00:00] narration: 7.6 min at speed 1.00, 1213 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "862734621"
+  "work": "862753067"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T23:07:56+00:00",
+ "updated": "2026-12-10T23:10:26+00:00",
  "plan": {
   "title": "Every Major Muscle Group Explained (and How to Train Each One)",
   "logline": "A map of the eight main muscle groups: where each sits, what it does, and the best moves to train it, with the studies behind the less obvious tips.",
@@ -1351,5 +1351,6 @@
    72,
    73
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
