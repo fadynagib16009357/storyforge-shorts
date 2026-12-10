@@ -1,0 +1,37 @@
+name: motion sample
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            ~/.cache/huggingface
+          key: sf-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+          restore-keys: sf-${{ runner.os }}-
+      - run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r requirements.txt
+      - run: python tools/motion_sample.py images
+      - run: python tools/motion_sample.py render
+      - name: store the sample on the private draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd motion_sample
+          for f in *.png; do cp "$f" "motion-sample-$f"; done
+          gh release upload body-decoded-queue motion-sample.mp4 motion-sample-*.png --clobber
