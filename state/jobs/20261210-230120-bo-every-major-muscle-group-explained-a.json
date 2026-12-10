@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T23:01:20+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 78,
+ "detail": "Rendering Short 2 of 3",
  "attempts": {},
  "errors": [
   {
@@ -39,10 +39,30 @@
   "[2026-12-10T23:06:10+00:00] restored saved work files from the previous run",
   "[2026-12-10T23:08:15+00:00] 75 images ready",
   "[2026-12-10T23:10:20+00:00] narration: 7.6 min at speed 1.00, 1213 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-10T23:17:07+00:00] long video rendered in 363s: 1920x1080, 7.6 min"
+  "[2026-12-10T23:17:07+00:00] long video rendered in 363s: 1920x1080, 7.6 min",
+  "[2026-12-10T23:17:14+00:00] thumbnail ready",
+  "[2026-12-10T23:18:17+00:00] Short 1 rendered: 37.7s — Your Triceps Matter More Than Your Biceps",
+  "[2026-12-10T23:19:16+00:00] Short 2 rendered: 35.9s — Your Shoulder Is 3 Muscles, Not 1"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261210-230120-bo-every-major-muscle-group-explained-a-short1.mp4",
+    "asset": "862775971",
+    "sha256": "e28983a2adba394958c234224d9fe12c436935fd7ddfd4653d178c871523db06",
+    "n": 1,
+    "duration": 37.7,
+    "title": "Your Triceps Matter More Than Your Biceps"
+   },
+   {
+    "file": "20261210-230120-bo-every-major-muscle-group-explained-a-short2.mp4",
+    "asset": "862778972",
+    "sha256": "731b0676c0822201780bef3217714c675cb0e797fcb5fdc0285bf2b1d8dd6927",
+    "n": 2,
+    "duration": 35.9,
+    "title": "Your Shoulder Is 3 Muscles, Not 1"
+   }
+  ],
   "work": "862772904",
   "long": {
    "file": "20261210-230120-bo-every-major-muscle-group-explained-a-long.mp4",
@@ -54,7 +74,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T23:17:12+00:00",
+ "updated": "2026-12-10T23:19:16+00:00",
  "plan": {
   "title": "Every Major Muscle Group Explained (and How to Train Each One)",
   "logline": "A map of the eight main muscle groups: where each sits, what it does, and the best moves to train it, with the studies behind the less obvious tips.",
@@ -1393,5 +1413,6 @@
    375.6,
    "Calves, and How to Train It All"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261210-230120-bo-every-major-muscle-group-explained-a/thumb.jpg"
 }
