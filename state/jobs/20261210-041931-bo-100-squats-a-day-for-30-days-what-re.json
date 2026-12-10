@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T04:19:31+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -36,16 +36,23 @@
   "[2026-12-10T04:20:03+00:00] chart dropped (chart needs 2-8 labelled values): Out of 109 studies analyzed in one review, reporting item sc",
   "[2026-12-10T04:20:03+00:00] plan ready: '100 Squats a Day for 30 Days: What Really Happens', 4 chapters, 36 scenes, 605 words, 0 Shorts",
   "[2026-12-10T04:21:05+00:00] 37 images ready",
-  "[2026-12-10T04:22:26+00:00] narration: 4.7 min at speed 1.00, 605 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-10T04:22:26+00:00] narration: 4.7 min at speed 1.00, 605 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-10T04:27:33+00:00] long video rendered in 266s: 1920x1080, 4.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "858639244"
+  "work": "858654802",
+  "long": {
+   "file": "20261210-041931-bo-100-squats-a-day-for-30-days-what-re-long.mp4",
+   "asset": "858654237",
+   "sha256": "2622529e5da63811f1c0b9d83d201999d04464b370c922e9a5cd21d48046ee57",
+   "duration": 284.2
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T04:22:30+00:00",
+ "updated": "2026-12-10T04:27:37+00:00",
  "plan": {
   "title": "100 Squats a Day for 30 Days: What Really Happens",
   "logline": "Discover the exact physiological adaptations, muscular mechanics, and cognitive demands of committing to 100 squats a day for a month.",
@@ -705,5 +712,23 @@
    35
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Day 1: The First Drop"
+  ],
+  [
+   71.0,
+   "Week 1: Brain and Balance"
+  ],
+  [
+   143.7,
+   "Week 2 to 3: Form and Friction"
+  ],
+  [
+   207.4,
+   "Day 30: The Adaptation Limit"
+  ]
+ ]
 }
