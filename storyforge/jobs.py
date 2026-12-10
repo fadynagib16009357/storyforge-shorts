@@ -425,7 +425,9 @@ def preview_images(req):
     key = req.get("channel") or "body-decoded"
     prof = profiles.get(req.get("profile") or "fitness")
     look = req.get("look") or ""
-    story = {"id": "preview-" + key, "style": prof["style"], "characters": [
+    # optional "style" / "name": try a new look without touching the channel's profile
+    story = {"id": "preview-" + key + (("-" + req["name"]) if req.get("name") else ""),
+             "style": req.get("style") or prof["style"], "characters": [
         {"id": "anatomy_model", "name": "Anatomical model", "look": look}] if look else []}
     out = config.WORK_DIR / "preview"
     out.mkdir(parents=True, exist_ok=True)
@@ -436,7 +438,7 @@ def preview_images(req):
         for model in req.get("models") or [config.CF_IMAGE_MODEL]:
             tag = model.rsplit("/", 1)[-1]
             for i, visual in enumerate(req.get("scenes") or []):
-                p = out / f"preview-{stamp}-{tag}-{i + 1}.jpg"
+                p = out / f"preview-{stamp}-{req.get('name') or tag}-{i + 1}.jpg"
                 try:
                     images._cloudflare_once(story, {"visual": visual, "chars": ["anatomy_model"] if look else []},
                                             p, model=model)
