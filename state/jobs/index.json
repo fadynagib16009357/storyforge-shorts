@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:18:49+00:00",
+ "updated": "2026-12-10T05:19:38+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -97,12 +97,12 @@
    "profile": "bible",
    "channel": "bible-chronicles",
    "title": null,
-   "status": "queued",
+   "status": "retrying",
    "stage": "plan",
-   "progress": 0,
-   "detail": "Waiting to start",
+   "progress": 2,
+   "detail": "'plan' failed; retrying in the next run",
    "created": "2026-12-10T04:55:31+00:00",
-   "updated": "2026-12-10T04:55:31+00:00",
+   "updated": "2026-12-10T05:19:38+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -113,7 +113,13 @@
     "long": null,
     "shorts": []
    },
-   "errors": [],
+   "errors": [
+    {
+     "at": "2026-12-10T05:19:38+00:00",
+     "stage": "plan",
+     "message": "plan failed (attempt 1/3): QualityRejected('Short 1 has too few scenes')"
+    }
+   ],
    "warnings": [],
    "qa": null,
    "upload_kit": null
@@ -124,12 +130,12 @@
    "profile": "bible",
    "channel": "bible-chronicles",
    "title": "Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace",
-   "status": "running",
-   "stage": "verify",
-   "progress": 97,
-   "detail": "YouTube is still processing 4 video(s)",
+   "status": "done",
+   "stage": "done",
+   "progress": 100,
+   "detail": "Finished — see the related-video step for each Short",
    "created": "2026-12-10T04:55:31+00:00",
-   "updated": "2026-12-10T05:18:49+00:00",
+   "updated": "2026-12-10T05:18:55+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -141,7 +147,7 @@
     "requested": "public",
     "uploaded_at": "2026-12-10T05:17:15+00:00",
     "thumbnail": "set",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0
    },
    "short_videos": [
@@ -159,9 +165,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ZXGZZR8lS8o/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     },
     {
      "n": 2,
@@ -177,9 +183,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/EBYBdiVTYDE/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     },
     {
      "n": 3,
@@ -195,9 +201,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Fvu0wsZ8pLA/edit → 'Related video' → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace” (https://youtu.be/_vUsv0qHlbY) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     }
    ],
    "files": {
@@ -228,7 +234,60 @@
     "blocked": [],
     "passed": true
    },
-   "upload_kit": null
+   "upload_kit": {
+    "long": {
+     "file": "20261210-045531-jonah-and-the-great-fish-long.mp4",
+     "title": "Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace",
+     "description": "Explore the dramatic, true-to-text account of Jonah, a reluctant prophet who discovered that divine mercy extends even to our greatest enemies. Journey through the storm, the depths of the sea, and the unexpected repentance of Nineveh.\n\nChapters\n00:00 Running From God\n01:48 The Storm at Sea\n03:31 Into the Depths\n05:03 Prayer From the Deep\n06:33 Nineveh Repents\n08:03 The Prophet's Anger\n09:36 The Lesson of the Vine\n\nSources\n• Wikipedia: Jonah — https://en.wikipedia.org/wiki/Jonah\n• Jonah 1-4 (World English Bible, public domain) — https://ebible.org/web/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Scripture quotations are from the World English Bible (public domain). Imagined details in the visuals and narration are illustrations of the biblical account, not additions to it.\n\n#Jonah #BibleHistory #BiblicalNarrative",
+     "tags": "Jonah and the Great Fish, Book of Jonah, Jonah the prophet, Nineveh repentance, Bible stories, biblical narrative, Old Testament stories, Jonah and the whale, bible stories, bible, christian, faith, old testament",
+     "thumbnail": "state/jobs/20261210-045531-jonah-and-the-great-fish/thumb.jpg",
+     "titles": [
+      "Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace",
+      "Why Jonah Ran: The Real Story of the Reluctant Prophet",
+      "Mercy for Nineveh: The True Account of Jonah and the Storm"
+     ],
+     "pinned_comment": "How do you usually respond when God asks you to show grace to someone difficult? Share your thoughts below!",
+     "playlist": ""
+    },
+    "shorts": [
+     {
+      "n": 1,
+      "file": "20261210-045531-jonah-and-the-great-fish-short1.mp4",
+      "title": "Why Did Jonah Hate Nineveh So Much?",
+      "description": "Discover the brutal historical empire that made Jonah run in absolute terror.\n\n▶ Full video: Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Jonah #BibleHistory #Prophet",
+      "titles": [
+       "Why Did Jonah Hate Nineveh So Much?",
+       "The Brutal Empire That Terrified Jonah",
+       "Why Jonah Ran From God's Mercy"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace”."
+     },
+     {
+      "n": 2,
+      "file": "20261210-045531-jonah-and-the-great-fish-short2.mp4",
+      "title": "What Was It Really Like Inside Jonah's Fish?",
+      "description": "Step inside the dark mystery of Jonah's time in the deep.\n\n▶ Full video: Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Jonah #Bible #Faith",
+      "titles": [
+       "Inside the Belly of the Great Fish",
+       "What Was It Really Like Inside Jonah's Fish?",
+       "Jonah's Prayer From the Deep"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace”."
+     },
+     {
+      "n": 3,
+      "file": "20261210-045531-jonah-and-the-great-fish-short3.mp4",
+      "title": "The Real Ending of Jonah Will Shock You",
+      "description": "Most people think Jonah's story ends when the fish spits him out. They are wrong.\n\n▶ Full video: Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #Jonah #History #Faith",
+      "titles": [
+       "The Real Ending of Jonah Will Shock You",
+       "Why Jonah Was Mad At God's Mercy",
+       "The Ending Everyone Misses in Jonah"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Jonah and the Great Fish: The Prophet Who Tried to Outrun Grace”."
+     }
+    ]
+   }
   },
   {
    "id": "20261210-041931-bo-100-squats-a-day-for-30-days-what-re",
