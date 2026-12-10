@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-10T08:25:56+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -46,7 +46,9 @@
   "[2026-12-10T09:04:06+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Yj2TaM0gbeg/edit → 'Related video' → choose “What Drinking 3 Liters of Water Daily Actually Does to Your Body” (https://youtu.be/YSWUHbEd2EE) → Save.",
   "[2026-12-10T09:04:11+00:00] Short 2 uploaded: https://youtube.com/shorts/hx0OJ0olOl4 (public). Related video: manual_required",
   "[2026-12-10T09:04:11+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hx0OJ0olOl4/edit → 'Related video' → choose “What Drinking 3 Liters of Water Daily Actually Does to Your Body” (https://youtu.be/YSWUHbEd2EE) → Save.",
-  "[2026-12-10T09:06:03+00:00] restored saved work files from the previous run"
+  "[2026-12-10T09:06:03+00:00] restored saved work files from the previous run",
+  "[2026-12-10T09:06:08+00:00] publishing verified: YSWUHbEd2EE=public, Yj2TaM0gbeg=public, hx0OJ0olOl4=public",
+  "[2026-12-10T09:06:08+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -94,9 +96,9 @@
     "playlist": "What Happens If...",
     "comment_id": "UgzZdIAm31NlkdDOyQl4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -115,9 +117,9 @@
     "playlist": "What Happens If...",
     "comment_id": "UgyTWqa5soMtfakaPPR4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -131,11 +133,11 @@
    "comment_id": "UgwIkb_FIBJQejXM7rN4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-10T09:06:03+00:00",
+ "updated": "2026-12-10T09:06:08+00:00",
  "topic_auto": true,
  "plan": {
   "title": "What Drinking 3 Liters of Water Daily Actually Does to Your Body",
@@ -1907,5 +1909,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
