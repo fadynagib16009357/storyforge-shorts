@@ -62,14 +62,15 @@ def draw_pictures():
     acc, tok = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
     url = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
     for name, what in PICTURES.items():
-        form = {"prompt": (None, f"{what}. {INK}"), "width": (None, "1024"), "height": (None, "1024"),
-                "seed": (None, "4242")}
-        r = requests.post(url, headers={"Authorization": f"Bearer {tok}"}, files=form, timeout=180)
-        if r.status_code >= 400:
-            print(name, "failed", r.status_code, r.text[:300])
-            continue
-        Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB").save(OUT / f"{name}.png")
-        print(name, "ok")
+        for seed in (4242, 777, 9001):  # the safety filter is flaky: try another seed before giving up
+            form = {"prompt": (None, f"{what}. {INK}"), "width": (None, "1024"), "height": (None, "1024"),
+                    "seed": (None, str(seed))}
+            r = requests.post(url, headers={"Authorization": f"Bearer {tok}"}, files=form, timeout=180)
+            if r.status_code < 400:
+                Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB").save(OUT / f"{name}.png")
+                print(name, "ok")
+                break
+            print(name, "failed", r.status_code, r.text[:200])
 
 
 def render_sample():
