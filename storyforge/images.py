@@ -126,20 +126,24 @@ def ref_prompt(story, scene, refs):
 
 
 def _cloudflare_refs(story, scene, out_path):
-    try:
-        return _cloudflare_refs_once(story, scene, out_path)
-    except RuntimeError as e:
-        if "nsfw" not in str(e).lower():
-            raise
-    try:
-        return _cloudflare_refs_once(story, soften_scene(scene, 1), out_path)
-    except RuntimeError as e:
-        if "nsfw" not in str(e).lower():
-            raise
-    return _cloudflare_refs_once(story, soften_scene(scene, 2), out_path)
+    """Cloudflare's safety filter sometimes flags a picture of shirtless cartoon men ("output has been flagged"):
+    retry with another seed, then with softer wording and a top on, then without references, so one picture never stops the job."""
+    top = dict(scene, visual=scene.get("visual", "") + ", everyone wears a plain sleeveless training top")
+    tries = [(scene, 0), (scene, 1), (soften_scene(top, 1), 2), (soften_scene(scene, 2), 3)]
+    last = None
+    for sc, bump in tries:
+        try:
+            return _cloudflare_refs_once(story, sc, out_path, seed_bump=bump)
+        except RuntimeError as e:
+            low = str(e).lower()
+            if "nsfw" not in low and "flagged" not in low:
+                raise
+            last = e
+    print(f"reference picture refused by the safety filter, drawing without references: {last}")
+    return _cloudflare(story, scene, out_path)
 
 
-def _cloudflare_refs_once(story, scene, out_path):
+def _cloudflare_refs_once(story, scene, out_path, seed_bump=0):
     refs = _scene_refs(story, scene)
     until = state.paused_until("cloudflare")
     if until:
@@ -147,7 +151,7 @@ def _cloudflare_refs_once(story, scene, out_path):
     w, h = story.get("ref_size") or (1280, 720)
     url = f"https://api.cloudflare.com/client/v4/accounts/{config.CF_ACCOUNT_ID}/ai/run/{config.CF_REF_MODEL}"
     form = {"prompt": (None, ref_prompt(story, scene, refs)), "width": (None, str(w)), "height": (None, str(h)),
-            "seed": (None, str(story_seed(story) % 2_000_000_000))}
+            "seed": (None, str((story_seed(story) + 7919 * seed_bump) % 2_000_000_000))}
     for i, (_c, path) in enumerate(refs):
         im = Image.open(path).convert("RGB")
         im.thumbnail((500, 500))  # FLUX.2 klein: every input image must be smaller than 512x512
