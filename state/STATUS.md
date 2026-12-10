@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-10T23:04:30+00:00
+Updated: 2026-12-10T23:20:27+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **Every major muscle group explained and how to train each one** — retrying · images · 33% — 'images' failed; retrying in the next run
+- **Every major muscle group explained and how to train each one** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **What Happens to Your Body If You Stretch Every Day for 30 Days** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Polaroid Ignored Digital Photography and Went Bankrupt** — done · done · 100% — Finished — see the related-video step for each Short
 - **What Happens to Your Body If You Drink 3 Liters Water Daily** — done · done · 100% — Finished — see the related-video step for each Short
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-10T23:04:30+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-10T23:20:27+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
