@@ -715,6 +715,7 @@ def take_ready_scripts():
                           "topic": sc.get("topic") or plan.get("title"), "long_minutes": sc.get("long_minutes", 10),
                           "shorts": len(plan.get("shorts", [])) or 3, "passage": sc.get("passage", ""),
                           "publish": sc.get("publish", "auto"), "spread": sc.get("spread", True),
+                          "visual_style": sc.get("visual_style", ""),
                           "script": f"used/{used.name}"})
             created.append(job)
         except Exception as e:

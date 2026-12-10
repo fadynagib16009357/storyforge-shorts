@@ -26,8 +26,8 @@ _HUMAN = re.compile(r"\b(?:man|men|woman|person|people|figure|character|characte
 NO_PEOPLE = "objects only, no people, no faces, no words or numbers"
 DRAWN_HINT = ("clean 2D cartoon illustration, consistent character design, correct anatomy, "
               "normal well-drawn hands and feet, only the characters named in the scene, "
-              "no readable text, letters or numbers anywhere, any red highlight only on the one muscle named, "
-              "never a whole red body")
+              "no readable text, letters or numbers anywhere, any coloured muscle highlight only on the one muscle "
+              "named, never a whole coloured body")
 
 
 _PEOPLE_CLAUSE = re.compile(r"\b(?:face|faces|shorts|sneakers|man|men|people|person|character|characters)\b", re.I)
@@ -135,9 +135,21 @@ def _scene_refs(story, scene):
     out = []
     for cid in scene.get("chars", []) or []:
         path = refs.get(cid)
+        if isinstance(path, dict):  # owner 2026-12-11: one picture per angle, e.g. {"default": ..., "back": ...}
+            path = path.get("back") if is_back_view(scene) and path.get("back") else path.get("default")
         if path and cid in chars and (config.ROOT / path).exists():
             out.append((chars[cid], config.ROOT / path))
     return out[:3]
+
+
+BACK_VIEW = re.compile(r"\b(?:back view|rear view|from behind|seen from behind|from the back)\b", re.I)
+OTHER_VIEW = re.compile(r"\b(?:front view|side view|three-quarter view|three times)\b", re.I)
+
+
+def is_back_view(scene):
+    """Only the back is seen (a front/side/back line-up is not a back view)."""
+    v = scene.get("visual", "")
+    return bool(BACK_VIEW.search(v)) and not OTHER_VIEW.search(v)
 
 
 def ref_prompt(story, scene, refs):
@@ -145,7 +157,7 @@ def ref_prompt(story, scene, refs):
     who = "; ".join(f"{c['name']} is the person in image {i} ({c['look']})" for i, (c, _p) in enumerate(refs))
     head = (f"Exactly {n} different {'person' if n == 1 else 'people'} in the picture, each appearing only once, "
             f"no extra people. {who}. Keep each one's face, body shape and colours exactly as in their picture")
-    parts = [head, scene["visual"], "full head and face visible", story.get("style", ""), DRAWN_HINT, NEGATIVE_HINT]
+    parts = [head, scene["visual"], "seen from behind, back of the head" if is_back_view(scene) else "full head and face visible", story.get("style", ""), DRAWN_HINT, NEGATIVE_HINT]
     return ". ".join(p for p in parts if p)[:2000]
 
 

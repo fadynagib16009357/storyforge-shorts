@@ -178,10 +178,16 @@ VISUAL_STYLES = {
               "egg-shaped heads (no face, no eyes, no mouth), visible round ball joints at shoulders, elbows, hips "
               "and knees, simple soft shading, plain warm beige background, the worked muscles shaded bright red, "
               "clear uncluttered composition, educational fitness illustration, no text, no logos",
+    # Owner 2026-12-11: test look "anime anatomy" (black-and-white ink drawing, the named muscle glowing purple),
+    # used with the reference sheet assets/characters/anatomy-guy. Replaces the profile style.
+    "anime_anatomy": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey "
+                     "shading, white skin with grey shading, plain dark navy-black background, the named muscle "
+                     "filled with soft glowing purple-violet colour, everything else black and white except the dark "
+                     "green shorts, educational fitness illustration, no text, no logos",
 }
 
 # Visual styles that replace the profile's own look instead of being added in front of it
-REPLACE_STYLES = {"wooden"}
+REPLACE_STYLES = {"wooden", "anime_anatomy"}
 
 # Kokoro-82M voices (Apache-2.0). Only English voices are offered for now.
 VOICES = {
