@@ -48,9 +48,9 @@ SCENES = [
      "text": "Under the surface, your deep core wraps your spine like a belt, "
              "your glutes lock your hips, and your shoulders hold it all up.",
      "fx": [{"type": "callouts", "items": [
-         {"text": "Deep core", "at": "core", "x": 0.53, "y": 0.50, "lx": 0.50, "ly": 0.84},
-         {"text": "Glutes", "at": "glutes", "x": 0.63, "y": 0.47, "lx": 0.80, "ly": 0.26},
-         {"text": "Shoulders", "at": "shoulders", "x": 0.39, "y": 0.39, "lx": 0.20, "ly": 0.26}]}]},
+         {"text": "Deep core", "at": "core", "x": 0.51, "y": 0.49, "lx": 0.50, "ly": 0.84},
+         {"text": "Glutes", "at": "glutes", "x": 0.565, "y": 0.46, "lx": 0.78, "ly": 0.26},
+         {"text": "Shoulders", "at": "shoulders", "x": 0.415, "y": 0.43, "lx": 0.22, "ly": 0.26}]}]},
     {"label": "STAY TILL THE END", "image": "hourglass", "place": "right",
      "text": "But the last part changes how you plank.",
      "fx": [{"type": "headline", "kicker": "Stay till the end", "text": "The last part changes how you plank",
