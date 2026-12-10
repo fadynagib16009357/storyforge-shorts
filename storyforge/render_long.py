@@ -95,7 +95,8 @@ def render_long(plan, scene_images, timing, wav_path, ass_path, out_path, total,
            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
            "-t", f"{total:.3f}", "-movflags", "+faststart", str(out_path)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    xfade, nframes, si = 0.6, int(math.ceil(total * fps)), 0
+    # hard cuts for character stories: a crossfade between two drawings of the same people looks like a ghosting glitch
+    xfade, nframes, si = (0.0 if plan.get("hard_cuts") else 0.6), int(math.ceil(total * fps)), 0
     last_key, last_bytes = None, None
     try:
         for f in range(nframes):

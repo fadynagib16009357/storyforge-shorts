@@ -52,6 +52,8 @@ def generate(story, scene_index, out_path, allow_local=None):
         return _placeholder(story, scene_index, out_path)
     if config.CF_API_TOKEN and not state.paused_until("cloudflare"):
         try:
+            if _scene_refs(story, scene):
+                return _cloudflare_refs(story, scene, out_path)
             return _cloudflare(story, scene, out_path)
         except QuotaExhausted:
             pass  # fall through to the local model
@@ -99,6 +101,80 @@ def soften_scene(scene, level):
     else:
         sc["visual"] = f"the figure standing in a neutral pose, muscles softly glowing, {SAFE_HINT}"
     return sc
+
+
+def _scene_refs(story, scene):
+    """[(character, path)] for the scene's characters that have an approved reference picture (max 3)."""
+    refs = story.get("char_refs") or {}
+    chars = {c["id"]: c for c in story.get("characters", [])}
+    out = []
+    for cid in scene.get("chars", []) or []:
+        path = refs.get(cid)
+        if path and cid in chars and (config.ROOT / path).exists():
+            out.append((chars[cid], config.ROOT / path))
+    return out[:3]
+
+
+def ref_prompt(story, scene, refs):
+    names = ", ".join(f"image {i} is {c['name']}" for i, (c, _p) in enumerate(refs))
+    bodies = "; ".join(f"{c['name']}: {c['look']}" for c, _p in refs)
+    n = len(refs)
+    count = f"exactly {n} {'person' if n == 1 else 'people'} in the picture, only the characters named"
+    parts = [f"{names}. Draw the same characters, keeping each face, body shape and colours exactly as in their picture",
+             scene["visual"], f"Body types — {bodies}", count, story.get("style", ""), DRAWN_HINT, NEGATIVE_HINT]
+    return ". ".join(p for p in parts if p)[:2000]
+
+
+def _cloudflare_refs(story, scene, out_path):
+    try:
+        return _cloudflare_refs_once(story, scene, out_path)
+    except RuntimeError as e:
+        if "nsfw" not in str(e).lower():
+            raise
+    try:
+        return _cloudflare_refs_once(story, soften_scene(scene, 1), out_path)
+    except RuntimeError as e:
+        if "nsfw" not in str(e).lower():
+            raise
+    return _cloudflare_refs_once(story, soften_scene(scene, 2), out_path)
+
+
+def _cloudflare_refs_once(story, scene, out_path):
+    refs = _scene_refs(story, scene)
+    until = state.paused_until("cloudflare")
+    if until:
+        raise QuotaExhausted("cloudflare", until, "still paused")
+    w, h = story.get("ref_size") or (1280, 720)
+    url = f"https://api.cloudflare.com/client/v4/accounts/{config.CF_ACCOUNT_ID}/ai/run/{config.CF_REF_MODEL}"
+    form = {"prompt": (None, ref_prompt(story, scene, refs)), "width": (None, str(w)), "height": (None, str(h)),
+            "seed": (None, str(story_seed(story) % 2_000_000_000))}
+    for i, (_c, path) in enumerate(refs):
+        im = Image.open(path).convert("RGB")
+        im.thumbnail((500, 500))  # FLUX.2 klein: every input image must be smaller than 512x512
+        buf = io.BytesIO()
+        im.save(buf, "PNG")
+        form[f"input_image_{i}"] = (f"ref{i}.png", buf.getvalue(), "image/png")
+    body = ""
+    for attempt in range(3):
+        r = requests.post(url, headers={"Authorization": f"Bearer {config.CF_API_TOKEN}"}, files=form, timeout=180)
+        body = r.text
+        low = body.lower()
+        if r.status_code == 429 or (r.status_code >= 400 and ("4006" in body or "free allocation" in low or "neurons" in low)):
+            reset = next_midnight_utc()
+            state.pause("cloudflare", reset, body)
+            raise QuotaExhausted("cloudflare", reset, "daily free neurons used")
+        if r.status_code >= 500:
+            continue
+        if r.status_code >= 400:
+            raise RuntimeError(f"Cloudflare {r.status_code}: {body[:400]}")
+        b64 = (r.json().get("result") or {}).get("image")
+        if not b64:
+            raise RuntimeError(f"No image returned: {body[:300]}")
+        Image.open(io.BytesIO(base64.b64decode(b64))).convert("RGB").save(out_path, quality=95)
+        state.count_usage("cloudflare_images")
+        state.count_usage("cloudflare_ref_images")
+        return out_path
+    raise RuntimeError(f"Cloudflare reference image generation failed: {body[:300]}")
 
 
 def _cloudflare(story, scene, out_path):

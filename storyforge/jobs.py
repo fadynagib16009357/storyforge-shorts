@@ -264,9 +264,10 @@ def apply_copy_look(c, look):
 
 
 def apply_plan_patch(job, patch):
-    """patch: {"style", "style_extra", "characters", "visuals": {"/path/to/scene": [visual, environment]}}."""
+    """patch: {"style", "style_extra", "characters", "char_refs": {id: repo path}, "hard_cuts",
+    "visuals": {"/path/to/scene": [visual, environment]}}."""
     plan = job["plan"]
-    for k in ("style", "style_extra", "characters"):
+    for k in ("style", "style_extra", "characters", "char_refs", "hard_cuts"):
         if k in patch:
             plan[k] = patch[k]
     n = 0
@@ -753,7 +754,10 @@ def pseudo_story(job, scenes, suffix="", vertical=False):
     return {"id": job["id"] + suffix, "scenes": scenes, "characters": plan["characters"], "style": plan["style"],
             "framing": ("single coherent scene, main subject centered with headroom, vertical-friendly composition"
                         if vertical else "cinematic widescreen composition, clear main subject, lower third uncluttered"),
-            "local_size": (512, 896) if vertical else (768, 768)}
+            "local_size": (512, 896) if vertical else (768, 768),
+            # owner 2026-12-10: recurring characters drawn from approved reference pictures (FLUX.2 klein)
+            "char_refs": plan.get("char_refs") or {},
+            "ref_size": (576, 1024) if vertical else (1280, 720)}
 
 
 def _time_left(deadline):
