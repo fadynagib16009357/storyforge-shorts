@@ -562,6 +562,8 @@ def handle_request(req):
             log(job, "redo requested from publish: re-made videos go up as new uploads")
         if frm == "images" and req.get("only_images"):  # owner: re-draw just these long-video pictures (+ "thumb")
             job["redraw_images"] = list(req["only_images"])
+            if req.get("reset_map"):  # e.g. character stories now get one picture per scene: keep the pictures that still fit
+                job["plan"].pop("img_map", None)
         elif frm == "images":
             job["wipe_images"] = True
             job["plan"].pop("img_map", None)
@@ -843,7 +845,7 @@ def stage_images(job, deadline):
         (wd / "img" / name).unlink(missing_ok=True)
     must = [i for i, s in enumerate(scenes) if s.get("ref") or s.get("chart")]
     if scenes:
-        job["plan"]["img_map"] = imap = job["plan"].get("img_map") or image_map(len(scenes), config.MAX_IMAGES_LONG, must[:16])
+        job["plan"]["img_map"] = imap = job["plan"].get("img_map") or image_map(len(scenes), min(len(scenes), 120) if job["plan"].get("char_refs") else config.MAX_IMAGES_LONG, must[:16])
     else:
         job["plan"]["img_map"] = imap = []
     story = pseudo_story(job, scenes)

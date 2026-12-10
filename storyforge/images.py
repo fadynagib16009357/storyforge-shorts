@@ -28,11 +28,23 @@ DRAWN_HINT = ("clean 2D cartoon illustration, consistent character design, corre
               "normal well-drawn hands and feet, only the characters named in the scene")
 
 
+_PEOPLE_CLAUSE = re.compile(r"\b(?:face|faces|shorts|sneakers|man|men|people|person|character|characters)\b", re.I)
+
+
+def _style_for(story, scene):
+    """Drawn character stories: a scene without characters (an object, a diagram) must not inherit the people
+    words of the style, or the model invents random people."""
+    style = story.get("style", "cinematic film still, dramatic lighting, 35mm")
+    if scene.get("chars") or not _DRAWN.search(style):
+        return style
+    return ", ".join(c.strip() for c in style.split(",") if not _PEOPLE_CLAUSE.search(c))
+
+
 def build_prompt(story, scene):
     looks = {c["id"]: f'{c["name"]}: {c["look"]}' for c in story.get("characters", [])}
     people = "; ".join(looks[c] for c in scene.get("chars", []) if c in looks)
     parts = [
-        story.get("style", "cinematic film still, dramatic lighting, 35mm"),
+        _style_for(story, scene),
         scene["visual"],
         f"Characters — {people}" if people else "",
         story.get("framing", "single coherent scene, main subject centered in frame with headroom, vertical-friendly composition"),
