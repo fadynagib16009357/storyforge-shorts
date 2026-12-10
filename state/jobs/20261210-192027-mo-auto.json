@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-10T19:20:27+00:00",
  "status": "running",
- "stage": "images",
- "progress": 34,
- "detail": "Generating images: 40/61",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-10T19:20:27+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-10T19:37:48+00:00] topic chosen automatically: How Polaroid Ignored Digital Photography and Went Bankrupt",
-  "[2026-12-10T19:41:36+00:00] plan ready: 'How Trent Reznor Built And Lost Nothing Records', 7 chapters, 75 scenes, 1408 words, 1 Shorts"
+  "[2026-12-10T19:41:36+00:00] plan ready: 'How Trent Reznor Built And Lost Nothing Records', 7 chapters, 75 scenes, 1408 words, 1 Shorts",
+  "[2026-12-10T19:43:26+00:00] 61 images ready",
+  "[2026-12-10T19:47:43+00:00] narration: 12.3 min at speed 1.00, 1408 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "862014543"
+  "work": "862039369"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T19:42:50+00:00",
+ "updated": "2026-12-10T19:47:48+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Trent Reznor Built And Lost Nothing Records",
@@ -1208,5 +1210,6 @@
    72,
    74
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
