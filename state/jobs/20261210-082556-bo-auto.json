@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-10T08:25:56+00:00",
  "status": "running",
- "stage": "images",
- "progress": 34,
- "detail": "Generating images: 40/63",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -31,16 +31,18 @@
   "[2026-12-10T08:25:56+00:00] job created for body-decoded: auto (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-10T08:27:46+00:00] topic chosen automatically: What Happens to Your Body If You Drink 3 Liters Water Daily",
   "[2026-12-10T08:38:44+00:00] Short 3 skipped: 61 words / 6 scenes",
-  "[2026-12-10T08:38:44+00:00] plan ready: 'What Drinking 3 Liters of Water Daily Actually Does to Your Body', 7 chapters, 77 scenes, 1249 words, 2 Shorts"
+  "[2026-12-10T08:38:44+00:00] plan ready: 'What Drinking 3 Liters of Water Daily Actually Does to Your Body', 7 chapters, 77 scenes, 1249 words, 2 Shorts",
+  "[2026-12-10T08:41:08+00:00] 63 images ready",
+  "[2026-12-10T08:46:08+00:00] narration: 9.9 min at speed 1.00, 1249 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "859440052"
+  "work": "859468322"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-10T08:40:01+00:00",
+ "updated": "2026-12-10T08:46:14+00:00",
  "topic_auto": true,
  "plan": {
   "title": "What Drinking 3 Liters of Water Daily Actually Does to Your Body",
@@ -1716,5 +1718,6 @@
    "long_021.jpg",
    "long_028.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
