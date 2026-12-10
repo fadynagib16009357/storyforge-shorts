@@ -19,12 +19,16 @@
  "also_upload": "",
  "created": "2026-12-08T13:54:22+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "9 Shorts already published today; the next one goes out Thu 14:00 UTC",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/wjMqK8KSSjc/edit → 'Related video' → choose “Gym vs Calisthenics: Which Builds More Muscle?” (https://youtu.be/Wv74fy8zOuY) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/pm8MU1GE2Pc/edit → 'Related video' → choose “Gym vs Calisthenics: Which Builds More Muscle?” (https://youtu.be/Wv74fy8zOuY) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/EIRffdfKsII/edit → 'Related video' → choose “Gym vs Calisthenics: Which Builds More Muscle?” (https://youtu.be/Wv74fy8zOuY) → Save."
+ ],
  "log": [
   "[2026-12-08T13:54:22+00:00] job created for body-decoded: Gym vs Calisthenics: Which Builds More Muscle? (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-08T23:45:48+00:00] using the hand-written production plan 'Gym vs Calisthenics: Which Builds More Muscle?' (seed)",
@@ -40,7 +44,14 @@
   "[2026-12-09T00:19:32+00:00] quality checks passed",
   "[2026-12-09T00:19:34+00:00] Waiting for the free youtube quota (resets 2026-12-09 08:05 UTC)",
   "[2026-12-09T08:18:14+00:00] restored saved work files from the previous run",
-  "[2026-12-09T08:18:25+00:00] long video uploaded: https://youtu.be/Wv74fy8zOuY (public)"
+  "[2026-12-09T08:18:25+00:00] long video uploaded: https://youtu.be/Wv74fy8zOuY (public)",
+  "[2026-12-10T19:26:58+00:00] restored saved work files from the previous run",
+  "[2026-12-10T19:27:04+00:00] Short 1 uploaded: https://youtube.com/shorts/wjMqK8KSSjc (public). Related video: manual_required",
+  "[2026-12-10T19:27:04+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/wjMqK8KSSjc/edit → 'Related video' → choose “Gym vs Calisthenics: Which Builds More Muscle?” (https://youtu.be/Wv74fy8zOuY) → Save.",
+  "[2026-12-10T19:27:10+00:00] Short 2 uploaded: https://youtube.com/shorts/pm8MU1GE2Pc (public). Related video: manual_required",
+  "[2026-12-10T19:27:10+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/pm8MU1GE2Pc/edit → 'Related video' → choose “Gym vs Calisthenics: Which Builds More Muscle?” (https://youtu.be/Wv74fy8zOuY) → Save.",
+  "[2026-12-10T19:27:15+00:00] Short 3 uploaded: https://youtube.com/shorts/EIRffdfKsII (public). Related video: manual_required",
+  "[2026-12-10T19:27:15+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/EIRffdfKsII/edit → 'Related video' → choose “Gym vs Calisthenics: Which Builds More Muscle?” (https://youtu.be/Wv74fy8zOuY) → Save."
  ],
  "assets": {
   "shorts": [
@@ -78,7 +89,71 @@
   }
  },
  "youtube": {
-  "shorts": [],
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "wjMqK8KSSjc",
+    "url": "https://youtube.com/shorts/wjMqK8KSSjc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T19:27:03+00:00",
+    "title": "Push-Ups Built as Much Chest as Bench Press",
+    "related": {
+     "status": "manual_required",
+     "short_id": "wjMqK8KSSjc",
+     "long_id": "Wv74fy8zOuY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/wjMqK8KSSjc/edit → 'Related video' → choose “Gym vs Calisthenics: Which Builds More Muscle?” (https://youtu.be/Wv74fy8zOuY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgwT7H92MpAjI6iHUHR4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": true
+   },
+   {
+    "n": 2,
+    "video_id": "pm8MU1GE2Pc",
+    "url": "https://youtube.com/shorts/pm8MU1GE2Pc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T19:27:09+00:00",
+    "title": "Heavy vs Light Weights: Which Makes You Stronger?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "pm8MU1GE2Pc",
+     "long_id": "Wv74fy8zOuY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/pm8MU1GE2Pc/edit → 'Related video' → choose “Gym vs Calisthenics: Which Builds More Muscle?” (https://youtu.be/Wv74fy8zOuY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgxKKsUpTmubDgGTXSN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "EIRffdfKsII",
+    "url": "https://youtube.com/shorts/EIRffdfKsII",
+    "privacy": "public",
+    "uploaded_at": "2026-12-10T19:27:14+00:00",
+    "title": "Why Air Squats Stop Building Your Legs",
+    "related": {
+     "status": "manual_required",
+     "short_id": "EIRffdfKsII",
+     "long_id": "Wv74fy8zOuY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/EIRffdfKsII/edit → 'Related video' → choose “Gym vs Calisthenics: Which Builds More Muscle?” (https://youtu.be/Wv74fy8zOuY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgzyV47f5Bmag1DQizJ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
   "long": {
    "video_id": "Wv74fy8zOuY",
    "url": "https://youtu.be/Wv74fy8zOuY",
@@ -89,10 +164,12 @@
    "playlist": "Muscle Science",
    "comment_id": "UgxdX97OpZgAnYd4h9F4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "skipped to save YouTube quota (burned-in captions)"
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "processed",
+   "views": 30
   }
  },
- "updated": "2026-12-09T08:18:28+00:00",
+ "updated": "2026-12-10T19:27:17+00:00",
  "plan": {
   "title": "Gym vs Calisthenics: Which Builds More Muscle?",
   "logline": "A round-by-round fight between gym lifting and bodyweight training, showing that muscle growth is a tie when sets are hard and progressed, heavy loads win for max strength and legs, and calisthenics wins on cost and convenience.",
@@ -1730,5 +1807,5 @@
    }
   ]
  },
- "retry_after": "2026-12-10T14:00:00+00:00"
+ "verify_tries": 1
 }
