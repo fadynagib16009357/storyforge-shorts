@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-10T04:27:51+00:00
+Updated: 2026-12-10T04:29:19+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **100 Squats a Day for 30 Days: What Really Happens to Your Body** — waiting · verify · 97% — YouTube is still processing 1 video(s)
+- **100 Squats a Day for 30 Days: What Really Happens to Your Body** — done · done · 100% — Finished
 - **Chest day mistakes** — done · done · 100% — Finished
 - **How Domino's Survived Its Worst Pizza Crisis With Radical Honesty** — done · done · 100% — Finished — see the related-video step for each Short
 - **How IKEA's Store Maze Psychologically Forces You to Spend Money** — done · done · 100% — Finished — see the related-video step for each Short
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-10T04:27:51+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-10T04:29:19+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

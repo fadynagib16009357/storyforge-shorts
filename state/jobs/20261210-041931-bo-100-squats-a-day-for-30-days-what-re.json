@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-10T04:19:31+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -41,7 +41,9 @@
   "[2026-12-10T04:27:39+00:00] thumbnail ready",
   "[2026-12-10T04:27:43+00:00] quality checks passed",
   "[2026-12-10T04:27:47+00:00] long video uploaded: https://youtu.be/8FanA5VXQn8 (public)",
-  "[2026-12-10T04:29:16+00:00] restored saved work files from the previous run"
+  "[2026-12-10T04:29:16+00:00] restored saved work files from the previous run",
+  "[2026-12-10T04:29:19+00:00] publishing verified: 8FanA5VXQn8=public",
+  "[2026-12-10T04:29:19+00:00] job finished"
  ],
  "assets": {
   "shorts": [],
@@ -66,11 +68,11 @@
    "comment_id": "UgySJKI7ZlAP5WIk7wV4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-10T04:29:16+00:00",
+ "updated": "2026-12-10T04:29:19+00:00",
  "plan": {
   "title": "100 Squats a Day for 30 Days: What Really Happens",
   "logline": "Discover the exact physiological adaptations, muscular mechanics, and cognitive demands of committing to 100 squats a day for a month.",
@@ -785,5 +787,5 @@
   },
   "shorts": []
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
