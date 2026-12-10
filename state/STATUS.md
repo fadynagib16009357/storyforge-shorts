@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-10T00:10:10+00:00
+Updated: 2026-12-10T00:13:05+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -25,7 +25,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 - **How Domino's Survived Its Worst Pizza Crisis With Radical Honesty** — done · done · 100% — Finished — see the related-video step for each Short
 - **How IKEA's Store Maze Psychologically Forces You to Spend Money** — done · done · 100% — Finished — see the related-video step for each Short
-- **Why Are Woody's Arms So Small? Woody vs Ink vs Volt** — retrying · images · 34% — 'images' failed; retrying in the next run
+- **Why Are Woody's Arms So Small? Woody vs Ink vs Volt** — retrying · images · 43% — 'images' failed; retrying in the next run
 - **How to Build a V-Taper: Wider Lats, Bigger Side Delts and Losing Fat So It Shows** — done · done · 100% — Finished — see the related-video step for each Short
 - **What happens to your body if you walk 10,000 steps every day (30 days and beyond)** — waiting · publish · 90% — 9 Shorts already published today; the next one goes out Thu 14:00 UTC
 - **Intermittent fasting vs eating less (daily calorie restriction)** — done · done · 100% — Finished — see the related-video step for each Short
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-10T00:10:10+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-10T00:13:05+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
