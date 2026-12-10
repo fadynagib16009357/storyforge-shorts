@@ -48,9 +48,9 @@ SCENES = [
      "text": "Under the surface, your deep core wraps your spine like a belt, "
              "your glutes lock your hips, and your shoulders hold it all up.",
      "fx": [{"type": "callouts", "items": [
-         {"text": "Deep core", "at": "core", "x": 0.50, "y": 0.58, "lx": 0.56, "ly": 0.86},
-         {"text": "Glutes", "at": "glutes", "x": 0.66, "y": 0.48, "lx": 0.80, "ly": 0.30},
-         {"text": "Shoulders", "at": "shoulders", "x": 0.33, "y": 0.47, "lx": 0.20, "ly": 0.28}]}]},
+         {"text": "Deep core", "at": "core", "x": 0.50, "y": 0.52, "lx": 0.54, "ly": 0.84},
+         {"text": "Glutes", "at": "glutes", "x": 0.41, "y": 0.45, "lx": 0.24, "ly": 0.24},
+         {"text": "Shoulders", "at": "shoulders", "x": 0.63, "y": 0.46, "lx": 0.78, "ly": 0.24}]}]},
     {"label": "STAY TILL THE END", "image": "hourglass", "place": "right",
      "text": "But the last part changes how you plank.",
      "fx": [{"type": "headline", "kicker": "Stay till the end", "text": "The last part changes how you plank",
@@ -78,7 +78,7 @@ def render_sample():
     clips, built, timings, t = [], [], [], 0.0
     for sc in SCENES:
         a, words = tts.synth_line(sc["text"], voice, 1.0)
-        dur = lead + len(a) / tts.SR + tail
+        dur = lead + len(a) / tts.SR + (tail if sc is not SCENES[-1] else 1.6)
         scene = dict(sc, image=str(OUT / f"{sc['image']}.png") if sc.get("image") else None)
         built.append(motion.build_scene(scene, words, lead, dur))
         timings.append((t, t + dur))

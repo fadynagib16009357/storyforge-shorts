@@ -174,7 +174,7 @@ class Cards:
             f1, f2 = font(54, "ExtraBold"), font(24, "Medium")
             d.text(((250 - f1.getlength(it["title"])) / 2, 34), it["title"], font=f1, fill=WHITE)
             sub = it.get("sub", "")
-            d.text(((250 - f2.getlength(sub)) / 2, 108), sub, font=f2, fill=(220, 220, 220) if not gold else (60, 48, 10))
+            d.text(((250 - f2.getlength(sub)) / 2, 108), sub, font=f2, fill=(225, 225, 235) if not gold else (250, 236, 190))
             self.cards.append(box)
             self.times.append(it.get("_t", 0))
         self.y = y
