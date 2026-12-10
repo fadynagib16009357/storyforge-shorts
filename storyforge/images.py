@@ -279,7 +279,16 @@ def _cloudflare(story, scene, out_path):
     except RuntimeError as e:
         if "nsfw" not in str(e).lower():
             raise
-    return _cloudflare_once(story, soften_scene(scene, 2), out_path)
+    try:
+        return _cloudflare_once(story, soften_scene(scene, 2), out_path)
+    except RuntimeError as e:
+        if "nsfw" not in str(e).lower():
+            raise
+    # owner 2026-12-11: the filter can react to the style line itself; last resort, a plain diagram without it
+    print(f"safety filter refused every wording; using a plain anatomy diagram instead: {scene.get('visual', '')[:80]}")
+    plain = dict(story, style="clean educational anatomy diagram illustration, dark background", characters=[])
+    return _cloudflare_once(plain, {"visual": "abstract diagram of glowing purple muscle fibres, no person", "chars": []},
+                            out_path)
 
 
 def _cloudflare_once(story, scene, out_path, model=None, size=None):

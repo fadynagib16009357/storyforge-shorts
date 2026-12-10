@@ -181,7 +181,7 @@ VISUAL_STYLES = {
     # Owner 2026-12-11: test look "anime anatomy" (black-and-white ink drawing, the named muscle glowing purple),
     # used with the reference sheet assets/characters/anatomy-guy. Replaces the profile style.
     "anime_anatomy": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey "
-                     "shading, white skin with grey shading, plain dark navy-black background, the named muscle "
+                     "shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle "
                      "filled with soft glowing purple-violet colour, everything else black and white except the dark "
                      "green shorts, educational fitness illustration, no text, no logos",
 }
