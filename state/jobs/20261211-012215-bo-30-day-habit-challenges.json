@@ -19,20 +19,1133 @@
  "also_upload": "",
  "created": "2026-12-11T01:22:15+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "images",
+ "progress": 39,
+ "detail": "Generating images: 24/30",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-11T01:22:15+00:00] job created for body-decoded: 30-day habit challenges (fitness, no long min, 6 Shorts, publish=hold)"
+  "[2026-12-11T01:22:15+00:00] job created for body-decoded: 30-day habit challenges (fitness, no long min, 6 Shorts, publish=hold)",
+  "[2026-12-11T01:22:17+00:00] using the hand-written production plan '30-Day Challenges' (seed)",
+  "[2026-12-11T01:22:17+00:00] plan ready: '30-Day Challenges', 0 chapters, 0 scenes, 0 words, 6 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "863151367"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T01:22:15+00:00"
+ "updated": "2026-12-11T01:23:58+00:00",
+ "plan": {
+  "title": "30-Day Challenges",
+  "logline": "Six everyday habits, 30 days each, with what research actually shows.",
+  "source": "published research",
+  "characters": [
+   {
+    "id": "man",
+    "name": "The man",
+    "look": "young man with an everyday build, short messy dark hair, plain dark green athletic shorts, barefoot, black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "side",
+    "name": "The man",
+    "look": "young man with an everyday build, short messy dark hair, plain dark green athletic shorts, barefoot, black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "squat",
+    "name": "The man",
+    "look": "athletic young man, short messy dark hair, plain dark green athletic shorts, barefoot, black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "athlete",
+    "name": "The man",
+    "look": "athletic muscular young man, short messy dark hair, plain dark green athletic shorts, barefoot, black-and-white anime ink style with grey shading"
+   }
+  ],
+  "char_refs": {
+   "man": {
+    "default": "assets/characters/anatomy-guy/average.png",
+    "back": "assets/characters/anatomy-guy/average-back.jpg"
+   },
+   "side": {
+    "default": "assets/characters/anatomy-guy/average-side.jpg",
+    "back": "assets/characters/anatomy-guy/average-back.jpg"
+   },
+   "squat": {
+    "default": "assets/characters/anatomy-guy/trained-squat.jpg"
+   },
+   "athlete": {
+    "default": "assets/characters/anatomy-guy/trained.png",
+    "back": "assets/characters/anatomy-guy/trained-back.jpg"
+   }
+  },
+  "chapters": [],
+  "sources": [
+   {
+    "title": "Edwards et al. 2023, exercise training and resting blood pressure, BJSM",
+    "url": "https://bjsm.bmj.com/content/bjsports/57/20/1317.full.pdf"
+   },
+   {
+    "title": "Post-meal exercise and glucose, systematic review and meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36715875/"
+   },
+   {
+    "title": "Buffey et al. 2022, walking breaks and blood sugar",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35147898/"
+   },
+   {
+    "title": "Mehta et al. 2018, one month without alcohol, BMJ Open",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29730627/"
+   },
+   {
+    "title": "Allison et al., brief intense stair climbing and fitness",
+    "url": "https://experts.mcmaster.ca/scholarly-works/1339686"
+   },
+   {
+    "title": "Jump rope training meta-analysis 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36121177/"
+   },
+   {
+    "title": "Jump training and bone density meta-analysis",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38305252/"
+   },
+   {
+    "title": "Aerobic exercise adaptations, StatPearls",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK572066/"
+   },
+   {
+    "title": "Endurance training and blood volume, 6-week study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26282186/"
+   },
+   {
+    "title": "Training, mitochondria and capillaries, meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11787188/"
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Do Cardio for 30 Days and This Happens",
+    "scenes": [
+     {
+      "text": "Do cardio for thirty days and your heart changes.",
+      "visual": "the man jogging, front view, a bright purple glow over his heart, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "heart"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Day one feels terrible. Your lungs want a lawyer.",
+      "visual": "the man bent over with hands on knees, out of breath, side view, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Within weeks, your body can start carrying more blood.",
+      "visual": "the man jogging, side view, soft purple glow across the chest, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "more blood"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "More blood means your heart can push more with every beat.",
+      "visual": "the man front view, waist up, heart glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "every beat"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Your muscles also grow more tiny blood vessels.",
+      "visual": "the man running, side view, leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "blood vessels"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "And they build more mitochondria, the little engines inside your cells.",
+      "visual": "the man running, front view, thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "mitochondria"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "So the same jog starts to feel easier.",
+      "visual": "the man jogging with a relaxed face, front view, full body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "easier"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "How fast depends on where you start and how often you go.",
+      "visual": "the man standing ready to run, side view, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Start easy. Chest pain or dizziness means stop and see a doctor.",
+      "visual": "the man standing still, front view, one hand on his chest, serious, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the athletic man standing proud, front view, full body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_down",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "Do Cardio for 30 Days and This Happens",
+     "titles": [
+      "Do Cardio for 30 Days and This Happens"
+     ],
+     "best": 0,
+     "hook_line": "Do cardio for thirty days and your heart changes.",
+     "screen_hook": "30 days of cardio",
+     "hashtags": [
+      "#Shorts",
+      "#fitness",
+      "#cardio"
+     ]
+    },
+    "img_keys": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "Walk After Meals for 30 Days and This Happens",
+    "scenes": [
+     {
+      "text": "That nap after lunch? Your blood sugar has other plans.",
+      "visual": "the man sitting slumped on a chair after a meal, side view, sleepy, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "You eat, and sugar floods into your blood.",
+      "visual": "the man front view, waist up, stomach glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "sugar"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Sit still, and it climbs higher before your body clears it.",
+      "visual": "the man sitting on a chair, front view, torso glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Now stand up and walk. Your leg muscles start pulling sugar in.",
+      "visual": "the man walking, side view, mid step, leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "leg muscles"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Research found even two to five minutes of easy walking helps.",
+      "visual": "the man walking calmly, side view, full body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "two to five"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Walking after the meal beat exercising before it.",
+      "visual": "the man walking, front view, full body, calves glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "after"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Those studies measured single days, not a whole month.",
+      "visual": "the man standing, front view, one hand on his chin, thinking, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "So thirty days means giving your body that help after every meal.",
+      "visual": "the man walking forward confidently, front view, legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "No gym. No sweat. Just get up from the table.",
+      "visual": "the man standing up from a chair, side view, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the athletic man standing proud, front view, full body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "Walk After Meals for 30 Days and This Happens",
+     "titles": [
+      "Walk After Meals for 30 Days and This Happens"
+     ],
+     "best": 0,
+     "hook_line": "That nap after lunch? Your blood sugar has other plans.",
+     "screen_hook": "Walk after eating?",
+     "hashtags": [
+      "#Shorts",
+      "#fitness",
+      "#walking"
+     ]
+    },
+    "img_keys": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "n": 3,
+    "angle": "Quit Alcohol for 30 Days and This Happens",
+    "scenes": [
+     {
+      "text": "One month without a drink. Guess what moved first?",
+      "visual": "the man front view, waist up, holding a glass of water, curious face, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Researchers followed people who usually drank more than the health guidelines.",
+      "visual": "the man standing, front view, full body, neutral, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Ninety four of them stopped for one month.",
+      "visual": "the man front view, waist up, arms crossed, calm, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "one month"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Their insulin resistance score fell by about a quarter.",
+      "visual": "the man front view, torso with a soft purple glow over the abdomen, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "quarter"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Blood pressure dropped too, by around six percent.",
+      "visual": "the man front view, waist up, purple glow over his heart, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "six percent"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "And on average they lost a little weight.",
+      "visual": "the man side view, standing, hand on his stomach, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "One catch: people chose to quit, so it was not a randomized trial.",
+      "visual": "the man front view, one hand raised, honest expression, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "catch"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Drinking heavily every day? Don't stop suddenly without a doctor. That can be dangerous.",
+      "visual": "the man front view, waist up, serious face, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "doctor"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Otherwise, your Friday self can survive thirty days.",
+      "visual": "the man front view, smiling slightly, holding a glass of water, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the athletic man standing proud, front view, full body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "Quit Alcohol for 30 Days and This Happens",
+     "titles": [
+      "Quit Alcohol for 30 Days and This Happens"
+     ],
+     "best": 0,
+     "hook_line": "One month without a drink. Guess what moved first?",
+     "screen_hook": "30 days, no alcohol",
+     "hashtags": [
+      "#Shorts",
+      "#fitness",
+      "#sober"
+     ]
+    },
+    "img_keys": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "n": 4,
+    "angle": "Take the Stairs for 30 Days and This Happens",
+    "scenes": [
+     {
+      "text": "One flight of stairs and you're breathing like a dragon?",
+      "visual": "the man at the bottom of a staircase, side view, out of breath, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Your heart and lungs just told on you.",
+      "visual": "the man front view, waist up, chest and lungs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "lungs"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Here's the good news. Stairs train exactly that.",
+      "visual": "the man climbing stairs, side view, legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "In one study, inactive young women climbed hard for twenty seconds, three times.",
+      "visual": "the man climbing stairs quickly, side view, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "twenty seconds"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "They did it three days a week, for six weeks.",
+      "visual": "the man climbing stairs, back view, calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Their peak fitness rose about twelve percent.",
+      "visual": "the man at the top of a staircase, front view, standing tall, chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "twelve percent"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "It was a small study, but a very cheap experiment for you.",
+      "visual": "the man front view, shrugging with a slight smile, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Start slow, use the rail, and stop if your chest hurts.",
+      "visual": "the man walking up stairs slowly holding a handrail, side view, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Thirty days. Skip the lift. Meet your new lungs.",
+      "visual": "the man climbing the last step, front view, confident, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the athletic man standing proud, front view, full body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "Take the Stairs for 30 Days and This Happens",
+     "titles": [
+      "Take the Stairs for 30 Days and This Happens"
+     ],
+     "best": 0,
+     "hook_line": "One flight of stairs and you're breathing like a dragon?",
+     "screen_hook": "Take the stairs?",
+     "hashtags": [
+      "#Shorts",
+      "#fitness",
+      "#cardio"
+     ]
+    },
+    "img_keys": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "n": 5,
+    "angle": "Jump Rope for 30 Days and This Happens",
+    "scenes": [
+     {
+      "text": "A cheap rope can humble you in forty seconds.",
+      "visual": "the man jumping rope, front view, feet just off the floor, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Calves burn first. Then your lungs file a complaint.",
+      "visual": "the man jumping rope, side view, calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "A review of jump rope programs looked mostly at young people.",
+      "visual": "the man holding a jump rope, front view, full body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Resting heart rate and endurance improved.",
+      "visual": "the man front view, waist up, purple glow over his heart, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "endurance"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "So did jumping, sprinting and strength.",
+      "visual": "the man jumping rope, front view, legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Those programs lasted six to forty weeks, so thirty days is only the start.",
+      "visual": "the man resting, holding the rope, side view, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "start"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Jumping also loads your bones, though bone changes take months.",
+      "visual": "the man landing softly on the balls of his feet, side view, shins glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "side"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "bones"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Land softly, keep jumps small, and rest if your shins ache.",
+      "visual": "close view of the man's lower legs and feet jumping a small hop, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Thirty days. One rope. Zero machines.",
+      "visual": "the man spinning a jump rope, front view, focused face, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the athletic man standing proud, front view, full body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_down",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "Jump Rope for 30 Days and This Happens",
+     "titles": [
+      "Jump Rope for 30 Days and This Happens"
+     ],
+     "best": 0,
+     "hook_line": "A cheap rope can humble you in forty seconds.",
+     "screen_hook": "30 days of jump rope",
+     "hashtags": [
+      "#Shorts",
+      "#fitness",
+      "#jumprope"
+     ]
+    },
+    "img_keys": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "n": 6,
+    "angle": "Do Wall Sits for 30 Days and This Happens",
+    "scenes": [
+     {
+      "text": "Your legs will hate this. Your blood pressure won't.",
+      "visual": "the man sitting in a wall sit with his back flat against a wall, side view, thighs level, thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "squat"
+      ],
+      "camera": "pan_down",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "A wall sit looks like doing nothing. Back on the wall, knees bent, hold.",
+      "visual": "the man in a wall sit against a plain wall, side view, full body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "squat"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Then your thighs start shaking and arguing with you.",
+      "visual": "close view of the man's thighs glowing purple while he holds a wall sit, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "squat"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "But researchers compared exercise types for lowering resting blood pressure.",
+      "visual": "the man standing, front view, a soft purple glow over his heart, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "blood pressure"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Holding still muscles, called isometric training, came out on top.",
+      "visual": "the man holding a wall sit, side view, legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "squat"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "isometric"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Among those holds, the wall sit ranked first for the top pressure number.",
+      "visual": "the man holding a deep wall sit, side view, whole legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "squat"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "wall sit"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Try short holds, rest, repeat, a few days a week. Keep breathing.",
+      "visual": "the man resting, standing next to a wall, front view, relaxed, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "High blood pressure or heart trouble? Ask your doctor first.",
+      "visual": "the man front view, waist up, one hand on his chest, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Thirty days. One wall. No excuses.",
+      "visual": "the man in a wall sit, front view, determined face, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "man"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": null
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the athletic man standing proud, front view, full body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "Do Wall Sits for 30 Days and This Happens",
+     "titles": [
+      "Do Wall Sits for 30 Days and This Happens"
+     ],
+     "best": 0,
+     "hook_line": "Your legs will hate this. Your blood pressure won't.",
+     "screen_hook": "30 days of wall sits",
+     "hashtags": [
+      "#Shorts",
+      "#fitness",
+      "#wallsit"
+     ]
+    },
+    "img_keys": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ]
+   }
+  ],
+  "yt": {
+   "title": "30-Day Challenges",
+   "description_intro": "",
+   "tags": [
+    "30 day challenge",
+    "fitness",
+    "exercise science",
+    "workout",
+    "human body",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#fitness"
+   ],
+   "playlist": "30-Day Challenges"
+  },
+  "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle filled with soft glowing purple-violet colour, everything else black and white except the dark green shorts, educational fitness illustration, no text, no logos",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "thumbnail": {
+   "text": "30-DAY CHALLENGES",
+   "chars": []
+  },
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": []
+ }
 }
