@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-11T03:53:24+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-11T04:21:23+00:00] using the hand-written production plan 'Push-Ups vs Bench Press: Which Builds a Bigger, Stronger Chest?' (seed)",
   "[2026-12-11T04:21:23+00:00] plan ready: 'Push-Ups vs Bench Press: Which Builds a Bigger Chest?', 7 chapters, 86 scenes, 1290 words, 3 Shorts",
   "[2026-12-11T04:23:55+00:00] 61 images ready",
-  "[2026-12-11T04:26:01+00:00] narration: 8.6 min at speed 1.00, 1290 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-11T04:26:01+00:00] narration: 8.6 min at speed 1.00, 1290 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-11T04:33:24+00:00] long video rendered in 405s: 1920x1080, 8.6 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "863701259"
+  "work": "863721831",
+  "long": {
+   "file": "20261211-035324-bo-push-ups-vs-bench-press-which-builds-long.mp4",
+   "asset": "863720815",
+   "sha256": "f9ed3cb391b8dbe0c4a935e93d69d13c21f6785ee11a184d48b4e48c052f69c4",
+   "duration": 517.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T04:26:06+00:00",
+ "updated": "2026-12-11T04:33:29+00:00",
  "plan": {
   "title": "Push-Ups vs Bench Press: Which Builds a Bigger, Stronger Chest?",
   "logline": "A round-by-round head to head of push-ups and the bench press: how much a push-up really weighs, chest growth, max strength, shoulder blades and core, and home training for beginners, with a clear winner for each goal and a push-up ladder.",
@@ -1677,5 +1684,35 @@
    "long_065.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Push-ups vs Bench Press"
+  ],
+  [
+   46.6,
+   "Round One: What You Actually Lift"
+  ],
+  [
+   116.2,
+   "Round Two: Muscle Size"
+  ],
+  [
+   207.9,
+   "Round Three: Max Strength"
+  ],
+  [
+   298.7,
+   "Round Four: Shoulders and Core"
+  ],
+  [
+   375.7,
+   "Round Five: Home and Beginners"
+  ],
+  [
+   446.9,
+   "The Verdict"
+  ]
+ ]
 }
