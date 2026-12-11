@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-11T07:19:42+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-11T07:20:36+00:00] plan ready: 'The Day Starbucks Shut Down Every Single Store', 7 chapters, 71 scenes, 1267 words, 1 Shorts",
   "[2026-12-11T07:22:28+00:00] 62 images ready",
   "[2026-12-11T07:27:47+00:00] narration: 10.7 min at speed 1.00, 1267 timed words, voice am_michael (kokoro)",
-  "[2026-12-11T07:41:10+00:00] long video rendered in 730s: 1920x1080, 10.7 min"
+  "[2026-12-11T07:41:10+00:00] long video rendered in 730s: 1920x1080, 10.7 min",
+  "[2026-12-11T07:41:16+00:00] thumbnail ready",
+  "[2026-12-11T07:43:11+00:00] Short 1 rendered: 43.6s — Why Starbucks Suddenly Shut Down"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261211-071942-mo-auto-short1.mp4",
+    "asset": "864300844",
+    "sha256": "d4b1d367133b54350dc4efdce05dc61dace7cbc6cb4d91c9f3a7d1481eeaba9f",
+    "n": 1,
+    "duration": 43.6,
+    "title": "Why Starbucks Suddenly Shut Down"
+   }
+  ],
   "work": "864294956",
   "long": {
    "file": "20261211-071942-mo-auto-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T07:41:14+00:00",
+ "updated": "2026-12-11T07:43:11+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Day Starbucks Shut Down",
@@ -1258,5 +1269,6 @@
    561.5,
    "A Reborn Culture"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261211-071942-mo-auto/thumb.jpg"
 }
