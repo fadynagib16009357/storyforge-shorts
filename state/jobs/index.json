@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:36:37+00:00",
+ "updated": "2026-12-11T05:37:56+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -97,12 +97,12 @@
    "profile": "bible",
    "channel": "bible-chronicles",
    "title": null,
-   "status": "queued",
+   "status": "running",
    "stage": "plan",
-   "progress": 0,
-   "detail": "Waiting to start",
+   "progress": 2,
+   "detail": "Writing: short 0",
    "created": "2026-12-11T05:00:48+00:00",
-   "updated": "2026-12-11T05:00:48+00:00",
+   "updated": "2026-12-11T05:37:56+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -124,12 +124,12 @@
    "profile": "bible",
    "channel": "bible-chronicles",
    "title": "David and Goliath: The Untold Story Behind the Legend",
-   "status": "running",
-   "stage": "verify",
-   "progress": 97,
-   "detail": "YouTube is still processing 4 video(s)",
+   "status": "done",
+   "stage": "done",
+   "progress": 100,
+   "detail": "Finished — see the related-video step for each Short",
    "created": "2026-12-11T05:00:48+00:00",
-   "updated": "2026-12-11T05:36:37+00:00",
+   "updated": "2026-12-11T05:36:43+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -141,7 +141,7 @@
     "requested": "public",
     "uploaded_at": "2026-12-11T05:34:35+00:00",
     "thumbnail": "set",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0
    },
    "short_videos": [
@@ -159,9 +159,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/TYJWWCeQ6eM/edit → 'Related video' → choose “David and Goliath: The Untold Story Behind the Legend” (https://youtu.be/emCX1MOD4JE) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     },
     {
      "n": 2,
@@ -177,9 +177,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/mHyZuc5158k/edit → 'Related video' → choose “David and Goliath: The Untold Story Behind the Legend” (https://youtu.be/emCX1MOD4JE) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     },
     {
      "n": 3,
@@ -195,9 +195,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/JfFz9yH_PfY/edit → 'Related video' → choose “David and Goliath: The Untold Story Behind the Legend” (https://youtu.be/emCX1MOD4JE) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     }
    ],
    "files": {
@@ -239,7 +239,60 @@
     "blocked": [],
     "passed": true
    },
-   "upload_kit": null
+   "upload_kit": {
+    "long": {
+     "file": "20261211-050048-david-and-goliath-long.mp4",
+     "title": "David and Goliath: The Untold Story Behind the Legend",
+     "description": "Explore the real history, textual mysteries, and timeless courage behind the iconic biblical battle of David and Goliath. Journey back to the Valley of Elah to examine the ancient texts, historical context, and the profound lessons of facing life's greatest giants.\n\nChapters\n00:00 The Valley of Fear\n01:28 A Giant Among Men\n02:56 The Shepherd Volunteers\n05:02 The Battle is the Lord's\n06:27 Victory and the Aftermath\n08:17 The Elhanan Enigma\n09:50 Facing Your Own Giants\n\nSources\n• Wikipedia: Goliath — https://en.wikipedia.org/wiki/Goliath\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Scripture quotations are from the World English Bible (public domain). Imagined details in the visuals and narration are illustrations of the biblical account, not additions to it.\n\n#BibleHistory #DavidAndGoliath #AncientHistory",
+     "tags": "David and Goliath, bible documentary, history of David, valley of elah, biblical archaeology, king david, philistines, bible stories, faith and courage, bible, christian, faith, old testament",
+     "thumbnail": "state/jobs/20261211-050048-david-and-goliath/thumb.jpg",
+     "titles": [
+      "David and Goliath: The Untold Story Behind the Legend",
+      "The True History of David and Goliath's Battle",
+      "Uncovering the Real Story of David and Goliath"
+     ],
+     "pinned_comment": "What giants are you facing in your own life today, and how do you find the courage to stand firm?",
+     "playlist": ""
+    },
+    "shorts": [
+     {
+      "n": 1,
+      "file": "20261211-050048-david-and-goliath-short1.mp4",
+      "title": "How Tall Was Goliath Really?",
+      "description": "Discover the surprising truth behind Goliath's actual height in ancient texts.\n\n▶ Full video: David and Goliath: The Untold Story Behind the Legend\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #History #DavidAndGoliath",
+      "titles": [
+       "How Tall Was Goliath Really?",
+       "The Textual Mystery of Goliath's Height",
+       "Was Goliath Over Nine Feet Tall?"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “David and Goliath: The Untold Story Behind the Legend”."
+     },
+     {
+      "n": 2,
+      "file": "20261211-050048-david-and-goliath-short2.mp4",
+      "title": "Did Elhanan Actually Kill Goliath?",
+      "description": "The Bible tells two different stories about who killed Goliath.\n\n▶ Full video: David and Goliath: The Untold Story Behind the Legend\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #BibleStudy #History #DavidAndGoliath",
+      "titles": [
+       "Did Elhanan Actually Kill Goliath?",
+       "The Bible's Other Goliath Story",
+       "Who Really Defeated the Giant?"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “David and Goliath: The Untold Story Behind the Legend”."
+     },
+     {
+      "n": 3,
+      "file": "20261211-050048-david-and-goliath-short3.mp4",
+      "title": "Why King Saul Refused to Fight Goliath",
+      "description": "Why Israel's tallest king refused to face the giant.\n\n▶ Full video: David and Goliath: The Untold Story Behind the Legend\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Scripture: World English Bible (public domain).\n\n#Shorts #Bible #History #DavidAndGoliath",
+      "titles": [
+       "Why King Saul Refused to Fight Goliath",
+       "The Cowardice of Israel's Tallest King",
+       "Why Saul Hid From Goliath"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “David and Goliath: The Untold Story Behind the Legend”."
+     }
+    ]
+   }
   },
   {
    "id": "20261211-035324-bo-what-happens-to-your-body-if-you-sle",
