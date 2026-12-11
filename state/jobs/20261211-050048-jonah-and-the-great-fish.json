@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-11T05:00:48+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -47,7 +47,9 @@
   "[2026-12-11T05:57:48+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/2gLi_Lejwww/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
   "[2026-12-11T05:57:51+00:00] Short 3 uploaded: https://youtube.com/shorts/hm_QR5-dc4A (public). Related video: manual_required",
   "[2026-12-11T05:57:51+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hm_QR5-dc4A/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
-  "[2026-12-11T05:59:45+00:00] restored saved work files from the previous run"
+  "[2026-12-11T05:59:45+00:00] restored saved work files from the previous run",
+  "[2026-12-11T05:59:52+00:00] publishing verified: KGrE2uByLnM=public, Vpt4eqq54AQ=public, 2gLi_Lejwww=public, hm_QR5-dc4A=public",
+  "[2026-12-11T05:59:53+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -100,9 +102,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Vpt4eqq54AQ/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -118,9 +120,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/2gLi_Lejwww/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -136,9 +138,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hm_QR5-dc4A/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -148,12 +150,12 @@
    "requested": "public",
    "uploaded_at": "2026-12-11T05:57:38+00:00",
    "thumbnail": "set",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
  "tts_engine": "piper",
- "updated": "2026-12-11T05:59:45+00:00",
+ "updated": "2026-12-11T05:59:53+00:00",
  "plan": {
   "title": "قصة يونان والحوت العظيم",
   "logline": "رحلة النبي يونان من الهروب في أعماق البحار إلى التوبة في نينوى، وكيف تعلمنا قصته الرحمة الإلهية.",
@@ -1563,5 +1565,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
