@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-11T05:00:48+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.1-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -45,16 +45,23 @@
   "[2026-12-11T05:05:44+00:00] dropped long scripture quote 1 Samuel 17:45-47",
   "[2026-12-11T05:05:44+00:00] plan ready: 'David and Goliath: The Untold Story Behind the Legend', 7 chapters, 71 scenes, 1496 words, 3 Shorts",
   "[2026-12-11T05:08:03+00:00] 63 images ready",
-  "[2026-12-11T05:13:45+00:00] narration: 11.1 min at speed 1.00, 1496 timed words, voice bm_george (kokoro)"
+  "[2026-12-11T05:13:45+00:00] narration: 11.1 min at speed 1.00, 1496 timed words, voice bm_george (kokoro)",
+  "[2026-12-11T05:28:09+00:00] long video rendered in 777s: 1920x1080, 11.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "863831346"
+  "work": "863871609",
+  "long": {
+   "file": "20261211-050048-david-and-goliath-long.mp4",
+   "asset": "863869928",
+   "sha256": "5b6b94ac187234d0f99296065b3d523591f2a9c4a511564bf693b86a1ddb24e2",
+   "duration": 668.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T05:15:12+00:00",
+ "updated": "2026-12-11T05:28:14+00:00",
  "plan": {
   "title": "David and Goliath: The Untold Story Behind the Legend",
   "logline": "Explore the real history, textual mysteries, and timeless courage behind the iconic battle of David and Goliath.",
@@ -1724,5 +1731,35 @@
    70
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Valley of Fear"
+  ],
+  [
+   88.2,
+   "A Giant Among Men"
+  ],
+  [
+   176.2,
+   "The Shepherd Volunteers"
+  ],
+  [
+   302.7,
+   "The Battle is the Lord's"
+  ],
+  [
+   387.6,
+   "Victory and the Aftermath"
+  ],
+  [
+   497.6,
+   "The Elhanan Enigma"
+  ],
+  [
+   590.6,
+   "Facing Your Own Giants"
+  ]
+ ]
 }
