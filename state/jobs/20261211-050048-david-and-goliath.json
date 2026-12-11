@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-11T05:00:48+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Recording the narration",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [
   {
@@ -44,16 +44,17 @@
   "[2026-12-11T05:03:35+00:00] plan failed (attempt 2/3): QualityRejected('Short 2 has too few scenes')",
   "[2026-12-11T05:05:44+00:00] dropped long scripture quote 1 Samuel 17:45-47",
   "[2026-12-11T05:05:44+00:00] plan ready: 'David and Goliath: The Untold Story Behind the Legend', 7 chapters, 71 scenes, 1496 words, 3 Shorts",
-  "[2026-12-11T05:08:03+00:00] 63 images ready"
+  "[2026-12-11T05:08:03+00:00] 63 images ready",
+  "[2026-12-11T05:13:45+00:00] narration: 11.1 min at speed 1.00, 1496 timed words, voice bm_george (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "863815536"
+  "work": "863831346"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T05:08:07+00:00",
+ "updated": "2026-12-11T05:13:49+00:00",
  "plan": {
   "title": "David and Goliath: The Untold Story Behind the Legend",
   "logline": "Explore the real history, textual mysteries, and timeless courage behind the iconic battle of David and Goliath.",
@@ -1722,5 +1723,6 @@
    68,
    70
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
