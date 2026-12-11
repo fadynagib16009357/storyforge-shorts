@@ -11,6 +11,16 @@ or at several by angle: {"default": ..., "back": ..., "lineup": ...}.
 | trained.png | trained build, front, one figure | `default` for the trained character, "Day 30" / "after" |
 | average.png | everyday build, a little soft belly | average starting point, "before" |
 | skinny.png | thin beginner build | skinny starting point, "Day 1" |
+| skinny-back.jpg | skinny build, back view, one figure | back-view scenes for the skinny / "Day 1" character |
+| skinny-side.jpg | skinny build, side view facing right, one figure | side-view scenes for the skinny / "Day 1" character |
+| average-back.jpg | everyday build, back view, one figure | back-view scenes for the average / "before" character |
+| average-side.jpg | everyday build, side view facing right, a little soft belly | side-view scenes for the average / "before" character |
+| trained-back.jpg | trained build, back view, one figure | back-view scenes for the trained / "Day 30" character |
+| trained-side.jpg | trained build, side view facing right, one figure | side-view scenes for the trained / "Day 30" character |
+| trained-plank.jpg | trained build, forearm plank, side view | plank / core exercise scenes |
+| trained-pushup.jpg | trained build, top of a push-up, side view | push-up scenes |
+| trained-squat.jpg | trained build, bottom of a bodyweight squat, side view | squat / leg exercise scenes |
+| trained-pullup.jpg | trained build, hanging from a pull-up bar, back view | pull-up / back exercise scenes |
 
 Ideas: a 30-day video can use two characters (e.g. `day1` = skinny.png or average.png, `day30` = trained.png),
 each with its own reference picture. Add new pictures here with a line in this table; never delete old ones.
