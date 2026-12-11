@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-11T07:19:42+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Recording the narration",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,17 @@
   "[2026-12-11T07:19:42+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-11T07:19:46+00:00] topic chosen automatically: How Starbucks Survived Its Overexpansion Crisis by Shutting Every Store for a Day",
   "[2026-12-11T07:20:36+00:00] plan ready: 'The Day Starbucks Shut Down Every Single Store', 7 chapters, 71 scenes, 1267 words, 1 Shorts",
-  "[2026-12-11T07:22:28+00:00] 62 images ready"
+  "[2026-12-11T07:22:28+00:00] 62 images ready",
+  "[2026-12-11T07:27:47+00:00] narration: 10.7 min at speed 1.00, 1267 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "864230039"
+  "work": "864249327"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T07:22:31+00:00",
+ "updated": "2026-12-11T07:27:50+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Day Starbucks Shut Down",
@@ -1219,5 +1220,6 @@
    68,
    70
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
