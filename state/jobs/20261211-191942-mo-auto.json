@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-11T19:19:42+00:00",
  "status": "running",
- "stage": "images",
- "progress": 37,
- "detail": "Generating images: 48/63",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-11T19:19:42+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-11T19:27:21+00:00] topic chosen automatically: How Nike Stole Michael Jordan From Adidas With One Radical Strategy",
-  "[2026-12-11T19:40:15+00:00] plan ready: 'How Saturday Night Live Conquered TV With Fake Ads', 7 chapters, 72 scenes, 1302 words, 1 Shorts"
+  "[2026-12-11T19:40:15+00:00] plan ready: 'How Saturday Night Live Conquered TV With Fake Ads', 7 chapters, 72 scenes, 1302 words, 1 Shorts",
+  "[2026-12-11T19:42:48+00:00] 63 images ready",
+  "[2026-12-11T19:46:18+00:00] narration: 12.4 min at speed 1.00, 1302 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "866944463"
+  "work": "866968568"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T19:42:17+00:00",
+ "updated": "2026-12-11T19:46:23+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Art of the Fake Ad: How Satire Conquered Television",
@@ -1306,5 +1308,6 @@
    69,
    71
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
