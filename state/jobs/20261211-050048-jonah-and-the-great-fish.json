@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-11T05:00:48+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 10.7-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,17 +29,24 @@
   "[2026-12-11T05:00:48+00:00] job created for bible-chronicles: Jonah and the Great Fish (bible, 10 long min, 3 Shorts, publish=public)",
   "[2026-12-11T05:38:48+00:00] plan ready: 'قصة يونان والنبي الذي هرب من أمر الله', 7 chapters, 46 scenes, 878 words, 3 Shorts",
   "[2026-12-11T05:40:35+00:00] 51 images ready",
-  "[2026-12-11T05:41:01+00:00] narration: 10.7 min at speed 1.00, 878 timed words, voice ar-EG-ShakirNeural (piper)"
+  "[2026-12-11T05:41:01+00:00] narration: 10.7 min at speed 1.00, 878 timed words, voice ar-EG-ShakirNeural (piper)",
+  "[2026-12-11T05:52:17+00:00] long video rendered in 591s: 1920x1080, 10.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "863910983"
+  "work": "863942422",
+  "long": {
+   "file": "20261211-050048-jonah-and-the-great-fish-long.mp4",
+   "asset": "863941134",
+   "sha256": "1da022f2e7d3fcb84ba0f048154779b50a9e71773fd3a49d502a287af13798fe",
+   "duration": 641.9
+  }
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-11T05:42:26+00:00",
+ "updated": "2026-12-11T05:52:20+00:00",
  "plan": {
   "title": "قصة يونان والحوت العظيم",
   "logline": "رحلة النبي يونان من الهروب في أعماق البحار إلى التوبة في نينوى، وكيف تعلمنا قصته الرحمة الإلهية.",
@@ -1340,5 +1347,35 @@
    44,
    45
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "النداء والهروب الكبير"
+  ],
+  [
+   100.8,
+   "العاصفة في البحر المتوسط"
+  ],
+  [
+   211.1,
+   "في بطن الحوت العظيم"
+  ],
+  [
+   287.5,
+   "النداء الثاني لنينوى"
+  ],
+  [
+   375.2,
+   "توبة أهل نينوى"
+  ],
+  [
+   453.1,
+   "غضب يونان وظل اليقطينة"
+  ],
+  [
+   535.4,
+   "درس الرحمة الإلهية"
+  ]
+ ]
 }
