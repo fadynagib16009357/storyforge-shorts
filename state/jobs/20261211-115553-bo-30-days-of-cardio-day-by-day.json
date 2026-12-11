@@ -19,20 +19,313 @@
  "also_upload": "",
  "created": "2026-12-11T11:55:53+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-11T11:55:53+00:00] job created for body-decoded: 30 days of cardio, day by day (fitness, no long min, 1 Shorts, publish=hold)"
+  "[2026-12-11T11:55:53+00:00] job created for body-decoded: 30 days of cardio, day by day (fitness, no long min, 1 Shorts, publish=hold)",
+  "[2026-12-11T11:55:55+00:00] using the hand-written production plan 'Do Cardio for 30 Days and This Happens' (seed)",
+  "[2026-12-11T11:55:55+00:00] plan ready: 'Do Cardio for 30 Days and This Happens', 0 chapters, 0 scenes, 0 words, 1 Shorts",
+  "[2026-12-11T11:56:01+00:00] 10 images ready",
+  "[2026-12-11T11:58:18+00:00] Short 1 rendered: 39.1s — Do Cardio for 30 Days and This Happens"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [
+   {
+    "file": "20261211-115553-bo-30-days-of-cardio-day-by-day-short1.mp4",
+    "asset": "865197732",
+    "sha256": "0437076bae05fb52339980d3cfab29ac9a2f74361c53edf3fdaaaef66ebdb32e",
+    "n": 1,
+    "duration": 39.1,
+    "title": "Do Cardio for 30 Days and This Happens"
+   }
+  ],
+  "work": "865190241"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T11:55:53+00:00"
+ "updated": "2026-12-11T11:58:18+00:00",
+ "plan": {
+  "title": "Do Cardio for 30 Days and This Happens",
+  "logline": "What changes over 30 days of cardio.",
+  "source": "published research",
+  "characters": [],
+  "chapters": [],
+  "sources": [
+   {
+    "title": "Aerobic exercise adaptations, StatPearls",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK572066/"
+   },
+   {
+    "title": "Endurance training and blood volume, 6-week study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26282186/"
+   },
+   {
+    "title": "Training, mitochondria and capillaries, meta-analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11787188/"
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Do Cardio for 30 Days and This Happens",
+    "scenes": [
+     {
+      "text": "Do cardio for thirty days and your heart changes.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "heart"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.54,
+       0.27,
+       0.13
+      ]
+     },
+     {
+      "text": "Day one. Two minutes in, your lungs want a lawyer.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "lungs"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-tired.jpg",
+      "day": "Day 1",
+      "glow": [
+       0.55,
+       0.33,
+       0.14
+      ]
+     },
+     {
+      "text": "Your heart is racing just to keep up.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "racing"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "day": "Day 1",
+      "glow": [
+       0.54,
+       0.27,
+       0.17
+      ]
+     },
+     {
+      "text": "Around the first week, your body can start carrying more blood.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "more blood"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "day": "Day 7",
+      "glow": [
+       0.5,
+       0.29,
+       0.18
+      ]
+     },
+     {
+      "text": "That lets your heart push more with every beat.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "every beat"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "day": "Day 7",
+      "glow": [
+       0.54,
+       0.27,
+       0.15
+      ]
+     },
+     {
+      "text": "Week two, your muscles are building more tiny blood vessels.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "blood vessels"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-back.jpg",
+      "day": "Day 14",
+      "glow": [
+       0.5,
+       0.78,
+       0.22
+      ]
+     },
+     {
+      "text": "And more mitochondria, the little engines inside your cells.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "mitochondria"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "day": "Day 14",
+      "glow": [
+       0.48,
+       0.64,
+       0.2
+      ]
+     },
+     {
+      "text": "Day thirty. The same jog can feel noticeably easier.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "easier"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "day": "Day 30",
+      "glow": [
+       0.55,
+       0.27,
+       0.12
+      ]
+     },
+     {
+      "text": "Your shape may only change a little. Inside, you've been busy.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Inside"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "day": "Day 30",
+      "glow": [
+       0.45,
+       0.7,
+       0.22
+      ]
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "day": "Day 30"
+     }
+    ],
+    "yt": {
+     "title": "Do Cardio for 30 Days and This Happens",
+     "titles": [
+      "Do Cardio for 30 Days and This Happens"
+     ],
+     "best": 0,
+     "hook_line": "Do cardio for thirty days and your heart changes.",
+     "screen_hook": "30 days of cardio",
+     "hashtags": [
+      "#Shorts",
+      "#fitness",
+      "#cardio"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "yt": {
+   "title": "Do Cardio for 30 Days and This Happens",
+   "description_intro": "",
+   "tags": [
+    "cardio",
+    "30 day challenge",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#fitness"
+   ],
+   "playlist": "30-Day Challenges"
+  },
+  "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle filled with soft glowing purple-violet colour, everything else black and white except the dark green shorts, educational fitness illustration, no text, no logos",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "thumbnail": {
+   "text": "DO CARDIO FOR 30",
+   "chars": []
+  },
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": []
+ }
 }
