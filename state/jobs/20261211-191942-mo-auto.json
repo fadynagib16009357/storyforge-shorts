@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-11T19:19:42+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.4-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-11T19:27:21+00:00] topic chosen automatically: How Nike Stole Michael Jordan From Adidas With One Radical Strategy",
   "[2026-12-11T19:40:15+00:00] plan ready: 'How Saturday Night Live Conquered TV With Fake Ads', 7 chapters, 72 scenes, 1302 words, 1 Shorts",
   "[2026-12-11T19:42:48+00:00] 63 images ready",
-  "[2026-12-11T19:46:18+00:00] narration: 12.4 min at speed 1.00, 1302 timed words, voice am_michael (kokoro)"
+  "[2026-12-11T19:46:18+00:00] narration: 12.4 min at speed 1.00, 1302 timed words, voice am_michael (kokoro)",
+  "[2026-12-11T19:58:52+00:00] long video rendered in 660s: 1920x1080, 12.4 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "866968568"
+  "work": "867011018",
+  "long": {
+   "file": "20261211-191942-mo-auto-long.mp4",
+   "asset": "867009639",
+   "sha256": "2475c8fcd9128016f77dea4a67b9a354dbda18529efcb6278792d2e75b89d2bb",
+   "duration": 742.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T19:47:51+00:00",
+ "updated": "2026-12-11T19:58:57+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Art of the Fake Ad: How Satire Conquered Television",
@@ -1309,5 +1316,35 @@
    71
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Post-Monologue Ritual"
+  ],
+  [
+   100.4,
+   "Prime-Time Legacy"
+  ],
+  [
+   204.4,
+   "Deconstructing Consumer Products"
+  ],
+  [
+   324.6,
+   "The Automotive Illusion"
+  ],
+  [
+   422.5,
+   "Targeting Modern Media"
+  ],
+  [
+   525.1,
+   "Crisis and Corporate Spin"
+  ],
+  [
+   650.5,
+   "The Business of Satire"
+  ]
+ ]
 }
