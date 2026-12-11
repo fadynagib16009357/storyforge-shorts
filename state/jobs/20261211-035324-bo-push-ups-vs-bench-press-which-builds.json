@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-11T03:53:24+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -48,7 +48,9 @@
   "[2026-12-11T04:37:47+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/9ZpN4LxEIAg/edit → 'Related video' → choose “Push-Ups vs Bench Press: Which Builds a Bigger Chest?” (https://youtu.be/TVYJzYXet9I) → Save.",
   "[2026-12-11T04:37:51+00:00] Short 3 uploaded: https://youtube.com/shorts/o8hAR0qy964 (public). Related video: manual_required",
   "[2026-12-11T04:37:51+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/o8hAR0qy964/edit → 'Related video' → choose “Push-Ups vs Bench Press: Which Builds a Bigger Chest?” (https://youtu.be/TVYJzYXet9I) → Save.",
-  "[2026-12-11T04:39:19+00:00] restored saved work files from the previous run"
+  "[2026-12-11T04:39:19+00:00] restored saved work files from the previous run",
+  "[2026-12-11T04:39:26+00:00] publishing verified: TVYJzYXet9I=public, LUi2J-VRKLg=public, 9ZpN4LxEIAg=public, o8hAR0qy964=public",
+  "[2026-12-11T04:39:26+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -104,9 +106,9 @@
     "playlist": "Muscle Science",
     "comment_id": "Ugw8CvnnBPS5V44qDQF4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -125,9 +127,9 @@
     "playlist": "Muscle Science",
     "comment_id": "Ugx9OEbwijWaPDpNer94AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -146,9 +148,9 @@
     "playlist": "Muscle Science",
     "comment_id": "Ugxa1hKeqnrQjzQMCIZ4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -162,11 +164,11 @@
    "comment_id": "UgwODK5oiz0MOt7OQt14AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-11T04:39:19+00:00",
+ "updated": "2026-12-11T04:39:26+00:00",
  "plan": {
   "title": "Push-Ups vs Bench Press: Which Builds a Bigger, Stronger Chest?",
   "logline": "A round-by-round head to head of push-ups and the bench press: how much a push-up really weighs, chest growth, max strength, shoulder blades and core, and home training for beginners, with a clear winner for each goal and a push-up ladder.",
@@ -1912,5 +1914,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
