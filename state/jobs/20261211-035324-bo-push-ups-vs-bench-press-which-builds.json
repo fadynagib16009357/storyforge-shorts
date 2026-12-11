@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-11T03:53:24+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-11T04:21:23+00:00] plan ready: 'Push-Ups vs Bench Press: Which Builds a Bigger Chest?', 7 chapters, 86 scenes, 1290 words, 3 Shorts",
   "[2026-12-11T04:23:55+00:00] 61 images ready",
   "[2026-12-11T04:26:01+00:00] narration: 8.6 min at speed 1.00, 1290 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-11T04:33:24+00:00] long video rendered in 405s: 1920x1080, 8.6 min"
+  "[2026-12-11T04:33:24+00:00] long video rendered in 405s: 1920x1080, 8.6 min",
+  "[2026-12-11T04:33:31+00:00] thumbnail ready",
+  "[2026-12-11T04:34:51+00:00] Short 1 rendered: 48.8s — Push-Ups vs Bench Press: Which Builds More Chest?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261211-035324-bo-push-ups-vs-bench-press-which-builds-short1.mp4",
+    "asset": "863725004",
+    "sha256": "58310db2ddf97051b1b3a847566cd1c02af60668610fbb9085f3b91fd4df61cf",
+    "n": 1,
+    "duration": 48.8,
+    "title": "Push-Ups vs Bench Press: Which Builds More Chest?"
+   }
+  ],
   "work": "863721831",
   "long": {
    "file": "20261211-035324-bo-push-ups-vs-bench-press-which-builds-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T04:33:29+00:00",
+ "updated": "2026-12-11T04:34:51+00:00",
  "plan": {
   "title": "Push-Ups vs Bench Press: Which Builds a Bigger, Stronger Chest?",
   "logline": "A round-by-round head to head of push-ups and the bench press: how much a push-up really weighs, chest growth, max strength, shoulder blades and core, and home training for beginners, with a clear winner for each goal and a push-up ladder.",
@@ -1714,5 +1725,6 @@
    446.9,
    "The Verdict"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261211-035324-bo-push-ups-vs-bench-press-which-builds/thumb.jpg"
 }
