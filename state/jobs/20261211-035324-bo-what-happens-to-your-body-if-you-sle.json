@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-11T03:53:24+00:00",
  "status": "running",
- "stage": "images",
- "progress": 34,
- "detail": "Generating images: 40/61",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-11T03:53:24+00:00] job created for body-decoded: What happens to your body if you sleep only 5 hours a night (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-11T04:39:26+00:00] using the hand-written production plan 'Sleep Only 5 Hours a Night and This Happens to Your Body' (seed)",
-  "[2026-12-11T04:39:26+00:00] plan ready: 'Sleep Only 5 Hours a Night and This Happens to Your Body', 7 chapters, 81 scenes, 1324 words, 3 Shorts"
+  "[2026-12-11T04:39:26+00:00] plan ready: 'Sleep Only 5 Hours a Night and This Happens to Your Body', 7 chapters, 81 scenes, 1324 words, 3 Shorts",
+  "[2026-12-11T04:41:28+00:00] 61 images ready",
+  "[2026-12-11T04:44:00+00:00] narration: 9.3 min at speed 1.00, 1324 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "863738129"
+  "work": "863752418"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T04:40:47+00:00",
+ "updated": "2026-12-11T04:44:05+00:00",
  "plan": {
   "title": "Sleep Only 5 Hours a Night and This Happens to Your Body",
   "logline": "Night by night and year by year: what chronic five-hour sleep does to hunger hormones, blood sugar, muscle, testosterone, immunity and your own sense of how impaired you are, and how to climb back to seven hours.",
@@ -1583,5 +1585,6 @@
    78,
    80
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
