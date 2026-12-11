@@ -168,6 +168,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     if hook:
         lines.append(f"Dialogue: 2,{_t(0)},{_t(3.0)},Hook,,0,0,0,,{{\\pos(540,{hook_y})\\fad(0,300)"
                      f"\\fscx85\\fscy85\\t(0,150,\\fscx100\\fscy100)}}{hook}")
+    for (a, b, day) in story.get("_days", []):  # which day of the challenge we are on
+        lines.append(f"Dialogue: 1,{_t(a)},{_t(b)},Hook,,0,0,0,,{{\\pos(540,150)\\fad(120,80)}}{_esc(day).upper()}")
     for (a, b, ref) in story.get("_refs", []):  # scripture reference shown while a verse is read
         lines.append(f"Dialogue: 1,{_t(a)},{_t(b)},Tag,,0,0,0,,{{\\pos(540,1560)\\fad(200,200)}}{_esc(ref).upper()} ({_esc(story.get('scripture_tag', 'WEB'))})")
     if label_end:

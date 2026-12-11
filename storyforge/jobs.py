@@ -843,7 +843,7 @@ def stage_plan(job, deadline):
 
 
 def stage_images(job, deadline):
-    from . import images
+    from . import images, libpic
     scenes = long_scenes(job)
     wd = work_dir(job)
     if job.pop("wipe_images", False):
@@ -865,6 +865,8 @@ def stage_images(job, deadline):
     for sh in job["plan"]["shorts"]:
         own = [i for i, s in enumerate(sh["scenes"]) if s.get("image_from") is None]
         keys = own[:: max(1, -(-len(own) // 6))][:6] if own else []
+        # library pictures cost nothing to place, so every such line gets its own
+        keys = sorted(set(keys) | {i for i, s in enumerate(sh["scenes"]) if s.get("image_file")})
         sh["img_keys"] = keys
         todo += [(f"S{sh['n']}", i, wd / "img" / f"short{sh['n']}_{i:02d}.jpg") for i in keys]
     if job.get("long_minutes"):
@@ -888,6 +890,10 @@ def stage_images(job, deadline):
             images.generate(tstory, 0, p, allow_local=config.JOB_LOCAL_IMAGES or job.get("allow_local_images", False))
         else:
             sh = job["plan"]["shorts"][int(kind[1:]) - 1]
+            if sh["scenes"][k].get("image_file"):
+                libpic.compose(sh["scenes"][k]["image_file"], p, sh["scenes"][k].get("glow"))
+                done += 1
+                continue
             images.generate(pseudo_story(job, sh["scenes"], f"-s{sh['n']}", vertical=True), k, p,
                             allow_local=config.JOB_LOCAL_IMAGES or job.get("allow_local_images", False))
         done += 1
@@ -1073,6 +1079,8 @@ def stage_shorts(job, deadline):
             story["_img_map"] = [uniq[str(p)] for p in paths]
         total = max(total, config.SHORT_MIN_SECONDS + 0.5)
         story["_refs"] = ref_marks(story["scenes"], nar)
+        starts = [0.0] + [t["start"] for t in nar["scenes"][1:]] + [total]
+        story["_days"] = [(starts[i], starts[i + 1], s["day"]) for i, s in enumerate(story["scenes"]) if s.get("day")]
         mixdown = audio.mix(nar["audio"], nar["sr"], plan["mood"], nar["scenes"], [s["sfx"] for s in story["scenes"]], total)
         wav = wd / f"short{sh['n']}.wav"
         audio.write_wav(wav, mixdown)
