@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:05:22+00:00",
+ "updated": "2026-12-11T05:06:39+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -123,13 +123,13 @@
    "topic": "David and Goliath",
    "profile": "bible",
    "channel": "bible-chronicles",
-   "title": null,
+   "title": "David and Goliath: The Untold Story Behind the Legend",
    "status": "running",
-   "stage": "plan",
-   "progress": 2,
-   "detail": "'plan' failed; retrying in the next run",
+   "stage": "images",
+   "progress": 26,
+   "detail": "Generating images: 24/63",
    "created": "2026-12-11T05:00:48+00:00",
-   "updated": "2026-12-11T05:05:22+00:00",
+   "updated": "2026-12-11T05:06:39+00:00",
    "publish": "public",
    "shorts": 3,
    "long_minutes": 10,
@@ -152,7 +152,9 @@
      "message": "plan failed (attempt 2/3): QualityRejected('Short 2 has too few scenes')"
     }
    ],
-   "warnings": [],
+   "warnings": [
+    "dropped long scripture quote 1 Samuel 17:45-47"
+   ],
    "qa": null,
    "upload_kit": null
   },
