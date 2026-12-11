@@ -18,13 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-11T05:00:48+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Vpt4eqq54AQ/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/2gLi_Lejwww/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hm_QR5-dc4A/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save."
+ ],
  "log": [
   "[2026-12-11T05:00:48+00:00] job created for bible-chronicles: Jonah and the Great Fish (bible, 10 long min, 3 Shorts, publish=public)",
   "[2026-12-11T05:38:48+00:00] plan ready: 'قصة يونان والنبي الذي هرب من أمر الله', 7 chapters, 46 scenes, 878 words, 3 Shorts",
@@ -34,7 +38,15 @@
   "[2026-12-11T05:52:22+00:00] thumbnail ready",
   "[2026-12-11T05:54:03+00:00] Short 1 rendered: 54.6s — لماذا هرب يونان من نينوى حقاً؟",
   "[2026-12-11T05:55:36+00:00] Short 2 rendered: 50.8s — ماذا حدث ليونان في بطن الحوت؟",
-  "[2026-12-11T05:57:26+00:00] Short 3 rendered: 59.4s — كيف صامت الحيوانات في قصة يونان؟"
+  "[2026-12-11T05:57:26+00:00] Short 3 rendered: 59.4s — كيف صامت الحيوانات في قصة يونان؟",
+  "[2026-12-11T05:57:31+00:00] quality checks passed",
+  "[2026-12-11T05:57:38+00:00] long video uploaded: https://youtu.be/KGrE2uByLnM (public)",
+  "[2026-12-11T05:57:44+00:00] Short 1 uploaded: https://youtube.com/shorts/Vpt4eqq54AQ (public). Related video: manual_required",
+  "[2026-12-11T05:57:44+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Vpt4eqq54AQ/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
+  "[2026-12-11T05:57:48+00:00] Short 2 uploaded: https://youtube.com/shorts/2gLi_Lejwww (public). Related video: manual_required",
+  "[2026-12-11T05:57:48+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/2gLi_Lejwww/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
+  "[2026-12-11T05:57:51+00:00] Short 3 uploaded: https://youtube.com/shorts/hm_QR5-dc4A (public). Related video: manual_required",
+  "[2026-12-11T05:57:51+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hm_QR5-dc4A/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save."
  ],
  "assets": {
   "shorts": [
@@ -63,7 +75,7 @@
     "title": "كيف صامت الحيوانات في قصة يونان؟"
    }
   ],
-  "work": "863942422",
+  "work": "863957524",
   "long": {
    "file": "20261211-050048-jonah-and-the-great-fish-long.mp4",
    "asset": "863941134",
@@ -72,10 +84,75 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "Vpt4eqq54AQ",
+    "url": "https://youtube.com/shorts/Vpt4eqq54AQ",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T05:57:44+00:00",
+    "title": "لماذا هرب يونان من نينوى حقاً؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Vpt4eqq54AQ",
+     "long_id": "KGrE2uByLnM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Vpt4eqq54AQ/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "2gLi_Lejwww",
+    "url": "https://youtube.com/shorts/2gLi_Lejwww",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T05:57:48+00:00",
+    "title": "ماذا حدث ليونان في بطن الحوت؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "2gLi_Lejwww",
+     "long_id": "KGrE2uByLnM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/2gLi_Lejwww/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "hm_QR5-dc4A",
+    "url": "https://youtube.com/shorts/hm_QR5-dc4A",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T05:57:51+00:00",
+    "title": "كيف صامت الحيوانات في قصة يونان؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "hm_QR5-dc4A",
+     "long_id": "KGrE2uByLnM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hm_QR5-dc4A/edit → 'Related video' → choose “قصة يونان والنبي الذي هرب من أمر الله” (https://youtu.be/KGrE2uByLnM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "KGrE2uByLnM",
+   "url": "https://youtu.be/KGrE2uByLnM",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-11T05:57:38+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "tts_engine": "piper",
- "updated": "2026-12-11T05:57:26+00:00",
+ "updated": "2026-12-11T05:57:52+00:00",
  "plan": {
   "title": "قصة يونان والحوت العظيم",
   "logline": "رحلة النبي يونان من الهروب في أعماق البحار إلى التوبة في نينوى، وكيف تعلمنا قصته الرحمة الإلهية.",
@@ -1407,5 +1484,83 @@
    "درس الرحمة الإلهية"
   ]
  ],
- "thumb_path": "state/jobs/20261211-050048-jonah-and-the-great-fish/thumb.jpg"
+ "thumb_path": "state/jobs/20261211-050048-jonah-and-the-great-fish/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "scripture": "World English Bible — public domain",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-11T05:57:31+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261211-050048-jonah-and-the-great-fish-long.mp4",
+   "title": "قصة يونان والنبي الذي هرب من أمر الله",
+   "description": "تعرف على القصة الكاملة للنبي يونان ورحلته العجيبة من الهروب في أعماق البحر المتوسط إلى بطن الحوت العظيم والتوبة في مدينة نينوى. اكتشف العبر والدروس الخالدة حول الرحمة الإلهية والصبر في حياتنا اليومية.\n\nالفصول\n00:00 النداء والهروب الكبير\n01:40 العاصفة في البحر المتوسط\n03:31 في بطن الحوت العظيم\n04:47 النداء الثاني لنينوى\n06:15 توبة أهل نينوى\n07:33 غضب يونان وظل اليقطينة\n08:55 درس الرحمة الإلهية\n\nالمصادر\n• Wikipedia: Jonah — https://en.wikipedia.org/wiki/Jonah\n• Jonah 1-4 (ترجمة سميث وفاندايك، ملكية عامة) — https://www.getbible.net/arabicsv\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الاقتباسات من الكتاب المقدس من ترجمة سميث وفاندايك (ملكية عامة). التفاصيل المتخيَّلة في الصور والتعليق توضيح للقصة الكتابية وليست إضافة إليها.\n\n#قصص_الأنبياء #قصة_يونان #Shorts",
+   "tags": "قصة يونان, يونان والحوت, قصص القرآن, قصص الكتاب المقدس, نينوى, توبة أهل نينوى, قصص الأنبياء والرسل, عبر ودروس دينية, رحمة الله, النبي يونان, bible stories, bible, christian, faith, old testament",
+   "thumbnail": "state/jobs/20261211-050048-jonah-and-the-great-fish/thumb.jpg",
+   "titles": [
+    "قصة يونان والنبي الذي هرب من أمر الله",
+    "رحلة يونان والحوت العظيم وعبرها الخالدة",
+    "من أعماق البحار إلى نينوى: قصة يونان الكاملة"
+   ],
+   "pinned_comment": "ما هو الدرس الأبرز الذي استخلصته من رحلة يونان في بطن الحوت؟ شاركنا برأيك في التعليقات.",
+   "playlist": ""
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261211-050048-jonah-and-the-great-fish-short1.mp4",
+    "title": "لماذا هرب يونان من نينوى حقاً؟",
+    "description": "لماذا هرب يونان النبي من نينوى ورفض رحمة الله؟\n\n▶ الفيديو الكامل: قصة يونان والنبي الذي هرب من أمر الله\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #قصص_الكتاب_المقدس #يونان #عبر",
+    "titles": [
+     "لماذا هرب يونان من نينوى حقاً؟",
+     "السبب الحقيقي لهروب يونان من أمر الله",
+     "عندما تكره أن يرحم الله عدوك"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “قصة يونان والنبي الذي هرب من أمر الله”."
+   },
+   {
+    "n": 2,
+    "file": "20261211-050048-jonah-and-the-great-fish-short2.mp4",
+    "title": "ماذا حدث ليونان في بطن الحوت؟",
+    "description": "ثلاثة أيام وثلاث ليال في ظلام بطن الحوت\n\n▶ الفيديو الكامل: قصة يونان والنبي الذي هرب من أمر الله\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #قصص_الكتاب_المقدس #يونان #معجزات",
+    "titles": [
+     "ماذا حدث ليونان في بطن الحوت؟",
+     "ثلاثة أيام في الظلام تحت البحر",
+     "قصة يونان الحقيقية في جوف الحوت"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “قصة يونان والنبي الذي هرب من أمر الله”."
+   },
+   {
+    "n": 3,
+    "file": "20261211-050048-jonah-and-the-great-fish-short3.mp4",
+    "title": "كيف صامت الحيوانات في قصة يونان؟",
+    "description": "كيف صام أهل نينوى ومعهم مواشيهم طلباً للغفران؟\n\n▶ الفيديو الكامل: قصة يونان والنبي الذي هرب من أمر الله\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية. النصوص الكتابية: ترجمة سميث وفاندايك (ملكية عامة).\n\n#Shorts #قصة_يونان #نينوى #تاريخ",
+    "titles": [
+     "كيف صامت الحيوانات في قصة يونان؟",
+     "توبة أهل نينوى ومواشيهم طلباً للغفران",
+     "قصة يونان: عندما صامت البهائم"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “قصة يونان والنبي الذي هرب من أمر الله”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
