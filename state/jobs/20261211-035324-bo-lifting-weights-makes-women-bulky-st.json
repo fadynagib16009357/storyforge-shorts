@@ -18,13 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-11T03:53:24+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/QuUrOBCHUgI/edit → 'Related video' → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)” (https://youtu.be/DXrOYaVxcFU) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/69hIFd4BK0I/edit → 'Related video' → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)” (https://youtu.be/DXrOYaVxcFU) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/m6pwVnJUAK0/edit → 'Related video' → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)” (https://youtu.be/DXrOYaVxcFU) → Save."
+ ],
  "log": [
   "[2026-12-11T03:53:24+00:00] job created for body-decoded: Lifting weights makes women bulky (strength training myths for women) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-11T03:53:27+00:00] using the hand-written production plan 'Lifting Won't Make You Bulky (5 Strength Myths for Women)' (seed)",
@@ -35,7 +39,15 @@
   "[2026-12-11T04:11:48+00:00] thumbnail ready",
   "[2026-12-11T04:14:20+00:00] Short 1 rendered: 57.2s — Will Lifting Make Women Bulky? Not by Accident",
   "[2026-12-11T04:16:45+00:00] Short 2 rendered: 53.0s — Light Weights Don't Tone. Heavy Weights Don't Bulk.",
-  "[2026-12-11T04:19:19+00:00] Short 3 rendered: 57.2s — Heavy Lifting Built These Women's Bones"
+  "[2026-12-11T04:19:19+00:00] Short 3 rendered: 57.2s — Heavy Lifting Built These Women's Bones",
+  "[2026-12-11T04:19:26+00:00] quality checks passed",
+  "[2026-12-11T04:19:31+00:00] long video uploaded: https://youtu.be/DXrOYaVxcFU (public)",
+  "[2026-12-11T04:19:39+00:00] Short 1 uploaded: https://youtube.com/shorts/QuUrOBCHUgI (public). Related video: manual_required",
+  "[2026-12-11T04:19:39+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/QuUrOBCHUgI/edit → 'Related video' → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)” (https://youtu.be/DXrOYaVxcFU) → Save.",
+  "[2026-12-11T04:19:43+00:00] Short 2 uploaded: https://youtube.com/shorts/69hIFd4BK0I (public). Related video: manual_required",
+  "[2026-12-11T04:19:43+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/69hIFd4BK0I/edit → 'Related video' → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)” (https://youtu.be/DXrOYaVxcFU) → Save.",
+  "[2026-12-11T04:19:47+00:00] Short 3 uploaded: https://youtube.com/shorts/m6pwVnJUAK0 (public). Related video: manual_required",
+  "[2026-12-11T04:19:47+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/m6pwVnJUAK0/edit → 'Related video' → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)” (https://youtu.be/DXrOYaVxcFU) → Save."
  ],
  "assets": {
   "shorts": [
@@ -64,7 +76,7 @@
     "title": "Heavy Lifting Built These Women's Bones"
    }
   ],
-  "work": "863656944",
+  "work": "863680217",
   "long": {
    "file": "20261211-035324-bo-lifting-weights-makes-women-bulky-st-long.mp4",
    "asset": "863655276",
@@ -73,9 +85,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "QuUrOBCHUgI",
+    "url": "https://youtube.com/shorts/QuUrOBCHUgI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T04:19:37+00:00",
+    "title": "Will Lifting Make Women Bulky? Not by Accident",
+    "related": {
+     "status": "manual_required",
+     "short_id": "QuUrOBCHUgI",
+     "long_id": "DXrOYaVxcFU",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/QuUrOBCHUgI/edit → 'Related video' → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)” (https://youtu.be/DXrOYaVxcFU) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgzHZoSbmSu-luVEwkh4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "69hIFd4BK0I",
+    "url": "https://youtube.com/shorts/69hIFd4BK0I",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T04:19:42+00:00",
+    "title": "Light Weights Don't Tone. Heavy Weights Don't Bulk.",
+    "related": {
+     "status": "manual_required",
+     "short_id": "69hIFd4BK0I",
+     "long_id": "DXrOYaVxcFU",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/69hIFd4BK0I/edit → 'Related video' → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)” (https://youtu.be/DXrOYaVxcFU) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgwHaE1m4Iqu4F2sw854AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "m6pwVnJUAK0",
+    "url": "https://youtube.com/shorts/m6pwVnJUAK0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T04:19:46+00:00",
+    "title": "Heavy Lifting Built These Women's Bones",
+    "related": {
+     "status": "manual_required",
+     "short_id": "m6pwVnJUAK0",
+     "long_id": "DXrOYaVxcFU",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/m6pwVnJUAK0/edit → 'Related video' → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)” (https://youtu.be/DXrOYaVxcFU) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgzvWqu_5oPA1yGWVwF4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "DXrOYaVxcFU",
+   "url": "https://youtu.be/DXrOYaVxcFU",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-11T04:19:31+00:00",
+   "thumbnail": "set",
+   "playlist": "Myths Busted",
+   "comment_id": "Ugxhc1XgyfFLerX7RKF4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-11T04:19:19+00:00",
+ "updated": "2026-12-11T04:19:47+00:00",
  "plan": {
   "title": "Lifting Won't Make You Bulky (5 Strength Myths for Women)",
   "logline": "Five strength-training myths women hear, tested against the research: the bulky fear, toning with light weights, special women's exercises, cardio-only fat loss and fragile bones, then a simple ladder to start lifting.",
@@ -1777,5 +1867,82 @@
    "What To Actually Do"
   ]
  ],
- "thumb_path": "state/jobs/20261211-035324-bo-lifting-weights-makes-women-bulky-st/thumb.jpg"
+ "thumb_path": "state/jobs/20261211-035324-bo-lifting-weights-makes-women-bulky-st/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-11T04:19:25+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261211-035324-bo-lifting-weights-makes-women-bulky-st-long.mp4",
+   "title": "Lifting Won't Make You Bulky (5 Strength Myths for Women)",
+   "description": "Will lifting weights make you bulky? Women build muscle at a similar relative rate to men, but with a far smaller hormonal push and a slow growth rate, so bulk doesn't happen by accident. We bust five strength myths for women, from toning with light weights to fragile bones after menopause, and give you a simple ladder to start. Educational only, not medical advice.\n\nChapters\n00:00 The Bulky Panic\n00:40 Myth 1: Lifting Makes Women Bulky\n02:29 Myth 2: Light Weights Tone, Heavy Weights Bulk\n03:45 Myth 3: Women Need Different Exercises\n04:47 Myth 4: Cardio Beats Weights for Fat Loss\n06:06 Myth 5: Heavy Lifting Wrecks Women's Bones\n07:40 What To Actually Do\n\nSources\n• Roberts, Nuckols & Krieger 2020, Sex Differences in Resistance Training: A Systematic Review and Meta-Analysis (J Strength Cond Res) — https://ouci.dntb.gov.ua/works/4NeaBQv7\n• Refalo et al. 2025, Sex differences in absolute and relative changes in muscle size following resistance training (PeerJ) — https://peerj.com/articles/19042\n• Handelsman, Hirschberg & Bermon 2018, Circulating Testosterone as the Hormonal Basis of Sex Differences in Athletic Performance (Endocrine Reviews) — https://pmc.ncbi.nlm.nih.gov/articles/PMC6391653\n• Peterson, Sen & Gordon 2011, Influence of Resistance Exercise on Lean Body Mass in Aging Adults: A Meta-Analysis (Med Sci Sports Exerc) — https://pmc.ncbi.nlm.nih.gov/articles/PMC2995836\n• Refalo et al. 2021, Influence of resistance training load on hypertrophy, strength and neuromuscular performance (J Sports Sci, accepted manuscript; summarises Schoenfeld et al. 2017) — https://storre.stir.ac.uk/bitstream/1893/32600/1/Manuscript_JSS_R1_accepted%20changes%20%28final%20accepted%20version%29.pdf\n• Grgic 2020, The Effects of Low-Load Vs. High-Load Resistance Training on Muscle Fiber Hypertrophy (J Hum Kinet; summarises Schoenfeld et al. 2017) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7706639\n• ACSM 2009 position stand: Progression Models in Resistance Training for Healthy Adults — https://sfu.ca/~ryand/kin343/ACSMresistance.pdf\n• Willis et al. 2012, Effects of aerobic and/or resistance training on body mass and fat mass in overweight or obese adults (J Appl Physiol) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3544497\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#StrengthTraining #FitnessMyths #WomenWhoLift",
+   "tags": "women lifting weights, does lifting make women bulky, strength training for women, toning myth, light vs heavy weights, cardio vs weights, bone density exercise, lifting after menopause, fitness myths, muscle building women, LIFTMOR, fitness science, resistance training, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261211-035324-bo-lifting-weights-makes-women-bulky-st/thumb.jpg",
+   "titles": [
+    "Lifting Won't Make You Bulky (5 Strength Myths for Women)",
+    "Will Lifting Weights Make Women Bulky? 5 Myths Busted",
+    "Strength Training Myths for Women: What Research Says"
+   ],
+   "pinned_comment": "What lifting myth were you told growing up, and do you still believe any of it?",
+   "playlist": "Myths Busted"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261211-035324-bo-lifting-weights-makes-women-bulky-st-short1.mp4",
+    "title": "Will Lifting Make Women Bulky? Not by Accident",
+    "description": "Will lifting weights make you bulky? Not by accident.\n\n▶ Full video: Lifting Won't Make You Bulky (5 Strength Myths for Women)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #WomenWhoLift #FitnessMyths",
+    "titles": [
+     "Will Lifting Make Women Bulky? Not by Accident",
+     "Why Lifting Won't Make You Bulky (Hormones)",
+     "Women Lifting Weights: The Bulky Myth"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)”."
+   },
+   {
+    "n": 2,
+    "file": "20261211-035324-bo-lifting-weights-makes-women-bulky-st-short2.mp4",
+    "title": "Light Weights Don't Tone. Heavy Weights Don't Bulk.",
+    "description": "Do light weights tone and heavy weights bulk? Neither.\n\n▶ Full video: Lifting Won't Make You Bulky (5 Strength Myths for Women)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #StrengthTraining #FitnessMyths",
+    "titles": [
+     "Light Weights Don't Tone. Heavy Weights Don't Bulk.",
+     "Light vs Heavy Weights: Same Muscle Growth?",
+     "The Toning Myth, Busted by Research"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)”."
+   },
+   {
+    "n": 3,
+    "file": "20261211-035324-bo-lifting-weights-makes-women-bulky-st-short3.mp4",
+    "title": "Heavy Lifting Built These Women's Bones",
+    "description": "Is heavy lifting bad for women's bones? One trial says the opposite.\n\n▶ Full video: Lifting Won't Make You Bulky (5 Strength Myths for Women)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #BoneHealth #StrengthTraining",
+    "titles": [
+     "Heavy Lifting Built These Women's Bones",
+     "Is Heavy Lifting Bad for Women's Bones?",
+     "Lifting After Menopause: What One Trial Found"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Lifting Won't Make You Bulky (5 Strength Myths for Women)”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
