@@ -174,7 +174,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         end_text = _esc(label_end).upper()
         if len(end_text) > 40:  # too wide for one line at this size: break at the middle dot
             end_text = end_text.replace(" · ", "\\N").replace(" • ", "\\N")
-        lines.append(f"Dialogue: 1,{_t(duration - 2.6)},{_t(duration)},Tag,,0,0,0,,{{\\pos(540,230)\\fad(300,0)}}{end_text}")
+        lines.append(f"Dialogue: 1,{_t(duration - 2.6)},{_t(duration)},Tag,,0,0,0,,{{\\pos(540,{1500 if story.get('calm_camera') else 230})\\fad(300,0)}}{end_text}")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(header + "\n".join(lines) + "\n")
     return out_path
