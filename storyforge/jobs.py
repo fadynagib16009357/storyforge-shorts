@@ -196,7 +196,8 @@ def create(opts):
            "detail": "Waiting to start", "attempts": {}, "errors": [], "warnings": [], "log": [],
            "assets": {"shorts": []}, "youtube": {"shorts": []}}
     if lang.is_ar(o["language"]):
-        job["tts_engine"] = "piper"  # Edge TTS is unreachable from GitHub's runners: go straight to the Arabic Piper voice
+        # Edge TTS is unreachable from GitHub's runners: use Google Cloud TTS when its key is set, else Piper
+        job["tts_engine"] = "gcloud" if config.GOOGLE_TTS_API_KEY else "piper"
     log(job, f"job created for {o['channel']}: {o['topic']} ({o['profile']}, "
              f"{o['long_minutes'] or 'no'} long min, {o['shorts']} Shorts, publish={o['publish']})")
     save(job)
@@ -931,8 +932,8 @@ def stage_narrate(job, deadline):
                 s2["pause_after"] = 0.9  # breath between chapters
             scenes.append(s2)
     story = {"scenes": scenes, "voice": plan["voice"]}
-    if job.get("tts_engine") == "piper":
-        story["engine"] = "piper"
+    if job.get("tts_engine") in ("piper", "gcloud"):
+        story["engine"] = job["tts_engine"]
     tmin = job["long_minutes"] * 60
     nar, total, speed = _narrate_fit(story, tmin * 0.75, tmin * 1.25, tmin)
     from .planner import _words
@@ -1051,8 +1052,8 @@ def stage_shorts(job, deadline):
                  "calm_camera": job.get("visual_style") == "anime_anatomy",
                  "scripture_tag": plan.get("scripture_tag", "WEB")}
         story["_img_map"] = [uniq[str(p)] for p in paths]
-        if job.get("tts_engine") == "piper":  # same voice as the long video
-            story["engine"] = "piper"
+        if job.get("tts_engine") in ("piper", "gcloud"):  # same voice as the long video
+            story["engine"] = job["tts_engine"]
         max_speed = 1.3 if lang.is_ar(job) else 1.15  # Arabic voices read slowly; a little faster still sounds natural
         while True:
             nar, total, _speed = _narrate_fit(story, config.SHORT_MIN_SECONDS + 3, lmax - 2, min(lmax - 5, 52.0), max_speed)

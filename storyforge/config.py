@@ -51,6 +51,8 @@ def env_int(name, default):
 
 
 GEMINI_API_KEY = env("GEMINI_API_KEY")
+GOOGLE_TTS_API_KEY = env("GOOGLE_TTS_API_KEY")  # Google Cloud Text-to-Speech: clear Arabic voice (WaveNet)
+GOOGLE_TTS_VOICE = env("GOOGLE_TTS_VOICE", "ar-XA-Wavenet-B")  # Arabic male; ar-XA-Wavenet-C is another male
 GEMINI_MODEL = env("GEMINI_MODEL")  # optional; auto-picks the newest Flash model
 CF_ACCOUNT_ID = env("CF_ACCOUNT_ID")
 CF_API_TOKEN = env("CF_API_TOKEN")

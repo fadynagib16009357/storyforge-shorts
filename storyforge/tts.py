@@ -1,4 +1,4 @@
-"""Narration with Kokoro-82M (Apache-2.0, runs free on CPU; English) or Microsoft Edge neural voices (edge-tts; Arabic)
+"""Narration with Kokoro-82M (Apache-2.0, runs free on CPU; English) or Arabic voices (Google Cloud TTS, Edge, or offline Piper)
 + word-level timestamps for captions.
 
 Emotional delivery is approximated per line: speaking rate, pause length and level change
@@ -77,7 +77,66 @@ def _edge(text, voice, speed):
 
 
 class EdgeUnavailable(RuntimeError):
+    """A cloud voice (Edge or Google Cloud) can't be reached: the whole video switches to the offline Piper voice."""
+
+
+class GcloudUnavailable(EdgeUnavailable):
     pass
+
+
+GCLOUD_TTS = "https://texttospeech.googleapis.com/v1beta1/text:synthesize"
+
+
+def _gcloud(text, speed, voice=None):
+    """Arabic narration with Google Cloud Text-to-Speech (WaveNet). Exact word timings come from one SSML <mark>
+    before every word. Returns (audio float32 @24k, words)."""
+    import base64
+    import subprocess
+    import time
+    from xml.sax.saxutils import escape
+
+    import requests
+
+    if not config.GOOGLE_TTS_API_KEY:
+        raise GcloudUnavailable("GOOGLE_TTS_API_KEY is not set")
+    voice = voice or config.GOOGLE_TTS_VOICE
+    tokens = text.split()
+    ssml = "<speak>" + " ".join(f'<mark name="w{i}"/>{escape(w)}' for i, w in enumerate(tokens)) + "</speak>"
+    body = {"input": {"ssml": ssml},
+            "voice": {"languageCode": "-".join(voice.split("-")[:2]), "name": voice},
+            "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": SR,
+                            "speakingRate": round(max(0.5, min(2.0, speed)), 3)},
+            "enableTimePointing": ["SSML_MARK"]}
+    last = None
+    for attempt in range(3):
+        try:
+            r = requests.post(GCLOUD_TTS, params={"key": config.GOOGLE_TTS_API_KEY}, json=body, timeout=60)
+            if r.status_code in (400, 401, 403, 404):  # bad key, API not enabled or no billing: retrying won't help
+                raise GcloudUnavailable(f"Google TTS HTTP {r.status_code}: {r.text[:300]}")
+            r.raise_for_status()
+            d = r.json()
+            wav = base64.b64decode(d.get("audioContent") or "")
+            if not wav:
+                raise RuntimeError("no audio returned")
+            pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ac", "1", "-ar", str(SR), "pipe:1"],
+                                 input=wav, capture_output=True, check=True).stdout
+            audio = np.frombuffer(pcm, np.float32).copy()
+            dur = len(audio) / SR
+            starts = {}
+            for tp in d.get("timepoints") or []:
+                m = re.fullmatch(r"w(\d+)", str(tp.get("markName", "")))
+                if m:
+                    starts[int(m.group(1))] = float(tp.get("timeSeconds", 0.0))
+            if len(starts) < len(tokens):
+                return audio, _estimate_words(text, dur)
+            words = [(w, starts[i], starts[i + 1] if i + 1 < len(tokens) else dur) for i, w in enumerate(tokens)]
+            return audio, words
+        except GcloudUnavailable:
+            raise
+        except Exception as e:  # network hiccup or throttling: wait and retry
+            last = e
+            time.sleep(3 * (attempt + 1))
+    raise GcloudUnavailable(f"Google TTS failed: {last}")
 
 
 PIPER_AR = ("ar/ar_JO/kareem/medium", "ar_JO-kareem-medium")  # free, offline, MIT-licensed model (rhasspy/piper-voices)
@@ -118,6 +177,8 @@ def synth_line(text, voice, speed, engine=None):
         return _placeholder(text, speed)
     if engine == "piper":
         return _piper(_speakable(text), speed)
+    if engine == "gcloud":
+        return _gcloud(_speakable(text), speed)
     if is_edge(voice):
         return _edge(_speakable(text), voice, speed)
     pipe = _pipe(voice)
@@ -180,9 +241,9 @@ def narrate(story, speed_scale=1.0):
     An Edge voice that can't be reached switches the WHOLE story to the offline Piper voice (never a mix of voices);
     story["engine"] = "piper" forces Piper (so a video's Shorts match its long video)."""
     engine = story.get("engine") or ("edge" if is_edge(story["voice"]) else "kokoro")
-    if engine == "edge":
+    if engine in ("edge", "gcloud"):
         try:
-            return _narrate(story, speed_scale, "edge")
+            return _narrate(story, speed_scale, engine)
         except EdgeUnavailable as e:
             print(f"[tts] {e} -> switching this video to the offline Piper Arabic voice")
             engine = "piper"
