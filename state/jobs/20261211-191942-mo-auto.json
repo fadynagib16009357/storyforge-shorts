@@ -18,13 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-11T19:19:42+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/XHXcWcd4f2g/edit → 'Related video' → choose “How Saturday Night Live Conquered TV With Fake Ads” (https://youtu.be/WDYIy2x6Gfo) → Save."
+ ],
  "log": [
   "[2026-12-11T19:19:42+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-11T19:27:21+00:00] topic chosen automatically: How Nike Stole Michael Jordan From Adidas With One Radical Strategy",
@@ -33,7 +35,12 @@
   "[2026-12-11T19:46:18+00:00] narration: 12.4 min at speed 1.00, 1302 timed words, voice am_michael (kokoro)",
   "[2026-12-11T19:58:52+00:00] long video rendered in 660s: 1920x1080, 12.4 min",
   "[2026-12-11T19:58:59+00:00] thumbnail ready",
-  "[2026-12-11T20:00:35+00:00] Short 1 rendered: 47.9s — The $179 Car Made Entirely of Clay"
+  "[2026-12-11T20:00:35+00:00] Short 1 rendered: 47.9s — The $179 Car Made Entirely of Clay",
+  "[2026-12-11T20:00:41+00:00] quality checks passed",
+  "[2026-12-11T20:00:48+00:00] long video uploaded: https://youtu.be/WDYIy2x6Gfo (public)",
+  "[2026-12-11T20:00:53+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-11T20:00:59+00:00] Short 1 uploaded: https://youtube.com/shorts/XHXcWcd4f2g (public). Related video: manual_required",
+  "[2026-12-11T20:00:59+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/XHXcWcd4f2g/edit → 'Related video' → choose “How Saturday Night Live Conquered TV With Fake Ads” (https://youtu.be/WDYIy2x6Gfo) → Save."
  ],
  "assets": {
   "shorts": [
@@ -46,7 +53,7 @@
     "title": "The $179 Car Made Entirely of Clay"
    }
   ],
-  "work": "867011018",
+  "work": "867016571",
   "long": {
    "file": "20261211-191942-mo-auto-long.mp4",
    "asset": "867009639",
@@ -55,9 +62,45 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "XHXcWcd4f2g",
+    "url": "https://youtube.com/shorts/XHXcWcd4f2g",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T20:00:58+00:00",
+    "title": "The $179 Car Made Entirely of Clay",
+    "related": {
+     "status": "manual_required",
+     "short_id": "XHXcWcd4f2g",
+     "long_id": "WDYIy2x6Gfo",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/XHXcWcd4f2g/edit → 'Related video' → choose “How Saturday Night Live Conquered TV With Fake Ads” (https://youtu.be/WDYIy2x6Gfo) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Marketing & Pricing",
+    "comment_id": "Ugx_7BTA4ICTQzldKlZ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "WDYIy2x6Gfo",
+   "url": "https://youtu.be/WDYIy2x6Gfo",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-11T20:00:48+00:00",
+   "thumbnail": "set",
+   "playlist": "Marketing & Pricing",
+   "comment_id": "UgyivZRfThHrCP_6Lz14AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-11T20:00:35+00:00",
+ "updated": "2026-12-11T20:00:59+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Art of the Fake Ad: How Satire Conquered Television",
@@ -1358,5 +1401,56 @@
    "The Business of Satire"
   ]
  ],
- "thumb_path": "state/jobs/20261211-191942-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261211-191942-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-11T20:00:41+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261211-191942-mo-auto-long.mp4",
+   "title": "How Saturday Night Live Conquered TV With Fake Ads",
+   "description": "Discover how Saturday Night Live turned commercial parodies into an enduring comedic institution. Explore the history of how these fake ads dissected corporate marketing and consumer culture for decades.\n\nChapters\n00:00 The Post-Monologue Ritual\n01:40 Prime-Time Legacy\n03:24 Deconstructing Consumer Products\n05:24 The Automotive Illusion\n07:02 Targeting Modern Media\n08:45 Crisis and Corporate Spin\n10:50 The Business of Satire\n\nSources\n• Wikipedia: List of Saturday Night Live commercial parodies — https://en.wikipedia.org/wiki/List_of_Saturday_Night_Live_commercial_parodies\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#SaturdayNightLive #ComedyHistory #MediaAnalysis",
+   "tags": "Saturday Night Live, SNL fake ads, commercial parodies, SNL history, consumer culture, television satire, marketing parody, SNL sketches, comedy history, media criticism, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261211-191942-mo-auto/thumb.jpg",
+   "titles": [
+    "How Saturday Night Live Conquered TV With Fake Ads",
+    "The Business and Brilliance of SNL Commercial Parodies",
+    "How Satire Took Over Television's Ad Breaks"
+   ],
+   "pinned_comment": "What is your all-time favorite fake commercial from Saturday Night Live?",
+   "playlist": "Marketing & Pricing"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261211-191942-mo-auto-short1.mp4",
+    "title": "The $179 Car Made Entirely of Clay",
+    "description": "Would you buy a car made entirely of clay for 179 dollars?\n\n▶ Full video: How Saturday Night Live Conquered TV With Fake Ads\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: List of Saturday Night Live commercial parodies\n\n#Shorts #SaturdayNightLive #Marketing #Satire #BusinessHistory",
+    "titles": [
+     "The $179 Car Made Entirely of Clay",
+     "Why TV Ads Parodied a $179 Clay Car",
+     "How a Fake Clay Car Exposed Corporate Marketing"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Saturday Night Live Conquered TV With Fake Ads”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
