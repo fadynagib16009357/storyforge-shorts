@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-11T05:00:48+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,10 +30,21 @@
   "[2026-12-11T05:38:48+00:00] plan ready: 'قصة يونان والنبي الذي هرب من أمر الله', 7 chapters, 46 scenes, 878 words, 3 Shorts",
   "[2026-12-11T05:40:35+00:00] 51 images ready",
   "[2026-12-11T05:41:01+00:00] narration: 10.7 min at speed 1.00, 878 timed words, voice ar-EG-ShakirNeural (piper)",
-  "[2026-12-11T05:52:17+00:00] long video rendered in 591s: 1920x1080, 10.7 min"
+  "[2026-12-11T05:52:17+00:00] long video rendered in 591s: 1920x1080, 10.7 min",
+  "[2026-12-11T05:52:22+00:00] thumbnail ready",
+  "[2026-12-11T05:54:03+00:00] Short 1 rendered: 54.6s — لماذا هرب يونان من نينوى حقاً؟"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261211-050048-jonah-and-the-great-fish-short1.mp4",
+    "asset": "863946962",
+    "sha256": "ffb09f0768ed9c5e7b35bd452676a4591f32f9b1a4f2d851d62f5f88bb29ede9",
+    "n": 1,
+    "duration": 54.6,
+    "title": "لماذا هرب يونان من نينوى حقاً؟"
+   }
+  ],
   "work": "863942422",
   "long": {
    "file": "20261211-050048-jonah-and-the-great-fish-long.mp4",
@@ -46,7 +57,7 @@
   "shorts": []
  },
  "tts_engine": "piper",
- "updated": "2026-12-11T05:52:20+00:00",
+ "updated": "2026-12-11T05:54:03+00:00",
  "plan": {
   "title": "قصة يونان والحوت العظيم",
   "logline": "رحلة النبي يونان من الهروب في أعماق البحار إلى التوبة في نينوى، وكيف تعلمنا قصته الرحمة الإلهية.",
@@ -1377,5 +1388,6 @@
    535.4,
    "درس الرحمة الإلهية"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261211-050048-jonah-and-the-great-fish/thumb.jpg"
 }
