@@ -23,6 +23,7 @@ GRADES = {  # (r, g, b) gain, saturation, contrast, lift
 }
 
 MOVES = {  # zoom start/end, centre x start/end, centre y start/end (normalised 0..1)
+    "calm": ((1.00, 1.04), (0.50, 0.50), (0.50, 0.50)),  # owner 2026-12-11: barely moves, no punch-ins
     "push_in": ((1.00, 1.16), (0.50, 0.50), (0.48, 0.46)),
     "pull_out": ((1.16, 1.00), (0.50, 0.50), (0.46, 0.48)),
     "pan_left": ((1.06, 1.08), (0.62, 0.38), (0.48, 0.48)),
@@ -71,6 +72,9 @@ def plan_shots(story, timing, total):
     for i, (a, b) in enumerate(zip(starts, ends)):
         cam = story["scenes"][i]["camera"]
         dur = b - a
+        if story.get("calm_camera"):
+            shots.append({"scene": i, "start": a, "end": b, "move": "calm", "variant": 0})
+            continue
         reused = i > 0 and img_map[i] == img_map[i - 1]
         v0, v1 = (2, 1) if reused else (0, 1)  # reused image -> start on a different framing
         if dur > 3.6:

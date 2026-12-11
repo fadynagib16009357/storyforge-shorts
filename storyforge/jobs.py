@@ -1048,6 +1048,7 @@ def stage_shorts(job, deadline):
         story = {"id": f"{job['id']}-s{sh['n']}", "scenes": sh["scenes"], "voice": job.get("voice") or profiles.get(job["profile"])["short_voice"],
                  "mood": plan["mood"], "yt": sh["yt"], "label_start": "",  # top of a Short shows the hook headline
                  "label_end": plan.get("label_end", ""), "language": plan.get("language", "en"),
+                 "calm_camera": job.get("visual_style") == "anime_anatomy",
                  "scripture_tag": plan.get("scripture_tag", "WEB")}
         story["_img_map"] = [uniq[str(p)] for p in paths]
         if job.get("tts_engine") == "piper":  # same voice as the long video

@@ -164,13 +164,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     if label_start:
         lines.append(f"Dialogue: 1,{_t(0)},{_t(3.2)},Tag,,0,0,0,,{{\\pos(540,200)\\fad(150,400)}}{_esc(label_start).upper()}")
     hook = _screen_hook(story)
+    hook_y = 1020 if story.get("calm_camera") else 290  # drawn character: keep the headline off his face
     if hook:
-        lines.append(f"Dialogue: 2,{_t(0)},{_t(3.0)},Hook,,0,0,0,,{{\\pos(540,290)\\fad(0,300)"
+        lines.append(f"Dialogue: 2,{_t(0)},{_t(3.0)},Hook,,0,0,0,,{{\\pos(540,{hook_y})\\fad(0,300)"
                      f"\\fscx85\\fscy85\\t(0,150,\\fscx100\\fscy100)}}{hook}")
     for (a, b, ref) in story.get("_refs", []):  # scripture reference shown while a verse is read
         lines.append(f"Dialogue: 1,{_t(a)},{_t(b)},Tag,,0,0,0,,{{\\pos(540,1560)\\fad(200,200)}}{_esc(ref).upper()} ({_esc(story.get('scripture_tag', 'WEB'))})")
     if label_end:
-        lines.append(f"Dialogue: 1,{_t(duration - 2.6)},{_t(duration)},Tag,,0,0,0,,{{\\pos(540,230)\\fad(300,0)}}{_esc(label_end).upper()}")
+        end_text = _esc(label_end).upper()
+        if len(end_text) > 40:  # too wide for one line at this size: break at the middle dot
+            end_text = end_text.replace(" · ", "\\N").replace(" • ", "\\N")
+        lines.append(f"Dialogue: 1,{_t(duration - 2.6)},{_t(duration)},Tag,,0,0,0,,{{\\pos(540,230)\\fad(300,0)}}{end_text}")
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(header + "\n".join(lines) + "\n")
     return out_path
