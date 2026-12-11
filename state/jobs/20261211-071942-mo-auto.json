@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-11T07:19:42+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-11T07:19:46+00:00] topic chosen automatically: How Starbucks Survived Its Overexpansion Crisis by Shutting Every Store for a Day",
   "[2026-12-11T07:20:36+00:00] plan ready: 'The Day Starbucks Shut Down Every Single Store', 7 chapters, 71 scenes, 1267 words, 1 Shorts",
   "[2026-12-11T07:22:28+00:00] 62 images ready",
-  "[2026-12-11T07:27:47+00:00] narration: 10.7 min at speed 1.00, 1267 timed words, voice am_michael (kokoro)"
+  "[2026-12-11T07:27:47+00:00] narration: 10.7 min at speed 1.00, 1267 timed words, voice am_michael (kokoro)",
+  "[2026-12-11T07:41:10+00:00] long video rendered in 730s: 1920x1080, 10.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "864249327"
+  "work": "864294956",
+  "long": {
+   "file": "20261211-071942-mo-auto-long.mp4",
+   "asset": "864293473",
+   "sha256": "1d6c0ce88c97b1bf5514878f8329ad2227f512d709d4c53ea20eafb49a173dec",
+   "duration": 639.5
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T07:27:50+00:00",
+ "updated": "2026-12-11T07:41:14+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Day Starbucks Shut Down",
@@ -1221,5 +1228,35 @@
    70
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Silent Shutdown"
+  ],
+  [
+   112.5,
+   "Rapid Expansion"
+  ],
+  [
+   216.3,
+   "The Cost of Speed"
+  ],
+  [
+   287.7,
+   "The Confidential Memo"
+  ],
+  [
+   384.3,
+   "Retraining the Baristas"
+  ],
+  [
+   469.8,
+   "The Bitter Pill"
+  ],
+  [
+   561.5,
+   "A Reborn Culture"
+  ]
+ ]
 }
