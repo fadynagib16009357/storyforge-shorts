@@ -21,6 +21,8 @@ or at several by angle: {"default": ..., "back": ..., "lineup": ...}.
 | trained-pushup.jpg | trained build, top of a push-up, side view | push-up scenes |
 | trained-squat.jpg | trained build, bottom of a bodyweight squat, side view | squat / leg exercise scenes |
 | trained-pullup.jpg | trained build, hanging from a pull-up bar, back view | pull-up / back exercise scenes |
+| average-tired.jpg | everyday build, bent over with hands on knees, out of breath, side view | tired / day 1 scenes |
+| fit-jog.jpg | a bit leaner (not bulky), jogging easily, side view | cardio / later-days scenes |
 
 Ideas: a 30-day video can use two characters (e.g. `day1` = skinny.png or average.png, `day30` = trained.png),
 each with its own reference picture. Add new pictures here with a line in this table; never delete old ones.
