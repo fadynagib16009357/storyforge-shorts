@@ -18,13 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-11T03:53:24+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MnAkULTATGo/edit → 'Related video' → choose “Sleep Only 5 Hours a Night and This Happens to Your Body” (https://youtu.be/_LpXIkjXg00) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8hClkmLGlxQ/edit → 'Related video' → choose “Sleep Only 5 Hours a Night and This Happens to Your Body” (https://youtu.be/_LpXIkjXg00) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/iscyF16ZUMc/edit → 'Related video' → choose “Sleep Only 5 Hours a Night and This Happens to Your Body” (https://youtu.be/_LpXIkjXg00) → Save."
+ ],
  "log": [
   "[2026-12-11T03:53:24+00:00] job created for body-decoded: What happens to your body if you sleep only 5 hours a night (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-11T04:39:26+00:00] using the hand-written production plan 'Sleep Only 5 Hours a Night and This Happens to Your Body' (seed)",
@@ -35,7 +39,15 @@
   "[2026-12-11T04:53:14+00:00] thumbnail ready",
   "[2026-12-11T04:54:51+00:00] Short 1 rendered: 51.1s — Feel Fine on 5 Hours of Sleep? That's the Problem",
   "[2026-12-11T04:56:49+00:00] Short 2 rendered: 54.9s — Bad Sleep Is Ruining Your Diet (Here's Proof)",
-  "[2026-12-11T04:58:28+00:00] Short 3 rendered: 51.6s — Sleep 5 Hours and Your Testosterone Drops"
+  "[2026-12-11T04:58:28+00:00] Short 3 rendered: 51.6s — Sleep 5 Hours and Your Testosterone Drops",
+  "[2026-12-11T04:58:35+00:00] quality checks passed",
+  "[2026-12-11T04:58:41+00:00] long video uploaded: https://youtu.be/_LpXIkjXg00 (public)",
+  "[2026-12-11T04:58:49+00:00] Short 1 uploaded: https://youtube.com/shorts/MnAkULTATGo (public). Related video: manual_required",
+  "[2026-12-11T04:58:49+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MnAkULTATGo/edit → 'Related video' → choose “Sleep Only 5 Hours a Night and This Happens to Your Body” (https://youtu.be/_LpXIkjXg00) → Save.",
+  "[2026-12-11T04:58:53+00:00] Short 2 uploaded: https://youtube.com/shorts/8hClkmLGlxQ (public). Related video: manual_required",
+  "[2026-12-11T04:58:53+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8hClkmLGlxQ/edit → 'Related video' → choose “Sleep Only 5 Hours a Night and This Happens to Your Body” (https://youtu.be/_LpXIkjXg00) → Save.",
+  "[2026-12-11T04:58:57+00:00] Short 3 uploaded: https://youtube.com/shorts/iscyF16ZUMc (public). Related video: manual_required",
+  "[2026-12-11T04:58:57+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/iscyF16ZUMc/edit → 'Related video' → choose “Sleep Only 5 Hours a Night and This Happens to Your Body” (https://youtu.be/_LpXIkjXg00) → Save."
  ],
  "assets": {
   "shorts": [
@@ -64,7 +76,7 @@
     "title": "Sleep 5 Hours and Your Testosterone Drops"
    }
   ],
-  "work": "863776537",
+  "work": "863790294",
   "long": {
    "file": "20261211-035324-bo-what-happens-to-your-body-if-you-sle-long.mp4",
    "asset": "863775881",
@@ -73,9 +85,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "MnAkULTATGo",
+    "url": "https://youtube.com/shorts/MnAkULTATGo",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T04:58:48+00:00",
+    "title": "Feel Fine on 5 Hours of Sleep? That's the Problem",
+    "related": {
+     "status": "manual_required",
+     "short_id": "MnAkULTATGo",
+     "long_id": "_LpXIkjXg00",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MnAkULTATGo/edit → 'Related video' → choose “Sleep Only 5 Hours a Night and This Happens to Your Body” (https://youtu.be/_LpXIkjXg00) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Recovery & Sleep",
+    "comment_id": "Ugx8gyohQhK1Zktrsgl4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "8hClkmLGlxQ",
+    "url": "https://youtube.com/shorts/8hClkmLGlxQ",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T04:58:52+00:00",
+    "title": "Bad Sleep Is Ruining Your Diet (Here's Proof)",
+    "related": {
+     "status": "manual_required",
+     "short_id": "8hClkmLGlxQ",
+     "long_id": "_LpXIkjXg00",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8hClkmLGlxQ/edit → 'Related video' → choose “Sleep Only 5 Hours a Night and This Happens to Your Body” (https://youtu.be/_LpXIkjXg00) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Recovery & Sleep",
+    "comment_id": "UgzvtPZHJCxdAPyO6AF4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "iscyF16ZUMc",
+    "url": "https://youtube.com/shorts/iscyF16ZUMc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-11T04:58:56+00:00",
+    "title": "Sleep 5 Hours and Your Testosterone Drops",
+    "related": {
+     "status": "manual_required",
+     "short_id": "iscyF16ZUMc",
+     "long_id": "_LpXIkjXg00",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/iscyF16ZUMc/edit → 'Related video' → choose “Sleep Only 5 Hours a Night and This Happens to Your Body” (https://youtu.be/_LpXIkjXg00) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Recovery & Sleep",
+    "comment_id": "Ugy7xtZDLrdsPkaDoVR4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "_LpXIkjXg00",
+   "url": "https://youtu.be/_LpXIkjXg00",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-11T04:58:41+00:00",
+   "thumbnail": "set",
+   "playlist": "Recovery & Sleep",
+   "comment_id": "UgwZKBxkN6z06Lr_xdx4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-11T04:58:28+00:00",
+ "updated": "2026-12-11T04:58:57+00:00",
  "plan": {
   "title": "Sleep Only 5 Hours a Night and This Happens to Your Body",
   "logline": "Night by night and year by year: what chronic five-hour sleep does to hunger hormones, blood sugar, muscle, testosterone, immunity and your own sense of how impaired you are, and how to climb back to seven hours.",
@@ -1653,5 +1743,82 @@
    "Your Way Back"
   ]
  ],
- "thumb_path": "state/jobs/20261211-035324-bo-what-happens-to-your-body-if-you-sle/thumb.jpg"
+ "thumb_path": "state/jobs/20261211-035324-bo-what-happens-to-your-body-if-you-sle/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-11T04:58:34+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261211-035324-bo-what-happens-to-your-body-if-you-sle-long.mp4",
+   "title": "Sleep Only 5 Hours a Night and This Happens to Your Body",
+   "description": "Do you feel fine on five hours of sleep? From hunger hormones after two short nights to blood sugar, muscle and testosterone after a week, and a brain that stops noticing its own decline after two weeks, here is what chronic short sleep does to your body, plus a simple plan to get back to seven hours. Based on sleep-lab studies and meta-analyses; educational only, not medical advice.\n\nChapters\n00:00 Night 1\n01:17 Day 2\n02:22 Day 5\n03:37 The First Week\n05:06 Two Weeks In\n06:43 After Months and Years\n08:04 Your Way Back\n\nSources\n• Van Dongen et al. 2003, The cumulative cost of additional wakefulness (Sleep) — https://read.qxmd.com/read/12683469/the-cumulative-cost-of-additional-wakefulness-dose-response-effects-on-neurobehavioral-functions-and-sleep-physiology-from-chronic-sleep-restriction-and-total-sleep-deprivation\n• Spiegel et al. 1999, Impact of sleep debt on metabolic and endocrine function (Lancet) — https://pubmed.ncbi.nlm.nih.gov/10543671/\n• Spiegel et al. 2004, Sleep curtailment in healthy young men: decreased leptin, elevated ghrelin, increased hunger and appetite — https://qxmd.com/r/15583226\n• Saner et al. 2020, Exercise mitigates sleep-loss-induced changes in glucose tolerance, mitochondrial function, sarcoplasmic protein synthesis (Mol Metab) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7704425\n• Leproult & Van Cauter 2011, Effect of 1 week of sleep restriction on testosterone levels in young healthy men (JAMA) — https://pmc.ncbi.nlm.nih.gov/articles/4445839/\n• Prather et al. 2015, Behaviorally assessed sleep and susceptibility to the common cold (Sleep) — https://pmc.ncbi.nlm.nih.gov/articles/4531403/\n• Prather et al. 2012, Sleep and antibody response to hepatitis B vaccination (Sleep) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3397812\n• Nedeltcheva et al. 2010, Insufficient sleep undermines dietary efforts to reduce adiposity (Ann Intern Med) — https://pmc.ncbi.nlm.nih.gov/articles/PMC2951287\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#Sleep #SleepDeprivation #BodyScience",
+   "tags": "sleep only 5 hours, what happens if you sleep 5 hours, sleep deprivation, lack of sleep effects, sleep and fat loss, sleep and testosterone, sleep and muscle, how much sleep do you need, sleep restriction, sleep and hunger, sleep and immune system, human body, fitness science, fitness, workout, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261211-035324-bo-what-happens-to-your-body-if-you-sle/thumb.jpg",
+   "titles": [
+    "Sleep Only 5 Hours a Night and This Happens to Your Body",
+    "What 5 Hours of Sleep Really Does to You (Night by Night)",
+    "You're Not Used to 5 Hours of Sleep. Here's the Proof"
+   ],
+   "pinned_comment": "How many hours did you actually sleep last night, and what's one thing you could change tonight to get closer to seven?",
+   "playlist": "Recovery & Sleep"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261211-035324-bo-what-happens-to-your-body-if-you-sle-short1.mp4",
+    "title": "Feel Fine on 5 Hours of Sleep? That's the Problem",
+    "description": "Do you feel fine on five hours of sleep? That feeling is the problem.\n\n▶ Full video: Sleep Only 5 Hours a Night and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Sleep #SleepDeprivation #BodyScience",
+    "titles": [
+     "Feel Fine on 5 Hours of Sleep? That's the Problem",
+     "Short Sleep Fools Your Brain (14-Day Study)",
+     "You're Not Used to 5 Hours of Sleep"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Sleep Only 5 Hours a Night and This Happens to Your Body”."
+   },
+   {
+    "n": 2,
+    "file": "20261211-035324-bo-what-happens-to-your-body-if-you-sle-short2.mp4",
+    "title": "Bad Sleep Is Ruining Your Diet (Here's Proof)",
+    "description": "Can bad sleep ruin your diet? Same diet, less fat lost.\n\n▶ Full video: Sleep Only 5 Hours a Night and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FatLoss #Sleep #BodyScience",
+    "titles": [
+     "Bad Sleep Is Ruining Your Diet (Here's Proof)",
+     "Sleep 5.5 Hours and You Lose Less Fat",
+     "Why Short Sleep Makes You So Hungry"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Sleep Only 5 Hours a Night and This Happens to Your Body”."
+   },
+   {
+    "n": 3,
+    "file": "20261211-035324-bo-what-happens-to-your-body-if-you-sle-short3.mp4",
+    "title": "Sleep 5 Hours and Your Testosterone Drops",
+    "description": "Does sleeping five hours lower your testosterone? In one small study, it did.\n\n▶ Full video: Sleep Only 5 Hours a Night and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Testosterone #Sleep #BodyScience",
+    "titles": [
+     "Sleep 5 Hours and Your Testosterone Drops",
+     "One Week of Bad Sleep Cost These Men Years",
+     "Short Sleep vs Testosterone: The Study"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Sleep Only 5 Hours a Night and This Happens to Your Body”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
