@@ -34,6 +34,38 @@ def _get(url, params=None, timeout=30):
     raise RuntimeError(f"research request failed: {url}: {last}")
 
 
+# ---------------------------------------------------------------- Quran / Islam filter (Bible channel)
+_TASHKEEL = re.compile(r"[ً-ٰٟـ]")
+QURAN_RE = re.compile(r"(?i)\b(qur.?an|koran|quranic|surah?s?|hadiths?|islam\w*|muslims?|mosques?|imams?|allah)\b|"
+                      r"قرآن|قران|سورة|سوره|الإسلام|الاسلام|إسلامي|اسلامي|إسلامية|اسلامية|مسلم|حديث شريف|"
+                      r"عليه السلام|عليهم السلام|عليها السلام|صلى الله عليه|رضي الله|نبي الله")
+HONORIFIC_RE = re.compile(r"\s*\(?(عليه|عليهم|عليها) السلام\)?|\s*\(?صلى الله عليه وسلم\)?")
+
+
+def mentions_quran(text):
+    """True when text mentions the Quran, Islam or Islamic honorifics (Arabic vowel marks ignored)."""
+    return bool(QURAN_RE.search(_TASHKEEL.sub("", str(text or ""))))
+
+
+def strip_quran(text):
+    """Remove Wikipedia sections and paragraphs about the Quran / Islam (used for the Bible channel's research)."""
+    out, skip_level = [], 0
+    for block in re.split(r"\n(?=={2,} )", str(text or "")):
+        m = re.match(r"(={2,}) (.+?) ={2,}", block)
+        if m:
+            level = len(m.group(1))
+            if skip_level and level > skip_level:
+                continue
+            skip_level = level if mentions_quran(m.group(2)) else 0
+            if skip_level:
+                continue
+        elif skip_level:
+            continue
+        paras = [p for p in block.split("\n") if not mentions_quran(p)]
+        out.append("\n".join(paras))
+    return "\n".join(out)
+
+
 # ---------------------------------------------------------------- Wikipedia
 def wikipedia(topic, max_articles=3, max_chars=9000):
     """Returns {'text': plain-text extracts, 'sources': [{'title','url'}]} for the best-matching articles."""

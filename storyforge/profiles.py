@@ -21,7 +21,11 @@ PROFILES = {
 - Scripture quotations: NEVER write scripture text yourself. Put a scene with "scripture": "Book C:V" or
   "Book C:V-V" (a real reference) and leave "text" empty; the system inserts the exact World English Bible wording.
   Use 2-6 short quotations in a long video, at key moments.
-- Respectful toward faith; avoid denominational controversy. Draw honest lessons and reflections for daily life.""",
+- Respectful toward faith; avoid denominational controversy. Draw honest lessons and reflections for daily life.
+- BIBLE ONLY (owner rule): this is a Christian Bible channel. Never mention, quote or cite the Quran, surahs, hadith,
+  Islam or Islamic tradition, in any language, anywhere (narration, Shorts, titles, tags, hashtags, descriptions,
+  pinned comments, visuals). Never use Islamic honorifics or phrasing such as "عليه السلام" or "نبي الله". Use the
+  Bible's own names (for example يونان, not يونس). Only Bible references in "scripture".""",
         "research": ["bible", "wikipedia"],
         "style": "epic cinematic biblical-era film still, warm golden-hour light, ancient Near East setting, "
                  "historically plausible clothing and architecture, painterly realism, 35mm, rich earth tones",

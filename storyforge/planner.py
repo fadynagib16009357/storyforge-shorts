@@ -75,6 +75,8 @@ def do_research(job):
     if "wikipedia" in p["research"]:
         try:
             w = research.wikipedia(query)
+            if "bible" in p["research"]:  # Bible channel: no Quran / Islam material in the research notes
+                w["text"] = research.strip_quran(w["text"])
             if w["text"]:
                 brief.append(w["text"])
                 sources += w["sources"]
@@ -438,6 +440,86 @@ def _pick_title(yt):
     return yt
 
 
+def _strip_quran_plan(plan, warnings):
+    """Bible channel (owner rule): remove every Quran / Islam mention and Islamic honorific from a plan."""
+    q = research.mentions_quran
+
+    def clean(t):
+        return re.sub(r"\s{2,}", " ", research.HONORIFIC_RE.sub("", str(t or ""))).strip()
+
+    def scene_ok(s):
+        ref = str(s.get("scripture") or "")
+        if ref:
+            norm = research.normalize_ref(ref)
+            m = research.REF_RE.match(norm) if norm else None
+            if not m or not research.book_number(m.group(1).strip().title()):  # e.g. "Hud 11:40" is not a Bible book
+                return False
+        return not any(q(s.get(k)) for k in ("text", "intro", "visual", "scripture"))
+
+    def sentences(t):  # drop only the sentences that mention the Quran / Islam
+        parts = re.split(r"(?<=[.!?؟。])\s+", clean(t))
+        return " ".join(p for p in parts if not q(p))
+
+    removed, old_to_new, i_old, i_new = 0, {}, 0, 0
+    for ch in plan.get("chapters", []):  # long video: keep a map so Shorts' image_from still points right
+        keep = []
+        for s in ch.get("scenes", []):
+            for k in ("text", "intro"):
+                if s.get(k):
+                    s[k] = clean(s[k])
+            if scene_ok(s):
+                old_to_new[i_old] = i_new
+                keep.append(s)
+                i_new += 1
+            else:
+                removed += 1
+            i_old += 1
+        ch["scenes"] = keep
+    for sh in [x for x in plan.get("shorts", []) if isinstance(x, dict)]:
+        keep = []
+        for s in sh.get("scenes", []):
+            for k in ("text", "intro"):
+                if s.get(k):
+                    s[k] = clean(s[k])
+            if not scene_ok(s):
+                removed += 1
+                continue
+            if isinstance(s.get("image_from"), int):
+                s["image_from"] = old_to_new.get(s["image_from"])
+            keep.append(s)
+        sh["scenes"] = keep
+    for ch in plan.get("chapters", []):
+        ch["title"] = clean(ch.get("title"))
+    for key in ("title", "logline"):
+        if plan.get(key):
+            plan[key] = clean(plan[key])
+    if plan.get("research_text"):
+        plan["research_text"] = research.strip_quran(plan["research_text"])
+    plan["sources"] = [s for s in plan.get("sources") or [] if not q(json.dumps(s, ensure_ascii=False))]
+    th = plan.get("thumbnail") or {}
+    if th.get("text"):
+        th["text"] = clean(th["text"])
+    yts = [plan.get("yt")] + [sh.get("yt") for sh in plan.get("shorts", []) if isinstance(sh, dict)]
+    for yt in [y for y in yts if isinstance(y, dict)]:
+        for k in ("tags", "hashtags", "titles"):
+            if isinstance(yt.get(k), list):
+                yt[k] = [clean(t) for t in yt[k] if not q(t)]
+        for k in ("title", "hook_line", "screen_hook", "description_intro", "pinned_comment"):
+            if yt.get(k):
+                yt[k] = sentences(yt[k]) if k in ("description_intro", "pinned_comment") else clean(yt[k])
+        if q(yt.get("title")):
+            yt["title"] = (yt.get("titles") or [""])[0] or clean(plan.get("title"))
+        if q(yt.get("screen_hook")) or q(yt.get("hook_line")):
+            for k in ("screen_hook", "hook_line"):
+                if q(yt.get(k)):
+                    yt[k] = ""
+    for sh in plan.get("shorts", []):
+        if isinstance(sh, dict) and sh.get("angle"):
+            sh["angle"] = clean(sh["angle"])
+    if removed:
+        warnings.append(f"removed {removed} scene(s) mentioning the Quran / Islam (Bible channel rule)")
+
+
 def finalize(job, plan):
     """Validate + clean a plan (AI-written or a hand-written seed). Resolves scripture to exact WEB text."""
     plan.setdefault("chapters", [])
@@ -454,6 +536,8 @@ def finalize(job, plan):
     plan["voice"] = job.get("voice") or prof["voice"]
     plan["mood"] = prof["mood"]
     warnings = plan.setdefault("warnings", [])
+    if "bible" in prof["research"]:
+        _strip_quran_plan(plan, warnings)
     for ch in plan["chapters"]:
         ch["scenes"] = [s for s in (_clean_scene(s, ids, warnings, language=lang.code(job)) for s in ch["scenes"]) if s]
         for sc in ch["scenes"]:  # charts: keep only when every number is in the research notes
