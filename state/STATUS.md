@@ -1,16 +1,8 @@
 # StoryForge status
-Updated: 2026-12-11T07:45:14+00:00
+Updated: 2026-12-11T11:58:24+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
-- gemini:gemini-flash-latest paused until 2026-12-11T08:05:00+00:00 ({
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota,)
-- gemini:gemini-3.8-flash paused until 2026-12-11T08:05:00+00:00 ({
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota,)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -23,6 +15,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **30 days of cardio, day by day** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **How Starbucks Survived Its Overexpansion Crisis by Shutting Every Store for a Day** — done · done · 100% — Finished — see the related-video step for each Short
 - **Jonah and the Great Fish** — done · done · 100% — Finished — see the related-video step for each Short
 - **David and Goliath** — done · done · 100% — Finished — see the related-video step for each Short
@@ -30,9 +23,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Push-ups vs bench press: which builds a bigger, stronger chest** — done · done · 100% — Finished — see the related-video step for each Short
 - **Lifting weights makes women bulky (strength training myths for women)** — done · done · 100% — Finished — see the related-video step for each Short
 - **30-day habit challenges** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
-- **Every major muscle group explained and how to train each one** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 
 ## Last run log
 ```
-[2026-12-11T07:45:14+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-11T11:58:24+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

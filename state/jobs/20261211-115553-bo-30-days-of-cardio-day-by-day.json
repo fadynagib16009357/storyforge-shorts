@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-11T11:55:53+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "held",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,7 +30,8 @@
   "[2026-12-11T11:55:55+00:00] using the hand-written production plan 'Do Cardio for 30 Days and This Happens' (seed)",
   "[2026-12-11T11:55:55+00:00] plan ready: 'Do Cardio for 30 Days and This Happens', 0 chapters, 0 scenes, 0 words, 1 Shorts",
   "[2026-12-11T11:56:01+00:00] 10 images ready",
-  "[2026-12-11T11:58:18+00:00] Short 1 rendered: 39.1s — Do Cardio for 30 Days and This Happens"
+  "[2026-12-11T11:58:18+00:00] Short 1 rendered: 39.1s — Do Cardio for 30 Days and This Happens",
+  "[2026-12-11T11:58:24+00:00] quality checks passed"
  ],
  "assets": {
   "shorts": [
@@ -43,12 +44,12 @@
     "title": "Do Cardio for 30 Days and This Happens"
    }
   ],
-  "work": "865190241"
+  "work": "865198343"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-11T11:58:18+00:00",
+ "updated": "2026-12-11T11:58:24+00:00",
  "plan": {
   "title": "Do Cardio for 30 Days and This Happens",
   "logline": "What changes over 30 days of cardio.",
@@ -327,5 +328,40 @@
   "language": "en",
   "scripture_tag": "WEB",
   "img_map": []
+ },
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-11T11:58:24+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": null,
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261211-115553-bo-30-days-of-cardio-day-by-day-short1.mp4",
+    "title": "Do Cardio for 30 Days and This Happens",
+    "description": "Do cardio for thirty days and your heart changes.\n\nAI-generated narration and images. Original music.\n\nSubscribe to build your body.\n\n#Shorts #fitness #cardio",
+    "titles": [
+     "Do Cardio for 30 Days and This Happens"
+    ],
+    "related_video": ""
+   }
+  ]
  }
 }
