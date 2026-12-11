@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-11T07:19:42+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 2 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -41,7 +41,9 @@
   "[2026-12-11T07:43:26+00:00] subtitles (CC) for the long video: uploaded",
   "[2026-12-11T07:43:30+00:00] Short 1 uploaded: https://youtube.com/shorts/uzZUXTAcCaY (public). Related video: manual_required",
   "[2026-12-11T07:43:30+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/uzZUXTAcCaY/edit → 'Related video' → choose “The Day Starbucks Shut Down Every Single Store” (https://youtu.be/Gl7HTOE3x-c) → Save.",
-  "[2026-12-11T07:45:10+00:00] restored saved work files from the previous run"
+  "[2026-12-11T07:45:10+00:00] restored saved work files from the previous run",
+  "[2026-12-11T07:45:14+00:00] publishing verified: Gl7HTOE3x-c=public, uzZUXTAcCaY=public",
+  "[2026-12-11T07:45:14+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -81,9 +83,9 @@
     "playlist": "Billion-Dollar Failures",
     "comment_id": "UgwKPtsGIjnyIFvGZu94AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -97,11 +99,11 @@
    "comment_id": "Ugy7RnIwOvp99nJen2Z4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "uploaded",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-11T07:45:10+00:00",
+ "updated": "2026-12-11T07:45:14+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Day Starbucks Shut Down",
@@ -1365,5 +1367,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
