@@ -1167,6 +1167,8 @@ class _Restart(Exception):
 def publish_mode(job):
     from . import channels
     mode = job.get("publish", "auto")
+    if job.get("channel") == "body-decoded" and job.get("visual_style") != "anime_anatomy":
+        return "hold"  # owner 2026-12-12: Body Decoded only releases videos in the new library style
     if mode == "auto":
         if job.get("channel", channels.DEFAULT) != channels.DEFAULT or job.get("profile") == "bible":
             mode = "public"  # upload as soon as QA passes (owner: other channels, and Bible stories again 2026-12-09)
