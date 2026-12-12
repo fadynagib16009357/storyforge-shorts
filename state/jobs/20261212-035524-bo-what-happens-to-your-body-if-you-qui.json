@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-12T03:55:24+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "9 Shorts already published today; the next one goes out Sun 14:00 UTC",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -35,7 +35,9 @@
   "[2026-12-12T05:21:33+00:00] thumbnail ready",
   "[2026-12-12T05:23:48+00:00] Short 1 rendered: 46.1s — What 30 Days Without Alcohol Does to Your Body",
   "[2026-12-12T05:25:48+00:00] Short 2 rendered: 40.5s — Why Alcohol Ruins Your Sleep (Even If You Pass Out)",
-  "[2026-12-12T05:28:00+00:00] Short 3 rendered: 51.2s — Does Alcohol After the Gym Kill Your Gains?"
+  "[2026-12-12T05:28:00+00:00] Short 3 rendered: 51.2s — Does Alcohol After the Gym Kill Your Gains?",
+  "[2026-12-12T05:28:08+00:00] quality checks passed",
+  "[2026-12-12T05:28:12+00:00] long video uploaded: https://youtu.be/d5EIGNzB7zQ (public)"
  ],
  "assets": {
   "shorts": [
@@ -64,7 +66,7 @@
     "title": "Does Alcohol After the Gym Kill Your Gains?"
    }
   ],
-  "work": "868722816",
+  "work": "868743419",
   "long": {
    "file": "20261212-035524-bo-what-happens-to-your-body-if-you-qui-long.mp4",
    "asset": "868721660",
@@ -73,9 +75,21 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "d5EIGNzB7zQ",
+   "url": "https://youtu.be/d5EIGNzB7zQ",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-12T05:28:12+00:00",
+   "thumbnail": "set",
+   "playlist": "What Happens If...",
+   "comment_id": "Ugz5mQTn7nfna4WduKp4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-12T05:28:00+00:00",
+ "updated": "2026-12-12T05:28:16+00:00",
  "plan": {
   "title": "Quit Alcohol for 30 Days: What Happens to Your Body",
   "logline": "A day-by-day look at one month without alcohol for everyday drinkers: fluids and sleep in the first days, recovery and muscle repair, then the blood-test changes doctors measured after 30 days, and what a dry month cannot do.",
@@ -1763,5 +1777,82 @@
    "Day 30"
   ]
  ],
- "thumb_path": "state/jobs/20261212-035524-bo-what-happens-to-your-body-if-you-qui/thumb.jpg"
+ "thumb_path": "state/jobs/20261212-035524-bo-what-happens-to-your-body-if-you-qui/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-12T05:28:08+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261212-035524-bo-what-happens-to-your-body-if-you-qui-long.mp4",
+   "title": "Quit Alcohol for 30 Days: What Happens to Your Body",
+   "description": "What really happens when an everyday drinker stops for 30 days? Day by day: why the first nights sleep differently, how alcohol slows muscle repair, and the blood pressure, blood sugar and liver test changes doctors measured after one month. Heavy or dependent drinkers should not stop suddenly without medical help. Educational only, not medical advice.\n\nChapters\n00:00 Day 1\n01:41 Days 2 to 3\n03:04 Week 1\n04:08 Week 2\n05:19 Weeks 3 to 4\n06:59 Day 30\n\nSources\n• Short-term abstinence from alcohol and changes in cardiovascular risk factors, liver function tests and cancer-related growth factors (Mehta et al. 2018, BMJ Open) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5942469\n• How Dry January is the secret to better sleep, saving money and losing weight (University of Sussex, de Visser) — https://www.sussex.ac.uk/broadcast/read/47131\n• Alcohol and sleep I: effects on normal sleep (Ebrahim et al. 2013) — https://pubmed.ncbi.nlm.nih.gov/23347102/\n• Alcohol ingestion impairs maximal post-exercise rates of myofibrillar protein synthesis (Parr et al. 2014, PLoS One) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3922864\n• Effects of alcohol consumption on copeptin levels and sodium-water homeostasis — https://pubmed.ncbi.nlm.nih.gov/31961713/\n• NHS: Calories in alcohol — https://www.nhs.uk/live-well/alcohol-advice/calories-in-alcohol/\n• NHS: Alcohol-related liver disease (ARLD) — https://www.nhs.uk/conditions/alcohol-related-liver-disease-arld/\n• StatPearls: Alcohol Withdrawal — https://www.statpearls.com/point-of-care/17335\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#DryJanuary #SoberCurious #BodyScience",
+   "tags": "quit alcohol for 30 days, dry january, what happens when you stop drinking, alcohol and sleep, alcohol and muscle, sober curious, alcohol free month, liver health, blood pressure, fitness science, recovery, what happens to your body, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261212-035524-bo-what-happens-to-your-body-if-you-qui/thumb.jpg",
+   "titles": [
+    "Quit Alcohol for 30 Days: What Happens to Your Body",
+    "One Month Without Alcohol: You Will Sleep Better",
+    "What a Dry Month Does to Your Blood, Sleep and Muscles"
+   ],
+   "pinned_comment": "Have you ever done a full month without alcohol? What changed most for you: sleep, energy or training?",
+   "playlist": "What Happens If..."
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261212-035524-bo-what-happens-to-your-body-if-you-qui-short1.mp4",
+    "title": "What 30 Days Without Alcohol Does to Your Body",
+    "description": "Does one dry month actually change your body?\n\n▶ Full video: Quit Alcohol for 30 Days: What Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #DryJanuary #SoberCurious #BodyScience",
+    "titles": [
+     "What 30 Days Without Alcohol Does to Your Body",
+     "Quit Alcohol for a Month and Your Blood Changes",
+     "One Dry Month: What Doctors Measured"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Quit Alcohol for 30 Days: What Happens to Your Body”."
+   },
+   {
+    "n": 2,
+    "file": "20261212-035524-bo-what-happens-to-your-body-if-you-qui-short2.mp4",
+    "title": "Why Alcohol Ruins Your Sleep (Even If You Pass Out)",
+    "description": "Does a drink help you sleep?\n\n▶ Full video: Quit Alcohol for 30 Days: What Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Sleep #Alcohol #BodyScience",
+    "titles": [
+     "Why Alcohol Ruins Your Sleep (Even If You Pass Out)",
+     "Does a Drink Help You Sleep? Not Really",
+     "The Nightcap Trap: What Alcohol Does to Sleep"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Quit Alcohol for 30 Days: What Happens to Your Body”."
+   },
+   {
+    "n": 3,
+    "file": "20261212-035524-bo-what-happens-to-your-body-if-you-qui-short3.mp4",
+    "title": "Does Alcohol After the Gym Kill Your Gains?",
+    "description": "Do drinks after the gym kill your gains?\n\n▶ Full video: Quit Alcohol for 30 Days: What Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #MuscleGrowth #Alcohol #BodyScience",
+    "titles": [
+     "Does Alcohol After the Gym Kill Your Gains?",
+     "Alcohol After Training: What It Does to Muscle",
+     "Drinking After a Workout? Watch This"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Quit Alcohol for 30 Days: What Happens to Your Body”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-13T14:00:00+00:00"
 }
