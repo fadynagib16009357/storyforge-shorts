@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-12T07:19:27+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-12T07:19:30+00:00] topic chosen automatically: How Burger King's Mega-Loss $1 Burger Promotion Backfired",
   "[2026-12-12T07:21:50+00:00] plan ready: 'When A Ghost Story Met Corporate Strategy', 7 chapters, 70 scenes, 1269 words, 1 Shorts",
   "[2026-12-12T07:23:53+00:00] 61 images ready",
-  "[2026-12-12T07:28:14+00:00] narration: 10.8 min at speed 1.00, 1269 timed words, voice am_michael (kokoro)"
+  "[2026-12-12T07:28:14+00:00] narration: 10.8 min at speed 1.00, 1269 timed words, voice am_michael (kokoro)",
+  "[2026-12-12T07:40:19+00:00] long video rendered in 651s: 1920x1080, 10.8 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "869087115"
+  "work": "869120772",
+  "long": {
+   "file": "20261212-071927-mo-auto-long.mp4",
+   "asset": "869119612",
+   "sha256": "74f6b042720a2829948f25a047b061846ef5b8e8ee0e2925d9b7b1cfae99dff2",
+   "duration": 647.4
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T07:28:17+00:00",
+ "updated": "2026-12-12T07:40:22+00:00",
  "topic_auto": true,
  "plan": {
   "title": "When A Ghost Story Met Corporate Strategy",
@@ -1292,5 +1299,35 @@
    69
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Cursed Beginning"
+  ],
+  [
+   90.1,
+   "A Sneak Peek"
+  ],
+  [
+   181.2,
+   "Moving To Brighton"
+  ],
+  [
+   271.7,
+   "Expanding The World"
+  ],
+  [
+   382.3,
+   "The Second Season Shift"
+  ],
+  [
+   457.1,
+   "Unveiling The Past"
+  ],
+  [
+   560.4,
+   "The Final Haunt"
+  ]
+ ]
 }
