@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-12T05:00:14+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 7.5-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -32,17 +32,24 @@
   "[2026-12-12T05:30:38+00:00] removed 3 scene(s) mentioning the Quran / Islam (Bible channel rule)",
   "[2026-12-12T05:30:38+00:00] plan ready: 'إيليا وجبل الكرمل: قصة النار من السماء', 7 chapters, 42 scenes, 776 words, 0 Shorts",
   "[2026-12-12T05:32:48+00:00] 43 images ready",
-  "[2026-12-12T05:33:48+00:00] narration: 7.5 min at speed 0.90, 776 timed words, voice ar-EG-ShakirNeural (azure)"
+  "[2026-12-12T05:33:48+00:00] narration: 7.5 min at speed 0.90, 776 timed words, voice ar-EG-ShakirNeural (azure)",
+  "[2026-12-12T05:44:01+00:00] long video rendered in 510s: 1920x1080, 7.5 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "868762040"
+  "work": "868788382",
+  "long": {
+   "file": "20261212-050014-elijah-on-mount-carmel-long.mp4",
+   "asset": "868787026",
+   "sha256": "faec9b9fcd418997597474ad74883a8b02d266d295686e6269091aa1dd0b865d",
+   "duration": 451.1
+  }
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "azure",
- "updated": "2026-12-12T05:35:31+00:00",
+ "updated": "2026-12-12T05:44:04+00:00",
  "plan": {
   "title": "إيليا وجبل الكرمل: النار من السماء",
   "logline": "قصة المواجهة الحاسمة بين النبي إيليا وأنبيار البعل على جبل الكرمل وكيف أظهر الله قوته وسيادته.",
@@ -769,5 +776,35 @@
    40,
    41
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "الجفاف العظيم"
+  ],
+  [
+   66.2,
+   "التحدي على الكرمل"
+  ],
+  [
+   121.1,
+   "بناء المذبح"
+  ],
+  [
+   189.4,
+   "صلاة إيليا"
+  ],
+  [
+   266.7,
+   "نار من السماء"
+  ],
+  [
+   336.0,
+   "نهاية الجفاف"
+  ],
+  [
+   403.7,
+   "دروس الإيمان اليومي"
+  ]
+ ]
 }
