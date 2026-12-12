@@ -18,21 +18,1696 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-12T01:23:56+00:00",
- "status": "queued",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "status": "running",
+ "stage": "images",
+ "progress": 21,
+ "detail": "Generating images: 24/107",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-12T01:23:56+00:00] job created for body-decoded: Push-ups, squats and a plank every day for 30 days (fitness, 10 long min, 3 Shorts, publish=hold)"
+  "[2026-12-12T01:23:56+00:00] job created for body-decoded: Push-ups, squats and a plank every day for 30 days (fitness, 10 long min, 3 Shorts, publish=hold)",
+  "[2026-12-12T01:25:57+00:00] using the hand-written production plan 'Do Push-Ups, Squats and a Plank Every Day for 30 Days' (seed)",
+  "[2026-12-12T01:25:57+00:00] plan ready: 'Do Push-Ups, Squats and a Plank Every Day for 30 Days', 7 chapters, 76 scenes, 1151 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "868079425"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T01:23:56+00:00"
+ "updated": "2026-12-12T01:27:36+00:00",
+ "plan": {
+  "title": "Do Push-Ups, Squats and a Plank Every Day for 30 Days",
+  "logline": "What 30 days of a 10-minute bodyweight routine does: soreness and the repeated bout effect, brain-first strength in week one, early muscle growth by week three, and an honest day-30 verdict.",
+  "source": "Skarabot et al. 2021; Seynnes et al. 2007; Kikuchi & Nakazato 2017; Grgic 2020; Schoenfeld et al. 2019; Vispute et al. 2011; WHO 2020",
+  "style_extra": "",
+  "characters": [
+   {
+    "id": "beginner",
+    "name": "The beginner",
+    "look": "young man with an everyday build and a little soft belly, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "athlete",
+    "name": "The trained man",
+    "look": "athletic muscular young man with short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   }
+  ],
+  "char_refs": {
+   "beginner": {
+    "default": "assets/characters/anatomy-guy/average.png",
+    "back": "assets/characters/anatomy-guy/average-back.jpg"
+   },
+   "athlete": {
+    "default": "assets/characters/anatomy-guy/trained.png",
+    "back": "assets/characters/anatomy-guy/trained-back.jpg",
+    "lineup": "assets/characters/anatomy-guy/sheet.png"
+   }
+  },
+  "chapters": [
+   {
+    "title": "Day 1",
+    "scenes": [
+     {
+      "text": "Can three moves done every day really change your body in a month? Yes. Here's how.",
+      "visual": "the man with an everyday build, front view, full body, standing straight, calm, no muscle highlighted, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Push-ups. Squats. A plank. No gym, no equipment, about ten minutes a day.",
+      "visual": "the man with an everyday build shown three times side by side: in a push-up, in a squat and in a forearm plank, faint purple glow on the chest, thighs and stomach, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Do them every day for thirty days and you will get stronger. That part is not a maybe.",
+      "visual": "the man with an everyday build, front view, waist up, confident relaxed pose, chest and shoulder muscles softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But the order things happen in will surprise you. Strength comes first. Muscle comes later.",
+      "visual": "the man with an everyday build, side view, full body, the brain area and spine glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "So let's go day by day and see what your body actually does.",
+      "visual": "the man with an everyday build, front view, full body, standing ready, arms relaxed, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Day one. You drop to the floor for your first set of push-ups.",
+      "visual": "the man with an everyday build, side view, at the top of a push-up, arms straight, body in a straight line, the chest muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The first few feel fine. Around rep six, your arms start filing a complaint.",
+      "visual": "the man with an everyday build, side view, at the top of a push-up, the triceps on the back of the arms highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "That shake is not weakness. It's your nervous system trying to coordinate muscles it rarely asks for.",
+      "visual": "the man with an everyday build, side view, in a push-up, the nerves running from the spine into the arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Then squats. Sit back like there's a chair behind you, chest up, heels down.",
+      "visual": "the man with an everyday build, side view, at the bottom of a bodyweight squat, arms reaching forward, the thigh muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your thighs and glutes do most of the work. They're the biggest muscles you own.",
+      "visual": "the man with an everyday build, back view, full body, standing, only the glute and thigh muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Then the plank. Forearms down, body straight, squeeze everything.",
+      "visual": "the man with an everyday build, side view, in a forearm plank, body in a straight line, the stomach muscles highlighted in glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Twenty seconds can feel like a minute on day one. That's normal.",
+      "visual": "the man with an everyday build, side view, in a forearm plank, the stomach and shoulder muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Ten minutes, and you're done. That's the whole program.",
+      "visual": "the man with an everyday build, front view, full body, standing up straight after training, calm, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Days 2 to 4",
+    "scenes": [
+     {
+      "text": "Day two. You wake up, go down the stairs, and your thighs remind you what you did.",
+      "visual": "the man with an everyday build, side view, standing, the thigh muscles glowing a soft purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "That's delayed onset muscle soreness. It usually peaks a day or two after new exercise.",
+      "visual": "close-up of the man's thigh muscle, drawn in anatomy ink style, the muscle fibres glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "It comes from small amounts of stress in muscle you're not used to using.",
+      "visual": "close-up of muscle fibres drawn in anatomy ink style, a few fibres glowing purple, dark navy-black background, wearing his dark green shorts, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here's the good news. Your body adapts to that stress fast.",
+      "visual": "the man with an everyday build, front view, waist up, calm confident pose, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Scientists call it the repeated bout effect. After one bout of new exercise, the same workout causes far less soreness next time.",
+      "visual": "the man with an everyday build shown twice side by side, both in a squat, the left one with thighs glowing strongly purple, the right one with only a faint glow, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Researchers report that this protection can last for weeks.",
+      "visual": "the man with an everyday build, side view, full body, standing, a faint purple glow over the legs, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So should you skip day two? No. Go easier, but show up.",
+      "visual": "the man with an everyday build, side view, at the top of a push-up on his knees, the chest muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Knee push-ups. Half squats. A shorter plank. Movement helps the stiffness more than the couch does.",
+      "visual": "the man with an everyday build, side view, at the bottom of a half squat, the thigh muscles glowing softly purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The rule: muscle soreness is fine. Sharp pain in a joint is not. That's a stop sign.",
+      "visual": "the man with an everyday build, side view, full body, standing, the knee joint glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "By day four, the soreness is fading. And something important is already happening, in your head.",
+      "visual": "the man with an everyday build, side view, full body, the brain and spine glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Week 1",
+    "scenes": [
+     {
+      "text": "End of week one. You can do more push-ups than on day one. Maybe a lot more.",
+      "visual": "the man with an everyday build, side view, at the top of a push-up, the chest muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Your muscles have not grown yet. So where did that strength come from?",
+      "visual": "the man with an everyday build, front view, waist up, the chest and arm muscles shown with only a faint glow, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Your brain. In the first two to four weeks of strength training, gains are thought to come mainly from your nervous system.",
+      "visual": "the man with an everyday build, side view, upper body, the brain, spine and nerves into the arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your brain learns to switch on more of the muscle you already have.",
+      "visual": "close-up of the man's upper arm drawn in anatomy ink style, nerve lines glowing purple running into the muscle, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "It fires those muscles faster, and in a better order.",
+      "visual": "close-up of nerve fibres branching into muscle fibres, drawn in anatomy ink style, glowing purple, dark navy-black background, wearing his dark green shorts, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And it learns to quiet the muscles that were fighting the movement.",
+      "visual": "the man with an everyday build, side view, at the bottom of a squat, the thighs glowing purple and the back of the legs not glowing, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "You stop wobbling in the plank. Your squat goes deeper. Your push-ups get smoother.",
+      "visual": "the man with an everyday build, side view, in a steady forearm plank, body in a straight line, the stomach muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Think of it like learning to ride a bike. The legs were always there. The skill is new.",
+      "visual": "the man with an everyday build, front view, full body, standing relaxed, the brain glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "That's why beginners feel fast progress in week one. Enjoy it. It's real.",
+      "visual": "the man with an everyday build, front view, waist up, confident pose, chest and shoulders glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now raise the bar a little, so your muscles keep getting a reason to change.",
+      "visual": "the man with an everyday build, side view, at the top of a full push-up, the chest and triceps glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Week 2",
+    "scenes": [
+     {
+      "text": "Week two is where most people quit. Not because it's hard. Because it's boring.",
+      "visual": "the man with an everyday build, side view, full body, standing still, no muscle highlighted, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Same floor. Same moves. No visible change in the mirror yet.",
+      "visual": "the man with an everyday build, front view, full body, standing straight, arms by his sides, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So here's what's happening under the skin, where you can't see it.",
+      "visual": "the man with an everyday build, front view, waist up, the chest and stomach muscles drawn in anatomy style and glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Every hard set tells your muscle cells to build new protein.",
+      "visual": "close-up of muscle fibres drawn in anatomy ink style, glowing purple strands being added along them, wearing his dark green shorts, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "For that signal to be strong, the last few reps need to be hard. Close to the point where you can't do another one with good form.",
+      "visual": "the man with an everyday build, side view, at the bottom of a push-up, chest near the floor, the chest muscles glowing bright purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Does it matter that you're only lifting your own body weight? Less than you'd think.",
+      "visual": "the man with an everyday build, side view, at the top of a push-up, the chest muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A 2020 meta-analysis found no clear winner between light and heavy loads for muscle fibre growth, when sets were taken to failure.",
+      "visual": "two muscle fibres side by side drawn in anatomy ink style, both glowing the same purple, dark navy-black background, wearing his dark green shorts, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And in a 2017 study, men who did push-ups to failure twice a week for eight weeks built their chests about as well as a matched bench press group.",
+      "visual": "the man with an athletic trained build, side view, at the top of a push-up, the chest muscles glowing bright purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Push-up strength and bench strength both went up too.",
+      "visual": "the man with an athletic trained build, front view, waist up, chest and triceps glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So the floor works. As long as you keep making it harder.",
+      "visual": "the man with an everyday build, side view, at the top of a push-up with his feet raised on a low step, the upper chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Easy version, then harder, then hardest. Wall push-ups, knee push-ups, full push-ups. Start where you are.",
+      "visual": "the man with an everyday build shown three times side by side: a push-up against a wall, a push-up on his knees, a full push-up, the chest glowing purple in each, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Week 3",
+    "scenes": [
+     {
+      "text": "Week three. This is when muscle growth can start to show up on a scan.",
+      "visual": "the man with an everyday build, front view, full body, the thigh muscles drawn in anatomy style and glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "In one study, people training their thighs hard three times a week had measurably bigger thigh muscles after just twenty days.",
+      "visual": "close-up of a thigh muscle cross-section drawn in anatomy ink style, the muscle area glowing purple, dark navy-black background, wearing his dark green shorts, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Around three and a half to five percent bigger. After thirty-five days, about seven percent.",
+      "visual": "the man with an everyday build, side view, at the bottom of a squat, the thigh muscles glowing bright purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "To be fair, that was heavy machine training, not bodyweight squats. But it shows how early the muscle starts to respond.",
+      "visual": "the man with an everyday build, side view, full body, standing, the thighs glowing softly purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your squats are your heavy lifting here. So make them count.",
+      "visual": "the man with an everyday build, side view, at the bottom of a deep bodyweight squat, the thigh and glute muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Slow down on the way down. Pause at the bottom. Then drive up.",
+      "visual": "the man with an everyday build, side view, at the bottom of a squat, holding the position, the thighs glowing bright purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "When twenty easy squats stop burning, move to split squats, one leg at a time.",
+      "visual": "the man with an everyday build, side view, in a split squat with one foot forward, the front thigh glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Same with the plank. When sixty seconds feels easy, don't just hold longer. Make it harder.",
+      "visual": "the man with an everyday build, side view, in a forearm plank, the stomach muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Reach one arm forward. Or lift one foot. Your core has to fight to stay still.",
+      "visual": "the man with an everyday build, side view, in a forearm plank with one foot lifted slightly off the floor, the stomach and side muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your core's real job is not to crunch. It's to stop your spine from bending when it shouldn't.",
+      "visual": "the man with an everyday build, back view, full body, the spine and the deep stomach muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Day 30",
+    "scenes": [
+     {
+      "text": "Day thirty. Let's be honest about what changed. And what didn't.",
+      "visual": "the man with an everyday build, front view, full body, standing straight, calm, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "You will be stronger. Clearly. More push-ups, deeper squats, a plank that doesn't shake.",
+      "visual": "the man with an everyday build shown three times side by side: in a push-up, in a squat and in a forearm plank, the chest, thighs and stomach glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your muscles have likely started to grow, especially if you trained close to your limit.",
+      "visual": "the man with an everyday build, front view, waist up, chest and shoulder muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your posture may feel taller. Getting up from the floor feels easier. Carrying all the shopping in one trip, easier.",
+      "visual": "the man with an everyday build, side view, full body, standing tall, the spine and stomach glowing softly purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now the part nobody likes. A flat stomach is not on the guaranteed list.",
+      "visual": "the man with an everyday build, side view, full body, standing relaxed, a little soft belly, no muscle highlighted, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Planks build the muscles under your belly fat. They don't burn the fat sitting on top.",
+      "visual": "close-up of the stomach drawn in anatomy ink style, the abdominal muscle layer glowing purple under a grey layer of fat, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "In a 2011 study, six weeks of ab exercises did not reduce belly fat compared with people who didn't do them.",
+      "visual": "the man with an everyday build, front view, waist up, the stomach muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Spot reduction is a myth. Fat loss comes from your whole day: food, movement, sleep.",
+      "visual": "the man with an everyday build, front view, full body, a faint purple glow over the whole body, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "How much you change also depends on your starting point, your sleep, your food and your genes.",
+      "visual": "the man with an everyday build, front view, full body, standing calm, arms by his sides, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A total beginner sees the biggest jump. Someone who already trains sees less.",
+      "visual": "the man with an everyday build standing next to the man with an athletic trained build, both front view, full body, faint purple glow on the chest, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Beyond 30 Days",
+    "scenes": [
+     {
+      "text": "So, do you need to do this every single day?",
+      "visual": "the man with an everyday build, front view, waist up, calm thoughtful pose, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "For muscle growth, research suggests the total work you do across the week matters more than how many days you split it into.",
+      "visual": "the man with an everyday build shown three times side by side: in a push-up, in a squat and in a forearm plank, a soft purple glow on each, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Every day just makes it a habit. No deciding, no excuses. It's like brushing your teeth.",
+      "visual": "the man with an everyday build, side view, at the top of a push-up, the chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "But if you train daily, don't go all-out every day. Push hard on some days, go lighter on others.",
+      "visual": "the man with an everyday build, side view, at the bottom of a half squat, the thighs glowing softly purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The World Health Organization recommends muscle-strengthening activity on at least two days a week. You're already past that.",
+      "visual": "the man with an everyday build, front view, full body, confident relaxed pose, chest and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here's your starting plan. Three rounds: push-ups, squats, plank. Rest a minute between rounds.",
+      "visual": "the man with an everyday build shown three times side by side: in a push-up, in a squat and in a forearm plank, faint purple glow on the chest, thighs and stomach, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Do each one until you have one or two good reps left in you. Write the numbers down.",
+      "visual": "the man with an everyday build, side view, at the bottom of a push-up, the chest glowing bright purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "When the numbers stop moving, make the move harder.",
+      "visual": "the man with an everyday build, side view, in a split squat, the front thigh glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Keep that up for months, add more weight over time, and this is where it can lead.",
+      "visual": "the man with an athletic trained build, front view, full body, standing straight, chest, stomach and thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "If you have a health condition or joint pain, check with a professional first. This video is education, not medical advice.",
+      "visual": "the man with an everyday build, front view, full body, standing calm, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Three moves. Ten minutes. Thirty days. Stronger first, bigger next.",
+      "visual": "the man with an everyday build shown three times side by side: in a push-up, in a squat and in a forearm plank, the chest, thighs and stomach glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Start today. Subscribe to build your body.",
+      "visual": "the man with an everyday build, front view, waist up, confident pose, chest and shoulders glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: 30 days of daily push-ups, squats and plank (bodyweight home training). Educational, not medical advice.\n1) Skarabot et al. 2021, Eur J Appl Physiol 121(3):675-685, 'The knowns and unknowns of neural adaptations to resistance training': initial (under 2-4 weeks) increases in force production are thought to be primarily underpinned by neural adaptations, a period when morphological adaptations are expected to be largely absent.\n2) Seynnes et al. 2007, J Appl Physiol 102(1):368-73: 7 young healthy volunteers, high-intensity bilateral leg extension (flywheel) three times per week for 35 days. Quadriceps cross-sectional area rose 3.5% (central) and 5.2% (distal) after 20 days; +6.5% and +7.4% after 35 days; maximal voluntary contraction +38.9%. Hypertrophy detectable after only 3 weeks.\n3) Kikuchi & Nakazato 2017, J Exerc Sci Fit 15(1):37-42: 18 men, bench press at 40% 1RM vs push-ups at the same load, to failure, twice per week for 8 weeks. Pectoralis major thickness and 1RM increased in both groups; comparably effective for hypertrophy and strength gain.\n4) Grgic 2020, J Hum Kinet 74:51-58, meta-analysis of low-load (60% 1RM or less) vs high-load training to failure on muscle fibre hypertrophy (5 studies, 120 participants): not enough data to conclude either outperforms the other.\n5) Schoenfeld, Grgic & Krieger 2019, J Sci Med Sport 22(3):361-370: under volume-equated conditions, resistance training frequency does not seem to have a pronounced effect on gains in muscle mass.\n6) Repeated bout effect (Connolly, Reed & McHugh 2002, J Sports Sci Med 1(3):80-86, background): after one bout of unaccustomed eccentric exercise, a repeated bout causes less muscle damage and soreness; the protection can last for weeks (reported up to 24 weeks). DOMS typically peaks 24-72 hours after unaccustomed exercise.\n7) Vispute et al. 2011, J Strength Cond Res: 6 weeks of abdominal exercise did not reduce abdominal fat compared with a control group (no spot reduction).\n8) WHO 2020 guidelines on physical activity: adults should do muscle-strengthening activities at moderate or greater intensity involving all major muscle groups on 2 or more days a week.\nResults depend on training history, nutrition, sleep, intensity and genetics. Joint pain is a reason to stop and seek professional advice.",
+  "sources": [
+   {
+    "title": "The knowns and unknowns of neural adaptations to resistance training (Skarabot et al. 2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7892509"
+   },
+   {
+    "title": "Early skeletal muscle hypertrophy and architectural changes in response to high-intensity resistance training (Seynnes et al. 2007)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17053104/"
+   },
+   {
+    "title": "Low-load bench press and push-up induce similar muscle hypertrophy and strength gain (Kikuchi & Nakazato 2017)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864"
+   },
+   {
+    "title": "The Effects of Low-Load Vs. High-Load Resistance Training on Muscle Fiber Hypertrophy: A Meta-Analysis (Grgic 2020)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7706639"
+   },
+   {
+    "title": "Resistance training frequency and skeletal muscle hypertrophy: a review of available evidence (Schoenfeld et al. 2019)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30236847/"
+   },
+   {
+    "title": "The Repeated Bout Effect: Does Evidence for a Crossover Effect Exist? (Connolly, Reed & McHugh 2002)",
+    "url": "https://jssm.org/jssm-01-80.xml-Fulltext"
+   }
+  ],
+  "thumbnail": {
+   "visual": "the man with an everyday build standing next to the man with an athletic trained build, both front view, waist up, chest and stomach muscles glowing purple, dramatic rim light, dark navy-black background",
+   "text": "30 DAYS",
+   "chars": [
+    "beginner",
+    "athlete"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "Push-ups, squats and a plank every day for 30 days: strength first, muscle next",
+    "hook": "Push-ups, squats and a plank every day? Here's what 30 days does."
+   },
+   {
+    "angle": "Why you get stronger before you get bigger (neural adaptation in the first weeks)",
+    "hook": "Why do you get stronger before you get bigger?"
+   },
+   {
+    "angle": "Will planks flatten your belly? No: no spot reduction (Vispute 2011), but they build the core",
+    "hook": "Will planking every day flatten your belly?"
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Push-ups, squats and a plank every day for 30 days: strength first, muscle next",
+    "scenes": [
+     {
+      "text": "Push-ups, squats and a plank every day? Here's what 30 days does.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "30 days"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.3,
+       0.18
+      ]
+     },
+     {
+      "text": "Day one. Around rep six, your arms start shaking.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "shaking"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-pushup.jpg",
+      "glow": [
+       0.7,
+       0.48,
+       0.12
+      ],
+      "day": "Day 1"
+     },
+     {
+      "text": "That's your nervous system learning a new job.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "nervous system"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.06,
+       0.1
+      ],
+      "day": "Day 1"
+     },
+     {
+      "text": "Day two, your thighs are sore. Go lighter, but show up.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "show up"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-tired.jpg",
+      "glow": [
+       0.38,
+       0.75,
+       0.12
+      ],
+      "day": "Day 2"
+     },
+     {
+      "text": "After that first bout, the same workout leaves you far less sore.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "less sore"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ],
+      "day": "Day 4"
+     },
+     {
+      "text": "Week one, you're stronger. Your muscles haven't grown yet. Your brain just uses them better.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "brain"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-plank.jpg",
+      "glow": [
+       0.7,
+       0.53,
+       0.11
+      ],
+      "day": "Day 7"
+     },
+     {
+      "text": "Week three, muscle growth can start to show up on scans.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "growth"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ],
+      "day": "Day 21"
+     },
+     {
+      "text": "Day thirty. You will be stronger. Clearly.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "stronger"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.3,
+       0.18
+      ],
+      "day": "Day 30"
+     },
+     {
+      "text": "Ten minutes a day. Train close to your limit. Make it harder when it gets easy.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "harder"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.45,
+       0.2
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.27,
+       0.13
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Push-Ups, Squats and Planks for 30 Days",
+     "titles": [
+      "Push-Ups, Squats and Planks for 30 Days",
+      "Do 3 Moves Every Day for 30 Days",
+      "10 Minutes a Day for 30 Days: What Changes"
+     ],
+     "best": 0,
+     "hook_line": "Push-ups, squats and a plank every day? Here's what 30 days does.",
+     "screen_hook": "3 moves for 30 days?",
+     "hashtags": [
+      "#Shorts",
+      "#HomeWorkout",
+      "#Fitness",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "Why you get stronger before you get bigger (neural adaptation in the first weeks)",
+    "scenes": [
+     {
+      "text": "Why do you get stronger before you get bigger?",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "stronger"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.06,
+       0.1
+      ]
+     },
+     {
+      "text": "Week one of push-ups. Your reps jump. Your arms look the same.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "same"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-pushup.jpg",
+      "glow": [
+       0.7,
+       0.48,
+       0.12
+      ],
+      "day": "Day 7"
+     },
+     {
+      "text": "That's not new muscle. That's your brain.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "brain"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.06,
+       0.1
+      ]
+     },
+     {
+      "text": "In the first two to four weeks, strength gains come mainly from your nervous system.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "nervous system"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.5,
+       0.1,
+       0.12
+      ]
+     },
+     {
+      "text": "Your brain switches on more of the muscle you already have.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "switches on"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-pushup.jpg",
+      "glow": [
+       0.7,
+       0.48,
+       0.12
+      ]
+     },
+     {
+      "text": "It fires it faster, and stops other muscles from fighting the move.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "faster"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "That's why your squat stops wobbling and your plank stops shaking.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "stops shaking"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-plank.jpg",
+      "glow": [
+       0.7,
+       0.53,
+       0.11
+      ]
+     },
+     {
+      "text": "Real muscle growth comes after, if you keep pushing close to your limit.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "muscle growth"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.27,
+       0.15
+      ],
+      "day": "Day 30"
+     },
+     {
+      "text": "Stronger first. Bigger next.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Bigger next"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.35,
+       0.2
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.27,
+       0.13
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Why You Get Stronger Before You Get Bigger",
+     "titles": [
+      "Why You Get Stronger Before You Get Bigger",
+      "Your First Strength Gains Aren't Muscle",
+      "Week 1 Strength Comes From Your Brain"
+     ],
+     "best": 0,
+     "hook_line": "Why do you get stronger before you get bigger?",
+     "screen_hook": "Stronger but not bigger?",
+     "hashtags": [
+      "#Shorts",
+      "#StrengthTraining",
+      "#Fitness",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "n": 3,
+    "angle": "Will planks flatten your belly? No: no spot reduction (Vispute 2011), but they build the core",
+    "scenes": [
+     {
+      "text": "Will planking every day flatten your belly?",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "belly"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-plank.jpg",
+      "glow": [
+       0.7,
+       0.53,
+       0.11
+      ]
+     },
+     {
+      "text": "Short answer: not on its own.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "not"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.52,
+       0.42,
+       0.12
+      ]
+     },
+     {
+      "text": "A plank trains the muscles under your belly fat. It doesn't burn the fat on top.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "under"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.38,
+       0.12
+      ]
+     },
+     {
+      "text": "In one study, six weeks of ab exercises didn't reduce belly fat compared with doing none.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "six weeks"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.52,
+       0.42,
+       0.12
+      ]
+     },
+     {
+      "text": "You can't choose where you lose fat. Your food, movement and sleep decide that.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "can't choose"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "glow": [
+       0.55,
+       0.45,
+       0.2
+      ]
+     },
+     {
+      "text": "So why plank at all? Because your core's real job is keeping your spine steady.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "spine"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-plank.jpg",
+      "glow": [
+       0.7,
+       0.53,
+       0.11
+      ]
+     },
+     {
+      "text": "Do it every day and your core will get stronger. That part is real.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "stronger"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-plank.jpg",
+      "glow": [
+       0.7,
+       0.53,
+       0.11
+      ],
+      "day": "Day 30"
+     },
+     {
+      "text": "When sixty seconds feels easy, lift one foot. Make it harder, not just longer.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "harder"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-plank.jpg",
+      "glow": [
+       0.35,
+       0.55,
+       0.15
+      ]
+     },
+     {
+      "text": "Pair it with push-ups and squats, and you've got a full-body plan.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "full-body"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.36,
+       0.11
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Will Planks Flatten Your Belly?",
+     "titles": [
+      "Will Planks Flatten Your Belly?",
+      "Planking Every Day Won't Burn Belly Fat",
+      "What Planks Really Do to Your Stomach"
+     ],
+     "best": 0,
+     "hook_line": "Will planking every day flatten your belly?",
+     "screen_hook": "Do planks burn belly fat?",
+     "hashtags": [
+      "#Shorts",
+      "#Plank",
+      "#CoreWorkout",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "yt": {
+   "title": "Do Push-Ups, Squats and a Plank Every Day for 30 Days",
+   "titles": [
+    "Do Push-Ups, Squats and a Plank Every Day for 30 Days",
+    "3 Moves, 10 Minutes, 30 Days: What Happens to Your Body",
+    "Do This Every Day for 30 Days and You Will Get Stronger"
+   ],
+   "best": 0,
+   "description_intro": "Can push-ups, squats and a plank done every day really change your body in a month? Day by day: why you're sore on day two and not on day five, why week-one strength comes from your brain, when muscle growth starts to show, and what a plank can and can't do for belly fat. Plus a simple plan to start today. Educational only, not medical advice.",
+   "tags": [
+    "push-ups every day",
+    "squats every day",
+    "plank every day",
+    "30 day challenge",
+    "home workout",
+    "bodyweight workout",
+    "no equipment workout",
+    "beginner workout",
+    "what happens to your body",
+    "strength training science",
+    "muscle growth",
+    "neural adaptation",
+    "fitness science",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#30DayChallenge",
+    "#HomeWorkout",
+    "#BodyScience"
+   ],
+   "pinned_comment": "Which one is hardest for you: push-ups, squats or the plank?",
+   "playlist": "30-Day Challenges"
+  },
+  "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle filled with soft glowing purple-violet colour, everything else black and white except the dark green shorts, educational fitness illustration, no text, no logos",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75
+  ]
+ }
 }
