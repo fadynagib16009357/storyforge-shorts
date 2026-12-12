@@ -10,19 +10,28 @@ jobs:
     env:
       AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
       AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+      VERSE: "لأَنَّهُ هٰكَذَا أَحَبَّ اللهُ الْعَالَمَ حَتَّى بَذَلَ ابْنَهُ الْوَحِيدَ، لِكَيْ لاَ يَهْلِكَ كُلُّ مَنْ يُؤْمِنُ بِهِ، بَلْ تَكُونُ لَهُ الْحَيَاةُ الأَبَدِيَّةُ."
     steps:
-      - name: Speak one Arabic sentence with Azure
+      - name: Speak the same verse with several Azure voices
         run: |
-          code=$(curl -sS -o voice.wav -w '%{http_code}' \
-            "https://${AZURE_SPEECH_REGION}.tts.speech.microsoft.com/cognitiveservices/v1" \
-            -H "Ocp-Apim-Subscription-Key: ${AZURE_SPEECH_KEY}" \
-            -H "Content-Type: application/ssml+xml" \
-            -H "X-Microsoft-OutputFormat: riff-24khz-16bit-mono-pcm" \
-            -H "User-Agent: storyforge-voice-test" \
-            --data-binary "<speak version='1.0' xml:lang='ar-EG'><voice name='ar-EG-ShakirNeural'>لأَنَّهُ هٰكَذَا أَحَبَّ اللهُ الْعَالَمَ حَتَّى بَذَلَ ابْنَهُ الْوَحِيدَ، لِكَيْ لاَ يَهْلِكَ كُلُّ مَنْ يُؤْمِنُ بِهِ، بَلْ تَكُونُ لَهُ الْحَيَاةُ الأَبَدِيَّةُ.</voice></speak>")
-          echo "Azure HTTP status: $code"
-          test "$code" = "200"
+          mkdir samples
+          say() {
+            code=$(curl -sS -o "samples/$1.wav" -w '%{http_code}' \
+              "https://${AZURE_SPEECH_REGION}.tts.speech.microsoft.com/cognitiveservices/v1" \
+              -H "Ocp-Apim-Subscription-Key: ${AZURE_SPEECH_KEY}" \
+              -H "Content-Type: application/ssml+xml" \
+              -H "X-Microsoft-OutputFormat: riff-24khz-16bit-mono-pcm" \
+              -H "User-Agent: storyforge-voice-test" \
+              --data-binary "<speak version='1.0' xml:lang='${2:0:5}'><voice name='$2'><prosody rate='$3' pitch='$4'>${VERSE}</prosody></voice></speak>")
+            echo "$1: $code"
+            test "$code" = "200"
+          }
+          say 1-shakir-egypt-slower ar-EG-ShakirNeural -12% -4%
+          say 2-salma-egypt ar-EG-SalmaNeural -5% +0%
+          say 3-hamed-saudi ar-SA-HamedNeural -5% +0%
+          say 4-taim-jordan ar-JO-TaimNeural -5% +0%
+          say 5-laith-syria ar-SY-LaithNeural -5% +0%
       - uses: actions/upload-artifact@v4
         with:
-          name: voice-test
-          path: voice.wav
+          name: voice-samples
+          path: samples/
