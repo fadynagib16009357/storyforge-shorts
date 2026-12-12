@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-12T03:55:24+00:00",
  "status": "running",
- "stage": "images",
- "progress": 37,
- "detail": "Generating images: 80/105",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-12T03:55:24+00:00] job created for body-decoded: What happens to your body if you quit alcohol for 30 days (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-12T05:00:21+00:00] using the hand-written production plan 'Quit Alcohol for 30 Days: What Happens to Your Body' (seed)",
-  "[2026-12-12T05:00:21+00:00] plan ready: 'Quit Alcohol for 30 Days: What Happens to Your Body', 6 chapters, 83 scenes, 1363 words, 3 Shorts"
+  "[2026-12-12T05:00:21+00:00] plan ready: 'Quit Alcohol for 30 Days: What Happens to Your Body', 6 chapters, 83 scenes, 1363 words, 3 Shorts",
+  "[2026-12-12T05:05:08+00:00] 105 images ready",
+  "[2026-12-12T05:09:18+00:00] narration: 8.9 min at speed 1.00, 1363 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "868663028"
+  "work": "868688447"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T05:04:42+00:00",
+ "updated": "2026-12-12T05:09:22+00:00",
  "plan": {
   "title": "Quit Alcohol for 30 Days: What Happens to Your Body",
   "logline": "A day-by-day look at one month without alcohol for everyday drinkers: fluids and sleep in the first days, recovery and muscle repair, then the blood-test changes doctors measured after 30 days, and what a dry month cannot do.",
@@ -1697,5 +1699,6 @@
    81,
    82
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
