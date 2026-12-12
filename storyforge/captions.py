@@ -164,7 +164,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     if label_start:
         lines.append(f"Dialogue: 1,{_t(0)},{_t(3.2)},Tag,,0,0,0,,{{\\pos(540,200)\\fad(150,400)}}{_esc(label_start).upper()}")
     hook = _screen_hook(story)
-    hook_y = 1020 if story.get("calm_camera") else 290  # drawn character: keep the headline off his face
+    hook_y = 255 if story.get("calm_camera") else 290  # drawn character: keep the headline off his face
     if hook:
         lines.append(f"Dialogue: 2,{_t(0)},{_t(3.0)},Hook,,0,0,0,,{{\\pos(540,{hook_y})\\fad(0,300)"
                      f"\\fscx85\\fscy85\\t(0,150,\\fscx100\\fscy100)}}{hook}")

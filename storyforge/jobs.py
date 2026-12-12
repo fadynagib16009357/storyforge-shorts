@@ -797,6 +797,9 @@ def stage_plan(job, deadline):
     from . import planner
     if job.get("plan"):
         return
+    if job.get("channel") == "body-decoded" and not job.get("script"):
+        # owner 2026-12-12: only hand-written scripts that use the picture library; the automatic planner draws the old look
+        raise QualityRejected("Body Decoded only makes videos from scripts written for the picture library")
     if job.get("topic") == "auto":
         from . import discover
         job["topic"] = discover.pick_topic(job.get("channel"), "long" if job.get("long_minutes") else "shorts")
