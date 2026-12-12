@@ -26,3 +26,17 @@ or at several by angle: {"default": ..., "back": ..., "lineup": ...}.
 
 Ideas: a 30-day video can use two characters (e.g. `day1` = skinny.png or average.png, `day30` = trained.png),
 each with its own reference picture. Add new pictures here with a line in this table; never delete old ones.
+
+## Adding a picture with Gemini (owner 2026-12-12)
+Missing a pose? Add a request to `state/library/requests.json`:
+`{"id": "trained-lunge", "file": "assets/characters/anatomy-guy/trained-lunge.jpg", "reference": "assets/characters/anatomy-guy/trained-side.jpg",
+"prompt": "...", "use_for": "lunge / single-leg scenes", "status": "pending", "requested": "YYYY-MM-DD"}`
+and start the "Gemini library pictures" scheduled task. The prompt always follows this pattern (attach the reference):
+
+> Draw the SAME character as in the attached picture, in exactly the same style: black-and-white anime anatomy ink
+> drawing with soft grey shading, the same face, hair and body build, plain dark green athletic shorts, barefoot, on a
+> plain dark navy-black background. Pose: <one simple still pose, e.g. the bottom of a forward lunge>, <side / front /
+> back> view, full body, one figure only, centered, nothing cropped. No glow, no colour except the green shorts, no text,
+> no letters, no logo, no watermark.
+
+(The purple muscle glow is added by the app, so library pictures stay plain.)
