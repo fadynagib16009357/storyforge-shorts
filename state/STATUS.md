@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-12T01:21:53+00:00
+Updated: 2026-12-12T01:48:04+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,6 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **Push-ups, squats and a plank every day for 30 days** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **30 days of cardio, week by week** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **How Nike Stole Michael Jordan From Adidas With One Radical Strategy** — done · done · 100% — Finished — see the related-video step for each Short
 - **30 days of cardio, day by day** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
@@ -30,9 +31,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Jonah and the Great Fish** — done · done · 100% — Finished — see the related-video step for each Short
 - **David and Goliath** — done · done · 100% — Finished — see the related-video step for each Short
 - **What happens to your body if you sleep only 5 hours a night** — done · done · 100% — Finished — see the related-video step for each Short
-- **Push-ups vs bench press: which builds a bigger, stronger chest** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-12T01:21:53+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-12T01:48:04+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
