@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-12T03:55:24+00:00",
  "status": "running",
- "stage": "images",
- "progress": 35,
- "detail": "Generating images: 72/106",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-12T03:55:24+00:00] job created for body-decoded: Morning vs evening workouts: which is better? (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-12T03:55:26+00:00] using the hand-written production plan 'Morning vs Evening Workouts: Which Is Better?' (seed)",
-  "[2026-12-12T03:55:26+00:00] plan ready: 'Morning vs Evening Workouts: Which Is Better? (Science Verdict)', 7 chapters, 81 scenes, 1371 words, 3 Shorts"
+  "[2026-12-12T03:55:26+00:00] plan ready: 'Morning vs Evening Workouts: Which Is Better? (Science Verdict)', 7 chapters, 81 scenes, 1371 words, 3 Shorts",
+  "[2026-12-12T04:00:44+00:00] 106 images ready",
+  "[2026-12-12T04:04:16+00:00] narration: 9.5 min at speed 1.00, 1371 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "868486397"
+  "work": "868509728"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T03:59:57+00:00",
+ "updated": "2026-12-12T04:04:20+00:00",
  "plan": {
   "title": "Morning vs Evening Workouts: Which Is Better?",
   "logline": "Morning and evening workouts go head to head on six goals: performance, strength and muscle, fat loss and blood sugar, blood pressure, sleep and habit. Evening wins on raw performance and blood pressure in men, morning leans ahead for fat loss, sleep is a tie, and the real winner is the time you will repeat.",
@@ -1862,5 +1864,6 @@
    "long_038.jpg",
    "long_051.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
