@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-12T01:23:56+00:00",
  "status": "running",
- "stage": "images",
- "progress": 35,
- "detail": "Generating images: 72/107",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-12T01:23:56+00:00] job created for body-decoded: Push-ups, squats and a plank every day for 30 days (fitness, 10 long min, 3 Shorts, publish=hold)",
   "[2026-12-12T01:25:57+00:00] using the hand-written production plan 'Do Push-Ups, Squats and a Plank Every Day for 30 Days' (seed)",
-  "[2026-12-12T01:25:57+00:00] plan ready: 'Do Push-Ups, Squats and a Plank Every Day for 30 Days', 7 chapters, 76 scenes, 1151 words, 3 Shorts"
+  "[2026-12-12T01:25:57+00:00] plan ready: 'Do Push-Ups, Squats and a Plank Every Day for 30 Days', 7 chapters, 76 scenes, 1151 words, 3 Shorts",
+  "[2026-12-12T01:31:25+00:00] 107 images ready",
+  "[2026-12-12T01:34:54+00:00] narration: 7.9 min at speed 0.90, 1151 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "868079425"
+  "work": "868106445"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T01:30:52+00:00",
+ "updated": "2026-12-12T01:34:58+00:00",
  "plan": {
   "title": "Do Push-Ups, Squats and a Plank Every Day for 30 Days",
   "logline": "What 30 days of a 10-minute bodyweight routine does: soreness and the repeated bout effect, brain-first strength in week one, early muscle growth by week three, and an honest day-30 verdict.",
@@ -1709,5 +1711,6 @@
    74,
    75
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
