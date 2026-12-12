@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-12T01:23:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-12T01:25:57+00:00] plan ready: 'Do Push-Ups, Squats and a Plank Every Day for 30 Days', 7 chapters, 76 scenes, 1151 words, 3 Shorts",
   "[2026-12-12T01:31:25+00:00] 107 images ready",
   "[2026-12-12T01:34:54+00:00] narration: 7.9 min at speed 0.90, 1151 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-12T01:42:54+00:00] long video rendered in 417s: 1920x1080, 7.9 min"
+  "[2026-12-12T01:42:54+00:00] long video rendered in 417s: 1920x1080, 7.9 min",
+  "[2026-12-12T01:43:00+00:00] thumbnail ready",
+  "[2026-12-12T01:44:36+00:00] Short 1 rendered: 45.0s — Push-Ups, Squats and Planks for 30 Days"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261212-012356-bo-push-ups-squats-and-a-plank-every-da-short1.mp4",
+    "asset": "868134658",
+    "sha256": "26fce680c758797d05a3bb20e2098edd1bf1cb8be3bc08d7896b650c7dba09f0",
+    "n": 1,
+    "duration": 45.0,
+    "title": "Push-Ups, Squats and Planks for 30 Days"
+   }
+  ],
   "work": "868129381",
   "long": {
    "file": "20261212-012356-bo-push-ups-squats-and-a-plank-every-da-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T01:42:58+00:00",
+ "updated": "2026-12-12T01:44:36+00:00",
  "plan": {
   "title": "Do Push-Ups, Squats and a Plank Every Day for 30 Days",
   "logline": "What 30 days of a 10-minute bodyweight routine does: soreness and the repeated bout effect, brain-first strength in week one, early muscle growth by week three, and an honest day-30 verdict.",
@@ -1749,5 +1760,6 @@
    393.4,
    "Beyond 30 Days"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261212-012356-bo-push-ups-squats-and-a-plank-every-da/thumb.jpg"
 }
