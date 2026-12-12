@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-12T01:23:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-12T01:25:57+00:00] using the hand-written production plan 'Do Push-Ups, Squats and a Plank Every Day for 30 Days' (seed)",
   "[2026-12-12T01:25:57+00:00] plan ready: 'Do Push-Ups, Squats and a Plank Every Day for 30 Days', 7 chapters, 76 scenes, 1151 words, 3 Shorts",
   "[2026-12-12T01:31:25+00:00] 107 images ready",
-  "[2026-12-12T01:34:54+00:00] narration: 7.9 min at speed 0.90, 1151 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-12T01:34:54+00:00] narration: 7.9 min at speed 0.90, 1151 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-12T01:42:54+00:00] long video rendered in 417s: 1920x1080, 7.9 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "868106445"
+  "work": "868129381",
+  "long": {
+   "file": "20261212-012356-bo-push-ups-squats-and-a-plank-every-da-long.mp4",
+   "asset": "868128224",
+   "sha256": "70b4d71e03bdc188c4ca6fc31f03507e88969f90fbf0ff1d004f48d0ded97fc3",
+   "duration": 471.4
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T01:34:58+00:00",
+ "updated": "2026-12-12T01:42:58+00:00",
  "plan": {
   "title": "Do Push-Ups, Squats and a Plank Every Day for 30 Days",
   "logline": "What 30 days of a 10-minute bodyweight routine does: soreness and the repeated bout effect, brain-first strength in week one, early muscle growth by week three, and an honest day-30 verdict.",
@@ -1712,5 +1719,35 @@
    75
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Day 1"
+  ],
+  [
+   73.7,
+   "Days 2 to 4"
+  ],
+  [
+   136.0,
+   "Week 1"
+  ],
+  [
+   191.8,
+   "Week 2"
+  ],
+  [
+   263.5,
+   "Week 3"
+  ],
+  [
+   327.6,
+   "Day 30"
+  ],
+  [
+   393.4,
+   "Beyond 30 Days"
+  ]
+ ]
 }
