@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-12T03:55:24+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-12T05:00:21+00:00] plan ready: 'Quit Alcohol for 30 Days: What Happens to Your Body', 6 chapters, 83 scenes, 1363 words, 3 Shorts",
   "[2026-12-12T05:05:08+00:00] 105 images ready",
   "[2026-12-12T05:09:18+00:00] narration: 8.9 min at speed 1.00, 1363 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-12T05:21:27+00:00] long video rendered in 656s: 1920x1080, 8.9 min"
+  "[2026-12-12T05:21:27+00:00] long video rendered in 656s: 1920x1080, 8.9 min",
+  "[2026-12-12T05:21:33+00:00] thumbnail ready",
+  "[2026-12-12T05:23:48+00:00] Short 1 rendered: 46.1s — What 30 Days Without Alcohol Does to Your Body"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261212-035524-bo-what-happens-to-your-body-if-you-qui-short1.mp4",
+    "asset": "868730808",
+    "sha256": "054c48ce9c3c8429730575fb35486ba4e2d0e00aae236355922645f65bc4a3f7",
+    "n": 1,
+    "duration": 46.1,
+    "title": "What 30 Days Without Alcohol Does to Your Body"
+   }
+  ],
   "work": "868722816",
   "long": {
    "file": "20261212-035524-bo-what-happens-to-your-body-if-you-qui-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T05:21:31+00:00",
+ "updated": "2026-12-12T05:23:48+00:00",
  "plan": {
   "title": "Quit Alcohol for 30 Days: What Happens to Your Body",
   "logline": "A day-by-day look at one month without alcohol for everyday drinkers: fluids and sleep in the first days, recovery and muscle repair, then the blood-test changes doctors measured after 30 days, and what a dry month cannot do.",
@@ -1733,5 +1744,6 @@
    419.4,
    "Day 30"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261212-035524-bo-what-happens-to-your-body-if-you-qui/thumb.jpg"
 }
