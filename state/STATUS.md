@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-12T19:51:22+00:00
+Updated: 2026-12-12T19:53:28+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -15,7 +15,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **How Atari Buried Millions of Unsold Game Cartridges in the Desert** — retrying · publish · 90% — 'publish' failed; retrying in the next run
+- **How Atari Buried Millions of Unsold Game Cartridges in the Desert** — waiting · verify · 97% — YouTube is still processing 2 video(s)
 - **How Burger King's Mega-Loss $1 Burger Promotion Backfired** — done · done · 100% — Finished — see the related-video step for each Short
 - **Elijah on Mount Carmel** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **What happens to your body if you quit alcohol for 30 days** — waiting · publish · 90% — 9 Shorts already published today; the next one goes out Sun 14:00 UTC
@@ -26,5 +26,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-12T19:51:22+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-12T19:53:28+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
