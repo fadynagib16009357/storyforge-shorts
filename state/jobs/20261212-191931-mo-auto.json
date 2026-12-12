@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-12T19:19:31+00:00",
  "status": "running",
- "stage": "images",
- "progress": 45,
- "detail": "Generating images: 64/64",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-12T19:19:31+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-12T19:20:06+00:00] topic chosen automatically: How Atari Buried Millions of Unsold Game Cartridges in the Desert",
-  "[2026-12-12T19:28:16+00:00] plan ready: 'Why Atari Buried Millions of Games in the Desert', 7 chapters, 74 scenes, 1441 words, 1 Shorts"
+  "[2026-12-12T19:28:16+00:00] plan ready: 'Why Atari Buried Millions of Games in the Desert', 7 chapters, 74 scenes, 1441 words, 1 Shorts",
+  "[2026-12-12T19:30:21+00:00] 64 images ready",
+  "[2026-12-12T19:37:40+00:00] narration: 12.0 min at speed 1.15, 1441 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "871477309"
+  "work": "871509034"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T19:30:20+00:00",
+ "updated": "2026-12-12T19:37:44+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Desert Grave: Why Atari Buried Its Own Empire",
@@ -1318,5 +1320,6 @@
   "chart_imgs": [
    "long_012.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
