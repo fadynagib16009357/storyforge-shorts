@@ -18,38 +18,40 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-12T01:18:45+00:00",
- "status": "held",
- "stage": "publish",
- "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
+ "status": "running",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "could not back up work files: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+ ],
  "log": [
   "[2026-12-12T01:18:45+00:00] job created for body-decoded: 30 days of cardio, week by week (fitness, no long min, 1 Shorts, publish=hold)",
-  "[2026-12-12T01:20:27+00:00] using the hand-written production plan 'Do Cardio for 30 Days and This Happens' (seed)",
-  "[2026-12-12T01:20:27+00:00] plan ready: 'Do Cardio for 30 Days and This Happens', 0 chapters, 0 scenes, 0 words, 1 Shorts",
-  "[2026-12-12T01:20:30+00:00] 11 images ready",
-  "[2026-12-12T01:21:49+00:00] Short 1 rendered: 40.0s — Do Cardio for 30 Days and This Happens",
-  "[2026-12-12T01:21:53+00:00] quality checks passed"
+  "[2026-12-12T01:24:04+00:00] using the hand-written production plan 'Do Cardio for 30 Days and This Happens' (seed)",
+  "[2026-12-12T01:24:04+00:00] plan ready: 'Do Cardio for 30 Days and This Happens', 0 chapters, 0 scenes, 0 words, 1 Shorts",
+  "[2026-12-12T01:24:09+00:00] 11 images ready",
+  "[2026-12-12T01:24:10+00:00] could not back up work files: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "[2026-12-12T01:25:52+00:00] Short 1 rendered: 40.0s — Do Cardio for 30 Days and This Happens"
  ],
  "assets": {
   "shorts": [
    {
     "file": "20261212-011845-bo-30-days-of-cardio-week-by-week-short1.mp4",
-    "asset": "868068693",
-    "sha256": "59607561ea43ef82ee9cd803ef1938c7753b4cbd22a6b2e864f6bd4295181699",
+    "asset": "868078884",
+    "sha256": "991137ad8e585ffab6bb1cc17a086554991840c9dadb41e5c81e7f82b31d881a",
     "n": 1,
     "duration": 40.0,
     "title": "Do Cardio for 30 Days and This Happens"
    }
   ],
-  "work": "868068945"
+  "work": "868074924"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T01:21:53+00:00",
+ "updated": "2026-12-12T01:25:52+00:00",
  "plan": {
   "title": "Do Cardio for 30 Days and This Happens",
   "logline": "What changes over 30 days of cardio.",
@@ -79,7 +81,7 @@
       "text": "Do cardio for thirty days and your heart changes.",
       "visual": "library picture",
       "chars": [],
-      "camera": "drift_right",
+      "camera": "pan_down",
       "delivery": "intrigue",
       "sfx": "boom",
       "beat": "hook",
@@ -98,7 +100,7 @@
       "text": "Day one. Two minutes in, your lungs want a lawyer.",
       "visual": "library picture",
       "chars": [],
-      "camera": "pan_left",
+      "camera": "drift_right",
       "delivery": "calm",
       "sfx": "none",
       "beat": "build",
@@ -118,7 +120,7 @@
       "text": "Your heart races just to keep up.",
       "visual": "library picture",
       "chars": [],
-      "camera": "pan_left",
+      "camera": "pan_down",
       "delivery": "calm",
       "sfx": "none",
       "beat": "build",
@@ -138,7 +140,7 @@
       "text": "Week two. Your body can start carrying more blood.",
       "visual": "library picture",
       "chars": [],
-      "camera": "pull_out",
+      "camera": "pan_down",
       "delivery": "calm",
       "sfx": "none",
       "beat": "build",
@@ -158,7 +160,7 @@
       "text": "So your heart can push more with every beat.",
       "visual": "library picture",
       "chars": [],
-      "camera": "tilt_up",
+      "camera": "pan_right",
       "delivery": "calm",
       "sfx": "none",
       "beat": "twist",
@@ -178,7 +180,7 @@
       "text": "Week three. Your muscles grow more tiny blood vessels.",
       "visual": "library picture",
       "chars": [],
-      "camera": "pan_right",
+      "camera": "drift_right",
       "delivery": "calm",
       "sfx": "none",
       "beat": "build",
@@ -218,7 +220,7 @@
       "text": "Week four. More mitochondria, the little engines in your cells.",
       "visual": "library picture",
       "chars": [],
-      "camera": "push_in",
+      "camera": "pull_out",
       "delivery": "calm",
       "sfx": "none",
       "beat": "build",
@@ -238,7 +240,7 @@
       "text": "The same jog can feel noticeably easier.",
       "visual": "library picture",
       "chars": [],
-      "camera": "push_in",
+      "camera": "tilt_up",
       "delivery": "calm",
       "sfx": "none",
       "beat": "build",
@@ -258,7 +260,7 @@
       "text": "Your shape may change only a little. Inside, you've been busy.",
       "visual": "library picture",
       "chars": [],
-      "camera": "pan_right",
+      "camera": "pull_out",
       "delivery": "calm",
       "sfx": "none",
       "beat": "build",
@@ -273,7 +275,7 @@
       "text": "Subscribe to build your body.",
       "visual": "library picture",
       "chars": [],
-      "camera": "pan_left",
+      "camera": "drift_left",
       "delivery": "warm",
       "sfx": "none",
       "beat": "end",
@@ -344,40 +346,5 @@
   "language": "en",
   "scripture_tag": "WEB",
   "img_map": []
- },
- "licenses": {
-  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
-  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
-  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
-  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
-  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
-  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
-  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
- },
- "qa": {
-  "checked": "2026-12-12T01:21:53+00:00",
-  "long": [],
-  "shorts": {
-   "1": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": null,
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261212-011845-bo-30-days-of-cardio-week-by-week-short1.mp4",
-    "title": "Do Cardio for 30 Days and This Happens",
-    "description": "Do cardio for thirty days and your heart changes.\n\nAI-generated narration and images. Original music.\n\nSubscribe to build your body.\n\n#Shorts #fitness #cardio",
-    "titles": [
-     "Do Cardio for 30 Days and This Happens"
-    ],
-    "related_video": ""
-   }
-  ]
  }
 }
