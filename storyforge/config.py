@@ -51,6 +51,8 @@ def env_int(name, default):
 
 
 GEMINI_API_KEY = env("GEMINI_API_KEY")
+AZURE_SPEECH_KEY = env("AZURE_SPEECH_KEY")  # Microsoft Azure Speech (free F0 tier): Egyptian Shakir / Salma for Arabic
+AZURE_SPEECH_REGION = env("AZURE_SPEECH_REGION", "westeurope")
 GOOGLE_TTS_API_KEY = env("GOOGLE_TTS_API_KEY")  # Google Cloud Text-to-Speech: clear Arabic voice (WaveNet)
 GOOGLE_TTS_VOICE = env("GOOGLE_TTS_VOICE", "ar-XA-Wavenet-B")  # Arabic male; ar-XA-Wavenet-C is another male
 GEMINI_MODEL = env("GEMINI_MODEL")  # optional; auto-picks the newest Flash model

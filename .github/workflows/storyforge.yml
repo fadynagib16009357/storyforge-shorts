@@ -43,7 +43,9 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-      # Arabic narration: Google Cloud Text-to-Speech (falls back to the offline Piper voice when missing)
+      # Arabic narration: Microsoft Azure Speech first (Egyptian Shakir), then Google Cloud TTS, then offline Piper
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
       GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
       GOOGLE_TTS_VOICE: ${{ vars.GOOGLE_TTS_VOICE }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

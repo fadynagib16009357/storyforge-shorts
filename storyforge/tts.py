@@ -84,6 +84,70 @@ class GcloudUnavailable(EdgeUnavailable):
     pass
 
 
+class AzureUnavailable(EdgeUnavailable):
+    pass
+
+
+_azure_cache = {}  # (voice, text) -> (audio at normal speed, words): each line is billed by Azure only once per run
+
+
+def _azure(text, speed, voice):
+    """Arabic narration with Microsoft Azure Speech (official service; the free F0 tier gives 0.5M characters a month).
+    Word timings come from the SDK's word-boundary events. Each line is synthesized once at normal speed and
+    re-timed locally for other speeds, so the app's speed retries don't use more Azure characters."""
+    import subprocess
+    if not config.AZURE_SPEECH_KEY:
+        raise AzureUnavailable("AZURE_SPEECH_KEY is not set")
+    key = (voice, text)
+    if key not in _azure_cache:
+        _azure_cache[key] = _azure_call(text, voice)
+    audio, words = _azure_cache[key]
+    if abs(speed - 1.0) < 0.01:
+        return audio.copy(), list(words)
+    s = max(0.5, min(2.0, speed))
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "pipe:0",
+                          "-filter:a", f"atempo={s:.4f}", "-f", "f32le", "-ar", str(SR), "-ac", "1", "pipe:1"],
+                         input=audio.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+    out = np.frombuffer(pcm, np.float32).copy()
+    return out, [(w, a / s, b / s) for (w, a, b) in words]
+
+
+def _azure_call(text, voice):
+    import time
+    from xml.sax.saxutils import escape
+    try:
+        import azure.cognitiveservices.speech as sdk
+    except ImportError as e:
+        raise AzureUnavailable(f"Azure Speech SDK not installed: {e}")
+    lang_code = "-".join(voice.split("-")[:2])
+    ssml = (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{lang_code}">'
+            f'<voice name="{voice}">{escape(text)}</voice></speak>')
+    last = None
+    for attempt in range(3):
+        cfg = sdk.SpeechConfig(subscription=config.AZURE_SPEECH_KEY, region=config.AZURE_SPEECH_REGION)
+        cfg.set_speech_synthesis_output_format(sdk.SpeechSynthesisOutputFormat.Riff24Khz16BitMonoPcm)
+        synth = sdk.SpeechSynthesizer(speech_config=cfg, audio_config=None)
+        words = []
+
+        def on_word(evt):
+            if evt.boundary_type == sdk.SpeechSynthesisBoundaryType.Word:
+                a = evt.audio_offset / 1e7
+                words.append((evt.text, a, a + evt.duration.total_seconds()))
+        synth.synthesis_word_boundary.connect(on_word)
+        res = synth.speak_ssml_async(ssml).get()
+        if res.reason == sdk.ResultReason.SynthesizingAudioCompleted and res.audio_data:
+            raw = bytes(res.audio_data)
+            pcm = raw[44:] if raw[:4] == b"RIFF" else raw
+            audio = (np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0)
+            return audio, (words or _estimate_words(text, len(audio) / SR))
+        det = getattr(res, "cancellation_details", None)
+        last = f"{getattr(det, 'reason', res.reason)}: {getattr(det, 'error_details', '')}"
+        if any(k in str(last) for k in ("401", "403", "Authentication", "Unauthorized")):
+            raise AzureUnavailable(f"Azure Speech refused the key/region: {last}")
+        time.sleep(3 * (attempt + 1))
+    raise AzureUnavailable(f"Azure Speech failed: {last}")
+
+
 GCLOUD_TTS = "https://texttospeech.googleapis.com/v1beta1/text:synthesize"
 
 
@@ -179,6 +243,8 @@ def synth_line(text, voice, speed, engine=None):
         return _piper(_speakable(text), speed)
     if engine == "gcloud":
         return _gcloud(_speakable(text), speed)
+    if engine == "azure":
+        return _azure(_speakable(text), speed, voice if is_edge(voice) else "ar-EG-ShakirNeural")
     if is_edge(voice):
         return _edge(_speakable(text), voice, speed)
     pipe = _pipe(voice)
@@ -241,12 +307,17 @@ def narrate(story, speed_scale=1.0):
     An Edge voice that can't be reached switches the WHOLE story to the offline Piper voice (never a mix of voices);
     story["engine"] = "piper" forces Piper (so a video's Shorts match its long video)."""
     engine = story.get("engine") or ("edge" if is_edge(story["voice"]) else "kokoro")
-    if engine in ("edge", "gcloud"):
-        try:
-            return _narrate(story, speed_scale, engine)
-        except EdgeUnavailable as e:
-            print(f"[tts] {e} -> switching this video to the offline Piper Arabic voice")
-            engine = "piper"
+    # cloud Arabic voices in order of preference; the whole video always uses ONE voice (never a mix)
+    chain = {"azure": ["azure", "gcloud"], "gcloud": ["gcloud"], "edge": ["edge"]}.get(engine)
+    if chain:
+        for eng in chain:
+            if eng == "gcloud" and engine != "gcloud" and not config.GOOGLE_TTS_API_KEY:
+                continue
+            try:
+                return _narrate(story, speed_scale, eng)
+            except EdgeUnavailable as e:
+                print(f"[tts] {e} -> trying the next Arabic voice")
+        engine = "piper"
     return _narrate(story, speed_scale, engine)
 
 

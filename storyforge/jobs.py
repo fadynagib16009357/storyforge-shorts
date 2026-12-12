@@ -198,8 +198,9 @@ def create(opts):
            "detail": "Waiting to start", "attempts": {}, "errors": [], "warnings": [], "log": [],
            "assets": {"shorts": []}, "youtube": {"shorts": []}}
     if lang.is_ar(o["language"]):
-        # Edge TTS is unreachable from GitHub's runners: use Google Cloud TTS when its key is set, else Piper
-        job["tts_engine"] = "gcloud" if config.GOOGLE_TTS_API_KEY else "piper"
+        # Edge TTS is unreachable from GitHub's runners: Azure (Egyptian Shakir) when its key is set, else Google, else Piper
+        job["tts_engine"] = ("azure" if config.AZURE_SPEECH_KEY else
+                             "gcloud" if config.GOOGLE_TTS_API_KEY else "piper")
     log(job, f"job created for {o['channel']}: {o['topic']} ({o['profile']}, "
              f"{o['long_minutes'] or 'no'} long min, {o['shorts']} Shorts, publish={o['publish']})")
     save(job)
@@ -914,8 +915,8 @@ def _narrate_fit(story, lo, hi, target, max_speed=1.15):
     speed, nar, total = 1.0, None, 0.0
     for _ in range(5):
         nar = tts.narrate(story, speed)
-        if nar.get("engine") == "piper":
-            story["engine"] = "piper"  # Edge was unreachable: don't try it again for the next speed attempt
+        if nar.get("engine") in ("piper", "gcloud") and story.get("engine") != nar["engine"]:
+            story["engine"] = nar["engine"]  # a cloud voice failed: keep the voice that worked for the next attempt
         total = nar["duration"] + 1.6
         if total > hi and speed < max_speed:
             speed = min(max_speed, speed * total / target)
@@ -943,7 +944,7 @@ def stage_narrate(job, deadline):
                 s2["pause_after"] = 0.9  # breath between chapters
             scenes.append(s2)
     story = {"scenes": scenes, "voice": plan["voice"]}
-    if job.get("tts_engine") in ("piper", "gcloud"):
+    if job.get("tts_engine") in ("piper", "gcloud", "azure"):
         story["engine"] = job["tts_engine"]
     tmin = job["long_minutes"] * 60
     nar, total, speed = _narrate_fit(story, tmin * 0.75, tmin * 1.25, tmin)
@@ -1063,13 +1064,13 @@ def stage_shorts(job, deadline):
                  "calm_camera": job.get("visual_style") == "anime_anatomy",
                  "scripture_tag": plan.get("scripture_tag", "WEB")}
         story["_img_map"] = [uniq[str(p)] for p in paths]
-        if job.get("tts_engine") in ("piper", "gcloud"):  # same voice as the long video
+        if job.get("tts_engine") in ("piper", "gcloud", "azure"):  # same voice as the long video
             story["engine"] = job["tts_engine"]
         max_speed = 1.3 if lang.is_ar(job) else 1.15  # Arabic voices read slowly; a little faster still sounds natural
         while True:
             nar, total, _speed = _narrate_fit(story, config.SHORT_MIN_SECONDS + 3, lmax - 2, min(lmax - 5, 52.0), max_speed)
-            if nar.get("engine") == "piper":
-                job["tts_engine"] = story["engine"] = "piper"  # keep every Short of this job on the same voice
+            if nar.get("engine") in ("piper", "gcloud") and story.get("engine") != nar["engine"]:
+                job["tts_engine"] = story["engine"] = nar["engine"]  # keep every Short of this job on the same voice
             if total <= lmax - 0.3:
                 break
             # still too long: drop one middle "build" scene (never the hook, the twist or the ending) and try again
