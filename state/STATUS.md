@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-12T05:28:16+00:00
+Updated: 2026-12-12T05:44:10+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **Elijah on Mount Carmel** — queued · plan · 0% — Waiting to start
+- **Elijah on Mount Carmel** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **What happens to your body if you quit alcohol for 30 days** — waiting · publish · 90% — 9 Shorts already published today; the next one goes out Sun 14:00 UTC
 - **Stretching before a workout won't prevent injuries (stretching myths)** — done · done · 100% — Finished — see the related-video step for each Short
 - **Morning vs evening workouts: which is better?** — done · done · 100% — Finished — see the related-video step for each Short
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-12T05:28:16+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-12T05:44:10+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-12T05:00:14+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "status": "held",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -33,11 +33,13 @@
   "[2026-12-12T05:30:38+00:00] plan ready: 'إيليا وجبل الكرمل: قصة النار من السماء', 7 chapters, 42 scenes, 776 words, 0 Shorts",
   "[2026-12-12T05:32:48+00:00] 43 images ready",
   "[2026-12-12T05:33:48+00:00] narration: 7.5 min at speed 0.90, 776 timed words, voice ar-EG-ShakirNeural (azure)",
-  "[2026-12-12T05:44:01+00:00] long video rendered in 510s: 1920x1080, 7.5 min"
+  "[2026-12-12T05:44:01+00:00] long video rendered in 510s: 1920x1080, 7.5 min",
+  "[2026-12-12T05:44:06+00:00] thumbnail ready",
+  "[2026-12-12T05:44:10+00:00] quality checks passed"
  ],
  "assets": {
   "shorts": [],
-  "work": "868788382",
+  "work": "868788664",
   "long": {
    "file": "20261212-050014-elijah-on-mount-carmel-long.mp4",
    "asset": "868787026",
@@ -49,7 +51,7 @@
   "shorts": []
  },
  "tts_engine": "azure",
- "updated": "2026-12-12T05:44:04+00:00",
+ "updated": "2026-12-12T05:44:10+00:00",
  "plan": {
   "title": "إيليا وجبل الكرمل: النار من السماء",
   "logline": "قصة المواجهة الحاسمة بين النبي إيليا وأنبيار البعل على جبل الكرمل وكيف أظهر الله قوته وسيادته.",
@@ -806,5 +808,42 @@
    403.7,
    "دروس الإيمان اليومي"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261212-050014-elijah-on-mount-carmel/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "scripture": "World English Bible — public domain",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-12T05:44:10+00:00",
+  "long": [],
+  "shorts": {},
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261212-050014-elijah-on-mount-carmel-long.mp4",
+   "title": "إيليا وجبل الكرمل: قصة النار من السماء",
+   "description": "نأخذكم في رحلة عبر الكتاب المقدس لنروي قصة المواجهة الحاسمة بين النبي إيليا وأنبيار البعل على جبل الكرمل. سنتعرف كيف استجاب الله بإنزال النار من السماء، وما تحمله هذه القصة من دروس لعقيدتنا وحياتنا اليومية.\n\nالفصول\n00:00 الجفاف العظيم\n01:06 التحدي على الكرمل\n02:01 بناء المذبح\n03:09 صلاة إيليا\n04:26 نار من السماء\n05:36 نهاية الجفاف\n06:43 دروس الإيمان اليومي\n\nالمصادر\n• Wikipedia: Mount Carmel — https://en.wikipedia.org/wiki/Mount_Carmel\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الاقتباسات من الكتاب المقدس من ترجمة سميث وفاندايك (ملكية عامة). التفاصيل المتخيَّلة في الصور والتعليق توضيح للقصة الكتابية وليست إضافة إليها.\n\n#إيليا #جبل_الكرمل #قصص_الكتاب_المقدس",
+   "tags": "إيليا النبي, جبل الكرمل, النار من السماء, أنبيار البعل, قصص الكتاب المقدس, أخبار الأيام, الملوك الأول, معجزة إيليا, الإيمان والتحدي, تاريخ الكتاب المقدس, bible stories, bible, christian, faith, old testament",
+   "thumbnail": "state/jobs/20261212-050014-elijah-on-mount-carmel/thumb.jpg",
+   "titles": [
+    "إيليا وجبل الكرمل: قصة النار من السماء",
+    "المواجهة الكبرى: إيليا وأنبيار البعل",
+    "عندما أجاب الله بالنار على جبل الكرمل"
+   ],
+   "pinned_comment": "كيف تشعر بحضور الله وقوته في أصعب لحظات حياتك اليومية؟ شاركنا برأيك في التعليقات.",
+   "playlist": ""
+  },
+  "shorts": []
+ }
 }
