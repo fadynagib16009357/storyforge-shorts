@@ -24,6 +24,10 @@ or at several by angle: {"default": ..., "back": ..., "lineup": ...}.
 | trained-lunge.jpg | trained build, bottom of a forward lunge, hands on hips, side view facing right | lunge / single-leg / leg-day scenes |
 | average-tired.jpg | everyday build, bent over with hands on knees, out of breath, side view | tired / day 1 scenes |
 | fit-jog.jpg | a bit leaner (not bulky), jogging easily, side view | cardio / later-days scenes |
+| average-sleeping.jpg | everyday build, lying flat on his back asleep, eyes closed, side view | sleep / rest / recovery scenes |
+| trained-hamstring-stretch.jpg | trained build, seated hamstring stretch, legs straight, reaching for toes, side view facing right | stretching / hamstring / flexibility scenes |
+| trained-quad-stretch.jpg | trained build, standing quad stretch, holding one foot behind him, side view facing right | stretching / quad / warm-up and cool-down scenes |
+| trained-balance.jpg | trained build, balancing on one leg with the other knee raised, front view | balance / single-leg / warm-up and injury-prevention scenes |
 
 Ideas: a 30-day video can use two characters (e.g. `day1` = skinny.png or average.png, `day30` = trained.png),
 each with its own reference picture. Add new pictures here with a line in this table; never delete old ones.
