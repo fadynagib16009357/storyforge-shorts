@@ -19,20 +19,1845 @@
  "also_upload": "",
  "created": "2026-12-12T03:55:24+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "images",
+ "progress": 21,
+ "detail": "Generating images: 24/106",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-12T03:55:24+00:00] job created for body-decoded: Morning vs evening workouts: which is better? (fitness, 10 long min, 3 Shorts, publish=auto)"
+  "[2026-12-12T03:55:24+00:00] job created for body-decoded: Morning vs evening workouts: which is better? (fitness, 10 long min, 3 Shorts, publish=auto)",
+  "[2026-12-12T03:55:26+00:00] using the hand-written production plan 'Morning vs Evening Workouts: Which Is Better?' (seed)",
+  "[2026-12-12T03:55:26+00:00] plan ready: 'Morning vs Evening Workouts: Which Is Better? (Science Verdict)', 7 chapters, 81 scenes, 1371 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "868486397"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T03:55:24+00:00"
+ "updated": "2026-12-12T03:57:03+00:00",
+ "plan": {
+  "title": "Morning vs Evening Workouts: Which Is Better?",
+  "logline": "Morning and evening workouts go head to head on six goals: performance, strength and muscle, fat loss and blood sugar, blood pressure, sleep and habit. Evening wins on raw performance and blood pressure in men, morning leans ahead for fat loss, sleep is a tie, and the real winner is the time you will repeat.",
+  "source": "Bruggisser et al. 2023; Knaier et al. 2022; Mirizio et al. 2020; Grgic et al. 2019; Küüsmaa et al. 2016; Willis et al. 2020 (MET-2); Arciero et al. 2022; Mancilla et al. 2020; Brito et al. 2019; Stutz et al. 2019",
+  "style_extra": "",
+  "characters": [
+   {
+    "id": "beginner",
+    "name": "The beginner",
+    "look": "young man with an everyday build and a little soft belly, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "athlete",
+    "name": "The trained man",
+    "look": "athletic muscular young man with short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   }
+  ],
+  "char_refs": {
+   "beginner": {
+    "default": "assets/characters/anatomy-guy/average.png",
+    "back": "assets/characters/anatomy-guy/average-back.jpg"
+   },
+   "athlete": {
+    "default": "assets/characters/anatomy-guy/trained.png",
+    "back": "assets/characters/anatomy-guy/trained-back.jpg",
+    "lineup": "assets/characters/anatomy-guy/sheet.png"
+   }
+  },
+  "chapters": [
+   {
+    "title": "Morning vs Evening",
+    "scenes": [
+     {
+      "text": "Morning or evening workouts? Your muscles already picked a side.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing straight and calm, no muscle highlighted, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Tested in the late afternoon or early evening, most people jump higher, grip harder and produce more sprint power.",
+      "visual": "the man with an athletic trained build, side view, bottom of a bodyweight squat, thighs and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "So evening wins? Not so fast. Your body also learns the clock you train on.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, a soft purple glow in the head of each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "In this corner, the morning workout. Done before work, before the excuses, before the day gets messy.",
+      "visual": "the man with an everyday build, front view, full body, standing tall and ready, legs and chest softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "In that corner, the evening workout. Warm muscles, a full tank, and the whole day's stress to burn off.",
+      "visual": "the man with an athletic trained build, front view, full body, confident relaxed stance, shoulders and arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Six rounds. Strength and muscle, performance, fat loss and blood sugar, blood pressure, sleep, and the habit itself.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing ready, faint purple glow on the legs and chest of each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Each round gets a winner. Some are clear. A few are closer than the internet wants you to think.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view facing each other, standing, faint purple glow on the heart of each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "One honest note first. Your results depend on training history, nutrition, intensity, genetics, sleep and recovery.",
+      "visual": "the man with an everyday build, front view, waist up, calm standing pose, faint purple glow over the whole torso, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The biggest review on this question, by Bruggisser and colleagues in 2023, gathered 22 studies with 713 people.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing still, a soft purple glow over the whole body of each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Their headline? Neither time of day clearly beat the other overall. So the winners hide in the details.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, arms relaxed, faint purple glow in the head of each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "Let's go round by round and see exactly where each one wins.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing ready, legs glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     }
+    ]
+   },
+   {
+    "title": "Round One: Performance on the Day",
+    "scenes": [
+     {
+      "text": "When is your body at its physical peak on any given day? Later than you think.",
+      "visual": "the man with an athletic trained build, side view, standing tall, legs and hips glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "A 2022 meta-analysis by Knaier and colleagues pooled 29 studies that tested people at three or more times of day.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing still, a faint purple glow in the head of each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Jump height, sprint power and grip strength were all higher later in the day than in the morning.",
+      "visual": "the man with an athletic trained build, side view, bottom of a bodyweight squat, ready to jump, thighs and calves glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The evening edge was biggest for jumps and sprint power, smaller for grip, and smallest for endurance.",
+      "visual": "The evening edge was biggest for jumps and sprint power, smaller for grip, and smallest for endurance.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Jump height",
+        "Sprint power",
+        "Grip strength",
+        "Endurance"
+       ],
+       "values": [
+        0.79,
+        0.73,
+        0.39,
+        0.23
+       ],
+       "title": "Evening edge over morning",
+       "unit": "ES",
+       "source": "Knaier et al. 2022, Medicine & Science in Sports & Exercise"
+      }
+     },
+     {
+      "text": "Power and jumps peaked roughly between 1 p.m. and 8 p.m. For endurance, there was little sign of a clear peak.",
+      "visual": "close-up insert drawn in anatomy ink style, the thigh muscles of a leg, quadriceps fibres glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "One big reason is warmth. A 2020 review found warm conditions and an active warm-up shrink the morning gap.",
+      "visual": "the man with an everyday build, front view, standing, arms loosely at his sides as if warming up, legs softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Morning muscles aren't weak. They're just cold. Treat them like a car on a winter day.",
+      "visual": "the man with an everyday build, side view, bottom of a bodyweight squat, thighs gently glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "And the same review found that training at a fixed time for weeks can shrink the gap too.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, standing, a soft purple glow in the head of each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "Verdict for performance on the day: evening wins. Chasing a personal best? Chase it in the afternoon or evening.",
+      "visual": "the man with an athletic trained build, front view, full body, strong confident stance, whole body glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom"
+     }
+    ]
+   },
+   {
+    "title": "Round Two: Strength and Muscle",
+    "scenes": [
+     {
+      "text": "Does lifting in the evening build more muscle over months? This is where the fight gets close.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, top of a push-up, chest and arms glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "A 2019 meta-analysis by Grgic and colleagues looked at 11 training studies with matched workouts.",
+      "visual": "close-up insert drawn in anatomy ink style, bundles of muscle fibres drawn in anatomy ink style, glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Strength gains were similar for the morning and evening groups. Muscle growth was similar too.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, top of a push-up, chest and triceps glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And the morning lifters got a bonus. Their morning strength climbed to about evening levels.",
+      "visual": "the man with an everyday build, side view, top of a push-up, chest and arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Your body adapts to the clock you train on. Train early, and early becomes your strong time.",
+      "visual": "the man with an everyday build, front view, standing tall, head and chest softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Translation: if you can only lift early in the morning, you are not leaving your gains on the table.",
+      "visual": "the man with an everyday build, front view, waist up, confident pose, chest and arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now the longest head-to-head. Küüsmaa and colleagues trained 42 young men for 24 weeks, morning or evening.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, bottom of a bodyweight squat, thighs glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Every session mixed strength and endurance work. Leg press strength rose in every single group.",
+      "visual": "the man with an athletic trained build, side view, bottom of a bodyweight squat, thighs and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Morning groups gained 14 to 19 percent. Evening groups gained 18 to 24. Statistically, a similar result.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, bottom of a bodyweight squat, thighs glowing purple, the evening man's glow slightly brighter, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Thigh muscle size grew 12 to 20 percent across the groups. But in the second half, the evening groups pulled ahead.",
+      "visual": "close-up insert drawn in anatomy ink style, a cross-section of the thigh, quadriceps muscle glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "That's one study in young men, so it's a lean, not a law. Worth knowing. Not worth stressing about.",
+      "visual": "the man with an athletic trained build, side view, standing relaxed, thighs softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Verdict for strength and muscle: nearly a tie, slight edge to evening. How hard you train matters far more than when.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing strong, chest and arms glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom"
+     }
+    ]
+   },
+   {
+    "title": "Round Three: Fat Loss and Blood Sugar",
+    "scenes": [
+     {
+      "text": "Does morning exercise burn more fat? A few trials lean that way. Here's what they actually found.",
+      "visual": "the man with an everyday build, side view, standing, belly gently glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "In the Midwest Exercise Trial 2, overweight, inactive adults exercised five days a week for ten months.",
+      "visual": "the man with an everyday build, front view, full body, standing, legs and lungs softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Each session burned 400 or 600 calories. Researchers then compared people by the time they usually trained.",
+      "visual": "close-up insert drawn in anatomy ink style, fat cells drawn in anatomy ink style, slowly shrinking, glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The morning exercisers lost about 7.2 percent of their body weight. The evening group lost about 5.",
+      "visual": "The morning exercisers lost about 7.2 percent of their body weight. The evening group lost about 5.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Morning",
+        "Evening"
+       ],
+       "values": [
+        7.2,
+        5.1
+       ],
+       "title": "Body weight lost in 10 months",
+       "unit": "%",
+       "source": "Willis et al., Int J Obesity (secondary analysis of MET-2)"
+      }
+     },
+     {
+      "text": "But people weren't randomly assigned a time. It's a strong hint, not proof.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, standing, belly glowing purple on each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A 2022 trial by Arciero and colleagues did randomize. Trained women and men exercised morning or evening for 12 weeks.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing ready, legs and core glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Women who trained in the morning cut about 10 percent of their belly fat. Evening women cut about 3.",
+      "visual": "Women who trained in the morning cut about 10 percent of their belly fat. Evening women cut about 3.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Morning",
+        "Evening"
+       ],
+       "values": [
+        10.0,
+        3.0
+       ],
+       "title": "Belly fat lost, women, 12 weeks",
+       "unit": "%",
+       "source": "Arciero et al. 2022, Frontiers in Physiology"
+      }
+     },
+     {
+      "text": "Those morning women also lost more total fat, while the evening women gained more upper-body strength.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, top of a push-up, belly and arms glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Blood sugar flips the script. Mancilla and colleagues studied 32 men at risk of, or living with, type 2 diabetes.",
+      "visual": "close-up insert drawn in anatomy ink style, the liver and pancreas drawn in anatomy ink style, glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "After 12 weeks, the afternoon group improved insulin sensitivity and fasting blood sugar. The morning group didn't.",
+      "visual": "the man with an athletic trained build, side view, standing, thighs and belly softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "That study wasn't randomized either, and other trials disagree. So for blood sugar, afternoon has an early edge, nothing more.",
+      "visual": "close-up insert drawn in anatomy ink style, muscle fibres taking in glucose, drawn in anatomy ink style, glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And the big 2023 review found no clear time-of-day difference in body fat overall. Your food still runs this round.",
+      "visual": "the man with an everyday build, front view, waist up, belly softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Verdict: fat loss leans slightly morning. Blood sugar control leans afternoon. Neither beats a steady routine and good eating.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing, belly glowing purple on each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom"
+     }
+    ]
+   },
+   {
+    "title": "Round Four: Blood Pressure",
+    "scenes": [
+     {
+      "text": "Can the time you train lower your blood pressure more? In two trials, evening came out on top.",
+      "visual": "the man with an athletic trained build, side view, standing, heart glowing purple inside the chest, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Brito and colleagues worked with 50 men already being treated for high blood pressure.",
+      "visual": "close-up insert drawn in anatomy ink style, the heart and main arteries drawn in anatomy ink style, artery walls glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "They cycled 45 minutes at moderate effort, three times a week for 10 weeks, morning or evening.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, standing, legs and heart glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Only the evening group lowered clinic systolic pressure, by about 5 to 8 points.",
+      "visual": "the man with an athletic trained build, front view, waist up, heart glowing purple inside the chest, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "The morning group trained just as hard. Their clinic systolic pressure didn't drop like that.",
+      "visual": "the man with an everyday build, front view, waist up, heart faintly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A second trial, by Arciero and colleagues, found the same pattern in men after 12 weeks.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, heart glowing purple in each chest, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Men who trained in the evening dropped about 14.9 points of systolic pressure. Morning men, about 3.5.",
+      "visual": "Men who trained in the evening dropped about 14.9 points of systolic pressure. Morning men, about 3.5.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Morning",
+        "Evening"
+       ],
+       "values": [
+        3.5,
+        14.9
+       ],
+       "title": "Systolic pressure drop, men, 12 weeks",
+       "unit": "mmHg",
+       "source": "Arciero et al. 2022, Frontiers in Physiology"
+      }
+     },
+     {
+      "text": "Women were different. In that trial, morning training lowered their blood pressure more.",
+      "visual": "the man with an everyday build, side view, standing, heart and arteries softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Verdict for blood pressure: evening, especially for men. On medication? Plan any change with your doctor.",
+      "visual": "the man with an athletic trained build, front view, full body, standing calm, heart glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom"
+     }
+    ]
+   },
+   {
+    "title": "Round Five: Sleep",
+    "scenes": [
+     {
+      "text": "Will an evening workout wreck your sleep? It's the most common fear. The data mostly says no.",
+      "visual": "the man with an athletic trained build, side view, standing relaxed, head glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "In 2019, Stutz and colleagues pooled 23 studies on evening exercise and sleep in healthy people.",
+      "visual": "close-up insert drawn in anatomy ink style, the brain drawn in anatomy ink style, glowing soft purple, dark navy-black background",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Evening exercise did not hurt sleep. People actually got slightly more deep, slow-wave sleep.",
+      "visual": "the man with an athletic trained build, front view, waist up, eyes closed, calm, head softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "The rise was small, about 1.3 percentage points. But the feared crash in sleep quality never showed up.",
+      "visual": "close-up insert drawn in anatomy ink style, the brain drawn in anatomy ink style, calm slow purple glow, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "There's one exception. Vigorous exercise ending an hour or less before bed may delay sleep and shorten it.",
+      "visual": "the man with an everyday build, side view, bent over with hands on his knees, out of breath, lungs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "tick"
+     },
+     {
+      "text": "In that review, harder efforts and a hotter body at bedtime were linked to worse sleep efficiency.",
+      "visual": "close-up insert drawn in anatomy ink style, the heart drawn in anatomy ink style, beating fast, glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "So easy or moderate evening workouts are fine. Finish the really hard sessions more than an hour before bed.",
+      "visual": "the man with an athletic trained build, side view, standing relaxed after a workout, legs softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your pillow doesn't care what time you trained. It cares whether your body has cooled down.",
+      "visual": "the man with an athletic trained build, front view, waist up, calm, chest softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Verdict for sleep: a tie, as long as hard sessions end more than an hour before you sleep.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, calm, head glowing soft purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom"
+     }
+    ]
+   },
+   {
+    "title": "The Verdict",
+    "scenes": [
+     {
+      "text": "So which time builds the habit? The one that survives your real week.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing side by side, whole body faintly glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Every win in this video needed months of repeat sessions. Ten weeks. Twelve weeks. Ten months.",
+      "visual": "the man with an everyday build, side view, top of a push-up, chest and arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And training at a fixed time helps your body adapt to that time. Consistency literally moves your peak.",
+      "visual": "the man with an everyday build, front view, standing tall, head and legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Neither slot is magic. The magic is week twelve, not the first workout.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing, legs glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Morning wins if your evenings keep getting hijacked by work, family or friends. Fewer things can cancel an early session.",
+      "visual": "the man with an everyday build, front view, full body, ready stance, legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Evening wins if mornings mean rushing, short sleep, or a stiff body that hates early starts.",
+      "visual": "the man with an athletic trained build, front view, full body, relaxed stance, shoulders glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Final scorecard. Performance on the day: evening. Strength and muscle: nearly a tie, slight evening edge.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing strong, arms and legs glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Fat loss: a slight morning lean. Blood sugar: afternoon. Blood pressure: evening, especially for men.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, standing, belly and heart glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Sleep: a tie with a one-hour buffer. And consistency: whichever time you'll actually repeat.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, head glowing soft purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here's your starting plan. Pick one time slot you can protect three days a week, for the next four weeks.",
+      "visual": "the man with an everyday build, front view, full body, standing ready, legs and chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Easy level: twenty minutes of brisk walking or bodyweight moves. Next level: make one day a strength day.",
+      "visual": "the man with an everyday build, side view, bottom of a bodyweight squat, thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Hard level: two strength days and one harder cardio day, all in the same slot every week.",
+      "visual": "the man with an athletic trained build, side view, top of a push-up, chest and arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Training early? Give your muscles a longer warm-up than you would at night. They start the day cold.",
+      "visual": "the man with an everyday build, front view, standing, legs softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Training late? Keep the hardest effort earlier, and keep the last hour before bed calm.",
+      "visual": "the man with an athletic trained build, side view, standing relaxed, heart softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Stick to it for a month and you will get fitter and stronger, at whatever time you choose.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing strong, whole body glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Have high blood pressure, diabetes or another condition? Talk to your doctor first. This video is education, not medical advice.",
+      "visual": "the man with an everyday build, front view, waist up, calm standing pose, heart softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Morning or evening? Your muscles picked a side. Your habit picks the winner.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, chest glowing purple in each, dramatic rim light, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Pick your time, protect it, and show up. Subscribe to build your body.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing confident, whole body softly glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: Morning vs evening workouts, head to head. Verified from the abstracts/full texts listed in plan.sources. Educational, not medical advice.\n\n1) Bruggisser F et al. \"Best Time of Day for Strength and Endurance Training to Improve Health and Performance? A Systematic Review with Meta-analysis\". Sports Medicine - Open 2023 (PMC10198889). 26 articles from 22 distinct studies with 713 participants in the systematic review; 7 articles (191 participants) in the meta-analyses. Conclusion: evidence \"neither for nor against a specific time of the day being more beneficial\"; some evidence that performance improves more when testing and training times coincide (mainly jump height; morning training better for morning jump height, effect size 0.71). No significant time-of-day differences for muscle strength, quadriceps volume/cross-sectional area, body fat, or VO2max. Risk of bias high in most studies; mostly young males. Health: Brito et al. found evening exercise superior for resting systolic blood pressure; fasting glucose results mixed (Krcmarova et al. evening decrease, Teo et al. no difference).\n\n2) Knaier R et al. 2022, Medicine & Science in Sports & Exercise 54(1):169-180, \"Diurnal variation in maximum endurance and maximum strength performance: a systematic review and meta-analysis\". 10,460 articles screened, 63 included, 29 studies meta-analysed (people tested at three or more times of day). Effect sizes favouring evening over morning: endurance tests 0.23 (0.05-0.40), Wingate maximum power output (sprint power) 0.73 (0.37-1.09), handgrip strength 0.39 (0.18-0.60), jump height 0.79 (0.28-1.30). Strong evidence that anaerobic power and jump height peak between 13:00 and 20:00 h (narrated as 1 p.m. to 8 p.m.); some evidence handgrip peaks 14:00-21:00 h; little evidence of a peak time for maximum endurance. Chart values: 0.79, 0.73, 0.39, 0.23 (unit: effect size, ES).\n\n3) Mirizio GG, Nunes RSM, Vargas DA, Foster C, Vieira E. 2020, Scientific Reports 10:9485, \"Time-of-Day Effects on Short-Duration Maximal Exercise Performance\" (review). Short maximal performance (sprints, jumps, isometric strength) usually peaks between 16:00 and 20:00 h. The time-of-day effect can be reduced by short exposure to warm, humid conditions, active warm-ups, warming up with music, intermittent fasting, and long periods of training at a fixed time of day.\n\n4) Grgic J, Lazinica B, Garofolini A, Schoenfeld BJ, Saner N, Mikulic P. 2019, Chronobiology International 36(4):449-460, \"The effects of time of day-specific resistance training on adaptations in skeletal muscle hypertrophy and muscle strength: a systematic review and meta-analysis\". 11 studies with other training variables (frequency, volume) equated between morning and evening groups. Strength higher in the evening at baseline; morning training may raise morning-tested strength to about evening levels; strength gains similar for morning and evening training; hypertrophy similar regardless of time of day.\n\n5) Küüsmaa M, Schumann M, Sedliak M, Kraemer WJ, Newton RU, Malinen JP, Nyman K, Häkkinen A, Häkkinen K. 2016, Applied Physiology, Nutrition, and Metabolism 41(12):1285-1294. 42 young men, 24 weeks of same-session combined strength and endurance training, morning or evening (four groups). Muscle cross-sectional area increased in all groups by week 24 (12-20 percent, i.e. 12 to 20 percent); during weeks 13-24 the evening groups gained more (time-of-day main effect p<0.05). Leg press 1RM improved similarly: 14-19 percent in morning groups and 18-24 percent in evening groups (narrated \"14 to 19\" and \"18 to 24\"). Endurance gains morning 16-28%, evening 18-27%.\n\n6) Willis EA, Creasy SA, Honas JJ, Melanson EL, Donnelly JE. \"The effects of exercise session timing on weight loss and components of energy balance: Midwest Exercise Trial 2\". International Journal of Obesity (published online 2019; 2020 issue). Secondary analysis of a 10-month (ten months) trial in overweight/obese, inactive young adults; supervised exercise 5 days a week (five days a week), 400 or 600 kcal per session. 88 analysed: Early-Ex (7:00-11:59 am) n=21, Late-Ex (3:00-7:00 pm) n=25, Sporadic n=24, controls n=18. Weight change at month 10: Early-Ex -7.2% (7.2 percent lost), Sporadic -5.5%, controls +0.5%; Early-Ex vs Late-Ex difference -2.1%. Late-Ex therefore lost about 5.1 percent (own arithmetic: 7.2 minus 2.1 = 5.1; narrated \"about 5\"). Not randomized by time of day; authors call for prospective randomized trials. Chart values: 7.2, 5.1.\n\n7) Arciero PJ, Ives SJ, Mohr AE et al. 2022, Frontiers in Physiology 13:893783, \"Morning Exercise Reduces Abdominal Fat and Blood Pressure in Women; Evening Exercise Increases Muscular Performance in Women and Lowers Blood Pressure in Men\". Randomized, 12 weeks, 30 exercise-trained women (about age 42) and 26 men (about age 45); multimodal RISE training (resistance, interval sprints, stretching, endurance) with meal plans. Women, morning vs evening: abdominal fat -10% vs -3% (chart values 10 and 3 percent), total fat -5% vs -2%, systolic blood pressure -12.5 vs +2.3 mmHg (morning lowered women's blood pressure more), lower-body power +13% vs +4%. Women evening vs morning: upper-body strength +16% vs +9%. Men, morning vs evening: systolic blood pressure -3.5 vs -14.9 mmHg (drop of 3.5 morning, 14.9 evening; ratio about 4.3, narrated \"about four times\"; Discussion: -3% vs -12%), fatigue -0.8 vs -5.9. Chart values: 3.5, 14.9.\n\n8) Mancilla R, Brouwers B, Schrauwen-Hinderling VB, Hesselink MKC, Hoeks J, Schrauwen P. Physiological Reports 2020 (Dec), 8(24):e14669, \"Exercise training elicits superior metabolic effects when performed in the afternoon compared to morning in metabolically compromised humans\". Retrospective, not randomized: 32 men (age 58) at risk of or with type 2 diabetes, 12 weeks supervised training, morning (8-10 a.m., n=12) vs afternoon (3-6 p.m., n=20). Afternoon vs morning: peripheral insulin sensitivity +5.2 vs -0.5 umol/min/kgFFM (p=.03); fasting plasma glucose -0.3 vs +0.5 mmol/l (p=.02); fat mass -1.2 vs -0.2 kg; exercise performance +0.40 vs +0.2 W/kg.\n\n9) Brito LC, Pecanha T, Fecchio RY, Rezende RA, Sousa P, Da Silva-Junior N, Abreu A, Silva G, Mion-Junior D, Halliwill JR, Forjaz CLM. 2019, Medicine & Science in Sports & Exercise 51(4):653-662, \"Morning versus Evening Aerobic Training Effects on Blood Pressure in Treated Hypertension\". 50 men with treated hypertension randomized to morning training, evening training or control; 10 weeks, 3 sessions a week, 45 minutes moderate cycling (controls stretched 30 minutes). Only evening training lowered clinic systolic BP versus control and morning: -5 +/- 6 mmHg at the morning assessment and -8 +/- 7 mmHg at the evening assessment (narrated \"about 5 to 8 points\"); 24-hour ambulatory diastolic -3 mmHg.\n\n10) Stutz J, Eiholzer R, Spengler CM. 2019, Sports Medicine 49(2):269-287, \"Effects of Evening Exercise on Sleep in Healthy Participants: A Systematic Review and Meta-Analysis\". 23 studies included. Versus no exercise: slow-wave (deep) sleep +1.3 percentage points, REM latency +7.7 min, stage 1 sleep -0.9 percentage points. Studies \"do not support the hypothesis that evening exercise negatively affects sleep\"; but vigorous exercise ending 1 hour or less before bedtime (one hour) may impair sleep-onset latency, total sleep time and sleep efficiency. Moderators: higher bedtime temperature and higher relative intensity linked to lower sleep efficiency (effects not robust to removing one study).\n\nStarting plan (coach advice, not from a study): one protected slot, three days a week, four weeks; ladder twenty minutes brisk walking or bodyweight moves, then one strength day, then two strength days plus one harder cardio day. Longer warm-up in the morning follows Mirizio 2020 (warm-ups reduce the morning gap). Results depend on training history, nutrition, intensity, genetics, sleep and recovery. People with high blood pressure, diabetes or other conditions should talk to their doctor.\n",
+  "sources": [
+   {
+    "title": "Best Time of Day for Strength and Endurance Training to Improve Health and Performance? A Systematic Review with Meta-analysis (Bruggisser et al. 2023, Sports Medicine - Open)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10198889/"
+   },
+   {
+    "title": "Diurnal variation in maximum endurance and maximum strength performance: a systematic review and meta-analysis (Knaier et al. 2022, Med Sci Sports Exerc)",
+    "url": "https://lida.sport-iat.de/ta/Record/4074264"
+   },
+   {
+    "title": "Time-of-Day Effects on Short-Duration Maximal Exercise Performance (Mirizio et al. 2020, Scientific Reports)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7289891"
+   },
+   {
+    "title": "The effects of time of day-specific resistance training on adaptations in skeletal muscle hypertrophy and muscle strength (Grgic et al. 2019, Chronobiology International)",
+    "url": "https://www.bib.irb.hr/1022575"
+   },
+   {
+    "title": "Effects of morning versus evening combined strength and endurance training on physical performance, muscle hypertrophy, and serum hormone concentrations (Küüsmaa et al. 2016, Appl Physiol Nutr Metab)",
+    "url": "https://jyx.jyu.fi/bitstream/handle/123456789/51958/1/apnm20160271.pdf"
+   },
+   {
+    "title": "The effects of exercise session timing on weight loss and components of energy balance: Midwest Exercise Trial 2 (Willis et al., Int J Obesity)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6925313"
+   },
+   {
+    "title": "Morning vs. evening exercise training in women and men (Arciero et al. 2022, Frontiers in Physiology)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9194552/"
+   },
+   {
+    "title": "Exercise training elicits superior metabolic effects when performed in the afternoon compared to morning in metabolically compromised humans (Mancilla et al. 2020, Physiological Reports)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7757369"
+   },
+   {
+    "title": "Morning versus Evening Aerobic Training Effects on Blood Pressure in Treated Hypertension (Brito et al. 2019, Med Sci Sports Exerc)",
+    "url": "https://e-space.mmu.ac.uk/629962"
+   },
+   {
+    "title": "Effects of Evening Exercise on Sleep in Healthy Participants: A Systematic Review and Meta-Analysis (Stutz et al. 2019, Sports Medicine)",
+    "url": "https://link.springer.com/article/10.1007/s40279-018-1015-0"
+   }
+  ],
+  "thumbnail": {
+   "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, chest and legs glowing purple, dramatic rim light, both wearing their dark green shorts, dark navy-black background",
+   "text": "MORNING OR EVENING?",
+   "chars": [
+    "beginner",
+    "athlete"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "Does an evening workout ruin your sleep? Mostly no (Stutz 2019), except hard sessions ending within an hour of bed",
+    "hook": "Does working out at night ruin your sleep?"
+   },
+   {
+    "angle": "When is your body strongest? Later in the day (Knaier 2022), but morning training catches up (Grgic 2019)",
+    "hook": "When is your body strongest, morning or evening?"
+   },
+   {
+    "angle": "[clip] Evening training lowered blood pressure more in men (Brito 2019, Arciero 2022)",
+    "hook": "Does workout time change your blood pressure?"
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Does an evening workout ruin your sleep? Mostly no (Stutz 2019), except hard sessions ending within an hour of bed",
+    "scenes": [
+     {
+      "text": "Does working out at night ruin your sleep?",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "sleep"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.5,
+       0.1,
+       0.12
+      ]
+     },
+     {
+      "text": "For most people? No. That's the twist.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "No"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.06,
+       0.1
+      ]
+     },
+     {
+      "text": "A big review pooled 23 studies on evening exercise and sleep.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "23 studies"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-side.jpg",
+      "glow": [
+       0.5,
+       0.1,
+       0.12
+      ]
+     },
+     {
+      "text": "Evening workouts didn't hurt sleep. Not in healthy people.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "didn't hurt"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.06,
+       0.1
+      ]
+     },
+     {
+      "text": "People even got a little more deep sleep.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "deep sleep"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-side.jpg",
+      "glow": [
+       0.5,
+       0.1,
+       0.12
+      ]
+     },
+     {
+      "text": "One exception. Vigorous exercise that ends an hour or less before bed.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "one hour"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-tired.jpg",
+      "glow": [
+       0.55,
+       0.33,
+       0.14
+      ]
+     },
+     {
+      "text": "That can make you fall asleep later. And sleep less.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "sleep less"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.5,
+       0.1,
+       0.12
+      ]
+     },
+     {
+      "text": "Harder efforts and a hotter body at bedtime were linked to worse sleep.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "hotter"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.5,
+       0.29,
+       0.18
+      ]
+     },
+     {
+      "text": "So an easy or moderate evening workout? Totally fine.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "fine"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "glow": [
+       0.45,
+       0.7,
+       0.22
+      ]
+     },
+     {
+      "text": "Hard intervals or heavy sets? Finish them more than an hour before bed.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "an hour"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "Train when it suits you. Just let your body cool down first.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "cool down"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.27,
+       0.13
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "subscribe"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Do Night Workouts Ruin Your Sleep?",
+     "titles": [
+      "Do Night Workouts Ruin Your Sleep?",
+      "Evening Exercise and Sleep: The One Rule",
+      "Working Out at Night? Read This First"
+     ],
+     "best": 0,
+     "hook_line": "Does working out at night ruin your sleep?",
+     "screen_hook": "Do night workouts ruin sleep?",
+     "hashtags": [
+      "#Shorts",
+      "#EveningWorkout",
+      "#Sleep",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "When is your body strongest? Later in the day (Knaier 2022), but morning training catches up (Grgic 2019)",
+    "scenes": [
+     {
+      "text": "When is your body strongest, morning or evening?",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "strongest"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     },
+     {
+      "text": "Later in the day. Your muscles have a clock.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "later"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-side.jpg",
+      "glow": [
+       0.5,
+       0.1,
+       0.12
+      ]
+     },
+     {
+      "text": "Jumps, sprint power and grip all score higher in the afternoon and evening.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "higher"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "Morning muscles aren't weak. They're cold.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "cold"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.45,
+       0.2
+      ]
+     },
+     {
+      "text": "A proper warm-up shrinks that morning gap.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "warm-up"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "glow": [
+       0.45,
+       0.7,
+       0.22
+      ]
+     },
+     {
+      "text": "But here's the real twist.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "twist"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.06,
+       0.1
+      ]
+     },
+     {
+      "text": "Train in the morning for weeks, and your morning strength climbs to about evening levels.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "climbs"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-pushup.jpg",
+      "glow": [
+       0.7,
+       0.48,
+       0.12
+      ]
+     },
+     {
+      "text": "Your body learns the clock you train on.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "learns"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.5,
+       0.1,
+       0.12
+      ]
+     },
+     {
+      "text": "And long-term strength and muscle gains? Very similar at either time.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "similar"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "Chasing a personal best? Test it later in the day.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "personal best"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.27,
+       0.13
+      ]
+     },
+     {
+      "text": "Chasing results? Pick a time you can repeat. Then protect it.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "repeat"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "subscribe"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     }
+    ],
+    "yt": {
+     "title": "When Is Your Body Strongest: Morning or Evening?",
+     "titles": [
+      "When Is Your Body Strongest: Morning or Evening?",
+      "Your Muscles Have a Clock",
+      "Morning Workouts Feel Weaker. Here's Why"
+     ],
+     "best": 0,
+     "hook_line": "When is your body strongest, morning or evening?",
+     "screen_hook": "When are you strongest?",
+     "hashtags": [
+      "#Shorts",
+      "#WorkoutTiming",
+      "#Strength",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "n": 3,
+    "angle": "[clip] Evening training lowered blood pressure more in men (Brito 2019, Arciero 2022)",
+    "scenes": [
+     {
+      "text": "Does workout time change your blood pressure?",
+      "visual": "close-up insert drawn in anatomy ink style, the heart and main arteries drawn in anatomy ink style, artery walls glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "heartbeat",
+      "beat": "hook",
+      "emphasis": [
+       "blood pressure"
+      ],
+      "image_from": 46
+     },
+     {
+      "text": "Brito and colleagues worked with 50 men already being treated for high blood pressure.",
+      "visual": "close-up insert drawn in anatomy ink style, the heart and main arteries drawn in anatomy ink style, artery walls glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "50 men"
+      ],
+      "image_from": 46
+     },
+     {
+      "text": "They cycled 45 minutes at moderate effort, three times a week for 10 weeks, morning or evening.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, standing, legs and heart glowing purple, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "45 minutes"
+      ],
+      "image_from": 47
+     },
+     {
+      "text": "Only the evening group lowered clinic systolic pressure, by about 5 to 8 points.",
+      "visual": "the man with an athletic trained build, front view, waist up, heart glowing purple inside the chest, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "chime",
+      "beat": "build",
+      "emphasis": [
+       "evening"
+      ],
+      "image_from": 48
+     },
+     {
+      "text": "The morning group trained just as hard. Their clinic systolic pressure didn't drop like that.",
+      "visual": "the man with an everyday build, front view, waist up, heart faintly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "morning"
+      ],
+      "image_from": 49
+     },
+     {
+      "text": "A second trial, by Arciero and colleagues, found the same pattern in men after 12 weeks.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, heart glowing purple in each chest, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "same pattern"
+      ],
+      "image_from": 50
+     },
+     {
+      "text": "Men who trained in the evening dropped about 14.9 points of systolic pressure. Morning men, about 3.5.",
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "beat": "build",
+      "emphasis": [
+       "evening"
+      ],
+      "image_from": 51
+     },
+     {
+      "text": "Women were different. In that trial, morning training lowered their blood pressure more.",
+      "visual": "the man with an everyday build, side view, standing, heart and arteries softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Women"
+      ],
+      "image_from": 52
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "the man with an everyday build, side view, standing, heart and arteries softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "subscribe"
+      ],
+      "image_from": 52
+     }
+    ],
+    "yt": {
+     "title": "Train in the Evening for Lower Blood Pressure?",
+     "titles": [
+      "Train in the Evening for Lower Blood Pressure?",
+      "The Best Workout Time for Blood Pressure",
+      "Evening Exercise vs High Blood Pressure"
+     ],
+     "best": 0,
+     "hook_line": "Does workout time change your blood pressure?",
+     "screen_hook": "Workout time and blood pressure?",
+     "hashtags": [
+      "#Shorts",
+      "#BloodPressure",
+      "#WorkoutTiming",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": []
+   }
+  ],
+  "yt": {
+   "title": "Morning vs Evening Workouts: Which Is Better? (Science Verdict)",
+   "titles": [
+    "Morning vs Evening Workouts: Which Is Better? (Science Verdict)",
+    "The Best Time to Work Out, Goal by Goal",
+    "Morning or Evening Workouts? Your Muscles Already Picked"
+   ],
+   "best": 0,
+   "description_intro": "Morning or evening workouts: which one actually wins? We put them head to head on six goals, from strength, muscle and performance to fat loss, blood pressure and sleep, using meta-analyses and randomized trials, and finish with a simple plan you can start this week. Educational only, not medical advice.",
+   "tags": [
+    "morning vs evening workout",
+    "best time to work out",
+    "morning workout",
+    "evening workout",
+    "workout timing",
+    "exercise and sleep",
+    "exercise and blood pressure",
+    "fat loss workout",
+    "strength training science",
+    "muscle growth",
+    "circadian rhythm exercise",
+    "fitness science",
+    "workout habits",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#WorkoutTiming",
+    "#FitnessScience",
+    "#BodyScience"
+   ],
+   "pinned_comment": "Are you a morning trainer or an evening trainer, and what made you pick that time?",
+   "playlist": "Muscle Science"
+  },
+  "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle filled with soft glowing purple-violet colour, everything else black and white except the dark green shorts, educational fitness illustration, no text, no logos",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80
+  ],
+  "chart_imgs": [
+   "long_014.jpg"
+  ]
+ }
 }
