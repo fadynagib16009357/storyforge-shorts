@@ -18,13 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-12T03:55:24+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/iR5RNq5sFK8/edit → 'Related video' → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)” (https://youtu.be/YfoYVP81BRs) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/yJRL27zUUhY/edit → 'Related video' → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)” (https://youtu.be/YfoYVP81BRs) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hR5q-_VrpOk/edit → 'Related video' → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)” (https://youtu.be/YfoYVP81BRs) → Save."
+ ],
  "log": [
   "[2026-12-12T03:55:24+00:00] job created for body-decoded: Morning vs evening workouts: which is better? (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-12T03:55:26+00:00] using the hand-written production plan 'Morning vs Evening Workouts: Which Is Better?' (seed)",
@@ -35,7 +39,15 @@
   "[2026-12-12T04:14:55+00:00] thumbnail ready",
   "[2026-12-12T04:17:01+00:00] Short 1 rendered: 52.7s — Do Night Workouts Ruin Your Sleep?",
   "[2026-12-12T04:18:56+00:00] Short 2 rendered: 48.2s — When Is Your Body Strongest: Morning or Evening?",
-  "[2026-12-12T04:20:52+00:00] Short 3 rendered: 55.5s — Train in the Evening for Lower Blood Pressure?"
+  "[2026-12-12T04:20:52+00:00] Short 3 rendered: 55.5s — Train in the Evening for Lower Blood Pressure?",
+  "[2026-12-12T04:20:59+00:00] quality checks passed",
+  "[2026-12-12T04:21:04+00:00] long video uploaded: https://youtu.be/YfoYVP81BRs (public)",
+  "[2026-12-12T04:21:11+00:00] Short 1 uploaded: https://youtube.com/shorts/iR5RNq5sFK8 (public). Related video: manual_required",
+  "[2026-12-12T04:21:11+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/iR5RNq5sFK8/edit → 'Related video' → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)” (https://youtu.be/YfoYVP81BRs) → Save.",
+  "[2026-12-12T04:21:16+00:00] Short 2 uploaded: https://youtube.com/shorts/yJRL27zUUhY (public). Related video: manual_required",
+  "[2026-12-12T04:21:16+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/yJRL27zUUhY/edit → 'Related video' → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)” (https://youtu.be/YfoYVP81BRs) → Save.",
+  "[2026-12-12T04:21:20+00:00] Short 3 uploaded: https://youtube.com/shorts/hR5q-_VrpOk (public). Related video: manual_required",
+  "[2026-12-12T04:21:20+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hR5q-_VrpOk/edit → 'Related video' → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)” (https://youtu.be/YfoYVP81BRs) → Save."
  ],
  "assets": {
   "shorts": [
@@ -64,7 +76,7 @@
     "title": "Train in the Evening for Lower Blood Pressure?"
    }
   ],
-  "work": "868540020",
+  "work": "868555230",
   "long": {
    "file": "20261212-035524-bo-morning-vs-evening-workouts-which-is-long.mp4",
    "asset": "868539121",
@@ -73,9 +85,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "iR5RNq5sFK8",
+    "url": "https://youtube.com/shorts/iR5RNq5sFK8",
+    "privacy": "public",
+    "uploaded_at": "2026-12-12T04:21:10+00:00",
+    "title": "Do Night Workouts Ruin Your Sleep?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "iR5RNq5sFK8",
+     "long_id": "YfoYVP81BRs",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/iR5RNq5sFK8/edit → 'Related video' → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)” (https://youtu.be/YfoYVP81BRs) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "Ugxllb5HCu3rJXLpqaZ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "yJRL27zUUhY",
+    "url": "https://youtube.com/shorts/yJRL27zUUhY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-12T04:21:15+00:00",
+    "title": "When Is Your Body Strongest: Morning or Evening?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "yJRL27zUUhY",
+     "long_id": "YfoYVP81BRs",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/yJRL27zUUhY/edit → 'Related video' → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)” (https://youtu.be/YfoYVP81BRs) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgxkN5RkFgzFoaZze_V4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "hR5q-_VrpOk",
+    "url": "https://youtube.com/shorts/hR5q-_VrpOk",
+    "privacy": "public",
+    "uploaded_at": "2026-12-12T04:21:19+00:00",
+    "title": "Train in the Evening for Lower Blood Pressure?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "hR5q-_VrpOk",
+     "long_id": "YfoYVP81BRs",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hR5q-_VrpOk/edit → 'Related video' → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)” (https://youtu.be/YfoYVP81BRs) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgxcJVt2CrUIxDlbDv94AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "YfoYVP81BRs",
+   "url": "https://youtu.be/YfoYVP81BRs",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-12T04:21:04+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "Ugwzi9slaUTMPInOR_14AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-12T04:20:52+00:00",
+ "updated": "2026-12-12T04:21:20+00:00",
  "plan": {
   "title": "Morning vs Evening Workouts: Which Is Better?",
   "logline": "Morning and evening workouts go head to head on six goals: performance, strength and muscle, fat loss and blood sugar, blood pressure, sleep and habit. Evening wins on raw performance and blood pressure in men, morning leans ahead for fat loss, sleep is a tie, and the real winner is the time you will repeat.",
@@ -1932,5 +2022,82 @@
    "The Verdict"
   ]
  ],
- "thumb_path": "state/jobs/20261212-035524-bo-morning-vs-evening-workouts-which-is/thumb.jpg"
+ "thumb_path": "state/jobs/20261212-035524-bo-morning-vs-evening-workouts-which-is/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-12T04:20:58+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261212-035524-bo-morning-vs-evening-workouts-which-is-long.mp4",
+   "title": "Morning vs Evening Workouts: Which Is Better? (Science Verdict)",
+   "description": "Morning or evening workouts: which one actually wins? We put them head to head on six goals, from strength, muscle and performance to fat loss, blood pressure and sleep, using meta-analyses and randomized trials, and finish with a simple plan you can start this week. Educational only, not medical advice.\n\nChapters\n00:00 Morning vs Evening\n01:16 Round One: Performance on the Day\n02:19 Round Two: Strength and Muscle\n03:45 Round Three: Fat Loss and Blood Sugar\n05:28 Round Four: Blood Pressure\n06:28 Round Five: Sleep\n07:32 The Verdict\n\nSources\n• Best Time of Day for Strength and Endurance Training to Improve Health and Performance? A Systematic Review with Meta-analysis (Bruggisser et al. 2023, Sports Medicine - Open) — https://pmc.ncbi.nlm.nih.gov/articles/PMC10198889/\n• Diurnal variation in maximum endurance and maximum strength performance: a systematic review and meta-analysis (Knaier et al. 2022, Med Sci Sports Exerc) — https://lida.sport-iat.de/ta/Record/4074264\n• Time-of-Day Effects on Short-Duration Maximal Exercise Performance (Mirizio et al. 2020, Scientific Reports) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7289891\n• The effects of time of day-specific resistance training on adaptations in skeletal muscle hypertrophy and muscle strength (Grgic et al. 2019, Chronobiology International) — https://www.bib.irb.hr/1022575\n• Effects of morning versus evening combined strength and endurance training on physical performance, muscle hypertrophy, and serum hormone concentrations (Küüsmaa et al. 2016, Appl Physiol Nutr Metab) — https://jyx.jyu.fi/bitstream/handle/123456789/51958/1/apnm20160271.pdf\n• The effects of exercise session timing on weight loss and components of energy balance: Midwest Exercise Trial 2 (Willis et al., Int J Obesity) — https://pmc.ncbi.nlm.nih.gov/articles/PMC6925313\n• Morning vs. evening exercise training in women and men (Arciero et al. 2022, Frontiers in Physiology) — https://pmc.ncbi.nlm.nih.gov/articles/PMC9194552/\n• Exercise training elicits superior metabolic effects when performed in the afternoon compared to morning in metabolically compromised humans (Mancilla et al. 2020, Physiological Reports) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7757369\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#WorkoutTiming #FitnessScience #BodyScience",
+   "tags": "morning vs evening workout, best time to work out, morning workout, evening workout, workout timing, exercise and sleep, exercise and blood pressure, fat loss workout, strength training science, muscle growth, circadian rhythm exercise, fitness science, workout habits, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261212-035524-bo-morning-vs-evening-workouts-which-is/thumb.jpg",
+   "titles": [
+    "Morning vs Evening Workouts: Which Is Better? (Science Verdict)",
+    "The Best Time to Work Out, Goal by Goal",
+    "Morning or Evening Workouts? Your Muscles Already Picked"
+   ],
+   "pinned_comment": "Are you a morning trainer or an evening trainer, and what made you pick that time?",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261212-035524-bo-morning-vs-evening-workouts-which-is-short1.mp4",
+    "title": "Do Night Workouts Ruin Your Sleep?",
+    "description": "Does working out at night ruin your sleep?\n\n▶ Full video: Morning vs Evening Workouts: Which Is Better? (Science Verdict)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #EveningWorkout #Sleep #BodyScience",
+    "titles": [
+     "Do Night Workouts Ruin Your Sleep?",
+     "Evening Exercise and Sleep: The One Rule",
+     "Working Out at Night? Read This First"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)”."
+   },
+   {
+    "n": 2,
+    "file": "20261212-035524-bo-morning-vs-evening-workouts-which-is-short2.mp4",
+    "title": "When Is Your Body Strongest: Morning or Evening?",
+    "description": "When is your body strongest, morning or evening?\n\n▶ Full video: Morning vs Evening Workouts: Which Is Better? (Science Verdict)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #WorkoutTiming #Strength #BodyScience",
+    "titles": [
+     "When Is Your Body Strongest: Morning or Evening?",
+     "Your Muscles Have a Clock",
+     "Morning Workouts Feel Weaker. Here's Why"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)”."
+   },
+   {
+    "n": 3,
+    "file": "20261212-035524-bo-morning-vs-evening-workouts-which-is-short3.mp4",
+    "title": "Train in the Evening for Lower Blood Pressure?",
+    "description": "Does workout time change your blood pressure?\n\n▶ Full video: Morning vs Evening Workouts: Which Is Better? (Science Verdict)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #BloodPressure #WorkoutTiming #BodyScience",
+    "titles": [
+     "Train in the Evening for Lower Blood Pressure?",
+     "The Best Workout Time for Blood Pressure",
+     "Evening Exercise vs High Blood Pressure"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Morning vs Evening Workouts: Which Is Better? (Science Verdict)”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
