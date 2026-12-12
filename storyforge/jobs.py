@@ -162,6 +162,8 @@ def clean_options(opts):
     o["script"] = o["script"] if re.fullmatch(r"used/[\w.-]+\.json", str(o["script"])) else ""
     o["short_seconds"] = min(60, max(30, int(o["short_seconds"])))
     o["visual_style"] = o["visual_style"] if o["visual_style"] in profiles.VISUAL_STYLES else "cinematic"
+    if ch.get("visual_style"):  # owner 2026-12-12: the channel's one allowed look (Body Decoded: anime anatomy)
+        o["visual_style"] = ch["visual_style"]
     o["voice"] = o["voice"] if o["voice"] in profiles.VOICES else ""
     if lang.is_ar(o["language"]):  # Arabic: an Arabic voice, and no hand-written (English) seed plans
         o["voice"] = o["voice"] if o["voice"].startswith("ar-") else lang.AR_VOICE
@@ -1248,6 +1250,12 @@ def stage_publish(job, deadline):
     from . import channels
     ckey = job.get("upload_channel") or job.get("channel") or channels.DEFAULT  # upload_channel: owner override
     cconf = channels.get(ckey)
+    want = cconf.get("visual_style")
+    if want and (job.get("visual_style") or "cinematic") != want and not job.get("override_style"):
+        job["status"] = "held"
+        job["detail"] = (f"Old look ({job.get('visual_style') or 'cinematic'}): {cconf['name']} only publishes the "
+                         f"{want} look now (owner 2026-12-12). Not uploaded.")
+        raise _Hold()
     if channels.uploads_blocked(ckey) and not job.get("override_block"):  # owner allowed this one job
         job["status"], job["detail"] = "held", f"Uploads to {cconf['name']} are switched off by the owner"
         raise _Hold()

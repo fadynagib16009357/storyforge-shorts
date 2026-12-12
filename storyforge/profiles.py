@@ -123,13 +123,10 @@ PROFILES = {
   recovery and safe practical advice. End with what the habit cannot do alone and a question for viewers.
 - Open with the most surprising thing that happens to the viewer's body, said plainly in under 12 words; no slow
   scene-setting. Talk to "you" in short, punchy sentences; each chapter opens with a new question and pays it off fast.
-- Voice: a funny, blunt friend who knows the science, not a lecturer. Open with a dare the viewer can try right now
-  and predict what their body will do, then the big fact. Give body parts feelings ("your shoulders file a
-  complaint"), lightly roast common habits (never the person or their body), use fragments for rhythm ("Nothing
-  hurts. Nothing burns."), answer the viewer's excuse ("right about now your brain is looking for a way out"), give an
-  easy-to-hard ladder and a tiny starting program, and end by looping back to the opening line. Use each of these
-  devices at most ONCE per video and never repeat a stock phrase; every chapter must teach a concrete fact (a number,
-  a study result, a mechanism). Say "not a clean study" only right after naming a specific small or uncontrolled
+- Voice (owner 2026-12-12): a confident coach who knows the science: direct, sure of itself, short plain sentences,
+  "you". At most ONE light joke per chapter; no running gags, roasting or sarcasm. Shorts: the same coach voice,
+  faster, very short sentences and fragments. Give an easy-to-hard ladder and a tiny starting program, and end by
+  looping back to the opening line. Every chapter must teach a concrete fact (a number, a study result, a mechanism). Say "not a clean study" only right after naming a specific small or uncontrolled
   study. No dares that could hurt someone (no heavy lifts or max efforts "right now"). No sponsor reads or product plugs.
   Hedge where the evidence needs it, but not in every line.
 - The channel's call to action is "Subscribe to build your body." Use it as the closing line of the final chapter
@@ -139,17 +136,20 @@ PROFILES = {
 - Never promise guaranteed muscle growth, fat loss or transformations; never claim spot fat reduction; no dangerous
   challenges, steroids or supplement hype. Say results depend on training history, nutrition, intensity, genetics,
   sleep and recovery. Educational only, not medical advice; suggest seeing a professional for health conditions.
-- Visuals: one consistent blue x-ray hologram figure (character id "anatomy_model") with the working muscles, nerves
-  and spine glowing red-orange, calm centered poses; cross-sections, muscle fibres, nerves and organ inserts. Never a
-  realistic person: no skin, hair, eyes or face close-ups (for skin or face topics show a skin cross-section insert).
+- Visuals (owner 2026-12-12, the ONLY look): the character library's anime anatomy guy, a black-and-white ink drawing
+  of a young man in dark green shorts on a dark navy-black background, with the working muscle glowing purple. Use
+  ONLY these character ids: "skinny" (thin beginner), "beginner" (everyday build, a little soft belly) and "athlete"
+  (trained build); e.g. "beginner" for Day 1 / before and "athlete" for Day 30 / after. In each "visual" say which
+  character, the view (front view / side view / back view), the simplest still moment of the exercise (top of a
+  push-up, bottom of a squat, forearm plank, hanging from a bar) and which muscle glows purple, ending with "wearing
+  his dark green shorts, dark navy-black background". Never the old blue x-ray hologram, never a realistic photo.
 - Charts: only when the notes contain comparable numbers (e.g. results of a study), with the source.""",
         "research": ["papers", "wikipedia"], "clean_query": True,
-        # Owner 2026-12-08: the x-ray hologram look of the best Shorts (blue see-through body, red-orange glow)
-        "style": "photorealistic 3D medical hologram render, translucent blue x-ray human body with faint visible "
-                 "skeleton, glowing red-orange muscles, nerves and spine inside, smooth featureless head with no face, "
-                 "symmetrical centered composition, calm static pose, deep black background with a soft red glow, "
-                 "cinematic rim lighting, anatomically correct, sharp high detail, never a realistic human face, no skin, "
-                 "no hair, no eyes, no close-up of the face, no text, no logos",
+        # Owner 2026-12-12: the anime anatomy look of the character library (the old blue x-ray look is retired)
+        "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey "
+                 "shading, the figure drawn in white with grey shading, plain dark navy-black background, the named "
+                 "muscle filled with soft glowing purple-violet colour, everything else black and white except the dark "
+                 "green shorts, educational fitness illustration, no text, no logos",
         # Owner 2026-12-08: no human faces; copies on other channels (also_upload) reuse the original 3D anatomy
         # images (the photo-real athlete copy look was removed).
         "voice": "am_fenrir", "short_voice": "am_fenrir", "mood": "energy", "category_id": "27",
@@ -188,6 +188,19 @@ VISUAL_STYLES = {
                      "shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle "
                      "filled with soft glowing purple-violet colour, everything else black and white except the dark "
                      "green shorts, educational fitness illustration, no text, no logos",
+}
+
+# Owner 2026-12-12: Body Decoded's character library (pictures made by the owner with Gemini). Plans in the
+# anime_anatomy look use these ids; finalize() fixes their looks and points them at these pictures.
+LIB = "assets/characters/anatomy-guy/"
+_INK = "short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+LIBRARY_CHARACTERS = {
+    "skinny": {"name": "The skinny beginner", "look": f"thin young man with a skinny beginner build, {_INK}",
+               "refs": {"default": LIB + "skinny.png", "back": LIB + "skinny-back.jpg"}},
+    "beginner": {"name": "The beginner", "look": f"young man with an everyday build and a little soft belly, {_INK}",
+                 "refs": {"default": LIB + "average.png", "back": LIB + "average-back.jpg"}},
+    "athlete": {"name": "The trained man", "look": f"athletic muscular young man, {_INK}",
+                "refs": {"default": LIB + "trained.png", "back": LIB + "trained-back.jpg", "lineup": LIB + "sheet.png"}},
 }
 
 # Visual styles that replace the profile's own look instead of being added in front of it

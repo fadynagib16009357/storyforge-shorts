@@ -44,6 +44,15 @@ def check(path):
             problems.append(f"shorts[{i}].yt.title is missing")
         if len(sh.get("scenes", [])) < 6:
             problems.append(f"shorts[{i}] has fewer than 6 scenes")
+    want = channels.get(key).get("visual_style")
+    if want == "anime_anatomy":  # owner 2026-12-12: Body Decoded = the character library's look only
+        import re
+        text = json.dumps({k: plan.get(k) for k in ("characters", "chapters", "shorts", "thumbnail", "style_extra")})
+        if re.search(r"(?i)x-ray|hologram|translucent blue|red-orange", text):
+            problems.append("old Body Decoded look (blue x-ray / red-orange) in characters or visuals: use the "
+                            "anime anatomy guy from assets/characters/anatomy-guy (see profiles.LIBRARY_CHARACTERS)")
+        if sc.get("visual_style") not in (None, "", want):
+            problems.append(f'top-level "visual_style" must be "{want}"')
     if problems:
         print("FAIL:\n- " + "\n- ".join(problems))
         return False

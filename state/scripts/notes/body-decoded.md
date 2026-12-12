@@ -51,7 +51,18 @@ When the list runs out, pick new topics using the rules above.
 - Long video: the very last line is "Subscribe to build your body."
 - Every Short: the very last line is "Go watch the whole video, and subscribe to build your body."
 
-## Look (owner, 2026-12-08, final): the x-ray hologram look of the best Shorts
+## Look (owner, 2026-12-12, replaces every older look): the character library, anime anatomy style
+- EVERY Body Decoded video (long and Shorts) uses the new look: the anime anatomy guy from the character library
+  `assets/characters/anatomy-guy/` (black-and-white ink drawing, dark green shorts, dark navy-black background, the
+  working muscle glowing purple). Top-level `"visual_style": "anime_anatomy"`, `plan.char_refs` pointing at library
+  pictures, Short scenes may use `"image_file"` library pictures directly. See the library README for what each
+  picture shows.
+- Never release a video in an old look again (blue x-ray hologram, wooden mannequin, cinematic photo). The app
+  forces new Body Decoded jobs to this look and holds any job in another look instead of uploading it.
+- Need a pose or character the library doesn't have? Make it with Gemini in the same style (start from a library
+  picture), add it to `assets/characters/anatomy-guy/` with a README row (never delete old pictures), then use it.
+
+## Look (owner, 2026-12-08, OLD, retired 2026-12-12; do NOT use): the x-ray hologram look
 - The "anatomy_model" character is a translucent BLUE x-ray human body (faint skeleton visible) with the working
   muscles, nerves and spine glowing RED-ORANGE inside it, on a deep black background. Use this exact look string:
   "translucent blue x-ray human figure with a smooth featureless head (no face), athletic build, anatomically

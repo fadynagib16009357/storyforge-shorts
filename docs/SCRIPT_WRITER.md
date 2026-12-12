@@ -23,8 +23,13 @@ every day**, 7 days a week):
   organisations; PubMed / Europe PMC) and list them in `sources`. Never invent studies, numbers or timelines;
   use broad stages ("first days", "after a few weeks") when evidence doesn't give exact timing.
 - Timeline structure where it fits: chapter titles like "Day 1", "Week 1", "Week 2", "Day 30" (shown on screen).
-- Character: one `"anatomy_model"` (blue x-ray hologram figure, see the owner notes for the exact look); in each scene describe the position
-  and which muscles glow red-orange.
+- Look (owner 2026-12-12, the ONLY look; the old blue x-ray look is retired and `check-script` rejects it): top-level
+  `"visual_style": "anime_anatomy"`, characters from the library in `assets/characters/anatomy-guy/` (see its
+  README): `plan.characters` + `plan.char_refs` pointing at the library pictures (ids `skinny`, `beginner`, `athlete`,
+  as in `storyforge/profiles.py` → `LIBRARY_CHARACTERS`), and Short scenes may show a library picture as drawn with
+  `"image_file"` (+ optional `"glow"`, `"day"`). In each scene name the character, the view, the exercise's simplest
+  still moment and which muscle glows purple. If a pose you need is not in the library, add it (made with Gemini in
+  the same style, plus a README row) before using it; never fall back to the old look.
 - No guaranteed results, no spot fat loss, no dangerous challenges, no steroid or supplement hype; say results
   depend on training history, nutrition, intensity, genetics, sleep and recovery; educational, not medical advice.
 - Playlists: see `storyforge/profiles.py` → `fitness` → `playlists`.

@@ -520,6 +520,37 @@ def _strip_quran_plan(plan, warnings):
         warnings.append(f"removed {removed} scene(s) mentioning the Quran / Islam (Bible channel rule)")
 
 
+def _library_id(cid, name=""):
+    """Map any character to one of the library characters (owner 2026-12-12)."""
+    if cid in profiles.LIBRARY_CHARACTERS:
+        return cid
+    t = f"{cid} {name}".lower()
+    if re.search(r"skinny|thin|slim", t):
+        return "skinny"
+    if re.search(r"begin|average|before|day ?1|untrained|everyday|normal", t):
+        return "beginner"
+    return "athlete"
+
+
+def _use_library(plan):
+    """anime_anatomy plans written by the AI: every character becomes a library character with its approved
+    reference pictures, so the video always shows the owner's anatomy guy (never an invented figure)."""
+    names = {c["id"]: c.get("name", "") for c in plan.get("characters", [])}
+    remap = {cid: _library_id(cid, nm) for cid, nm in names.items()}
+    used = set()
+    for sc in [s for ch in plan.get("chapters", []) for s in ch.get("scenes", [])] + \
+              [s for sh in plan.get("shorts", []) if isinstance(sh, dict) for s in sh.get("scenes", [])]:
+        sc["chars"] = list(dict.fromkeys(remap.get(c, _library_id(c)) for c in sc.get("chars") or []))
+        used.update(sc["chars"])
+    used = used or set(remap.values()) or {"athlete"}
+    lib = profiles.LIBRARY_CHARACTERS
+    plan["characters"] = [{"id": k, "name": lib[k]["name"], "look": lib[k]["look"]} for k in lib if k in used]
+    plan["char_refs"] = {k: dict(lib[k]["refs"]) for k in lib if k in used}
+    th = plan.get("thumbnail")
+    if isinstance(th, dict):
+        th["chars"] = [c for c in dict.fromkeys(remap.get(c, _library_id(c)) for c in th.get("chars") or []) if c in used]
+
+
 def finalize(job, plan):
     """Validate + clean a plan (AI-written or a hand-written seed). Resolves scripture to exact WEB text."""
     plan.setdefault("chapters", [])
@@ -530,6 +561,8 @@ def finalize(job, plan):
             _pick_title(_sh.setdefault("yt", {}))
     prof = profiles.get(job["profile"])
     plan["characters"] = _clean_chars(plan.get("characters", []))
+    if job.get("visual_style") == "anime_anatomy" and not plan.get("char_refs"):
+        _use_library(plan)
     ids = {c["id"] for c in plan["characters"]}
     plan["style"] = profiles.style_for(job["profile"], job.get("visual_style")) + (
         f", {plan['style_extra']}" if plan.get("style_extra") else "")
