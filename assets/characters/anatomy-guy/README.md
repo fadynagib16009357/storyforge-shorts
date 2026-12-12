@@ -21,6 +21,7 @@ or at several by angle: {"default": ..., "back": ..., "lineup": ...}.
 | trained-pushup.jpg | trained build, top of a push-up, side view | push-up scenes |
 | trained-squat.jpg | trained build, bottom of a bodyweight squat, side view | squat / leg exercise scenes |
 | trained-pullup.jpg | trained build, hanging from a pull-up bar, back view | pull-up / back exercise scenes |
+| trained-lunge.jpg | trained build, bottom of a forward lunge, hands on hips, side view facing right | lunge / single-leg / leg-day scenes |
 | average-tired.jpg | everyday build, bent over with hands on knees, out of breath, side view | tired / day 1 scenes |
 | fit-jog.jpg | a bit leaner (not bulky), jogging easily, side view | cardio / later-days scenes |
 
