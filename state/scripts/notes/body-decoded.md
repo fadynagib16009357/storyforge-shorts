@@ -128,3 +128,15 @@ Showing up for your dream physique; beginner gym plan; realistic weekly routine;
 exercises; defined arms moves; a routine you can stick to; stop changing your workout; 3 gym sessions a week; tracking
 progress beyond the scale; small form fixes; first month at the gym; 4-week strength plan; progress stalled; your
 ideal body isn't built in a day.
+
+## Shorts test: clips vs written Shorts (owner, 2026-12-12, runs 2026-12-12 to 2026-12-18)
+The owner wants to know whether Shorts clipped from the long video do as well as Shorts written on their own.
+- In every script, Short 1 and Short 2 stay written Shorts (as above). Short 3 is a CLIP:
+  - scene 1: a NEW hook line (the viewer's question, under 14 words), image_from the clip's first scene;
+  - then 6-9 CONSECUTIVE scenes copied word for word from one stretch of the long video that makes sense on its own
+    (no "remember...", no references to other chapters), each with "image_from" = that long scene's index;
+  - last scene: "Go watch the whole video, and subscribe to build your body.";
+  - still 90-125 words; its "angle" starts with "[clip]" so the test can find it.
+- In state/experiments/body-decoded-styles.json add "short_kinds": ["written", "written", "clip"] to each entry.
+- Compare clip Shorts with written Shorts (average views and % viewed, Shorts older than 48 hours) in the daily report.
+  After 2026-12-18 the owner decides which kind to keep.
