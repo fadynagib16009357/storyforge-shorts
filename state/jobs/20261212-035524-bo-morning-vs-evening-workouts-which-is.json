@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-12T03:55:24+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-12T03:55:26+00:00] using the hand-written production plan 'Morning vs Evening Workouts: Which Is Better?' (seed)",
   "[2026-12-12T03:55:26+00:00] plan ready: 'Morning vs Evening Workouts: Which Is Better? (Science Verdict)', 7 chapters, 81 scenes, 1371 words, 3 Shorts",
   "[2026-12-12T04:00:44+00:00] 106 images ready",
-  "[2026-12-12T04:04:16+00:00] narration: 9.5 min at speed 1.00, 1371 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-12T04:04:16+00:00] narration: 9.5 min at speed 1.00, 1371 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-12T04:14:49+00:00] long video rendered in 572s: 1920x1080, 9.5 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "868509728"
+  "work": "868540020",
+  "long": {
+   "file": "20261212-035524-bo-morning-vs-evening-workouts-which-is-long.mp4",
+   "asset": "868539121",
+   "sha256": "b55bcf4bd667c8b90af2227602e0e323d78e380efa54365b04d58240c10e0375",
+   "duration": 571.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T04:04:20+00:00",
+ "updated": "2026-12-12T04:14:53+00:00",
  "plan": {
   "title": "Morning vs Evening Workouts: Which Is Better?",
   "logline": "Morning and evening workouts go head to head on six goals: performance, strength and muscle, fat loss and blood sugar, blood pressure, sleep and habit. Evening wins on raw performance and blood pressure in men, morning leans ahead for fat loss, sleep is a tie, and the real winner is the time you will repeat.",
@@ -1865,5 +1872,35 @@
    "long_051.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Morning vs Evening"
+  ],
+  [
+   76.8,
+   "Round One: Performance on the Day"
+  ],
+  [
+   139.8,
+   "Round Two: Strength and Muscle"
+  ],
+  [
+   225.2,
+   "Round Three: Fat Loss and Blood Sugar"
+  ],
+  [
+   328.8,
+   "Round Four: Blood Pressure"
+  ],
+  [
+   388.5,
+   "Round Five: Sleep"
+  ],
+  [
+   452.5,
+   "The Verdict"
+  ]
+ ]
 }
