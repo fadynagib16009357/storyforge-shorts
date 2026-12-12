@@ -1,4 +1,14 @@
 {
   "about": "Pictures to make in Gemini for the Body Decoded character library (owner 2026-12-12). A script writer adds a request (status 'pending') when a pose is missing; the 'Gemini library pictures' task makes it in Gemini from the reference picture, adds the file plus a README row to assets/characters/anatomy-guy/, and sets status 'done' (or 'failed' with a reason).",
-  "requests": []
+  "requests": [
+    {
+      "id": "trained-lunge",
+      "file": "assets/characters/anatomy-guy/trained-lunge.jpg",
+      "reference": "assets/characters/anatomy-guy/trained-side.jpg",
+      "prompt": "Draw the SAME character as in the attached picture, in exactly the same style: black-and-white anime anatomy ink drawing with soft grey shading, the same face, hair and body build, plain dark green athletic shorts, barefoot, on a plain dark navy-black background. Pose: the bottom of a forward lunge, front knee bent at about 90 degrees over the ankle, back knee just above the floor, torso upright, hands on hips, side view facing right, full body, one figure only, centered, nothing cropped. No glow, no colour except the green shorts, no text, no letters, no logo, no watermark.",
+      "use_for": "lunge / single-leg / leg-day scenes",
+      "status": "pending",
+      "requested": "2026-12-12"
+    }
+  ]
 }
