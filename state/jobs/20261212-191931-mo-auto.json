@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-12T19:19:31+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-12T19:28:16+00:00] plan ready: 'Why Atari Buried Millions of Games in the Desert', 7 chapters, 74 scenes, 1441 words, 1 Shorts",
   "[2026-12-12T19:30:21+00:00] 64 images ready",
   "[2026-12-12T19:37:40+00:00] narration: 12.0 min at speed 1.15, 1441 timed words, voice am_michael (kokoro)",
-  "[2026-12-12T19:49:16+00:00] long video rendered in 642s: 1920x1080, 12.0 min"
+  "[2026-12-12T19:49:16+00:00] long video rendered in 642s: 1920x1080, 12.0 min",
+  "[2026-12-12T19:49:22+00:00] thumbnail ready",
+  "[2026-12-12T19:51:11+00:00] Short 1 rendered: 54.2s — The 35-Day Disaster That Killed Atari"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261212-191931-mo-auto-short1.mp4",
+    "asset": "871552024",
+    "sha256": "5dc53c673bf93db7372c8795e248690c3269de3883046d57c406f86c55b581ea",
+    "n": 1,
+    "duration": 54.2,
+    "title": "The 35-Day Disaster That Killed Atari"
+   }
+  ],
   "work": "871546467",
   "long": {
    "file": "20261212-191931-mo-auto-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T19:49:21+00:00",
+ "updated": "2026-12-12T19:51:11+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Desert Grave: Why Atari Buried Its Own Empire",
@@ -1358,5 +1369,6 @@
    619.1,
    "Excavating the Truth"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261212-191931-mo-auto/thumb.jpg"
 }
