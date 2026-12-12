@@ -19,7 +19,7 @@ jobs:
             -H "Content-Type: application/ssml+xml" \
             -H "X-Microsoft-OutputFormat: riff-24khz-16bit-mono-pcm" \
             -H "User-Agent: storyforge-voice-test" \
-            --data-binary "<speak version='1.0' xml:lang='ar-EG'><voice name='ar-EG-ShakirNeural'>أهلاً، ده اختبار للصوت العربي.</voice></speak>")
+            --data-binary "<speak version='1.0' xml:lang='ar-EG'><voice name='ar-EG-ShakirNeural'>لأَنَّهُ هٰكَذَا أَحَبَّ اللهُ الْعَالَمَ حَتَّى بَذَلَ ابْنَهُ الْوَحِيدَ، لِكَيْ لاَ يَهْلِكَ كُلُّ مَنْ يُؤْمِنُ بِهِ، بَلْ تَكُونُ لَهُ الْحَيَاةُ الأَبَدِيَّةُ.</voice></speak>")
           echo "Azure HTTP status: $code"
           test "$code" = "200"
       - uses: actions/upload-artifact@v4
