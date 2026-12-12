@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-12T03:55:24+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -48,7 +48,9 @@
   "[2026-12-12T04:58:28+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/HZpEd6EbPVU/edit → 'Related video' → choose “Stretching Before a Workout Won't Prevent Injuries. Do This Instead” (https://youtu.be/Ni9eiU-Er84) → Save.",
   "[2026-12-12T04:58:32+00:00] Short 3 uploaded: https://youtube.com/shorts/fBoYu90_8Ig (public). Related video: manual_required",
   "[2026-12-12T04:58:32+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/fBoYu90_8Ig/edit → 'Related video' → choose “Stretching Before a Workout Won't Prevent Injuries. Do This Instead” (https://youtu.be/Ni9eiU-Er84) → Save.",
-  "[2026-12-12T05:00:15+00:00] restored saved work files from the previous run"
+  "[2026-12-12T05:00:15+00:00] restored saved work files from the previous run",
+  "[2026-12-12T05:00:21+00:00] publishing verified: Ni9eiU-Er84=public, GytPe7UYkNU=public, HZpEd6EbPVU=public, fBoYu90_8Ig=public",
+  "[2026-12-12T05:00:21+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -104,9 +106,9 @@
     "playlist": "Myths Busted",
     "comment_id": "UgzoR6k1bmHpFhQEj654AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -125,9 +127,9 @@
     "playlist": "Myths Busted",
     "comment_id": "Ugwxmg9H_PnlnWGVAJB4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -146,9 +148,9 @@
     "playlist": "Myths Busted",
     "comment_id": "UgyDMabtIXbFrn6x_6V4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -162,11 +164,11 @@
    "comment_id": "UgyV2IaYk8WBSFcsVoN4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-12T05:00:15+00:00",
+ "updated": "2026-12-12T05:00:21+00:00",
  "plan": {
   "title": "Stretching Before a Workout Won't Prevent Injuries. Do This Instead",
   "logline": "Four stretching myths busted with the research: static stretching doesn't prevent injuries or soreness, short holds barely touch your strength, strength training builds flexibility too, and what actually cuts injuries (strength work and FIFA 11+ style warm-ups), plus a 5-rung warm-up ladder.",
@@ -2122,5 +2124,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
