@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-12T04:21:21+00:00
+Updated: 2026-12-12T04:23:17+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -25,7 +25,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 - **What happens to your body if you quit alcohol for 30 days** — queued · plan · 0% — Waiting to start
 - **Stretching before a workout won't prevent injuries (stretching myths)** — queued · plan · 0% — Waiting to start
-- **Morning vs evening workouts: which is better?** — waiting · verify · 97% — YouTube is still processing 4 video(s)
+- **Morning vs evening workouts: which is better?** — waiting · verify · 97% — YouTube is still processing 1 video(s)
 - **Push-ups, squats and a plank every day for 30 days** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **30 days of cardio, week by week** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **How Nike Stole Michael Jordan From Adidas With One Radical Strategy** — done · done · 100% — Finished — see the related-video step for each Short
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-12T04:21:21+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-12T04:23:17+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
