@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-12T19:19:31+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-12T19:20:06+00:00] topic chosen automatically: How Atari Buried Millions of Unsold Game Cartridges in the Desert",
   "[2026-12-12T19:28:16+00:00] plan ready: 'Why Atari Buried Millions of Games in the Desert', 7 chapters, 74 scenes, 1441 words, 1 Shorts",
   "[2026-12-12T19:30:21+00:00] 64 images ready",
-  "[2026-12-12T19:37:40+00:00] narration: 12.0 min at speed 1.15, 1441 timed words, voice am_michael (kokoro)"
+  "[2026-12-12T19:37:40+00:00] narration: 12.0 min at speed 1.15, 1441 timed words, voice am_michael (kokoro)",
+  "[2026-12-12T19:49:16+00:00] long video rendered in 642s: 1920x1080, 12.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "871509034"
+  "work": "871546467",
+  "long": {
+   "file": "20261212-191931-mo-auto-long.mp4",
+   "asset": "871544611",
+   "sha256": "5cb161a833cfdd9402cdb5be6b3045c1050ffc45ab46a39ba56c7f5f5bb18060",
+   "duration": 722.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T19:37:44+00:00",
+ "updated": "2026-12-12T19:49:21+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Desert Grave: Why Atari Buried Its Own Empire",
@@ -1321,5 +1328,35 @@
    "long_012.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "A Midnight Funeral"
+  ],
+  [
+   84.0,
+   "The Golden Empire"
+  ],
+  [
+   178.5,
+   "The Twelve Million Gamble"
+  ],
+  [
+   289.1,
+   "Five Weeks to Failure"
+  ],
+  [
+   402.6,
+   "The 1983 Reckoning"
+  ],
+  [
+   523.0,
+   "Sealed Beneath Cement"
+  ],
+  [
+   619.1,
+   "Excavating the Truth"
+  ]
+ ]
 }
