@@ -18,21 +18,1871 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-12T03:55:24+00:00",
- "status": "queued",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "status": "running",
+ "stage": "images",
+ "progress": 21,
+ "detail": "Generating images: 24/115",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-12T03:55:24+00:00] job created for body-decoded: Stretching before a workout won't prevent injuries (stretching myths) (fitness, 10 long min, 3 Shorts, publish=auto)"
+  "[2026-12-12T03:55:24+00:00] job created for body-decoded: Stretching before a workout won't prevent injuries (stretching myths) (fitness, 10 long min, 3 Shorts, publish=auto)",
+  "[2026-12-12T04:26:57+00:00] using the hand-written production plan 'Stretching Before a Workout Won't Prevent Injuries. Do This Instead' (seed)",
+  "[2026-12-12T04:26:57+00:00] plan ready: 'Stretching Before a Workout Won't Prevent Injuries. Do This Instead', 6 chapters, 92 scenes, 1383 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "868570406"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T03:55:24+00:00"
+ "updated": "2026-12-12T04:28:31+00:00",
+ "plan": {
+  "title": "Stretching Before a Workout Won't Prevent Injuries. Do This Instead",
+  "logline": "Four stretching myths busted with the research: static stretching doesn't prevent injuries or soreness, short holds barely touch your strength, strength training builds flexibility too, and what actually cuts injuries (strength work and FIFA 11+ style warm-ups), plus a 5-rung warm-up ladder.",
+  "source": "Pope et al. 2000; Lauersen et al. 2014; Herbert et al. 2011 (Cochrane); Kay & Blazevich 2012; Behm et al. 2016; Chaabene et al. 2019; Afonso et al. 2021; Thorborg et al. 2017; Sadigursky et al. 2017",
+  "style_extra": "",
+  "characters": [
+   {
+    "id": "beginner",
+    "name": "The beginner",
+    "look": "young man with an everyday build and a little soft belly, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "athlete",
+    "name": "The trained man",
+    "look": "athletic muscular young man with short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   }
+  ],
+  "char_refs": {
+   "beginner": {
+    "default": "assets/characters/anatomy-guy/average.png",
+    "back": "assets/characters/anatomy-guy/average-back.jpg"
+   },
+   "athlete": {
+    "default": "assets/characters/anatomy-guy/trained.png",
+    "back": "assets/characters/anatomy-guy/trained-back.jpg",
+    "lineup": "assets/characters/anatomy-guy/sheet.png"
+   }
+  },
+  "chapters": [
+   {
+    "title": "Myth 1: Stretching Prevents Injuries",
+    "scenes": [
+     {
+      "text": "Does stretching before your workout prevent injuries? Mostly, no.",
+      "visual": "the man with an everyday build, side view, standing, bent forward in a gentle standing hamstring stretch, hands reaching toward the shins, the hamstrings on the back of the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "That hamstring stretch you hold before every run is not the shield you were told it was.",
+      "visual": "the man with an everyday build, side view, seated on the floor, legs straight, reaching toward his toes, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "And the thing that actually protects you? Most people skip it completely, because it feels like real work.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a bodyweight squat, arms forward, the thighs and hips glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Four stretching myths. What the research really says. Then a warm-up that actually works.",
+      "visual": "the man with an athletic trained build, front view, standing tall, arms relaxed, the whole leg muscles softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "riser"
+     },
+     {
+      "text": "Stay to the end for a five-rung warm-up ladder you can use today.",
+      "visual": "the man with an everyday build, front view, standing ready, arms relaxed, the legs softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Myth one. Static stretching before exercise prevents injuries. Hold each stretch, feel the pull, and you're protected.",
+      "visual": "the man with an everyday build, side view, standing, holding a quad stretch, one heel pulled to the buttock, the front of the thigh glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "It sounds logical. A looser muscle should tear less easily. Right?",
+      "visual": "the man with an everyday build, side view, standing in a calf stretch, hands against an invisible wall, back leg straight, the calf muscle glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "You've heard it from coaches, gym teachers and every running group you ever joined.",
+      "visual": "the man with an everyday build, front view, standing, arms crossed, the thighs faintly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Researchers tested it on a big scale. One thousand five hundred and thirty-eight army recruits. Twelve weeks of training.",
+      "visual": "the man with an everyday build, front view, standing at attention, full body, the leg muscles faintly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Half did one twenty-second static stretch for six major leg muscle groups in every warm-up.",
+      "visual": "the man with an everyday build, side view, standing in a calf stretch, back leg straight, heel down, the calf muscle glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The other half skipped the stretches and did the rest of the same warm-up. Then the team counted every leg injury for twelve weeks.",
+      "visual": "the man with an everyday build, side view, standing relaxed, weight on both feet, the knees and shins faintly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "Three hundred and thirty-three leg injuries in total. And stretching barely changed the risk.",
+      "visual": "close-up of a knee joint with its ligaments and the surrounding thigh and calf muscles, drawn in anatomy ink style with grey shading, glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "The researchers' verdict: a typical pre-exercise stretch does not produce a meaningful drop in injury risk.",
+      "visual": "the man with an everyday build, side view, standing straight, arms by his sides, the hamstrings and calves dimly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Twenty seconds per muscle. Exactly the kind of quick stretch most people do.",
+      "visual": "the man with an everyday build, side view, standing, holding a quad stretch, one heel pulled to the buttock, the front of the thigh glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "One trial could be a fluke. So zoom out. A 2014 meta-analysis in the British Journal of Sports Medicine pooled twenty-five trials and more than twenty-six thousand people.",
+      "visual": "the man with an athletic trained build, front view, shown three times side by side, standing, in a squat and in a lunge, the legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Stretching programs showed no clear injury benefit. The effect sat almost exactly on zero.",
+      "visual": "the man with an everyday build, side view, seated on the floor reaching toward his toes, the hamstrings glowing dim purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "Your hamstrings just found out they've been doing unpaid overtime.",
+      "visual": "the man with an everyday build, back view, standing relaxed, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "One honest catch. Reviews hint short stretches in a full warm-up may help a little against muscle strains in sprint-heavy sports.",
+      "visual": "the man with an athletic trained build, side view, standing in a split stance, ready to sprint, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But for most of your injury risk, stretching alone is not the answer.",
+      "visual": "the man with an athletic trained build, side view, standing tall, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     }
+    ]
+   },
+   {
+    "title": "Myth 2: Stretching Stops Soreness",
+    "scenes": [
+     {
+      "text": "So does stretching at least stop you from being sore tomorrow?",
+      "visual": "the man with an everyday build, side view, bent over with hands on knees, out of breath, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Myth two says yes. Stretch after leg day, and the stairs won't hate you tomorrow morning. Sounds great. Is it true?",
+      "visual": "the man with an everyday build, side view, standing on one leg, holding a quad stretch, the front of the thigh glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Cochrane, one of the strictest review groups in medicine, put this to the test in 2011.",
+      "visual": "the man with an athletic trained build, front view, standing straight, the leg muscles softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "They pooled twelve studies, including one big field trial with more than two thousand people.",
+      "visual": "the man with an everyday build, front view, standing, full body, the legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Stretching before exercise cut next-day soreness by about half a point. Half a point, on a one-hundred-point scale.",
+      "visual": "the man with an everyday build, side view, standing in a calf stretch, the calf glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "That is a difference so small you probably couldn't even feel it.",
+      "visual": "the man with an everyday build, side view, walking slowly, simplest still moment mid-step, the thighs glowing dim purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Stretching after exercise? About one point. On the same hundred-point scale.",
+      "visual": "the man with an everyday build, side view, seated on the floor reaching toward his toes, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Even in the big trial, stretching before and after cut peak soreness by under four points.",
+      "visual": "the man with an everyday build, back view, standing, the hamstrings and calves glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The reviewers called it statistically real, but very small.",
+      "visual": "close-up of bundles of thigh muscle fibres, drawn in anatomy ink style with grey shading, glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Their conclusion: stretching does not produce clinically important reductions in muscle soreness in healthy adults.",
+      "visual": "the man with an athletic trained build, front view, standing, arms relaxed, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "So that stiff, achy feeling the day after leg day? Stretching won't erase it.",
+      "visual": "the man with an everyday build, side view, bent over with hands on knees, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Your legs will still remind you about leg day. That's normal, and it fades.",
+      "visual": "the man with an everyday build, side view, standing, one hand on his thigh, the thigh glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Stretch because it feels good. Not because it fixes soreness.",
+      "visual": "the man with an everyday build, front view, standing, shoulders relaxed, a gentle purple glow on the legs, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Myth 3: Stretching Kills Your Strength",
+    "scenes": [
+     {
+      "text": "Now flip it. Does static stretching before lifting ruin your strength? Some people refuse to stretch at all before a heavy session.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a bodyweight squat, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "This myth has a real grain of truth in it. But the dose, how long you hold each stretch, is everything.",
+      "visual": "the man with an athletic trained build, side view, standing in a long hamstring stretch, bent forward, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "In 2012, Kay and Blazevich reviewed one hundred and six studies of stretching right before maximal efforts.",
+      "visual": "the man with an athletic trained build, front view, standing, arms relaxed, the leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Holds of thirty to forty-five seconds showed no significant drop in performance.",
+      "visual": "the man with an athletic trained build, side view, standing, holding a quad stretch, the front of the thigh glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The real dip showed up with long holds. Sixty seconds or more per muscle.",
+      "visual": "the man with an athletic trained build, side view, seated, folded forward in a long hamstring stretch, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "In 2016, Behm and colleagues pooled the research again, in Applied Physiology, Nutrition, and Metabolism.",
+      "visual": "the man with an athletic trained build, front view, standing, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Holds under sixty seconds cost about one percent of performance. Sixty seconds or more cost about four and a half.",
+      "visual": "Holds under sixty seconds cost about one percent of performance. Sixty seconds or more cost about four and a half.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Under 60 s per muscle",
+        "60 s or more per muscle"
+       ],
+       "values": [
+        1.1,
+        4.6
+       ],
+       "title": "Performance drop right after static stretching",
+       "unit": "%",
+       "source": "Behm et al. 2016, Applied Physiology, Nutrition, and Metabolism"
+      }
+     },
+     {
+      "text": "For a normal gym session, one percent is tiny. For a sprinter chasing hundredths, it could matter.",
+      "visual": "the man with an athletic trained build, side view, standing in a sprinter's split stance, the calves and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "So the myth is half right. Long holds can cost you a little. Short holds barely register.",
+      "visual": "the man with an athletic trained build, side view, standing, holding a quad stretch, the front of the thigh glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "And dynamic stretching, the moving kind, came out slightly positive. About one percent better.",
+      "visual": "the man with an athletic trained build, side view, standing on one leg, the other leg swinging forward in a leg swing, simplest still moment, the hip flexors glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Leg swings, walking lunges, arm circles. Movement that warms you up while it loosens you up.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a walking lunge, the hips and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your muscles are not glass. A short stretch won't shatter your strength.",
+      "visual": "the man with an athletic trained build, front view, standing, arms relaxed, the chest and arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "So the rule is simple. Keep static holds short before heavy work, then finish your warm-up with movement.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a forward lunge, hands on hips, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Myth 4: Only Stretching Makes You Flexible",
+    "scenes": [
+     {
+      "text": "So how do you get more flexible? Most people think stretching is the only way.",
+      "visual": "the man with an everyday build, side view, seated on the floor reaching toward his toes, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Myth four. Wrong again. Your muscles have another way in.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a deep bodyweight squat, the hips and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Picture the bottom of a deep squat. Your hips, knees and ankles move through a huge range.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a deep bodyweight squat, heels down, the hips, knees and ankles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Work in that position, rep after rep, under control, and your body learns to own it.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a deep bodyweight squat, the glutes and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A 2021 meta-analysis by Afonso and colleagues put it head to head. Strength training versus stretching.",
+      "visual": "the man with an athletic trained build, side view, shown twice side by side, in a deep squat and in a seated forward stretch, the hamstrings and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Eleven randomized trials. Four hundred and fifty-two people.",
+      "visual": "the man with an athletic trained build, front view, standing, the leg muscles faintly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Some groups stretched. Others lifted weights through a full range of motion. Then everyone's flexibility was measured.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a deep bodyweight squat, the hips glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The result? No detectable difference in range-of-motion gains between the two.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a forward lunge, the hip flexor of the back leg glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "Training with full-range strength exercises improved flexibility about as well as stretching did.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a forward lunge, hands on hips, the front thigh and the back hip glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Think of a lunge. The front of your back hip opens up while your legs do the work.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a forward lunge, hands on hips, the hip flexor at the front of the back hip glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "And you get stronger in the same session. Two results for the price of one.",
+      "visual": "the man with an athletic trained build, front view, standing, arms relaxed, the thighs and chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "The key word is full. Half squats give you half the range.",
+      "visual": "the man with an everyday build, side view, in a shallow quarter squat, the thighs glowing dim purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "Go all the way down, under control, and the flexibility comes with the strength.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a deep bodyweight squat, the glutes and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Stretching still works. It's just not the only door into flexibility.",
+      "visual": "the man with an everyday build, side view, seated on the floor reaching toward his toes, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "What Actually Prevents Injuries",
+    "scenes": [
+     {
+      "text": "So if stretching isn't the shield, what is? This is the part most people skip.",
+      "visual": "the man with an athletic trained build, front view, standing tall, arms relaxed, the whole body softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "That 2014 meta-analysis didn't only test stretching. It tested balance training, mixed programs, and strength training too.",
+      "visual": "the man with an athletic trained build, front view, shown three times side by side, standing on one leg, in a squat and at the top of a push-up, the legs and chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Picture a hundred injuries in people who did nothing. Stretching groups had about ninety-six. Strength training groups, about thirty-two.",
+      "visual": "Picture a hundred injuries in people who did nothing. Stretching groups had about ninety-six. Strength training groups, about thirty-two.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Stretching",
+        "Mixed programs",
+        "Balance training",
+        "Strength training"
+       ],
+       "values": [
+        96.0,
+        66.0,
+        55.0,
+        32.0
+       ],
+       "title": "Injuries vs a control group of 100",
+       "unit": "/100",
+       "source": "Lauersen et al. 2014, British Journal of Sports Medicine"
+      }
+     },
+     {
+      "text": "Strength training cut injuries to less than a third. The biggest effect in the whole analysis.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a bodyweight squat, the thighs and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom"
+     },
+     {
+      "text": "Balance training cut injuries by close to half. Stretching barely moved the needle.",
+      "visual": "the man with an athletic trained build, front view, standing on one leg, the other knee lifted, arms relaxed, the ankle and calf of the standing leg glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And both sudden injuries and overuse injuries dropped with these exercise programs.",
+      "visual": "the man with an athletic trained build, back view, standing, the legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The lesson: build capacity. Don't just loosen up.",
+      "visual": "the man with an athletic trained build, side view, at the top of a push-up, body in a straight line, the chest and arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "And strength training doesn't have to mean a barbell. Bodyweight squats, lunges and push-ups count.",
+      "visual": "the man with an athletic trained build, side view, at the top of a push-up, the chest and triceps glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now the warm-up itself. What should it look like? Football gave us the best test.",
+      "visual": "the man with an athletic trained build, side view, jogging easily, simplest still moment mid-stride, the legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "It's called FIFA eleven plus. About twenty minutes of running drills, strength, balance and jumping moves.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a forward lunge, the thighs and hips glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Fifteen exercises in three parts. Running, then strength, jumping and balance, then running again.",
+      "visual": "the man with an athletic trained build, front view, standing on one leg, the other knee lifted, the standing leg glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "A 2017 meta-analysis in the British Journal of Sports Medicine pooled four trials of it.",
+      "visual": "the man with an athletic trained build, front view, standing, arms relaxed, the leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Players who used it had thirty-nine percent fewer injuries.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a bodyweight squat, the knees and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "Another meta-analysis, six trials and more than six thousand players, found about thirty percent fewer.",
+      "visual": "the man with an athletic trained build, front view, shown three times side by side, standing, the legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Notice what that warm-up is. It moves. It loads. It makes you work.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a forward lunge, hands on hips, the front thigh glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "It is not lying on the floor holding a stretch for a minute.",
+      "visual": "the man with an everyday build, side view, lying on his back, one leg raised in a hamstring stretch, the hamstrings glowing dim purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your results depend on your training history, nutrition, intensity, genetics, sleep and recovery. But the direction is clear.",
+      "visual": "the man with an athletic trained build, front view, standing tall, the whole body softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Got an old injury or a health condition? Ask a physio or doctor to tailor this for you.",
+      "visual": "the man with an everyday build, front view, standing, one hand on his knee, the knee joint glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Your Warm-Up Ladder",
+    "scenes": [
+     {
+      "text": "So what should you actually do before a workout? Climb this ladder.",
+      "visual": "the man with an everyday build, front view, standing ready, arms relaxed, the legs softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Rung one. Get warm. A brisk walk or an easy jog for a few minutes, until your breathing picks up and you feel warm.",
+      "visual": "the man with an everyday build, side view, jogging easily, simplest still moment mid-stride, the calves and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Rung two. Move through range. Leg swings, arm circles, hip circles. Moving, not holding.",
+      "visual": "the man with an everyday build, front view, standing on one leg, the other leg swung out to the side, simplest still moment, the hips glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "That's dynamic stretching. The kind that came out slightly positive for performance.",
+      "visual": "the man with an everyday build, front view, standing, arms raised out to the sides mid arm circle, the shoulders glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Rung three. Bodyweight strength. Slow squats, lunges and push-ups, all the way down.",
+      "visual": "the man with an everyday build, side view, at the bottom of a bodyweight squat, the thighs and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Rung four. Balance. Stand on one leg. Stay steady. Then switch.",
+      "visual": "the man with an everyday build, front view, standing on one leg, the other knee lifted, the ankle and calf of the standing leg glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Rung five. Ramp up. Do your first exercise light, then build toward your working sets.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a bodyweight squat, arms forward, the thighs glowing bright purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom"
+     },
+     {
+      "text": "Each rung takes a minute or two. Don't rush it, and don't skip it.",
+      "visual": "the man with an everyday build, front view, standing ready, the legs and core softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Love static stretching? Keep it. Short holds before training, or save the long ones for afterwards.",
+      "visual": "the man with an everyday build, side view, seated on the floor reaching toward his toes, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "All five rungs take about ten minutes. That's the whole program.",
+      "visual": "the man with an athletic trained build, front view, standing ready, arms relaxed, the legs and core softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Then, on your training days, lift through full range. That's your flexibility and your armour.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a deep bodyweight squat, the hips and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Brand new to training? Start with rungs one and two. Then add one more rung each week until you're doing all five.",
+      "visual": "the man with an everyday build, front view, standing ready, the legs softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Stick with it, and you will feel warmer, looser and more ready when the real work starts.",
+      "visual": "the man with an athletic trained build, front view, standing tall, arms relaxed, the whole body glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So, does stretching before a workout prevent injuries? Not on its own. Get warm. Move. Get strong. That's what protects you.",
+      "visual": "the man with an everyday build, side view, bent forward in a standing hamstring stretch, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Stretch because you like it. Train because it protects you. Subscribe to build your body.",
+      "visual": "the man with an athletic trained build, front view, standing tall, confident pose, the whole body glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: stretching myths (injury prevention, soreness, strength, flexibility, warm-ups). Educational, not medical advice.\n1) Pope, Herbert, Kirwan & Graham 2000, Medicine and Science in Sports and Exercise 32(2):271-277, 'A randomized trial of preexercise stretching for prevention of lower-limb injury': 1538 male army recruits, 12 weeks of training; stretch group did one 20-second static stretch for each of six major leg muscle groups during every warm-up. 333 lower-limb injuries recorded (214 soft-tissue injuries; 158 in the stretch group and 175 in the control group). Hazard ratio for all injuries 0.95 (95% CI 0.77-1.18). Conclusion: a typical pre-exercise stretching protocol does not produce clinically meaningful reductions in exercise-related injury risk; fitness may be an important modifiable risk factor.\n2) Lauersen, Bertelsen & Andersen 2014, British Journal of Sports Medicine 48(11):871-877, meta-analysis 'The effectiveness of exercise interventions to prevent sports injuries': 25 randomised controlled trials, 26,610 participants, 3,464 injuries. Stretching RR 0.963 (95% CI 0.846-1.095), no benefit. Multiple exposures RR 0.655 (0.520-0.826); proprioception (balance) training RR 0.550 (0.347-0.869); strength training RR 0.315 (0.207-0.480). Acute injuries RR 0.647 and overuse injuries RR 0.527 reduced. Strength training reduced sports injuries to less than one-third. Expressed as injuries per 100 injuries in the control group (RR x 100, rounded): stretching about 96, multiple exposures (mixed programs) about 66, proprioception/balance about 55, strength training about 32.\n3) Herbert, de Noronha & Kamper 2011, Cochrane Database of Systematic Reviews CD004577 'Stretching to prevent or reduce muscle soreness after exercise': 12 randomised or quasi-randomised studies; one large field study with 2,377 participants (1,220 in the stretching group), the other 11 studies small (10 to 30 in the stretching arm). Pre-exercise stretching: mean difference -0.52 points on a 100-point soreness scale at one day after exercise (3 studies), i.e. about half a point. Post-exercise stretching: -1.04 points at one day (4 studies), about one point. Large field study (stretching before and after exercise): peak soreness over one week reduced by 3.80 points (statistically significant but very small), i.e. under four points. Evidence low to moderate quality. Authors' conclusion: stretching before, after, or before and after exercise does not produce clinically important reductions in delayed-onset muscle soreness in healthy adults.\n4) Kay & Blazevich 2012, Medicine and Science in Sports and Exercise 44(1):154-164, systematic review 'Effect of acute static stretch on maximal muscle performance': 4,559 articles screened, 106 studies included. Short stretches: pooled change -1.1%; stretches of 30-45 s: -1.9%, no significant effect; a significant reduction in performance is more likely with stretches of 60 s or longer.\n5) Behm, Blazevich, Kay & McHugh 2016, Applied Physiology, Nutrition, and Metabolism 41(1):1-11, 'Acute effects of muscle stretching on physical performance, range of motion, and injury incidence in healthy active individuals: a systematic review': static stretching overall -3.7%; holds under 60 s per muscle group -1.1%; holds of 60 s or more -4.6%; dynamic stretching +1.3% (small-to-moderate improvement when done within minutes before activity); PNF -4.4%. All forms improved range of motion, typically for less than 30 minutes. Static stretching and PNF showed no clear effect on all-cause or overuse injuries.\n6) Chaabene, Behm, Negra & Granacher 2019, Frontiers in Physiology 10:1468, review 'Acute Effects of Static Stretching on Muscle Strength and Power': static stretching of 60 s or less per muscle group trivially impairs strength and power (about 1-2%); longer holds give declines of about 4.0-7.5%. Short static stretching within a full warm-up may even contribute to lowering the risk of musculotendinous injuries, especially in sprinting and change-of-direction activities (small-to-moderate effects in earlier work).\n7) Afonso et al. 2021, Healthcare (Basel) 9(4):427, systematic review and meta-analysis 'Strength Training versus Stretching for Improving Range of Motion': 11 randomized controlled trials, 452 participants; ES = -0.22 (95% CI -0.55 to 0.12; p = 0.206), no detectable difference between strength training and stretching in range-of-motion gains; studies highly heterogeneous.\n8) Thorborg et al. 2017, British Journal of Sports Medicine 51(7):562-571, meta-analysis of exercise-based football injury prevention programmes: 6 cluster-randomised trials; overall injury risk ratio 0.75 (25% reduction). FIFA 11+ (4 studies): IRR 0.61 (95% CI 0.48-0.77), a 39% reduction in injuries. FIFA 11 (2 studies): IRR 0.99, no significant reduction.\n9) Sadigursky et al. 2017, BMC Sports Science, Medicine and Rehabilitation, systematic review and meta-analysis of FIFA 11+: 6 RCTs, 6,344 players; RR 0.70 (95% CI 0.52-0.93), a 30% reduction in injuries. FIFA 11+ = 15 exercises in three parts: running exercises (about 8 minutes), strength, plyometrics and balance (about 10 minutes), running exercises (about 2 minutes); about 20 minutes in total, at least twice a week.\nPractical warm-up ladder (narrator's suggestion built on the above, not a tested protocol): get warm (brisk walk / easy jog), dynamic movement (leg swings, arm and hip circles), bodyweight strength through full range (squats, lunges, push-ups), balance (single-leg stand), ramp-up sets; keep pre-training static holds short (under 60 s), longer holds after training. Results depend on training history, nutrition, intensity, genetics, sleep and recovery.",
+  "sources": [
+   {
+    "title": "A randomized trial of preexercise stretching for prevention of lower-limb injury (Pope et al. 2000)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10694106/"
+   },
+   {
+    "title": "The effectiveness of exercise interventions to prevent sports injuries (Lauersen et al. 2014, BJSM)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24100287/"
+   },
+   {
+    "title": "Stretching to prevent or reduce muscle soreness after exercise (Herbert et al. 2011, Cochrane)",
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004577.pub3/pdf/CDSR/CD004577/CD004577_abstract.pdf"
+   },
+   {
+    "title": "Effect of acute static stretch on maximal muscle performance: a systematic review (Kay & Blazevich 2012)",
+    "url": "https://ro.ecu.edu.au/ecuworks2012/623"
+   },
+   {
+    "title": "Acute effects of muscle stretching on physical performance, range of motion, and injury incidence (Behm et al. 2016)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26642915/"
+   },
+   {
+    "title": "Acute Effects of Static Stretching on Muscle Strength and Power (Chaabene et al. 2019)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6895680"
+   },
+   {
+    "title": "Strength Training versus Stretching for Improving Range of Motion (Afonso et al. 2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8067745"
+   },
+   {
+    "title": "Effect of specific exercise-based football injury prevention programmes (Thorborg et al. 2017, BJSM)",
+    "url": "https://vbn.aau.dk/en/publications/effect-of-specific-exercise-based-football-injury-prevention-prog"
+   },
+   {
+    "title": "The FIFA 11+ injury prevention program for soccer players: a systematic review (Sadigursky et al. 2017)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5704377/"
+   }
+  ],
+  "thumbnail": {
+   "visual": "the man with an everyday build, side view, bent forward in a standing hamstring stretch, hamstrings glowing purple, next to the man with an athletic trained build at the bottom of a bodyweight squat, thighs glowing bright purple, wearing their dark green shorts, dark navy-black background",
+   "text": "STRETCHING MYTH",
+   "chars": [
+    "beginner",
+    "athlete"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "Stretching before a workout won't stop injuries; strength training cuts them to under a third (Pope 2000; Lauersen 2014)",
+    "hook": "Stretching before a workout? It won't stop injuries."
+   },
+   {
+    "angle": "Squats can make you as flexible as stretching (Afonso et al. 2021 meta-analysis), and short stretches don't ruin strength",
+    "hook": "Want to get flexible? You don't have to stretch."
+   },
+   {
+    "angle": "[clip] Does stretching stop next-day soreness? Cochrane review 2011 says no meaningful effect",
+    "hook": "Does stretching stop you being sore tomorrow?"
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Stretching before a workout won't stop injuries; strength training cuts them to under a third (Pope 2000; Lauersen 2014)",
+    "scenes": [
+     {
+      "text": "Stretching before a workout? It won't stop injuries.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "won't"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-lunge.jpg",
+      "glow": [
+       0.42,
+       0.66,
+       0.1
+      ]
+     },
+     {
+      "text": "Big test. Over fifteen hundred army recruits. Twelve weeks.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "whoosh",
+      "beat": "build",
+      "emphasis": [
+       "fifteen hundred"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.48,
+       0.64,
+       0.2
+      ]
+     },
+     {
+      "text": "Half did a quick leg stretch before every session. Half didn't.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Half"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-lunge.jpg",
+      "glow": [
+       0.42,
+       0.66,
+       0.1
+      ]
+     },
+     {
+      "text": "Injury risk? Basically the same.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "boom",
+      "beat": "twist",
+      "emphasis": [
+       "same"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-tired.jpg",
+      "glow": [
+       0.38,
+       0.75,
+       0.12
+      ]
+     },
+     {
+      "text": "Then a huge review. Twenty-five trials. Over twenty-six thousand people.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "beat": "build",
+      "emphasis": [
+       "twenty-five"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.45,
+       0.2
+      ]
+     },
+     {
+      "text": "Stretching programs? No clear benefit.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "No"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.48,
+       0.64,
+       0.2
+      ]
+     },
+     {
+      "text": "Strength training? Injuries cut to less than a third.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "urgent",
+      "sfx": "boom",
+      "beat": "twist",
+      "emphasis": [
+       "a third"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "So warm up by moving. Then get strong.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "urgent",
+      "sfx": "whoosh",
+      "beat": "build",
+      "emphasis": [
+       "get strong"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "glow": [
+       0.45,
+       0.7,
+       0.22
+      ]
+     },
+     {
+      "text": "Squats. Lunges. Push-ups. All the way down.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "all the way"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-pushup.jpg",
+      "glow": [
+       0.7,
+       0.48,
+       0.12
+      ]
+     },
+     {
+      "text": "Stretching isn't useless. It just isn't your shield. Strength is.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "protects"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.36,
+       0.11
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Stretching Won't Stop Your Injuries. This Will.",
+     "titles": [
+      "Stretching Won't Stop Your Injuries. This Will.",
+      "Stretching Before a Workout Doesn't Prevent Injury",
+      "The Warm-Up Habit That Actually Prevents Injuries"
+     ],
+     "best": 0,
+     "hook_line": "Stretching before a workout? It won't stop injuries.",
+     "screen_hook": "Does stretching prevent injuries?",
+     "hashtags": [
+      "#Shorts",
+      "#Stretching",
+      "#InjuryPrevention",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "Squats can make you as flexible as stretching (Afonso et al. 2021 meta-analysis), and short stretches don't ruin strength",
+    "scenes": [
+     {
+      "text": "Want to get flexible? You don't have to stretch.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "don't"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "Strength training works about as well.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "tense",
+      "sfx": "whoosh",
+      "beat": "twist",
+      "emphasis": [
+       "as well"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "A 2021 review compared the two. Eleven trials.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Eleven trials"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     },
+     {
+      "text": "Lifting through full range versus stretching.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "full range"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-lunge.jpg",
+      "glow": [
+       0.42,
+       0.66,
+       0.1
+      ]
+     },
+     {
+      "text": "Flexibility gains? No detectable difference.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "urgent",
+      "sfx": "boom",
+      "beat": "twist",
+      "emphasis": [
+       "No difference"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-lunge.jpg",
+      "glow": [
+       0.6,
+       0.56,
+       0.1
+      ]
+     },
+     {
+      "text": "Deep squat. Your hips, knees and ankles move through a huge range.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "huge range"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "Deep lunge. The front of your back hip opens up.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "beat": "build",
+      "emphasis": [
+       "back hip"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-lunge.jpg",
+      "glow": [
+       0.42,
+       0.66,
+       0.1
+      ]
+     },
+     {
+      "text": "And you get stronger at the same time.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "stronger"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.35,
+       0.2
+      ]
+     },
+     {
+      "text": "The catch? Go all the way down. Half squats, half the range.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "all the way"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "Still love stretching? Keep it. It works too.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Keep it"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-lunge.jpg",
+      "glow": [
+       0.42,
+       0.66,
+       0.1
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.36,
+       0.11
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Get Flexible Without Stretching",
+     "titles": [
+      "Get Flexible Without Stretching",
+      "Squats Make You as Flexible as Stretching",
+      "Do You Really Need to Stretch to Get Flexible?"
+     ],
+     "best": 0,
+     "hook_line": "Want to get flexible? You don't have to stretch.",
+     "screen_hook": "Must you stretch to get flexible?",
+     "hashtags": [
+      "#Shorts",
+      "#Flexibility",
+      "#Mobility",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "n": 3,
+    "angle": "[clip] Does stretching stop next-day soreness? Cochrane review 2011 says no meaningful effect",
+    "scenes": [
+     {
+      "text": "Does stretching stop you being sore tomorrow?",
+      "visual": "the man with an athletic trained build, front view, standing straight, the leg muscles softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "sore"
+      ],
+      "image_from": 21
+     },
+     {
+      "text": "Cochrane, one of the strictest review groups in medicine, put this to the test in 2011.",
+      "visual": "the man with an athletic trained build, front view, standing straight, the leg muscles softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "beat": "build",
+      "emphasis": [
+       "Cochrane"
+      ],
+      "image_from": 21
+     },
+     {
+      "text": "They pooled twelve studies, including one big field trial with more than two thousand people.",
+      "visual": "the man with an everyday build, front view, standing, full body, the legs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "twelve studies"
+      ],
+      "image_from": 22
+     },
+     {
+      "text": "Stretching before exercise cut next-day soreness by about half a point. Half a point, on a one-hundred-point scale.",
+      "visual": "the man with an everyday build, side view, standing in a calf stretch, the calf glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "half a point"
+      ],
+      "image_from": 23
+     },
+     {
+      "text": "That is a difference so small you probably couldn't even feel it.",
+      "visual": "the man with an everyday build, side view, walking slowly, simplest still moment mid-step, the thighs glowing dim purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "feel it"
+      ],
+      "image_from": 24
+     },
+     {
+      "text": "Stretching after exercise? About one point. On the same hundred-point scale.",
+      "visual": "the man with an everyday build, side view, seated on the floor reaching toward his toes, the hamstrings glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "one point"
+      ],
+      "image_from": 25
+     },
+     {
+      "text": "Even in the big trial, stretching before and after cut peak soreness by under four points.",
+      "visual": "the man with an everyday build, back view, standing, the hamstrings and calves glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "four points"
+      ],
+      "image_from": 26
+     },
+     {
+      "text": "The reviewers called it statistically real, but very small.",
+      "visual": "close-up of bundles of thigh muscle fibres, drawn in anatomy ink style with grey shading, glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "very small"
+      ],
+      "image_from": 27
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "close-up of bundles of thigh muscle fibres, drawn in anatomy ink style with grey shading, glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": 27
+     }
+    ],
+    "yt": {
+     "title": "Does Stretching Stop Muscle Soreness?",
+     "titles": [
+      "Does Stretching Stop Muscle Soreness?",
+      "Stretching Won't Fix Tomorrow's Soreness",
+      "Stretch After Leg Day? Read This First"
+     ],
+     "best": 0,
+     "hook_line": "Does stretching stop you being sore tomorrow?",
+     "screen_hook": "Does stretching stop soreness?",
+     "hashtags": [
+      "#Shorts",
+      "#Stretching",
+      "#MuscleSoreness",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": []
+   }
+  ],
+  "yt": {
+   "title": "Stretching Before a Workout Won't Prevent Injuries. Do This Instead",
+   "titles": [
+    "Stretching Before a Workout Won't Prevent Injuries. Do This Instead",
+    "4 Stretching Myths That Are Wasting Your Warm-Up",
+    "Stop Stretching to Prevent Injuries. Train This Instead"
+   ],
+   "best": 0,
+   "description_intro": "Does stretching before a workout prevent injuries, stop soreness or ruin your strength? We bust four stretching myths with the research, from a 1,538-recruit trial to Cochrane and big meta-analyses, and show what really cuts injuries plus a 5-rung warm-up ladder you can use today. Educational only, not medical advice.",
+   "tags": [
+    "stretching myths",
+    "stretching before workout",
+    "does stretching prevent injuries",
+    "static stretching",
+    "dynamic warm up",
+    "warm up routine",
+    "muscle soreness",
+    "flexibility",
+    "strength training",
+    "injury prevention",
+    "FIFA 11+",
+    "fitness myths",
+    "exercise science",
+    "fitness",
+    "workout",
+    "human body",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#Stretching",
+    "#FitnessMyths",
+    "#BodyScience"
+   ],
+   "pinned_comment": "Which stretching myth did you believe until today?",
+   "playlist": "Myths Busted"
+  },
+  "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle filled with soft glowing purple-violet colour, everything else black and white except the dark green shorts, educational fitness illustration, no text, no logos",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91
+  ]
+ }
 }
