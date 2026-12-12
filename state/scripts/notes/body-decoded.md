@@ -72,7 +72,19 @@ When the list runs out, pick new topics using the rules above.
 - The same question goes on screen in the first seconds of each Short (yt.screen_hook, 3-6 words):
   "How do you lose fat?", "Does hot yoga burn fat?".
 
-## Narration voice (owner, 2026-12-08): talk like a funny, blunt friend, not a lecturer
+## Narration voice (owner, 2026-12-12, replaces the "funny, blunt friend" voice below): confident coach
+The owner listened to four samples and chose the CONFIDENT COACH voice as the new default for every script.
+- Talk like a coach who knows the science: direct, sure of itself, short plain sentences, "you". Example opening:
+  "Ten push-ups. Ten squats. One plank. Every day, for thirty days. That's the plan. In the first two weeks, your
+  strength will climb fast, mostly because your brain learns to use the muscle you already have."
+- At most ONE light joke per chapter (e.g. "your arms start filing a complaint"); no running gags, roasting or
+  sarcasm, which sound flat in the synthetic voice.
+- Shorts: the same coach voice at a faster pace: very short sentences, fragments, punchy rhythm.
+- Everything else below (hooks as the viewer's question, ladders, honesty about evidence, one hedge, CTA) still applies.
+- First script in this voice: "Do Push-Ups, Squats and a Plank Every Day for 30 Days" (2026-12-12), logged in the
+  style test with "voice_style": "coach".
+
+## Narration voice (owner, 2026-12-08, OLD, superseded by the coach voice above): talk like a funny, blunt friend, not a lecturer
 The owner wants every script (long and Shorts) in this conversational style. Take the STYLE only; never copy
 another creator's lines, jokes or structure word for word.
 - Open with a dare or a command the viewer can feel right now ("Try holding a plank right now."), then predict
