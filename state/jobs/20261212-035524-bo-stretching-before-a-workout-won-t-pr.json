@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-12T03:55:24+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-12T04:26:57+00:00] using the hand-written production plan 'Stretching Before a Workout Won't Prevent Injuries. Do This Instead' (seed)",
   "[2026-12-12T04:26:57+00:00] plan ready: 'Stretching Before a Workout Won't Prevent Injuries. Do This Instead', 6 chapters, 92 scenes, 1383 words, 3 Shorts",
   "[2026-12-12T04:33:02+00:00] 115 images ready",
-  "[2026-12-12T04:37:34+00:00] narration: 9.6 min at speed 1.00, 1383 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-12T04:37:34+00:00] narration: 9.6 min at speed 1.00, 1383 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-12T04:50:42+00:00] long video rendered in 709s: 1920x1080, 9.6 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "868600178"
+  "work": "868633719",
+  "long": {
+   "file": "20261212-035524-bo-stretching-before-a-workout-won-t-pr-long.mp4",
+   "asset": "868632656",
+   "sha256": "e02e27f2f8108fc3ffd214a53ba3229c55765d3f9889d6fe031ca75a78d2db38",
+   "duration": 575.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-12T04:37:39+00:00",
+ "updated": "2026-12-12T04:50:47+00:00",
  "plan": {
   "title": "Stretching Before a Workout Won't Prevent Injuries. Do This Instead",
   "logline": "Four stretching myths busted with the research: static stretching doesn't prevent injuries or soreness, short holds barely touch your strength, strength training builds flexibility too, and what actually cuts injuries (strength work and FIFA 11+ style warm-ups), plus a 5-rung warm-up ladder.",
@@ -1891,5 +1898,31 @@
    "long_061.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Myth 1: Stretching Prevents Injuries"
+  ],
+  [
+   127.1,
+   "Myth 2: Stretching Stops Soreness"
+  ],
+  [
+   203.2,
+   "Myth 3: Stretching Kills Your Strength"
+  ],
+  [
+   292.6,
+   "Myth 4: Only Stretching Makes You Flexible"
+  ],
+  [
+   371.9,
+   "What Actually Prevents Injuries"
+  ],
+  [
+   484.9,
+   "Your Warm-Up Ladder"
+  ]
+ ]
 }
