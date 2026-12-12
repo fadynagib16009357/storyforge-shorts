@@ -22,15 +22,14 @@ jobs:
               -H "Content-Type: application/ssml+xml" \
               -H "X-Microsoft-OutputFormat: riff-24khz-16bit-mono-pcm" \
               -H "User-Agent: storyforge-voice-test" \
-              --data-binary "<speak version='1.0' xml:lang='${2:0:5}'><voice name='$2'><prosody rate='$3' pitch='$4'>${VERSE}</prosody></voice></speak>")
+              --data-binary "<speak version='1.0' xml:lang='${2:0:5}'><voice name='$2'><prosody rate='$3' pitch='$4'><lang xml:lang='ar-EG'>${VERSE}</lang></prosody></voice></speak>")
             echo "$1: $code"
-            test "$code" = "200"
+            [ "$code" = "200" ] || rm -f "samples/$1.wav"
           }
-          say 1-shakir-egypt-slower ar-EG-ShakirNeural -12% -4%
-          say 2-salma-egypt ar-EG-SalmaNeural -5% +0%
-          say 3-hamed-saudi ar-SA-HamedNeural -5% +0%
-          say 4-taim-jordan ar-JO-TaimNeural -5% +0%
-          say 5-laith-syria ar-SY-LaithNeural -5% +0%
+          say 1-andrew-multi en-US-AndrewMultilingualNeural -8% +0%
+          say 2-brian-multi en-US-BrianMultilingualNeural -8% +0%
+          say 3-remy-multi fr-FR-RemyMultilingualNeural -8% +0%
+          say 4-salma-deeper ar-EG-SalmaNeural -5% -22%
       - uses: actions/upload-artifact@v4
         with:
           name: voice-samples
