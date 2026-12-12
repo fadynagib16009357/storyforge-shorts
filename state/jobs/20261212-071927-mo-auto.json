@@ -18,13 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-12T07:19:27+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8ktPBCUSuXo/edit → 'Related video' → choose “When A Ghost Story Met Corporate Strategy” (https://youtu.be/Atjt6lPG0vA) → Save."
+ ],
  "log": [
   "[2026-12-12T07:19:27+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-12T07:19:30+00:00] topic chosen automatically: How Burger King's Mega-Loss $1 Burger Promotion Backfired",
@@ -33,7 +35,12 @@
   "[2026-12-12T07:28:14+00:00] narration: 10.8 min at speed 1.00, 1269 timed words, voice am_michael (kokoro)",
   "[2026-12-12T07:40:19+00:00] long video rendered in 651s: 1920x1080, 10.8 min",
   "[2026-12-12T07:40:24+00:00] thumbnail ready",
-  "[2026-12-12T07:41:53+00:00] Short 1 rendered: 42.0s — When A Ghost Story Met Corporate Strategy"
+  "[2026-12-12T07:41:53+00:00] Short 1 rendered: 42.0s — When A Ghost Story Met Corporate Strategy",
+  "[2026-12-12T07:41:58+00:00] quality checks passed",
+  "[2026-12-12T07:42:04+00:00] long video uploaded: https://youtu.be/Atjt6lPG0vA (public)",
+  "[2026-12-12T07:42:09+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-12T07:42:13+00:00] Short 1 uploaded: https://youtube.com/shorts/8ktPBCUSuXo (public). Related video: manual_required",
+  "[2026-12-12T07:42:13+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8ktPBCUSuXo/edit → 'Related video' → choose “When A Ghost Story Met Corporate Strategy” (https://youtu.be/Atjt6lPG0vA) → Save."
  ],
  "assets": {
   "shorts": [
@@ -46,7 +53,7 @@
     "title": "When A Ghost Story Met Corporate Strategy"
    }
   ],
-  "work": "869120772",
+  "work": "869125267",
   "long": {
    "file": "20261212-071927-mo-auto-long.mp4",
    "asset": "869119612",
@@ -55,9 +62,45 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "8ktPBCUSuXo",
+    "url": "https://youtube.com/shorts/8ktPBCUSuXo",
+    "privacy": "public",
+    "uploaded_at": "2026-12-12T07:42:12+00:00",
+    "title": "When A Ghost Story Met Corporate Strategy",
+    "related": {
+     "status": "manual_required",
+     "short_id": "8ktPBCUSuXo",
+     "long_id": "Atjt6lPG0vA",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8ktPBCUSuXo/edit → 'Related video' → choose “When A Ghost Story Met Corporate Strategy” (https://youtu.be/Atjt6lPG0vA) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Company Origins",
+    "comment_id": "UgyYVdmjrv4GjtYdg5h4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "Atjt6lPG0vA",
+   "url": "https://youtu.be/Atjt6lPG0vA",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-12T07:42:04+00:00",
+   "thumbnail": "set",
+   "playlist": "Company Origins",
+   "comment_id": "UgxDu8dwBdQR4bATNjR4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-12T07:41:53+00:00",
+ "updated": "2026-12-12T07:42:13+00:00",
  "topic_auto": true,
  "plan": {
   "title": "When A Ghost Story Met Corporate Strategy",
@@ -1341,5 +1384,56 @@
    "The Final Haunt"
   ]
  ],
- "thumb_path": "state/jobs/20261212-071927-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261212-071927-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-12T07:41:58+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261212-071927-mo-auto-long.mp4",
+   "title": "When A Ghost Story Met Corporate Strategy",
+   "description": "Discover the bizarre true story of how an animated supernatural comedy turned into an unexpected case study in modern entertainment survival. Watch how creative choices and corporate strategy collided with surprising consequences.\n\nChapters\n00:00 The Cursed Beginning\n01:30 A Sneak Peek\n03:01 Moving To Brighton\n04:31 Expanding The World\n06:22 The Second Season Shift\n07:37 Unveiling The Past\n09:20 The Final Haunt\n\nSources\n• Wikipedia: The Ghost and Molly McGee — https://en.wikipedia.org/wiki/The_Ghost_and_Molly_McGee\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#BusinessHistory #Animation #CorporateStrategy",
+   "tags": "ghost story, corporate strategy, business history, animation history, entertainment industry, corporate failure, media business, animated series, business case study, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261212-071927-mo-auto/thumb.jpg",
+   "titles": [
+    "When A Ghost Story Met Corporate Strategy",
+    "How Burger King's Promotion Backfired",
+    "The Ghost Story That Baffled Corporate Strategists"
+   ],
+   "pinned_comment": "What do you think was the biggest misstep in this unusual corporate strategy? Let us know your thoughts below!",
+   "playlist": "Company Origins"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261212-071927-mo-auto-short1.mp4",
+    "title": "When A Ghost Story Met Corporate Strategy",
+    "description": "What happens when a ghost tries to ruin your life and ends up stuck with you forever?\n\n▶ Full video: When A Ghost Story Met Corporate Strategy\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: The Ghost and Molly McGee\n\n#Shorts #Animation #Story #Disney",
+    "titles": [
+     "When A Ghost Story Met Corporate Strategy",
+     "How A Failed Scare Created Best Friends",
+     "The Ghost Who Got Stuck Forever"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “When A Ghost Story Met Corporate Strategy”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
