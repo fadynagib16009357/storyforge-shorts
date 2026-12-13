@@ -18,13 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-13T19:19:55+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Jnev6mxtFHI/edit → 'Related video' → choose “How Red Bull Sells Billions Without Owning a Factory” (https://youtu.be/3EizGhnHIjM) → Save."
+ ],
  "log": [
   "[2026-12-13T19:19:55+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-13T19:21:06+00:00] topic chosen automatically: How Red Bull Conquered the World Without Owning a Single Factory",
@@ -33,7 +35,12 @@
   "[2026-12-13T19:41:35+00:00] narration: 11.4 min at speed 1.15, 1328 timed words, voice am_michael (kokoro)",
   "[2026-12-13T19:56:46+00:00] long video rendered in 824s: 1920x1080, 11.4 min",
   "[2026-12-13T19:56:52+00:00] thumbnail ready",
-  "[2026-12-13T19:58:50+00:00] Short 1 rendered: 45.8s — When Did World War II Actually Start?"
+  "[2026-12-13T19:58:50+00:00] Short 1 rendered: 45.8s — When Did World War II Actually Start?",
+  "[2026-12-13T19:58:56+00:00] quality checks passed",
+  "[2026-12-13T19:59:04+00:00] long video uploaded: https://youtu.be/3EizGhnHIjM (public)",
+  "[2026-12-13T19:59:09+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-13T19:59:15+00:00] Short 1 uploaded: https://youtube.com/shorts/Jnev6mxtFHI (public). Related video: manual_required",
+  "[2026-12-13T19:59:15+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Jnev6mxtFHI/edit → 'Related video' → choose “How Red Bull Sells Billions Without Owning a Factory” (https://youtu.be/3EizGhnHIjM) → Save."
  ],
  "assets": {
   "shorts": [
@@ -46,7 +53,7 @@
     "title": "When Did World War II Actually Start?"
    }
   ],
-  "work": "876157818",
+  "work": "876165233",
   "long": {
    "file": "20261213-191955-mo-auto-long.mp4",
    "asset": "876156028",
@@ -55,9 +62,45 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "Jnev6mxtFHI",
+    "url": "https://youtube.com/shorts/Jnev6mxtFHI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T19:59:13+00:00",
+    "title": "When Did World War II Actually Start?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Jnev6mxtFHI",
+     "long_id": "3EizGhnHIjM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Jnev6mxtFHI/edit → 'Related video' → choose “How Red Bull Sells Billions Without Owning a Factory” (https://youtu.be/3EizGhnHIjM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "How They Make Money",
+    "comment_id": "Ugw07mebkoTPPLl7LfR4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "3EizGhnHIjM",
+   "url": "https://youtu.be/3EizGhnHIjM",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-13T19:59:04+00:00",
+   "thumbnail": "set",
+   "playlist": "How They Make Money",
+   "comment_id": "UgyY7h2k-uzi1_00go94AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-13T19:58:50+00:00",
+ "updated": "2026-12-13T19:59:15+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Road to World War II: How the Global Order Collapsed",
@@ -1370,5 +1413,56 @@
    "A Reordered Planet"
   ]
  ],
- "thumb_path": "state/jobs/20261213-191955-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261213-191955-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-13T19:58:55+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261213-191955-mo-auto-long.mp4",
+   "title": "How Red Bull Sells Billions Without Owning a Factory",
+   "description": "Discover how Red Bull transformed an obscure Thai energy drink into a global marketing empire without operating a single production facility. We break down the revolutionary asset-light business model, high-stakes sports investments, and distribution strategies that built a multi-billion-dollar brand.\n\nChapters\n00:00 The Fragile Peace\n01:26 Rise of Totalitarianism\n03:14 The Collapse of Containment\n04:43 Ignition in Asia and Europe\n06:30 The Global Conflagration\n08:18 Tide Turns and Total Defeat\n09:58 A Reordered Planet\n\nSources\n• Wikipedia: World War II — https://en.wikipedia.org/wiki/World_War_II\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#RedBull #BusinessStrategy #Marketing",
+   "tags": "Red Bull business model, Red Bull history, how Red Bull makes money, Dietrich Mateschitz, outsourced manufacturing, Red Bull marketing strategy, energy drink market, business documentary, contract manufacturing, asset light business model, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261213-191955-mo-auto/thumb.jpg",
+   "titles": [
+    "How Red Bull Sells Billions Without Owning a Factory",
+    "The Outsourced Empire: How Red Bull Conquered the World",
+    "Red Bull's Hidden Business Model: Marketing Over Manufacturing"
+   ],
+   "pinned_comment": "Do you consider Red Bull primarily a media and sports company, or a beverage company? Let us know what you think in the comments.",
+   "playlist": "How They Make Money"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261213-191955-mo-auto-short1.mp4",
+    "title": "When Did World War II Actually Start?",
+    "description": "Most textbooks say September 1939, but the real war started much earlier.\n\n▶ Full video: How Red Bull Sells Billions Without Owning a Factory\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: World War II\n\n#Shorts #History #WWII #WorldWar2",
+    "titles": [
+     "When Did World War II Actually Start?",
+     "The Forgotten Start of World War II",
+     "Why 1939 Wasn't the Real Beginning"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Red Bull Sells Billions Without Owning a Factory”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }

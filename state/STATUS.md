@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-13T11:01:47+00:00
+Updated: 2026-12-13T19:59:15+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -15,6 +15,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **How Red Bull Conquered the World Without Owning a Single Factory** — waiting · verify · 97% — YouTube is still processing 2 video(s)
 - **How McDonald's Monopoly Promotion Was Rigged by an Insider for Years** — done · done · 100% — Finished — see the related-video step for each Short
 - **You must eat protein within 30 minutes after a workout (the anabolic window myth)** — done · done · 100% — Finished — see the related-video step for each Short
 - **What happens to your body if you sit all day** — done · done · 100% — Finished — see the related-video step for each Short
@@ -22,9 +23,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **How Atari Buried Millions of Unsold Game Cartridges in the Desert** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Burger King's Mega-Loss $1 Burger Promotion Backfired** — done · done · 100% — Finished — see the related-video step for each Short
 - **Elijah on Mount Carmel** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
-- **What happens to your body if you quit alcohol for 30 days** — cancelled · publish · 90% — Cancelled by you
 
 ## Last run log
 ```
-[2026-12-13T11:01:47+00:00] production paused: queue full (25 ready)
+[2026-12-13T19:59:15+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
