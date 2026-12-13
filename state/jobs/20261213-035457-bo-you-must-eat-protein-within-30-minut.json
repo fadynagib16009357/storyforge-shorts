@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-13T04:47:00+00:00] plan ready: 'The 30-Minute Protein Window Is a Myth. Do This Instead', 7 chapters, 90 scenes, 1342 words, 3 Shorts",
   "[2026-12-13T04:52:33+00:00] 113 images ready",
   "[2026-12-13T04:54:50+00:00] narration: 9.3 min at speed 1.00, 1342 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-13T05:04:20+00:00] long video rendered in 495s: 1920x1080, 9.3 min"
+  "[2026-12-13T05:04:20+00:00] long video rendered in 495s: 1920x1080, 9.3 min",
+  "[2026-12-13T05:04:27+00:00] thumbnail ready",
+  "[2026-12-13T05:06:09+00:00] Short 1 rendered: 47.6s — Your Protein Shake Can Wait. Here's Why"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261213-035457-bo-you-must-eat-protein-within-30-minut-short1.mp4",
+    "asset": "873138210",
+    "sha256": "a28b11b91b9761e31633dc615a69bfce9c1efa7b9cd4678841681b371eb7973b",
+    "n": 1,
+    "duration": 47.6,
+    "title": "Your Protein Shake Can Wait. Here's Why"
+   }
+  ],
   "work": "873132972",
   "long": {
    "file": "20261213-035457-bo-you-must-eat-protein-within-30-minut-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T05:04:25+00:00",
+ "updated": "2026-12-13T05:06:09+00:00",
  "plan": {
   "title": "The 30-Minute Protein Window Is a Myth. Do This Instead",
   "logline": "Four protein-timing myths busted with the research: the 30-minute anabolic window disappears once total protein is matched, before vs after makes no clear difference, a big protein meal is not wasted, and total daily protein beats timing; plus when timing does matter (fasted training, older adults) and a 4-step daily protein plan.",
@@ -1905,5 +1916,6 @@
    489.9,
    "The Fix: Your Daily Protein Plan"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261213-035457-bo-you-must-eat-protein-within-30-minut/thumb.jpg"
 }
