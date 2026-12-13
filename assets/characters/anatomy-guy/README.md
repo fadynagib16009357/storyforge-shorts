@@ -28,6 +28,10 @@ or at several by angle: {"default": ..., "back": ..., "lineup": ...}.
 | trained-hamstring-stretch.jpg | trained build, seated hamstring stretch, legs straight, reaching for toes, side view facing right | stretching / hamstring / flexibility scenes |
 | trained-quad-stretch.jpg | trained build, standing quad stretch, holding one foot behind him, side view facing right | stretching / quad / warm-up and cool-down scenes |
 | trained-balance.jpg | trained build, balancing on one leg with the other knee raised, front view | balance / single-leg / warm-up and injury-prevention scenes |
+| average-sitting.jpg | everyday build, sitting upright on a plain chair, side view facing right | sitting / desk / sedentary scenes |
+| trained-barbell-squat.jpg | trained build, bottom of a barbell back squat, bar on his upper back, side view facing right | barbell squat / free-weight leg scenes |
+| trained-leg-press.jpg | trained build, seated on a plain leg press machine, side view facing right (landscape picture) | leg press / machine training scenes |
+| trained-dumbbell-curl.jpg | trained build, standing mid biceps curl with plain dumbbells, front view | dumbbell / free-weight arm scenes |
 
 Ideas: a 30-day video can use two characters (e.g. `day1` = skinny.png or average.png, `day30` = trained.png),
 each with its own reference picture. Add new pictures here with a line in this table; never delete old ones.
