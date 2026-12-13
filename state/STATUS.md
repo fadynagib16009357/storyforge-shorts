@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-13T05:10:17+00:00
+Updated: 2026-12-13T05:12:14+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -15,7 +15,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **You must eat protein within 30 minutes after a workout (the anabolic window myth)** — waiting · verify · 97% — YouTube is still processing 4 video(s)
+- **You must eat protein within 30 minutes after a workout (the anabolic window myth)** — done · done · 100% — Finished — see the related-video step for each Short
 - **What happens to your body if you sit all day** — done · done · 100% — Finished — see the related-video step for each Short
 - **Free weights vs machines: which builds more muscle and strength?** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Atari Buried Millions of Unsold Game Cartridges in the Desert** — done · done · 100% — Finished — see the related-video step for each Short
@@ -26,5 +26,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-13T05:10:17+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-13T05:12:14+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

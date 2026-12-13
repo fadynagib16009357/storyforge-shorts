@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 4 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -48,7 +48,9 @@
   "[2026-12-13T05:10:10+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/yDew93gmz9A/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save.",
   "[2026-12-13T05:10:17+00:00] Short 3 uploaded: https://youtube.com/shorts/SciH7V5RPPY (public). Related video: manual_required",
   "[2026-12-13T05:10:17+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/SciH7V5RPPY/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save.",
-  "[2026-12-13T05:12:06+00:00] restored saved work files from the previous run"
+  "[2026-12-13T05:12:06+00:00] restored saved work files from the previous run",
+  "[2026-12-13T05:12:13+00:00] publishing verified: oNome4-Fa1E=public, 85tknJc1uRY=public, yDew93gmz9A=public, SciH7V5RPPY=public",
+  "[2026-12-13T05:12:13+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -104,9 +106,9 @@
     "playlist": "Myths Busted",
     "comment_id": "UgxawBNsajx0g438Yap4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -125,9 +127,9 @@
     "playlist": "Myths Busted",
     "comment_id": "UgxG7mUDCAh-qjLJ0aN4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 3,
@@ -146,9 +148,9 @@
     "playlist": "Myths Busted",
     "comment_id": "Ugw_8bymrbCgLqpTILt4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -162,11 +164,11 @@
    "comment_id": "Ugz-K6MT2OXouYr6N5x4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-13T05:12:06+00:00",
+ "updated": "2026-12-13T05:12:13+00:00",
  "plan": {
   "title": "The 30-Minute Protein Window Is a Myth. Do This Instead",
   "logline": "Four protein-timing myths busted with the research: the 30-minute anabolic window disappears once total protein is matched, before vs after makes no clear difference, a big protein meal is not wasted, and total daily protein beats timing; plus when timing does matter (fasted training, older adults) and a 4-step daily protein plan.",
@@ -2103,5 +2105,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
