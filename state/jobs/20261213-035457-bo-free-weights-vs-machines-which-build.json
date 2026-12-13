@@ -19,20 +19,1899 @@
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "images",
+ "progress": 19,
+ "detail": "Generating images: 16/111",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-13T03:54:57+00:00] job created for body-decoded: Free weights vs machines: which builds more muscle and strength? (fitness, 10 long min, 3 Shorts, publish=auto)"
+  "[2026-12-13T03:54:57+00:00] job created for body-decoded: Free weights vs machines: which builds more muscle and strength? (fitness, 10 long min, 3 Shorts, publish=auto)",
+  "[2026-12-13T03:54:59+00:00] using the hand-written production plan 'Free Weights vs Machines: Which Builds More Muscle?' (seed)",
+  "[2026-12-13T03:54:59+00:00] plan ready: 'Free Weights vs Machines: Which Builds More Muscle?', 8 chapters, 86 scenes, 1442 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "872938205"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T03:54:57+00:00"
+ "updated": "2026-12-13T03:56:13+00:00",
+ "plan": {
+  "title": "Free Weights vs Machines: Which Builds More Muscle?",
+  "logline": "Free weights and machines go head to head on six goals: muscle size, strength, beginners and safety, balance and stability, home training and older adults. Muscle growth is a tie, strength is specific to the tool you test on, machines make the easiest start, free weights win balance and home training, and the best tool is the one you'll use.",
+  "source": "Haugen et al. 2023 (BMC Sports Sci Med Rehabil); Schwanbeck & Chilibeck, University of Saskatchewan (8-week free weights vs machines); Schwanbeck, Chilibeck & Binsted 2009 (JSCR); Aerenhouts & D'Hondt 2020 (IJERPH); Kirk, Steele & Fisher 2024 (JFMK); Kerr et al. 2010 (AJSM); ACSM position stand 2009; ACSM resistance training update 2026",
+  "style_extra": "",
+  "characters": [
+   {
+    "id": "beginner",
+    "name": "The beginner",
+    "look": "young man with an everyday build and a little soft belly, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "athlete",
+    "name": "The trained man",
+    "look": "athletic muscular young man with short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   }
+  ],
+  "char_refs": {
+   "beginner": {
+    "default": "assets/characters/anatomy-guy/average.png",
+    "back": "assets/characters/anatomy-guy/average-back.jpg"
+   },
+   "athlete": {
+    "default": "assets/characters/anatomy-guy/trained.png",
+    "back": "assets/characters/anatomy-guy/trained-back.jpg",
+    "lineup": "assets/characters/anatomy-guy/sheet.png"
+   }
+  },
+  "chapters": [
+   {
+    "title": "Free Weights vs Machines",
+    "scenes": [
+     {
+      "text": "Free weights or machines? Your muscles can't tell the difference.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing straight and calm, the chest and thighs glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "But your strength test can. And that one detail settles most gym arguments.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, on the right seated on a plain unmarked leg press machine with knees bent, the thighs and glutes glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "In this corner, free weights. Barbells and dumbbells. You balance the load, you steer the path, you own every inch.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the thighs, glutes and lower back glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "In that corner, machines. The track guides the weight. You sit, you brace, you push.",
+      "visual": "the man with an athletic trained build, side view, seated on a plain unmarked leg press machine with knees bent, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Here's the verdict up front. For muscle size, it's a tie. For strength, you get strongest at the tool you train with.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, arms relaxed, the chest and arms glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Six rounds. Muscle size, strength, beginners and safety, balance, home training, and older adults.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing ready, the legs and chest glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Each round gets a clear winner for that goal, not for whichever camp shouts loudest online.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, standing and facing each other, the shoulders glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "One honest note. Your results depend on training history, nutrition, intensity, genetics, sleep and recovery.",
+      "visual": "the man with an everyday build, front view, waist up, calm standing pose, the whole torso softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And this is education, not medical advice. If you have an injury or a health condition, check with a professional first.",
+      "visual": "the man with an everyday build, front view, full body, standing still, the knees and lower back softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Now the evidence. A 2023 review by Haugen and colleagues pooled 13 studies with 1,016 adults.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing still, the whole body softly glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Everyone trained for six to twelve weeks, with free weights or with machines. Then the two sides were compared head to head.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left lying on a plain flat bench at the bottom of a dumbbell bench press holding two plain dumbbells, on the right seated on a plain unmarked machine chest press with handles at chest height, the chest and front shoulders glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Round One: Muscle Size",
+    "scenes": [
+     {
+      "text": "Round one. Which builds bigger muscles? This is the fight everyone actually cares about.",
+      "visual": "the man with an athletic trained build, front view, full body, standing tall with arms relaxed, the chest, arms and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Free weight fans say barbells grow more muscle because they feel harder. It sounds right.",
+      "visual": "the man with an athletic trained build, back view, at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the glutes and upper back glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "The Haugen review found no meaningful difference in muscle growth between the two.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, arms relaxed, the chest and arms glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Not a small edge. Not a hidden trend. Basically zero difference.",
+      "visual": "the man with an athletic trained build, front view, waist up, standing calm, the chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A Canadian study by Schwanbeck and Chilibeck tested it directly, with 36 young adults who already had lifting experience.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, standing calm, the arms and thighs glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "For eight weeks, one group used only barbells and dumbbells. The other used only machines.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left lying on a plain flat bench at the bottom of a dumbbell bench press holding two plain dumbbells, on the right seated on a plain unmarked machine chest press with handles at chest height, the chest and triceps glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Ultrasound measured muscle thickness in the front of the upper arm and the thighs, before and after.",
+      "visual": "the man with an athletic trained build, front view, full body, standing straight, the biceps and front thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Biceps grew 3.9 percent with free weights and 5.1 with machines. Thighs grew 4.6 versus 4.9.",
+      "visual": "Biceps grew 3.9 percent with free weights and 5.1 with machines. Thighs grew 4.6 versus 4.9.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Biceps, free weights",
+        "Biceps, machines",
+        "Thighs, free weights",
+        "Thighs, machines"
+       ],
+       "values": [
+        3.9,
+        5.1,
+        4.6,
+        4.9
+       ],
+       "title": "Muscle thickness gain in 8 weeks",
+       "unit": "%",
+       "source": "Schwanbeck & Chilibeck, University of Saskatchewan"
+      }
+     },
+     {
+      "text": "Neither gap was statistically meaningful. Both groups grew about the same.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, the biceps and chest glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here's the twist. Men lifting free weights got a bigger short-term testosterone rise, about 21.7 percent.",
+      "visual": "the man with an athletic trained build, front view, waist up, standing calm, the chest and shoulders glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Did that build more muscle? No. The spike came and went. The growth stayed the same.",
+      "visual": "the man with an athletic trained build, side view, standing tall, arms relaxed, the arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your muscle doesn't know what's in your hand. It knows tension, effort, and how close you get to failure.",
+      "visual": "the man with an athletic trained build, side view, standing and holding a plain dumbbell at the top of a biceps curl, the biceps glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Winner, muscle size: a tie. Pick the tool that lets you push hard and safely, set after set.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing confident, the chest, arms and thighs glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round Two: Strength",
+    "scenes": [
+     {
+      "text": "Round two. Which makes you stronger? Here's the part most people miss.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the thighs and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Strength is a skill. Your body gets best at the exact movement it practices.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the head softly and the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "In the Haugen review, when strength was tested with free weights, the free-weight trainers won.",
+      "visual": "the man with an athletic trained build, front view, at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the thighs and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "When it was tested on machines, the machine trainers came out ahead. Not quite significant, but the same pattern.",
+      "visual": "the man with an athletic trained build, side view, seated on a plain unmarked leg press machine with knees bent, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And on a neutral test, like pushing against a fixed sensor, neither tool won. The gains were similar.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing still, the legs and chest glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Schwanbeck's lifters showed it too. On the machine bench press, the machine group gained 13.9 percent, the free-weight group 8.6.",
+      "visual": "Schwanbeck's lifters showed it too. On the machine bench press, the machine group gained 13.9 percent, the free-weight group 8.6.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Machine group",
+        "Free-weight group"
+       ],
+       "values": [
+        13.9,
+        8.6
+       ],
+       "title": "Machine bench press gain in 8 weeks",
+       "unit": "%",
+       "source": "Schwanbeck & Chilibeck, University of Saskatchewan"
+      }
+     },
+     {
+      "text": "On the barbell bench press and the barbell squat? Both groups improved by similar amounts.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left lying on a plain flat bench at the bottom of a dumbbell bench press holding two plain dumbbells, on the right at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the chest and thighs glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So who's stronger? The one who trained for the test you're giving.",
+      "visual": "the man with an athletic trained build, front view, full body, standing confident, the whole body glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "That's why a big leg press number doesn't promise a big barbell squat. Same muscles, different skill.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left seated on a plain unmarked leg press machine with knees bent, on the right at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the thighs and glutes glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So if your goal is a heavy barbell lift, or a sport that tests one, train that lift.",
+      "visual": "the man with an athletic trained build, back view, at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the glutes, thighs and upper back glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "If your goal is simply to get stronger for daily life? Both tools will build that base.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing ready, the legs and back glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Winner, strength: free weights if you're tested with free weights, machines if you're tested on machines. Specificity wins.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, on the right seated on a plain unmarked leg press machine with knees bent, the thighs glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round Three: Beginners and Safety",
+    "scenes": [
+     {
+      "text": "Round three. You're brand new. Which should you start with?",
+      "visual": "the man with an everyday build, front view, full body, standing a little unsure, the chest and thighs softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Machines have a reputation for being safer and easier to learn. The American College of Sports Medicine says so in its guidelines.",
+      "visual": "the man with an everyday build, side view, seated on a plain unmarked machine chest press with handles at chest height, the chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The track guides the weight. No balancing, no steering. You learn to push hard before you learn to stabilize.",
+      "visual": "the man with an everyday build, side view, seated on a plain unmarked leg press machine with knees bent, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now look at the emergency room. Over 970,000 weight training injuries were treated in US emergency departments from 1990 to 2007.",
+      "visual": "the man with an everyday build, side view, bent over with hands on knees, the lower back glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "About 90 percent involved free weights. And 65 percent of all injuries came from weights dropping onto the lifter.",
+      "visual": "the man with an everyday build, front view, standing and holding two plain dumbbells at his sides, the hands and forearms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_down",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Before you swear off dumbbells, a fair warning. That count can't tell you how many people used each tool.",
+      "visual": "the man with an everyday build, front view, waist up, calm standing pose, the shoulders softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The useful lesson is simple. Control the weight, use a load you can handle, and never let it drop on you.",
+      "visual": "the man with an everyday build, side view, lying on a plain flat bench at the bottom of a dumbbell bench press holding two plain dumbbells, the chest and front shoulders glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now the good news. Aerenhouts and D'Hondt trained 36 novice men for 10 weeks, two sessions a week.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing ready, the arms and thighs glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "One group used machines, one used free weights, and one switched from machines to free weights halfway through.",
+      "visual": "the man with an everyday build, side view, seated on a plain unmarked machine chest press with handles at chest height, the chest and triceps glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "All three got stronger, by roughly 27 to 43 percent on their one-rep maxes. Arms, chest and thighs grew in every group.",
+      "visual": "the man with an everyday build, front view, full body, standing a little taller, the arms, chest and thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "And switching from machines to free weights didn't cost them anything. No drop in performance.",
+      "visual": "the man with an everyday build, side view, at the bottom of a bodyweight squat, the thighs and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Winner, beginners: machines for the easiest start, free weights as soon as you're ready. You will get stronger with either.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing confident, the chest and thighs glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round Four: Balance and Stability",
+    "scenes": [
+     {
+      "text": "Round four. Are free weights more functional? This is their home turf.",
+      "visual": "the man with an athletic trained build, front view, balancing on one leg with the other knee raised, the standing leg and the trunk glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "With a barbell on your back, nothing holds the path for you. Your calves, hamstrings and trunk all work to keep you steady.",
+      "visual": "the man with an athletic trained build, back view, at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the calves, hamstrings and lower back glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Schwanbeck's team put sensors on six lifters and compared a free barbell squat with a guided-rail squat.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, on the right at the bottom of a squat inside a plain unmarked guided-rail squat rack, the thighs and calves glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "In the free squat, the calves worked 34 percent harder, the hamstrings 26 percent, and the inner thigh muscle 49.",
+      "visual": "In the free squat, the calves worked 34 percent harder, the hamstrings 26 percent, and the inner thigh muscle 49.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Calves",
+        "Hamstrings",
+        "Inner quad"
+       ],
+       "values": [
+        34.0,
+        26.0,
+        49.0
+       ],
+       "title": "Extra muscle activity: free vs guided squat",
+       "unit": "%",
+       "source": "Schwanbeck, Chilibeck & Binsted 2009, J Strength Cond Res"
+      }
+     },
+     {
+      "text": "Averaged across all the muscles measured, activity was 43 percent higher. Six people is a small study, but the direction is clear.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the calves, hamstrings and front thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The ACSM guidelines agree that free weights train a coordination pattern that machines don't.",
+      "visual": "the man with an athletic trained build, front view, balancing on one leg with the other knee raised, the hips and trunk glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But here's the honest twist. More muscle activity in one set isn't the same as better results months later.",
+      "visual": "the man with an athletic trained build, side view, standing calm, arms relaxed, the thighs softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "In the Haugen review, jump performance improved with both, and free weights had no clear win.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a bodyweight squat, ready to jump, the thighs and calves glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Winner, balance and stability: free weights, on muscle activity and coordination. The long-term edge is smaller than the hype.",
+      "visual": "the man with an athletic trained build, front view, balancing on one leg with the other knee raised, the standing leg glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round Five: Home and Convenience",
+    "scenes": [
+     {
+      "text": "Round five. You train at home, or you hate waiting for equipment. Who wins now?",
+      "visual": "the man with an everyday build, front view, standing and holding two plain dumbbells at his sides, the forearms and shoulders glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "A pair of adjustable dumbbells fits under a bed. A machine for every muscle needs a whole gym.",
+      "visual": "the man with an everyday build, side view, standing and holding two plain dumbbells at his sides, the grip and upper back glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "With two dumbbells you can squat, lunge, press, row and curl. That's a full-body session.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a forward lunge holding two plain dumbbells, the front thigh and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Machines win a different kind of convenience. Set a pin, sit down, push. No loading plates, no balancing.",
+      "visual": "the man with an athletic trained build, side view, seated on a plain unmarked machine chest press with handles at chest height, the chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "That makes machines great for fast sets when you're tired, and for pushing close to failure without getting stuck under a bar.",
+      "visual": "the man with an athletic trained build, side view, seated on a plain unmarked leg press machine with knees bent, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Winner, home and convenience: free weights at home. Machines for quick, simple sets in the gym.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left lying on a plain flat bench at the bottom of a dumbbell bench press holding two plain dumbbells, on the right seated on a plain unmarked machine chest press with handles at chest height, the chest glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Round Six: Older Adults",
+    "scenes": [
+     {
+      "text": "Round six. What if you're over sixty? Does the tool matter more now?",
+      "visual": "the man with an everyday build, front view, full body, standing steady, the thighs and hips glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "A 2024 review by Kirk, Steele and Fisher looked only at machine training in healthy adults over 60.",
+      "visual": "the man with an everyday build, side view, seated on a plain unmarked leg press machine with knees bent, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Seventeen studies. Simple machines, at least six weeks. Then tests like standing up from a chair and walking a short course.",
+      "visual": "the man with an everyday build, side view, at the bottom of a bodyweight squat, as if sitting down to a chair, the thighs and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Physical function improved by an effect size of 0.72 with machines, versus just 0.09 in people who didn't train.",
+      "visual": "Physical function improved by an effect size of 0.72 with machines, versus just 0.09 in people who didn't train.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Machine training",
+        "No training"
+       ],
+       "values": [
+        0.72,
+        0.09
+       ],
+       "title": "Physical function change, adults over 60",
+       "unit": "ES",
+       "source": "Kirk, Steele & Fisher 2024, J Funct Morphol Kinesiol"
+      }
+     },
+     {
+      "text": "Strength followed the same pattern. Plain machines made older adults stronger and more capable in daily life.",
+      "visual": "the man with an everyday build, front view, full body, standing tall, the thighs and arms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "The ACSM recommends both free weights and machines for older adults, lifted at a slow to moderate speed.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing steady, the legs and chest glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So start where you feel steady. Machines first is a smart move. Add free weights as your balance and confidence grow.",
+      "visual": "the man with an everyday build, side view, seated on a plain unmarked machine chest press with handles at chest height, the chest and shoulders glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Winner, older adults: machines to start, both for the long run. The best tool is the one you'll use every week.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing confident, the thighs and chest glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "The Verdict",
+    "scenes": [
+     {
+      "text": "So who wins overall? Let's run the scorecard, round by round.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing ready, the whole body softly glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Muscle size: a tie. Your muscles respond to hard sets, not to the kind of equipment.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left lying on a plain flat bench at the bottom of a dumbbell bench press holding two plain dumbbells, on the right seated on a plain unmarked machine chest press with handles at chest height, the chest glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Strength: you get strongest at the tool you train with. Test with a barbell, train with a barbell.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the thighs and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Beginners: machines make the first weeks easy. Free weights are worth learning soon after.",
+      "visual": "the man with an everyday build, side view, seated on a plain unmarked machine chest press with handles at chest height, the chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Balance and stability: free weights, because you control the whole path yourself.",
+      "visual": "the man with an athletic trained build, front view, balancing on one leg with the other knee raised, the standing leg and trunk glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Home: free weights, because two dumbbells beat a room full of machines you don't own.",
+      "visual": "the man with an everyday build, front view, standing and holding two plain dumbbells at his sides, the shoulders and forearms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Older adults: machines to start, then mix in both as you get steadier.",
+      "visual": "the man with an everyday build, front view, full body, standing steady, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here's the bigger picture. In 2026 the ACSM updated its guidelines using 137 systematic reviews covering over 30,000 people.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing still, the whole body softly glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Their finding? For the average healthy adult, equipment type didn't consistently change results.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both side view, standing and facing each other, the chest and thighs glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "So here's your simple plan. Build each workout around two or three free-weight lifts, like squats and dumbbell presses.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, on the right lying on a plain flat bench at the bottom of a dumbbell bench press holding two plain dumbbells, the thighs and chest glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Then finish with a few machines, where you can push close to failure safely.",
+      "visual": "the man with an athletic trained build, side view, seated on a plain unmarked leg press machine with knees bent, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Train each muscle hard, add a little weight or a rep over time, and repeat for months.",
+      "visual": "the man with an athletic trained build, side view, lying on a plain flat bench at the bottom of a dumbbell bench press holding two plain dumbbells, the chest and triceps glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Do that, and you will get stronger, whichever side of the gym you stand on.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, standing confident, the chest and arms glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Free weights or machines? Your muscles don't care. Your consistency does.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, waist up, dramatic rim light, the chest in each glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Pick the tool you'll actually use, train it hard, and keep showing up. Subscribe to build your body.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing confident, the whole body softly glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: Free weights vs machines, head to head. Verified from the abstracts/full texts listed in plan.sources. Educational, not medical advice.\n\n1) Haugen ME, Varvik FT, Larsen S, Haugen AS, van den Tillaar R, Bjornsen T. \"Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance - a systematic review and meta-analysis\". BMC Sports Science, Medicine and Rehabilitation 2023;15:103 (PMC10426227). (Note: published in BMC SSMR, not PeerJ.) 13 studies, 1,016 participants (789 men, 219 women), adults 18-60 without chronic disease; 6 studies trained, 7 untrained; no competitive athletes. Interventions 6-12 weeks (mean 8.9), 2-4 sessions/week. Pooled SMD (negative favours free weights): free-weight strength test -0.210 (95% CI -0.391 to -0.029), p = 0.023, favours free-weight training; machine strength test 0.291 (-0.017 to 0.600), p = 0.064, non-significant tendency favouring machines; hypertrophy -0.055 (-0.397 to 0.287), p = 0.751, no difference; jump performance -0.209 (-0.597 to 0.179), p = 0.290, no significant difference; direct comparison of dynamic strength 0.084, p = 0.387; isometric strength -0.079, p = 0.660 (3 studies), no difference. Neither modality superior for trained or untrained. Conclusion: \"No differences were detected in the direct comparison of strength, jump performance and muscle hypertrophy.\" Strength gains are specific to the mode tested.\n\n2) Schwanbeck S (MSc thesis, University of Saskatchewan, supervisor Phil Chilibeck, 2008; later published with Cornish, Barss & Chilibeck as \"Effects of training with free weights versus machines on muscle mass, strength, free testosterone, and free cortisol levels\", J Strength Cond Res 2020 - the journal version could not be opened here; numbers below are from the thesis abstract). 46 volunteered, 36 finished (15 men, 21 women), age 22 +/- 3, with previous weight training experience. 8 weeks, free weights only vs machines only, matched whole-body programs. Muscle thickness (ultrasound): elbow flexors (biceps) +3.9% free weights vs +5.1% machines; knee extensors (thighs/quadriceps) +4.6% vs +4.9%; no significant group difference. Machine bench press: machine group +13.9% vs free-weight group +8.6% (group x time p = 0.054, trend). Free-weight bench press, free-weight squat and Smith machine squat: both groups improved about 11-19%, no group difference. Acute testosterone rose 21.7% in men training with free weights (p < 0.01), not significantly with machines; no chronic hormone changes; the acute rise did not translate into more muscle. Underpowered, 8 weeks.\n\n3) Schwanbeck S, Chilibeck PD, Binsted G. \"A comparison of free weight squat to Smith machine squat using electromyography\". J Strength Cond Res 2009;23(9):2588-2591. 6 healthy adults, one set of 8 reps at 8RM of each squat. Free-weight squat EMG higher than Smith machine squat: gastrocnemius (calves) 34% higher, biceps femoris (hamstrings) 26%, vastus medialis (inner quad) 49% (p < 0.05); averaged over all muscles 43% higher. No difference in other muscles (incl. trunk muscles measured).\n\n4) Aerenhouts D, D'Hondt E. \"Using Machines or Free Weights for Resistance Training in Novice Males? A Randomized Parallel Trial\". Int J Environ Res Public Health 2020;17(21):7848 (PMC7662789). 36 novice men (18-45) analysed, 10 weeks, 2 sessions/week, 3 sets of 12RM. Groups: machines only, free weights only, machines switching to free weights at week 5. 1RM rose about 27% to 43% across groups, no group x time interaction; upper arm, chest and thigh circumferences increased in all groups, no interaction. No performance drop when switching from machines to free weights.\n\n5) Kirk A, Steele J, Fisher JP. \"Machine-Based Resistance Training Improves Functional Capacity in Older Adults: A Systematic Review and Meta-Analysis\". J Funct Morphol Kinesiol 2024;9(4):239 (PMC11586963). 17 studies; healthy adults over 60; machine-only training, at least 6 weeks. Functional outcomes (timed up-and-go, sit-to-stand): standardized mean change 0.72 (95% CI 0.39 to 1.07) machines vs 0.09 (-0.10 to 0.28) controls. Strength: 0.71 vs 0.10. Conclusion: uncomplicated machine-based training increases strength and functional capacity.\n\n6) Kerr ZY, Collins CL, Comstock RD. \"Epidemiology of weight training-related injuries presenting to United States emergency departments, 1990 to 2007\". Am J Sports Med 2010 (via Nationwide Children's Hospital press release). More than 970,000 weight training injuries treated in US emergency departments 1990-2007; free weights involved in 90 percent of injuries; weights dropping on the person caused 65 percent. Not adjusted for how many people used free weights vs machines.\n\n7) ACSM Position Stand, Ratamess NA et al. \"Progression Models in Resistance Training for Healthy Adults\". Med Sci Sports Exerc 2009;41(3):687-708. Machines \"regarded as safer to use, easy to learn\"; free weights lead to greater improvements in free-weight tests, machines in machine tests; with a neutral testing device strength gains appear similar; free weights train intra- and intermuscular coordination patterns. Recommends free-weight and machine exercises for novice to intermediate; emphasis on free weights for advanced; for older adults free-weight and machine exercises with slow to moderate lifting velocity.\n\n8) ACSM resistance training guidelines update 2026 (web article, March 2026; position stand in Med Sci Sports Exerc): drew on 137 systematic reviews with more than 30,000 participants; equipment type (machines vs free weights) did not consistently affect outcomes for the average healthy adult.\n\nCoach advice (not from a single study): simple plan = 2-3 free-weight lifts first, machines to finish, progressive overload. Results depend on training history, nutrition, intensity, genetics, sleep and recovery.\n",
+  "sources": [
+   {
+    "title": "Effect of free-weight vs. machine-based strength training on maximal strength, hypertrophy and jump performance: a systematic review and meta-analysis (Haugen et al. 2023, BMC Sports Science, Medicine and Rehabilitation)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426227/"
+   },
+   {
+    "title": "The Effects of Training with Free Weights or Machines on Muscle Mass, Strength, and Testosterone and Cortisol Levels (Schwanbeck, University of Saskatchewan, supervised by Chilibeck)",
+    "url": "https://harvest.usask.ca/items/fe452b3a-7019-4483-9314-6ab0d4b8abb9"
+   },
+   {
+    "title": "A comparison of free weight squat to Smith machine squat using electromyography (Schwanbeck, Chilibeck & Binsted 2009, J Strength Cond Res)",
+    "url": "https://www.bisp-surf.de/Record/PU201102001039"
+   },
+   {
+    "title": "Using Machines or Free Weights for Resistance Training in Novice Males? A Randomized Parallel Trial (Aerenhouts & D'Hondt 2020, IJERPH)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7662789"
+   },
+   {
+    "title": "Machine-Based Resistance Training Improves Functional Capacity in Older Adults: A Systematic Review and Meta-Analysis (Kirk, Steele & Fisher 2024, JFMK)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11586963/"
+   },
+   {
+    "title": "New National Study Examines Weight Training-Related Injuries (Nationwide Children's Hospital, on Kerr et al. 2010, Am J Sports Med)",
+    "url": "https://www.nationwidechildrens.org/newsroom/news-releases/2010/03/new-national-study-examines-weight-training-related-injuries"
+   },
+   {
+    "title": "ACSM Position Stand: Progression Models in Resistance Training for Healthy Adults (Ratamess et al. 2009, Med Sci Sports Exerc)",
+    "url": "https://sfu.ca/~ryand/kin343/ACSMresistance.pdf"
+   },
+   {
+    "title": "ACSM resistance training guidelines update 2026",
+    "url": "https://acsm.org/resistance-training-guidelines-update/"
+   }
+  ],
+  "thumbnail": {
+   "visual": "the man with an athletic trained build shown twice side by side, side view: on the left at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, on the right seated on a plain unmarked leg press machine with knees bent, the thighs and glutes glowing purple in both, dramatic rim light, wearing his dark green shorts, dark navy-black background",
+   "text": "FREE OR MACHINE?",
+   "chars": [
+    "athlete"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "Do machines build less muscle than free weights? No: muscle growth was a tie (Haugen 2023; Schwanbeck & Chilibeck)",
+    "hook": "Do machines build less muscle than free weights?"
+   },
+   {
+    "angle": "Why can a strong leg press still mean a weak squat? Strength is specific to the tool you test on (Haugen 2023; ACSM 2009)",
+    "hook": "Why can a huge leg press still mean a weak squat?"
+   },
+   {
+    "angle": "[clip] The scorecard: free weights vs machines, the winner for every goal (from The Verdict)",
+    "hook": "Free weights or machines? Here's the winner for every goal."
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Do machines build less muscle than free weights? No: muscle growth was a tie (Haugen 2023; Schwanbeck & Chilibeck)",
+    "scenes": [
+     {
+      "text": "Do machines build less muscle than free weights?",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "less muscle"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.33,
+       0.33,
+       0.08
+      ]
+     },
+     {
+      "text": "No. Your muscles can't tell the difference.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "No"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-side.jpg",
+      "glow": [
+       0.5,
+       0.1,
+       0.12
+      ]
+     },
+     {
+      "text": "A 2023 review pooled 13 studies and over a thousand adults.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "13 studies"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.06,
+       0.1
+      ]
+     },
+     {
+      "text": "Muscle growth? No real difference between the two.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "No difference"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.29,
+       0.14
+      ]
+     },
+     {
+      "text": "One study gave lifters eight weeks of only free weights or only machines.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "eight weeks"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-pushup.jpg",
+      "glow": [
+       0.7,
+       0.48,
+       0.12
+      ]
+     },
+     {
+      "text": "Biceps grew about four percent with free weights. About five with machines.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "biceps"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.33,
+       0.33,
+       0.08
+      ]
+     },
+     {
+      "text": "Thighs? Almost identical in both groups.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "identical"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "Free weights even gave men a bigger hormone spike. It didn't add muscle.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "didn't add"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.5,
+       0.1,
+       0.12
+      ]
+     },
+     {
+      "text": "Your muscle only knows tension and effort. Not the tool in your hand.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "tension"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.29,
+       0.14
+      ]
+     },
+     {
+      "text": "So pick the one that lets you train hard, safely, every week.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "train hard"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-lunge.jpg",
+      "glow": [
+       0.72,
+       0.6,
+       0.12
+      ]
+     },
+     {
+      "text": "Do that, and you will grow.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "will grow"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "subscribe"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Do Machines Build Less Muscle Than Free Weights?",
+     "titles": [
+      "Do Machines Build Less Muscle Than Free Weights?",
+      "Free Weights vs Machines: The Muscle Tie",
+      "Machines Build Muscle Too. Here's Proof"
+     ],
+     "best": 0,
+     "hook_line": "Do machines build less muscle than free weights?",
+     "screen_hook": "Do machines build less muscle?",
+     "hashtags": [
+      "#Shorts",
+      "#MuscleGrowth",
+      "#GymTips",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "Why can a strong leg press still mean a weak squat? Strength is specific to the tool you test on (Haugen 2023; ACSM 2009)",
+    "scenes": [
+     {
+      "text": "Why can a huge leg press still mean a weak squat?",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "weak squat"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "Because strength is a skill. Not just muscle.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "skill"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-side.jpg",
+      "glow": [
+       0.5,
+       0.1,
+       0.12
+      ]
+     },
+     {
+      "text": "Your body gets best at the exact movement it practices.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "exact movement"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "A review of 13 studies checked this.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "13 studies"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.06,
+       0.1
+      ]
+     },
+     {
+      "text": "Tested with free weights? The free-weight group won.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "free-weight"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-lunge.jpg",
+      "glow": [
+       0.72,
+       0.6,
+       0.12
+      ]
+     },
+     {
+      "text": "Tested on machines? The machine group came out ahead.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "machines"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.5,
+       0.55,
+       0.15
+      ]
+     },
+     {
+      "text": "Tested on a neutral device? Basically a tie.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "tie"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.29,
+       0.14
+      ]
+     },
+     {
+      "text": "Same muscles. Different skill.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "different skill"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "So if you want a heavy barbell squat, practice the barbell squat.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "practice"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "If you just want to get stronger for life, either tool will get you there.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "either tool"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     },
+     {
+      "text": "Train for the test you care about.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "the test"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-balance.jpg",
+      "glow": [
+       0.5,
+       0.55,
+       0.15
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "subscribe"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Why Your Leg Press Doesn't Match Your Squat",
+     "titles": [
+      "Why Your Leg Press Doesn't Match Your Squat",
+      "Strength Is a Skill: Free Weights vs Machines",
+      "Big Leg Press, Weak Squat? Here's Why"
+     ],
+     "best": 0,
+     "hook_line": "Why can a huge leg press still mean a weak squat?",
+     "screen_hook": "Big leg press, weak squat?",
+     "hashtags": [
+      "#Shorts",
+      "#StrengthTraining",
+      "#GymTips",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "n": 3,
+    "angle": "[clip] The scorecard: free weights vs machines, the winner for every goal (from The Verdict)",
+    "scenes": [
+     {
+      "text": "Free weights or machines? Here's the winner for every goal.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing ready, the whole body softly glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "every goal"
+      ],
+      "image_from": 71
+     },
+     {
+      "text": "So who wins overall? Let's run the scorecard, round by round.",
+      "visual": "the man with an everyday build on the left and the man with an athletic trained build on the right, side by side, both front view, full body, standing ready, the whole body softly glowing purple in each, both wearing their dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner",
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 71
+     },
+     {
+      "text": "Muscle size: a tie. Your muscles respond to hard sets, not to the kind of equipment.",
+      "visual": "the man with an athletic trained build shown twice side by side, side view: on the left lying on a plain flat bench at the bottom of a dumbbell bench press holding two plain dumbbells, on the right seated on a plain unmarked machine chest press with handles at chest height, the chest glowing purple in both, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 72
+     },
+     {
+      "text": "Strength: you get strongest at the tool you train with. Test with a barbell, train with a barbell.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a barbell back squat with a plain barbell and plain dark plates on his back, the thighs and glutes glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 73
+     },
+     {
+      "text": "Beginners: machines make the first weeks easy. Free weights are worth learning soon after.",
+      "visual": "the man with an everyday build, side view, seated on a plain unmarked machine chest press with handles at chest height, the chest glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 74
+     },
+     {
+      "text": "Balance and stability: free weights, because you control the whole path yourself.",
+      "visual": "the man with an athletic trained build, front view, balancing on one leg with the other knee raised, the standing leg and trunk glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 75
+     },
+     {
+      "text": "Home: free weights, because two dumbbells beat a room full of machines you don't own.",
+      "visual": "the man with an everyday build, front view, standing and holding two plain dumbbells at his sides, the shoulders and forearms glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 76
+     },
+     {
+      "text": "Older adults: machines to start, then mix in both as you get steadier.",
+      "visual": "the man with an everyday build, front view, full body, standing steady, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [],
+      "image_from": 77
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "the man with an everyday build, front view, full body, standing steady, the thighs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "subscribe"
+      ],
+      "image_from": 77
+     }
+    ],
+    "yt": {
+     "title": "Free Weights vs Machines: The Winner for Every Goal",
+     "titles": [
+      "Free Weights vs Machines: The Winner for Every Goal",
+      "Free Weights or Machines? The Scorecard",
+      "Which Wins: Free Weights or Machines?"
+     ],
+     "best": 0,
+     "hook_line": "Free weights or machines? Here's the winner for every goal.",
+     "screen_hook": "Free weights or machines?",
+     "hashtags": [
+      "#Shorts",
+      "#FreeWeights",
+      "#GymTips",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": []
+   }
+  ],
+  "yt": {
+   "title": "Free Weights vs Machines: Which Builds More Muscle?",
+   "titles": [
+    "Free Weights vs Machines: Which Builds More Muscle?",
+    "Free Weights or Machines? The Winner for Every Goal",
+    "Machines Build Muscle Too: Free Weights vs Machines"
+   ],
+   "best": 0,
+   "description_intro": "Free weights or machines: which builds more muscle and strength? We put them head to head on six goals, from muscle size and strength to beginners, balance, home training and older adults, using meta-analyses and randomized trials, and finish with a simple plan that uses both. Educational only, not medical advice.",
+   "tags": [
+    "free weights vs machines",
+    "machines vs free weights",
+    "build muscle",
+    "strength training",
+    "muscle growth",
+    "gym machines",
+    "dumbbells",
+    "barbell squat vs leg press",
+    "beginner gym",
+    "strength training for older adults",
+    "hypertrophy science",
+    "fitness science",
+    "home workout",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#FreeWeights",
+    "#StrengthTraining",
+    "#BodyScience"
+   ],
+   "pinned_comment": "Team free weights or team machines? What does most of your training use right now?",
+   "playlist": "Muscle Science"
+  },
+  "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle filled with soft glowing purple-violet colour, everything else black and white except the dark green shorts, educational fitness illustration, no text, no logos",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85
+  ]
+ }
 }
