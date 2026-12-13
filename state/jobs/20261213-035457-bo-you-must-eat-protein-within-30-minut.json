@@ -18,13 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/85tknJc1uRY/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/yDew93gmz9A/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/SciH7V5RPPY/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save."
+ ],
  "log": [
   "[2026-12-13T03:54:57+00:00] job created for body-decoded: You must eat protein within 30 minutes after a workout (the anabolic window myth) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-13T04:47:00+00:00] using the hand-written production plan 'The 30-Minute Protein Window Is a Myth. Do This Instead' (seed)",
@@ -35,7 +39,15 @@
   "[2026-12-13T05:04:27+00:00] thumbnail ready",
   "[2026-12-13T05:06:09+00:00] Short 1 rendered: 47.6s — Your Protein Shake Can Wait. Here's Why",
   "[2026-12-13T05:08:05+00:00] Short 2 rendered: 53.4s — More Protein Won't Always Build More Muscle",
-  "[2026-12-13T05:09:47+00:00] Short 3 rendered: 53.1s — Is Protein Over 30 Grams Wasted? No"
+  "[2026-12-13T05:09:47+00:00] Short 3 rendered: 53.1s — Is Protein Over 30 Grams Wasted? No",
+  "[2026-12-13T05:09:54+00:00] quality checks passed",
+  "[2026-12-13T05:09:58+00:00] long video uploaded: https://youtu.be/oNome4-Fa1E (public)",
+  "[2026-12-13T05:10:05+00:00] Short 1 uploaded: https://youtube.com/shorts/85tknJc1uRY (public). Related video: manual_required",
+  "[2026-12-13T05:10:05+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/85tknJc1uRY/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save.",
+  "[2026-12-13T05:10:10+00:00] Short 2 uploaded: https://youtube.com/shorts/yDew93gmz9A (public). Related video: manual_required",
+  "[2026-12-13T05:10:10+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/yDew93gmz9A/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save.",
+  "[2026-12-13T05:10:17+00:00] Short 3 uploaded: https://youtube.com/shorts/SciH7V5RPPY (public). Related video: manual_required",
+  "[2026-12-13T05:10:17+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/SciH7V5RPPY/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save."
  ],
  "assets": {
   "shorts": [
@@ -64,7 +76,7 @@
     "title": "Is Protein Over 30 Grams Wasted? No"
    }
   ],
-  "work": "873132972",
+  "work": "873148350",
   "long": {
    "file": "20261213-035457-bo-you-must-eat-protein-within-30-minut-long.mp4",
    "asset": "873131985",
@@ -73,9 +85,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "85tknJc1uRY",
+    "url": "https://youtube.com/shorts/85tknJc1uRY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T05:10:04+00:00",
+    "title": "Your Protein Shake Can Wait. Here's Why",
+    "related": {
+     "status": "manual_required",
+     "short_id": "85tknJc1uRY",
+     "long_id": "oNome4-Fa1E",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/85tknJc1uRY/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgxawBNsajx0g438Yap4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "yDew93gmz9A",
+    "url": "https://youtube.com/shorts/yDew93gmz9A",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T05:10:08+00:00",
+    "title": "More Protein Won't Always Build More Muscle",
+    "related": {
+     "status": "manual_required",
+     "short_id": "yDew93gmz9A",
+     "long_id": "oNome4-Fa1E",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/yDew93gmz9A/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgxG7mUDCAh-qjLJ0aN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "SciH7V5RPPY",
+    "url": "https://youtube.com/shorts/SciH7V5RPPY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T05:10:16+00:00",
+    "title": "Is Protein Over 30 Grams Wasted? No",
+    "related": {
+     "status": "manual_required",
+     "short_id": "SciH7V5RPPY",
+     "long_id": "oNome4-Fa1E",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/SciH7V5RPPY/edit → 'Related video' → choose “The 30-Minute Protein Window Is a Myth. Do This Instead” (https://youtu.be/oNome4-Fa1E) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "Ugw_8bymrbCgLqpTILt4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "oNome4-Fa1E",
+   "url": "https://youtu.be/oNome4-Fa1E",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-13T05:09:58+00:00",
+   "thumbnail": "set",
+   "playlist": "Myths Busted",
+   "comment_id": "Ugz-K6MT2OXouYr6N5x4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-13T05:09:47+00:00",
+ "updated": "2026-12-13T05:10:17+00:00",
  "plan": {
   "title": "The 30-Minute Protein Window Is a Myth. Do This Instead",
   "logline": "Four protein-timing myths busted with the research: the 30-minute anabolic window disappears once total protein is matched, before vs after makes no clear difference, a big protein meal is not wasted, and total daily protein beats timing; plus when timing does matter (fasted training, older adults) and a 4-step daily protein plan.",
@@ -1935,5 +2025,82 @@
    "The Fix: Your Daily Protein Plan"
   ]
  ],
- "thumb_path": "state/jobs/20261213-035457-bo-you-must-eat-protein-within-30-minut/thumb.jpg"
+ "thumb_path": "state/jobs/20261213-035457-bo-you-must-eat-protein-within-30-minut/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-13T05:09:53+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261213-035457-bo-you-must-eat-protein-within-30-minut-long.mp4",
+   "title": "The 30-Minute Protein Window Is a Myth. Do This Instead",
+   "description": "Do you really have to eat protein within 30 minutes of a workout? We bust four protein timing myths with meta-analyses, ISSN position stands and a 100-gram protein study, then show what actually builds muscle: total daily protein, spreading it across meals, your pre-workout meal, and when timing does matter (fasted training, older adults). Educational only, not medical advice.\n\nChapters\n00:00 The 30-Minute Clock\n00:58 Myth 1: Miss 30 Minutes and Your Gains Are Gone\n02:21 Myth 2: The Shake Must Come Right After\n03:39 Myth 3: More Than 30 Grams at Once Is Wasted\n04:54 Myth 4: Timing Beats Total\n06:35 When Timing Does Matter\n08:09 The Fix: Your Daily Protein Plan\n\nSources\n• The effect of protein timing on muscle strength and hypertrophy: a meta-analysis (Schoenfeld, Aragon & Krieger 2013, JISSN) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3879660\n• Nutrient timing revisited: is there a post-exercise anabolic window? (Aragon & Schoenfeld 2013, JISSN) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3577439\n• Pre- versus post-exercise protein intake has similar effects on muscular adaptations (Schoenfeld et al. 2017, PeerJ) — https://peerj.com/articles/2825\n• A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains (Morton et al. 2018, BJSM) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/\n• International Society of Sports Nutrition Position Stand: protein and exercise (Jäger et al. 2017) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5477153\n• International society of sports nutrition position stand: nutrient timing (Kerksick et al. 2017) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5596471\n• Timing and distribution of protein ingestion during prolonged recovery from resistance exercise (Areta et al. 2013, J Physiol) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3650697\n• The anabolic response to protein ingestion during recovery from exercise has no upper limit (Trommelen et al. 2023, Cell Reports Medicine) — https://pmc.ncbi.nlm.nih.gov/articles/PMC10772463/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#Protein #FitnessMyths #BodyScience",
+   "tags": "protein timing, anabolic window, protein after workout, 30 minute protein window, how much protein, protein per meal, protein myths, muscle growth, build muscle, pre workout meal, fasted training, fitness myths, exercise science, sports nutrition, fitness, workout, human body, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261213-035457-bo-you-must-eat-protein-within-30-minut/thumb.jpg",
+   "titles": [
+    "The 30-Minute Protein Window Is a Myth. Do This Instead",
+    "Your Protein Shake Can Wait: 4 Protein Timing Myths Busted",
+    "Stop Rushing Your Protein Shake. Do This for Muscle Instead"
+   ],
+   "pinned_comment": "Did you ever rush a protein shake to beat the 30-minute window? What made you believe it?",
+   "playlist": "Myths Busted"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261213-035457-bo-you-must-eat-protein-within-30-minut-short1.mp4",
+    "title": "Your Protein Shake Can Wait. Here's Why",
+    "description": "Your protein shake can wait. Your muscles don't own a stopwatch.\n\n▶ Full video: The 30-Minute Protein Window Is a Myth. Do This Instead\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Protein #FitnessMyths #BodyScience",
+    "titles": [
+     "Your Protein Shake Can Wait. Here's Why",
+     "The 30-Minute Protein Window Is a Myth",
+     "Protein Within 30 Minutes? You Don't Need To"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The 30-Minute Protein Window Is a Myth. Do This Instead”."
+   },
+   {
+    "n": 2,
+    "file": "20261213-035457-bo-you-must-eat-protein-within-30-minut-short2.mp4",
+    "title": "More Protein Won't Always Build More Muscle",
+    "description": "More protein won't always build more muscle. There's a ceiling.\n\n▶ Full video: The 30-Minute Protein Window Is a Myth. Do This Instead\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Protein #MuscleGrowth #BodyScience",
+    "titles": [
+     "More Protein Won't Always Build More Muscle",
+     "How Much Protein Do You Really Need a Day?",
+     "The Protein Ceiling Nobody Tells You About"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The 30-Minute Protein Window Is a Myth. Do This Instead”."
+   },
+   {
+    "n": 3,
+    "file": "20261213-035457-bo-you-must-eat-protein-within-30-minut-short3.mp4",
+    "title": "Is Protein Over 30 Grams Wasted? No",
+    "description": "Is protein over thirty grams in one meal wasted? No.\n\n▶ Full video: The 30-Minute Protein Window Is a Myth. Do This Instead\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Protein #FitnessMyths #BodyScience",
+    "titles": [
+     "Is Protein Over 30 Grams Wasted? No",
+     "Your Body Can Use More Than 30g of Protein",
+     "100g of Protein at Once: What Really Happened"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The 30-Minute Protein Window Is a Myth. Do This Instead”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
