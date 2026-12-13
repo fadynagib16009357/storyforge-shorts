@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
  "status": "running",
- "stage": "images",
- "progress": 45,
- "detail": "Generating images: 104/104",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-13T03:54:57+00:00] job created for body-decoded: What happens to your body if you sit all day (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-13T04:23:00+00:00] using the hand-written production plan 'Sit All Day and This Happens to Your Body' (seed)",
-  "[2026-12-13T04:23:00+00:00] plan ready: 'Sit All Day and This Happens to Your Body', 6 chapters, 79 scenes, 1450 words, 3 Shorts"
+  "[2026-12-13T04:23:00+00:00] plan ready: 'Sit All Day and This Happens to Your Body', 6 chapters, 79 scenes, 1450 words, 3 Shorts",
+  "[2026-12-13T04:27:26+00:00] 104 images ready",
+  "[2026-12-13T04:29:47+00:00] narration: 9.5 min at speed 1.00, 1450 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "873018823"
+  "work": "873036641"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T04:27:25+00:00",
+ "updated": "2026-12-13T04:29:51+00:00",
  "plan": {
   "title": "Sit All Day and This Happens to Your Body",
   "logline": "A timeline of a sitting-heavy life: what the first hour does to your leg arteries, what one long day does to blood sugar, what two weeks of fewer steps do to insulin, belly fat and fitness, what years of high sitting are linked to, and the simple breaks that fix it.",
@@ -1753,5 +1755,6 @@
    "long_030.jpg",
    "long_040.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
