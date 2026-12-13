@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 10.1-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-13T03:54:59+00:00] using the hand-written production plan 'Free Weights vs Machines: Which Builds More Muscle?' (seed)",
   "[2026-12-13T03:54:59+00:00] plan ready: 'Free Weights vs Machines: Which Builds More Muscle?', 8 chapters, 86 scenes, 1442 words, 3 Shorts",
   "[2026-12-13T04:01:00+00:00] 111 images ready",
-  "[2026-12-13T04:03:49+00:00] narration: 10.1 min at speed 1.00, 1442 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-13T04:03:49+00:00] narration: 10.1 min at speed 1.00, 1442 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-13T04:15:11+00:00] long video rendered in 568s: 1920x1080, 10.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "872963460"
+  "work": "872997823",
+  "long": {
+   "file": "20261213-035457-bo-free-weights-vs-machines-which-build-long.mp4",
+   "asset": "872996536",
+   "sha256": "dce770069de585e7d249d0403aaa162d229ac3c8d764d8ec170636c15d5dcf0a",
+   "duration": 606.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T04:05:43+00:00",
+ "updated": "2026-12-13T04:15:16+00:00",
  "plan": {
   "title": "Free Weights vs Machines: Which Builds More Muscle?",
   "logline": "Free weights and machines go head to head on six goals: muscle size, strength, beginners and safety, balance and stability, home training and older adults. Muscle growth is a tie, strength is specific to the tool you test on, machines make the easiest start, free weights win balance and home training, and the best tool is the one you'll use.",
@@ -1922,5 +1929,39 @@
    "long_066.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Free Weights vs Machines"
+  ],
+  [
+   78.4,
+   "Round One: Muscle Size"
+  ],
+  [
+   165.5,
+   "Round Two: Strength"
+  ],
+  [
+   243.8,
+   "Round Three: Beginners and Safety"
+  ],
+  [
+   338.3,
+   "Round Four: Balance and Stability"
+  ],
+  [
+   406.8,
+   "Round Five: Home and Convenience"
+  ],
+  [
+   448.2,
+   "Round Six: Older Adults"
+  ],
+  [
+   512.3,
+   "The Verdict"
+  ]
+ ]
 }
