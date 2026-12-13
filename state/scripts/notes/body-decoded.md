@@ -22,6 +22,13 @@ below the ~60%+ that YouTube needs before it pushes a Short, and daily same-temp
   framed as what the evidence suggests. Keep "will" only for changes research shows nearly everyone gets.
 - **Description:** always include "Educational only, not medical advice."
 - Long video ending stays "Subscribe to build your body."
+- **Pictures that broke (owner screenshot 2026-12-13, free weights video):** a "barbell back squat" scene came out
+  as a split-stance lunge with the bar floating behind him (not on his back), lettering on the plates, and the purple
+  glow spilled over the shorts as a blob. The image model breaks on equipment and on poses the library doesn't have.
+  Rules until the library has the pose: no barbells, dumbbells, machines or other equipment in long-video scenes
+  (show the bodyweight version or a muscle close-up insert instead, e.g. "bottom of a bodyweight squat" for squat
+  scenes); only poses that exist in assets/characters/anatomy-guy/ (read the README table); request missing poses
+  from Gemini. The glow is on the named muscle only ("only the thigh muscles glow purple, the shorts stay dark green").
 
 The owner did not like the scripts and topics of 2026-12-07 (muscle soreness myths, walking vs running,
 stop exercising). They felt academic and slow. From now on, follow these notes in every style.
