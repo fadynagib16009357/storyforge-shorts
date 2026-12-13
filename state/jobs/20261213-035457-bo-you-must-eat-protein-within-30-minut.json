@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-13T04:47:00+00:00] using the hand-written production plan 'The 30-Minute Protein Window Is a Myth. Do This Instead' (seed)",
   "[2026-12-13T04:47:00+00:00] plan ready: 'The 30-Minute Protein Window Is a Myth. Do This Instead', 7 chapters, 90 scenes, 1342 words, 3 Shorts",
   "[2026-12-13T04:52:33+00:00] 113 images ready",
-  "[2026-12-13T04:54:50+00:00] narration: 9.3 min at speed 1.00, 1342 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-13T04:54:50+00:00] narration: 9.3 min at speed 1.00, 1342 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-13T05:04:20+00:00] long video rendered in 495s: 1920x1080, 9.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "873106767"
+  "work": "873132972",
+  "long": {
+   "file": "20261213-035457-bo-you-must-eat-protein-within-30-minut-long.mp4",
+   "asset": "873131985",
+   "sha256": "4f5bdb7bb9cb0171c776cd03e68f8f6a0e915c0dfdccce163600f3689311559f",
+   "duration": 559.3
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T04:54:55+00:00",
+ "updated": "2026-12-13T05:04:25+00:00",
  "plan": {
   "title": "The 30-Minute Protein Window Is a Myth. Do This Instead",
   "logline": "Four protein-timing myths busted with the research: the 30-minute anabolic window disappears once total protein is matched, before vs after makes no clear difference, a big protein meal is not wasted, and total daily protein beats timing; plus when timing does matter (fasted training, older adults) and a 4-step daily protein plan.",
@@ -1868,5 +1875,35 @@
    "long_046.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The 30-Minute Clock"
+  ],
+  [
+   58.4,
+   "Myth 1: Miss 30 Minutes and Your Gains Are Gone"
+  ],
+  [
+   141.1,
+   "Myth 2: The Shake Must Come Right After"
+  ],
+  [
+   219.6,
+   "Myth 3: More Than 30 Grams at Once Is Wasted"
+  ],
+  [
+   294.7,
+   "Myth 4: Timing Beats Total"
+  ],
+  [
+   395.8,
+   "When Timing Does Matter"
+  ],
+  [
+   489.9,
+   "The Fix: Your Daily Protein Plan"
+  ]
+ ]
 }
