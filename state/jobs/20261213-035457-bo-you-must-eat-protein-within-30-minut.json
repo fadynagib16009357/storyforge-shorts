@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Recording the narration",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,17 @@
   "[2026-12-13T03:54:57+00:00] job created for body-decoded: You must eat protein within 30 minutes after a workout (the anabolic window myth) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-13T04:47:00+00:00] using the hand-written production plan 'The 30-Minute Protein Window Is a Myth. Do This Instead' (seed)",
   "[2026-12-13T04:47:00+00:00] plan ready: 'The 30-Minute Protein Window Is a Myth. Do This Instead', 7 chapters, 90 scenes, 1342 words, 3 Shorts",
-  "[2026-12-13T04:52:33+00:00] 113 images ready"
+  "[2026-12-13T04:52:33+00:00] 113 images ready",
+  "[2026-12-13T04:54:50+00:00] narration: 9.3 min at speed 1.00, 1342 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "873099854"
+  "work": "873106767"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T04:52:36+00:00",
+ "updated": "2026-12-13T04:54:55+00:00",
  "plan": {
   "title": "The 30-Minute Protein Window Is a Myth. Do This Instead",
   "logline": "Four protein-timing myths busted with the research: the 30-minute anabolic window disappears once total protein is matched, before vs after makes no clear difference, a big protein meal is not wasted, and total daily protein beats timing; plus when timing does matter (fasted training, older adults) and a 4-step daily protein plan.",
@@ -1866,5 +1867,6 @@
    "long_019.jpg",
    "long_046.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
