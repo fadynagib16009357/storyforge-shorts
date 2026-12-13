@@ -18,13 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/L--zkjeUoxs/edit → 'Related video' → choose “Sit All Day and This Happens to Your Body” (https://youtu.be/0eIzsjv48VM) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vWMmZLB0KYk/edit → 'Related video' → choose “Sit All Day and This Happens to Your Body” (https://youtu.be/0eIzsjv48VM) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/e0fLCQ0ZpcA/edit → 'Related video' → choose “Sit All Day and This Happens to Your Body” (https://youtu.be/0eIzsjv48VM) → Save."
+ ],
  "log": [
   "[2026-12-13T03:54:57+00:00] job created for body-decoded: What happens to your body if you sit all day (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-13T04:23:00+00:00] using the hand-written production plan 'Sit All Day and This Happens to Your Body' (seed)",
@@ -35,7 +39,15 @@
   "[2026-12-13T04:39:44+00:00] thumbnail ready",
   "[2026-12-13T04:41:22+00:00] Short 1 rendered: 45.5s — Does Your Workout Cancel Out Sitting All Day?",
   "[2026-12-13T04:43:06+00:00] Short 2 rendered: 47.1s — What 2 Weeks of Barely Walking Does to Your Body",
-  "[2026-12-13T04:44:33+00:00] Short 3 rendered: 45.1s — One Hour of Sitting Does This to Your Leg Arteries"
+  "[2026-12-13T04:44:33+00:00] Short 3 rendered: 45.1s — One Hour of Sitting Does This to Your Leg Arteries",
+  "[2026-12-13T04:44:39+00:00] quality checks passed",
+  "[2026-12-13T04:44:43+00:00] long video uploaded: https://youtu.be/0eIzsjv48VM (public)",
+  "[2026-12-13T04:44:50+00:00] Short 1 uploaded: https://youtube.com/shorts/L--zkjeUoxs (public). Related video: manual_required",
+  "[2026-12-13T04:44:50+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/L--zkjeUoxs/edit → 'Related video' → choose “Sit All Day and This Happens to Your Body” (https://youtu.be/0eIzsjv48VM) → Save.",
+  "[2026-12-13T04:44:54+00:00] Short 2 uploaded: https://youtube.com/shorts/vWMmZLB0KYk (public). Related video: manual_required",
+  "[2026-12-13T04:44:54+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vWMmZLB0KYk/edit → 'Related video' → choose “Sit All Day and This Happens to Your Body” (https://youtu.be/0eIzsjv48VM) → Save.",
+  "[2026-12-13T04:44:58+00:00] Short 3 uploaded: https://youtube.com/shorts/e0fLCQ0ZpcA (public). Related video: manual_required",
+  "[2026-12-13T04:44:58+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/e0fLCQ0ZpcA/edit → 'Related video' → choose “Sit All Day and This Happens to Your Body” (https://youtu.be/0eIzsjv48VM) → Save."
  ],
  "assets": {
   "shorts": [
@@ -64,7 +76,7 @@
     "title": "One Hour of Sitting Does This to Your Leg Arteries"
    }
   ],
-  "work": "873065307",
+  "work": "873079041",
   "long": {
    "file": "20261213-035457-bo-what-happens-to-your-body-if-you-sit-long.mp4",
    "asset": "873064598",
@@ -73,9 +85,87 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "L--zkjeUoxs",
+    "url": "https://youtube.com/shorts/L--zkjeUoxs",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T04:44:49+00:00",
+    "title": "Does Your Workout Cancel Out Sitting All Day?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "L--zkjeUoxs",
+     "long_id": "0eIzsjv48VM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/L--zkjeUoxs/edit → 'Related video' → choose “Sit All Day and This Happens to Your Body” (https://youtu.be/0eIzsjv48VM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "UgzmRQSBG7z9JCuL2Z14AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "vWMmZLB0KYk",
+    "url": "https://youtube.com/shorts/vWMmZLB0KYk",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T04:44:52+00:00",
+    "title": "What 2 Weeks of Barely Walking Does to Your Body",
+    "related": {
+     "status": "manual_required",
+     "short_id": "vWMmZLB0KYk",
+     "long_id": "0eIzsjv48VM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vWMmZLB0KYk/edit → 'Related video' → choose “Sit All Day and This Happens to Your Body” (https://youtu.be/0eIzsjv48VM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "Ugya5jBCw8wlRaKVqZ54AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "e0fLCQ0ZpcA",
+    "url": "https://youtube.com/shorts/e0fLCQ0ZpcA",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T04:44:57+00:00",
+    "title": "One Hour of Sitting Does This to Your Leg Arteries",
+    "related": {
+     "status": "manual_required",
+     "short_id": "e0fLCQ0ZpcA",
+     "long_id": "0eIzsjv48VM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/e0fLCQ0ZpcA/edit → 'Related video' → choose “Sit All Day and This Happens to Your Body” (https://youtu.be/0eIzsjv48VM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "Ugy972f78E3wt4gp1cF4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "0eIzsjv48VM",
+   "url": "https://youtu.be/0eIzsjv48VM",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-13T04:44:43+00:00",
+   "thumbnail": "set",
+   "playlist": "What Happens If...",
+   "comment_id": "UgxLCGGNu9Jco--dt-F4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-13T04:44:33+00:00",
+ "updated": "2026-12-13T04:44:58+00:00",
  "plan": {
   "title": "Sit All Day and This Happens to Your Body",
   "logline": "A timeline of a sitting-heavy life: what the first hour does to your leg arteries, what one long day does to blood sugar, what two weeks of fewer steps do to insulin, belly fat and fitness, what years of high sitting are linked to, and the simple breaks that fix it.",
@@ -1819,5 +1909,82 @@
    "The Fix: Break It Up"
   ]
  ],
- "thumb_path": "state/jobs/20261213-035457-bo-what-happens-to-your-body-if-you-sit/thumb.jpg"
+ "thumb_path": "state/jobs/20261213-035457-bo-what-happens-to-your-body-if-you-sit/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-13T04:44:39+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261213-035457-bo-what-happens-to-your-body-if-you-sit-long.mp4",
+   "title": "Sit All Day and This Happens to Your Body",
+   "description": "Does one workout cancel out a day at your desk? Not fully. Here's what sitting still does to your body, from the first hour (leg arteries) to one long day (blood sugar), two weeks of fewer steps (insulin, belly and liver fat, fitness) and years of high sitting, plus the simple breaks that fix it. Educational only, not medical advice.\n\nChapters\n00:00 Sitting All Day\n01:12 The First Hour\n02:34 One Long Day\n04:23 Two Weeks of Fewer Steps\n06:05 Months and Years\n07:46 The Fix: Break It Up\n\nSources\n• Effect of prolonged sitting and breaks in sitting time on endothelial function (Thosar et al. 2015, Med Sci Sports Exerc): Indiana University news release — https://archive.news.indiana.edu/releases/iu/2014/09/slow-walking-sitting-study.shtml\n• Short walking breaks found to reverse negative effects of prolonged sitting (EurekAlert) — https://www.eurekalert.org/news-releases/697782\n• Effect of different walking break strategies on superficial femoral artery endothelial function (Carter et al. 2019, Physiol Rep) — https://pmc.ncbi.nlm.nih.gov/articles/PMC6698486\n• Breaking up prolonged sitting reduces postprandial glucose and insulin responses (Dunstan et al. 2012, Diabetes Care) — https://pmc.ncbi.nlm.nih.gov/articles/PMC3329818\n• A potent physiological method to magnify and sustain soleus oxidative metabolism improves glucose and lipid regulation (Hamilton et al. 2022, iScience) — https://pmc.ncbi.nlm.nih.gov/articles/PMC9404652\n• A 2-wk reduction of ambulatory activity attenuates peripheral insulin sensitivity (Krogh-Madsen et al. 2010, J Appl Physiol) — https://dissem.in/p/21547608/a-2-wk-reduction-of-ambulatory-activity-attenuates-peripheral-insulin-sensitivity\n• Insulin resistance is developed after two weeks of pace reduction in healthy humans (Krogh-Madsen et al., Proc Physiol Soc 2008) — https://www.physoc.org/abstracts/insulin-resistance-is-developed-after-two-weeks-of-pace-reduction-in-healthy-humans/\n• Short-term decreased physical activity with increased sedentary behaviour causes metabolic derangements and altered body composition (Bowden Davies et al. 2018, Diabetologia) — https://link.springer.com/article/10.1007/s00125-018-4603-5\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#DeskJob #SittingAllDay #BodyScience",
+   "tags": "sitting all day, what happens if you sit all day, sitting is the new smoking, desk job health, sedentary lifestyle, prolonged sitting, walking breaks, blood sugar after meals, insulin resistance, soleus push up, 10000 steps, fitness science, what happens to your body, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261213-035457-bo-what-happens-to-your-body-if-you-sit/thumb.jpg",
+   "titles": [
+    "Sit All Day and This Happens to Your Body",
+    "Does Your Workout Cancel Out Sitting All Day?",
+    "Sitting All Day: The First Hour, Two Weeks, and Years Later"
+   ],
+   "pinned_comment": "How many hours a day do you sit, and what's one break you could add tomorrow?",
+   "playlist": "What Happens If..."
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261213-035457-bo-what-happens-to-your-body-if-you-sit-short1.mp4",
+    "title": "Does Your Workout Cancel Out Sitting All Day?",
+    "description": "Does your workout cancel out sitting all day?\n\n▶ Full video: Sit All Day and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Sitting #DeskJob #BodyScience",
+    "titles": [
+     "Does Your Workout Cancel Out Sitting All Day?",
+     "Sitting 8 Hours? This Much Movement Offsets It",
+     "Why One Workout Can't Fix a Day of Sitting"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Sit All Day and This Happens to Your Body”."
+   },
+   {
+    "n": 2,
+    "file": "20261213-035457-bo-what-happens-to-your-body-if-you-sit-short2.mp4",
+    "title": "What 2 Weeks of Barely Walking Does to Your Body",
+    "description": "What do two weeks of barely walking do to you?\n\n▶ Full video: Sit All Day and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Steps #Sitting #BodyScience",
+    "titles": [
+     "What 2 Weeks of Barely Walking Does to Your Body",
+     "Stop Walking for 14 Days and This Happens",
+     "1,500 Steps a Day for 2 Weeks: The Results"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Sit All Day and This Happens to Your Body”."
+   },
+   {
+    "n": 3,
+    "file": "20261213-035457-bo-what-happens-to-your-body-if-you-sit-short3.mp4",
+    "title": "One Hour of Sitting Does This to Your Leg Arteries",
+    "description": "Can one hour of sitting change your leg arteries?\n\n▶ Full video: Sit All Day and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Sitting #Walking #BodyScience",
+    "titles": [
+     "One Hour of Sitting Does This to Your Leg Arteries",
+     "Sitting for an Hour? Your Arteries Notice",
+     "The 5-Minute Walk That Protects Your Legs"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Sit All Day and This Happens to Your Body”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
