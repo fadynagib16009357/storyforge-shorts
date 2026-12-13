@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-13T07:20:02+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.2-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-13T07:20:48+00:00] topic chosen automatically: How McDonald's Monopoly Promotion Was Rigged by an Insider for Years",
   "[2026-12-13T07:27:46+00:00] plan ready: 'How an Insider Rigged the McDonald's Monopoly Game', 7 chapters, 76 scenes, 1349 words, 1 Shorts",
   "[2026-12-13T07:29:44+00:00] 62 images ready",
-  "[2026-12-13T07:35:54+00:00] narration: 12.2 min at speed 1.00, 1349 timed words, voice am_michael (kokoro)"
+  "[2026-12-13T07:35:54+00:00] narration: 12.2 min at speed 1.00, 1349 timed words, voice am_michael (kokoro)",
+  "[2026-12-13T07:51:52+00:00] long video rendered in 877s: 1920x1080, 12.2 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "873581921"
+  "work": "873630112",
+  "long": {
+   "file": "20261213-072002-mo-auto-long.mp4",
+   "asset": "873628175",
+   "sha256": "026f3cf14805b689c49e5833bb262939686c05f32343a33fb8380d83df00f92e",
+   "duration": 734.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T07:37:16+00:00",
+ "updated": "2026-12-13T07:51:56+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The McDonald's Monopoly Heist: How an Insider Stole the Game",
@@ -1290,5 +1297,35 @@
    75
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Golden Illusion"
+  ],
+  [
+   97.9,
+   "The Third-Party Shield"
+  ],
+  [
+   216.2,
+   "The Missing Boardwalks"
+  ],
+  [
+   325.7,
+   "The Unclaimed Reality"
+  ],
+  [
+   432.0,
+   "Collapse of the Scheme"
+  ],
+  [
+   541.8,
+   "Rebuilding the Board"
+  ],
+  [
+   635.4,
+   "The Digital Fortress"
+  ]
+ ]
 }
