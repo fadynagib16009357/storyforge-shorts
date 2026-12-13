@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-13T04:23:00+00:00] using the hand-written production plan 'Sit All Day and This Happens to Your Body' (seed)",
   "[2026-12-13T04:23:00+00:00] plan ready: 'Sit All Day and This Happens to Your Body', 6 chapters, 79 scenes, 1450 words, 3 Shorts",
   "[2026-12-13T04:27:26+00:00] 104 images ready",
-  "[2026-12-13T04:29:47+00:00] narration: 9.5 min at speed 1.00, 1450 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-13T04:29:47+00:00] narration: 9.5 min at speed 1.00, 1450 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-13T04:39:38+00:00] long video rendered in 524s: 1920x1080, 9.5 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "873036641"
+  "work": "873065307",
+  "long": {
+   "file": "20261213-035457-bo-what-happens-to-your-body-if-you-sit-long.mp4",
+   "asset": "873064598",
+   "sha256": "7a465ded6d6884a2fba294b13e4c3e01822f484c6e27a9b742a8c0d6dbae158b",
+   "duration": 569.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T04:29:51+00:00",
+ "updated": "2026-12-13T04:39:42+00:00",
  "plan": {
   "title": "Sit All Day and This Happens to Your Body",
   "logline": "A timeline of a sitting-heavy life: what the first hour does to your leg arteries, what one long day does to blood sugar, what two weeks of fewer steps do to insulin, belly fat and fitness, what years of high sitting are linked to, and the simple breaks that fix it.",
@@ -1756,5 +1763,31 @@
    "long_040.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Sitting All Day"
+  ],
+  [
+   72.6,
+   "The First Hour"
+  ],
+  [
+   154.8,
+   "One Long Day"
+  ],
+  [
+   263.9,
+   "Two Weeks of Fewer Steps"
+  ],
+  [
+   365.9,
+   "Months and Years"
+  ],
+  [
+   466.9,
+   "The Fix: Break It Up"
+  ]
+ ]
 }
