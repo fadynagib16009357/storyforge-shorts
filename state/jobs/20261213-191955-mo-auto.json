@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-13T19:19:55+00:00",
  "status": "running",
- "stage": "images",
- "progress": 45,
- "detail": "Generating images: 64/64",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-13T19:19:55+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-13T19:21:06+00:00] topic chosen automatically: How Red Bull Conquered the World Without Owning a Single Factory",
-  "[2026-12-13T19:27:56+00:00] plan ready: 'How Red Bull Sells Billions Without Owning a Factory', 7 chapters, 73 scenes, 1328 words, 1 Shorts"
+  "[2026-12-13T19:27:56+00:00] plan ready: 'How Red Bull Sells Billions Without Owning a Factory', 7 chapters, 73 scenes, 1328 words, 1 Shorts",
+  "[2026-12-13T19:29:28+00:00] 64 images ready",
+  "[2026-12-13T19:41:35+00:00] narration: 11.4 min at speed 1.15, 1328 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "876053468"
+  "work": "876102858"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T19:29:26+00:00",
+ "updated": "2026-12-13T19:41:38+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Road to World War II: How the Global Order Collapsed",
@@ -1318,5 +1320,6 @@
    70,
    72
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
