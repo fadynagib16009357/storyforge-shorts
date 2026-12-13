@@ -18,21 +18,1736 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-13T03:54:57+00:00",
- "status": "queued",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "status": "running",
+ "stage": "images",
+ "progress": 21,
+ "detail": "Generating images: 24/104",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-13T03:54:57+00:00] job created for body-decoded: What happens to your body if you sit all day (fitness, 10 long min, 3 Shorts, publish=auto)"
+  "[2026-12-13T03:54:57+00:00] job created for body-decoded: What happens to your body if you sit all day (fitness, 10 long min, 3 Shorts, publish=auto)",
+  "[2026-12-13T04:23:00+00:00] using the hand-written production plan 'Sit All Day and This Happens to Your Body' (seed)",
+  "[2026-12-13T04:23:00+00:00] plan ready: 'Sit All Day and This Happens to Your Body', 6 chapters, 79 scenes, 1450 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "873018823"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T03:54:57+00:00"
+ "updated": "2026-12-13T04:24:28+00:00",
+ "plan": {
+  "title": "Sit All Day and This Happens to Your Body",
+  "logline": "A timeline of a sitting-heavy life: what the first hour does to your leg arteries, what one long day does to blood sugar, what two weeks of fewer steps do to insulin, belly fat and fitness, what years of high sitting are linked to, and the simple breaks that fix it.",
+  "source": "Thosar et al. 2015; Dunstan et al. 2012 Diabetes Care; Hamilton et al. 2022 iScience; Krogh-Madsen et al. 2010; Bowden Davies et al. 2018 Diabetologia; Biswas et al. 2015 Ann Intern Med; Ekelund et al. 2016 Lancet; WHO 2020 guidelines",
+  "style_extra": "",
+  "characters": [
+   {
+    "id": "beginner",
+    "name": "The beginner",
+    "look": "young man with an everyday build and a little soft belly, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "athlete",
+    "name": "The trained man",
+    "look": "athletic muscular young man with short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   }
+  ],
+  "char_refs": {
+   "beginner": {
+    "default": "assets/characters/anatomy-guy/average.png",
+    "back": "assets/characters/anatomy-guy/average-back.jpg"
+   },
+   "athlete": {
+    "default": "assets/characters/anatomy-guy/trained.png",
+    "back": "assets/characters/anatomy-guy/trained-back.jpg",
+    "lineup": "assets/characters/anatomy-guy/sheet.png"
+   }
+  },
+  "chapters": [
+   {
+    "title": "Sitting All Day",
+    "scenes": [
+     {
+      "text": "Does one workout cancel out a day of sitting? Usually, no.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Here's the twist. Your body doesn't only care how hard you train. It cares how long you stay still.",
+      "visual": "the man with an everyday build, front view, sitting upright on a plain chair, full body, the thigh and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Sit for hours without moving, and your leg muscles go quiet. Blood flow slows. Blood sugar lingers after meals.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, hands resting on his knees, the calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Do that for weeks, and your body starts storing more fat around your middle and handling sugar worse.",
+      "visual": "the man with an everyday build, front view, standing still, waist up, the belly area glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Do it for years, and big studies link heavy sitting to higher risks of type 2 diabetes, heart disease and early death.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, the heart glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "But here's the real point. Sitting isn't the enemy. Sitting still for hours, with no breaks, is.",
+      "visual": "the man with an everyday build, front view, sitting upright on a plain chair, full body, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "And the fix is smaller than you think. A few minutes of walking. A few calf raises under your desk.",
+      "visual": "the man with an everyday build, side view, standing up from a plain chair, halfway up, the thigh and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "So let's walk through it. The first hour, one long day, two weeks of fewer steps, and the years after that.",
+      "visual": "the man with an everyday build, side view, walking, one foot forward, full body, the leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Quick note before we start. This is educational, not medical advice. If you have a health condition, talk to your doctor.",
+      "visual": "the man with an everyday build, front view, standing calm, full body, no muscle highlighted, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Most of these findings come from small lab tests or long-term observation, so they show direction, not guarantees.",
+      "visual": "the man with an everyday build, front view, sitting upright on a plain chair, full body, the brain glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "The First Hour",
+    "scenes": [
+     {
+      "text": "What happens when you sit down and stay there? Your big leg muscles go nearly silent.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, the thigh and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Standing, your thighs and calves keep working to hold you up. In a chair, the seat does that job for them.",
+      "visual": "the man with an everyday build, side view, standing straight, full body, the thigh and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your hips and knees stay bent. Blood heading back up from your legs gets less help from working muscles.",
+      "visual": "close-up insert drawn in anatomy ink style, bent leg with the leg blood vessels glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Researchers at Indiana University tested what that does to the main artery in your leg.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, the main leg artery along the thigh glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Eleven healthy young men sat for three hours. Normal weight. No disease. Just sitting still.",
+      "visual": "the man with an everyday build, front view, sitting upright on a plain chair, full body, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "tick"
+     },
+     {
+      "text": "Every hour, the team checked how well the leg artery could widen. That's a key sign of healthy blood vessels.",
+      "visual": "close-up insert drawn in anatomy ink style, the thigh artery wall glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "After just one hour of sitting, that ability dropped by as much as fifty percent.",
+      "visual": "close-up insert drawn in anatomy ink style, a narrowed thigh artery, its wall dimly glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Then a second trial. Same men, same three hours, plus three short walks.",
+      "visual": "the man with an everyday build, side view, standing up from a plain chair, the thigh and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Five minutes on a treadmill at an easy two miles per hour.",
+      "visual": "the man with an everyday build, side view, walking slowly, one foot forward, full body, the calf and thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "With those walks, the artery's function didn't drop. It stayed right where it started.",
+      "visual": "close-up insert drawn in anatomy ink style, a wide open thigh artery, its wall brightly glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Fifteen minutes of easy walking, spread across three hours. That was enough to protect the artery.",
+      "visual": "the man with an everyday build, side view, walking, full body, the leg arteries and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "These were healthy young men in a lab, so it shows how fast your blood vessels respond. Fast is the point.",
+      "visual": "the man with an everyday build, front view, standing still, full body, the heart and leg arteries glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your legs notice stillness long before your back starts to ache. The first hour already counts.",
+      "visual": "the man with an everyday build, back view, sitting upright on a plain chair, full body, the lower back and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "One Long Day",
+    "scenes": [
+     {
+      "text": "Now stretch that hour into a full workday. Breakfast, desk, lunch, desk, couch. What happens to your blood sugar?",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, leaning back, the belly area glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "After you eat, sugar enters your blood. Your muscles are one of the main places that pull it back out.",
+      "visual": "close-up insert drawn in anatomy ink style, thigh muscle fibres soaking up sugar, the fibres glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Working muscles take up more sugar. Still muscles take up less, so sugar and insulin stay high for longer.",
+      "visual": "close-up insert drawn in anatomy ink style, still thigh muscle fibres, only a few fibres dimly glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A 2012 study in Diabetes Care tested this in nineteen adults who were carrying extra weight.",
+      "visual": "the man with an everyday build, front view, sitting upright on a plain chair, full body, the belly area and thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "They sat for seven hours on three separate days and had the same sugary test drink each time.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, the stomach glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "tick"
+     },
+     {
+      "text": "Day one, they just sat. Day two, every twenty minutes, they got up and walked slowly for two minutes.",
+      "visual": "the man with an everyday build, side view, walking slowly, full body, the calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Day three, the same two-minute breaks every twenty minutes, but at a brisk, moderate pace.",
+      "visual": "the man with an everyday build, side view, walking briskly, one foot forward, full body, the thigh and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Light walking breaks cut the blood sugar rise after the drink by about 24 percent. Brisk breaks cut it by about 30.",
+      "visual": "Light walking breaks cut the blood sugar rise after the drink by about 24 percent. Brisk breaks cut it by about 30.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Light walk breaks",
+        "Brisk walk breaks"
+       ],
+       "values": [
+        24.1,
+        29.6
+       ],
+       "title": "Smaller blood sugar rise vs sitting",
+       "unit": "%",
+       "source": "Dunstan et al. 2012, Diabetes Care"
+      }
+     },
+     {
+      "text": "Insulin, the hormone that moves sugar into your cells, dropped by about 23 percent with either kind of break.",
+      "visual": "close-up insert drawn in anatomy ink style, the pancreas glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Two minutes. Every twenty minutes. Easy walking was enough. On the very same day.",
+      "visual": "the man with an everyday build, front view, standing up beside a plain chair, full body, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Why does that matter? Big sugar and insulin spikes, day after day, are linked to how insulin resistance builds up.",
+      "visual": "close-up insert drawn in anatomy ink style, the liver and pancreas glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Now meet a small muscle with a big job. The soleus, the deep calf muscle under your bigger calf.",
+      "visual": "close-up insert drawn in anatomy ink style, the lower leg with the deep soleus calf muscle glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "In a 2022 lab study, people did seated soleus push-ups. Toes on the floor, heels up, heels down, while sitting.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, heels lifted, toes on the floor, the soleus calf muscle glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Done on and off for hours, it cut the blood sugar rise after a glucose drink by about 52 percent.",
+      "visual": "close-up insert drawn in anatomy ink style, the soleus calf muscle brightly glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Small study, with coaching to get the movement right. But it shows your calves can work for you, even in a chair.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, heels lifted, the calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Two Weeks of Fewer Steps",
+    "scenes": [
+     {
+      "text": "What if it isn't one day? What happens if you cut your steps for two whole weeks?",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, slumped slightly, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Danish researchers asked ten healthy young men to do exactly that. Normal life, just far less walking.",
+      "visual": "the man with an everyday build, front view, standing still, full body, the leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Their daily steps fell from about ten and a half thousand to about thirteen hundred. Same food. Just more sitting.",
+      "visual": "Their daily steps fell from about ten and a half thousand to about thirteen hundred. Same food. Just more sitting.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Before",
+        "Two weeks"
+       ],
+       "values": [
+        10501.0,
+        1344.0
+       ],
+       "title": "Daily steps in the two-week test",
+       "unit": "steps",
+       "source": "Krogh-Madsen et al. 2010, J Appl Physiol"
+      }
+     },
+     {
+      "text": "After two weeks, their bodies responded to insulin about 17 percent less well. Clearing sugar got harder.",
+      "visual": "close-up insert drawn in anatomy ink style, thigh muscle fibres, only a few fibres dimly glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Their fitness dropped too. Maximum oxygen uptake, the size of your heart and lung engine, fell by 7 percent.",
+      "visual": "the man with an everyday build, side view, standing still, upper body, the heart and lungs glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "And the muscle in their legs shrank a little. In two weeks. From walking less, not from skipping the gym.",
+      "visual": "the man with an everyday build, side view, standing still, full body, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_down",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "A 2018 study repeated the idea with forty-five active adults who normally walked over ten thousand steps a day.",
+      "visual": "the man with an everyday build, side view, walking, full body, the leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "They dropped to around fifteen hundred steps a day for fourteen days. That's a cut of about 80 percent.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, the leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Insulin sensitivity fell. Total body fat went up. And fat around the belly rose faster than fat overall.",
+      "visual": "the man with an everyday build, front view, standing still, waist up, the belly fat area glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Liver fat crept up. Leg muscle dropped. Fitness fell. All of it inside two weeks.",
+      "visual": "close-up insert drawn in anatomy ink style, the liver glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "People with a parent or sibling with type 2 diabetes gained even more belly fat than the others.",
+      "visual": "the man with an everyday build, front view, standing still, waist up, the belly fat area glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now the good news. When they went back to normal walking for fourteen days, almost everything returned to where it started.",
+      "visual": "the man with an everyday build, side view, walking, one foot forward, full body, the thigh and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "That's the lesson. Your body adapts to what you do most, in both directions, and it adapts fast.",
+      "visual": "the man with an everyday build, front view, standing tall, full body, the leg muscles and heart glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your legs aren't lazy. They're just very good at learning the job you give them. Right now, that job is sitting.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Months and Years",
+    "scenes": [
+     {
+      "text": "So what do months and years of sitting most of the day add up to? For that, we leave the lab.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, leaning back, the heart glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "drone"
+     },
+     {
+      "text": "A 2015 review in the Annals of Internal Medicine pooled forty-one studies on sitting time and health.",
+      "visual": "the man with an everyday build, front view, sitting upright on a plain chair, full body, the heart and belly area glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Even after accounting for exercise, more sitting time was linked to about a 24 percent higher risk of dying early.",
+      "visual": "close-up insert drawn in anatomy ink style, the heart glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "It was also linked to more heart disease and cancer. But the strongest link was with type 2 diabetes.",
+      "visual": "close-up insert drawn in anatomy ink style, the pancreas and liver glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "The people who sat the most had about a 91 percent higher risk of type 2 diabetes. Close to double.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, the pancreas glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "These are observational studies. They show links, not proof that the chair itself caused every case.",
+      "visual": "the man with an everyday build, front view, sitting upright on a plain chair, full body, no muscle highlighted, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now, what most people miss. Can exercise wipe out the risk? A 2016 analysis in The Lancet asked exactly that.",
+      "visual": "the man with an everyday build, side view, walking briskly, full body, the leg muscles and heart glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "It combined sixteen studies and more than one million adults, mostly aged forty-five and over.",
+      "visual": "the man with an everyday build, front view, standing still, full body, the heart glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The highest risk was in the least active people. They were 28 to 59 percent more likely to die early than the most active.",
+      "visual": "the man with an everyday build, side view, sitting upright on a plain chair, full body, slumped slightly, the heart glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "But people who did about 60 to 75 minutes of moderate activity a day showed no extra risk, even sitting over eight hours.",
+      "visual": "the man with an everyday build, side view, walking briskly, one foot forward, full body, the thigh and calf muscles and heart glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Moderate means a brisk walk around three and a half miles per hour, or cycling around ten.",
+      "visual": "the man with an everyday build, side view, walking briskly, full body, the calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Here's the catch. Up to three in four people in those studies never reached that level.",
+      "visual": "the man with an everyday build, front view, sitting upright on a plain chair, full body, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "So a thirty-minute workout is great. On its own, it doesn't fully cancel ten hours in a chair. The rest of your day matters too.",
+      "visual": "the man with an everyday build, side view, standing up from a plain chair, full body, the thigh and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "The Fix: Break It Up",
+    "scenes": [
+     {
+      "text": "So how do you fix a sitting day without quitting your job? You don't need a gym. You need breaks.",
+      "visual": "the man with an everyday build, side view, standing up from a plain chair, full body, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The World Health Organization says adults should limit sitting time, and swapping it for movement of any intensity, even light, brings benefits.",
+      "visual": "the man with an everyday build, front view, standing calm, full body, the leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Step one. Every twenty to thirty minutes, stand up and walk for two to five minutes. Refill your water. Take calls standing.",
+      "visual": "the man with an everyday build, side view, walking slowly, full body, the calf and thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Step two. At your desk, do calf raises and seated soleus push-ups. Heels up, heels down, slow and steady.",
+      "visual": "the man with an everyday build, side view, standing calf raise, up on his toes, full body, the calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Step three. Take a short walk after meals. That's when working muscles help most with the sugar from your food.",
+      "visual": "the man with an everyday build, side view, walking, one foot forward, full body, the thigh muscles and belly area glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Step four. Build toward the WHO target of 150 to 300 minutes of moderate activity a week.",
+      "visual": "the man with an everyday build, side view, walking briskly, full body, the heart and leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And two days a week, train your muscles. Squats, push-ups, lunges. Muscle is one of your body's biggest sugar stores.",
+      "visual": "the man with an athletic trained build, side view, at the bottom of a bodyweight squat, full body, the thigh and glute muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "If you sit a lot, aim higher. The WHO says going beyond the minimum helps cut the harm of heavy sitting.",
+      "visual": "the man with an athletic trained build, front view, standing tall, full body, the heart and leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "How much each step helps depends on you: training history, nutrition, intensity, genetics, sleep and recovery.",
+      "visual": "the man with an everyday build, front view, standing calm, full body, no muscle highlighted, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But the direction is clear. Break up your sitting, and your blood sugar after meals will rise less.",
+      "visual": "close-up insert drawn in anatomy ink style, the pancreas and thigh muscle fibres brightly glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Walk more for a couple of weeks, and the changes from sitting can turn around, just like in that 2018 study.",
+      "visual": "the man with an everyday build, side view, walking, one foot forward, full body, the thigh and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "So, does one workout cancel out a day of sitting? Not fully. Your workout plus your breaks is what works.",
+      "visual": "the man with an everyday build, front view, standing beside a plain chair, full body, the thigh and calf muscles and heart glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Get up. Walk for two minutes. Your legs have been waiting all day for the call.",
+      "visual": "the man with an everyday build, side view, walking away from a plain chair, full body, the leg muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the man with an athletic trained build, front view, standing tall, full body, the whole body softly glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "riser"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: What happens to your body if you sit all day (first hour, one long day, two weeks of fewer steps, months and years, the fix). Educational, not medical advice.\n1) Thosar SS, Bielko SL, Mather KJ, Johnston JD, Wallace JP. Effect of prolonged sitting and breaks in sitting time on endothelial function. Med Sci Sports Exerc 2015 (Indiana University). Per Indiana University news release (Sept 2014) and EurekAlert release: 11 non-obese, healthy men aged 20-35, two randomized trials of three hours sitting each. Sitting trial: sat 3 hours without moving legs. Walking trial: 5 minutes of treadmill walking at 2 mph at the 30-minute, 1.5-hour and 2.5-hour marks (3 walks = 15 minutes in total). Femoral (superficial femoral) artery flow-mediated dilation measured at baseline and 1, 2, 3 h. FMD impaired 'by as much as 50 percent after just one hour' of sitting; in the walking trial arterial function did not drop over the three hours. Also confirmed in Carter et al. 2019 Physiol Rep (PMC6698486): Thosar 2015 showed interrupting 3 h of sitting with three 5-minute walking bouts prevented the decrease in superficial femoral artery endothelial function. Healthy young men in a lab: acute response only.\n2) Dunstan DW et al. Breaking up prolonged sitting reduces postprandial glucose and insulin responses. Diabetes Care 2012;35(5):976-983 (PMC3329818). 19 overweight/obese adults (aged 45-65, mean BMI 31.2) completed; three conditions on separate days: uninterrupted sitting; sitting with 2-minute bouts of light-intensity walking (3.2 km/h) every 20 minutes; sitting with 2-minute bouts of moderate-intensity walking (5.8-6.4 km/h) every 20 minutes. Sat 2 hours before a standardized test drink then 5 hours after (7 hours total). Glucose 5-h incremental AUC: sitting 6.9; light breaks 5.2 (24.1% lower); moderate breaks 4.9 (29.6% lower). Insulin iAUC: sitting 828.6; light 633.6; moderate 637.6, both about 23% lower. Script says 'about 24 percent' and 'about 30' percent; chart values 24.1 and 29.6.\n3) Hamilton MT, Hamilton DG, Zderic TW. A potent physiological method to magnify and sustain soleus oxidative metabolism improves glucose and lipid regulation. iScience 2022;25(9):104869 (PMC9404652). Seated 'soleus push-up' (heel raise with toes on floor, sitting). 25 volunteers across two experiments; 10-15 per condition. On the SPU day participants did 270 minutes of contractions while sitting (never inactive more than 4 minutes). Postprandial glucose excursion after a 75 g glucose drink about 52% lower; insulin about 60% lower at the higher level. Participants were coached with EMG feedback; small, acute lab study; not a long-term trial.\n4) Krogh-Madsen R, Thyfault JP, Broholm C, et al. A 2-wk reduction of ambulatory activity attenuates peripheral insulin sensitivity. J Appl Physiol 2010;108:1034-1040 (abstract via dissem.in; earlier conference abstract Proc Physiol Soc 2008 C51). Ten healthy young men reduced daily steps from 10501 (about 10,501, +/-808) to 1344 (about 1,344, +/-33) for two weeks. Glucose infusion rate during clamp fell 17% (reduced peripheral insulin sensitivity); VO2max fell 7%; leg lean mass decreased (conference abstract: fat-free mass -1.2 kg). Chart values 10501 and 1344. Script rounds to 'about ten and a half thousand' and 'about thirteen hundred'.\n5) Bowden Davies KA, Sprung VS, Norman JA, et al. Short-term decreased physical activity with increased sedentary behaviour causes metabolic derangements and altered body composition: effects in individuals with and without a first-degree relative with type 2 diabetes. Diabetologia 2018;61:1282-1294. 45 habitually active adults (>10,000 steps/day; 16 with a first-degree relative with type 2 diabetes, 29 without), 14 days of step reduction to about 1,500 steps/day (steps fell by 10,285/day, an 81% reduction, 'about 80 percent'), then 14 days of resumed activity. During reduction: whole-body and muscle insulin sensitivity declined; total body fat +0.9%, android (central) fat +1.7%; liver fat +0.7% (increased); lower-limb lean mass fell (total lean mass -0.3 kg); VO2peak declined. FDR+ve gained 1.5% more android fat than FDR-ve. After 14 days of resumed activity all measures returned to baseline ('almost everything'; exception: FDR+ve kept lower muscle insulin sensitivity).\n6) Biswas A, Oh PI, Faulkner GE, et al. Sedentary time and its association with risk for disease incidence, mortality, and hospitalization in adults: a systematic review and meta-analysis. Ann Intern Med 2015;162:123-132 (results as quoted by AJMC, April 2015). 47 studies met criteria, meta-analyses on 41. After adjusting for physical activity, prolonged sitting associated with: all-cause mortality HR 1.240 ('about 24 percent higher'); CVD mortality HR 1.179; CVD incidence HR 1.143; cancer mortality HR 1.173; cancer incidence HR 1.130; type 2 diabetes HR 1.910 ('about 91 percent higher', 'close to double'). Observational: association, not causation.\n7) Ekelund U, Steene-Johannessen J, Brown WJ, et al. Does physical activity attenuate, or even eliminate, the detrimental association of sitting time with mortality? A harmonised meta-analysis of data from more than 1 million men and women. Lancet 2016;388:1302-1310. Per University of Cambridge news release: 16 studies, more than one million men and women, mainly aged 45 and over. 60 to 75 minutes of moderate-intensity activity per day appeared to eliminate the increased risk of early death associated with sitting more than eight hours a day. Physically inactive people had a 28% to 59% higher risk of early death than the most active quartile (bottom quartile under 5 minutes a day, top quartile over 60 minutes). Up to three in four people did not reach 60 to 75 minutes. Moderate examples: walking at 3.5 miles per hour, cycling at 10 miles per hour. Observational.\n8) Bull FC, Al-Ansari SS, Biddle S, et al. World Health Organization 2020 guidelines on physical activity and sedentary behaviour. Br J Sports Med 2020;54:1451-1462 (PMC7719906). Adults 18-64: at least 150-300 minutes of moderate-intensity aerobic activity a week (or 75-150 vigorous); muscle-strengthening involving all major muscle groups on 2 or more days a week; adults should limit the amount of time spent being sedentary; replacing sedentary time with physical activity of any intensity (including light) provides health benefits; to help reduce the detrimental effects of high sedentary behaviour, adults should aim to do more than the recommended levels of moderate-to-vigorous activity.\nScript practical advice (stand every 20-30 minutes, walk 2-5 minutes, calf raises/soleus push-ups, walk after meals) is drawn from the break protocols above (Dunstan: 2 min every 20 min; Thosar: 5 min walks) and WHO, presented as practical suggestions, not a tested prescription. Not used: Olsen et al. 2008 JAMA (could not open the abstract to verify its numbers).\n",
+  "sources": [
+   {
+    "title": "Effect of prolonged sitting and breaks in sitting time on endothelial function (Thosar et al. 2015, Med Sci Sports Exerc): Indiana University news release",
+    "url": "https://archive.news.indiana.edu/releases/iu/2014/09/slow-walking-sitting-study.shtml"
+   },
+   {
+    "title": "Short walking breaks found to reverse negative effects of prolonged sitting (EurekAlert)",
+    "url": "https://www.eurekalert.org/news-releases/697782"
+   },
+   {
+    "title": "Effect of different walking break strategies on superficial femoral artery endothelial function (Carter et al. 2019, Physiol Rep)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6698486"
+   },
+   {
+    "title": "Breaking up prolonged sitting reduces postprandial glucose and insulin responses (Dunstan et al. 2012, Diabetes Care)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3329818"
+   },
+   {
+    "title": "A potent physiological method to magnify and sustain soleus oxidative metabolism improves glucose and lipid regulation (Hamilton et al. 2022, iScience)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9404652"
+   },
+   {
+    "title": "A 2-wk reduction of ambulatory activity attenuates peripheral insulin sensitivity (Krogh-Madsen et al. 2010, J Appl Physiol)",
+    "url": "https://dissem.in/p/21547608/a-2-wk-reduction-of-ambulatory-activity-attenuates-peripheral-insulin-sensitivity"
+   },
+   {
+    "title": "Insulin resistance is developed after two weeks of pace reduction in healthy humans (Krogh-Madsen et al., Proc Physiol Soc 2008)",
+    "url": "https://www.physoc.org/abstracts/insulin-resistance-is-developed-after-two-weeks-of-pace-reduction-in-healthy-humans/"
+   },
+   {
+    "title": "Short-term decreased physical activity with increased sedentary behaviour causes metabolic derangements and altered body composition (Bowden Davies et al. 2018, Diabetologia)",
+    "url": "https://link.springer.com/article/10.1007/s00125-018-4603-5"
+   },
+   {
+    "title": "Sedentary time and its association with risk for disease incidence, mortality, and hospitalization in adults (Biswas et al. 2015, Ann Intern Med), results as reported by AJMC",
+    "url": "https://www.ajmc.com/journals/evidence-based-diabetes-management/2015/april-2015/a-look-at-the-unhealthiness-of-sitting-and-a-call-for-more-research-on-its-effects"
+   },
+   {
+    "title": "An hour of moderate exercise a day enough to counter health risks from prolonged sitting (University of Cambridge, on Ekelund et al. 2016, The Lancet)",
+    "url": "https://www.cam.ac.uk/research/news/an-hour-of-moderate-exercise-a-day-enough-to-counter-health-risks-from-prolonged-sitting"
+   },
+   {
+    "title": "World Health Organization 2020 guidelines on physical activity and sedentary behaviour (Bull et al. 2020, Br J Sports Med)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/7719906/"
+   }
+  ],
+  "thumbnail": {
+   "visual": "the man with an everyday build, side view, full body, sitting slumped on a plain chair, the thigh muscles, calves and heart glowing purple, dramatic rim light, wearing his dark green shorts, dark navy-black background",
+   "text": "SITTING ALL DAY",
+   "chars": [
+    "beginner"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "A workout doesn't fully cancel a day of sitting: Ekelund 2016 (over 1 million adults), 60-75 minutes of moderate activity a day offset the risk",
+    "hook": "Does your workout cancel out sitting all day?"
+   },
+   {
+    "angle": "Two weeks of very few steps: insulin sensitivity falls, belly and liver fat rise, leg muscle drops, and it reverses when you walk again (Bowden Davies 2018, Krogh-Madsen 2010)",
+    "hook": "What do two weeks of barely walking do to you?"
+   },
+   {
+    "angle": "[clip] One hour of sitting cut leg artery function by up to 50 percent; three 5-minute walks prevented it (Thosar 2015), from The First Hour chapter",
+    "hook": "Can one hour of sitting change your leg arteries?"
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "A workout doesn't fully cancel a day of sitting: Ekelund 2016 (over 1 million adults), 60-75 minutes of moderate activity a day offset the risk",
+    "scenes": [
+     {
+      "text": "Does your workout cancel out sitting all day?",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "workout"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.62,
+       0.15
+      ]
+     },
+     {
+      "text": "Not fully. Not on its own.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "Not fully"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.62,
+       0.15
+      ]
+     },
+     {
+      "text": "Over one million adults. Sixteen studies. One big question.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "one million"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.52,
+       0.3,
+       0.08
+      ]
+     },
+     {
+      "text": "Least active people? Up to 59 percent more likely to die early.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "beat": "build",
+      "emphasis": [
+       "59 percent"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-tired.jpg",
+      "glow": [
+       0.52,
+       0.3,
+       0.08
+      ]
+     },
+     {
+      "text": "But people moving 60 to 75 minutes a day showed no extra risk.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "60 to 75"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "glow": [
+       0.5,
+       0.65,
+       0.18
+      ]
+     },
+     {
+      "text": "Even sitting over eight hours.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "eight hours"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.5,
+       0.6,
+       0.14
+      ]
+     },
+     {
+      "text": "Moderate counts. A brisk walk. An easy bike ride.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "brisk walk"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "glow": [
+       0.5,
+       0.75,
+       0.15
+      ]
+     },
+     {
+      "text": "The catch? Up to three in four people never got there.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "three in four"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.45,
+       0.12
+      ]
+     },
+     {
+      "text": "So a short workout is great. Breaking up your sitting adds to it.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Breaking up"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.45,
+       0.6,
+       0.16
+      ]
+     },
+     {
+      "text": "Stand up every half hour. Walk two minutes.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "two minutes"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.5,
+       0.82,
+       0.1
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "subscribe"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Does Your Workout Cancel Out Sitting All Day?",
+     "titles": [
+      "Does Your Workout Cancel Out Sitting All Day?",
+      "Sitting 8 Hours? This Much Movement Offsets It",
+      "Why One Workout Can't Fix a Day of Sitting"
+     ],
+     "best": 0,
+     "hook_line": "Does your workout cancel out sitting all day?",
+     "screen_hook": "Does exercise cancel sitting?",
+     "hashtags": [
+      "#Shorts",
+      "#Sitting",
+      "#DeskJob",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "Two weeks of very few steps: insulin sensitivity falls, belly and liver fat rise, leg muscle drops, and it reverses when you walk again (Bowden Davies 2018, Krogh-Madsen 2010)",
+    "scenes": [
+     {
+      "text": "What do two weeks of barely walking do to you?",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "two weeks"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.52,
+       0.45,
+       0.12
+      ],
+      "day": "Day 1"
+     },
+     {
+      "text": "More than you'd guess. And fast.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "fast"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.45,
+       0.12
+      ]
+     },
+     {
+      "text": "Active adults. Over ten thousand steps a day.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "ten thousand"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "glow": [
+       0.5,
+       0.7,
+       0.16
+      ]
+     },
+     {
+      "text": "Then just fifteen hundred steps. For fourteen days.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "tick",
+      "beat": "build",
+      "emphasis": [
+       "fifteen hundred"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.5,
+       0.6,
+       0.14
+      ]
+     },
+     {
+      "text": "Their muscles handled sugar worse.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "sugar"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.62,
+       0.15
+      ]
+     },
+     {
+      "text": "Belly fat went up. Liver fat crept up.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Belly fat"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average.png",
+      "glow": [
+       0.5,
+       0.45,
+       0.12
+      ]
+     },
+     {
+      "text": "Leg muscle shrank. Fitness dropped.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Leg muscle"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-tired.jpg",
+      "glow": [
+       0.5,
+       0.6,
+       0.15
+      ]
+     },
+     {
+      "text": "Family history of diabetes? Even more belly fat.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Even more"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-side.jpg",
+      "glow": [
+       0.52,
+       0.45,
+       0.12
+      ],
+      "day": "Day 14"
+     },
+     {
+      "text": "Now the good part. They started walking again.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "chime",
+      "beat": "build",
+      "emphasis": [
+       "walking again"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "glow": [
+       0.5,
+       0.72,
+       0.16
+      ]
+     },
+     {
+      "text": "Fourteen days later, almost everything was back to normal.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "back to normal"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.5,
+       0.2
+      ],
+      "day": "Day 28"
+     },
+     {
+      "text": "Your body adapts to what you do most. Both ways.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "Both ways"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-side.jpg",
+      "glow": [
+       0.5,
+       0.6,
+       0.16
+      ]
+     },
+     {
+      "text": "So move today. Your legs keep the score.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "move today"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/fit-jog.jpg",
+      "glow": [
+       0.5,
+       0.75,
+       0.15
+      ]
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "subscribe"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     }
+    ],
+    "yt": {
+     "title": "What 2 Weeks of Barely Walking Does to Your Body",
+     "titles": [
+      "What 2 Weeks of Barely Walking Does to Your Body",
+      "Stop Walking for 14 Days and This Happens",
+      "1,500 Steps a Day for 2 Weeks: The Results"
+     ],
+     "best": 0,
+     "hook_line": "What do two weeks of barely walking do to you?",
+     "screen_hook": "What does 2 weeks sitting do?",
+     "hashtags": [
+      "#Shorts",
+      "#Steps",
+      "#Sitting",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "n": 3,
+    "angle": "[clip] One hour of sitting cut leg artery function by up to 50 percent; three 5-minute walks prevented it (Thosar 2015), from The First Hour chapter",
+    "scenes": [
+     {
+      "text": "Can one hour of sitting change your leg arteries?",
+      "visual": "the man with an everyday build, front view, sitting upright on a plain chair, full body, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "one hour"
+      ],
+      "image_from": 14
+     },
+     {
+      "text": "Eleven healthy young men sat for three hours. Normal weight. No disease. Just sitting still.",
+      "visual": "the man with an everyday build, front view, sitting upright on a plain chair, full body, the thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "tick",
+      "beat": "build",
+      "emphasis": [
+       "three hours"
+      ],
+      "image_from": 14
+     },
+     {
+      "text": "Every hour, the team checked how well the leg artery could widen. That's a key sign of healthy blood vessels.",
+      "visual": "close-up insert drawn in anatomy ink style, the thigh artery wall glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "widen"
+      ],
+      "image_from": 15
+     },
+     {
+      "text": "After just one hour of sitting, that ability dropped by as much as fifty percent.",
+      "visual": "close-up insert drawn in anatomy ink style, a narrowed thigh artery, its wall dimly glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "beat": "twist",
+      "emphasis": [
+       "fifty percent"
+      ],
+      "image_from": 16
+     },
+     {
+      "text": "Then a second trial. Same men, same three hours, plus three short walks.",
+      "visual": "the man with an everyday build, side view, standing up from a plain chair, the thigh and calf muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "whoosh",
+      "beat": "build",
+      "emphasis": [
+       "three short walks"
+      ],
+      "image_from": 17
+     },
+     {
+      "text": "Five minutes on a treadmill at an easy two miles per hour.",
+      "visual": "the man with an everyday build, side view, walking slowly, one foot forward, full body, the calf and thigh muscles glowing purple, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "footsteps",
+      "beat": "build",
+      "emphasis": [
+       "Five minutes"
+      ],
+      "image_from": 18
+     },
+     {
+      "text": "With those walks, the artery's function didn't drop. It stayed right where it started.",
+      "visual": "close-up insert drawn in anatomy ink style, a wide open thigh artery, its wall brightly glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "didn't drop"
+      ],
+      "image_from": 19
+     },
+     {
+      "text": "Go watch the whole video, and subscribe to build your body.",
+      "visual": "close-up insert drawn in anatomy ink style, a wide open thigh artery, its wall brightly glowing purple, dark navy-black background",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "subscribe"
+      ],
+      "image_from": 19
+     }
+    ],
+    "yt": {
+     "title": "One Hour of Sitting Does This to Your Leg Arteries",
+     "titles": [
+      "One Hour of Sitting Does This to Your Leg Arteries",
+      "Sitting for an Hour? Your Arteries Notice",
+      "The 5-Minute Walk That Protects Your Legs"
+     ],
+     "best": 0,
+     "hook_line": "Can one hour of sitting change your leg arteries?",
+     "screen_hook": "Does sitting hurt your arteries?",
+     "hashtags": [
+      "#Shorts",
+      "#Sitting",
+      "#Walking",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": []
+   }
+  ],
+  "yt": {
+   "title": "Sit All Day and This Happens to Your Body",
+   "titles": [
+    "Sit All Day and This Happens to Your Body",
+    "Does Your Workout Cancel Out Sitting All Day?",
+    "Sitting All Day: The First Hour, Two Weeks, and Years Later"
+   ],
+   "best": 0,
+   "description_intro": "Does one workout cancel out a day at your desk? Not fully. Here's what sitting still does to your body, from the first hour (leg arteries) to one long day (blood sugar), two weeks of fewer steps (insulin, belly and liver fat, fitness) and years of high sitting, plus the simple breaks that fix it. Educational only, not medical advice.",
+   "tags": [
+    "sitting all day",
+    "what happens if you sit all day",
+    "sitting is the new smoking",
+    "desk job health",
+    "sedentary lifestyle",
+    "prolonged sitting",
+    "walking breaks",
+    "blood sugar after meals",
+    "insulin resistance",
+    "soleus push up",
+    "10000 steps",
+    "fitness science",
+    "what happens to your body",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#DeskJob",
+    "#SittingAllDay",
+    "#BodyScience"
+   ],
+   "pinned_comment": "How many hours a day do you sit, and what's one break you could add tomorrow?",
+   "playlist": "What Happens If..."
+  },
+  "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle filled with soft glowing purple-violet colour, everything else black and white except the dark green shorts, educational fitness illustration, no text, no logos",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78
+  ]
+ }
 }
