@@ -18,13 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-13T07:20:02+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6ijCKMFxSDQ/edit → 'Related video' → choose “How an Insider Rigged the McDonald's Monopoly Game” (https://youtu.be/E8hbPZrGY3k) → Save."
+ ],
  "log": [
   "[2026-12-13T07:20:02+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-13T07:20:48+00:00] topic chosen automatically: How McDonald's Monopoly Promotion Was Rigged by an Insider for Years",
@@ -33,7 +35,12 @@
   "[2026-12-13T07:35:54+00:00] narration: 12.2 min at speed 1.00, 1349 timed words, voice am_michael (kokoro)",
   "[2026-12-13T07:51:52+00:00] long video rendered in 877s: 1920x1080, 12.2 min",
   "[2026-12-13T07:51:58+00:00] thumbnail ready",
-  "[2026-12-13T07:53:41+00:00] Short 1 rendered: 39.2s — The McDonald's Monopoly Illusion"
+  "[2026-12-13T07:53:41+00:00] Short 1 rendered: 39.2s — The McDonald's Monopoly Illusion",
+  "[2026-12-13T07:53:47+00:00] quality checks passed",
+  "[2026-12-13T07:53:53+00:00] long video uploaded: https://youtu.be/E8hbPZrGY3k (public)",
+  "[2026-12-13T07:53:57+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-13T07:54:01+00:00] Short 1 uploaded: https://youtube.com/shorts/6ijCKMFxSDQ (public). Related video: manual_required",
+  "[2026-12-13T07:54:01+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6ijCKMFxSDQ/edit → 'Related video' → choose “How an Insider Rigged the McDonald's Monopoly Game” (https://youtu.be/E8hbPZrGY3k) → Save."
  ],
  "assets": {
   "shorts": [
@@ -46,7 +53,7 @@
     "title": "The McDonald's Monopoly Illusion"
    }
   ],
-  "work": "873630112",
+  "work": "873636032",
   "long": {
    "file": "20261213-072002-mo-auto-long.mp4",
    "asset": "873628175",
@@ -55,9 +62,45 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "6ijCKMFxSDQ",
+    "url": "https://youtube.com/shorts/6ijCKMFxSDQ",
+    "privacy": "public",
+    "uploaded_at": "2026-12-13T07:54:00+00:00",
+    "title": "The McDonald's Monopoly Illusion",
+    "related": {
+     "status": "manual_required",
+     "short_id": "6ijCKMFxSDQ",
+     "long_id": "E8hbPZrGY3k",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6ijCKMFxSDQ/edit → 'Related video' → choose “How an Insider Rigged the McDonald's Monopoly Game” (https://youtu.be/E8hbPZrGY3k) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Corporate Scandals",
+    "comment_id": "UgxGvSOWkXPYHAmDSIt4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "E8hbPZrGY3k",
+   "url": "https://youtu.be/E8hbPZrGY3k",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-13T07:53:53+00:00",
+   "thumbnail": "set",
+   "playlist": "Corporate Scandals",
+   "comment_id": "UgyFP9XqerRAesq5Qr54AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-13T07:53:41+00:00",
+ "updated": "2026-12-13T07:54:01+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The McDonald's Monopoly Heist: How an Insider Stole the Game",
@@ -1339,5 +1382,56 @@
    "The Digital Fortress"
   ]
  ],
- "thumb_path": "state/jobs/20261213-072002-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261213-072002-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-13T07:53:47+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261213-072002-mo-auto-long.mp4",
+   "title": "How an Insider Rigged the McDonald's Monopoly Game",
+   "description": "Discover how a trusted security insider secretly rigged the nationwide McDonald's Monopoly promotion for years. Learn how the multi-million dollar scam worked, how it finally unraveled, and how it forever changed corporate sweepstakes.\n\nChapters\n00:00 The Golden Illusion\n01:37 The Third-Party Shield\n03:36 The Missing Boardwalks\n05:25 The Unclaimed Reality\n07:12 Collapse of the Scheme\n09:01 Rebuilding the Board\n10:35 The Digital Fortress\n\nSources\n• Wikipedia: McDonald's Monopoly — https://en.wikipedia.org/wiki/McDonald's_Monopoly\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#McDonalds #TrueCrime #BusinessHistory",
+   "tags": "McDonalds Monopoly heist, McDonalds Monopoly scam, Jerome Jacobson, corporate scandal, fast food history, marketing promotion fraud, FBI investigation, McDonalds Monopoly winners, security contractor fraud, business storytelling, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261213-072002-mo-auto/thumb.jpg",
+   "titles": [
+    "How an Insider Rigged the McDonald's Monopoly Game",
+    "The Billion-Dollar McDonald's Monopoly Heist",
+    "Inside the McDonald's Monopoly Scam That Fooled Millions"
+   ],
+   "pinned_comment": "Did you or anyone you know actually play the McDonald's Monopoly game back in the day? Let us know in the comments below!",
+   "playlist": "Corporate Scandals"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261213-072002-mo-auto-short1.mp4",
+    "title": "The McDonald's Monopoly Illusion",
+    "description": "You thought you were one sticker away. You weren't.\n\n▶ Full video: How an Insider Rigged the McDonald's Monopoly Game\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: McDonald's Monopoly\n\n#Shorts #McDonalds #CorporateHistory #Business",
+    "titles": [
+     "The McDonald's Monopoly Illusion",
+     "Why You Never Had A Chance To Win",
+     "The Truth About Boardwalk And Park Place"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How an Insider Rigged the McDonald's Monopoly Game”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
