@@ -12,10 +12,10 @@ to `state/scripts/used/`. Files it cannot read go to `state/scripts/rejected/` w
 
 Channels (folder names): `bible-chronicles`, `money-mechanics`, `body-decoded`.
 
-**body-decoded** (fitness science, profile `fitness`) has its own rhythm (owner's target: **3 videos + 9 Shorts
-every day**, 7 days a week):
-- Each daily run writes **three** scripts, each a 10-minute video + 3 Shorts (as above), on three different topics
-  in three different formats. The app publishes each long video right away and up to 9 Shorts a day for this channel.
+**body-decoded** (fitness science, profile `fitness`) has its own rhythm (owner 2026-12-13, replaces "3 videos + 9 Shorts
+every day"; details in `state/scripts/notes/body-decoded.md` → "Growth reset"):
+- **3 long videos a week** (Mon/Wed/Fri), one script per run, each a 10-minute video + 3 written Shorts; the styles
+  rotate (Mon timeline, Wed myth_buster, Fri head_to_head). The app publishes at most 2 Shorts a day.
 - A Shorts-only script (`"long_minutes": 0`, `"chapters": []`, 6 Shorts on 6 different topics, each Short's scenes
   use `"image_from": null` and their own `visual`, `"topic"` = a short theme such as "Fitness myths, week 50") is
   only for when the owner asks for one.

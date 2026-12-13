@@ -40,8 +40,9 @@ CHANNELS = {
         "secret_suffix": "_BD", "release_tag": "body-decoded-queue",
         "release_name": "Body Decoded video queue (draft, private)", "state_suffix": "_body-decoded",
         "default_profile": "fitness", "profiles": ["fitness"],
-        # owner's target: 3 long videos + 9 Shorts every day (the daily script writer feeds 3 scripts a day)
-        "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 9},
+        # owner 2026-12-13: fewer, better videos (YouTube's repetitive-content rule; Shorts were not being pushed):
+        # 3 long videos a week (Mon/Wed/Fri script writer) with 3 Shorts each, at most 2 Shorts published a day
+        "schedule": {"long_weekdays": [0, 2, 4], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 2},
         "playlists": True, "post_pinned_comment": True,
         # owner 2026-12-08: save YouTube quota (about 450 units a long video); captions are already burned in
         "upload_captions": False,

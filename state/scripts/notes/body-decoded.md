@@ -1,5 +1,28 @@
 # Owner notes: Body Decoded
 
+## Growth reset (owner, 2026-12-13): READ FIRST, this wins over every older section below
+Why: after a week of 3 videos + 9 Shorts a day, the median video had 5 views. Shorts were watched ~17 s (26%), far
+below the ~60%+ that YouTube needs before it pushes a Short, and daily same-template uploads risk YouTube's
+"repetitive / mass-produced content" rule. So:
+- **Volume:** 3 long videos a week (Mon/Wed/Fri), each with 3 written Shorts; the app publishes at most 2 Shorts a day.
+  Styles rotate: Monday timeline, Wednesday myth_buster, Friday head_to_head. Make every script feel different
+  (different hook type, chapter count, shape); never copy the previous script's skeleton.
+- **Topics:** gym and training first: practical fixes and contrarian gym myths ("mistakes", "do this instead",
+  "X won't do Y"), and personal "what happens to YOU if..." curiosity questions with a twist ("What if you did 1,000
+  push-ups in one day?", "How long can your muscles last without training?"). Educational, never a dare or a
+  dangerous challenge. Avoid general wellness/lifestyle topics (sleep, eating late, stretching every day flopped).
+- **Hooks:** the first 2 seconds show the payoff or the surprising twist about the viewer's body, in plain words.
+  Never open with a study, a number without context, or scene-setting. Studies go in the middle.
+- **Shorts:** about 30 seconds: 75-85 words (the app skips a Short under 70), 6-8 scenes, one idea, a new picture every 3-4 seconds. Last line, short:
+  "Full video on the channel." (replaces "Go watch the whole video, and subscribe to build your body.").
+  The clip test is over: all 3 Shorts are written (short_kinds ["written", "written", "written"]).
+- **Voice: curious narrator, not a coach.** Explain what the research found ("researchers found", "in one study",
+  "your muscles adapt"), clear and confident, "you", short sentences. Do not speak as a human expert or trainer giving
+  orders ("as your coach", "trust me", "I tell my clients"), never invent personal experience. Practical takeaways are
+  framed as what the evidence suggests. Keep "will" only for changes research shows nearly everyone gets.
+- **Description:** always include "Educational only, not medical advice."
+- Long video ending stays "Subscribe to build your body."
+
 The owner did not like the scripts and topics of 2026-12-07 (muscle soreness myths, walking vs running,
 stop exercising). They felt academic and slow. From now on, follow these notes in every style.
 
