@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-13T19:19:55+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-13T19:27:56+00:00] plan ready: 'How Red Bull Sells Billions Without Owning a Factory', 7 chapters, 73 scenes, 1328 words, 1 Shorts",
   "[2026-12-13T19:29:28+00:00] 64 images ready",
   "[2026-12-13T19:41:35+00:00] narration: 11.4 min at speed 1.15, 1328 timed words, voice am_michael (kokoro)",
-  "[2026-12-13T19:56:46+00:00] long video rendered in 824s: 1920x1080, 11.4 min"
+  "[2026-12-13T19:56:46+00:00] long video rendered in 824s: 1920x1080, 11.4 min",
+  "[2026-12-13T19:56:52+00:00] thumbnail ready",
+  "[2026-12-13T19:58:50+00:00] Short 1 rendered: 45.8s — When Did World War II Actually Start?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261213-191955-mo-auto-short1.mp4",
+    "asset": "876164661",
+    "sha256": "bdebd791bc7fb1077143bad108fa39c2e1c7738b6b10e26c8541128df6ab252d",
+    "n": 1,
+    "duration": 45.8,
+    "title": "When Did World War II Actually Start?"
+   }
+  ],
   "work": "876157818",
   "long": {
    "file": "20261213-191955-mo-auto-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-13T19:56:50+00:00",
+ "updated": "2026-12-13T19:58:50+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Road to World War II: How the Global Order Collapsed",
@@ -1358,5 +1369,6 @@
    598.0,
    "A Reordered Planet"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261213-191955-mo-auto/thumb.jpg"
 }
