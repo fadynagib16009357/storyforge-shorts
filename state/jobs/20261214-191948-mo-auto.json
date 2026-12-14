@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-14T19:19:48+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.6-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-14T19:20:21+00:00] topic chosen automatically: How Pepsi Accidentally Assembled the World's Sixth-Largest Navy",
   "[2026-12-14T19:32:29+00:00] plan ready: 'When Pepsi Owned a Navy: The Craziest Trade in History', 7 chapters, 75 scenes, 1299 words, 1 Shorts",
   "[2026-12-14T19:34:25+00:00] 64 images ready",
-  "[2026-12-14T19:40:08+00:00] narration: 11.6 min at speed 1.00, 1299 timed words, voice am_michael (kokoro)"
+  "[2026-12-14T19:40:08+00:00] narration: 11.6 min at speed 1.00, 1299 timed words, voice am_michael (kokoro)",
+  "[2026-12-14T19:55:42+00:00] long video rendered in 842s: 1920x1080, 11.6 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "881406286"
+  "work": "881464713",
+  "long": {
+   "file": "20261214-191948-mo-auto-long.mp4",
+   "asset": "881462678",
+   "sha256": "02bdf0c70d1bff3000bfb1c88bd7cc29831206805816601e473c1037e9129188",
+   "duration": 697.6
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-14T19:41:40+00:00",
+ "updated": "2026-12-14T19:55:46+00:00",
  "topic_auto": true,
  "plan": {
   "title": "When Pepsi Owned a Navy: The Craziest Trade in Business History",
@@ -1291,5 +1298,35 @@
    74
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Fleet in Soda Cans"
+  ],
+  [
+   85.3,
+   "Sip of the Thaw"
+  ],
+  [
+   185.3,
+   "The Currency Trap"
+  ],
+  [
+   299.5,
+   "The Bubble Bursts"
+  ],
+  [
+   405.3,
+   "The Three Billion Dollar Armada"
+  ],
+  [
+   510.3,
+   "Scrapped by History"
+  ],
+  [
+   609.4,
+   "The Cost of Empire"
+  ]
+ ]
 }
