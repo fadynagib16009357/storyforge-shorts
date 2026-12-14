@@ -19,20 +19,1693 @@
  "also_upload": "",
  "created": "2026-12-14T03:50:05+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "images",
+ "progress": 21,
+ "detail": "Generating images: 24/109",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-14T03:50:05+00:00] job created for body-decoded: What happens to your body when you start lifting weights (first session to first year) (fitness, 10 long min, 3 Shorts, publish=auto)"
+  "[2026-12-14T03:50:05+00:00] job created for body-decoded: What happens to your body when you start lifting weights (first session to first year) (fitness, 10 long min, 3 Shorts, publish=auto)",
+  "[2026-12-14T03:50:08+00:00] using the hand-written production plan 'Start Lifting Weights and This Happens to Your Body' (seed)",
+  "[2026-12-14T03:50:08+00:00] plan ready: 'Start Lifting Weights and This Happens to Your Body', 8 chapters, 84 scenes, 1259 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "877689089"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-14T03:50:05+00:00"
+ "updated": "2026-12-14T03:51:31+00:00",
+ "plan": {
+  "title": "Start Lifting Weights and This Happens to Your Body",
+  "logline": "A stage-by-stage timeline of a beginner's first months of lifting: the first session, day-two soreness and the repeated bout effect, the brain-driven strength of weeks 1-3, the first real growth (and swelling) of weeks 3-10, the huge individual range at week 12, muscle memory after a break, and the long-term health link.",
+  "source": "Peer-reviewed studies and reviews (see sources)",
+  "style_extra": "",
+  "characters": [
+   {
+    "id": "skinny",
+    "name": "The skinny beginner",
+    "look": "thin young man with a skinny beginner build, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "athlete",
+    "name": "The trained man",
+    "look": "athletic muscular young man, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   }
+  ],
+  "char_refs": {
+   "skinny": {
+    "default": "assets/characters/anatomy-guy/skinny.png",
+    "back": "assets/characters/anatomy-guy/skinny-back.jpg"
+   },
+   "athlete": {
+    "default": "assets/characters/anatomy-guy/trained.png",
+    "back": "assets/characters/anatomy-guy/trained-back.jpg",
+    "lineup": "assets/characters/anatomy-guy/sheet.png"
+   }
+  },
+  "chapters": [
+   {
+    "title": "Before Your Muscles Grow",
+    "scenes": [
+     {
+      "text": "Start lifting, and you get stronger long before your muscles grow.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the brain and the upper arm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "In one study, strength jumped almost forty percent in five weeks. Muscle size? Up about seven percent.",
+      "visual": "the athletic trained young man, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "So where does all that early strength come from? A big part comes from your nervous system, learning to use the muscle you already have.",
+      "visual": "close-up of the young man's head and spine from the side, the brain and spinal cord glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "This is the timeline of what happens to your body when you start lifting weights, from your very first workout.",
+      "visual": "the thin young man with a skinny beginner build, side view, standing tall and relaxed, arms at his sides, full body, only the chest and shoulder muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "From the first session, to the first sore morning, to the first real growth, and what happens if you stop.",
+      "visual": "the thin young man with a skinny beginner build and the athletic trained young man side by side, front view, standing relaxed, full body, only the arm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "This is education, not medical advice. If you have a health condition, check with a professional before you start.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the heart glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Session 1",
+    "scenes": [
+     {
+      "text": "Session one. What is actually happening inside your muscle while you lift?",
+      "visual": "the thin young man with a skinny beginner build, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Your brain sends a signal down your spinal cord. Motor units switch on, one after another.",
+      "visual": "close-up of a spinal cord and nerve branching into a thigh muscle, the nerve glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The harder the effort, the more of them it calls in, including the big, powerful fibers it rarely uses.",
+      "visual": "close-up of bundled muscle fibers, the thickest fibers glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "At first, the signal is clumsy. Helper muscles fire late. Opposing muscles don't fully relax.",
+      "visual": "the thin young man with a skinny beginner build, side view, at the bottom of a bodyweight squat, full body, only the front thigh and back thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "That's why your first squats can feel shaky, even with no weight at all.",
+      "visual": "the thin young man with a skinny beginner build, side view, bent over with hands on his knees, out of breath, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Then the set ends. And the most important part starts after you leave.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the upper arm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "Lifting switches on muscle protein synthesis. That's your body building brand new muscle proteins.",
+      "visual": "close-up of a single muscle fiber with tiny protein strands being added along it, glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "In a classic study, six young men did twelve hard sets of curls with one arm. The other arm did nothing.",
+      "visual": "the athletic trained young man, front view, standing mid biceps curl with plain unmarked dumbbells, elbows bent at 90 degrees, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Compared with the resting arm, protein building in the trained arm was more than double at twenty-four hours.",
+      "visual": "close-up of an upper arm, the biceps glowing bright purple, the other arm dark, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "By about thirty-six hours, it had almost returned to normal.",
+      "visual": "the athletic trained young man, front view, standing tall and relaxed, arms at his sides, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Another study put it simply. Growth comes from adding up those short spikes, workout after workout.",
+      "visual": "the athletic trained young man, side view, at the top of a push-up, full body, only the chest and triceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Day 2",
+    "scenes": [
+     {
+      "text": "Day two. You stand up from a chair, and your legs file a formal complaint.",
+      "visual": "the thin young man with a skinny beginner build, side view, bent over with hands on his knees, out of breath, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "That's delayed onset muscle soreness. New exercise, especially the lowering part of a lift, causes tiny damage inside the muscle.",
+      "visual": "close-up of muscle fibers with small torn bands, glowing purple at the damaged spots, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "In a ten-week study of ten young men, muscle damage was highest after the first week's workouts.",
+      "visual": "the thin young man with a skinny beginner build, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "By week three, it was lower. By week ten, it was minimal.",
+      "visual": "the athletic trained young man, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here's the twist. Your body learns to protect itself, fast.",
+      "visual": "the athletic trained young man, front view, standing tall and relaxed, arms at his sides, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "It's called the repeated bout effect. One hard workout makes the same workout do less damage next time.",
+      "visual": "two muscle fiber close-ups side by side, the left one with many purple damaged spots, the right one with only a few, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "In one experiment, people repeated a hard arm workout two to three weeks later.",
+      "visual": "the athletic trained young man, front view, standing mid biceps curl with plain unmarked dumbbells, elbows bent at 90 degrees, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Peak soreness dropped by seventy percent. The rise in muscle damage markers in the blood was completely abolished.",
+      "visual": "close-up of a blood vessel beside a muscle, calm and clear, faint purple glow, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Even a lighter first session gave some protection. And the effect can last for months.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So soreness isn't a score. In that ten-week study, the muscle kept growing while the damage faded.",
+      "visual": "the athletic trained young man, side view, at the top of a push-up, full body, only the chest muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Weeks 1 to 3",
+    "scenes": [
+     {
+      "text": "Weeks one to three. The weight goes up almost every session. Did your muscles really grow that fast?",
+      "visual": "the thin young man with a skinny beginner build, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Mostly, no. In one five-week study, measurable growth only showed up at day twenty.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "By day ten, the muscle fibers had grown slightly longer. About two percent. That's it.",
+      "visual": "close-up of long muscle fascicles in the thigh, stretched slightly longer, glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So what changed so fast? Your wiring.",
+      "visual": "close-up of the young man's head from the side, the brain glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "Here's the strangest proof. Train only your right arm, and your left arm gets stronger too.",
+      "visual": "the athletic trained young man, front view, standing mid biceps curl with plain unmarked dumbbells, elbows bent at 90 degrees, full body, only the biceps on both arms glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Scientists call it cross-education. In the studies, the untrained limb typically gains about 7.6 percent in strength.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the left upper arm muscle glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "That's roughly half of what the trained side gains. From an arm that lifted nothing.",
+      "visual": "close-up of two upper arms side by side, one glowing bright purple, the other glowing softly, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Researchers trace much of it to the brain. More drive from the motor cortex that controls the untrained arm.",
+      "visual": "close-up of the brain from the side, the top strip of the brain glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your brain recruits more motor units, fires them faster, and coordinates them better.",
+      "visual": "close-up of nerves reaching into bundles of muscle fibers, many fibers glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "In the five-week study, electrical activity in the thigh muscle rose by about thirty-five percent.",
+      "visual": "the athletic trained young man, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "That's why beginners get stronger so quickly. Strength is partly a skill.",
+      "visual": "the athletic trained young man, side view, at the top of a push-up, full body, only the chest and triceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Weeks 3 to 10",
+    "scenes": [
+     {
+      "text": "Week three. Finally, something shows up on the scan.",
+      "visual": "the thin young man with a skinny beginner build, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "In that five-week study, seven young volunteers trained their thighs three times a week.",
+      "visual": "the athletic trained young man, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "After twenty days, thigh muscle size was up about three and a half to five percent, depending on where they measured.",
+      "visual": "close-up cross-section of a thigh, the muscle ring glowing purple and slightly thicker, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "After thirty-five days, about six and a half to seven and a half percent.",
+      "visual": "the athletic trained young man, front view, standing tall and relaxed, arms at his sides, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now line that up against strength. Strength rose 38.9 percent. Size, about 6.5.",
+      "visual": "a simple bar chart on a dark navy-black background, purple bars",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Strength",
+        "Muscle size"
+       ],
+       "values": [
+        38.9,
+        6.5
+       ],
+       "title": "After 35 days of training (%)",
+       "unit": "%",
+       "source": "Seynnes et al. 2007, J Appl Physiol"
+      }
+     },
+     {
+      "text": "Strength races ahead. Size follows slowly.",
+      "visual": "the thin young man with a skinny beginner build, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But hold on. Not all early growth is new muscle.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Another team scanned ten untrained young men. At week three, thigh size was up about 2.7 percent.",
+      "visual": "close-up cross-section of a thigh muscle with a faint purple haze of swelling around it, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But the scans also showed signs of swelling from muscle damage.",
+      "visual": "close-up of muscle fibers surrounded by a soft purple haze of fluid, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "The researchers' conclusion: those early increases are not purely growth.",
+      "visual": "the thin young man with a skinny beginner build, side view, bent over with hands on his knees, out of breath, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "By week ten, thigh size was up about 10.4 percent. And the damage had mostly faded.",
+      "visual": "the athletic trained young man, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Muscle samples told the same story. The fibers themselves grew significantly only at week ten.",
+      "visual": "close-up of a bundle of thicker muscle fibers glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So if the mirror looks the same at week four, nothing is wrong. Real growth takes a few months to show.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the chest and arm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Week 12",
+    "scenes": [
+     {
+      "text": "Week twelve. Now the question everyone asks. How much will you change?",
+      "visual": "the athletic trained young man, front view, standing tall and relaxed, arms at his sides, full body, only the biceps and chest glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "One of the largest studies of its kind trained 585 people for twelve weeks. 243 men and 342 women.",
+      "visual": "the athletic trained young man shown three times in one picture, front, side and back view, standing relaxed, full body, only the upper arm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Everyone followed the same program, training the muscles at the front of one upper arm.",
+      "visual": "the athletic trained young man, front view, standing mid biceps curl with plain unmarked dumbbells, elbows bent at 90 degrees, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "On average, the biceps grew about 19 percent. One-rep-max strength rose about 54 percent.",
+      "visual": "the athletic trained young man, front view, standing tall and relaxed, arms at his sides, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Women gained more strength in relative terms. About 64 percent, versus about 40 percent for men.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing mid biceps curl with plain unmarked dumbbells, elbows bent at 90 degrees, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But the averages hide the real story.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "Muscle size changes ranged from 2 to 59 percent. Strength gains ranged from zero to 250 percent.",
+      "visual": "a simple bar chart on a dark navy-black background, purple bars",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "chart": {
+       "kind": "bar",
+       "labels": [
+        "Lowest",
+        "Average",
+        "Highest"
+       ],
+       "values": [
+        2.0,
+        18.9,
+        59.0
+       ],
+       "title": "Biceps size gain after 12 weeks (%)",
+       "unit": "%",
+       "source": "Hubal et al. 2005, Med Sci Sports Exerc"
+      }
+     },
+     {
+      "text": "Same program. Same twelve weeks. Wildly different results.",
+      "visual": "the thin young man with a skinny beginner build and the athletic trained young man side by side, front view, standing relaxed, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "That's why nobody can honestly promise you a result by a date.",
+      "visual": "the thin young man with a skinny beginner build, side view, standing tall and relaxed, arms at his sides, full body, only the upper arm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your results depend on your training history, nutrition, intensity, genetics, sleep and recovery.",
+      "visual": "the athletic trained young man, side view, standing tall and relaxed, arms at his sides, full body, only the upper arm and shoulder muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And notice the floor. In that study, every single person's biceps got at least a little bigger.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing mid biceps curl with plain unmarked dumbbells, elbows bent at 90 degrees, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Slower than your friend doesn't mean you're doing it wrong. You may simply respond differently.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the chest and arms glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Seven Weeks Off",
+    "scenes": [
+     {
+      "text": "Now picture this. You train for seven weeks, then life gets in the way. Seven weeks off.",
+      "visual": "the thin young man with a skinny beginner build, side view, standing tall and relaxed, arms at his sides, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "Do you lose everything? Researchers tested exactly that with eight men who had never lifted.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Seven weeks of training, three days a week. Leg lean mass went up 6.5 percent.",
+      "visual": "the athletic trained young man, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Seven weeks off. It fell 4.6 percent, back toward where they started.",
+      "visual": "the thin young man with a skinny beginner build, front view, standing tall and relaxed, arms at his sides, full body, only the thigh muscles, faintly glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "power_down"
+     },
+     {
+      "text": "Then seven more weeks of training. This time, leg lean mass ended 12.4 percent above the start.",
+      "visual": "a simple line chart on a dark navy-black background, purple line",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "chart": {
+       "kind": "line",
+       "labels": [
+        "Start",
+        "7 wk training",
+        "7 wk off",
+        "7 wk retraining"
+       ],
+       "values": [
+        19.47,
+        20.74,
+        19.83,
+        21.85
+       ],
+       "title": "Leg lean mass (kg)",
+       "unit": "kg",
+       "source": "Seaborne et al. 2018, Sci Rep"
+      }
+     },
+     {
+      "text": "The second round of training beat the first. The muscle seemed to remember.",
+      "visual": "the athletic trained young man, front view, standing tall and relaxed, arms at his sides, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Inside the muscle cells, the team found chemical tags on certain genes that stayed changed, even after the muscle shrank.",
+      "visual": "close-up of a strand of DNA inside a muscle cell nucleus, a few spots glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "They called it an epigenetic memory of muscle growth.",
+      "visual": "close-up of a muscle cell with its nucleus glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "It's a small study. Only seven men finished all three phases. But the message is hopeful: after a break, your comeback may beat your first round.",
+      "visual": "the athletic trained young man, side view, at the top of a push-up, full body, only the chest and triceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Year 1 and Beyond",
+    "scenes": [
+     {
+      "text": "So what does lifting do for the rest of your life?",
+      "visual": "the athletic trained young man, front view, standing tall and relaxed, arms at his sides, full body, only the heart and chest muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "A 2022 review pooled sixteen studies that followed people for years.",
+      "visual": "the athletic trained young man, side view, standing tall and relaxed, arms at his sides, full body, only the heart glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Muscle-strengthening activities were linked to a ten to seventeen percent lower risk of early death, heart disease, cancer and diabetes.",
+      "visual": "close-up of a strong heart and blood vessels inside a chest, glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The sweet spot was surprisingly small. About thirty to sixty minutes a week.",
+      "visual": "the athletic trained young man, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Past an hour, there was no clear extra benefit. And these studies show a link, not proof of cause.",
+      "visual": "the athletic trained young man, front view, standing tall and relaxed, arms at his sides, full body, only the abdominal muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Add aerobic exercise like walking or cycling, and the link got stronger. About forty percent lower risk of death from any cause.",
+      "visual": "the athletic trained young man, side view, jogging easily, full body, only the calf and thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So here's your timeline. Session one: muscle protein building more than doubles, then fades within about a day and a half.",
+      "visual": "the thin young man with a skinny beginner build, side view, at the bottom of a bodyweight squat, full body, only the thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Weeks one to three: your brain learns to use the muscle you already have.",
+      "visual": "close-up of the young man's head from the side, the brain glowing purple, black-and-white anime ink style, glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Weeks three to ten: part swelling, then real growth. By week twelve, a change that's yours alone.",
+      "visual": "the athletic trained young man, front view, standing tall and relaxed, arms at his sides, full body, only the chest, arms and thigh muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "And if life gets in the way, your muscles may not fully forget.",
+      "visual": "the athletic trained young man, side view, at the top of a push-up, full body, only the chest and triceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Which stage surprised you most? Tell us in the comments.",
+      "visual": "the athletic trained young man, front view, standing tall and relaxed, arms at his sides, full body, only the biceps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the thin young man with a skinny beginner build and the athletic trained young man side by side, front view, standing tall, full body, only the chest and arm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "skinny",
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: What happens to your body when you start lifting weights (timeline: session 1, day 2, weeks 1-3, weeks 3-10, week 12, a 7-week break, year 1 and beyond). Educational, not medical advice. Only facts below are used in the script.\n\n1) MacDougall JD et al. The time course for elevated muscle protein synthesis following heavy resistance exercise. Can J Appl Physiol 1995;20(4):480-6. PubMed 8563679. Six healthy young men, 12 sets of 6- to 12-RM elbow flexion with one arm, the other arm as control. Abstract (citing earlier work): MPS elevated by 50% at 4 h and by 109% at 24 h. Own measurement: \"At an average time of 36 hrs postexercise, MPS in the exercised arm had returned to within 14% of the control arm value\". Conclusion: MPS \"is more than double at 24 hrs, and thereafter declines rapidly so that at 36 hrs it has almost returned to baseline.\" Script: \"more than double at twenty-four hours\", \"by about thirty-six hours almost returned to normal\", window \"roughly a day and a half in that study\".\n\n2) Damas F et al. Resistance training-induced changes in integrated myofibrillar protein synthesis are related to hypertrophy only after attenuation of muscle damage. J Physiol 2016 (PMC5023708). Ten young men, 10 weeks of RT twice a week (19 workouts), leg press and leg extension; measured at week 1 (T1), week 3 (T2), week 10 (T3). \"Muscle damage (Z-band streaming) was the highest during post-RE recovery at T1, lower at T2 and minimal at T3.\" \"Increases in fCSA were observed only at T3\" (fibre cross-sectional area grew significantly only at week 10, from muscle biopsies). MyoPS change at T2 and T3 (not T1) strongly correlated (r about 0.9) with hypertrophy. Conclusion: \"muscle hypertrophy is the result of accumulated intermittent changes in MyoPS post-RE in RT, which coincides with progressive attenuation of muscle damage.\" Script: growth comes from adding up short spikes of protein building; damage highest after first week, lower at week 3, minimal at week 10; fibres grew significantly only at week 10.\n\n3) Damas F, Phillips SM, Lixandrao ME et al. Early resistance training-induced increases in muscle cross-sectional area are concomitant with edema-induced muscle swelling. Eur J Appl Physiol 2016;116:49-56. 10 untrained young men, ultrasound vastus lateralis CSA and echo intensity at baseline, 3rd week, end of 10 weeks. \"Muscle CSA increased significantly at T2 (~2.7 %) and T3 (~10.4 %) versus T1.\" Echo intensity up at T2 (~17.2%) and T3 (~13.7%); normalised, only T2 higher. Myoglobin and IL-6 raised at T2. Conclusion: early CSA increases are \"not purely hypertrophy, since there is concomitant edema-induced muscle swelling\". Script: week 3 thigh size up about 2.7 percent with signs of swelling from muscle damage; week 10 up about 10.4 percent.\n\n4) Seynnes OR et al. Early skeletal muscle hypertrophy and architectural changes in response to high-intensity resistance training. J Appl Physiol 2007;102(1):368-73. PubMed 17053104. Seven young healthy volunteers, bilateral leg extension 3 times per week on a flywheel ergometer for 35 days; measured at 10, 20, 35 days. \"changes in muscle size are detectable after only 3 wk of RT\"; significant quadriceps CSA increase after 20 days: 3.5% (central) and 5.2% (distal). Day 35: 6.5 and 7.4%. Fascicle length +2.4% from the 10th day; at day 35 fascicle length +9.9%, pennation +7.7%. \"By the end of the training period, MVC and EMG activity increased by 38.9 +/- 5.7 and 34.8% +/- 4.7%\". Chart: Strength 38.9 vs Muscle size 6.5 (central CSA, day 35). Script: strength almost forty percent (38.9) in five weeks (35 days), size up about seven (6.5-7.4); EMG about thirty-five percent (34.8).\n\n5) Hendy AM, Lamon S. The Cross-Education Phenomenon: Brain and Beyond. Front Physiol 2017;8:297. \"typical magnitude of strength gain in the untrained limb is 7.6%\", \"equating to approximately 50% of strength gain observed in the trained limb\" (citing meta-analyses incl. Munn et al. 2004). Mechanism: \"Increased neural drive originating from the 'untrained' motor cortex contributes to the cross-education effect.\"\n\n6) Nosaka K, Saldanha Aoki M. Repeated bout effect: research update and future perspective. Brazilian Journal of Biomotricity 2011;5(1):5-15. Definition: \"a phenomenon in which the magnitude of muscle damage is attenuated in a subsequent exercise bout after performing a single bout of exercise.\" Duration: \"could last up to several months\" (body: could last 6-9 months, not more than a year). Chen et al. 2007, elbow flexors, second maximal bout 2-3 weeks later: CK and myoglobin increases \"completely abolished\", \"peak muscle soreness was reduced by 70%\"; after a submaximal (40% MVC) first bout, soreness reduced 20% (some protection from a lighter bout).\n\n7) Hubal MJ et al. Variability in muscle size and strength gain after unilateral resistance training. Med Sci Sports Exerc 2005;37(6):964-72. \"A total of 585 subjects (243 M, 342 W)\"; 12 wk progressive dynamic resistance training of the nondominant elbow flexors. Mean biceps CSA change: men 20.4%, women 17.9%, all 18.9%. Mean 1RM change: men 39.8%, women 64.1%, all 54.1%. \"Size changes ranged from 2 to 59%\", \"1RM strength gains ranged from 0 to 250%\" (CSA men 2.5-55.5%, women 2.3-59.3%, so every subject gained at least a little size). Chart: Lowest 2, Average 18.9, Highest 59.\n\n8) Seaborne RA et al. Human Skeletal Muscle Possesses an Epigenetic Memory of Hypertrophy. Sci Rep 2018;8:1898 (PMC5789890). Eight previously untrained men; 7 weeks (3 d/week) loading, 7 weeks unloading, 7 weeks reloading; one withdrew (reloading n = 7). Lower-limb lean mass (DEXA): baseline 19.47 kg; loading +6.5% to 20.74 kg; unloading -4.6% vs loading, back towards baseline (19.83 kg); reloading 21.85 kg, +12.4% vs baseline and +5.9% vs earlier loading. Hypomethylation of certain genes \"maintained even during unloading where muscle mass returned back to baseline, indicating an epigenetic memory\". Small study, associations. Chart: 19.47, 20.74, 19.83, 21.85 kg.\n\n9) Momma H et al. Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases: a systematic review and meta-analysis of cohort studies. Br J Sports Med 2022;56(13):755-763. 16 studies in the final analysis (BMJ press release). \"associated with a 10-17% lower risk of all-cause mortality, CVD, total cancer, diabetes and lung cancer.\" J-shaped, \"maximum risk reduction (approximately 10-20%) at approximately 30-60 min/week\"; \"no conclusive evidence that more than an hour a week ... reduces the risk further\"; studies all observational. Combined with aerobic activity: 40% lower all-cause death (46% CVD, 28% cancer).\n\nGeneral (stable textbook physiology, no numbers): motor units recruited in order of size as effort rises; early in learning a movement, coordination between agonists and antagonists is poor; eccentric (lowering) actions cause more muscle damage and delayed onset muscle soreness.\n\nResults depend on training history, nutrition, intensity, genetics, sleep and recovery.\n",
+  "sources": [
+   {
+    "title": "Seynnes OR et al. 2007. Early skeletal muscle hypertrophy and architectural changes in response to high-intensity resistance training. J Appl Physiol",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17053104/"
+   },
+   {
+    "title": "MacDougall JD et al. 1995. The time course for elevated muscle protein synthesis following heavy resistance exercise. Can J Appl Physiol",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8563679/"
+   },
+   {
+    "title": "Damas F et al. 2016. Resistance training-induced changes in integrated myofibrillar protein synthesis are related to hypertrophy only after attenuation of muscle damage. J Physiol",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5023708"
+   },
+   {
+    "title": "Damas F, Phillips SM, Lixandrao ME et al. 2016. Early resistance training-induced increases in muscle cross-sectional area are concomitant with edema-induced muscle swelling. Eur J Appl Physiol",
+    "url": "https://link.springer.com/doi/10.1007/s00421-015-3243-4"
+   },
+   {
+    "title": "Nosaka K, Saldanha Aoki M. 2011. Repeated bout effect: research update and future perspective. Brazilian Journal of Biomotricity",
+    "url": "https://www.redalyc.org/pdf/930/93018594002.pdf"
+   },
+   {
+    "title": "Hendy AM, Lamon S. 2017. The Cross-Education Phenomenon: Brain and Beyond. Front Physiol",
+    "url": "https://www.frontiersin.org/articles/10.3389/fphys.2017.00297/pdf"
+   },
+   {
+    "title": "Hubal MJ et al. 2005. Variability in muscle size and strength gain after unilateral resistance training. Med Sci Sports Exerc",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15947721/"
+   },
+   {
+    "title": "Seaborne RA et al. 2018. Human Skeletal Muscle Possesses an Epigenetic Memory of Hypertrophy. Sci Rep",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5789890"
+   },
+   {
+    "title": "Momma H et al. 2022. Muscle-strengthening activities are associated with lower risk and mortality in major non-communicable diseases. Br J Sports Med",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9209691"
+   },
+   {
+    "title": "BMJ press release: 30-60 mins of weekly muscle strengthening activity linked to 10-20% lower death risk",
+    "url": "https://www.bmj.com/company/newsroom/30-60-mins-of-weekly-muscle-strengthening-activity-linked-to-10-20-lower-death-risk/"
+   }
+  ],
+  "thumbnail": {
+   "visual": "the thin young man with a skinny beginner build and the athletic trained young man side by side, front view, full body, the skinny one's brain glowing purple and the trained one's arm and chest muscles glowing purple, dramatic rim light, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+   "text": "STRONGER BEFORE BIGGER",
+   "chars": [
+    "skinny",
+    "athlete"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "Cross-education: train one arm and the other arm gets stronger too (about 7.6% in the untrained limb, roughly half the trained side's gain), because the brain adapts (Hendy & Lamon 2017 review of Munn et al. meta-analyses)",
+    "hook": "Train one arm, and your other arm gets stronger too."
+   },
+   {
+    "angle": "Why you look the same after a month of lifting: strength rose 38.9% but size only about 6.5% in 35 days (Seynnes 2007), and early size gains are partly swelling (Damas 2016)",
+    "hook": "Lifting for a month and look the same? That's normal."
+   },
+   {
+    "angle": "Muscle memory: 7 weeks training +6.5% leg lean mass, 7 weeks off -4.6%, 7 weeks retraining ended +12.4% above baseline (Seaborne 2018, small study)",
+    "hook": "Took a break from the gym? Your muscles may remember."
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Cross-education: train one arm and the other arm gets stronger too (about 7.6% in the untrained limb, roughly half the trained side's gain), because the brain adapts (Hendy & Lamon 2017 review of Munn et al. meta-analyses)",
+    "scenes": [
+     {
+      "text": "Train one arm, and your other arm gets stronger too.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "other arm"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-dumbbell-curl.jpg",
+      "glow": [
+       0.32,
+       0.33,
+       0.08
+      ]
+     },
+     {
+      "text": "It never lifted a thing. Scientists call this cross-education.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "cross-education"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/skinny.png",
+      "glow": [
+       0.68,
+       0.33,
+       0.07
+      ]
+     },
+     {
+      "text": "Across the studies, the resting arm typically gains about 7.6 percent in strength.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "7.6 percent"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/skinny.png",
+      "glow": [
+       0.32,
+       0.33,
+       0.07
+      ]
+     },
+     {
+      "text": "That's roughly half of what the trained arm gains.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "half"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-dumbbell-curl.jpg",
+      "glow": [
+       0.32,
+       0.33,
+       0.08
+      ]
+     },
+     {
+      "text": "So where does it come from? Your brain, researchers think.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "whoosh",
+      "beat": "build",
+      "emphasis": [
+       "brain"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/skinny.png",
+      "glow": [
+       0.5,
+       0.1,
+       0.09
+      ]
+     },
+     {
+      "text": "Studies point to more drive from the brain area controlling the resting arm.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "motor cortex"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/skinny-side.jpg",
+      "glow": [
+       0.55,
+       0.1,
+       0.09
+      ]
+     },
+     {
+      "text": "It's one reason beginners get stronger so fast. Strength is partly a skill.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "skill"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-pushup.jpg",
+      "glow": [
+       0.7,
+       0.48,
+       0.12
+      ]
+     },
+     {
+      "text": "Full video on the channel.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "Full video"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.35,
+       0.2
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Train One Arm and the Other Gets Stronger Too",
+     "titles": [
+      "Train One Arm and the Other Gets Stronger Too",
+      "Your Untrained Arm Gets Stronger. Here's Why",
+      "Why Lifting One Arm Strengthens Both"
+     ],
+     "best": 0,
+     "hook_line": "Train one arm, and your other arm gets stronger too.",
+     "screen_hook": "Your other arm gets stronger?",
+     "hashtags": [
+      "#Shorts",
+      "#StrengthTraining",
+      "#GymScience",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "Why you look the same after a month of lifting: strength rose 38.9% but size only about 6.5% in 35 days (Seynnes 2007), and early size gains are partly swelling (Damas 2016)",
+    "scenes": [
+     {
+      "text": "Lifting for a month and look the same? That's normal.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "normal"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/skinny.png",
+      "glow": [
+       0.5,
+       0.35,
+       0.18
+      ]
+     },
+     {
+      "text": "In one study, strength rose almost forty percent in five weeks.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "forty percent"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "Thigh size? Only about seven percent.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "seven percent"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/skinny.png",
+      "glow": [
+       0.5,
+       0.68,
+       0.15
+      ]
+     },
+     {
+      "text": "A big part of early strength comes from your nervous system, not new muscle.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "nervous system"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/skinny-side.jpg",
+      "glow": [
+       0.55,
+       0.1,
+       0.09
+      ]
+     },
+     {
+      "text": "Some early size isn't even muscle. It's partly swelling from damage.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "whoosh",
+      "beat": "build",
+      "emphasis": [
+       "swelling"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/average-tired.jpg",
+      "glow": [
+       0.38,
+       0.75,
+       0.12
+      ]
+     },
+     {
+      "text": "By week ten, the fibers themselves had clearly grown.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "week ten"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "So keep showing up. You get stronger first, and bigger next.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "stronger first"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.35,
+       0.2
+      ]
+     },
+     {
+      "text": "Full video on the channel.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "Full video"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Lifting for a Month and Look the Same? Here's Why",
+     "titles": [
+      "Lifting for a Month and Look the Same? Here's Why",
+      "Why You Get Stronger Before You Get Bigger",
+      "Your First Month of Lifting Isn't Wasted"
+     ],
+     "best": 0,
+     "hook_line": "Lifting for a month and look the same? That's normal.",
+     "screen_hook": "No muscle after a month?",
+     "hashtags": [
+      "#Shorts",
+      "#Beginner",
+      "#MuscleGrowth",
+      "#GymScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "n": 3,
+    "angle": "Muscle memory: 7 weeks training +6.5% leg lean mass, 7 weeks off -4.6%, 7 weeks retraining ended +12.4% above baseline (Seaborne 2018, small study)",
+    "scenes": [
+     {
+      "text": "Took a break from the gym? Your muscles may remember.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "beat": "hook",
+      "emphasis": [
+       "remember"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.68,
+       0.16
+      ]
+     },
+     {
+      "text": "Eight men who never lifted trained for seven weeks. Leg lean mass rose 6.5 percent.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "6.5 percent"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-squat.jpg",
+      "glow": [
+       0.36,
+       0.62,
+       0.13
+      ]
+     },
+     {
+      "text": "Then seven weeks off. It fell 4.6 percent, back toward the start.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "power_down",
+      "beat": "build",
+      "emphasis": [
+       "seven weeks off"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/skinny.png",
+      "glow": [
+       0.5,
+       0.68,
+       0.15
+      ]
+     },
+     {
+      "text": "Then seven more weeks of training.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "seven more"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-lunge.jpg",
+      "glow": [
+       0.42,
+       0.66,
+       0.1
+      ]
+     },
+     {
+      "text": "This time they ended 12.4 percent above where they began.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "whoosh",
+      "beat": "twist",
+      "emphasis": [
+       "12.4 percent"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.68,
+       0.16
+      ]
+     },
+     {
+      "text": "Chemical tags on certain genes stayed changed, even as the muscle shrank.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "beat": "build",
+      "emphasis": [
+       "genes"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-side.jpg",
+      "glow": [
+       0.5,
+       0.6,
+       0.16
+      ]
+     },
+     {
+      "text": "A small study. But their comeback beat their first round.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "twist",
+      "emphasis": [
+       "comeback"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained-pushup.jpg",
+      "glow": [
+       0.7,
+       0.48,
+       0.12
+      ]
+     },
+     {
+      "text": "Full video on the channel.",
+      "visual": "library picture",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "warm",
+      "sfx": "none",
+      "beat": "end",
+      "emphasis": [
+       "Full video"
+      ],
+      "image_from": null,
+      "image_file": "assets/characters/anatomy-guy/trained.png",
+      "glow": [
+       0.5,
+       0.4,
+       0.22
+      ]
+     }
+    ],
+    "yt": {
+     "title": "Muscle Memory Is Real: What a Gym Break Does",
+     "titles": [
+      "Muscle Memory Is Real: What a Gym Break Does",
+      "Took a Gym Break? Your Muscles Remember",
+      "7 Weeks Off the Gym: What Happens to Your Muscles"
+     ],
+     "best": 0,
+     "hook_line": "Took a break from the gym? Your muscles may remember.",
+     "screen_hook": "Do muscles remember?",
+     "hashtags": [
+      "#Shorts",
+      "#MuscleMemory",
+      "#GymScience",
+      "#BodyScience"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   }
+  ],
+  "yt": {
+   "title": "Start Lifting Weights and This Happens to Your Body",
+   "titles": [
+    "Start Lifting Weights and This Happens to Your Body",
+    "Your First 12 Weeks of Lifting, Stage by Stage",
+    "Why You Get Stronger Before You Get Bigger"
+   ],
+   "best": 0,
+   "description_intro": "Start lifting and you get stronger long before your muscles grow. Here's the timeline: the first session, day-two soreness and why it fades, the brain changes of weeks 1-3, the first real growth (and the swelling that fakes it), the huge range of results at week 12, muscle memory after a break, and what 30-60 minutes a week is linked to long term. Educational only, not medical advice.",
+   "tags": [
+    "what happens when you start lifting weights",
+    "beginner gains",
+    "newbie gains",
+    "first month at the gym",
+    "strength training for beginners",
+    "muscle growth timeline",
+    "how long to build muscle",
+    "cross education",
+    "muscle memory",
+    "repeated bout effect",
+    "muscle soreness",
+    "neural adaptations",
+    "fitness science",
+    "what happens to your body",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#StrengthTraining",
+    "#BeginnerGains",
+    "#BodyScience"
+   ],
+   "pinned_comment": "How many weeks did it take before you noticed a change in the mirror?",
+   "playlist": "What Happens If..."
+  },
+  "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle filled with soft glowing purple-violet colour, everything else black and white except the dark green shorts, educational fitness illustration, no text, no logos",
+  "voice": "am_fenrir",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83
+  ]
+ }
 }
