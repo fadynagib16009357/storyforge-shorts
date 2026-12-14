@@ -1,6 +1,6 @@
 {
  "id": "20261214-071949-mo-auto",
- "topic": "auto",
+ "topic": "How Xerox Invented the Modern PC and Gave It to Apple",
  "profile": "business",
  "language": "en-US",
  "long_minutes": 10,
@@ -20,13 +20,14 @@
  "created": "2026-12-14T07:19:49+00:00",
  "status": "running",
  "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "progress": 2,
+ "detail": "Writing: outline",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-14T07:19:49+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)"
+  "[2026-12-14T07:19:49+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
+  "[2026-12-14T07:20:42+00:00] topic chosen automatically: How Xerox Invented the Modern PC and Gave It to Apple"
  ],
  "assets": {
   "shorts": []
@@ -34,5 +35,125 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-14T07:19:49+00:00"
+ "updated": "2026-12-14T07:22:15+00:00",
+ "topic_auto": true,
+ "plan_steps": {
+  "research": {
+   "text": "### Xerox Alto\nThe Xerox Alto is a computer system developed at Xerox PARC (Palo Alto Research Center) in the 1970s. It is considered one of the first workstations or personal computers, and its development pioneered many aspects of modern computing. The advances include graphical user interface (GUI), computer mouse, Ethernet networking, and the ability to run multiple applications simultaneously. It is one of the first computers to use a WYSIWYG (What You See Is What You Get) text editor and has a bit-mapped display. The Alto did not succeed commercially, but it had a significant influence on the development of future computer systems.\nThe Alto was designed for an operating system based on a GUI, later using the desktop metaphor. The first machines were introduced on March 1, 1973, and in limited production starting one decade before Xerox's designs inspired Apple to release the first mass-market GUI computers. The Alto is contained in a relatively small cabinet and uses a custom central processing unit (CPU) built from multiple SSI and MSI integrated circuits. Each machine cost tens of thousands of dollars. Few were built initially, but by the late 1970s, about 1,000 were in use at various Xerox laboratories, and about another 500 in several universities. Total production was about 2,000 systems.\nThe Alto became well known in Silicon Valley and its GUI was increasingly seen as the future of computing. In 1979, Steve Jobs arranged a visit to Xerox PARC, during which Apple Computer personnel received demonstrations of Xerox technology in exchange for Xerox being able to purchase stock options in Apple. After two visits to see the Alto, Apple engineers used the concepts in developing the Lisa and Macintosh systems.\nIn 1981, Xerox commercialized a line of office computers, the Star, based on concepts from the Alto. A complete office system including several workstations, storage, and a laser printer cost up to $100,000 (equivalent to $350,000 in 2025). Like the Alto, the Star had little direct impact on the market.\n\n== History ==\n\nThe Alto is the first computer with a graphical operating system, and was built on earlier graphical interface designs. It was conceived in 1972 in a memo written by Butler Lampson, inspired by the oN-Line System (NLS) developed by Douglas Engelbart and Dustin Lindberg at SRI International (SRI). Of further influence was the PLATO education system developed at the Computer-based Education Research Laboratory at the University of Illinois. The Alto was designed mostly by Charles P. Thacker. Industrial Design and manufacturing was sub-contracted to Xerox's Special Programs Group in El Segundo, whose team included program manager Doug Stewart, operations manager Abbey Silverstone, and industrial designer Bob Nishimura. An initial run of 30 units was produced by the Special Programs Group, working with John Ellenby at PARC and Stewart and Silverstone at El Segundo, who were responsible for re-designing the Alto's electronics. Due to the success of the pilot run, the team went on to produce approximately 2,000 units over the next ten years.\nSeveral Xerox Alto chassis are on display at the Computer History Museum in Mountain View, California, one is on display at the Mimms Museum of Technology and Art in Roswell, Georgia, and several are in private hands. Running systems are on display at the System Source Computer Museum in Hunt Valley, Maryland. Charles P. Thacker was awarded the 2009 Turing Award of the Association for Computing Machinery on March 9, 2010, for his pioneering design and realization of the Alto. The 2004 Charles Stark Draper Prize was awarded to Thacker, Alan C. Kay, Butler Lampson, and Robert W. Taylor for their work on Alto.\nOn October 21, 2014, source code for Alto software, and other resources, were released by the Computer History Museum.\n\n== Architecture ==\nThe following description is based mostly on the August 1976 Alto Hardware Manual by Xerox PARC.\nAlto uses a microcoded design, but unlike many computers, the microcode engine is not hidden from the programmer in a layered design. Applications such as Pinball take advantage of this to accelerate performance. The Alto has a bit-slice arithmetic logic unit (ALU) based on the Texas Instruments 74181 chip, a ROM control store with a writable control store extension and has 128 (expandable to 512) KB of main memory organized in 16-bit words. Mass storage is provided by a hard disk drive that uses a removable 2.5 MB one-platter cartridge (Diablo Systems, a company Xerox later bought) similar to those used by the IBM 2310. The base machine and one disk drive are housed in a cabinet about the size of a small refrigerator; one more disk drive can be added via daisy-chaining.\nAlto both blurs and ignores the distinction between functional elements. Rather than a distinct central processing unit with a well-defined electrical interface (such as a system bus) to storage and peripherals, the Alto ALU interacts directly with hardware interfaces to memory and peripherals, driven by microinstructions that are output from the control store. The microcode machine supports up to 16 cooperative multitasking tasks, each with fixed priority. The emulator task executes the normal instruction set to which most applications are written; that instruction set is similar to a Data General Nova. Other tasks serve the display, memory refresh, disk, network, and other I/O functions. For example, the bitmap display controller is little more than a 16-bit shift register; microcode moves display refresh data from main memory to the shift register, which serializes it into a display of pixels corresponding to the ones and zeros of the memory data. Ethernet is likewise supported by minimal hardware, with a shift register that acts bidirectionally to serialize output words and deserialize input words. Its speed was designed to be 3 Mbit/s because the microcode engine can not go faster and continue to support the video display, disk activity, and memory refresh.\nUnlike most minicomputers of the era, Alto does not support a serial terminal for user interface. Apart from an Ethernet connection, the Alto's only common output device is a bi-level (black and white) cathode-ray tube (CRT) display with a tilt-and-swivel base, mounted in portrait orientation rather than the more common \"landscape\" orientation. Its input devices are a custom detachable keyboard, a three-button mouse, and an optional 5-key chorded keyboard (chord keyset). The last two items had been introduced by SRI's On-Line System and the mouse was an instant success among Alto users, but the chord keyset never became popular.\nIn the early mice, the buttons are three narrow bars, arranged top to bottom rather than side to side; they were named after their colors in the documentation. The motion is sensed by two perpendicular wheels. These were soon replaced with a ball-type mouse, which was invented by Ronald E. Rider and developed by Bill English. These are photo-mechanical mice, first using white light, and then infrared (IR), to count the rotations of wheels inside the mouse.\nEach key on the Alto keyboard is represented as a separate bit in a set of memory locations. As a result, it is possible to read multiple key presses simultaneously. This trait can be used to alter from where on the disk the Alto boots. The keyboard value is used as the sector address on the disk to boot from, and by holding specific keys down while pressing the boot button, different microcode and operating systems can be loaded. This gave rise to the expression \"nose boot\" where the keys needed to boot for a test OS release requires more fingers than the user can articulate. Nose boots were obsoleted by the move2keys program that shifts files on the disk so that a specified key sequence can be used.\nSeveral other I/O devices were developed for the Alto, including a television camera, the Hy-Type daisywheel printer and a parallel port, although these were quite rare. The Alto could also control external disk drives to act as a file server. This was a common application for the machine.\n\n== Software ==\n\nEarly software for the Alto was written in the programming language BCPL, and later in Mesa, which was not widely used outside PARC but influenced several later languages, such as Modula. The Alto used an early version of ASCII which lacked the underscore character, instead having the left-arrow character used in ALGOL 60 and many derivatives for the assignment operator: this peculiarity may have been the source of the CamelCase style for compound identifiers. Altos were also microcode-programmable by users.\nThe Alto helped popularize the use of raster graphics model for all output, including text and graphics. It also introduced the concept of the bit block transfer operation (bit blit, BitBLT), as the fundamental programming interface to the display. Despite its small memory size, many innovative programs were written for the Alto, including:\n\nthe fi",
+   "sources": [
+    {
+     "title": "Wikipedia: Xerox Alto",
+     "url": "https://en.wikipedia.org/wiki/Xerox_Alto"
+    }
+   ]
+  },
+  "outline": {
+   "title": "The Billion-Dollar Gift: How Xerox Handed Computing to Apple",
+   "logline": "In the 1970s, Xerox built the future of personal computing at its Palo Alto lab, only to let Apple walk away with the ideas that reshaped the world.",
+   "source": "Xerox PARC historical records and Alto technical manuals",
+   "characters": [
+    {
+     "id": "steve_jobs_figure",
+     "name": "Steve Jobs Silhouette",
+     "look": "A slender silhouette of a young man with dark, shoulder-length hair and a casual button-down shirt, seen from behind or in profile without facial features"
+    },
+    {
+     "id": "parc_engineer",
+     "name": "PARC Engineer",
+     "look": "A silhouette of a 1970s researcher wearing thick horn-rimmed glasses in profile, rolled-up short-sleeve dress shirt, and a lanyard badge, face obscured by shadow"
+    }
+   ],
+   "style_extra": "Candid 1970s cinematic documentary style, muted warm corporate tones, analog film grain, dramatic high-contrast side lighting",
+   "chapters": [
+    {
+     "title": "The Golden Handshake",
+     "summary": "In late 1979, Steve Jobs and Apple engineers walk into Xerox PARC, striking a deal that gives them access to revolutionary computing breakthroughs in exchange for pre-IPO stock.",
+     "key_points": [
+      "Steve Jobs arranged a visit to Xerox PARC in 1979",
+      "Apple personnel received demonstrations of Xerox technology",
+      "In exchange, Xerox received the right to buy Apple stock options",
+      "The visit revealed a fully functional graphical user interface running years ahead of its time"
+     ],
+     "words": 210
+    },
+    {
+     "title": "Inventing Tomorrow",
+     "summary": "The origins of the Xerox Alto in 1972 under Butler Lampson and Charles P. Thacker, blending cutting-edge concepts from Douglas Engelbart and PLATO into a single workstation.",
+     "key_points": [
+      "Conceived in 1972 through a memo written by Butler Lampson",
+      "Influenced by Douglas Engelbart's NLS and the University of Illinois PLATO system",
+      "Designed primarily by Charles P. Thacker",
+      "Introduced on March 1, 1973, in limited production"
+     ],
+     "words": 220
+    },
+    {
+     "title": "Anatomy of a Revolution",
+     "summary": "How the Alto's hardware defied the conventions of 1970s computing with portrait CRT screens, a three-button mouse, bit-slice processing, and Ethernet networking.",
+     "key_points": [
+      "Cabinet the size of a small refrigerator with a removable 2.5 MB Diablo disk cartridge",
+      "Portrait orientation black-and-white CRT display with tilt-and-swivel base",
+      "Custom three-button mouse and optional chorded keyset",
+      "3 Mbit/s Ethernet running directly through microcode"
+     ],
+     "words": 229
+    },
+    {
+     "title": "Software from the Future",
+     "summary": "The software architecture that brought the desktop metaphor to life, from bitmapped graphics and BitBLT to WYSIWYG editing and simultaneous multitasking.",
+     "key_points": [
+      "Cooperative multitasking supporting up to 16 tasks",
+      "Bit-slice ALU based on the Texas Instruments 74181 chip with 128 to 512 KB memory",
+      "Introduction of the BitBLT operation and raster graphics display",
+      "WYSIWYG document editing and early CamelCase code conventions"
+     ],
+     "words": 220
+    },
+    {
+     "title": "The Production Ceiling",
+     "summary": "Despite manufacturing around 2,000 units across labs and universities, the Alto remained an expensive internal tool rather than a mass-market commercial product.",
+     "key_points": [
+      "Manufacturing handled by Xerox's Special Programs Group in El Segundo",
+      "Each unit cost tens of thousands of dollars to construct",
+      "About 1,000 units used internally at Xerox and 500 across universities",
+      "Total production reached approximately 2,000 machines over a decade"
+     ],
+     "words": 200
+    },
+    {
+     "title": "The Star's Misstep",
+     "summary": "Xerox tries to commercialize the technology in 1981 with the Xerox Star, but exorbitant pricing and corporate mispositioning cause it to stumble while Apple builds Lisa and Macintosh.",
+     "key_points": [
+      "Xerox commercialized the Star office system in 1981 based on the Alto",
+      "A full setup cost up to $100,000, equivalent to $350,000 in 2025",
+      "The Star had very little direct market impact",
+      "Apple engineers took the demonstrated concepts directly into Lisa and Macintosh"
+     ],
+     "words": 210
+    },
+    {
+     "title": "The Real Price of Vision",
+     "summary": "Reflecting on the legacy of PARC, the academic recognition of its engineers, and the core business lesson of why invention alone never guarantees commercial victory.",
+     "key_points": [
+      "Charles P. Thacker awarded the 2009 Turing Award; Thacker, Kay, Lampson, and Taylor won the Draper Prize",
+      "Source code released in 2014 by the Computer History Museum",
+      "The critical difference between inventing a paradigm and executing a consumer market product",
+      "Final takeaway on corporate inertia and a natural invitation to subscribe"
+     ],
+     "words": 210
+    }
+   ],
+   "shorts": [
+    {
+     "angle": "The $100,000 PC Disaster",
+     "hook": "In 1981, Xerox tried to sell the world's most advanced computer for the modern price of $350,000."
+    }
+   ],
+   "thumbnail": {
+    "visual": "A vintage 1970s portrait-mode computer monitor glowing with monochrome graphical windows in a dark laboratory, flanked by an original mechanical three-button mouse",
+    "text": "THEY GAVE IT AWAY",
+    "chars": []
+   }
+  }
+ }
 }
