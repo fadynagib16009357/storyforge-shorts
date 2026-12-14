@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-14T07:19:49+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 11.9-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-14T07:20:42+00:00] topic chosen automatically: How Xerox Invented the Modern PC and Gave It to Apple",
   "[2026-12-14T07:24:38+00:00] plan ready: 'How Xerox Handed the Modern PC to Apple', 7 chapters, 75 scenes, 1348 words, 1 Shorts",
   "[2026-12-14T07:27:12+00:00] 63 images ready",
-  "[2026-12-14T07:32:02+00:00] narration: 11.9 min at speed 1.00, 1348 timed words, voice am_michael (kokoro)"
+  "[2026-12-14T07:32:02+00:00] narration: 11.9 min at speed 1.00, 1348 timed words, voice am_michael (kokoro)",
+  "[2026-12-14T07:45:21+00:00] long video rendered in 712s: 1920x1080, 11.9 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "878416504"
+  "work": "878464977",
+  "long": {
+   "file": "20261214-071949-mo-auto-long.mp4",
+   "asset": "878463149",
+   "sha256": "04e242bdbe39f8706f3d0ce08c4e2b92004e907168bc89f1b5bf71d644fb0ca8",
+   "duration": 714.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-14T07:33:29+00:00",
+ "updated": "2026-12-14T07:45:25+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Billion-Dollar Gift: How Xerox Handed Computing to Apple",
@@ -1289,5 +1296,35 @@
    74
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Golden Handshake"
+  ],
+  [
+   97.9,
+   "Inventing Tomorrow"
+  ],
+  [
+   207.0,
+   "Anatomy of a Revolution"
+  ],
+  [
+   321.6,
+   "Software from the Future"
+  ],
+  [
+   418.0,
+   "The Production Ceiling"
+  ],
+  [
+   514.7,
+   "The Star's Misstep"
+  ],
+  [
+   622.7,
+   "The Real Price of Vision"
+  ]
+ ]
 }
