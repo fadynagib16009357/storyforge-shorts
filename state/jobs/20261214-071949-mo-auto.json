@@ -18,13 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-14T07:19:49+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/n5z34ENCgL8/edit → 'Related video' → choose “How Xerox Handed the Modern PC to Apple” (https://youtu.be/PwFVdyrxRtM) → Save."
+ ],
  "log": [
   "[2026-12-14T07:19:49+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-14T07:20:42+00:00] topic chosen automatically: How Xerox Invented the Modern PC and Gave It to Apple",
@@ -33,7 +35,12 @@
   "[2026-12-14T07:32:02+00:00] narration: 11.9 min at speed 1.00, 1348 timed words, voice am_michael (kokoro)",
   "[2026-12-14T07:45:21+00:00] long video rendered in 712s: 1920x1080, 11.9 min",
   "[2026-12-14T07:45:27+00:00] thumbnail ready",
-  "[2026-12-14T07:47:17+00:00] Short 1 rendered: 49.5s — The $350,000 Xerox Computer Disaster"
+  "[2026-12-14T07:47:17+00:00] Short 1 rendered: 49.5s — The $350,000 Xerox Computer Disaster",
+  "[2026-12-14T07:47:24+00:00] quality checks passed",
+  "[2026-12-14T07:47:30+00:00] long video uploaded: https://youtu.be/PwFVdyrxRtM (public)",
+  "[2026-12-14T07:47:34+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-14T07:47:38+00:00] Short 1 uploaded: https://youtube.com/shorts/n5z34ENCgL8 (public). Related video: manual_required",
+  "[2026-12-14T07:47:38+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/n5z34ENCgL8/edit → 'Related video' → choose “How Xerox Handed the Modern PC to Apple” (https://youtu.be/PwFVdyrxRtM) → Save."
  ],
  "assets": {
   "shorts": [
@@ -46,7 +53,7 @@
     "title": "The $350,000 Xerox Computer Disaster"
    }
   ],
-  "work": "878464977",
+  "work": "878472609",
   "long": {
    "file": "20261214-071949-mo-auto-long.mp4",
    "asset": "878463149",
@@ -55,9 +62,45 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "n5z34ENCgL8",
+    "url": "https://youtube.com/shorts/n5z34ENCgL8",
+    "privacy": "public",
+    "uploaded_at": "2026-12-14T07:47:37+00:00",
+    "title": "The $350,000 Xerox Computer Disaster",
+    "related": {
+     "status": "manual_required",
+     "short_id": "n5z34ENCgL8",
+     "long_id": "PwFVdyrxRtM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/n5z34ENCgL8/edit → 'Related video' → choose “How Xerox Handed the Modern PC to Apple” (https://youtu.be/PwFVdyrxRtM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Billion-Dollar Failures",
+    "comment_id": "UgxjvewH1j7qfSX_wpd4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "PwFVdyrxRtM",
+   "url": "https://youtu.be/PwFVdyrxRtM",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-14T07:47:30+00:00",
+   "thumbnail": "set",
+   "playlist": "Billion-Dollar Failures",
+   "comment_id": "Ugwi3su17utmass3a_d4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-14T07:47:17+00:00",
+ "updated": "2026-12-14T07:47:39+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Billion-Dollar Gift: How Xerox Handed Computing to Apple",
@@ -1338,5 +1381,56 @@
    "The Real Price of Vision"
   ]
  ],
- "thumb_path": "state/jobs/20261214-071949-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261214-071949-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-14T07:47:23+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261214-071949-mo-auto-long.mp4",
+   "title": "How Xerox Handed the Modern PC to Apple",
+   "description": "Discover how Xerox invented the graphical user interface and personal computing in the 1970s, only to watch Apple commercialize the technology. Learn the crucial business decisions and missteps behind one of tech history's greatest lost opportunities.\n\nChapters\n00:00 The Golden Handshake\n01:37 Inventing Tomorrow\n03:27 Anatomy of a Revolution\n05:21 Software from the Future\n06:58 The Production Ceiling\n08:34 The Star's Misstep\n10:22 The Real Price of Vision\n\nSources\n• Wikipedia: Xerox Alto — https://en.wikipedia.org/wiki/Xerox_Alto\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#Xerox #Apple #BusinessHistory",
+   "tags": "Xerox PARC, Apple history, Steve Jobs, Graphical user interface, Personal computer history, Tech business history, Silicon Valley history, Xerox Star, Apple Lisa, Business failure cases, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261214-071949-mo-auto/thumb.jpg",
+   "titles": [
+    "How Xerox Handed the Modern PC to Apple",
+    "The Billion-Dollar Gift: Xerox and Apple",
+    "Why Xerox Lost the Personal Computer Revolution"
+   ],
+   "pinned_comment": "Do you think Xerox could have successfully launched the personal computer themselves, or was their corporate culture holding them back?",
+   "playlist": "Billion-Dollar Failures"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261214-071949-mo-auto-short1.mp4",
+    "title": "The $350,000 Xerox Computer Disaster",
+    "description": "In 1981, Xerox tried to sell a computer for the modern price of $350,000.\n\n▶ Full video: How Xerox Handed the Modern PC to Apple\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: Xerox Alto\n\n#Shorts #Xerox #TechHistory #Business",
+    "titles": [
+     "The $350,000 Xerox Computer Disaster",
+     "Why Xerox Couldn't Sell Its Own Invention",
+     "The Most Expensive PC in History"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Xerox Handed the Modern PC to Apple”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
