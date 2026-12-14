@@ -19,437 +19,1272 @@
  "also_upload": "",
  "created": "2026-12-14T07:19:49+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 2,
- "detail": "Writing: chapter 1",
+ "stage": "images",
+ "progress": 22,
+ "detail": "Generating images: 16/63",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-14T07:19:49+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
-  "[2026-12-14T07:20:42+00:00] topic chosen automatically: How Xerox Invented the Modern PC and Gave It to Apple"
+  "[2026-12-14T07:20:42+00:00] topic chosen automatically: How Xerox Invented the Modern PC and Gave It to Apple",
+  "[2026-12-14T07:24:38+00:00] plan ready: 'How Xerox Handed the Modern PC to Apple', 7 chapters, 75 scenes, 1348 words, 1 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "878387207"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-14T07:23:56+00:00",
+ "updated": "2026-12-14T07:25:21+00:00",
  "topic_auto": true,
- "plan_steps": {
-  "research": {
-   "text": "### Xerox Alto\nThe Xerox Alto is a computer system developed at Xerox PARC (Palo Alto Research Center) in the 1970s. It is considered one of the first workstations or personal computers, and its development pioneered many aspects of modern computing. The advances include graphical user interface (GUI), computer mouse, Ethernet networking, and the ability to run multiple applications simultaneously. It is one of the first computers to use a WYSIWYG (What You See Is What You Get) text editor and has a bit-mapped display. The Alto did not succeed commercially, but it had a significant influence on the development of future computer systems.\nThe Alto was designed for an operating system based on a GUI, later using the desktop metaphor. The first machines were introduced on March 1, 1973, and in limited production starting one decade before Xerox's designs inspired Apple to release the first mass-market GUI computers. The Alto is contained in a relatively small cabinet and uses a custom central processing unit (CPU) built from multiple SSI and MSI integrated circuits. Each machine cost tens of thousands of dollars. Few were built initially, but by the late 1970s, about 1,000 were in use at various Xerox laboratories, and about another 500 in several universities. Total production was about 2,000 systems.\nThe Alto became well known in Silicon Valley and its GUI was increasingly seen as the future of computing. In 1979, Steve Jobs arranged a visit to Xerox PARC, during which Apple Computer personnel received demonstrations of Xerox technology in exchange for Xerox being able to purchase stock options in Apple. After two visits to see the Alto, Apple engineers used the concepts in developing the Lisa and Macintosh systems.\nIn 1981, Xerox commercialized a line of office computers, the Star, based on concepts from the Alto. A complete office system including several workstations, storage, and a laser printer cost up to $100,000 (equivalent to $350,000 in 2025). Like the Alto, the Star had little direct impact on the market.\n\n== History ==\n\nThe Alto is the first computer with a graphical operating system, and was built on earlier graphical interface designs. It was conceived in 1972 in a memo written by Butler Lampson, inspired by the oN-Line System (NLS) developed by Douglas Engelbart and Dustin Lindberg at SRI International (SRI). Of further influence was the PLATO education system developed at the Computer-based Education Research Laboratory at the University of Illinois. The Alto was designed mostly by Charles P. Thacker. Industrial Design and manufacturing was sub-contracted to Xerox's Special Programs Group in El Segundo, whose team included program manager Doug Stewart, operations manager Abbey Silverstone, and industrial designer Bob Nishimura. An initial run of 30 units was produced by the Special Programs Group, working with John Ellenby at PARC and Stewart and Silverstone at El Segundo, who were responsible for re-designing the Alto's electronics. Due to the success of the pilot run, the team went on to produce approximately 2,000 units over the next ten years.\nSeveral Xerox Alto chassis are on display at the Computer History Museum in Mountain View, California, one is on display at the Mimms Museum of Technology and Art in Roswell, Georgia, and several are in private hands. Running systems are on display at the System Source Computer Museum in Hunt Valley, Maryland. Charles P. Thacker was awarded the 2009 Turing Award of the Association for Computing Machinery on March 9, 2010, for his pioneering design and realization of the Alto. The 2004 Charles Stark Draper Prize was awarded to Thacker, Alan C. Kay, Butler Lampson, and Robert W. Taylor for their work on Alto.\nOn October 21, 2014, source code for Alto software, and other resources, were released by the Computer History Museum.\n\n== Architecture ==\nThe following description is based mostly on the August 1976 Alto Hardware Manual by Xerox PARC.\nAlto uses a microcoded design, but unlike many computers, the microcode engine is not hidden from the programmer in a layered design. Applications such as Pinball take advantage of this to accelerate performance. The Alto has a bit-slice arithmetic logic unit (ALU) based on the Texas Instruments 74181 chip, a ROM control store with a writable control store extension and has 128 (expandable to 512) KB of main memory organized in 16-bit words. Mass storage is provided by a hard disk drive that uses a removable 2.5 MB one-platter cartridge (Diablo Systems, a company Xerox later bought) similar to those used by the IBM 2310. The base machine and one disk drive are housed in a cabinet about the size of a small refrigerator; one more disk drive can be added via daisy-chaining.\nAlto both blurs and ignores the distinction between functional elements. Rather than a distinct central processing unit with a well-defined electrical interface (such as a system bus) to storage and peripherals, the Alto ALU interacts directly with hardware interfaces to memory and peripherals, driven by microinstructions that are output from the control store. The microcode machine supports up to 16 cooperative multitasking tasks, each with fixed priority. The emulator task executes the normal instruction set to which most applications are written; that instruction set is similar to a Data General Nova. Other tasks serve the display, memory refresh, disk, network, and other I/O functions. For example, the bitmap display controller is little more than a 16-bit shift register; microcode moves display refresh data from main memory to the shift register, which serializes it into a display of pixels corresponding to the ones and zeros of the memory data. Ethernet is likewise supported by minimal hardware, with a shift register that acts bidirectionally to serialize output words and deserialize input words. Its speed was designed to be 3 Mbit/s because the microcode engine can not go faster and continue to support the video display, disk activity, and memory refresh.\nUnlike most minicomputers of the era, Alto does not support a serial terminal for user interface. Apart from an Ethernet connection, the Alto's only common output device is a bi-level (black and white) cathode-ray tube (CRT) display with a tilt-and-swivel base, mounted in portrait orientation rather than the more common \"landscape\" orientation. Its input devices are a custom detachable keyboard, a three-button mouse, and an optional 5-key chorded keyboard (chord keyset). The last two items had been introduced by SRI's On-Line System and the mouse was an instant success among Alto users, but the chord keyset never became popular.\nIn the early mice, the buttons are three narrow bars, arranged top to bottom rather than side to side; they were named after their colors in the documentation. The motion is sensed by two perpendicular wheels. These were soon replaced with a ball-type mouse, which was invented by Ronald E. Rider and developed by Bill English. These are photo-mechanical mice, first using white light, and then infrared (IR), to count the rotations of wheels inside the mouse.\nEach key on the Alto keyboard is represented as a separate bit in a set of memory locations. As a result, it is possible to read multiple key presses simultaneously. This trait can be used to alter from where on the disk the Alto boots. The keyboard value is used as the sector address on the disk to boot from, and by holding specific keys down while pressing the boot button, different microcode and operating systems can be loaded. This gave rise to the expression \"nose boot\" where the keys needed to boot for a test OS release requires more fingers than the user can articulate. Nose boots were obsoleted by the move2keys program that shifts files on the disk so that a specified key sequence can be used.\nSeveral other I/O devices were developed for the Alto, including a television camera, the Hy-Type daisywheel printer and a parallel port, although these were quite rare. The Alto could also control external disk drives to act as a file server. This was a common application for the machine.\n\n== Software ==\n\nEarly software for the Alto was written in the programming language BCPL, and later in Mesa, which was not widely used outside PARC but influenced several later languages, such as Modula. The Alto used an early version of ASCII which lacked the underscore character, instead having the left-arrow character used in ALGOL 60 and many derivatives for the assignment operator: this peculiarity may have been the source of the CamelCase style for compound identifiers. Altos were also microcode-programmable by users.\nThe Alto helped popularize the use of raster graphics model for all output, including text and graphics. It also introduced the concept of the bit block transfer operation (bit blit, BitBLT), as the fundamental programming interface to the display. Despite its small memory size, many innovative programs were written for the Alto, including:\n\nthe fi",
-   "sources": [
-    {
-     "title": "Wikipedia: Xerox Alto",
-     "url": "https://en.wikipedia.org/wiki/Xerox_Alto"
-    }
-   ]
-  },
-  "outline": {
-   "title": "The Billion-Dollar Gift: How Xerox Handed Computing to Apple",
-   "logline": "In the 1970s, Xerox built the future of personal computing at its Palo Alto lab, only to let Apple walk away with the ideas that reshaped the world.",
-   "source": "Xerox PARC historical records and Alto technical manuals",
-   "characters": [
-    {
-     "id": "steve_jobs_figure",
-     "name": "Steve Jobs Silhouette",
-     "look": "A slender silhouette of a young man with dark, shoulder-length hair and a casual button-down shirt, seen from behind or in profile without facial features"
-    },
-    {
-     "id": "parc_engineer",
-     "name": "PARC Engineer",
-     "look": "A silhouette of a 1970s researcher wearing thick horn-rimmed glasses in profile, rolled-up short-sleeve dress shirt, and a lanyard badge, face obscured by shadow"
-    }
-   ],
-   "style_extra": "Candid 1970s cinematic documentary style, muted warm corporate tones, analog film grain, dramatic high-contrast side lighting",
-   "chapters": [
-    {
-     "title": "The Golden Handshake",
-     "summary": "In late 1979, Steve Jobs and Apple engineers walk into Xerox PARC, striking a deal that gives them access to revolutionary computing breakthroughs in exchange for pre-IPO stock.",
-     "key_points": [
-      "Steve Jobs arranged a visit to Xerox PARC in 1979",
-      "Apple personnel received demonstrations of Xerox technology",
-      "In exchange, Xerox received the right to buy Apple stock options",
-      "The visit revealed a fully functional graphical user interface running years ahead of its time"
-     ],
-     "words": 210
-    },
-    {
-     "title": "Inventing Tomorrow",
-     "summary": "The origins of the Xerox Alto in 1972 under Butler Lampson and Charles P. Thacker, blending cutting-edge concepts from Douglas Engelbart and PLATO into a single workstation.",
-     "key_points": [
-      "Conceived in 1972 through a memo written by Butler Lampson",
-      "Influenced by Douglas Engelbart's NLS and the University of Illinois PLATO system",
-      "Designed primarily by Charles P. Thacker",
-      "Introduced on March 1, 1973, in limited production"
-     ],
-     "words": 220
-    },
-    {
-     "title": "Anatomy of a Revolution",
-     "summary": "How the Alto's hardware defied the conventions of 1970s computing with portrait CRT screens, a three-button mouse, bit-slice processing, and Ethernet networking.",
-     "key_points": [
-      "Cabinet the size of a small refrigerator with a removable 2.5 MB Diablo disk cartridge",
-      "Portrait orientation black-and-white CRT display with tilt-and-swivel base",
-      "Custom three-button mouse and optional chorded keyset",
-      "3 Mbit/s Ethernet running directly through microcode"
-     ],
-     "words": 229
-    },
-    {
-     "title": "Software from the Future",
-     "summary": "The software architecture that brought the desktop metaphor to life, from bitmapped graphics and BitBLT to WYSIWYG editing and simultaneous multitasking.",
-     "key_points": [
-      "Cooperative multitasking supporting up to 16 tasks",
-      "Bit-slice ALU based on the Texas Instruments 74181 chip with 128 to 512 KB memory",
-      "Introduction of the BitBLT operation and raster graphics display",
-      "WYSIWYG document editing and early CamelCase code conventions"
-     ],
-     "words": 220
-    },
-    {
-     "title": "The Production Ceiling",
-     "summary": "Despite manufacturing around 2,000 units across labs and universities, the Alto remained an expensive internal tool rather than a mass-market commercial product.",
-     "key_points": [
-      "Manufacturing handled by Xerox's Special Programs Group in El Segundo",
-      "Each unit cost tens of thousands of dollars to construct",
-      "About 1,000 units used internally at Xerox and 500 across universities",
-      "Total production reached approximately 2,000 machines over a decade"
-     ],
-     "words": 200
-    },
-    {
-     "title": "The Star's Misstep",
-     "summary": "Xerox tries to commercialize the technology in 1981 with the Xerox Star, but exorbitant pricing and corporate mispositioning cause it to stumble while Apple builds Lisa and Macintosh.",
-     "key_points": [
-      "Xerox commercialized the Star office system in 1981 based on the Alto",
-      "A full setup cost up to $100,000, equivalent to $350,000 in 2025",
-      "The Star had very little direct market impact",
-      "Apple engineers took the demonstrated concepts directly into Lisa and Macintosh"
-     ],
-     "words": 210
-    },
-    {
-     "title": "The Real Price of Vision",
-     "summary": "Reflecting on the legacy of PARC, the academic recognition of its engineers, and the core business lesson of why invention alone never guarantees commercial victory.",
-     "key_points": [
-      "Charles P. Thacker awarded the 2009 Turing Award; Thacker, Kay, Lampson, and Taylor won the Draper Prize",
-      "Source code released in 2014 by the Computer History Museum",
-      "The critical difference between inventing a paradigm and executing a consumer market product",
-      "Final takeaway on corporate inertia and a natural invitation to subscribe"
-     ],
-     "words": 210
-    }
-   ],
-   "shorts": [
-    {
-     "angle": "The $100,000 PC Disaster",
-     "hook": "In 1981, Xerox tried to sell the world's most advanced computer for the modern price of $350,000."
-    }
-   ],
-   "thumbnail": {
-    "visual": "A vintage 1970s portrait-mode computer monitor glowing with monochrome graphical windows in a dark laboratory, flanked by an original mechanical three-button mouse",
-    "text": "THEY GAVE IT AWAY",
-    "chars": []
-   }
-  },
-  "chapter_0": [
+ "plan": {
+  "title": "The Billion-Dollar Gift: How Xerox Handed Computing to Apple",
+  "logline": "In the 1970s, Xerox built the future of personal computing at its Palo Alto lab, only to let Apple walk away with the ideas that reshaped the world.",
+  "source": "Xerox PARC historical records and Alto technical manuals",
+  "characters": [
    {
-    "text": "In late 1979, the future of personal computing sat locked inside a corporate research lab in Palo Alto.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A sleek, low-slung brutalist concrete research facility surrounded by eucalyptus trees under an overcast sky.",
-    "environment": "Palo Alto Research Center exterior, late autumn afternoon, overcast, concrete architecture",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "drone"
+    "id": "steve_jobs_figure",
+    "name": "Steve Jobs Silhouette",
+    "look": "A slender silhouette of a young man with dark, shoulder-length hair and a casual button-down shirt, seen from behind or in profile without facial features"
    },
    {
-    "text": "Xerox had poured millions into developing the Alto, an experimental machine that defied everything the industry understood about computers.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A standalone Alto workstation resting on an office desk, featuring a portrait monitor and an under-desk cabinet.",
-    "environment": "Spacious 1970s carpeted research laboratory, fluorescent office lighting, desks with cables",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "It was not a commercial product; each custom system cost tens of thousands of dollars to manufacture.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Internal circuitry boards with integrated circuits and complex wiring inside an open refrigerator-sized computer chassis.",
-    "environment": "Hardware engineering workbench, warm incandescent work lamps, tools and circuit testers",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Only about two thousand units would ever be built, mostly scattered across university laboratories and Xerox facilities.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Several glowing monochrome portrait screens lined up along laboratory benches in a quiet, empty computer lab.",
-    "environment": "Dim academic computing facility, soft ambient green-white phosphor glow, rows of empty chairs",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Steve Jobs heard whispers about this marvel across Silicon Valley and negotiated a rare private demonstration.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A slender silhouette of a young man with dark shoulder-length hair walking through glass corridor doors.",
-    "environment": "Glass-walled office corridor, late afternoon light, shadows stretching across polished linoleum",
-    "composition": "over-the-shoulder",
-    "chars": [
-     "steve_jobs_figure"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "footsteps"
-   },
-   {
-    "text": "The price of admission was extraordinary: Xerox gained the right to purchase valuable stock options in Apple.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A fountain pen signing a formal corporate investment contract lying beside a leather-bound folder on a mahogany table.",
-    "environment": "Corporate boardroom, directional desk lamp light, rich wood finishes",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "tense",
-    "sfx": "none"
-   },
-   {
-    "text": "With the deal sealed, Apple engineers followed Jobs through the doors of PARC for a series of private demos.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A silhouette of a researcher wearing thick horn-rimmed glasses greeting visiting figures at a laboratory entrance.",
-    "environment": "Inside Xerox PARC research wing, soft fluorescent ceiling lights, technical chalkboards in background",
-    "composition": "medium shot",
-    "chars": [
-     "parc_engineer",
-     "steve_jobs_figure"
-    ],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "door"
-   },
-   {
-    "text": "On a glowing portrait screen, the Xerox team revealed a fully functional graphical user interface operating smoothly.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A monochrome vertical CRT monitor displaying multiple overlapping rectangular windows, icons, and black-on-white text.",
-    "environment": "Dim research laboratory corner, illuminated solely by CRT monitor glow",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "flicker"
-   },
-   {
-    "text": "A hand guided a mechanical mouse, effortlessly selecting text on a screen that mirrored a real printed sheet of paper.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A three-button rectangular mouse resting on a wooden desk beside an illuminated keyboard, hand resting on it.",
-    "environment": "Desktop workspace, warm side light illuminating the plastic mouse shell and coiled cable",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "While industry rivals were trapped typing cryptic command lines, Xerox researchers were navigating digital desktops in real time.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The silhouette of a researcher pointing at overlapping windows on a bit-mapped screen while visitors observe from behind.",
-    "environment": "PARC demonstration bay, blue and white light spilling from the terminal across engineering benches",
-    "composition": "wide shot",
-    "chars": [
-     "parc_engineer",
-     "steve_jobs_figure"
-    ],
-    "camera": "pull_out",
-    "delivery": "tense",
-    "sfx": "none"
-   },
-   {
-    "text": "Jobs realized instantly that he was looking at the future, and Apple would never be the same again.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A slender silhouette of a young man viewed in profile against the ambient glow of the workstation display.",
-    "environment": "Darkened lab bay, sharp high-contrast rim light tracing the silhouette",
-    "composition": "medium close-up",
-    "chars": [
-     "steve_jobs_figure"
-    ],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "boom"
+    "id": "parc_engineer",
+    "name": "PARC Engineer",
+    "look": "A silhouette of a 1970s researcher wearing thick horn-rimmed glasses in profile, rolled-up short-sleeve dress shirt, and a lanyard badge, face obscured by shadow"
    }
   ],
-  "chapter_1": [
+  "style_extra": "Candid 1970s cinematic documentary style, muted warm corporate tones, analog film grain, dramatic high-contrast side lighting",
+  "chapters": [
    {
-    "text": "In 1972, inside the sunlit offices of Palo Alto, researcher Butler Lampson typed out a radical manifesto.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A vintage mechanical typewriter on a cluttered wooden desk with paper sheets covered in typed lines, viewed in warm afternoon light.",
-    "environment": "Palo Alto Research Center laboratory office, 1972, sunlight cutting through horizontal window blinds, dusty air.",
-    "composition": "Close-up shot focused on typewriter keys and freshly struck paper.",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
+    "title": "The Golden Handshake",
+    "scenes": [
+     {
+      "text": "In late 1979, the future of personal computing sat locked inside a corporate research lab in Palo Alto.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A sleek, low-slung brutalist concrete research facility surrounded by eucalyptus trees under an overcast sky., Palo Alto Research Center exterior, late autumn afternoon, overcast, concrete architecture, wide establishing shot",
+      "environment": "Palo Alto Research Center exterior, late autumn afternoon, overcast, concrete architecture",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "drone"
+     },
+     {
+      "text": "Xerox had poured millions into developing the Alto, an experimental machine that defied everything the industry understood about computers.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A standalone Alto workstation resting on an office desk, featuring a portrait monitor and an under-desk cabinet., Spacious 1970s carpeted research laboratory, fluorescent office lighting, desks with cables, medium shot",
+      "environment": "Spacious 1970s carpeted research laboratory, fluorescent office lighting, desks with cables",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "It was not a commercial product; each custom system cost tens of thousands of dollars to manufacture.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Internal circuitry boards with integrated circuits and complex wiring inside an open refrigerator-sized computer chassis., Hardware engineering workbench, warm incandescent work lamps, tools and circuit testers, close-up",
+      "environment": "Hardware engineering workbench, warm incandescent work lamps, tools and circuit testers",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Only about two thousand units would ever be built, mostly scattered across university laboratories and Xerox facilities.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Several glowing monochrome portrait screens lined up along laboratory benches in a quiet, empty computer lab., Dim academic computing facility, soft ambient green-white phosphor glow, rows of empty chairs, wide shot",
+      "environment": "Dim academic computing facility, soft ambient green-white phosphor glow, rows of empty chairs",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Steve Jobs heard whispers about this marvel across Silicon Valley and negotiated a rare private demonstration.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A slender silhouette of a young man with dark shoulder-length hair walking through glass corridor doors., Glass-walled office corridor, late afternoon light, shadows stretching across polished linoleum, over-the-shoulder",
+      "environment": "Glass-walled office corridor, late afternoon light, shadows stretching across polished linoleum",
+      "composition": "over-the-shoulder",
+      "chars": [
+       "steve_jobs_figure"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "The price of admission was stock in Apple, allowing Xerox to purchase shares before the public offering.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A fountain pen signing a formal corporate investment contract lying beside a leather-bound folder on a mahogany table., Corporate boardroom, directional desk lamp light, rich wood finishes, close-up",
+      "environment": "Corporate boardroom, directional desk lamp light, rich wood finishes",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "With the deal sealed, Apple engineers followed Jobs through the doors of PARC for a series of private demos.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouette of a researcher wearing thick horn-rimmed glasses greeting visiting figures at a laboratory entrance., Inside Xerox PARC research wing, soft fluorescent ceiling lights, technical chalkboards in background, medium shot",
+      "environment": "Inside Xerox PARC research wing, soft fluorescent ceiling lights, technical chalkboards in background",
+      "composition": "medium shot",
+      "chars": [
+       "parc_engineer",
+       "steve_jobs_figure"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "door"
+     },
+     {
+      "text": "On a glowing portrait screen, the Xerox team revealed a fully functional graphical user interface operating smoothly.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A monochrome vertical CRT monitor displaying multiple overlapping rectangular windows, icons, and black-on-white ., Dim research laboratory corner, illuminated solely by CRT monitor glow, close-up",
+      "environment": "Dim research laboratory corner, illuminated solely by CRT monitor glow",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "flicker"
+     },
+     {
+      "text": "A hand guided a mechanical mouse, effortlessly selecting text on a screen that mirrored a real printed sheet of paper.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A three-button rectangular mouse resting on a wooden desk beside an illuminated keyboard, hand resting on it., Desktop workspace, warm side light illuminating the plastic mouse shell and coiled cable, close-up",
+      "environment": "Desktop workspace, warm side light illuminating the plastic mouse shell and coiled cable",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "While industry rivals were trapped typing cryptic command lines, Xerox researchers were navigating digital desktops in real time.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The silhouette of a researcher pointing at overlapping windows on a bit-mapped screen while visitors observe from behind., PARC demonstration bay, blue and white light spilling from the terminal across engineering benches, wide shot",
+      "environment": "PARC demonstration bay, blue and white light spilling from the terminal across engineering benches",
+      "composition": "wide shot",
+      "chars": [
+       "parc_engineer",
+       "steve_jobs_figure"
+      ],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Jobs realized instantly that he was looking at the future, and Apple would never be the same again.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A slender silhouette of a young man viewed in profile against the ambient glow of the workstation display., Darkened lab bay, sharp high-contrast rim light tracing the silhouette, medium close-up",
+      "environment": "Darkened lab bay, sharp high-contrast rim light tracing the silhouette",
+      "composition": "medium close-up",
+      "chars": [
+       "steve_jobs_figure"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom"
+     }
+    ]
    },
    {
-    "text": "His memo proposed a computer dedicated to a single human being, defying the corporate dogma of shared mainframes.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The silhouette of parc_engineer leaning over engineering diagrams spread across a workbench, with thick glasses catching the lamp light.",
-    "environment": "Laboratory interior, warm desk lamp glowing against deep blue ambient shadows, chalkboard covered in equations behind.",
-    "composition": "Over-the-shoulder shot showing the engineer's back and paper schematics.",
-    "chars": [
-     "parc_engineer"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
+    "title": "Inventing Tomorrow",
+    "scenes": [
+     {
+      "text": "In 1972, inside the sunlit offices of Palo Alto, researcher Butler Lampson typed out a radical manifesto.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A vintage mechanical typewriter on a cluttered wooden desk with paper sheets covered in typed lines, viewed in warm afternoon light., Palo Alto Research Center laboratory office, 1972, sunlight cutting through horizontal window blinds, dusty air., Close-up shot focused on typewriter keys and freshly struck paper.",
+      "environment": "Palo Alto Research Center laboratory office, 1972, sunlight cutting through horizontal window blinds, dusty air.",
+      "composition": "Close-up shot focused on typewriter keys and freshly struck paper.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "His memo proposed a computer dedicated to a single human being, defying the corporate dogma of shared mainframes.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The silhouette of parc_engineer leaning over engineering diagrams spread across a workbench, with thick glasses catching the lamp light., Laboratory interior, warm desk lamp glowing against deep blue ambient shadows, chalkboard covered in equations behind., Over-the-shoulder shot showing the engineer's back and paper schematics.",
+      "environment": "Laboratory interior, warm desk lamp glowing against deep blue ambient shadows, chalkboard covered in equations behind.",
+      "composition": "Over-the-shoulder shot showing the engineer's back and paper schematics.",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The conceptual blueprint drew directly from Douglas Engelbart's pioneering NLS system, which introduced the mouse to the world.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An early wooden three-button prototype computer mouse resting beside wire-bound research notebooks and coiled cables., 1970s laboratory desk, soft directional spotlight, wood grain textures., Low-angle close-up of the mechanical pointing device.",
+      "environment": "1970s laboratory desk, soft directional spotlight, wood grain textures.",
+      "composition": "Low-angle close-up of the mechanical pointing device.",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Lampson also looked eastward to the University of Illinois and its revolutionary PLATO education network.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An early plasma terminal screen glowing with amber vector graphics in a dimmed laboratory alcove., University research lab setting, low ambient light, vintage computer terminals lining the desks., Medium shot of glowing monochrome display surrounded by darkness.",
+      "environment": "University research lab setting, low ambient light, vintage computer terminals lining the desks.",
+      "composition": "Medium shot of glowing monochrome display surrounded by darkness.",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "flicker"
+     },
+     {
+      "text": "Turning these theoretical dreams into real silicon fell largely to lead hardware engineer Charles P. Thacker.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The silhouette of parc_engineer working with an oscilloscope and soldering iron over a custom circuit board., Hardware prototyping bench, illuminated by an adjustable task lamp, wires, test leads, and logic chips scattered., Profile shot of the engineer's silhouette concentrating over electronics.",
+      "environment": "Hardware prototyping bench, illuminated by an adjustable task lamp, wires, test leads, and logic chips scattered.",
+      "composition": "Profile shot of the engineer's silhouette concentrating over electronics.",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Thacker crafted a custom central processor, knitting together integrated circuits to execute microcode directly on bare hardware.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Dense rows of dual in-line integrated circuit packages and jumper wires mounted on a copper-etched prototyping board., Electronics workstation, bright overhead fluorescent laboratory tubes., Macro shot of microchips, circuit traces, and soldering pins.",
+      "environment": "Electronics workstation, bright overhead fluorescent laboratory tubes.",
+      "composition": "Macro shot of microchips, circuit traces, and soldering pins.",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The machine was christened the Alto, housed in a chassis the size of a small domestic refrigerator.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A beige metal computer cabinet cabinet standing upright on carpet next to an office desk, cables running along the baseboard., Corporate research center office, beige carpeting, wood paneling, early 1970s aesthetic., Wide establishing shot of the computer workstation and desk.",
+      "environment": "Corporate research center office, beige carpeting, wood paneling, early 1970s aesthetic.",
+      "composition": "Wide establishing shot of the computer workstation and desk.",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Inside spun a removable two-and-a-half-megabyte cartridge disk, granting users instant access to local files.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A large translucent blue magnetic platter disk cartridge resting partially inserted inside an industrial disk drive slot., Server bay and disk enclosure unit, brushed aluminum front panel., Close-up angled shot of the disk drive mechanism and cartridge.",
+      "environment": "Server bay and disk enclosure unit, brushed aluminum front panel.",
+      "composition": "Close-up angled shot of the disk drive mechanism and cartridge.",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "On March 1, 1973, Xerox officially introduced the first operating Alto into limited production.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A tall portrait-oriented CRT monitor glowing to life on a clean desk, displaying crisp black  against a white background., Palo Alto laboratory at dawn, early morning blue light mixing with the warm glow of the cathode ray tube., Straight-on medium shot of the portrait monitor and keyboard.",
+      "environment": "Palo Alto laboratory at dawn, early morning blue light mixing with the warm glow of the cathode ray tube.",
+      "composition": "Straight-on medium shot of the portrait monitor and keyboard.",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Xerox built only a tiny pilot run initially, manufactured by their Special Programs Group down in El Segundo.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A clean industrial assembly floor with several Alto chassis lined up in various stages of construction., El Segundo manufacturing facility, clean white walls, overhead industrial lighting., Long shot down an assembly table with rows of metal chassis.",
+      "environment": "El Segundo manufacturing facility, clean white walls, overhead industrial lighting.",
+      "composition": "Long shot down an assembly table with rows of metal chassis.",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Each completed unit cost tens of thousands of dollars, making personal ownership unthinkable to the outside world.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A solitary completed Xerox Alto workstation illuminated under a single dramatic gallery-style overhead spotlight., Quiet carpeted showroom, deep shadows surrounding the illuminated workstation., Low-angle medium shot emphasizing the workstation's stature and expense.",
+      "environment": "Quiet carpeted showroom, deep shadows surrounding the illuminated workstation.",
+      "composition": "Low-angle medium shot emphasizing the workstation's stature and expense.",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "Yet beneath that towering price tag lay a working vision of the future, waiting for someone to recognize its true destiny.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The dark silhouette of steve_jobs_figure standing in profile at the edge of the frame, observing the glowing workstation from the shadows., Dimmed hallway outside a research bay, glass partition reflecting the screen's pale light., Wide over-the-shoulder shot framing the silhouette against the glowing screen.",
+      "environment": "Dimmed hallway outside a research bay, glass partition reflecting the screen's pale light.",
+      "composition": "Wide over-the-shoulder shot framing the silhouette against the glowing screen.",
+      "chars": [
+       "steve_jobs_figure"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
    },
    {
-    "text": "The conceptual blueprint drew directly from Douglas Engelbart's pioneering NLS system, which introduced the mouse to the world.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An early wooden three-button prototype computer mouse resting beside wire-bound research notebooks and coiled cables.",
-    "environment": "1970s laboratory desk, soft directional spotlight, wood grain textures.",
-    "composition": "Low-angle close-up of the mechanical pointing device.",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
+    "title": "Anatomy of a Revolution",
+    "scenes": [
+     {
+      "text": "By 1973, mainframes still dominated corporate basements, but inside Palo Alto, engineers had built something entirely different.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A darkened research lab floor illuminated only by blue equipment indicator lights, showing modern workstation desks positioned under ceiling strip lights., Xerox PARC research laboratory, evening, quiet ambient indoor lighting, wide establishing shot",
+      "environment": "Xerox PARC research laboratory, evening, quiet ambient indoor lighting",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "drone"
+     },
+     {
+      "text": "Underneath the desk sat a beige sheet-metal cabinet roughly the size of a small domestic refrigerator.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A low cabinet housing electronic circuit racks and ventilation grilles resting on industrial linoleum flooring beneath a wooden desk., Laboratory office corner, fluorescent ambient light, 1970s office interior, low angle",
+      "environment": "Laboratory office corner, fluorescent ambient light, 1970s office interior",
+      "composition": "low angle",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "It housed a slot for a removable Diablo disk cartridge, holding just two and a half megabytes of storage.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A large circular plastic hard disk cartridge being slotted into a front-loading drive bay on the chassis., Computer equipment room, bright task lamp lighting, metal hardware finish, close-up",
+      "environment": "Computer equipment room, bright task lamp lighting, metal hardware finish",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "tick"
+     },
+     {
+      "text": "Inside, a custom bit-slice processor ran custom microcode, coordinating display rendering and system tasks without traditional separate controllers.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Dense green circuit boards packed with Texas Instruments integrated circuits, gold-plated connectors, and hand-soldered bus wiring., Electronics workstation, macro illumination, technical components, close-up",
+      "environment": "Electronics workstation, macro illumination, technical components",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Rising above the table was the Alto's centerpiece: a tall, monochrome CRT screen turned sideways.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A portrait-oriented cathode ray tube monitor perched atop an articulated base on an office worktable., Research office desk, soft room light, clean workspace, medium shot",
+      "environment": "Research office desk, soft room light, clean workspace",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "This portrait orientation mirrored an eight-and-a-half by eleven-inch sheet of paper, mounted on a tilt-and-swivel base.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A portrait monitor showing a clear vertical page layout, viewed beside a printed paper report on the tabletop., Office desk with stationery and technical schematics, daylight from a side window, over-the-shoulder",
+      "environment": "Office desk with stationery and technical schematics, daylight from a side window",
+      "composition": "over-the-shoulder",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Beside the keyboard lay an unfamiliar input device: a smooth, sculpted housing carrying three tactile buttons.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An early mechanical three-button mouse resting on a textured desktop pad next to a sculpted mechanical keyboard., Quiet laboratory desk, gentle overhead fluorescent lighting, close-up",
+      "environment": "Quiet laboratory desk, gentle overhead fluorescent lighting",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "Users could also operate a five-key chorded keyset, allowing rapid text entry with one hand while navigating.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouette of a researcher's hand hovering above an ergonomic five-button chorded keypad next to a keyboard., Wood-laminate lab surface, side-lit with warm indoor glow, close-up",
+      "environment": "Wood-laminate lab surface, side-lit with warm indoor glow",
+      "composition": "close-up",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Connecting every Alto was another breakthrough: an internal shift register delivering three megabit per second Ethernet.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Thick coaxial networking cable running along the floor molding behind lab tables into the rear panel of a workstation chassis., Under-desk cable raceway in a research lab, dim floor-level lighting, low angle",
+      "environment": "Under-desk cable raceway in a research lab, dim floor-level lighting",
+      "composition": "low angle",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Microcode directly translated network packets alongside video refresh, pushing hardware boundaries without needing dedicated peripheral coprocessors.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouetted technician in glasses examining glowing diagnostic LEDs on an open computer rack frame., Test bench area, oscilloscope displays glowing green in background, medium shot",
+      "environment": "Test bench area, oscilloscope displays glowing green in background",
+      "composition": "medium shot",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Each workstation cost tens of thousands of dollars, making personal ownership impossible outside high-level research labs.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A row of three Alto workstations humming silently in a pristine research room, unoccupied late at night., University computer laboratory, glass partition walls, quiet room, wide establishing shot",
+      "environment": "University computer laboratory, glass partition walls, quiet room",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "power_down"
+     },
+     {
+      "text": "Yet beneath the plastic and metal, this architecture provided the exact foundation modern computing would build upon.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The silhouette of a young visitor observing the glowing phosphor display of the Alto from behind., PARC demonstration room, evening, dark shadows with soft blue monitor glow, over-the-shoulder",
+      "environment": "PARC demonstration room, evening, dark shadows with soft blue monitor glow",
+      "composition": "over-the-shoulder",
+      "chars": [
+       "steve_jobs_figure"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     }
+    ]
    },
    {
-    "text": "Lampson also looked eastward to the University of Illinois and its revolutionary PLATO education network.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An early plasma terminal screen glowing with amber vector graphics in a dimmed laboratory alcove.",
-    "environment": "University research lab setting, low ambient light, vintage computer terminals lining the desks.",
-    "composition": "Medium shot of glowing monochrome display surrounded by darkness.",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "flicker"
+    "title": "Software from the Future",
+    "scenes": [
+     {
+      "text": "Inside the beige cabinet of the Xerox Alto, computing shifted from text terminals to a whole new paradigm of software architecture.",
+      "visual": "A silhouette of a researcher reviewing a glowing monochrome screen inside a dark laboratory., PARC research room, dim amber lighting, bulky computer hardware., Medium profile shot",
+      "environment": "PARC research room, dim amber lighting, bulky computer hardware.",
+      "composition": "Medium profile shot",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The machine relied on a bit-slice arithmetic logic unit built from the Texas Instruments seventy-four eighteen-one chip.",
+      "visual": "Macro view of complex electronic circuit boards with vintage integrated circuits and copper traces., Electronics workbench, cool fluorescent light., Close-up",
+      "environment": "Electronics workbench, cool fluorescent light.",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Main memory ranged from one hundred twenty-eight to five hundred twelve kilobytes, organized entirely in sixteen-bit words.",
+      "visual": "Rows of vintage memory chips mounted on a green circuit board., Hardware lab, sterile lighting., Macro shot",
+      "environment": "Hardware lab, sterile lighting.",
+      "composition": "Macro shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "tick"
+     },
+     {
+      "text": "Beneath the surface, a microcode engine supported up to sixteen cooperative multitasking tasks running simultaneously with fixed priorities.",
+      "visual": "A researcher adjusting dials on an oscilloscope displaying glowing green waveforms., Testing lab at night, dim illumination., Over-the-shoulder shot",
+      "environment": "Testing lab at night, dim illumination.",
+      "composition": "Over-the-shoulder shot",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "drone"
+     },
+     {
+      "text": "These tasks managed everything from memory refresh and disk input to the network and display functions without a traditional operating system bus.",
+      "visual": "A silhouette of a worker reviewing schematics spread across a wooden desk., Office desk, desk lamp casting a warm pool of light., Medium shot",
+      "environment": "Office desk, desk lamp casting a warm pool of light.",
+      "composition": "Medium shot",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The display relied on raster graphics where memory bits translated directly into glowing pixels on a portrait-oriented screen.",
+      "visual": "A cathode-ray tube monitor glowing with crisp black-and-white lines of code and early interface windows., Darkened room, single glowing display., Close-up",
+      "environment": "Darkened room, single glowing display.",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "flicker"
+     },
+     {
+      "text": "Engineers introduced the BitBLT operation, allowing rapid manipulation of bitmap graphics across the screen.",
+      "visual": "Abstract representation of rectangular pixel blocks shifting across a grid on a monitor., Computer screen graphic, dark background., Straight-on framing",
+      "environment": "Computer screen graphic, dark background.",
+      "composition": "Straight-on framing",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "This graphical foundation made WYSIWYG document editing possible for the very first time on a workstation.",
+      "visual": "A silhouette of a researcher typing on a detached mechanical keyboard in front of a document window., Office interior, late afternoon light through blinds., Wide shot",
+      "environment": "Office interior, late afternoon light through blinds.",
+      "composition": "Wide shot",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Developers also established early coding conventions, including CamelCase naming for variables within their software.",
+      "visual": "Lines of source code displayed in a monospaced font on a high-contrast monitor., Coding workstation, dark room., Close-up",
+      "environment": "Coding workstation, dark room.",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Though locked inside Xerox labs, this software architecture laid the exact blueprint for the modern desktop computing era.",
+      "visual": "A silhouette of a young visitor looking intently at a glowing Alto workstation setup., PARC showroom, sleek modern interior of the 1970s., Low angle shot",
+      "environment": "PARC showroom, sleek modern interior of the 1970s.",
+      "composition": "Low angle shot",
+      "chars": [
+       "steve_jobs_figure"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "riser"
+     }
+    ]
    },
    {
-    "text": "Turning these theoretical dreams into real silicon fell largely to lead hardware engineer Charles P. Thacker.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The silhouette of parc_engineer working with an oscilloscope and soldering iron over a custom circuit board.",
-    "environment": "Hardware prototyping bench, illuminated by an adjustable task lamp, wires, test leads, and logic chips scattered.",
-    "composition": "Profile shot of the engineer's silhouette concentrating over electronics.",
-    "chars": [
-     "parc_engineer"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
+    "title": "The Production Ceiling",
+    "scenes": [
+     {
+      "text": "Inside Xerox's Special Programs Group in El Segundo, the reality of manufacturing a revolutionary machine met the cold friction of economics.",
+      "visual": "A silhouette of an assembly line workspace inside a 1970s factory with equipment crates and wiring harnesses under fluorescent light., Industrial factory floor, daytime, harsh fluorescent lighting., Wide establishing shot",
+      "environment": "Industrial factory floor, daytime, harsh fluorescent lighting.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Every single Alto chassis and circuit board required painstaking assembly, pushing the boundaries of what was physically possible at the time.",
+      "visual": "A PARC engineer silhouette examining a complex circuit board with magnifying tools on a workbench., Workshop, daytime, cluttered with electronics., Over-the-shoulder",
+      "environment": "Workshop, daytime, cluttered with electronics.",
+      "composition": "Over-the-shoulder",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "tick"
+     },
+     {
+      "text": "The price tag was staggering. Each unit cost tens of thousands of dollars to construct, making mass production impossible.",
+      "visual": "A heavy metal computer cabinet resembling a small refrigerator sitting isolated on a concrete floor., Factory floor, dim ambient light., Medium shot",
+      "environment": "Factory floor, dim ambient light.",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "Instead of reaching homes or storefronts, the machines remained trapped inside corporate laboratories and academic research halls.",
+      "visual": "A silhouette of a researcher sitting at a desk illuminated only by a glowing monochrome computer monitor., Dark laboratory, evening., Wide shot",
+      "environment": "Dark laboratory, evening.",
+      "composition": "Wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "By the late nineteen seventies, about one thousand units hummed quietly inside various Xerox laboratories across the country.",
+      "visual": "Rows of beige computer cabinets lined up against a wall in a brightly lit corporate office room., Corporate office, daytime., Wide establishing shot",
+      "environment": "Corporate office, daytime.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Another five hundred machines found homes across several select universities, serving as experimental tools for computer science pioneers.",
+      "visual": "A silhouette of a student working at a large workstation desk in a quiet university library., University hall, afternoon light filtering through windows., Medium shot",
+      "environment": "University hall, afternoon light filtering through windows.",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Over an entire decade of development and sporadic assembly, total production reached approximately two thousand machines.",
+      "visual": "A stacked pile of wooden shipping crates stenciled with equipment handling symbols in a warehouse., Warehouse storage area, dim lighting., Low angle shot",
+      "environment": "Warehouse storage area, dim lighting.",
+      "composition": "Low angle shot",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The production ceiling had been hit. Xerox held the blueprint for personal computing, yet kept it locked away.",
+      "visual": "A heavy metal security door slightly ajar with a sliver of bright light spilling across a dark hallway., Corporate hallway, evening., Close-up",
+      "environment": "Corporate hallway, evening.",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "creak"
+     },
+     {
+      "text": "It was an expensive internal tool rather than a commercial product, sealing the fate of Xerox's hardware advantage.",
+      "visual": "A silhouette of a researcher turning away from a glowing computer screen in an empty office., Office room, dark and quiet., Medium profile shot",
+      "environment": "Office room, dark and quiet.",
+      "composition": "Medium profile shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "sad",
+      "sfx": "none"
+     },
+     {
+      "text": "The stage was set for outside visitors to witness what Xerox couldn't quite figure out how to sell.",
+      "visual": "A sleek modern office entrance with glass doors reflecting the bright sunlight of Silicon Valley., Corporate headquarters exterior, daytime., Wide establishing shot",
+      "environment": "Corporate headquarters exterior, daytime.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
    },
    {
-    "text": "Thacker crafted a custom central processor, knitting together integrated circuits to execute microcode directly on bare hardware.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Dense rows of dual in-line integrated circuit packages and jumper wires mounted on a copper-etched prototyping board.",
-    "environment": "Electronics workstation, bright overhead fluorescent laboratory tubes.",
-    "composition": "Macro shot of microchips, circuit traces, and soldering pins.",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
+    "title": "The Star's Misstep",
+    "scenes": [
+     {
+      "text": "In nineteen eighty-one, Xerox finally tried to commercialize the revolutionary concepts of the Alto. They introduced the Star office system to the world.",
+      "intro": "",
+      "visual": "A sleek office desk with a beige computer terminal and detached keyboard under dim office lighting, medium shot, Corporate office interior, late afternoon, quiet and sterile",
+      "environment": "Corporate office interior, late afternoon, quiet and sterile",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The Star was designed for integrated office work, bringing graphical interfaces, local networking, and advanced printing directly to corporate environments.",
+      "intro": "",
+      "visual": "A silhouette of a researcher's hands resting near a large computer console and mouse, low angle, A dimly lit research room with glowing monitor screens",
+      "environment": "A dimly lit research room with glowing monitor screens",
+      "composition": "low angle",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "drone"
+     },
+     {
+      "text": "However, the commercial reality proved staggering. A complete office system including workstations, storage, and a laser printer cost up to one hundred thousand dollars.",
+      "intro": "",
+      "visual": "A towering stack of corporate financial documents resting on a dark wooden desk, close-up, An executive boardroom, heavy shadows, afternoon light",
+      "environment": "An executive boardroom, heavy shadows, afternoon light",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "tick"
+     },
+     {
+      "text": "Adjusted for inflation, that setup cost the equivalent of three hundred fifty thousand dollars in twenty twenty-five. It was entirely out of reach for most businesses.",
+      "intro": "",
+      "visual": "A heavy metal vault door partially open, casting a long rectangular shadow across a polished floor, Bank or corporate archive, cold and silent, wide establishing shot",
+      "environment": "Bank or corporate archive, cold and silent",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "boom"
+     },
+     {
+      "text": "Corporate mispositioning compounded the problem. Xerox marketed the system strictly as a niche office tool rather than a personal computer for individual workers.",
+      "intro": "",
+      "visual": "A closed corporate office door with brass lettering cast in shadow, medium framing, Long corporate hallway, fluorescent lighting humming softly, medium shot",
+      "environment": "Long corporate hallway, fluorescent lighting humming softly",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Because of the exorbitant pricing and narrow focus, the Star had very little direct impact on the broader commercial computer market.",
+      "intro": "",
+      "visual": "An empty desk with an idle computer screen glowing faintly in a dark room, wide shot, Abandoned corporate workspace at night, wide establishing shot",
+      "environment": "Abandoned corporate workspace at night",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "sad",
+      "sfx": "static"
+     },
+     {
+      "text": "While Xerox stumbled in selling its own invention, other engineers were paying close attention to what the Alto and Star had achieved.",
+      "intro": "",
+      "visual": "A silhouette of a young man peering intently toward a glowing display screen off-camera, profile view, A cluttered workshop bathed in blue monitor light, over-the-shoulder",
+      "environment": "A cluttered workshop bathed in blue monitor light",
+      "composition": "over-the-shoulder",
+      "chars": [
+       "steve_jobs_figure"
+      ],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Apple engineers took the demonstrated concepts directly into their own labs, using them to build the Lisa and Macintosh systems.",
+      "intro": "",
+      "visual": "A silhouette of hands typing on a compact computer keyboard on a wooden work surface, Bright Silicon Valley garage workshop, daytime, close-up",
+      "environment": "Bright Silicon Valley garage workshop, daytime",
+      "composition": "close-up",
+      "chars": [
+       "steve_jobs_figure"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The foundation laid at Xerox PARC would soon reshape the entire computing industry, just not under the Xerox brand name.",
+      "intro": "",
+      "visual": "A tall glass skyscraper reflecting a bright morning sky, low angle looking upward, Corporate business park exterior, clear daylight",
+      "environment": "Corporate business park exterior, clear daylight",
+      "composition": "low angle",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Xerox held the future of personal computing in its hands, but corporate hesitation allowed a rival to claim the prize.",
+      "intro": "",
+      "visual": "A single desk lamp illuminating a blank notepad and a computer mouse in a quiet room, A dark office space, peaceful and still, medium shot",
+      "environment": "A dark office space, peaceful and still",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
    },
    {
-    "text": "The machine was christened the Alto, housed in a chassis the size of a small domestic refrigerator.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A beige metal computer cabinet cabinet standing upright on carpet next to an office desk, cables running along the baseboard.",
-    "environment": "Corporate research center office, beige carpeting, wood paneling, early 1970s aesthetic.",
-    "composition": "Wide establishing shot of the computer workstation and desk.",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Inside spun a removable two-and-a-half-megabyte cartridge disk, granting users instant access to local files.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A large translucent blue magnetic platter disk cartridge resting partially inserted inside an industrial disk drive slot.",
-    "environment": "Server bay and disk enclosure unit, brushed aluminum front panel.",
-    "composition": "Close-up angled shot of the disk drive mechanism and cartridge.",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "On March 1, 1973, Xerox officially introduced the first operating Alto into limited production.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A tall portrait-oriented CRT monitor glowing to life on a clean desk, displaying crisp black text against a white background.",
-    "environment": "Palo Alto laboratory at dawn, early morning blue light mixing with the warm glow of the cathode ray tube.",
-    "composition": "Straight-on medium shot of the portrait monitor and keyboard.",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "chime"
-   },
-   {
-    "text": "Xerox built only a tiny pilot run initially, manufactured by their Special Programs Group down in El Segundo.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A clean industrial assembly floor with several Alto chassis lined up in various stages of construction.",
-    "environment": "El Segundo manufacturing facility, clean white walls, overhead industrial lighting.",
-    "composition": "Long shot down an assembly table with rows of metal chassis.",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Each completed unit cost tens of thousands of dollars, making personal ownership unthinkable to the outside world.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A solitary completed Xerox Alto workstation illuminated under a single dramatic gallery-style overhead spotlight.",
-    "environment": "Quiet carpeted showroom, deep shadows surrounding the illuminated workstation.",
-    "composition": "Low-angle medium shot emphasizing the workstation's stature and expense.",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "tense",
-    "sfx": "drone"
-   },
-   {
-    "text": "Yet beneath that towering price tag lay a working vision of the future, waiting for someone to recognize its true destiny.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The dark silhouette of steve_jobs_figure standing in profile at the edge of the frame, observing the glowing workstation from the shadows.",
-    "environment": "Dimmed hallway outside a research bay, glass partition reflecting the screen's pale light.",
-    "composition": "Wide over-the-shoulder shot framing the silhouette against the glowing screen.",
-    "chars": [
-     "steve_jobs_figure"
-    ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
+    "title": "The Real Price of Vision",
+    "scenes": [
+     {
+      "text": "Decades after the pioneering work at PARC, history finally delivered academic validation to the brilliant minds behind the Alto.",
+      "intro": "",
+      "visual": "A dark academic hall with a soft spotlight illuminating a wooden podium and a plaque, A quiet auditorium, evening, warm indoor lighting, Medium shot",
+      "environment": "A quiet auditorium, evening, warm indoor lighting",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Charles Thacker received the Turing Award on March ninth, two thousand ten, for his revolutionary design and realization of the system.",
+      "intro": "",
+      "visual": "A silhouette of an engineer in profile looking at a glowing glass award on a pedestal, A dimly lit museum exhibit room, quiet, Close-up",
+      "environment": "A dimly lit museum exhibit room, quiet",
+      "composition": "Close-up",
+      "chars": [
+       "parc_engineer"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Earlier, the two thousand four Charles Stark Draper Prize honored Thacker alongside Alan Kay, Butler Lampson, and Robert Taylor.",
+      "intro": "",
+      "visual": "A shadow cast against a textured brick wall showing framed certificates and awards, An office hallway, afternoon light filtering through blinds, Wide establishing shot",
+      "environment": "An office hallway, afternoon light filtering through blinds",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "On October twenty-first, two thousand fourteen, the Computer History Museum released the original source code of the Alto software to the public.",
+      "intro": "",
+      "visual": "Lines of old computer code glowing in green monochrome on an aging CRT monitor screen, A dark archive room, hum of computer hardware, Macro shot",
+      "environment": "A dark archive room, hum of computer hardware",
+      "composition": "Macro shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "static"
+     },
+     {
+      "text": "Yet, these honors underscore a profound corporate paradox that defines the entire computing revolution.",
+      "intro": "",
+      "visual": "A solitary desk with an empty chair under a dramatic overhead lamp, An abandoned corporate office, evening shadows, Medium wide shot",
+      "environment": "An abandoned corporate office, evening shadows",
+      "composition": "Medium wide shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "drone"
+     },
+     {
+      "text": "There is a critical, unforgiving difference between inventing a paradigm and executing a commercial consumer product.",
+      "intro": "",
+      "visual": "The silhouette of a young man staring at a blueprint pinned to a corkboard, A creative studio workspace, desk lamp glow, Over-the-shoulder",
+      "environment": "A creative studio workspace, desk lamp glow",
+      "composition": "Over-the-shoulder",
+      "chars": [
+       "steve_jobs_figure"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "Xerox held every single piece of the future in their laboratories across Palo Alto.",
+      "intro": "",
+      "visual": "A sprawling modern research building viewed from outside through manicured trees, Exterior corporate campus, dusk, fading daylight, Wide establishing shot",
+      "environment": "Exterior corporate campus, dusk, fading daylight",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "wind"
+     },
+     {
+      "text": "Corporate inertia, however, blinded leadership to the immense value sitting quietly on their own desks.",
+      "intro": "",
+      "visual": "A heavy metal filing cabinet drawer sliding shut in a dark records room, Basement archive, dim fluorescent flicker, Close-up",
+      "environment": "Basement archive, dim fluorescent flicker",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "pan_down",
+      "delivery": "tense",
+      "sfx": "creak"
+     },
+     {
+      "text": "Invention alone never guarantees commercial victory if the enterprise fails to understand what it has built.",
+      "intro": "",
+      "visual": "A dusty computer keyboard sitting untouched beneath a protective fabric cover, An old storage room, shafts of light cutting through dust motes, Medium shot",
+      "environment": "An old storage room, shafts of light cutting through dust motes",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "If you enjoyed this journey into computing history, subscribe for more stories of corporate triumph and tragedy.",
+      "intro": "",
+      "visual": "A minimalist subscribe button glowing softly on a clean dark screen, Digital studio background, solid neutral tones, Centered close-up",
+      "environment": "Digital studio background, solid neutral tones",
+      "composition": "Centered close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
    }
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "The $100,000 PC Disaster",
+    "hook": "In 1981, Xerox tried to sell the world's most advanced computer for the modern price of $350,000."
+   }
+  ],
+  "thumbnail": {
+   "visual": "A vintage 1970s portrait-mode computer monitor glowing with monochrome graphical windows in a dark laboratory, flanked by an original mechanical three-button mouse",
+   "text": "THEY GAVE IT AWAY",
+   "chars": []
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: Xerox Alto",
+    "url": "https://en.wikipedia.org/wiki/Xerox_Alto"
+   }
+  ],
+  "research_text": "### Xerox Alto\nThe Xerox Alto is a computer system developed at Xerox PARC (Palo Alto Research Center) in the 1970s. It is considered one of the first workstations or personal computers, and its development pioneered many aspects of modern computing. The advances include graphical user interface (GUI), computer mouse, Ethernet networking, and the ability to run multiple applications simultaneously. It is one of the first computers to use a WYSIWYG (What You See Is What You Get) text editor and has a bit-mapped display. The Alto did not succeed commercially, but it had a significant influence on the development of future computer systems.\nThe Alto was designed for an operating system based on a GUI, later using the desktop metaphor. The first machines were introduced on March 1, 1973, and in limited production starting one decade before Xerox's designs inspired Apple to release the first mass-market GUI computers. The Alto is contained in a relatively small cabinet and uses a custom central processing unit (CPU) built from multiple SSI and MSI integrated circuits. Each machine cost tens of thousands of dollars. Few were built initially, but by the late 1970s, about 1,000 were in use at various Xerox laboratories, and about another 500 in several universities. Total production was about 2,000 systems.\nThe Alto became well known in Silicon Valley and its GUI was increasingly seen as the future of computing. In 1979, Steve Jobs arranged a visit to Xerox PARC, during which Apple Computer personnel received demonstrations of Xerox technology in exchange for Xerox being able to purchase stock options in Apple. After two visits to see the Alto, Apple engineers used the concepts in developing the Lisa and Macintosh systems.\nIn 1981, Xerox commercialized a line of office computers, the Star, based on concepts from the Alto. A complete office system including several workstations, storage, and a laser printer cost up to $100,000 (equivalent to $350,000 in 2025). Like the Alto, the Star had little direct impact on the market.\n\n== History ==\n\nThe Alto is the first computer with a graphical operating system, and was built on earlier graphical interface designs. It was conceived in 1972 in a memo written by Butler Lampson, inspired by the oN-Line System (NLS) developed by Douglas Engelbart and Dustin Lindberg at SRI International (SRI). Of further influence was the PLATO education system developed at the Computer-based Education Research Laboratory at the University of Illinois. The Alto was designed mostly by Charles P. Thacker. Industrial Design and manufacturing was sub-contracted to Xerox's Special Programs Group in El Segundo, whose team included program manager Doug Stewart, operations manager Abbey Silverstone, and industrial designer Bob Nishimura. An initial run of 30 units was produced by the Special Programs Group, working with John Ellenby at PARC and Stewart and Silverstone at El Segundo, who were responsible for re-designing the Alto's electronics. Due to the success of the pilot run, the team went on to produce approximately 2,000 units over the next ten years.\nSeveral Xerox Alto chassis are on display at the Computer History Museum in Mountain View, California, one is on display at the Mimms Museum of Technology and Art in Roswell, Georgia, and several are in private hands. Running systems are on display at the System Source Computer Museum in Hunt Valley, Maryland. Charles P. Thacker was awarded the 2009 Turing Award of the Association for Computing Machinery on March 9, 2010, for his pioneering design and realization of the Alto. The 2004 Charles Stark Draper Prize was awarded to Thacker, Alan C. Kay, Butler Lampson, and Robert W. Taylor for their work on Alto.\nOn October 21, 2014, source code for Alto software, and other resources, were released by the Computer History Museum.\n\n== Architecture ==\nThe following description is based mostly on the August 1976 Alto Hardware Manual by Xerox PARC.\nAlto uses a microcoded design, but unlike many computers, the microcode engine is not hidden from the programmer in a layered design. Applications such as Pinball take advantage of this to accelerate performance. The Alto has a bit-slice arithmetic logic unit (ALU) based on the Texas Instruments 74181 chip, a ROM control store with a writable control store extension and has 128 (expandable to 512) KB of main memory organized in 16-bit words. Mass storage is provided by a hard disk drive that uses a removable 2.5 MB one-platter cartridge (Diablo Systems, a company Xerox later bought) similar to those used by the IBM 2310. The base machine and one disk drive are housed in a cabinet about the size of a small refrigerator; one more disk drive can be added via daisy-chaining.\nAlto both blurs and ignores the distinction between functional elements. Rather than a distinct central processing unit with a well-defined electrical interface (such as a system bus) to storage and peripherals, the Alto ALU interacts directly with hardware interfaces to memory and peripherals, driven by microinstructions that are output from the control store. The microcode machine supports up to 16 cooperative multitasking tasks, each with fixed priority. The emulator task executes the normal instruction set to which most applications are written; that instruction set is similar to a Data General Nova. Other tasks serve the display, memory refresh, disk, network, and other I/O functions. For example, the bitmap display controller is little more than a 16-bit shift register; microcode moves display refresh data from main memory to the shift register, which serializes it into a display of pixels corresponding to the ones and zeros of the memory data. Ethernet is likewise supported by minimal hardware, with a shift register that acts bidirectionally to serialize output words and deserialize input words. Its speed was designed to be 3 Mbit/s because the microcode engine can not go faster and continue to support the video display, disk activity, and memory refresh.\nUnlike most minicomputers of the era, Alto does not support a serial terminal for user interface. Apart from an Ethernet connection, the Alto's only common output device is a bi-level (black and white) cathode-ray tube (CRT) display with a tilt-and-swivel base, mounted in portrait orientation rather than the more common \"landscape\" orientation. Its input devices are a custom detachable keyboard, a three-button mouse, and an optional 5-key chorded keyboard (chord keyset). The last two items had been introduced by SRI's On-Line System and the mouse was an instant success among Alto users, but the chord keyset never became popular.\nIn the early mice, the buttons are three narrow bars, arranged top to bottom rather than side to side; they were named after their colors in the documentation. The motion is sensed by two perpendicular wheels. These were soon replaced with a ball-type mouse, which was invented by Ronald E. Rider and developed by Bill English. These are photo-mechanical mice, first using white light, and then infrared (IR), to count the rotations of wheels inside the mouse.\nEach key on the Alto keyboard is represented as a separate bit in a set of memory locations. As a result, it is possible to read multiple key presses simultaneously. This trait can be used to alter from where on the disk the Alto boots. The keyboard value is used as the sector address on the disk to boot from, and by holding specific keys down while pressing the boot button, different microcode and operating systems can be loaded. This gave rise to the expression \"nose boot\" where the keys needed to boot for a test OS release requires more fingers than the user can articulate. Nose boots were obsoleted by the move2keys program that shifts files on the disk so that a specified key sequence can be used.\nSeveral other I/O devices were developed for the Alto, including a television camera, the Hy-Type daisywheel printer and a parallel port, although these were quite rare. The Alto could also control external disk drives to act as a file server. This was a common application for the machine.\n\n== Software ==\n\nEarly software for the Alto was written in the programming language BCPL, and later in Mesa, which was not widely used outside PARC but influenced several later languages, such as Modula. The Alto used an early version of ASCII which lacked the underscore character, instead having the left-arrow character used in ALGOL 60 and many derivatives for the assignment operator: this peculiarity may have been the source of the CamelCase style for compound identifiers. Altos were also microcode-programmable by users.\nThe Alto helped popularize the use of raster graphics model for all output, including text and graphics. It also introduced the concept of the bit block transfer operation (bit blit, BitBLT), as the fundamental programming interface to the display. Despite its small memory size, many innovative programs were written for the Alto, including:\n\nthe fi",
+  "review": {
+   "score": 9,
+   "applied": 1,
+   "problems": [
+    "Incorrect details about the Apple/Xerox stock deal terms."
+   ]
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Xerox tried to sell the world's most advanced computer in 1981 for an astronomical price.",
+    "scenes": [
+     {
+      "text": "In 1981, Xerox tried to sell a computer that cost the modern equivalent of $350,000.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 58,
+      "visual": "A sleek, glowing beige computer terminal sitting on a dark wooden desk in a dim office.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "urgent",
+      "beat": "hook",
+      "emphasis": [
+       "$350,000"
+      ]
+     },
+     {
+      "text": "The Xerox Star was designed for integrated office work.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 56,
+      "visual": "A minimalist office room with a large CRT monitor glowing softly in the corner.",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "integrated office"
+      ]
+     },
+     {
+      "text": "It featured a graphical interface, mouse, and local networking.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Close up of a mechanical mouse resting beside a textured keyboard under a desk lamp.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "tick",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "graphical interface"
+      ]
+     },
+     {
+      "text": "Yet the commercial reality proved staggering.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 57,
+      "visual": "An empty corporate boardroom shadowed by tall window blinds casting long lines of light.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "drone",
+      "delivery": "tense",
+      "beat": "twist",
+      "emphasis": [
+       "staggering"
+      ]
+     },
+     {
+      "text": "A complete system required a massive corporate investment.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Tall metal server racks humming in a quiet, dimly lit data room.",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "massive corporate"
+      ]
+     },
+     {
+      "text": "Xerox marketed it strictly as a niche workstation.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 59,
+      "visual": "A silhouette of a corporate executive looking out a high-rise office window at the city skyline.",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "niche workstation"
+      ]
+     },
+     {
+      "text": "Because of the exorbitant pricing, the Star failed to make an impact.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 60,
+      "visual": "Dust settling on an abandoned computer terminal on a deserted office floor.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "static",
+      "delivery": "sad",
+      "beat": "twist",
+      "emphasis": [
+       "exorbitant pricing"
+      ]
+     },
+     {
+      "text": "Invention alone never guarantees commercial victory.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 73,
+      "visual": "A vintage blueprint paper resting on a wooden drafting table under a single bulb.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "never guarantees"
+      ]
+     },
+     {
+      "text": "The full story is on our channel.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 74,
+      "visual": "A glowing computer screen displaying a subtle play icon in the center.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "full story"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "The $350,000 Xerox Computer Disaster",
+      "Why Xerox Couldn't Sell Its Own Invention",
+      "The Most Expensive PC in History"
+     ],
+     "best": 0,
+     "hook_line": "In 1981, Xerox tried to sell a computer for the modern price of $350,000.",
+     "screen_hook": "The $350,000 PC Disaster",
+     "hashtags": [
+      "#Shorts",
+      "#Xerox",
+      "#TechHistory",
+      "#Business"
+     ],
+     "title": "The $350,000 Xerox Computer Disaster"
+    },
+    "img_keys": [
+     2,
+     4
+    ]
+   }
+  ],
+  "yt": {
+   "titles": [
+    "How Xerox Handed the Modern PC to Apple",
+    "The Billion-Dollar Gift: Xerox and Apple",
+    "Why Xerox Lost the Personal Computer Revolution"
+   ],
+   "best": 0,
+   "why_best": "It clearly captures the core narrative conflict and specific company names without using clickbait.",
+   "description_intro": "Discover how Xerox invented the graphical user interface and personal computing in the 1970s, only to watch Apple commercialize the technology. Learn the crucial business decisions and missteps behind one of tech history's greatest lost opportunities.",
+   "hashtags": [
+    "#Xerox",
+    "#Apple",
+    "#BusinessHistory"
+   ],
+   "tags": [
+    "Xerox PARC",
+    "Apple history",
+    "Steve Jobs",
+    "Graphical user interface",
+    "Personal computer history",
+    "Tech business history",
+    "Silicon Valley history",
+    "Xerox Star",
+    "Apple Lisa",
+    "Business failure cases",
+    "business",
+    "business stories",
+    "company history",
+    "how companies make money",
+    "entrepreneurship"
+   ],
+   "pinned_comment": "Do you think Xerox could have successfully launched the personal computer themselves, or was their corporate culture holding them back?",
+   "playlist": "Billion-Dollar Failures",
+   "title": "How Xerox Handed the Modern PC to Apple"
+  },
+  "style": "cinematic corporate documentary still, dramatic lighting, shallow depth of field, rich teal and amber grade, premium editorial look, people only as silhouettes or from behind, no faces, no logos, no brand marks, no signs, no readable text or letters anywhere, Candid 1970s cinematic documentary style, muted warm corporate tones, analog film grain, dramatic high-contrast side lighting",
+  "voice": "am_michael",
+  "mood": "mystery",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated images and narration · not financial advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   3,
+   5,
+   6,
+   7,
+   8,
+   8,
+   10,
+   11,
+   12,
+   13,
+   13,
+   15,
+   16,
+   17,
+   18,
+   18,
+   20,
+   21,
+   22,
+   23,
+   23,
+   25,
+   26,
+   27,
+   28,
+   28,
+   30,
+   31,
+   32,
+   33,
+   33,
+   35,
+   36,
+   37,
+   38,
+   38,
+   40,
+   41,
+   42,
+   43,
+   43,
+   45,
+   46,
+   47,
+   48,
+   48,
+   50,
+   51,
+   52,
+   53,
+   53,
+   55,
+   56,
+   57,
+   58,
+   58,
+   60,
+   61,
+   62,
+   63,
+   63,
+   65,
+   66,
+   67,
+   68,
+   68,
+   70,
+   71,
+   72,
+   72,
+   74
   ]
  }
 }
