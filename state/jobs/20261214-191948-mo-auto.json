@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-14T19:19:48+00:00",
  "status": "running",
- "stage": "images",
- "progress": 41,
- "detail": "Generating images: 56/64",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-14T19:19:48+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-14T19:20:21+00:00] topic chosen automatically: How Pepsi Accidentally Assembled the World's Sixth-Largest Navy",
-  "[2026-12-14T19:32:29+00:00] plan ready: 'When Pepsi Owned a Navy: The Craziest Trade in History', 7 chapters, 75 scenes, 1299 words, 1 Shorts"
+  "[2026-12-14T19:32:29+00:00] plan ready: 'When Pepsi Owned a Navy: The Craziest Trade in History', 7 chapters, 75 scenes, 1299 words, 1 Shorts",
+  "[2026-12-14T19:34:25+00:00] 64 images ready",
+  "[2026-12-14T19:40:08+00:00] narration: 11.6 min at speed 1.00, 1299 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "881376748"
+  "work": "881406286"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-14T19:34:09+00:00",
+ "updated": "2026-12-14T19:40:12+00:00",
  "topic_auto": true,
  "plan": {
   "title": "When Pepsi Owned a Navy: The Craziest Trade in Business History",
@@ -1288,5 +1290,6 @@
    72,
    74
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
