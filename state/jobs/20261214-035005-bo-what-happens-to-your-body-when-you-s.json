@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-14T03:50:05+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 94,
+ "detail": "2 Shorts already published today; the next one goes out Tue 14:00 UTC",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/CGOkuiJqZvQ/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IXv2ZDtmOdQ/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save."
+ ],
  "log": [
   "[2026-12-14T03:50:05+00:00] job created for body-decoded: What happens to your body when you start lifting weights (first session to first year) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-14T03:50:08+00:00] using the hand-written production plan 'Start Lifting Weights and This Happens to Your Body' (seed)",
@@ -35,7 +38,13 @@
   "[2026-12-14T04:11:23+00:00] thumbnail ready",
   "[2026-12-14T04:13:16+00:00] Short 1 rendered: 38.3s — Train One Arm and the Other Gets Stronger Too",
   "[2026-12-14T04:15:06+00:00] Short 2 rendered: 35.6s — Lifting for a Month and Look the Same? Here's Why",
-  "[2026-12-14T04:17:01+00:00] Short 3 rendered: 38.4s — Muscle Memory Is Real: What a Gym Break Does"
+  "[2026-12-14T04:17:01+00:00] Short 3 rendered: 38.4s — Muscle Memory Is Real: What a Gym Break Does",
+  "[2026-12-14T04:17:08+00:00] quality checks passed",
+  "[2026-12-14T04:17:14+00:00] long video uploaded: https://youtu.be/eJeB3MPrymY (public)",
+  "[2026-12-14T04:17:22+00:00] Short 1 uploaded: https://youtube.com/shorts/CGOkuiJqZvQ (public). Related video: manual_required",
+  "[2026-12-14T04:17:22+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/CGOkuiJqZvQ/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save.",
+  "[2026-12-14T04:17:26+00:00] Short 2 uploaded: https://youtube.com/shorts/IXv2ZDtmOdQ (public). Related video: manual_required",
+  "[2026-12-14T04:17:26+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IXv2ZDtmOdQ/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save."
  ],
  "assets": {
   "shorts": [
@@ -64,7 +73,7 @@
     "title": "Muscle Memory Is Real: What a Gym Break Does"
    }
   ],
-  "work": "877753699",
+  "work": "877771132",
   "long": {
    "file": "20261214-035005-bo-what-happens-to-your-body-when-you-s-long.mp4",
    "asset": "877752450",
@@ -73,9 +82,58 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "CGOkuiJqZvQ",
+    "url": "https://youtube.com/shorts/CGOkuiJqZvQ",
+    "privacy": "public",
+    "uploaded_at": "2026-12-14T04:17:21+00:00",
+    "title": "Train One Arm and the Other Gets Stronger Too",
+    "related": {
+     "status": "manual_required",
+     "short_id": "CGOkuiJqZvQ",
+     "long_id": "eJeB3MPrymY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/CGOkuiJqZvQ/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "UgylJ-3vytM_obSFZfN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   },
+   {
+    "n": 2,
+    "video_id": "IXv2ZDtmOdQ",
+    "url": "https://youtube.com/shorts/IXv2ZDtmOdQ",
+    "privacy": "public",
+    "uploaded_at": "2026-12-14T04:17:26+00:00",
+    "title": "Lifting for a Month and Look the Same? Here's Why",
+    "related": {
+     "status": "manual_required",
+     "short_id": "IXv2ZDtmOdQ",
+     "long_id": "eJeB3MPrymY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IXv2ZDtmOdQ/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "UgwG1DI0UsI94ksX8tF4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ],
+  "long": {
+   "video_id": "eJeB3MPrymY",
+   "url": "https://youtu.be/eJeB3MPrymY",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-14T04:17:14+00:00",
+   "thumbnail": "set",
+   "playlist": "What Happens If...",
+   "comment_id": "Ugxr2ESIxv3hwtkkrF54AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-14T04:17:01+00:00",
+ "updated": "2026-12-14T04:17:26+00:00",
  "plan": {
   "title": "Start Lifting Weights and This Happens to Your Body",
   "logline": "A stage-by-stage timeline of a beginner's first months of lifting: the first session, day-two soreness and the repeated bout effect, the brain-driven strength of weeks 1-3, the first real growth (and swelling) of weeks 3-10, the huge individual range at week 12, muscle memory after a break, and the long-term health link.",
@@ -1786,5 +1844,82 @@
    "Year 1 and Beyond"
   ]
  ],
- "thumb_path": "state/jobs/20261214-035005-bo-what-happens-to-your-body-when-you-s/thumb.jpg"
+ "thumb_path": "state/jobs/20261214-035005-bo-what-happens-to-your-body-when-you-s/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-14T04:17:08+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261214-035005-bo-what-happens-to-your-body-when-you-s-long.mp4",
+   "title": "Start Lifting Weights and This Happens to Your Body",
+   "description": "Start lifting and you get stronger long before your muscles grow. Here's the timeline: the first session, day-two soreness and why it fades, the brain changes of weeks 1-3, the first real growth (and the swelling that fakes it), the huge range of results at week 12, muscle memory after a break, and what 30-60 minutes a week is linked to long term. Educational only, not medical advice.\n\nChapters\n00:00 Before Your Muscles Grow\n00:43 Session 1\n01:52 Day 2\n02:55 Weeks 1 to 3\n04:04 Weeks 3 to 10\n05:20 Week 12\n06:37 Seven Weeks Off\n07:36 Year 1 and Beyond\n\nSources\n• Seynnes OR et al. 2007. Early skeletal muscle hypertrophy and architectural changes in response to high-intensity resistance training. J Appl Physiol — https://pubmed.ncbi.nlm.nih.gov/17053104/\n• MacDougall JD et al. 1995. The time course for elevated muscle protein synthesis following heavy resistance exercise. Can J Appl Physiol — https://pubmed.ncbi.nlm.nih.gov/8563679/\n• Damas F et al. 2016. Resistance training-induced changes in integrated myofibrillar protein synthesis are related to hypertrophy only after attenuation of muscle damage. J Physiol — https://pmc.ncbi.nlm.nih.gov/articles/PMC5023708\n• Damas F, Phillips SM, Lixandrao ME et al. 2016. Early resistance training-induced increases in muscle cross-sectional area are concomitant with edema-induced muscle swelling. Eur J Appl Physiol — https://link.springer.com/doi/10.1007/s00421-015-3243-4\n• Nosaka K, Saldanha Aoki M. 2011. Repeated bout effect: research update and future perspective. Brazilian Journal of Biomotricity — https://www.redalyc.org/pdf/930/93018594002.pdf\n• Hendy AM, Lamon S. 2017. The Cross-Education Phenomenon: Brain and Beyond. Front Physiol — https://www.frontiersin.org/articles/10.3389/fphys.2017.00297/pdf\n• Hubal MJ et al. 2005. Variability in muscle size and strength gain after unilateral resistance training. Med Sci Sports Exerc — https://pubmed.ncbi.nlm.nih.gov/15947721/\n• Seaborne RA et al. 2018. Human Skeletal Muscle Possesses an Epigenetic Memory of Hypertrophy. Sci Rep — https://pmc.ncbi.nlm.nih.gov/articles/PMC5789890\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#StrengthTraining #BeginnerGains #BodyScience",
+   "tags": "what happens when you start lifting weights, beginner gains, newbie gains, first month at the gym, strength training for beginners, muscle growth timeline, how long to build muscle, cross education, muscle memory, repeated bout effect, muscle soreness, neural adaptations, fitness science, what happens to your body, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261214-035005-bo-what-happens-to-your-body-when-you-s/thumb.jpg",
+   "titles": [
+    "Start Lifting Weights and This Happens to Your Body",
+    "Your First 12 Weeks of Lifting, Stage by Stage",
+    "Why You Get Stronger Before You Get Bigger"
+   ],
+   "pinned_comment": "How many weeks did it take before you noticed a change in the mirror?",
+   "playlist": "What Happens If..."
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261214-035005-bo-what-happens-to-your-body-when-you-s-short1.mp4",
+    "title": "Train One Arm and the Other Gets Stronger Too",
+    "description": "Train one arm, and your other arm gets stronger too.\n\n▶ Full video: Start Lifting Weights and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #StrengthTraining #GymScience #BodyScience",
+    "titles": [
+     "Train One Arm and the Other Gets Stronger Too",
+     "Your Untrained Arm Gets Stronger. Here's Why",
+     "Why Lifting One Arm Strengthens Both"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Start Lifting Weights and This Happens to Your Body”."
+   },
+   {
+    "n": 2,
+    "file": "20261214-035005-bo-what-happens-to-your-body-when-you-s-short2.mp4",
+    "title": "Lifting for a Month and Look the Same? Here's Why",
+    "description": "Lifting for a month and look the same? That's normal.\n\n▶ Full video: Start Lifting Weights and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Beginner #MuscleGrowth #GymScience",
+    "titles": [
+     "Lifting for a Month and Look the Same? Here's Why",
+     "Why You Get Stronger Before You Get Bigger",
+     "Your First Month of Lifting Isn't Wasted"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Start Lifting Weights and This Happens to Your Body”."
+   },
+   {
+    "n": 3,
+    "file": "20261214-035005-bo-what-happens-to-your-body-when-you-s-short3.mp4",
+    "title": "Muscle Memory Is Real: What a Gym Break Does",
+    "description": "Took a break from the gym? Your muscles may remember.\n\n▶ Full video: Start Lifting Weights and This Happens to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #MuscleMemory #GymScience #BodyScience",
+    "titles": [
+     "Muscle Memory Is Real: What a Gym Break Does",
+     "Took a Gym Break? Your Muscles Remember",
+     "7 Weeks Off the Gym: What Happens to Your Muscles"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Start Lifting Weights and This Happens to Your Body”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-15T14:00:00+00:00"
 }
