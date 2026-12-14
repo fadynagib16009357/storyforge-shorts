@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-14T19:19:48+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 2 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -42,7 +42,9 @@
   "[2026-12-14T19:58:32+00:00] subtitles (CC) for the long video: failed: forbidden: The permissions associated with the request are not sufficient to upload the caption track. The request might not be properly authorized.",
   "[2026-12-14T19:58:36+00:00] Short 1 uploaded: https://youtube.com/shorts/UOwqkN2_CFE (public). Related video: manual_required",
   "[2026-12-14T19:58:36+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/UOwqkN2_CFE/edit → 'Related video' → choose “When Pepsi Owned a Navy: The Craziest Trade in History” (https://youtu.be/xH4Bz9jaVKc) → Save.",
-  "[2026-12-14T20:00:11+00:00] restored saved work files from the previous run"
+  "[2026-12-14T20:00:11+00:00] restored saved work files from the previous run",
+  "[2026-12-14T20:00:15+00:00] publishing verified: xH4Bz9jaVKc=public, UOwqkN2_CFE=public",
+  "[2026-12-14T20:00:15+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -82,9 +84,9 @@
     "playlist": "Everyday Economics",
     "comment_id": "UgwxxfOsupuMZpC8dzR4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -97,11 +99,11 @@
    "comment_id": "UgwLvGh8xjtstgKoeLt4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "failed: forbidden: The permissions associated with the request are not sufficient to upload the caption track. The request might not be properly authorized.",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-14T20:00:11+00:00",
+ "updated": "2026-12-14T20:00:15+00:00",
  "topic_auto": true,
  "plan": {
   "title": "When Pepsi Owned a Navy: The Craziest Trade in Business History",
@@ -1435,5 +1437,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
