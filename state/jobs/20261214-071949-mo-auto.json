@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-14T07:19:49+00:00",
  "status": "running",
- "stage": "images",
- "progress": 37,
- "detail": "Generating images: 48/63",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-14T07:19:49+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-14T07:20:42+00:00] topic chosen automatically: How Xerox Invented the Modern PC and Gave It to Apple",
-  "[2026-12-14T07:24:38+00:00] plan ready: 'How Xerox Handed the Modern PC to Apple', 7 chapters, 75 scenes, 1348 words, 1 Shorts"
+  "[2026-12-14T07:24:38+00:00] plan ready: 'How Xerox Handed the Modern PC to Apple', 7 chapters, 75 scenes, 1348 words, 1 Shorts",
+  "[2026-12-14T07:27:12+00:00] 63 images ready",
+  "[2026-12-14T07:32:02+00:00] narration: 11.9 min at speed 1.00, 1348 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "878387207"
+  "work": "878416504"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-14T07:26:42+00:00",
+ "updated": "2026-12-14T07:32:06+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Billion-Dollar Gift: How Xerox Handed Computing to Apple",
@@ -1286,5 +1288,6 @@
    72,
    74
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
