@@ -18,13 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-15T07:19:18+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/T1j22at2_6Q/edit → 'Related video' → choose “How Apple Took the Portable Music Crown” (https://youtu.be/IQ8GJYZNRaE) → Save."
+ ],
  "log": [
   "[2026-12-15T07:19:18+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-15T07:24:16+00:00] topic chosen automatically: How Sony Lost the Portable Music Crown to Apple's iPod",
@@ -33,7 +35,12 @@
   "[2026-12-15T07:33:03+00:00] narration: 12.0 min at speed 1.00, 1381 timed words, voice am_michael (kokoro)",
   "[2026-12-15T07:46:27+00:00] long video rendered in 719s: 1920x1080, 12.0 min",
   "[2026-12-15T07:46:35+00:00] thumbnail ready",
-  "[2026-12-15T07:48:05+00:00] Short 1 rendered: 42.8s — The $800 Mistake That Cost Billions"
+  "[2026-12-15T07:48:05+00:00] Short 1 rendered: 42.8s — The $800 Mistake That Cost Billions",
+  "[2026-12-15T07:48:15+00:00] quality checks passed",
+  "[2026-12-15T07:48:36+00:00] long video uploaded: https://youtu.be/IQ8GJYZNRaE (public)",
+  "[2026-12-15T07:48:41+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-15T07:48:49+00:00] Short 1 uploaded: https://youtube.com/shorts/T1j22at2_6Q (public). Related video: manual_required",
+  "[2026-12-15T07:48:49+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/T1j22at2_6Q/edit → 'Related video' → choose “How Apple Took the Portable Music Crown” (https://youtu.be/IQ8GJYZNRaE) → Save."
  ],
  "assets": {
   "shorts": [
@@ -46,7 +53,7 @@
     "title": "The $800 Mistake That Cost Billions"
    }
   ],
-  "work": "883949159",
+  "work": "883955445",
   "long": {
    "file": "20261215-071918-mo-auto-long.mp4",
    "asset": "883947213",
@@ -55,9 +62,45 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "T1j22at2_6Q",
+    "url": "https://youtube.com/shorts/T1j22at2_6Q",
+    "privacy": "public",
+    "uploaded_at": "2026-12-15T07:48:48+00:00",
+    "title": "The $800 Mistake That Cost Billions",
+    "related": {
+     "status": "manual_required",
+     "short_id": "T1j22at2_6Q",
+     "long_id": "IQ8GJYZNRaE",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/T1j22at2_6Q/edit → 'Related video' → choose “How Apple Took the Portable Music Crown” (https://youtu.be/IQ8GJYZNRaE) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Company Origins",
+    "comment_id": "Ugzz9gc7TnddwbixJY54AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "IQ8GJYZNRaE",
+   "url": "https://youtu.be/IQ8GJYZNRaE",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-15T07:48:36+00:00",
+   "thumbnail": "set",
+   "playlist": "Company Origins",
+   "comment_id": "UgyTUhQzq7xNyLGLl2d4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-15T07:48:05+00:00",
+ "updated": "2026-12-15T07:48:50+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Apple Took the Music Crown from the Tech Giants",
@@ -1415,5 +1458,56 @@
    "The Ecosystem Lesson"
   ]
  ],
- "thumb_path": "state/jobs/20261215-071918-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261215-071918-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-15T07:48:15+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261215-071918-mo-auto-long.mp4",
+   "title": "How Apple Took the Portable Music Crown",
+   "description": "Discover how Apple transformed from a struggling computer maker into the dominant force in consumer electronics and digital music. Follow the journey from garage origins and near-bankruptcy to the launch of the iPod that changed everything.\n\nChapters\n00:00 The Digital Shift\n01:37 Blue Boxes and Counterculture\n03:39 Birth of Apple I\n05:24 Funding the Vision\n06:53 The Byte Shop Breakthrough\n08:35 Crisis and Reinvention\n10:22 The Ecosystem Lesson\n\nSources\n• Wikipedia: History of Apple Inc. — https://en.wikipedia.org/wiki/History_of_Apple_Inc.\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#Apple #TechHistory #BusinessStory",
+   "tags": "Apple history, how Apple started, iPod launch, Steve Jobs, Sony Walkman, portable music, tech giants, business rivalry, consumer electronics, Apple computer, digital music, company origins, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261215-071918-mo-auto/thumb.jpg",
+   "titles": [
+    "How Apple Took the Portable Music Crown",
+    "From Garage to Giant: The Story of Apple",
+    "How Apple Defeated Sony in Digital Music"
+   ],
+   "pinned_comment": "Do you still own an old iPod, or did you transition straight to streaming on your phone? Let us know in the comments!",
+   "playlist": "Company Origins"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261215-071918-mo-auto-short1.mp4",
+    "title": "The $800 Mistake That Cost Billions",
+    "description": "Would you sell a ten percent stake in Apple for just eight hundred dollars?\n\n▶ Full video: How Apple Took the Portable Music Crown\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: History of Apple Inc.\n\n#Shorts #Apple #Business #History",
+    "titles": [
+     "The $800 Mistake That Cost Billions",
+     "Why Apple's Third Founder Walked Away",
+     "Selling 10% of Apple for $800"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Apple Took the Portable Music Crown”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
