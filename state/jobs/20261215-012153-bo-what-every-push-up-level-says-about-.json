@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "2 Shorts already published today; the next one goes out Wed 14:00 UTC",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -35,7 +35,9 @@
   "[2026-12-15T02:18:37+00:00] thumbnail ready",
   "[2026-12-15T02:20:33+00:00] Short 1 rendered: 48.5s — How Many Push-Ups Can You Do? Your Heart Might Care",
   "[2026-12-15T02:22:21+00:00] Short 2 rendered: 45.1s — Every Push-Up Ranked by How Heavy It Really Is",
-  "[2026-12-15T02:24:13+00:00] Short 3 rendered: 46.6s — How Many Push-Ups Is Good for Your Age?"
+  "[2026-12-15T02:24:13+00:00] Short 3 rendered: 46.6s — How Many Push-Ups Is Good for Your Age?",
+  "[2026-12-15T02:24:19+00:00] quality checks passed",
+  "[2026-12-15T02:24:23+00:00] long video uploaded: https://youtu.be/Rf44skvWEPI (public)"
  ],
  "assets": {
   "shorts": [
@@ -64,7 +66,7 @@
     "title": "How Many Push-Ups Is Good for Your Age?"
    }
   ],
-  "work": "882834678",
+  "work": "882854232",
   "long": {
    "file": "20261215-012153-bo-what-every-push-up-level-says-about--long.mp4",
    "asset": "882833565",
@@ -73,9 +75,21 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "Rf44skvWEPI",
+   "url": "https://youtu.be/Rf44skvWEPI",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-15T02:24:23+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "UgxIErWf5f-x9Oqal-x4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-15T02:24:13+00:00",
+ "updated": "2026-12-15T02:24:26+00:00",
  "plan": {
   "title": "What Every Push-Up Level Says About Your Body (0 to 40+)",
   "logline": "Every push-up level from zero to forty plus: how much body weight each version really loads, where you rank for your age, the firefighter heart study and its catch, and the one move that gets you to the next level.",
@@ -1789,5 +1803,82 @@
    "Your Next Level"
   ]
  ],
- "thumb_path": "state/jobs/20261215-012153-bo-what-every-push-up-level-says-about-/thumb.jpg"
+ "thumb_path": "state/jobs/20261215-012153-bo-what-every-push-up-level-says-about-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-15T02:24:19+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261215-012153-bo-what-every-push-up-level-says-about--long.mp4",
+   "title": "What Every Push-Up Level Says About Your Body (0 to 40+)",
+   "description": "How many push-ups can you do in a row? Here's every level from zero to 40+: how much of your body weight each push-up version really loads, where you rank for your age on a standard fitness test, what a 10-year firefighter study found (and its catch), and the one move that gets you to the next level. Educational only, not medical advice.\n\nChapters\n00:00 Level Check\n00:54 Level 0: Zero Push-Ups\n02:00 Level 1: Knee Push-Ups\n02:51 Level 2: Your First Real Push-Up\n03:58 Level 3: Ten to Twenty\n04:51 Level 4: Twenty to Thirty-Five\n05:52 Level 5: Forty and Beyond\n06:57 The Three Mistakes That Keep You Stuck\n07:29 Your Next Level\n\nSources\n• Yang J et al. 2019. Association Between Push-up Exercise Capacity and Future Cardiovascular Events Among Active Adult Men. JAMA Netw Open — https://pmc.ncbi.nlm.nih.gov/articles/PMC6484614\n• Harvard Gazette: Pushup capacity may be inexpensive way to assess cardiovascular disease risk — https://news.harvard.edu/gazette/story/2019/02/pushup-capacity-may-be-inexpensive-way-to-assess-cardiovascular-disease-risk/\n• Ebben WP et al. 2011. Kinetic analysis of several variations of push-ups (ISBS) — https://ojs.ub.uni-konstanz.de/cpa/article/view/4457/4146\n• Cooper Institute: How much weight is really lifted during a push-up (Suprak et al. 2011) — https://www.cooperinstitute.org/blog/how-much-weight-is-really-lifted-during-a-push-up\n• ACE Push-up Assessment Protocol (CSEP-PATH norms, 2019) — https://www.acefitness.org/images/webcontent/assets/certification/ace-answers/forms/pt/36_Push-up_Assessment_Protocol.pdf\n• Kikuchi N, Nakazato K. 2017. Low-load bench press and push-up induce similar muscle hypertrophy and strength gain. J Exerc Sci Fit — https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#PushUps #HomeWorkout #BodyScience",
+   "tags": "push ups, how many push ups should i do, push up test, push up levels, knee push ups, incline push ups, push ups heart health, push up norms by age, home workout, bodyweight training, fitness test, fitness science, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261215-012153-bo-what-every-push-up-level-says-about-/thumb.jpg",
+   "titles": [
+    "What Every Push-Up Level Says About Your Body (0 to 40+)",
+    "Every Push-Up Level Explained: Where Do You Rank?",
+    "How Many Push-Ups Can You Do? What It Means"
+   ],
+   "pinned_comment": "What's your push-up level right now? Drop your number.",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261215-012153-bo-what-every-push-up-level-says-about--short1.mp4",
+    "title": "How Many Push-Ups Can You Do? Your Heart Might Care",
+    "description": "How many push-ups can you do? Your heart might care.\n\n▶ Full video: What Every Push-Up Level Says About Your Body (0 to 40+)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #PushUps #HeartHealth #BodyScience",
+    "titles": [
+     "How Many Push-Ups Can You Do? Your Heart Might Care",
+     "40 Push-Ups and Your Heart: What One Study Found",
+     "The Push-Up Test Your Heart Cares About"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Every Push-Up Level Says About Your Body (0 to 40+)”."
+   },
+   {
+    "n": 2,
+    "file": "20261215-012153-bo-what-every-push-up-level-says-about--short2.mp4",
+    "title": "Every Push-Up Ranked by How Heavy It Really Is",
+    "description": "Every push-up, ranked by how heavy it really is.\n\n▶ Full video: What Every Push-Up Level Says About Your Body (0 to 40+)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #PushUps #HomeWorkout #GymScience",
+    "titles": [
+     "Every Push-Up Ranked by How Heavy It Really Is",
+     "Knee Push-Ups Aren't Cheating (Here's the Proof)",
+     "How Much Weight Is a Push-Up?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Every Push-Up Level Says About Your Body (0 to 40+)”."
+   },
+   {
+    "n": 3,
+    "file": "20261215-012153-bo-what-every-push-up-level-says-about--short3.mp4",
+    "title": "How Many Push-Ups Is Good for Your Age?",
+    "description": "How many push-ups is good for your age?\n\n▶ Full video: What Every Push-Up Level Says About Your Body (0 to 40+)\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #PushUps #FitnessTest #BodyScience",
+    "titles": [
+     "How Many Push-Ups Is Good for Your Age?",
+     "Push-Up Test: Where Do You Rank?",
+     "13 Push-Ups Can Be Good (If You're 40)"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What Every Push-Up Level Says About Your Body (0 to 40+)”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-16T14:00:00+00:00"
 }
