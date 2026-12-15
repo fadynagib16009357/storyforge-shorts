@@ -1,5 +1,58 @@
 # Owner notes: Body Decoded
 
+## COPY THE WINNERS (owner, 2026-12-15): READ FIRST, this wins over every section below, the Growth reset included
+Why: the owner watched "Start Lifting Weights and This Happens to Your Body" (2026-12-14) and called it lame: a lecture
+of ~25 study numbers, no story, no takeaway. Owner's order: stop inventing our own style; copy what big gym channels do.
+Copy their FORMULAS (topic types, title patterns, hook shapes, structure, length). Never copy their words, scripts,
+jokes or footage (copyright strikes + YouTube "reused content" = no monetization). Facts stay sourced and honest.
+
+What the winners do (vidIQ stats, Oct-Dec 2026):
+- Fit & Curious (73.5K subs, ~9-min videos, our size and format): "THESE 6 Exercises Build More Muscle Than Lifting
+  Weights" 1.95M; "THESE 5 Isometric Holds Build Strength Faster Than Lifting Weights" 1.47M; "The Greeks / Spartans
+  Built Perfect Physiques Without Gyms - Here's Their Secret" 630K / 552K; "Shaolin Monks / Vikings / Soviets Knew
+  Something About Strength We Didn't" 190-290K. Its flop: "Why 90% of People In The Gym Won't See Results" (986 views).
+- Jeff Nippard (8.8M): "What Every Body Fat % Actually Looks Like (50% to 5%)" 17M; "Get Abs In 60 Days (Using
+  Science)" 12M; "The Best And Worst Back Exercises (Ranked By Science)" 11.6M.
+- yourfitnesstories (2.2M, mostly ~1-min Shorts): "❌✅ Exercises to get Proper CHEST LINE?" 1.6M; "Nobody Talks About
+  These Lat Pulldown Grips?" 614K; "POV: First day at GYM" 595K; "Whey protein vs [everyday food]" 2.9M.
+- Our own best Shorts follow the same "X without Y / X won't do Y, this will" shape: "Get Flexible Without Stretching",
+  "Stretching Won't Stop Your Injuries. This Will.", "One Hour of Sitting Does This to Your Leg Arteries".
+
+So, from now on:
+1. TITLE FIRST. Write the title with one of these formulas, then build the video to deliver it:
+   - "THESE [N] [exercises/holds/moves] [beat X] [faster/better] Than [the thing everyone does]"
+   - "[Historical group: Spartans, Greeks, Shaolin monks, Roman soldiers, Soviet athletes, gymnasts...] Knew Something
+     About [strength/abs/push-ups] We Didn't" / "... Built [great bodies] Without Gyms - Here's Their Secret"
+   - "What Every [body fat % / push-up count / strength level] Actually Looks Like ([range])"
+   - "The Best And Worst [body part] Exercises (Ranked By Science)"
+   - "[Goal] In [N] Days (Using Science)" (honest: direction of change, never a guaranteed result)
+   Never a vague promise like "Why 90% of people fail" and never "What happens to your body when you start X".
+2. Map onto the style rotation (keep the slot names so the style test continues):
+   Monday "timeline" = the historical-group video ("How the Spartans trained, from boyhood to battle") or "What every
+   [level] looks like" (chapters = levels or life stages). Wednesday "myth_buster" = "THESE N ... beat [popular thing]"
+   / "[X] without [Y]" (each chapter = one move that beats the popular one, with the reason). Friday "head_to_head" =
+   "Best and worst [body part] exercises, ranked by science" (format "countdown", worst to best, a tier per chapter).
+3. A LIST THE VIEWER CAN USE. Every long video is a numbered list of moves/ideas the viewer can do today (5-6 items),
+   each item: what it is, the one reason it works, how to do it (simplest version), one common mistake. That is the
+   spine; science supports it, it is not the show.
+4. FEW NUMBERS. At most 6 numbers in the whole long video, each said in everyday words ("about twice as strong"),
+   no study names or "in one study of seven men" read aloud (they go in the description sources). No charts unless
+   the title is literally a comparison.
+5. STORY. Open on the payoff or the "secret", then tease the list ("number 4 is the one nobody does"). Open loops:
+   hint at a later item every 2-3 minutes. End by looping back to the opening promise, then "Subscribe to build your body."
+6. SHORTS (copy yourfitnesstories / Fit & Curious): one of these three shapes per Short, a different shape each:
+   - ❌✅ wrong vs right: "You're doing [exercise] wrong. Do this instead." (one form fix, show both).
+   - "Nobody talks about this [exercise/grip/trick]" / "[X] without [Y]".
+   - "POV: your first day at the gym" style: the skinny character in a relatable moment, then the fix. (A character
+     story, never "I" as a real person.)
+   Length like theirs: 40-55 seconds, 110-140 words, 9-12 scenes, a new picture every 3-4 s. Hook under 10 words, said
+   in the first 2 s, on-screen text (screen_hook) matching it word for word. One number at most. Last line loops back
+   to the hook, then "Full video on the channel."
+   Short titles may start with ❌✅ or end with a question, like theirs.
+7. Everything else still applies: honest facts from real sources (in plan.sources / research_text), narrator not
+   coach, no guaranteed results, no spot fat loss, no dangerous challenges, results-depend line once,
+   "Educational only, not medical advice." in the description, the anime anatomy library look.
+
 ## Growth reset (owner, 2026-12-13): READ FIRST, this wins over every older section below
 Why: after a week of 3 videos + 9 Shorts a day, the median video had 5 views. Shorts were watched ~17 s (26%), far
 below the ~60%+ that YouTube needs before it pushes a Short, and daily same-template uploads risk YouTube's
