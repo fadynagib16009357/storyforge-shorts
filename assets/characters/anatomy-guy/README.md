@@ -36,6 +36,12 @@ or at several by angle: {"default": ..., "back": ..., "lineup": ...}.
 | trained-calf-raise.jpg | trained build, bottom of a calf raise, balls of the feet on a low wooden step, heels dropped, side view facing right | calf raise / calves scenes |
 | skinny-knee-pushup.jpg | skinny build, top of a knee push-up, side view facing right (landscape picture) | knee push-up / beginner push-up scenes |
 | skinny-incline-pushup.jpg | skinny build, incline push-up against a plain wall, side view facing right (landscape picture) | wall / incline push-up / level zero scenes |
+| trained-farmers-walk.jpg | trained build, walking tall mid-stride, one plain dumbbell in each hand at his sides (farmer's walk), side view facing right | farmer's walk / loaded carry scenes (side) |
+| trained-farmers-walk-front.jpg | trained build, standing tall with one plain dumbbell in each hand at his sides (farmer's walk), front view | farmer's walk / grip / traps scenes (front) |
+| trained-suitcase-carry.jpg | trained build, standing upright holding one plain dumbbell in his right hand only, left hand empty, torso straight, front view | suitcase carry / one-hand carry / obliques scenes |
+| trained-suitcase-carry-wrong.jpg | trained build, one plain dumbbell in his right hand, WRONG form: upper body bent sideways toward the weight, right shoulder low, head tilted, left hand empty, front view | wrong-form carry scenes (leaning toward the weight) |
+| average-farmers-walk.jpg | everyday build, walking tall mid-stride, one plain dumbbell in each hand at his sides, side view facing right | beginner farmer's walk / Day 1 carry scenes |
+| grip-closeup.jpg | close-up of his right hand and forearm gripping the handle of a plain dumbbell, knuckles and forearm muscles drawn (not a full-body picture) | grip / forearm close-up scenes |
 
 Ideas: a 30-day video can use two characters (e.g. `day1` = skinny.png or average.png, `day30` = trained.png),
 each with its own reference picture. Add new pictures here with a line in this table; never delete old ones.
