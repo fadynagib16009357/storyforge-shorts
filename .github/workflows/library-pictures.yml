@@ -1,0 +1,41 @@
+name: library pictures (cloud)
+# Owner 2026-12-15: draw the pending character-library pictures in the cloud (Gemini image model with the app's key,
+# then Cloudflare FLUX.2 klein) instead of the browser task on the owner's Mac. Candidates go to the
+# "library-candidates" branch for review; nothing on main changes.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "request ids, comma-separated (empty = all pending)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: library-pictures
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      ONLY: ${{ inputs.only }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests pillow
+      - run: python tools/library_pictures.py
+      - name: Store the candidates on the library-candidates branch
+        run: |
+          git config user.name "storyforge-bot"
+          git config user.email "storyforge-bot@users.noreply.github.com"
+          mv candidates /tmp/candidates
+          git checkout -q --orphan library-candidates
+          git rm -rq --cached . && git clean -fdq -e .git
+          mkdir candidates && cp /tmp/candidates/* candidates/
+          git add candidates && git commit -q -m "library candidates $(date -u +%FT%TZ) [skip ci]"
+          git push -qf origin library-candidates
