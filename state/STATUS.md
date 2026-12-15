@@ -1,16 +1,8 @@
 # StoryForge status
-Updated: 2026-12-15T07:58:16+00:00
+Updated: 2026-12-15T16:51:22+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
-- gemini:gemini-flash-latest paused until 2026-12-15T08:05:00+00:00 ({
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota,)
-- gemini:gemini-3.8-flash paused until 2026-12-15T08:05:00+00:00 ({
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota,)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -29,10 +21,10 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Squat rules to unlearn: knees over toes, depth, deep squats and knees, stance width, heel lifts** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Wed 14:00 UTC
 - **How Pepsi Accidentally Assembled the World's Sixth-Largest Navy** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Xerox Invented the Modern PC and Gave It to Apple** — done · done · 100% — Finished — see the related-video step for each Short
-- **What happens to your body when you start lifting weights (first session to first year)** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Tue 14:00 UTC
+- **What happens to your body when you start lifting weights (first session to first year)** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Wed 14:00 UTC
 - **How Red Bull Conquered the World Without Owning a Single Factory** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-15T07:58:16+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-15T16:51:22+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
