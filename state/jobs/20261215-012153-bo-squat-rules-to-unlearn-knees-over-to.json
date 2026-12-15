@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-15T01:21:56+00:00] using the hand-written production plan 'Are You Squatting Wrong? 5 Rules to Unlearn' (seed)",
   "[2026-12-15T01:21:56+00:00] plan ready: '❌✅ Are You Squatting Wrong? 5 Rules to Unlearn', 8 chapters, 80 scenes, 1181 words, 3 Shorts",
   "[2026-12-15T01:25:43+00:00] 111 images ready",
-  "[2026-12-15T01:27:43+00:00] narration: 7.6 min at speed 1.00, 1181 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-15T01:27:43+00:00] narration: 7.6 min at speed 1.00, 1181 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-15T01:36:18+00:00] long video rendered in 452s: 1920x1080, 7.6 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "882669622"
+  "work": "882696864",
+  "long": {
+   "file": "20261215-012153-bo-squat-rules-to-unlearn-knees-over-to-long.mp4",
+   "asset": "882696171",
+   "sha256": "38ebcd6996777e8aeef30e566cd87f9f43ee05b7a8e58c58fea5629975643dee",
+   "duration": 456.2
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-15T01:27:48+00:00",
+ "updated": "2026-12-15T01:36:23+00:00",
  "plan": {
   "title": "Are You Squatting Wrong? 5 Rules to Unlearn",
   "logline": "Five squat rules everyone hears on day one, and what the research actually found: knees past toes, depth, deep squats and knees, stance width, and heel lifts, each with the fix.",
@@ -1721,5 +1728,39 @@
    79
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "POV: Your First Squat"
+  ],
+  [
+   60.4,
+   "Rule 1: Knees Never Past Your Toes"
+  ],
+  [
+   130.7,
+   "Rule 2: Half Squats Are Enough"
+  ],
+  [
+   207.9,
+   "Rule 3: Deep Squats Wreck Your Knees"
+  ],
+  [
+   273.9,
+   "Rule 4: One Stance for Everything"
+  ],
+  [
+   332.6,
+   "Rule 5: Heels Flat, Always"
+  ],
+  [
+   393.7,
+   "Two Rules Worth Keeping"
+  ],
+  [
+   419.9,
+   "Your New Squat"
+  ]
+ ]
 }
