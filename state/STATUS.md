@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-15T19:50:43+00:00
+Updated: 2026-12-15T19:52:55+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **How Sega Beat Nintendo With Sonic Before Destroying Itself** — waiting · verify · 97% — YouTube is still processing 2 video(s)
+- **How Sega Beat Nintendo With Sonic Before Destroying Itself** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Sony Lost the Portable Music Crown to Apple's iPod** — done · done · 100% — Finished — see the related-video step for each Short
 - **What every push-up level says about your body (0 to 40+, norms, load and the firefighter heart study)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Wed 14:00 UTC
 - **THESE 5 exercises build more muscle than the popular versions (training at long muscle lengths)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Wed 14:00 UTC
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-15T19:50:43+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-15T19:52:55+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
