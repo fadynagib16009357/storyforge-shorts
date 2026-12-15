@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-15T01:43:19+00:00] using the hand-written production plan 'THESE 5 Exercises Build More Muscle Than the Ones Everyone Does' (seed)",
   "[2026-12-15T01:43:19+00:00] plan ready: 'THESE 5 Exercises Build More Muscle Than the Ones Everyone Does', 8 chapters, 82 scenes, 1200 words, 3 Shorts",
   "[2026-12-15T01:47:13+00:00] 114 images ready",
-  "[2026-12-15T01:48:53+00:00] narration: 7.7 min at speed 1.00, 1200 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-15T01:48:53+00:00] narration: 7.7 min at speed 1.00, 1200 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-15T01:55:27+00:00] long video rendered in 354s: 1920x1080, 7.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "882736758"
+  "work": "882757309",
+  "long": {
+   "file": "20261215-012153-bo-these-5-exercises-build-more-muscle--long.mp4",
+   "asset": "882756494",
+   "sha256": "682bc6d47f25a1440b567f5902bd6f16e38df26c73a1b92c646507bb0da9003c",
+   "duration": 460.6
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-15T01:48:59+00:00",
+ "updated": "2026-12-15T01:55:32+00:00",
  "plan": {
   "title": "THESE 5 Exercises Build More Muscle Than the Ones Everyone Does",
   "logline": "Five simple exercise swaps that put the muscle under load while it is stretched, each backed by a head-to-head study, plus the honest catch.",
@@ -1755,5 +1762,39 @@
    81
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Stretch Secret"
+  ],
+  [
+   60.5,
+   "1. The Seated Leg Curl"
+  ],
+  [
+   138.5,
+   "2. The Overhead Extension"
+  ],
+  [
+   212.3,
+   "3. The Bottom-Half Calf Raise"
+  ],
+  [
+   273.6,
+   "4. The Deep Leg Extension"
+  ],
+  [
+   321.7,
+   "5. The Curl Nobody Does"
+  ],
+  [
+   374.6,
+   "The Catch"
+  ],
+  [
+   423.7,
+   "Your Five Swaps"
+  ]
+ ]
 }
