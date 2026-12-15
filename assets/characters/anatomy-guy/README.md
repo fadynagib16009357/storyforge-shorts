@@ -32,6 +32,10 @@ or at several by angle: {"default": ..., "back": ..., "lineup": ...}.
 | trained-barbell-squat.jpg | trained build, bottom of a barbell back squat, bar on his upper back, side view facing right | barbell squat / free-weight leg scenes |
 | trained-leg-press.jpg | trained build, seated on a plain leg press machine, side view facing right (landscape picture) | leg press / machine training scenes |
 | trained-dumbbell-curl.jpg | trained build, standing mid biceps curl with plain dumbbells, front view | dumbbell / free-weight arm scenes |
+| trained-overhead-extension.jpg | trained build, bottom of an overhead triceps extension, one plain dumbbell held behind his head with both hands, side view facing right | overhead triceps extension / triceps scenes |
+| trained-calf-raise.jpg | trained build, bottom of a calf raise, balls of the feet on a low wooden step, heels dropped, side view facing right | calf raise / calves scenes |
+| skinny-knee-pushup.jpg | skinny build, top of a knee push-up, side view facing right (landscape picture) | knee push-up / beginner push-up scenes |
+| skinny-incline-pushup.jpg | skinny build, incline push-up against a plain wall, side view facing right (landscape picture) | wall / incline push-up / level zero scenes |
 
 Ideas: a 30-day video can use two characters (e.g. `day1` = skinny.png or average.png, `day30` = trained.png),
 each with its own reference picture. Add new pictures here with a line in this table; never delete old ones.
