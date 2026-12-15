@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Recording the narration",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,17 @@
   "[2026-12-15T01:21:53+00:00] job created for body-decoded: What every push-up level says about your body (0 to 40+, norms, load and the firefighter heart study) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-15T02:01:40+00:00] using the hand-written production plan 'What Every Push-Up Level Says About Your Body (0 to 40+)' (seed)",
   "[2026-12-15T02:01:40+00:00] plan ready: 'What Every Push-Up Level Says About Your Body (0 to 40+)', 9 chapters, 79 scenes, 1226 words, 3 Shorts",
-  "[2026-12-15T02:06:13+00:00] 110 images ready"
+  "[2026-12-15T02:06:13+00:00] 110 images ready",
+  "[2026-12-15T02:09:05+00:00] narration: 8.1 min at speed 1.00, 1226 timed words, voice am_fenrir (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "882793668"
+  "work": "882803690"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-15T02:06:17+00:00",
+ "updated": "2026-12-15T02:09:10+00:00",
  "plan": {
   "title": "What Every Push-Up Level Says About Your Body (0 to 40+)",
   "logline": "Every push-up level from zero to forty plus: how much body weight each version really loads, where you rank for your age, the firefighter heart study and its catch, and the one move that gets you to the next level.",
@@ -1712,5 +1713,6 @@
    77,
    78
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
