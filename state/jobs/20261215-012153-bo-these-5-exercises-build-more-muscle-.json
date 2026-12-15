@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "2 Shorts already published today; the next one goes out Wed 14:00 UTC",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -35,7 +35,9 @@
   "[2026-12-15T01:55:34+00:00] thumbnail ready",
   "[2026-12-15T01:56:59+00:00] Short 1 rendered: 48.9s — This Triceps Exercise Beats the Pushdown",
   "[2026-12-15T01:58:24+00:00] Short 2 rendered: 46.4s — Stop Doing Leg Curls Lying Down",
-  "[2026-12-15T01:59:44+00:00] Short 3 rendered: 44.2s — Half a Calf Raise Built More Calf Than a Full One"
+  "[2026-12-15T01:59:44+00:00] Short 3 rendered: 44.2s — Half a Calf Raise Built More Calf Than a Full One",
+  "[2026-12-15T01:59:52+00:00] quality checks passed",
+  "[2026-12-15T01:59:56+00:00] long video uploaded: https://youtu.be/BGOjBLk6UHw (public)"
  ],
  "assets": {
   "shorts": [
@@ -64,7 +66,7 @@
     "title": "Half a Calf Raise Built More Calf Than a Full One"
    }
   ],
-  "work": "882757309",
+  "work": "882770628",
   "long": {
    "file": "20261215-012153-bo-these-5-exercises-build-more-muscle--long.mp4",
    "asset": "882756494",
@@ -73,9 +75,21 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "BGOjBLk6UHw",
+   "url": "https://youtu.be/BGOjBLk6UHw",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-15T01:59:56+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "UgwY8lMrWHASaBnbVhV4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-15T01:59:44+00:00",
+ "updated": "2026-12-15T01:59:59+00:00",
  "plan": {
   "title": "THESE 5 Exercises Build More Muscle Than the Ones Everyone Does",
   "logline": "Five simple exercise swaps that put the muscle under load while it is stretched, each backed by a head-to-head study, plus the honest catch.",
@@ -1826,5 +1840,82 @@
    "Your Five Swaps"
   ]
  ],
- "thumb_path": "state/jobs/20261215-012153-bo-these-5-exercises-build-more-muscle-/thumb.jpg"
+ "thumb_path": "state/jobs/20261215-012153-bo-these-5-exercises-build-more-muscle-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-15T01:59:52+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261215-012153-bo-these-5-exercises-build-more-muscle--long.mp4",
+   "title": "THESE 5 Exercises Build More Muscle Than the Ones Everyone Does",
+   "description": "The exercises everyone does are not the ones that build the most muscle. Five simple swaps (seated leg curls, overhead triceps extensions, bottom-half calf raises, deep leg extensions and full-stretch curls) beat the popular versions in head-to-head studies, and they share one secret: load the muscle while it's stretched. Plus the honest catch. Educational only, not medical advice.\n\nChapters\n00:00 The Stretch Secret\n01:00 1. The Seated Leg Curl\n02:18 2. The Overhead Extension\n03:32 3. The Bottom-Half Calf Raise\n04:33 4. The Deep Leg Extension\n05:21 5. The Curl Nobody Does\n06:14 The Catch\n07:03 Your Five Swaps\n\nSources\n• Maeo S et al. 2021. Greater Hamstrings Muscle Hypertrophy but Similar Damage Protection after Training at Long versus Short Muscle Lengths. Med Sci Sports Exerc — https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179\n• Maeo S et al. 2022/2023. Triceps brachii hypertrophy is substantially greater after elbow extension training performed in the overhead versus neutral arm position. Eur J Sport Sci — https://informahealthcare.com/doi/full/10.1080/17461391.2022.2100279\n• Summary of Maeo et al. triceps study (sci-sport) — https://sci-sport.com/en/triceps-hypertrophy-impact-of-arm-position/\n• Kassiano W et al. 2023. Greater Gastrocnemius Muscle Hypertrophy After Partial Range of Motion Training Performed at Long Muscle Lengths. J Strength Cond Res — https://read.qxmd.com/read/37015016/greater-gastrocnemius-muscle-hypertrophy-after-partial-range-of-motion-training-performed-at-long-muscle-lengths\n• Larsen S et al. 2025 (review citing Pedrosa et al. 2022 leg extension partials) — https://rgu-repository.worktribe.com/OutputFile/2619788\n• Pedrosa GF et al. 2023. Training in the Initial Range of Motion Promotes Greater Muscle Adaptations Than at Final in the Arm Curl. Sports (Basel) — https://pmc.ncbi.nlm.nih.gov/articles/PMC9960616\n• Wolf M et al. 2023. Partial vs full range of motion resistance training: a systematic review and meta-analysis. Int J Strength Cond — https://journal.iusca.org/index.php/Journal/article/view/182\n• Wolf M et al. 2024. Lengthened Partial Repetitions Elicit Similar Muscular Adaptations as a Full Range of Motion in Trained Individuals (SportRxiv preprint) — https://sportrxiv.org/index.php/server/preprint/download/455/959/903\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#MuscleGrowth #GymTips #BodyScience",
+   "tags": "exercises that build more muscle, lengthened partials, stretch mediated hypertrophy, overhead triceps extension, seated leg curl, calf raises, leg extension, biceps curl, muscle growth, hypertrophy, gym tips, fitness science, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261215-012153-bo-these-5-exercises-build-more-muscle-/thumb.jpg",
+   "titles": [
+    "THESE 5 Exercises Build More Muscle Than the Ones Everyone Does",
+    "5 Exercise Swaps That Build More Muscle (Science)",
+    "Stop Doing These 5 Exercises the Popular Way"
+   ],
+   "pinned_comment": "Which of the five swaps are you trying first?",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261215-012153-bo-these-5-exercises-build-more-muscle--short1.mp4",
+    "title": "This Triceps Exercise Beats the Pushdown",
+    "description": "This triceps move beats the pushdown.\n\n▶ Full video: THESE 5 Exercises Build More Muscle Than the Ones Everyone Does\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Triceps #ArmDay #GymScience",
+    "titles": [
+     "This Triceps Exercise Beats the Pushdown",
+     "Overhead vs Pushdown: 40% More Triceps",
+     "The Triceps Move Most People Skip"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “THESE 5 Exercises Build More Muscle Than the Ones Everyone Does”."
+   },
+   {
+    "n": 2,
+    "file": "20261215-012153-bo-these-5-exercises-build-more-muscle--short2.mp4",
+    "title": "Stop Doing Leg Curls Lying Down",
+    "description": "Stop doing your leg curls lying down.\n\n▶ Full video: THESE 5 Exercises Build More Muscle Than the Ones Everyone Does\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Hamstrings #LegDay #GymScience",
+    "titles": [
+     "Stop Doing Leg Curls Lying Down",
+     "Seated vs Lying Leg Curl: Which Builds More?",
+     "The Leg Curl Swap for Bigger Hamstrings"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “THESE 5 Exercises Build More Muscle Than the Ones Everyone Does”."
+   },
+   {
+    "n": 3,
+    "file": "20261215-012153-bo-these-5-exercises-build-more-muscle--short3.mp4",
+    "title": "Half a Calf Raise Built More Calf Than a Full One",
+    "description": "Half a calf raise built more calf than a full one.\n\n▶ Full video: THESE 5 Exercises Build More Muscle Than the Ones Everyone Does\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Calves #LegDay #GymScience",
+    "titles": [
+     "Half a Calf Raise Built More Calf Than a Full One",
+     "Your Calves Won't Grow? Do Only the Bottom Half",
+     "The Calf Raise Trick Nobody Uses"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “THESE 5 Exercises Build More Muscle Than the Ones Everyone Does”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-16T14:00:00+00:00"
 }

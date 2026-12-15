@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-15T01:41:50+00:00
+Updated: 2026-12-15T02:00:00+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -16,7 +16,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 ## Topic jobs (long video + Shorts)
 
 - **What every push-up level says about your body (0 to 40+, norms, load and the firefighter heart study)** — queued · plan · 0% — Waiting to start
-- **THESE 5 exercises build more muscle than the popular versions (training at long muscle lengths)** — queued · plan · 0% — Waiting to start
+- **THESE 5 exercises build more muscle than the popular versions (training at long muscle lengths)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Wed 14:00 UTC
 - **Squat rules to unlearn: knees over toes, depth, deep squats and knees, stance width, heel lifts** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Wed 14:00 UTC
 - **How Pepsi Accidentally Assembled the World's Sixth-Largest Navy** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Xerox Invented the Modern PC and Gave It to Apple** — done · done · 100% — Finished — see the related-video step for each Short
@@ -26,5 +26,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-15T01:41:50+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-15T02:00:00+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
