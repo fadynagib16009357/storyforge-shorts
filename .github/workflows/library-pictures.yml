@@ -9,6 +9,14 @@ on:
         description: "request ids, comma-separated (empty = all pending)"
         required: false
         default: ""
+      tries:
+        description: "Cloudflare candidates per picture (default 3)"
+        required: false
+        default: "3"
+      skip_gemini:
+        description: "skip the Gemini image models (yes = skip)"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -22,6 +30,8 @@ jobs:
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       ONLY: ${{ inputs.only }}
+      N_CF: ${{ inputs.tries }}
+      NO_GEMINI: ${{ inputs.skip_gemini }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

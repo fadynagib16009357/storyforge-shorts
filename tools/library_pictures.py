@@ -16,6 +16,7 @@ BASE = "https://generativelanguage.googleapis.com/v1beta"
 CF_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
 ONLY = [s for s in os.environ.get("ONLY", "").split(",") if s]
 MAX_REQUESTS = int(os.environ.get("MAX_REQUESTS", "8"))
+N_CF = int(os.environ.get("N_CF") or "3")
 report = []
 
 
@@ -80,7 +81,7 @@ def cf_draw(prompt, ref, seed, w, h):
 
 reqs = json.load(open("state/library/requests.json"))["requests"]
 todo = [r for r in reqs if r.get("status") == "pending" and (not ONLY or r["id"] in ONLY)][:MAX_REQUESTS]
-models = gemini_models()
+models = gemini_models() if not os.environ.get("NO_GEMINI") else []
 for req in todo:
     ref = req["reference"]
     rw, rh = Image.open(ref).size
@@ -97,7 +98,7 @@ for req in todo:
             except Exception as e:
                 log(f"{req['id']}: gemini {model} failed: {e}")
                 break
-    for n in range(3):
+    for n in range(N_CF):
         try:
             cf_draw(req["prompt"], ref, 1000 + 97 * n, w, h).save(f"{OUT}/{req['id']}--cloudflare-{n}.png")
             log(f"{req['id']}: cloudflare #{n} ok")
