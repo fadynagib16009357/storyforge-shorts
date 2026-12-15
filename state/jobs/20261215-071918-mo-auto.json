@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-15T07:19:18+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 12.0-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-15T07:24:16+00:00] topic chosen automatically: How Sony Lost the Portable Music Crown to Apple's iPod",
   "[2026-12-15T07:26:37+00:00] plan ready: 'How Apple Took the Portable Music Crown', 7 chapters, 74 scenes, 1381 words, 1 Shorts",
   "[2026-12-15T07:28:12+00:00] 63 images ready",
-  "[2026-12-15T07:33:03+00:00] narration: 12.0 min at speed 1.00, 1381 timed words, voice am_michael (kokoro)"
+  "[2026-12-15T07:33:03+00:00] narration: 12.0 min at speed 1.00, 1381 timed words, voice am_michael (kokoro)",
+  "[2026-12-15T07:46:27+00:00] long video rendered in 719s: 1920x1080, 12.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "883901340"
+  "work": "883949159",
+  "long": {
+   "file": "20261215-071918-mo-auto-long.mp4",
+   "asset": "883947213",
+   "sha256": "277e9afd5fdaeda3d6322275d193a7c08833be993787480cb27befa787486486",
+   "duration": 722.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-15T07:34:28+00:00",
+ "updated": "2026-12-15T07:46:32+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Apple Took the Music Crown from the Tech Giants",
@@ -1366,5 +1373,35 @@
    "long_070.jpg"
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Digital Shift"
+  ],
+  [
+   97.6,
+   "Blue Boxes and Counterculture"
+  ],
+  [
+   219.0,
+   "Birth of Apple I"
+  ],
+  [
+   324.4,
+   "Funding the Vision"
+  ],
+  [
+   413.8,
+   "The Byte Shop Breakthrough"
+  ],
+  [
+   515.5,
+   "Crisis and Reinvention"
+  ],
+  [
+   622.1,
+   "The Ecosystem Lesson"
+  ]
+ ]
 }
