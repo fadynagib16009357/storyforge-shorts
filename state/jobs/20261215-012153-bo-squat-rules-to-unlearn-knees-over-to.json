@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 94,
+ "detail": "2 Shorts already published today; the next one goes out Wed 14:00 UTC",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WWFYdhoVTbk/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/o8o9S-PovZw/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save."
+ ],
  "log": [
   "[2026-12-15T01:21:53+00:00] job created for body-decoded: Squat rules to unlearn: knees over toes, depth, deep squats and knees, stance width, heel lifts (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-15T01:21:56+00:00] using the hand-written production plan 'Are You Squatting Wrong? 5 Rules to Unlearn' (seed)",
@@ -35,7 +38,13 @@
   "[2026-12-15T01:36:25+00:00] thumbnail ready",
   "[2026-12-15T01:38:03+00:00] Short 1 rendered: 44.1s — ❌✅ Knees Past Your Toes When You Squat?",
   "[2026-12-15T01:39:40+00:00] Short 2 rendered: 44.0s — ❌✅ Half Squats Are Stealing Your Glute Gains",
-  "[2026-12-15T01:41:22+00:00] Short 3 rendered: 46.3s — POV: Someone Says Deep Squats Wreck Your Knees"
+  "[2026-12-15T01:41:22+00:00] Short 3 rendered: 46.3s — POV: Someone Says Deep Squats Wreck Your Knees",
+  "[2026-12-15T01:41:28+00:00] quality checks passed",
+  "[2026-12-15T01:41:33+00:00] long video uploaded: https://youtu.be/jJ4Iu657-t4 (public)",
+  "[2026-12-15T01:41:42+00:00] Short 1 uploaded: https://youtube.com/shorts/WWFYdhoVTbk (public). Related video: manual_required",
+  "[2026-12-15T01:41:42+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WWFYdhoVTbk/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save.",
+  "[2026-12-15T01:41:50+00:00] Short 2 uploaded: https://youtube.com/shorts/o8o9S-PovZw (public). Related video: manual_required",
+  "[2026-12-15T01:41:50+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/o8o9S-PovZw/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save."
  ],
  "assets": {
   "shorts": [
@@ -64,7 +73,7 @@
     "title": "POV: Someone Says Deep Squats Wreck Your Knees"
    }
   ],
-  "work": "882696864",
+  "work": "882712904",
   "long": {
    "file": "20261215-012153-bo-squat-rules-to-unlearn-knees-over-to-long.mp4",
    "asset": "882696171",
@@ -73,9 +82,58 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "WWFYdhoVTbk",
+    "url": "https://youtube.com/shorts/WWFYdhoVTbk",
+    "privacy": "public",
+    "uploaded_at": "2026-12-15T01:41:41+00:00",
+    "title": "❌✅ Knees Past Your Toes When You Squat?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "WWFYdhoVTbk",
+     "long_id": "jJ4Iu657-t4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WWFYdhoVTbk/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgzV_ueMZv95N4MBrCN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   },
+   {
+    "n": 2,
+    "video_id": "o8o9S-PovZw",
+    "url": "https://youtube.com/shorts/o8o9S-PovZw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-15T01:41:49+00:00",
+    "title": "❌✅ Half Squats Are Stealing Your Glute Gains",
+    "related": {
+     "status": "manual_required",
+     "short_id": "o8o9S-PovZw",
+     "long_id": "jJ4Iu657-t4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/o8o9S-PovZw/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgxYJhj14z_kKDxGLs54AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ],
+  "long": {
+   "video_id": "jJ4Iu657-t4",
+   "url": "https://youtu.be/jJ4Iu657-t4",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-15T01:41:33+00:00",
+   "thumbnail": "set",
+   "playlist": "Myths Busted",
+   "comment_id": "UgwHkJmKPSxnSSLxzRh4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-15T01:41:22+00:00",
+ "updated": "2026-12-15T01:41:50+00:00",
  "plan": {
   "title": "Are You Squatting Wrong? 5 Rules to Unlearn",
   "logline": "Five squat rules everyone hears on day one, and what the research actually found: knees past toes, depth, deep squats and knees, stance width, and heel lifts, each with the fix.",
@@ -1792,5 +1850,82 @@
    "Your New Squat"
   ]
  ],
- "thumb_path": "state/jobs/20261215-012153-bo-squat-rules-to-unlearn-knees-over-to/thumb.jpg"
+ "thumb_path": "state/jobs/20261215-012153-bo-squat-rules-to-unlearn-knees-over-to/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-15T01:41:28+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261215-012153-bo-squat-rules-to-unlearn-knees-over-to-long.mp4",
+   "title": "❌✅ Are You Squatting Wrong? 5 Rules to Unlearn",
+   "description": "Knees never past your toes? Never go deep? Deep squats wreck your knees? Here are five squat rules everyone hears on day one, what the research actually found, and the fix for each: knee travel, depth for glutes, deep squats and knee safety, stance width, and heel lifts for stiff ankles. Educational only, not medical advice.\n\nChapters\n00:00 POV: Your First Squat\n01:00 Rule 1: Knees Never Past Your Toes\n02:10 Rule 2: Half Squats Are Enough\n03:27 Rule 3: Deep Squats Wreck Your Knees\n04:33 Rule 4: One Stance for Everything\n05:32 Rule 5: Heels Flat, Always\n06:33 Two Rules Worth Keeping\n06:59 Your New Squat\n\nSources\n• Lorenzetti S et al. (ISBS), reporting Fry, Smith & Schilling 2003 knee/hip moments — https://ojs.ub.uni-konstanz.de/cpa/article/view/3248/3050\n• Kubo K, Ikebukuro T, Yata H. 2019. Effects of squat training with different depths on lower limb muscle volumes. Eur J Appl Physiol — https://link.springer.com/content/pdf/10.1007/s00421-019-04181-y.pdf\n• Bloomquist K et al. 2013. Effect of range of motion in heavy load squatting on muscle and tendon adaptations. Eur J Appl Physiol — https://read.qxmd.com/read/23604798/effect-of-range-of-motion-in-heavy-load-squatting-on-muscle-and-tendon-adaptations\n• Hartmann H, Wirth K, Klusemann M. 2013. Analysis of the load on the knee joint and vertebral column with changes in squatting depth and weight load. Sports Med — https://www.doi.org/10.1007/s40279-013-0073-6\n• Paoli A, Marcolin G, Petrone N. 2009. The effect of stance width on the electromyographical activity of eight superficial thigh muscles during back squat. J Strength Cond Res — https://research.unipd.it/bitstream/11577/2461435/1/the%20effect%20of%20stance%20width%202009.pdf\n• Sinclair J et al. 2022. Sports (citing McCaw & Melrose on wide stance) — https://pmc.ncbi.nlm.nih.gov/articles/PMC9503729\n• Monteiro et al. 2022. Comparing the kinematics of back squats performed with different heel elevations. Human Movement — https://hummov.awf.wroc.pl/Comparing-the-kinematics-of-back-squats-performed-with-different-heel-elevations,131188,0,2.html\n• Charlton JM et al. 2017. Biomechanics of the barbell back squat with a heel lift. J Strength Cond Res — https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_pubmed_primary_28538320\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#Squats #LegDay #GymTips",
+   "tags": "squat form, how to squat, knees over toes, deep squats knees, full squat vs half squat, squat depth glutes, squat stance width, heel elevated squat, squat mistakes, leg day, gym tips, fitness science, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261215-012153-bo-squat-rules-to-unlearn-knees-over-to/thumb.jpg",
+   "titles": [
+    "❌✅ Are You Squatting Wrong? 5 Rules to Unlearn",
+    "5 Squat Rules You Should Stop Following",
+    "Knees Over Toes, Depth, Stance: Squat Myths Fixed"
+   ],
+   "pinned_comment": "Which squat rule were you told on your first day at the gym?",
+   "playlist": "Myths Busted"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261215-012153-bo-squat-rules-to-unlearn-knees-over-to-short1.mp4",
+    "title": "❌✅ Knees Past Your Toes When You Squat?",
+    "description": "Knees never past your toes? Wrong.\n\n▶ Full video: ❌✅ Are You Squatting Wrong? 5 Rules to Unlearn\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Squats #GymTips #LegDay",
+    "titles": [
+     "❌✅ Knees Past Your Toes When You Squat?",
+     "Knees Over Toes Is Fine. Here's the Proof",
+     "The Squat Rule That Hurts Your Back"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn”."
+   },
+   {
+    "n": 2,
+    "file": "20261215-012153-bo-squat-rules-to-unlearn-knees-over-to-short2.mp4",
+    "title": "❌✅ Half Squats Are Stealing Your Glute Gains",
+    "description": "Half squats are stealing your glute gains.\n\n▶ Full video: ❌✅ Are You Squatting Wrong? 5 Rules to Unlearn\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Squats #Glutes #GymScience",
+    "titles": [
+     "❌✅ Half Squats Are Stealing Your Glute Gains",
+     "Full vs Half Squats: 3x the Glute Growth",
+     "Why Deep Squats Build Bigger Glutes"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn”."
+   },
+   {
+    "n": 3,
+    "file": "20261215-012153-bo-squat-rules-to-unlearn-knees-over-to-short3.mp4",
+    "title": "POV: Someone Says Deep Squats Wreck Your Knees",
+    "description": "POV: someone tells you deep squats wreck your knees.\n\n▶ Full video: ❌✅ Are You Squatting Wrong? 5 Rules to Unlearn\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #Squats #KneeHealth #GymTips",
+    "titles": [
+     "POV: Someone Says Deep Squats Wreck Your Knees",
+     "Are Deep Squats Bad for Your Knees?",
+     "❌✅ Deep Squats and Your Knees: The Truth"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-16T14:00:00+00:00"
 }
