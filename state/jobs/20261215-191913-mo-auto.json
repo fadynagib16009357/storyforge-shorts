@@ -18,13 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-15T19:19:13+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rpqPtY6Orqs/edit → 'Related video' → choose “How Sega Beat Nintendo, Then Destroyed Itself” (https://youtu.be/5srSAX8kgyc) → Save."
+ ],
  "log": [
   "[2026-12-15T19:19:13+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-15T19:19:49+00:00] topic chosen automatically: How Sega Beat Nintendo With Sonic Before Destroying Itself",
@@ -33,7 +35,12 @@
   "[2026-12-15T19:39:40+00:00] narration: 12.0 min at speed 1.00, 1362 timed words, voice am_michael (kokoro)",
   "[2026-12-15T19:48:43+00:00] long video rendered in 499s: 1920x1080, 12.0 min",
   "[2026-12-15T19:48:50+00:00] thumbnail ready",
-  "[2026-12-15T19:50:12+00:00] Short 1 rendered: 50.5s — The Pack-In Gamble That Beat Nintendo"
+  "[2026-12-15T19:50:12+00:00] Short 1 rendered: 50.5s — The Pack-In Gamble That Beat Nintendo",
+  "[2026-12-15T19:50:18+00:00] quality checks passed",
+  "[2026-12-15T19:50:27+00:00] long video uploaded: https://youtu.be/5srSAX8kgyc (public)",
+  "[2026-12-15T19:50:33+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-15T19:50:42+00:00] Short 1 uploaded: https://youtube.com/shorts/rpqPtY6Orqs (public). Related video: manual_required",
+  "[2026-12-15T19:50:42+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rpqPtY6Orqs/edit → 'Related video' → choose “How Sega Beat Nintendo, Then Destroyed Itself” (https://youtu.be/5srSAX8kgyc) → Save."
  ],
  "assets": {
   "shorts": [
@@ -46,7 +53,7 @@
     "title": "The Pack-In Gamble That Beat Nintendo"
    }
   ],
-  "work": "886845150",
+  "work": "886850750",
   "long": {
    "file": "20261215-191913-mo-auto-long.mp4",
    "asset": "886843730",
@@ -55,9 +62,45 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "rpqPtY6Orqs",
+    "url": "https://youtube.com/shorts/rpqPtY6Orqs",
+    "privacy": "public",
+    "uploaded_at": "2026-12-15T19:50:41+00:00",
+    "title": "The Pack-In Gamble That Beat Nintendo",
+    "related": {
+     "status": "manual_required",
+     "short_id": "rpqPtY6Orqs",
+     "long_id": "5srSAX8kgyc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rpqPtY6Orqs/edit → 'Related video' → choose “How Sega Beat Nintendo, Then Destroyed Itself” (https://youtu.be/5srSAX8kgyc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Business Rivalries",
+    "comment_id": "UgwBNAdavV9N01W94hB4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "5srSAX8kgyc",
+   "url": "https://youtu.be/5srSAX8kgyc",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-15T19:50:27+00:00",
+   "thumbnail": "set",
+   "playlist": "Business Rivalries",
+   "comment_id": "UgzskKA9vGQUM6mT5pF4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-15T19:50:12+00:00",
+ "updated": "2026-12-15T19:50:43+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Sega Beat Nintendo With Sonic Before Destroying Itself",
@@ -1334,5 +1377,56 @@
    "The Cost of Fragmentation"
   ]
  ],
- "thumb_path": "state/jobs/20261215-191913-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261215-191913-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-15T19:50:18+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261215-191913-mo-auto-long.mp4",
+   "title": "How Sega Beat Nintendo, Then Destroyed Itself",
+   "description": "Discover how Sega used a lightning-fast blue hedgehog to capture a massive share of the console market from Nintendo. Learn how internal corporate warfare and costly hardware missteps ultimately forced the iconic company to abandon hardware forever.\n\nChapters\n00:00 The Impossible Target\n01:40 Forging the Hedgehog\n03:31 The Risky Bet\n05:03 Splintering Across the Pacific\n07:03 The Cartridge Frontier\n08:41 The Lost Transition\n10:37 The Cost of Fragmentation\n\nSources\n• Wikipedia: Sonic the Hedgehog — https://en.wikipedia.org/wiki/Sonic_the_Hedgehog\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#Sega #Nintendo #BusinessHistory",
+   "tags": "Sega vs Nintendo, Sonic the Hedgehog history, Genesis vs Super Nintendo, video game history, business failure, console wars, Sega Dreamcast, Tom Kalinske, retro gaming business, company origins, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261215-191913-mo-auto/thumb.jpg",
+   "titles": [
+    "How Sega Beat Nintendo, Then Destroyed Itself",
+    "The Rise and Fall of Sega's Console Empire",
+    "How Sonic Helped Sega Conquer and Lose the Market"
+   ],
+   "pinned_comment": "Do you think Sega's downfall was inevitable, or was there one specific mistake that cost them the console wars?",
+   "playlist": "Business Rivalries"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261215-191913-mo-auto-short1.mp4",
+    "title": "The Pack-In Gamble That Beat Nintendo",
+    "description": "How a radical free-game gamble gave Sega 65% market share.\n\n▶ Full video: How Sega Beat Nintendo, Then Destroyed Itself\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: Sonic the Hedgehog\n\n#Shorts #Sega #Nintendo #GamingHistory #Business",
+    "titles": [
+     "The Pack-In Gamble That Beat Nintendo",
+     "How Sega Stole 65% Market Share",
+     "The Dangerous Sega Strategy That Worked"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Sega Beat Nintendo, Then Destroyed Itself”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
