@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-15T20:49:11+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "2 Shorts already published today; the next one goes out Wed 14:00 UTC",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -35,7 +35,9 @@
   "[2026-12-15T21:06:33+00:00] thumbnail ready",
   "[2026-12-15T21:08:04+00:00] Short 1 rendered: 43.6s — ❌✅ You're Doing the Suitcase Carry Wrong",
   "[2026-12-15T21:09:45+00:00] Short 2 rendered: 45.4s — Train Your Core Without a Single Crunch",
-  "[2026-12-15T21:11:31+00:00] Short 3 rendered: 49.3s — POV: You Carry All the Groceries in One Trip"
+  "[2026-12-15T21:11:31+00:00] Short 3 rendered: 49.3s — POV: You Carry All the Groceries in One Trip",
+  "[2026-12-15T21:11:38+00:00] quality checks passed",
+  "[2026-12-15T21:11:41+00:00] long video uploaded: https://youtu.be/nJkj6Orv2Pc (public)"
  ],
  "assets": {
   "shorts": [
@@ -64,7 +66,7 @@
     "title": "POV: You Carry All the Groceries in One Trip"
    }
   ],
-  "work": "887148364",
+  "work": "887165897",
   "long": {
    "file": "20261215-204911-bo-farmer-s-walk-every-day-grip-core-po-long.mp4",
    "asset": "887146900",
@@ -73,9 +75,21 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "nJkj6Orv2Pc",
+   "url": "https://youtu.be/nJkj6Orv2Pc",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-15T21:11:41+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "UgxalFWXXeEm6_bh6-V4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-15T21:11:31+00:00",
+ "updated": "2026-12-15T21:11:45+00:00",
  "plan": {
   "title": "Farmer's Walk Every Day: What It Really Does to Your Body",
   "logline": "Pick up two heavy weights and walk. Six things that change when you carry every day (grip, core, posture, hips, a surprising health link, and the one-hand version), each with how to do it and the mistake to avoid, then an honest daily plan.",
@@ -2170,5 +2184,82 @@
    "Every Day? The Honest Plan"
   ]
  ],
- "thumb_path": "state/jobs/20261215-204911-bo-farmer-s-walk-every-day-grip-core-po/thumb.jpg"
+ "thumb_path": "state/jobs/20261215-204911-bo-farmer-s-walk-every-day-grip-core-po/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-15T21:11:37+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261215-204911-bo-farmer-s-walk-every-day-grip-core-po-long.mp4",
+   "title": "Farmer's Walk Every Day: What It Really Does to Your Body",
+   "description": "Pick up two heavy weights and walk. Here are six things that happen when you carry every day: a stronger grip, a core that works without crunches, better posture, steadier hips, a surprising link between grip and health, and why the one-hand suitcase carry hits your core differently. Each comes with how to do it and the mistake to avoid, plus an honest plan for doing it daily. Educational only, not medical advice.\n\nChapters\n00:00 Pick It Up. Walk.\n00:48 1. Your Grip Gets Stronger\n01:56 2. Abs Without a Single Crunch\n03:11 3. Your Shoulders Pull Back\n04:03 4. Your Hips Hold You Steady\n04:59 5. Your Grip and Your Health\n06:04 6. One Hand Changes Everything\n06:54 Every Day? The Honest Plan\n\nSources\n• Ellestad et al. 2024, The Quantification of Muscle Activation During the Loaded Carry Movement Pattern, Int J Exerc Sci — https://pmc.ncbi.nlm.nih.gov/articles/PMC11042841\n• McGill, McDermott & Fenwick 2009, Comparison of different strongman events, J Strength Cond Res — https://pubmed.ncbi.nlm.nih.gov/19528856/\n• Hassan et al. 2025, Upper limb muscle activation during the farmer's walk, Int J Exerc Sci Conf Proc — https://digitalcommons.wku.edu/ijesab/vol15/iss7/23\n• Leong et al. 2015, Prognostic value of grip strength (PURE study), The Lancet (abstract) — https://scholars.aku.edu/en/publications/prognostic-value-of-grip-strength-findings-from-the-prospective-u/\n• The Lancet press release: grip strength and risk of death (EurekAlert) — https://www.eurekalert.org/news-releases/491049\n• NSCA Coach 2020, Increase Hip and Trunk Stability with Loaded Carries — https://www.nsca.com/education/articles/nsca-coach/increase-hip-and-trunk-stability-with-loaded-carries/\n• Wheelock et al. 2025, weighted carry location and blood pressure, J Vasc Dis — https://www.mdpi.com/2813-2475/4/3/32\n• Hindle et al. 2019, The Biomechanics and Applications of Strongman Exercises: a Systematic Review, Sports Med Open — https://pmc.ncbi.nlm.nih.gov/articles/PMC6901656\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#FarmersWalk #GripStrength #BodyScience",
+   "tags": "farmers walk, farmers carry, farmer's walk every day, loaded carry, suitcase carry, grip strength, core workout, abs without crunches, posture, strongman training, forearm workout, fitness science, home workout, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261215-204911-bo-farmer-s-walk-every-day-grip-core-po/thumb.jpg",
+   "titles": [
+    "Farmer's Walk Every Day: What It Really Does to Your Body",
+    "Do the Farmer's Walk Every Day and This Happens",
+    "The Simplest Exercise for Grip, Core and Posture"
+   ],
+   "pinned_comment": "How far can you carry your own body weight? Tell us your time.",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261215-204911-bo-farmer-s-walk-every-day-grip-core-po-short1.mp4",
+    "title": "❌✅ You're Doing the Suitcase Carry Wrong",
+    "description": "You're doing the suitcase carry wrong.\n\n▶ Full video: Farmer's Walk Every Day: What It Really Does to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #CoreWorkout #GymTips #FarmersWalk",
+    "titles": [
+     "❌✅ You're Doing the Suitcase Carry Wrong",
+     "Stop Leaning When You Carry Weights",
+     "One-Hand Carry: The Fix Nobody Shows You"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Farmer's Walk Every Day: What It Really Does to Your Body”."
+   },
+   {
+    "n": 2,
+    "file": "20261215-204911-bo-farmer-s-walk-every-day-grip-core-po-short2.mp4",
+    "title": "Train Your Core Without a Single Crunch",
+    "description": "Train your core without a single crunch.\n\n▶ Full video: Farmer's Walk Every Day: What It Really Does to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #CoreWorkout #FarmersWalk #GymScience",
+    "titles": [
+     "Train Your Core Without a Single Crunch",
+     "Nobody Talks About This Core Exercise",
+     "Abs Without Crunches? Pick Up Two Weights"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Farmer's Walk Every Day: What It Really Does to Your Body”."
+   },
+   {
+    "n": 3,
+    "file": "20261215-204911-bo-farmer-s-walk-every-day-grip-core-po-short3.mp4",
+    "title": "POV: You Carry All the Groceries in One Trip",
+    "description": "POV: you carry all the groceries in one trip.\n\n▶ Full video: Farmer's Walk Every Day: What It Really Does to Your Body\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #FarmersWalk #GripStrength #GymTips",
+    "titles": [
+     "POV: You Carry All the Groceries in One Trip",
+     "Your Grip Says More About You Than You Think",
+     "The Grocery Trip That's Secretly a Workout"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Farmer's Walk Every Day: What It Really Does to Your Body”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-16T14:00:00+00:00"
 }
