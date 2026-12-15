@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-15T20:49:11+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-15T20:49:14+00:00] plan ready: 'Farmer's Walk Every Day: What It Really Does to Your Body', 8 chapters, 115 scenes, 1294 words, 3 Shorts",
   "[2026-12-15T20:54:41+00:00] 140 images ready",
   "[2026-12-15T20:56:52+00:00] narration: 8.3 min at speed 1.00, 1294 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-15T21:06:26+00:00] long video rendered in 505s: 1920x1080, 8.3 min"
+  "[2026-12-15T21:06:26+00:00] long video rendered in 505s: 1920x1080, 8.3 min",
+  "[2026-12-15T21:06:33+00:00] thumbnail ready",
+  "[2026-12-15T21:08:04+00:00] Short 1 rendered: 43.6s — ❌✅ You're Doing the Suitcase Carry Wrong"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261215-204911-bo-farmer-s-walk-every-day-grip-core-po-short1.mp4",
+    "asset": "887154071",
+    "sha256": "8286769a0973fe7be7b6ee4edf40603e12ce251d33cf2b58b82ccf7e51c6cd18",
+    "n": 1,
+    "duration": 43.6,
+    "title": "❌✅ You're Doing the Suitcase Carry Wrong"
+   }
+  ],
   "work": "887148364",
   "long": {
    "file": "20261215-204911-bo-farmer-s-walk-every-day-grip-core-po-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-15T21:06:31+00:00",
+ "updated": "2026-12-15T21:08:04+00:00",
  "plan": {
   "title": "Farmer's Walk Every Day: What It Really Does to Your Body",
   "logline": "Pick up two heavy weights and walk. Six things that change when you carry every day (grip, core, posture, hips, a surprising health link, and the one-hand version), each with how to do it and the mistake to avoid, then an honest daily plan.",
@@ -2140,5 +2151,6 @@
    414.4,
    "Every Day? The Honest Plan"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261215-204911-bo-farmer-s-walk-every-day-grip-core-po/thumb.jpg"
 }
