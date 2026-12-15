@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-15T02:01:40+00:00] plan ready: 'What Every Push-Up Level Says About Your Body (0 to 40+)', 9 chapters, 79 scenes, 1226 words, 3 Shorts",
   "[2026-12-15T02:06:13+00:00] 110 images ready",
   "[2026-12-15T02:09:05+00:00] narration: 8.1 min at speed 1.00, 1226 timed words, voice am_fenrir (kokoro)",
-  "[2026-12-15T02:18:31+00:00] long video rendered in 496s: 1920x1080, 8.1 min"
+  "[2026-12-15T02:18:31+00:00] long video rendered in 496s: 1920x1080, 8.1 min",
+  "[2026-12-15T02:18:37+00:00] thumbnail ready",
+  "[2026-12-15T02:20:33+00:00] Short 1 rendered: 48.5s — How Many Push-Ups Can You Do? Your Heart Might Care"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261215-012153-bo-what-every-push-up-level-says-about--short1.mp4",
+    "asset": "882840714",
+    "sha256": "e24ce1d142e15bb835942be4ea8418164a40c350676a8b9e01550cdfbc84c4c3",
+    "n": 1,
+    "duration": 48.5,
+    "title": "How Many Push-Ups Can You Do? Your Heart Might Care"
+   }
+  ],
   "work": "882834678",
   "long": {
    "file": "20261215-012153-bo-what-every-push-up-level-says-about--long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-15T02:18:35+00:00",
+ "updated": "2026-12-15T02:20:33+00:00",
  "plan": {
   "title": "What Every Push-Up Level Says About Your Body (0 to 40+)",
   "logline": "Every push-up level from zero to forty plus: how much body weight each version really loads, where you rank for your age, the firefighter heart study and its catch, and the one move that gets you to the next level.",
@@ -1759,5 +1770,6 @@
    449.7,
    "Your Next Level"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261215-012153-bo-what-every-push-up-level-says-about-/thumb.jpg"
 }
