@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-15T02:01:40+00:00] using the hand-written production plan 'What Every Push-Up Level Says About Your Body (0 to 40+)' (seed)",
   "[2026-12-15T02:01:40+00:00] plan ready: 'What Every Push-Up Level Says About Your Body (0 to 40+)', 9 chapters, 79 scenes, 1226 words, 3 Shorts",
   "[2026-12-15T02:06:13+00:00] 110 images ready",
-  "[2026-12-15T02:09:05+00:00] narration: 8.1 min at speed 1.00, 1226 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-15T02:09:05+00:00] narration: 8.1 min at speed 1.00, 1226 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-15T02:18:31+00:00] long video rendered in 496s: 1920x1080, 8.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "882803690"
+  "work": "882834678",
+  "long": {
+   "file": "20261215-012153-bo-what-every-push-up-level-says-about--long.mp4",
+   "asset": "882833565",
+   "sha256": "68aa26d6142b9f85897e0baf055d1518939bb75a3574f7f8ce1b13bb1ae677a9",
+   "duration": 483.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-15T02:09:10+00:00",
+ "updated": "2026-12-15T02:18:35+00:00",
  "plan": {
   "title": "What Every Push-Up Level Says About Your Body (0 to 40+)",
   "logline": "Every push-up level from zero to forty plus: how much body weight each version really loads, where you rank for your age, the firefighter heart study and its catch, and the one move that gets you to the next level.",
@@ -1714,5 +1721,43 @@
    78
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Level Check"
+  ],
+  [
+   54.3,
+   "Level 0: Zero Push-Ups"
+  ],
+  [
+   120.9,
+   "Level 1: Knee Push-Ups"
+  ],
+  [
+   171.2,
+   "Level 2: Your First Real Push-Up"
+  ],
+  [
+   238.9,
+   "Level 3: Ten to Twenty"
+  ],
+  [
+   291.2,
+   "Level 4: Twenty to Thirty-Five"
+  ],
+  [
+   352.9,
+   "Level 5: Forty and Beyond"
+  ],
+  [
+   417.1,
+   "The Three Mistakes That Keep You Stuck"
+  ],
+  [
+   449.7,
+   "Your Next Level"
+  ]
+ ]
 }
