@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-15T19:19:13+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-15T19:19:49+00:00] topic chosen automatically: How Sega Beat Nintendo With Sonic Before Destroying Itself",
   "[2026-12-15T19:34:55+00:00] plan ready: 'How Sega Beat Nintendo, Then Destroyed Itself', 7 chapters, 70 scenes, 1362 words, 1 Shorts",
   "[2026-12-15T19:36:48+00:00] 62 images ready",
-  "[2026-12-15T19:39:40+00:00] narration: 12.0 min at speed 1.00, 1362 timed words, voice am_michael (kokoro)"
+  "[2026-12-15T19:39:40+00:00] narration: 12.0 min at speed 1.00, 1362 timed words, voice am_michael (kokoro)",
+  "[2026-12-15T19:48:43+00:00] long video rendered in 499s: 1920x1080, 12.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "886812238"
+  "work": "886845150",
+  "long": {
+   "file": "20261215-191913-mo-auto-long.mp4",
+   "asset": "886843730",
+   "sha256": "77e46eee6e770e276c522bd3d8fb73264162db1890ceddc61760c968c076b731",
+   "duration": 721.4
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-15T19:39:44+00:00",
+ "updated": "2026-12-15T19:48:46+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How Sega Beat Nintendo With Sonic Before Destroying Itself",
@@ -1285,5 +1292,35 @@
    69
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "The Impossible Target"
+  ],
+  [
+   100.6,
+   "Forging the Hedgehog"
+  ],
+  [
+   211.0,
+   "The Risky Bet"
+  ],
+  [
+   303.2,
+   "Splintering Across the Pacific"
+  ],
+  [
+   423.5,
+   "The Cartridge Frontier"
+  ],
+  [
+   521.9,
+   "The Lost Transition"
+  ],
+  [
+   637.3,
+   "The Cost of Fragmentation"
+  ]
+ ]
 }
