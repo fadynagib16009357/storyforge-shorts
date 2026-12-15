@@ -910,6 +910,15 @@ def stage_images(job, deadline):
     log(job, f"{len(todo)} images ready")
 
 
+def voice_variety(job):
+    """Owner 2026-12-15: a narration whose tune changes line by line (tts.LIVELY). On for a plan that asks for it
+    ("voice_variety": true) or for a profile that turns it on (Body Decoded); a plan can also turn it off."""
+    plan = job.get("plan") or {}
+    if "voice_variety" in plan:
+        return bool(plan["voice_variety"])
+    return bool(profiles.get(job["profile"]).get("voice_variety"))
+
+
 def _narrate_fit(story, lo, hi, target, max_speed=1.15):
     from . import tts
     speed, nar, total = 1.0, None, 0.0
@@ -943,7 +952,7 @@ def stage_narrate(job, deadline):
             if j == len(ch["scenes"]) - 1:
                 s2["pause_after"] = 0.9  # breath between chapters
             scenes.append(s2)
-    story = {"scenes": scenes, "voice": plan["voice"]}
+    story = {"scenes": scenes, "voice": plan["voice"], "variety": voice_variety(job)}
     if job.get("tts_engine") in ("piper", "gcloud", "azure"):
         story["engine"] = job["tts_engine"]
     tmin = job["long_minutes"] * 60
@@ -1062,7 +1071,7 @@ def stage_shorts(job, deadline):
                  "mood": plan["mood"], "yt": sh["yt"], "label_start": "",  # top of a Short shows the hook headline
                  "label_end": plan.get("label_end", ""), "language": plan.get("language", "en"),
                  "calm_camera": job.get("visual_style") == "anime_anatomy",
-                 "scripture_tag": plan.get("scripture_tag", "WEB")}
+                 "scripture_tag": plan.get("scripture_tag", "WEB"), "variety": voice_variety(job)}
         story["_img_map"] = [uniq[str(p)] for p in paths]
         if job.get("tts_engine") in ("piper", "gcloud", "azure"):  # same voice as the long video
             story["engine"] = job["tts_engine"]

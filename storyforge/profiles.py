@@ -153,6 +153,8 @@ PROFILES = {
         # Owner 2026-12-08: no human faces; copies on other channels (also_upload) reuse the original 3D anatomy
         # images (the photo-real athlete copy look was removed).
         "voice": "am_fenrir", "short_voice": "am_fenrir", "mood": "energy", "category_id": "27",
+        # Owner 2026-12-15: the narration's tune changes line by line (pitch and pace per delivery), never one flat tune
+        "voice_variety": True,
         "tags": ["fitness", "workout", "human body", "exercise science", "muscle", "anatomy", "health"],
         "label_start": "", "label_end": "AI-generated visuals and narration · educational, not medical advice",
         "charts": True,

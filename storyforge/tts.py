@@ -22,6 +22,75 @@ DELIVERY = {  # speed multiplier, pause after line (s), gain
     "urgent": (1.08, 0.18, 1.05),
 }
 BEAT_PAUSE = {"hook": 0.30, "twist": 0.15, "end": 0.20}
+
+# Owner 2026-12-15: "the speaking tune is always the same, it's lame". With story["variety"] the Kokoro voice
+# changes its tune line by line: each delivery gets its own pitch (semitones) and a wider pace range, calm lines
+# drift up and down so no two neighbours sound alike, questions rise at the end and short punchy lines lift.
+LIVELY = {  # speed multiplier, pause after line (s), gain, pitch (semitones)
+    "calm": (1.00, 0.30, 1.00, 0.0),
+    "intrigue": (0.94, 0.40, 1.00, 1.0),
+    "tense": (0.92, 0.45, 1.02, -0.8),
+    "whisper": (0.90, 0.50, 0.82, -1.0),
+    "sad": (0.90, 0.48, 0.92, -1.2),
+    "soft": (0.93, 0.42, 0.92, -0.6),
+    "warm": (0.98, 0.34, 1.00, 0.5),
+    "urgent": (1.12, 0.16, 1.06, 1.3),
+}
+DRIFT = (0.0, 0.45, -0.35, 0.2, -0.5)  # per-line wobble so consecutive lines never share one tune
+
+
+def pitch_shift(audio, semitones):
+    """Shift pitch without changing length (so word timings stay valid). Rubber Band keeps the voice natural
+    (formants preserved); without it, a resample + tempo fix; if ffmpeg fails, the line is left as it was."""
+    import subprocess
+    if abs(semitones) < 0.05 or len(audio) < SR // 20:
+        return audio
+    ratio = 2 ** (semitones / 12)
+    filters = [f"rubberband=pitch={ratio:.5f}:formant=preserved",
+               f"asetrate={SR * ratio:.1f},aresample={SR},atempo={1 / ratio:.5f}"]
+    for af in filters:
+        try:
+            pcm = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "pipe:0",
+                                  "-af", af, "-f", "f32le", "-ar", str(SR), "-ac", "1", "pipe:1"],
+                                 input=audio.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+        except (subprocess.CalledProcessError, FileNotFoundError):
+            continue
+        out = np.frombuffer(pcm, np.float32).copy()
+        if len(out) < len(audio) * 0.9:
+            continue
+        out = out[:len(audio)]
+        return np.pad(out, (0, len(audio) - len(out))).astype(np.float32)
+    return audio
+
+
+def _glide_tail(audio, semitones, share=0.4, xfade=0.04):
+    """Raise (or lower) only the end of a line, crossfaded in: a question that goes up at the end."""
+    k = int(len(audio) * (1 - share))
+    w = int(xfade * SR)
+    if k <= w or len(audio) - k <= w:
+        return audio
+    tail = pitch_shift(audio[k - w:], semitones)
+    out = audio.copy()
+    ramp = np.linspace(0, 1, w, dtype=np.float32)
+    out[k - w:k] = audio[k - w:k] * (1 - ramp) + tail[:w] * ramp
+    out[k:] = tail[w:w + len(out) - k]
+    return out
+
+
+def tune(sc, i):
+    """(speed, pause, gain, pitch, question_rise) for line i of a story with variety on."""
+    spd, pause, gain, pitch = LIVELY.get(sc.get("delivery", "calm"), LIVELY["calm"])
+    pitch += DRIFT[i % len(DRIFT)] * (1.0 if sc.get("delivery", "calm") in ("calm", "warm") else 0.5)
+    text = sc.get("text", "").strip()
+    words = len(text.split())
+    if sc.get("beat") == "hook":
+        pitch += 0.6
+        spd *= 1.03
+    if text.endswith("!") or (words <= 4 and not text.endswith("?")):
+        pitch += 0.5  # short punchy fragments: lifted, a touch quicker
+        spd *= 1.04
+    rise = 1.4 if text.endswith("?") else 0.0
+    return spd, pause, gain, max(-2.0, min(2.0, pitch)), rise
 _pipes = {}
 
 
@@ -326,8 +395,16 @@ def _narrate(story, speed_scale, engine):
     pieces, scenes, all_words, cursor = [], [], [], 0.25
     pieces.append(np.zeros(int(0.25 * SR), np.float32))  # tiny lead-in; hook still starts < 0.3s
     for i, sc in enumerate(story["scenes"]):
-        spd, pause, gain = DELIVERY.get(sc.get("delivery", "calm"), DELIVERY["calm"])
+        lively = bool(story.get("variety")) and engine in ("kokoro", "piper")
+        if lively:
+            spd, pause, gain, pitch, rise = tune(sc, i)
+        else:
+            spd, pause, gain = DELIVERY.get(sc.get("delivery", "calm"), DELIVERY["calm"])
         audio, words = synth_line(sc["text"], voice, spd * speed_scale, engine)
+        if lively and not config.OFFLINE:
+            audio = pitch_shift(audio, pitch)
+            if rise:
+                audio = _glide_tail(audio, rise)
         audio = audio * gain
         start = cursor
         pieces.append(audio)
