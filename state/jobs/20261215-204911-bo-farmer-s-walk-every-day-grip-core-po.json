@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-15T20:49:11+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-15T20:49:14+00:00] using the hand-written production plan 'Farmer's Walk Every Day: What It Really Does to Your Body' (seed)",
   "[2026-12-15T20:49:14+00:00] plan ready: 'Farmer's Walk Every Day: What It Really Does to Your Body', 8 chapters, 115 scenes, 1294 words, 3 Shorts",
   "[2026-12-15T20:54:41+00:00] 140 images ready",
-  "[2026-12-15T20:56:52+00:00] narration: 8.3 min at speed 1.00, 1294 timed words, voice am_fenrir (kokoro)"
+  "[2026-12-15T20:56:52+00:00] narration: 8.3 min at speed 1.00, 1294 timed words, voice am_fenrir (kokoro)",
+  "[2026-12-15T21:06:26+00:00] long video rendered in 505s: 1920x1080, 8.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "887112631"
+  "work": "887148364",
+  "long": {
+   "file": "20261215-204911-bo-farmer-s-walk-every-day-grip-core-po-long.mp4",
+   "asset": "887146900",
+   "sha256": "7522d20d27b573464f4e3c05e788d4f29b64b9e5e0bc2c48348aeacf4541006c",
+   "duration": 498.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-15T20:56:57+00:00",
+ "updated": "2026-12-15T21:06:31+00:00",
  "plan": {
   "title": "Farmer's Walk Every Day: What It Really Does to Your Body",
   "logline": "Pick up two heavy weights and walk. Six things that change when you carry every day (grip, core, posture, hips, a surprising health link, and the one-hand version), each with how to do it and the mistake to avoid, then an honest daily plan.",
@@ -2099,5 +2106,39 @@
    114
   ]
  },
- "tts_engine": "kokoro"
+ "tts_engine": "kokoro",
+ "chapters": [
+  [
+   0.0,
+   "Pick It Up. Walk."
+  ],
+  [
+   48.6,
+   "1. Your Grip Gets Stronger"
+  ],
+  [
+   116.4,
+   "2. Abs Without a Single Crunch"
+  ],
+  [
+   191.8,
+   "3. Your Shoulders Pull Back"
+  ],
+  [
+   243.6,
+   "4. Your Hips Hold You Steady"
+  ],
+  [
+   299.1,
+   "5. Your Grip and Your Health"
+  ],
+  [
+   364.7,
+   "6. One Hand Changes Everything"
+  ],
+  [
+   414.4,
+   "Every Day? The Honest Plan"
+  ]
+ ]
 }
