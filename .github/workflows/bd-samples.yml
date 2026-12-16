@@ -1,0 +1,39 @@
+name: Body Decoded samples
+# Owner 2026-12-17: voice and colour samples to compare. Runs only on the "samples" branch; makes no video,
+# changes no state or setting. Results are a downloadable artifact of the run.
+on:
+  push:
+    branches: [samples]
+permissions:
+  contents: read
+concurrency:
+  group: bd-samples
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+      AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
+      - run: pip install -q requests pillow edge-tts
+      - run: python tools/bd_samples.py voices
+      - run: python tools/bd_samples.py pictures
+      - name: current voice (Kokoro)
+        continue-on-error: true
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9.4" "misaki[en]>=0.9.4" soundfile numpy
+          python tools/bd_samples.py kokoro
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bd-samples
+          path: bd_samples/
