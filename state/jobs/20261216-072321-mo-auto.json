@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-16T07:23:21+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-16T07:26:52+00:00] plan ready: 'How De Beers Invented the Diamond Engagement Ring', 7 chapters, 76 scenes, 1414 words, 1 Shorts",
   "[2026-12-16T07:28:59+00:00] 62 images ready",
   "[2026-12-16T07:38:18+00:00] narration: 11.4 min at speed 1.15, 1414 timed words, voice am_michael (kokoro)",
-  "[2026-12-16T07:50:58+00:00] long video rendered in 682s: 1920x1080, 11.4 min"
+  "[2026-12-16T07:50:58+00:00] long video rendered in 682s: 1920x1080, 11.4 min",
+  "[2026-12-16T07:51:05+00:00] thumbnail ready",
+  "[2026-12-16T07:52:51+00:00] Short 1 rendered: 51.4s — How De Beers Invented the Engagement Ring"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261216-072321-mo-auto-short1.mp4",
+    "asset": "889329584",
+    "sha256": "82044084474bf24747988f93df564d8ffd7923c48d0bd164a547c5500c7436c9",
+    "n": 1,
+    "duration": 51.4,
+    "title": "How De Beers Invented the Engagement Ring"
+   }
+  ],
   "work": "889323548",
   "long": {
    "file": "20261216-072321-mo-auto-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-16T07:51:02+00:00",
+ "updated": "2026-12-16T07:52:51+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How De Beers Manufactured the Diamond Engagement Ring",
@@ -1373,5 +1384,6 @@
    585.4,
    "An Industry Transformed"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261216-072321-mo-auto/thumb.jpg"
 }
