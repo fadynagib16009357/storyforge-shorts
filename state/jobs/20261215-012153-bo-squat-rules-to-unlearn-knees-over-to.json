@@ -19,14 +19,15 @@
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 94,
- "detail": "2 Shorts already published today; the next one goes out Wed 14:00 UTC",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WWFYdhoVTbk/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save.",
-  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/o8o9S-PovZw/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save."
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/o8o9S-PovZw/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/poRbM8LTP-s/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save."
  ],
  "log": [
   "[2026-12-15T01:21:53+00:00] job created for body-decoded: Squat rules to unlearn: knees over toes, depth, deep squats and knees, stance width, heel lifts (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -44,7 +45,10 @@
   "[2026-12-15T01:41:42+00:00] Short 1 uploaded: https://youtube.com/shorts/WWFYdhoVTbk (public). Related video: manual_required",
   "[2026-12-15T01:41:42+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/WWFYdhoVTbk/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save.",
   "[2026-12-15T01:41:50+00:00] Short 2 uploaded: https://youtube.com/shorts/o8o9S-PovZw (public). Related video: manual_required",
-  "[2026-12-15T01:41:50+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/o8o9S-PovZw/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save."
+  "[2026-12-15T01:41:50+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/o8o9S-PovZw/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save.",
+  "[2026-12-16T19:00:41+00:00] restored saved work files from the previous run",
+  "[2026-12-16T19:00:47+00:00] Short 3 uploaded: https://youtube.com/shorts/poRbM8LTP-s (public). Related video: manual_required",
+  "[2026-12-16T19:00:47+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/poRbM8LTP-s/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save."
  ],
  "assets": {
   "shorts": [
@@ -99,7 +103,10 @@
     },
     "playlist": "Myths Busted",
     "comment_id": "UgzV_ueMZv95N4MBrCN4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 143,
+    "is_short": true
    },
    {
     "n": 2,
@@ -117,7 +124,31 @@
     },
     "playlist": "Myths Busted",
     "comment_id": "UgxYJhj14z_kKDxGLs54AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 77,
+    "is_short": true
+   },
+   {
+    "n": 3,
+    "video_id": "poRbM8LTP-s",
+    "url": "https://youtube.com/shorts/poRbM8LTP-s",
+    "privacy": "public",
+    "uploaded_at": "2026-12-16T19:00:46+00:00",
+    "title": "POV: Someone Says Deep Squats Wreck Your Knees",
+    "related": {
+     "status": "manual_required",
+     "short_id": "poRbM8LTP-s",
+     "long_id": "jJ4Iu657-t4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/poRbM8LTP-s/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgxU5FILXLDdYmEukJ54AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
    }
   ],
   "long": {
@@ -130,10 +161,12 @@
    "playlist": "Myths Busted",
    "comment_id": "UgwHkJmKPSxnSSLxzRh4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "skipped to save YouTube quota (burned-in captions)"
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "processed",
+   "views": 11
   }
  },
- "updated": "2026-12-15T01:41:50+00:00",
+ "updated": "2026-12-16T19:00:50+00:00",
  "plan": {
   "title": "Are You Squatting Wrong? 5 Rules to Unlearn",
   "logline": "Five squat rules everyone hears on day one, and what the research actually found: knees past toes, depth, deep squats and knees, stance width, and heel lifts, each with the fix.",
@@ -1927,5 +1960,5 @@
    }
   ]
  },
- "retry_after": "2026-12-16T14:00:00+00:00"
+ "verify_tries": 1
 }

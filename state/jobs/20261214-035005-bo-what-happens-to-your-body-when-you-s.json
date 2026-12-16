@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-14T03:50:05+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -50,7 +50,9 @@
   "[2026-12-16T18:58:29+00:00] restored saved work files from the previous run",
   "[2026-12-16T18:58:38+00:00] Short 3 uploaded: https://youtube.com/shorts/31dS1KyAvgs (public). Related video: manual_required",
   "[2026-12-16T18:58:38+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/31dS1KyAvgs/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save.",
-  "[2026-12-16T19:00:32+00:00] restored saved work files from the previous run"
+  "[2026-12-16T19:00:32+00:00] restored saved work files from the previous run",
+  "[2026-12-16T19:00:40+00:00] publishing verified: eJeB3MPrymY=public, CGOkuiJqZvQ=public, IXv2ZDtmOdQ=public, 31dS1KyAvgs=public",
+  "[2026-12-16T19:00:40+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -107,7 +109,7 @@
     "comment_id": "UgylJ-3vytM_obSFZfN4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
     "upload_status": "processed",
-    "views": 114,
+    "views": 113,
     "is_short": true
    },
    {
@@ -148,9 +150,9 @@
     "playlist": "What Happens If...",
     "comment_id": "UgwNMyFt6mynK-siTzB4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -168,7 +170,7 @@
    "views": 471
   }
  },
- "updated": "2026-12-16T19:00:32+00:00",
+ "updated": "2026-12-16T19:00:40+00:00",
  "plan": {
   "title": "Start Lifting Weights and This Happens to Your Body",
   "logline": "A stage-by-stage timeline of a beginner's first months of lifting: the first session, day-two soreness and the repeated bout effect, the brain-driven strength of weeks 1-3, the first real growth (and swelling) of weeks 3-10, the huge individual range at week 12, muscle memory after a break, and the long-term health link.",
@@ -1956,5 +1958,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
