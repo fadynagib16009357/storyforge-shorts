@@ -385,6 +385,8 @@ def narrate(story, speed_scale=1.0):
             try:
                 return _narrate(story, speed_scale, eng)
             except EdgeUnavailable as e:
+                if story.get("edge_only"):  # owner 2026-12-17 (Body Decoded): never fall back to Piper
+                    raise
                 print(f"[tts] {e} -> trying the next Arabic voice")
         engine = "piper"
     return _narrate(story, speed_scale, engine)

@@ -42,7 +42,10 @@ CHANNELS = {
         "default_profile": "fitness", "profiles": ["fitness"],
         # owner 2026-12-13: fewer, better videos (YouTube's repetitive-content rule; Shorts were not being pushed):
         # 3 long videos a week (Mon/Wed/Fri script writer) with 3 Shorts each, at most 2 Shorts published a day
-        "schedule": {"long_weekdays": [0, 2, 4], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 2},
+        "schedule": {"long_weekdays": [0, 2, 4], "long_minutes": 10, "shorts_per_long": 0, "shorts_per_day": 2},
+        # owner 2026-12-17: long videos only (no new Shorts), no background music (sound effects stay), and the
+        # Edge voice only: if Edge can't be reached the video waits and retries, never the offline Piper voice
+        "no_shorts": True, "music": False, "edge_only": True,
         "playlists": True, "post_pinned_comment": True,
         # owner 2026-12-08: save YouTube quota (about 450 units a long video); captions are already burned in
         "upload_captions": False,

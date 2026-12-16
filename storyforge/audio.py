@@ -204,12 +204,12 @@ def sfx(name):
     return None
 
 
-def mix(voice, voice_sr, mood, scene_times, scene_sfx, duration, twist_time=None):
-    """Mix narration + music + sfx; returns stereo float32 @44.1k."""
+def mix(voice, voice_sr, mood, scene_times, scene_sfx, duration, twist_time=None, with_music=True):
+    """Mix narration + music + sfx; returns stereo float32 @44.1k. with_music=False: narration and sfx only."""
     n = int(duration * SR)
     # resample voice to 44.1k (linear interpolation is fine for speech at this ratio)
     v = np.interp(np.arange(n) * voice_sr / SR, np.arange(len(voice)), voice, right=0.0)
-    m = music(mood, duration)[:n]
+    m = music(mood, duration)[:n] if with_music else np.zeros(n)
     m = np.pad(m, (0, n - len(m)))
     # sidechain ducking: music drops while narration is speaking
     win = int(0.05 * SR)

@@ -155,6 +155,8 @@ def clean_options(opts):
     lm = int(o["long_minutes"])
     o["long_minutes"] = 0 if lm <= 0 else min(config.LONG_MAX_MINUTES + 3, max(3, lm))  # 0 = Shorts only
     o["shorts"] = min(10, max(0 if o["long_minutes"] else 1, int(o["shorts"])))
+    if ch.get("no_shorts") and o["long_minutes"]:  # owner 2026-12-17: this channel makes long videos only
+        o["shorts"] = 0
     o["spread"] = str(o["spread"]).lower() in ("true", "1", "yes")
     o["auto"] = str(o["auto"]).lower() in ("true", "1", "yes")
     o["first"] = str(o["first"]).lower() in ("true", "1", "yes")
@@ -919,11 +921,23 @@ def voice_variety(job):
     return bool(profiles.get(job["profile"]).get("voice_variety"))
 
 
+def _chan(job, key, default=None):
+    from . import channels
+    return channels.get(job.get("channel")).get(key, default)
+
+
 def _narrate_fit(story, lo, hi, target, max_speed=1.15):
     from . import tts
+    from .errors import in_hours
     speed, nar, total = 1.0, None, 0.0
     for _ in range(5):
-        nar = tts.narrate(story, speed)
+        try:
+            nar = tts.narrate(story, speed)
+        except tts.EdgeUnavailable as e:
+            if not story.get("edge_only"):
+                raise
+            # owner 2026-12-17: no fallback voice; the job waits and tries the Edge voice again in about an hour
+            raise QuotaExhausted("Edge voice", in_hours(1), str(e)[:200])
         if nar.get("engine") in ("piper", "gcloud") and story.get("engine") != nar["engine"]:
             story["engine"] = nar["engine"]  # a cloud voice failed: keep the voice that worked for the next attempt
         total = nar["duration"] + 1.6
@@ -952,8 +966,9 @@ def stage_narrate(job, deadline):
             if j == len(ch["scenes"]) - 1:
                 s2["pause_after"] = 0.9  # breath between chapters
             scenes.append(s2)
-    story = {"scenes": scenes, "voice": plan["voice"], "variety": voice_variety(job)}
-    if job.get("tts_engine") in ("piper", "gcloud", "azure"):
+    story = {"scenes": scenes, "voice": plan["voice"], "variety": voice_variety(job),
+             "edge_only": bool(_chan(job, "edge_only"))}
+    if job.get("tts_engine") in ("piper", "gcloud", "azure") and not story["edge_only"]:
         story["engine"] = job["tts_engine"]
     tmin = job["long_minutes"] * 60
     nar, total, speed = _narrate_fit(story, tmin * 0.75, tmin * 1.25, tmin)
@@ -1001,7 +1016,8 @@ def stage_render_long(job, deadline):
     _disk_check(4)
     scenes = long_scenes(job)
     voice = np.load(wd / "long_voice.npz")["audio"].astype(np.float32) / 32767
-    mix = audio.mix(voice, timing["sr"], job["plan"]["mood"], timing["scenes"], [s["sfx"] for s in scenes], total)
+    mix = audio.mix(voice, timing["sr"], job["plan"]["mood"], timing["scenes"], [s["sfx"] for s in scenes], total,
+                    with_music=_chan(job, "music", True))
     audio.write_wav(wd / "long.wav", mix)
     marks = chapter_marks(job, timing)
     render_long.build_ass(job["plan"], timing["words"], marks, ref_marks(scenes, timing), total, wd / "long.ass")
@@ -1071,9 +1087,10 @@ def stage_shorts(job, deadline):
                  "mood": plan["mood"], "yt": sh["yt"], "label_start": "",  # top of a Short shows the hook headline
                  "label_end": plan.get("label_end", ""), "language": plan.get("language", "en"),
                  "calm_camera": job.get("visual_style") == "anime_anatomy",
-                 "scripture_tag": plan.get("scripture_tag", "WEB"), "variety": voice_variety(job)}
+                 "scripture_tag": plan.get("scripture_tag", "WEB"), "variety": voice_variety(job),
+                 "edge_only": bool(_chan(job, "edge_only"))}
         story["_img_map"] = [uniq[str(p)] for p in paths]
-        if job.get("tts_engine") in ("piper", "gcloud", "azure"):  # same voice as the long video
+        if job.get("tts_engine") in ("piper", "gcloud", "azure") and not story["edge_only"]:  # same voice as the long video
             story["engine"] = job["tts_engine"]
         max_speed = 1.3 if lang.is_ar(job) else 1.15  # Arabic voices read slowly; a little faster still sounds natural
         while True:
@@ -1096,7 +1113,8 @@ def stage_shorts(job, deadline):
         story["_refs"] = ref_marks(story["scenes"], nar)
         starts = [0.0] + [t["start"] for t in nar["scenes"][1:]] + [total]
         story["_days"] = [(starts[i], starts[i + 1], s["day"]) for i, s in enumerate(story["scenes"]) if s.get("day")]
-        mixdown = audio.mix(nar["audio"], nar["sr"], plan["mood"], nar["scenes"], [s["sfx"] for s in story["scenes"]], total)
+        mixdown = audio.mix(nar["audio"], nar["sr"], plan["mood"], nar["scenes"], [s["sfx"] for s in story["scenes"]], total,
+                            with_music=_chan(job, "music", True))
         wav = wd / f"short{sh['n']}.wav"
         audio.write_wav(wav, mixdown)
         ass = captions.build_ass(story, nar["words"], total, wd / f"short{sh['n']}.ass")
