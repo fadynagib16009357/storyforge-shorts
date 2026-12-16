@@ -19,20 +19,1448 @@
  "also_upload": "",
  "created": "2026-12-16T22:56:28+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "images",
+ "progress": 23,
+ "detail": "Generating images: 32/116",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-16T22:56:28+00:00] job created for body-decoded: TEST (new voice, no music, no Shorts): Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick) (fitness, 9 long min, 0 Shorts, publish=hold)"
+  "[2026-12-16T22:56:28+00:00] job created for body-decoded: TEST (new voice, no music, no Shorts): Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick) (fitness, 9 long min, 0 Shorts, publish=hold)",
+  "[2026-12-16T22:58:28+00:00] using the hand-written production plan 'Farmer's Walk Every Day: What It Really Does to Your Body' (seed)",
+  "[2026-12-16T22:58:28+00:00] plan ready: 'Farmer's Walk Every Day: What It Really Does to Your Body', 8 chapters, 115 scenes, 1300 words, 0 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "892873435"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-16T22:58:23+00:00"
+ "updated": "2026-12-16T22:59:49+00:00",
+ "plan": {
+  "title": "Farmer's Walk Every Day: What It Really Does to Your Body",
+  "logline": "Pick up two heavy weights and walk. Six things that change when you carry every day (grip, core, posture, hips, a surprising health link, and the one-hand version), each with how to do it and the mistake to avoid, then an honest daily plan.",
+  "source": "Peer-reviewed studies and the NSCA (see sources)",
+  "style_extra": "",
+  "fast_cuts": true,
+  "characters": [
+   {
+    "id": "athlete",
+    "name": "The trained man",
+    "look": "athletic muscular young man, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "beginner",
+    "name": "The beginner",
+    "look": "young man with an everyday build and a little soft belly, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading"
+   },
+   {
+    "id": "carry_side",
+    "name": "The trained man carrying",
+    "look": "athletic muscular young man, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading, holding a plain unmarked heavy dumbbell in each hand"
+   },
+   {
+    "id": "carry_front",
+    "name": "The trained man carrying, front",
+    "look": "athletic muscular young man, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading, holding a plain unmarked heavy dumbbell in each hand"
+   },
+   {
+    "id": "suitcase",
+    "name": "The trained man, one-hand carry",
+    "look": "athletic muscular young man, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading, holding one plain unmarked dumbbell in his right hand"
+   },
+   {
+    "id": "suitcase_wrong",
+    "name": "The trained man leaning",
+    "look": "athletic muscular young man, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading, holding one plain unmarked dumbbell in his right hand, leaning toward it"
+   },
+   {
+    "id": "beginner_carry",
+    "name": "The beginner carrying",
+    "look": "young man with an everyday build and a little soft belly, short messy dark hair, plain dark green athletic shorts, barefoot, drawn in black-and-white anime ink style with grey shading, holding a plain unmarked dumbbell in each hand"
+   }
+  ],
+  "char_refs": {
+   "athlete": {
+    "default": "assets/characters/anatomy-guy/trained.png",
+    "back": "assets/characters/anatomy-guy/trained-back.jpg",
+    "lineup": "assets/characters/anatomy-guy/sheet.png"
+   },
+   "beginner": {
+    "default": "assets/characters/anatomy-guy/average.png",
+    "back": "assets/characters/anatomy-guy/average-back.jpg"
+   },
+   "carry_side": {
+    "default": "assets/characters/anatomy-guy/trained-farmers-walk.jpg"
+   },
+   "carry_front": {
+    "default": "assets/characters/anatomy-guy/trained-farmers-walk-front.jpg"
+   },
+   "suitcase": {
+    "default": "assets/characters/anatomy-guy/trained-suitcase-carry.jpg"
+   },
+   "suitcase_wrong": {
+    "default": "assets/characters/anatomy-guy/trained-suitcase-carry-wrong.jpg"
+   },
+   "beginner_carry": {
+    "default": "assets/characters/anatomy-guy/average-farmers-walk.jpg"
+   }
+  },
+  "chapters": [
+   {
+    "title": "Pick It Up. Walk.",
+    "scenes": [
+     {
+      "text": "Carry two heavy weights every day, and six things in your body start to change.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the forearms and traps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Number five is the one almost nobody expects.",
+      "visual": "the young man with an everyday build and a little soft belly, front view, standing relaxed with his arms crossed, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But do it every day, and your body changes in ways a crunch never touches.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, low angle, only the abs and side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Your hands get stronger.",
+      "visual": "extreme close-up of a strong hand wrapped tightly around the handle of a plain unmarked dumbbell, the forearm muscles glowing purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Your core starts working with every single step.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, seen slightly from below, only the abs and lower back muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your shoulders pull back, and you stand taller.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, waist-up crop, only the trapezius muscles between the neck and shoulders glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Strongman athletes have carried heavy things like this for decades.",
+      "visual": "the athletic trained young man, side view, standing tall and proud, full body, only the back and shoulder muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "And when scientists measured them, carrying challenged the body differently than lifting did.",
+      "visual": "close-up of a spine with the deep back muscles on both sides glowing purple, drawn like an anatomy plate, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "So here are six things that happen when you carry every day.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, centered, only the forearms, traps, abs and hips glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "What changes, why it works, how to do it, and the one mistake that ruins it.",
+      "visual": "the young man with an everyday build and a little soft belly walking mid-stride with a plain dumbbell in each hand, side view facing right, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner_carry"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "power_down"
+     },
+     {
+      "text": "Number five is the one nobody expects. It's about how long you live.",
+      "visual": "close-up of a beating heart inside a chest, glowing purple, with faint ink lines of an arm gripping a weight behind it, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Let's walk.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, wide shot with lots of empty space ahead of him, only the leg muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "pan_right",
+      "delivery": "urgent",
+      "sfx": "whoosh"
+     }
+    ]
+   },
+   {
+    "title": "1. Your Grip Gets Stronger",
+    "scenes": [
+     {
+      "text": "Number one. Your grip gets stronger, and fast.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, close crop from the chest down to the dumbbells, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "When you carry something heavy, your fingers have one job. Don't let go.",
+      "visual": "close-up of fingers locked around a plain unmarked dumbbell handle, knuckles tight, the forearm glowing purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But the muscles doing that job aren't in your hand.",
+      "visual": "the young man with an everyday build and a little soft belly, front view, standing relaxed, looking down at his open hands, waist-up crop, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "They're in your forearm. Most of them start up near your elbow.",
+      "visual": "anatomy close-up of a forearm from elbow to fingers, the long finger muscles running from the elbow glowing purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "And during a carry, they never get a break.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A curl works them for a second at a time. A carry keeps them squeezing the entire walk.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, only the forearm and biceps muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Scientists who measured arm muscles during the farmer's walk found something more.",
+      "visual": "anatomy close-up of an arm from shoulder to hand, several muscles outlined and softly glowing purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "The heavier the weights, the harder every arm muscle worked.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, the dumbbells clearly heavy, only the forearm, upper arm and shoulder muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "At the heaviest loads, a small muscle on top of your shoulder hit its maximum.",
+      "visual": "close-up of a shoulder joint, the small muscle on top of the shoulder blade glowing bright purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "It's the one that keeps your arm snug in its socket.",
+      "visual": "anatomy close-up of the ball of the upper arm bone sitting in the shoulder socket, a small muscle over it glowing purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So one exercise trains your grip, your forearms and your shoulders at once.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, only the forearms and shoulders glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "How to do it. Grab the handles right in the middle, squeeze hard, and keep your arms straight.",
+      "visual": "close-up of a hand gripping the exact middle of a plain dumbbell handle, the arm straight, forearm glowing purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The mistake? Going so light you could carry it all day while texting.",
+      "visual": "the young man with an everyday build and a little soft belly walking mid-stride with a plain dumbbell in each hand, side view facing right, full body, looking relaxed and bored, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner_carry"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "If you could walk for minutes, it's too light.",
+      "visual": "the young man with an everyday build and a little soft belly, front view, standing with his arms hanging loose, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Your hands should be begging to let go in well under a minute. That's the point.",
+      "visual": "close-up of a hand straining around a dumbbell handle, fingers starting to open, forearm glowing bright purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "2. Abs Without a Single Crunch",
+    "scenes": [
+     {
+      "text": "Number two. Your core trains itself, without a single crunch.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, only the abs and side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Here's what most people miss.",
+      "visual": "the athletic trained young man, front view, standing tall, arms relaxed, waist-up crop, only the abs glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Holding heavy weights is one thing. Walking with them is something else.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, standing perfectly still, full body, only the abs glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Every step, one foot leaves the ground, and your body has to stop itself from tipping over.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, one foot just leaving the floor, full body, only the abs, lower back and hip muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Researchers put sensors on people's trunks to see what that does.",
+      "visual": "anatomy drawing of a torso from the side with small round sensor pads on the belly and lower back, the trunk muscles softly glowing purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "First, they held the weights standing still. Then they walked with them.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the lower back muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Walking switched on the deep muscles along the spine about three times more.",
+      "visual": "close-up of the lower spine from behind, the thick muscles running along both sides of it glowing bright purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Same weights. Same people. They just walked.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, mid-stride, only the lower back muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Those spine muscles are the ones that keep you upright all day long.",
+      "visual": "the athletic trained young man, back view, standing tall, full body, only the lower back muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And the six-pack muscles at the front?",
+      "visual": "the athletic trained young man, front view, standing relaxed, waist-up crop, only the abs glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser"
+     },
+     {
+      "text": "Honestly, a plank hit those harder in the same study.",
+      "visual": "the athletic trained young man, side view, holding a forearm plank, full body, only the abs glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "So carries don't replace everything. They add what a plank can't.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, only the abs and side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A plank teaches your core to hold still. A carry teaches it to hold still while everything else moves.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the core muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "That's the job your core does on stairs, with a child on your hip, or with the shopping.",
+      "visual": "the young man with an everyday build and a little soft belly walking mid-stride with a plain dumbbell in each hand, side view facing right, full body, only the core muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner_carry"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "How to do it. Stand tall, ribs down, and walk a little slower than feels natural.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, chest up, only the abs glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "The mistake is rushing. Quick, sloppy steps let the weights swing, and your core checks out.",
+      "visual": "the young man with an everyday build and a little soft belly walking mid-stride with a plain dumbbell in each hand, side view facing right, full body, the dumbbells swinging forward, only the abs glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner_carry"
+      ],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "3. Your Shoulders Pull Back",
+    "scenes": [
+     {
+      "text": "Number three. Your posture changes.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, waist-up crop, only the trapezius muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Heavy weights in your hands try to drag your shoulders down and forward.",
+      "visual": "the young man with an everyday build and a little soft belly, side view facing right, shoulders rounded forward, full body, only the upper back muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Your upper back has to fight back.",
+      "visual": "the athletic trained young man, back view, standing tall, full body, only the upper back muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "The traps, the muscles between your neck and shoulders, hold your shoulder blades up.",
+      "visual": "anatomy close-up of the upper back from behind, the trapezius muscles between the neck and shoulders glowing purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The muscles between your shoulder blades pull them back.",
+      "visual": "anatomy close-up of the upper back, the muscles between the two shoulder blades glowing purple, both blades drawn back, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And the big muscles down the sides of your back, the lats, work hard too, especially when you pick the weights up.",
+      "visual": "the athletic trained young man, back view, standing tall, arms at his sides, full body, only the lat muscles down the sides of the back glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "So your whole back is working, not just your arms.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the back and shoulder muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Carry every day, and those muscles get daily practice holding a strong position.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, chest proud, only the upper back and shoulder muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "How to do it. Shoulders down and back, like you're sliding them into your back pockets.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, waist-up crop, shoulders down and back, only the upper back muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Chin level. Eyes forward, not on your feet.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, head up, only the neck and trapezius muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "The mistake? Shrugging the weights up toward your ears.",
+      "visual": "ink drawing of a man's shoulders hunched up tight toward his ears, tense neck muscles glowing purple, seen from the front, chest up, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Let your arms hang long. Let your back do the holding.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, arms long and straight, only the upper back muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "4. Your Hips Hold You Steady",
+    "scenes": [
+     {
+      "text": "Number four. A muscle you probably didn't know you were training. The side of your hip.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the side hip and glute muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Walking is really one single-leg moment after another.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, the back foot lifted off the floor, full body, only the hip muscles of the standing leg glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Each time a foot lifts, the hip on the other leg stops your pelvis from dropping.",
+      "visual": "anatomy close-up of a pelvis and hips from the front, the muscle on the side of one hip glowing purple, holding the pelvis level, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Put heavy weights in your hands, and that job gets a lot harder.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, only the side hip muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "When scientists measured strongman athletes doing the farmer's walk, those side hip muscles were pushed close to their limit.",
+      "visual": "anatomy close-up of the side of a hip, the fan-shaped side glute muscle glowing bright purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "It's the muscle that keeps your hips level and stops your knees from caving in.",
+      "visual": "the athletic trained young man, front view, standing tall, full body, only the side hip muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Weak, and you waddle.",
+      "visual": "the young man with an everyday build and a little soft belly walking mid-stride with a plain dumbbell in each hand, side view facing right, full body, hips swaying, only the side hip muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner_carry"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Strong, and you walk like you mean it.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, strong steady stride, only the side hip and glute muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "How to do it. Short, steady steps, feet about hip-width apart.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, short steady step, full body, only the hip muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Picture walking a straight line with a full cup of coffee balanced on your head.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, perfectly level, only the hip and core muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "The mistake is letting your hips swing side to side.",
+      "visual": "the young man with an everyday build and a little soft belly walking mid-stride with a plain dumbbell in each hand, side view facing right, full body, only the side hip muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner_carry"
+      ],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "power_down"
+     },
+     {
+      "text": "If they sway, the weights are too heavy. Go lighter and own every step.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the hip muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "5. Your Grip and Your Health",
+    "scenes": [
+     {
+      "text": "Number five. The one nobody expects.",
+      "visual": "close-up of a strong hand gripping a plain dumbbell handle, a faint glowing purple heart drawn behind it, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "Your grip says more about you than how strong your hands are.",
+      "visual": "the young man with an everyday build and a little soft belly, front view, looking at his open hands, waist-up crop, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Researchers measured the grip strength of about one hundred and forty thousand adults around the world.",
+      "visual": "close-up of a hand squeezing a plain handheld grip meter with no numbers or , forearm glowing purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Then they followed them for years.",
+      "visual": "the young man with an everyday build and a little soft belly, side view facing right, standing calmly, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "People with weaker grips were more likely to die during the study.",
+      "visual": "close-up of a heart inside a chest, glowing dim purple, quiet and still, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "That held for heart disease, and for other causes too.",
+      "visual": "close-up of a heart and the main blood vessels around it, glowing purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Grip strength even predicted death better than blood pressure did.",
+      "visual": "close-up of an upper arm with a blank pressure cuff around it next to a hand clenched in a strong fist, the fist glowing purple, no numbers, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "Now, the honest part.",
+      "visual": "the athletic trained young man, front view, standing calmly, arms relaxed, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "That's a link, not proof. A strong handshake won't make you live forever.",
+      "visual": "the athletic trained young man, side view, standing tall, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Grip is most likely a sign of how strong and active you are overall.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, only the forearms, shoulders, core and legs glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And the researchers said more studies are needed to show whether getting stronger lowers your risk.",
+      "visual": "the young man with an everyday build and a little soft belly, front view, standing, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "But of all the ways to build a strong grip, carrying heavy things is the most natural one.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "People did it every day for most of history without calling it exercise.",
+      "visual": "the young man with an everyday build and a little soft belly walking mid-stride with a plain dumbbell in each hand, side view facing right, full body, only the forearm and shoulder muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner_carry"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Buckets of water. Firewood. Bags of shopping.",
+      "visual": "ink drawing of two plain metal buckets of water and a bundle of firewood on the floor, no people, lit by a soft purple glow, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "You're just doing it on purpose.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, confident stride, only the forearms and traps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "6. One Hand Changes Everything",
+    "scenes": [
+     {
+      "text": "Number six. Put one weight down.",
+      "visual": "the athletic trained young man standing perfectly upright holding one plain heavy dumbbell in his right hand only, shoulders level, front view, full body, only the side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "suitcase"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "This is the suitcase carry. One weight, one hand.",
+      "visual": "the athletic trained young man standing perfectly upright holding one plain heavy dumbbell in his right hand only, shoulders level, front view, full body, slightly wider framing, only the forearm and side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "suitcase"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now the weight pulls you to one side with every step.",
+      "visual": "front-view anatomy drawing of a torso with an arrow-free soft purple glow on the left side of the waist, the right arm holding a weight down, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "To stay upright, the muscles on the opposite side of your waist have to pull back.",
+      "visual": "anatomy close-up of the side of a waist, the oblique muscles glowing bright purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "When researchers measured it, the side opposite the weight worked roughly three times harder than the side holding it.",
+      "visual": "the athletic trained young man standing perfectly upright holding one plain heavy dumbbell in his right hand only, shoulders level, front view, full body, only the left side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "suitcase"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "The muscles along the spine showed the same pattern.",
+      "visual": "the athletic trained young man, back view, standing tall, full body, only the lower back muscles on the left side glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "That's the side of your core that crunches mostly miss.",
+      "visual": "the athletic trained young man, front view, standing relaxed, waist-up crop, only the side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "How to do it. Pick a weight you can hold with your body perfectly straight.",
+      "visual": "the athletic trained young man standing perfectly upright holding one plain heavy dumbbell in his right hand only, shoulders level, front view, full body, shoulders perfectly level, only the side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "suitcase"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Walk, then switch hands and walk back.",
+      "visual": "the athletic trained young man standing perfectly upright holding one plain heavy dumbbell in his right hand only, shoulders level, front view, waist-up crop, only the forearm and side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "suitcase"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "The mistake? Leaning toward the weight.",
+      "visual": "the athletic trained young man leaning sideways toward one plain heavy dumbbell in his right hand, right shoulder dropped, wrong form, front view, full body, only the side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "suitcase_wrong"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The moment you lean, the weight is winning, and your core stops doing its job.",
+      "visual": "the athletic trained young man leaning sideways toward one plain heavy dumbbell in his right hand, right shoulder dropped, wrong form, front view, waist-up crop, only the lower back muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "suitcase_wrong"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Shoulders level. If you can't keep them level, go lighter.",
+      "visual": "the athletic trained young man standing perfectly upright holding one plain heavy dumbbell in his right hand only, shoulders level, front view, full body, only the side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "suitcase"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Every Day? The Honest Plan",
+    "scenes": [
+     {
+      "text": "So, should you really do this every day?",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the forearms and traps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "For most healthy people, light carries most days are fine. It's walking, with something in your hands.",
+      "visual": "the young man with an everyday build and a little soft belly walking mid-stride with a plain dumbbell in each hand, side view facing right, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner_carry"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Heavy carries are a hard workout, so give your grip rest days in between.",
+      "visual": "the young man with an everyday build and a little soft belly, side view, bent over with hands on knees, out of breath, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A good way to start, from a strength coaching journal.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Two to four rounds. Ten to twenty seconds each, with a weight that feels heavy.",
+      "visual": "the young man with an everyday build and a little soft belly walking mid-stride with a plain dumbbell in each hand, side view facing right, full body, only the forearm and shoulder muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner_carry"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "tick"
+     },
+     {
+      "text": "Rest until your grip comes back, then go again.",
+      "visual": "close-up of an open hand resting, fingers relaxed, the forearm glowing softly purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Want a goal?",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the forearm and traps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Carrying your own body weight, split between both hands, for thirty seconds is a solid fitness level.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, low angle, only the forearms, traps, abs and hips glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Starting out, or coming back from an injury? Half your body weight is a great first target.",
+      "visual": "the young man with an everyday build and a little soft belly walking mid-stride with a plain dumbbell in each hand, side view facing right, full body, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner_carry"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "No dumbbells? Two full shopping bags, or two buckets of water, work too.",
+      "visual": "ink drawing of two plain unmarked shopping bags full of groceries standing on the floor, no logos, no people, soft purple glow, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "One warning.",
+      "visual": "the athletic trained young man, front view, standing calmly, waist-up crop, only the forearm muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "Heavy carries push your blood pressure up while you're doing them.",
+      "visual": "close-up of a heart and the big blood vessels leaving it, glowing purple, pumping hard, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "heartbeat"
+     },
+     {
+      "text": "If you have high blood pressure or a heart condition, check with your doctor first.",
+      "visual": "the young man with an everyday build and a little soft belly, front view, standing calmly, full body, only the heart area glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "beginner"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "And your results depend on your training history, sleep, food, effort and genetics.",
+      "visual": "the athletic trained young man, front, side and back view of the same man side by side, standing tall, only the main muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "athlete"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "So here's what carrying every day can give you.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, only the forearms, traps, abs and hips glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "A grip that doesn't quit.",
+      "visual": "extreme close-up of a hand locked around a plain dumbbell handle, forearm glowing bright purple, black-and-white anime ink style with soft grey shading, soft glowing purple-violet highlight, no , dark navy-black background",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "A core that works while you move.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, mid-stride, full body, only the abs and side waist muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Shoulders that sit back.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, waist-up crop, only the trapezius and upper back muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "Hips that hold you steady.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, strong stride, only the side hip and glute muscles glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "pan_right",
+      "delivery": "urgent",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "Pick it up. Walk. Put it down. That's the whole exercise.",
+      "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, shoulders level, front view, full body, low angle, only the forearms, traps, abs and hips glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_front"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the athletic trained young man walking tall mid-stride with a plain heavy dumbbell in each hand, arms straight, side view facing right, full body, walking away into empty dark space, only the forearms and traps glow purple, the shorts stay dark green, wearing his dark green shorts, dark navy-black background",
+      "chars": [
+       "carry_side"
+      ],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES: Farmer's walk every day. Educational only, not medical advice.\n\n1) Ellestad SH, Holcomb TP, Swiergol AM, Holmstrup ME, Dicus JR. The Quantification of Muscle Activation During the Loaded Carry Movement Pattern. Int J Exerc Sci 2024;17(1):480-490 (PMID 38665162, PMC11042841). 18 college-aged adults; surface EMG of rectus abdominis, external oblique, longissimus and multifidus. Farmer's carry (FC, two dumbbells, ~50.7 kg total, walking 25 m) vs farmer's hold (FH, same load standing still). %MVIC L/R: longissimus FC 13.7/16.4 vs FH 4.5/5.6; multifidus FC 14.9/16.3 vs FH 5.3/5.1 (about three times higher when walking). Rectus abdominis FC 8.4/10.7, external oblique FC 11.1/14.2; the plank was highest for rectus abdominis (54.1/48.8) and external oblique (34.5/36.1). Suitcase carry (one dumbbell, right hand) external oblique L/R 33.0/9.6 (opposite side about 3.4 times higher), longissimus 29.1/6.8. Limitations: small sample, college-aged.\n\n2) McGill SM, McDermott A, Fenwick CM. Comparison of different strongman events: trunk muscle activation and lumbar spine motion, load, and stiffness. J Strength Cond Res 2009;23(4):1148-1161 (PMID 19528856). Three strongman competitors (case series). Carries challenged different abilities than the lifting events, suggesting loaded carrying would enhance traditional lifting-based strength programs. Farmer's walk (75 kg per hand): peak erector and latissimus activity in the lift phase, abdominal activity peaked while walking; hip abduction demand 97.2% of the subjects' maximum (side hip muscles near their limit). Suitcase carry: opposite-side oblique and lower erector spinae much more active than the loaded side (e.g. right-hand carry left external oblique 61.5 vs right 29.0 %MVC).\n\n3) Hassan A, Morrissey C, Acosta M, Ahmed Z. Effects of Load, Walking Direction, and Lifting Straps on Upper Limb Muscle Activation During the Farmer's Walk. Int J Exerc Sci Conf Proc 2025;15(7):23. EMG of six arm and shoulder muscles at 50%, 75%, 100% and 150% of body weight: activation rose progressively with load; supraspinatus, triceps and flexor carpi ulnaris reached maximal activation.\n\n4) Leong DP et al. Prognostic value of grip strength: findings from the Prospective Urban Rural Epidemiology (PURE) study. Lancet 2015;386(9990):266-273. 139,691 adults aged 35-70 in 17 countries, median follow-up 4 years. Per 5 kg lower grip strength: all-cause mortality HR 1.16, cardiovascular mortality 1.17, non-cardiovascular mortality 1.17. Grip strength was a stronger predictor of all-cause and cardiovascular mortality than systolic blood pressure. Authors: further research is needed to test whether improving strength reduces mortality and cardiovascular disease. (Association, not proof of cause.)\n\n5) Taylor J, Reed M. Increase Hip and Trunk Stability with Loaded Carries for Injury Prevention, Rehabilitation, and Performance. NSCA Coach 2020;7(3). Cues: upright torso, slow and controlled walking, no lateral bending in one-hand carries. Farmer's walk with equal weights is a good starting point; then the one-hand suitcase carry. Beginner dose (Butcher et al.): 2-4 rounds of 10-20 seconds with a challenging weight. Benchmarks for the two-hand farmer's walk: rehab 50% of body weight for 30 s, general fitness 100% of body weight for 30 s, elite 200% for 30 s.\n\n6) Wheelock B, Grzywaczewski M, Flannery M, Feairheller DL. The Location of a Weighted Carry in Relation to the Body May Have Clinical Implications for Health and Exercise Programming. J Vasc Dis 2025;4(3):32. 38 adults; a 30-second farmer's-handle carry raised peripheral and central systolic blood pressure during the carry (hence: check with a doctor if you have high blood pressure or a heart condition).\n\nAnatomy: most forearm finger-flexor muscles originate near the elbow (medial epicondyle); the supraspinatus keeps the head of the humerus in the shoulder socket; gluteus medius keeps the pelvis level in single-leg stance.\nNumbers said aloud: three times (spine muscles walking vs holding; opposite-side waist muscles in the suitcase carry), about 140,000 adults, 2-4 rounds of 10-20 seconds, body weight for 30 seconds, half body weight.",
+  "sources": [
+   {
+    "title": "Ellestad et al. 2024, The Quantification of Muscle Activation During the Loaded Carry Movement Pattern, Int J Exerc Sci",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11042841"
+   },
+   {
+    "title": "McGill, McDermott & Fenwick 2009, Comparison of different strongman events, J Strength Cond Res",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19528856/"
+   },
+   {
+    "title": "Hassan et al. 2025, Upper limb muscle activation during the farmer's walk, Int J Exerc Sci Conf Proc",
+    "url": "https://digitalcommons.wku.edu/ijesab/vol15/iss7/23"
+   },
+   {
+    "title": "Leong et al. 2015, Prognostic value of grip strength (PURE study), The Lancet (abstract)",
+    "url": "https://scholars.aku.edu/en/publications/prognostic-value-of-grip-strength-findings-from-the-prospective-u/"
+   },
+   {
+    "title": "The Lancet press release: grip strength and risk of death (EurekAlert)",
+    "url": "https://www.eurekalert.org/news-releases/491049"
+   },
+   {
+    "title": "NSCA Coach 2020, Increase Hip and Trunk Stability with Loaded Carries",
+    "url": "https://www.nsca.com/education/articles/nsca-coach/increase-hip-and-trunk-stability-with-loaded-carries/"
+   },
+   {
+    "title": "Wheelock et al. 2025, weighted carry location and blood pressure, J Vasc Dis",
+    "url": "https://www.mdpi.com/2813-2475/4/3/32"
+   },
+   {
+    "title": "Hindle et al. 2019, The Biomechanics and Applications of Strongman Exercises: a Systematic Review, Sports Med Open",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6901656"
+   }
+  ],
+  "thumbnail": {
+   "visual": "the athletic trained young man standing tall holding a plain heavy dumbbell in each hand at his sides, front view, full body on the right side of the frame, only the forearms, traps and abs glow purple, the shorts stay dark green, dramatic rim light, wearing his dark green shorts, dark navy-black background",
+   "text": "FARMER'S WALK EVERY DAY",
+   "chars": [
+    "carry_front"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "❌✅ Suitcase carry: leaning toward the weight vs standing tall (the opposite-side waist muscles do the work; measured about three times more active than the loaded side)",
+    "hook": "You're doing the suitcase carry wrong."
+   },
+   {
+    "angle": "Abs without crunches: walking with heavy weights switched on the deep spine muscles about three times more than holding them still; plank still wins for the front abs",
+    "hook": "Train your core without a single crunch."
+   },
+   {
+    "angle": "POV: carrying all the groceries in one trip is a farmer's walk; grip strength and health (about 140,000 adults, weaker grip linked to higher risk of death, a link not proof)",
+    "hook": "POV: you carry all the groceries in one trip."
+   }
+  ],
+  "shorts": [],
+  "yt": {
+   "title": "Farmer's Walk Every Day: What It Really Does to Your Body",
+   "titles": [
+    "Farmer's Walk Every Day: What It Really Does to Your Body",
+    "Do the Farmer's Walk Every Day and This Happens",
+    "The Simplest Exercise for Grip, Core and Posture"
+   ],
+   "best": 0,
+   "description_intro": "Pick up two heavy weights and walk. Here are six things that happen when you carry every day: a stronger grip, a core that works without crunches, better posture, steadier hips, a surprising link between grip and health, and why the one-hand suitcase carry hits your core differently. Each comes with how to do it and the mistake to avoid, plus an honest plan for doing it daily. Educational only, not medical advice.",
+   "tags": [
+    "farmers walk",
+    "farmers carry",
+    "farmer's walk every day",
+    "loaded carry",
+    "suitcase carry",
+    "grip strength",
+    "core workout",
+    "abs without crunches",
+    "posture",
+    "strongman training",
+    "forearm workout",
+    "fitness science",
+    "home workout",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#FarmersWalk",
+    "#GripStrength",
+    "#BodyScience"
+   ],
+   "pinned_comment": "How far can you carry your own body weight? Tell us your time.",
+   "playlist": "Muscle Science"
+  },
+  "style": "black and white anime-style anatomy illustration, clean confident ink line art with soft grey shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle filled with soft glowing purple-violet colour, everything else black and white except the dark green shorts, educational fitness illustration, no text, no logos",
+  "voice": "en-US-AndrewNeural",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114
+  ]
+ }
 }
