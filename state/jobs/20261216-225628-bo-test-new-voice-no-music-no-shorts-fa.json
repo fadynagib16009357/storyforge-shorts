@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-16T22:56:28+00:00",
  "status": "running",
- "stage": "images",
- "progress": 39,
- "detail": "Generating images: 96/116",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-16T22:56:28+00:00] job created for body-decoded: TEST (new voice, no music, no Shorts): Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick) (fitness, 9 long min, 0 Shorts, publish=hold)",
   "[2026-12-16T22:58:28+00:00] using the hand-written production plan 'Farmer's Walk Every Day: What It Really Does to Your Body' (seed)",
-  "[2026-12-16T22:58:28+00:00] plan ready: 'Farmer's Walk Every Day: What It Really Does to Your Body', 8 chapters, 115 scenes, 1300 words, 0 Shorts"
+  "[2026-12-16T22:58:28+00:00] plan ready: 'Farmer's Walk Every Day: What It Really Does to Your Body', 8 chapters, 115 scenes, 1300 words, 0 Shorts",
+  "[2026-12-16T23:03:36+00:00] 116 images ready",
+  "[2026-12-16T23:12:39+00:00] narration: 8.1 min at speed 1.00, 1300 timed words, voice en-US-AndrewNeural (edge)"
  ],
  "assets": {
   "shorts": [],
-  "work": "892873435"
+  "work": "892922464"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-16T23:02:39+00:00",
+ "updated": "2026-12-16T23:12:43+00:00",
  "plan": {
   "title": "Farmer's Walk Every Day: What It Really Does to Your Body",
   "logline": "Pick up two heavy weights and walk. Six things that change when you carry every day (grip, core, posture, hips, a surprising health link, and the one-hand version), each with how to do it and the mistake to avoid, then an honest daily plan.",
@@ -1462,5 +1464,6 @@
    113,
    114
   ]
- }
+ },
+ "tts_engine": "edge"
 }
