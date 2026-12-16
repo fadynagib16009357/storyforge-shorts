@@ -152,7 +152,8 @@ PROFILES = {
                  "green shorts, educational fitness illustration, no text, no logos",
         # Owner 2026-12-08: no human faces; copies on other channels (also_upload) reuse the original 3D anatomy
         # images (the photo-real athlete copy look was removed).
-        "voice": "am_fenrir", "short_voice": "am_fenrir", "mood": "energy", "category_id": "27",
+        # Owner 2026-12-17: Edge "Andrew" at normal speed (picked from voice samples; Kokoro Fenrir sounded slow and AI)
+        "voice": "en-US-AndrewNeural", "short_voice": "en-US-AndrewNeural", "mood": "energy", "category_id": "27",
         # Owner 2026-12-15: the narration's tune changes line by line (pitch and pace per delivery), never one flat tune
         "voice_variety": True,
         "tags": ["fitness", "workout", "human body", "exercise science", "muscle", "anatomy", "health"],
@@ -216,6 +217,7 @@ VOICES = {
     "af_nicole": "Nicole · American female, soft", "bf_emma": "Emma · British female",
     "ar-EG-ShakirNeural": "شاكر · Arabic male (Egypt)", "ar-EG-SalmaNeural": "سلمى · Arabic female (Egypt)",
     "ar-SA-HamedNeural": "حامد · Arabic male (Saudi)",
+    "en-US-AndrewNeural": "Andrew · American male, natural (Edge)",
 }
 LANGUAGES = {"en-US": "English (US)", "en-GB": "English (UK)", "ar": "العربية (Arabic)"}
 
