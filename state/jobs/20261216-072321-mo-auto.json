@@ -18,13 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-16T07:23:21+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/DyDRcTBGmh4/edit → 'Related video' → choose “How De Beers Invented the Diamond Engagement Ring” (https://youtu.be/jMml5KRfd0M) → Save."
+ ],
  "log": [
   "[2026-12-16T07:23:21+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-16T07:23:27+00:00] topic chosen automatically: How De Beers Created the Diamond Engagement Ring Illusion",
@@ -33,7 +35,12 @@
   "[2026-12-16T07:38:18+00:00] narration: 11.4 min at speed 1.15, 1414 timed words, voice am_michael (kokoro)",
   "[2026-12-16T07:50:58+00:00] long video rendered in 682s: 1920x1080, 11.4 min",
   "[2026-12-16T07:51:05+00:00] thumbnail ready",
-  "[2026-12-16T07:52:51+00:00] Short 1 rendered: 51.4s — How De Beers Invented the Engagement Ring"
+  "[2026-12-16T07:52:51+00:00] Short 1 rendered: 51.4s — How De Beers Invented the Engagement Ring",
+  "[2026-12-16T07:52:58+00:00] quality checks passed",
+  "[2026-12-16T07:53:06+00:00] long video uploaded: https://youtu.be/jMml5KRfd0M (public)",
+  "[2026-12-16T07:53:10+00:00] subtitles (CC) for the long video: uploaded",
+  "[2026-12-16T07:53:15+00:00] Short 1 uploaded: https://youtube.com/shorts/DyDRcTBGmh4 (public). Related video: manual_required",
+  "[2026-12-16T07:53:15+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/DyDRcTBGmh4/edit → 'Related video' → choose “How De Beers Invented the Diamond Engagement Ring” (https://youtu.be/jMml5KRfd0M) → Save."
  ],
  "assets": {
   "shorts": [
@@ -46,7 +53,7 @@
     "title": "How De Beers Invented the Engagement Ring"
    }
   ],
-  "work": "889323548",
+  "work": "889330146",
   "long": {
    "file": "20261216-072321-mo-auto-long.mp4",
    "asset": "889322056",
@@ -55,9 +62,45 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "DyDRcTBGmh4",
+    "url": "https://youtube.com/shorts/DyDRcTBGmh4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-16T07:53:14+00:00",
+    "title": "How De Beers Invented the Engagement Ring",
+    "related": {
+     "status": "manual_required",
+     "short_id": "DyDRcTBGmh4",
+     "long_id": "jMml5KRfd0M",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/DyDRcTBGmh4/edit → 'Related video' → choose “How De Beers Invented the Diamond Engagement Ring” (https://youtu.be/jMml5KRfd0M) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Marketing & Pricing",
+    "comment_id": "Ugx0q_TruDajgA_RXEh4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "jMml5KRfd0M",
+   "url": "https://youtu.be/jMml5KRfd0M",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-16T07:53:06+00:00",
+   "thumbnail": "set",
+   "playlist": "Marketing & Pricing",
+   "comment_id": "UgxUjwwC7F_g_ogO7JN4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "uploaded",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-16T07:52:51+00:00",
+ "updated": "2026-12-16T07:53:15+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How De Beers Manufactured the Diamond Engagement Ring",
@@ -1385,5 +1428,56 @@
    "An Industry Transformed"
   ]
  ],
- "thumb_path": "state/jobs/20261216-072321-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261216-072321-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-16T07:52:57+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261216-072321-mo-auto-long.mp4",
+   "title": "How De Beers Invented the Diamond Engagement Ring",
+   "description": "Discover how a 19th-century mining monopoly engineered a global cultural obsession to make diamonds a symbol of eternal love. Explore the marketing strategy and economic control that built an empire.\n\nChapters\n00:00 The Birth of a Monopoly\n01:36 Digging the Big Hole\n02:59 Controlling the Flow\n04:39 Marketing an Illusion\n06:21 Cracking the Monopoly\n08:04 The Synthetic Threat\n09:45 An Industry Transformed\n\nSources\n• Wikipedia: Diamond (gemstone) — https://en.wikipedia.org/wiki/Diamond_(gemstone)\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Charts are drawn from the figures in the sources listed. This video is for education and entertainment only and is not financial or investment advice.\n\n#BusinessHistory #DeBeers #Marketing",
+   "tags": "De Beers, diamond engagement ring, business history, monopoly, marketing strategy, diamond industry, corporate history, business documentary, business, business stories, company history, how companies make money, entrepreneurship",
+   "thumbnail": "state/jobs/20261216-072321-mo-auto/thumb.jpg",
+   "titles": [
+    "How De Beers Invented the Diamond Engagement Ring",
+    "The Monopoly That Manufactured the Diamond Ring",
+    "How De Beers Created the Diamond Illusion"
+   ],
+   "pinned_comment": "Did you know that the tradition of the diamond engagement ring was largely shaped by a 20th-century marketing campaign? Let us know your thoughts in the comments below!",
+   "playlist": "Marketing & Pricing"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261216-072321-mo-auto-short1.mp4",
+    "title": "How De Beers Invented the Engagement Ring",
+    "description": "How a marketing campaign invented the diamond engagement ring.\n\n▶ Full video: How De Beers Invented the Diamond Engagement Ring\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Educational only, not financial advice. Source: Wikipedia: Diamond (gemstone)\n\n#Shorts #Business #History #Marketing",
+    "titles": [
+     "How De Beers Invented the Engagement Ring",
+     "The Marketing Trick Behind Diamond Rings",
+     "Why Diamond Rings Are a Marketing Illusion"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How De Beers Invented the Diamond Engagement Ring”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
