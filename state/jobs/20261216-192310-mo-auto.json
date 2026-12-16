@@ -21,7 +21,7 @@
  "status": "running",
  "stage": "plan",
  "progress": 2,
- "detail": "Writing: review",
+ "detail": "Writing: metadata",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -35,7 +35,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-16T19:38:49+00:00",
+ "updated": "2026-12-16T19:41:52+00:00",
  "topic_auto": true,
  "plan_steps": {
   "research": {
@@ -2046,7 +2046,190 @@
       "url": "https://en.wikipedia.org/wiki/Timeline_of_Amazon_Web_Services"
      }
     ],
-    "research_text": "### Timeline of Amazon Web Services\nThis is a timeline of Amazon Web Services, which offers a suite of cloud computing services that make up an on-demand computing platform.\n\n== Background and development ==\n\n== Operation ==\n\n== Partnerships ==\n\n== Outages ==\n"
+    "research_text": "### Timeline of Amazon Web Services\nThis is a timeline of Amazon Web Services, which offers a suite of cloud computing services that make up an on-demand computing platform.\n\n== Background and development ==\n\n== Operation ==\n\n== Partnerships ==\n\n== Outages ==\n",
+    "review": {
+     "score": 8,
+     "applied": 9,
+     "problems": [
+      "Factually misleading: Netflix runs its control plane and algorithms on AWS, but actual video delivery uses its proprietary Open Connect CDN.",
+      "Repetitive of scene 5 ('evening traffic surges') and scene 7.",
+      "Vague phrasing ('corruption incident') when referring specifically to the famous August 2008 database crash.",
+      "Redundant repetition immediately following scenes 16-19 discussing the database crash and unsustainable data centers.",
+      "Repetitive description of racking servers and supply constraints already covered in scenes 11 and 14.",
+      "Myth debunking: AWS was not created simply out of 'excess capacity'. That is a widely debunked tech myth.",
+      "Hyperbolic phrase ('handing over absolute control'); Netflix controlled its own software stack and architecture.",
+      "Fails to mention Chaos Monkey / Simian Army, which is essential context for Netflix intentionally breaking production servers on AWS.",
+      "Verbatim repetition of cooling towers and backup generators from scene 18."
+     ]
+    },
+    "shorts": [
+     {
+      "angle": "How Amazon's catastrophic cloud outages forced Netflix to engineer the ultimate digital survival machine.",
+      "scenes": [
+       {
+        "text": "Amazon once pulled the plug on Netflix's entire streaming empire.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A massive industrial cloud data center suddenly losing interior lighting, racks turning completely black in deep shadows, cinematic atmosphere, no people, no faces, no logos.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "power_down",
+        "delivery": "urgent",
+        "beat": "hook",
+        "emphasis": [
+         "pulled",
+         "plug"
+        ]
+       },
+       {
+        "text": "A severe server crash in Virginia knocked out streaming across the globe.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 46,
+        "visual": null,
+        "chars": [],
+        "camera": "pan_left",
+        "sfx": "boom",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "severe",
+         "knocked out"
+        ]
+       },
+       {
+        "text": "Millions of living room screens froze instantly in the dark.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 43,
+        "visual": null,
+        "chars": [],
+        "camera": "pull_out",
+        "sfx": "static",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "screens",
+         "dark"
+        ]
+       },
+       {
+        "text": "Because Netflix ran completely on Amazon Web Services, Amazon's failure was their disaster.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 47,
+        "visual": null,
+        "chars": [],
+        "camera": "drift_left",
+        "sfx": "drone",
+        "delivery": "tense",
+        "beat": "build",
+        "emphasis": [
+         "their",
+         "disaster"
+        ]
+       },
+       {
+        "text": "And Amazon was actively competing with Prime Video.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 3,
+        "visual": null,
+        "chars": [],
+        "camera": "pan_right",
+        "sfx": "none",
+        "delivery": "intrigue",
+        "beat": "build",
+        "emphasis": [
+         "competing",
+         "Prime Video"
+        ]
+       },
+       {
+        "text": "Critics demanded they pull out of Amazon immediately.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 34,
+        "visual": null,
+        "chars": [
+         "executive_silhouette"
+        ],
+        "camera": "drift_right",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "pull out"
+        ]
+       },
+       {
+        "text": "Instead, engineers built Chaos Monkey to intentionally break their own servers.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 50,
+        "visual": null,
+        "chars": [
+         "engineer_silhouette"
+        ],
+        "camera": "push_in",
+        "sfx": "whoosh",
+        "delivery": "calm",
+        "beat": "twist",
+        "emphasis": [
+         "intentionally break"
+        ]
+       },
+       {
+        "text": "By expecting Amazon to fail, they built an indestructible streaming machine.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 53,
+        "visual": null,
+        "chars": [],
+        "camera": "tilt_up",
+        "sfx": "chime",
+        "delivery": "calm",
+        "beat": "twist",
+        "emphasis": [
+         "indestructible"
+        ]
+       },
+       {
+        "text": "The full story is on our channel.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 1,
+        "visual": null,
+        "chars": [],
+        "camera": "pull_out",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "full story"
+        ]
+       }
+      ],
+      "yt": {
+       "titles": [
+        "When Amazon Pulled the Plug on Netflix",
+        "The Outage That Nearly Broke Netflix",
+        "How Netflix Survived Its Worst Enemy"
+       ],
+       "best": 0,
+       "hook_line": "Amazon once pulled the plug on Netflix's entire streaming empire.",
+       "screen_hook": "When Amazon Killed Netflix",
+       "hashtags": [
+        "#Shorts",
+        "#Netflix",
+        "#AWS",
+        "#TechHistory"
+       ],
+       "title": "When Amazon Pulled the Plug on Netflix"
+      }
+     }
+    ]
    },
    "result": {
     "score": 8,
@@ -2063,6 +2246,204 @@
      "Verbatim repetition of cooling towers and backup generators from scene 18."
     ]
    }
+  },
+  "short_0": {
+   "angle": "How Amazon's catastrophic cloud outages forced Netflix to engineer the ultimate digital survival machine.",
+   "scenes": [
+    {
+     "text": "Amazon once pulled the plug on Netflix's entire streaming empire.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A massive industrial cloud data center suddenly losing interior lighting, racks turning completely black in deep shadows, cinematic atmosphere, no people, no faces, no logos.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "power_down",
+     "delivery": "urgent",
+     "beat": "hook",
+     "emphasis": [
+      "pulled",
+      "plug"
+     ]
+    },
+    {
+     "text": "A severe server crash in Virginia knocked out streaming across the globe.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 46,
+     "visual": null,
+     "chars": [],
+     "camera": "pan_left",
+     "sfx": "boom",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "severe",
+      "knocked out"
+     ]
+    },
+    {
+     "text": "Millions of living room screens froze instantly in the dark.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 43,
+     "visual": null,
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "static",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "screens",
+      "dark"
+     ]
+    },
+    {
+     "text": "Because Netflix ran completely on Amazon Web Services, Amazon's failure was their disaster.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 47,
+     "visual": null,
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "drone",
+     "delivery": "tense",
+     "beat": "build",
+     "emphasis": [
+      "their",
+      "disaster"
+     ]
+    },
+    {
+     "text": "And Amazon was actively competing with Prime Video.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 3,
+     "visual": null,
+     "chars": [],
+     "camera": "pan_right",
+     "sfx": "none",
+     "delivery": "intrigue",
+     "beat": "build",
+     "emphasis": [
+      "competing",
+      "Prime Video"
+     ]
+    },
+    {
+     "text": "Critics demanded they pull out of Amazon immediately.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 34,
+     "visual": null,
+     "chars": [
+      "executive_silhouette"
+     ],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "pull out"
+     ]
+    },
+    {
+     "text": "Instead, engineers built Chaos Monkey to intentionally break their own servers.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 50,
+     "visual": null,
+     "chars": [
+      "engineer_silhouette"
+     ],
+     "camera": "push_in",
+     "sfx": "whoosh",
+     "delivery": "calm",
+     "beat": "twist",
+     "emphasis": [
+      "intentionally break"
+     ]
+    },
+    {
+     "text": "By expecting Amazon to fail, they built an indestructible streaming machine.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 53,
+     "visual": null,
+     "chars": [],
+     "camera": "tilt_up",
+     "sfx": "chime",
+     "delivery": "calm",
+     "beat": "twist",
+     "emphasis": [
+      "indestructible"
+     ]
+    },
+    {
+     "text": "The full story is on our channel.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 1,
+     "visual": null,
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "full story"
+     ]
+    }
+   ],
+   "yt": {
+    "titles": [
+     "When Amazon Pulled the Plug on Netflix",
+     "The Outage That Nearly Broke Netflix",
+     "How Netflix Survived Its Worst Enemy"
+    ],
+    "best": 0,
+    "hook_line": "Amazon once pulled the plug on Netflix's entire streaming empire.",
+    "screen_hook": "When Amazon Killed Netflix",
+    "hashtags": [
+     "#Shorts",
+     "#Netflix",
+     "#AWS",
+     "#TechHistory"
+    ],
+    "title": "When Amazon Pulled the Plug on Netflix"
+   }
+  },
+  "metadata": {
+   "titles": [
+    "Why Netflix Paid Its Biggest Rival Billions",
+    "How Netflix Built an Empire on Amazon's Cloud",
+    "The Billion-Dollar Deal That Powered Netflix's Growth"
+   ],
+   "best": 0,
+   "why_best": "It immediately introduces a sharp, intriguing business paradox without resorting to misleading clickbait.",
+   "description_intro": "In 2008, a massive database failure pushed Netflix to make an audacious bet: migrate its entire infrastructure to Amazon Web Services. This documentary breaks down how Netflix trusted its fiercest streaming rival with its technological backbone—and how that partnership propelled Netflix to global domination.",
+   "hashtags": [
+    "#Netflix",
+    "#AmazonAWS",
+    "#BusinessStrategy"
+   ],
+   "tags": [
+    "netflix",
+    "amazon web services",
+    "aws",
+    "prime video",
+    "cloud computing",
+    "streaming wars",
+    "tech documentary",
+    "business strategy",
+    "reed hastings",
+    "jeff bezos",
+    "netflix history",
+    "cloud infrastructure"
+   ],
+   "pinned_comment": "Would you ever trust your core business infrastructure to your fiercest rival? Let us know your thoughts in the comments.",
+   "playlist": "Business Rivalries",
+   "title": "Why Netflix Paid Its Biggest Rival Billions"
   }
  }
 }
