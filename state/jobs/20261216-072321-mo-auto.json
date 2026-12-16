@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-16T07:23:21+00:00",
  "status": "running",
- "stage": "images",
- "progress": 38,
- "detail": "Generating images: 48/62",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-16T07:23:21+00:00] job created for money-mechanics: auto (business, 10 long min, 1 Shorts, publish=auto)",
   "[2026-12-16T07:23:27+00:00] topic chosen automatically: How De Beers Created the Diamond Engagement Ring Illusion",
-  "[2026-12-16T07:26:52+00:00] plan ready: 'How De Beers Invented the Diamond Engagement Ring', 7 chapters, 76 scenes, 1414 words, 1 Shorts"
+  "[2026-12-16T07:26:52+00:00] plan ready: 'How De Beers Invented the Diamond Engagement Ring', 7 chapters, 76 scenes, 1414 words, 1 Shorts",
+  "[2026-12-16T07:28:59+00:00] 62 images ready",
+  "[2026-12-16T07:38:18+00:00] narration: 11.4 min at speed 1.15, 1414 timed words, voice am_michael (kokoro)"
  ],
  "assets": {
   "shorts": [],
-  "work": "889237136"
+  "work": "889277719"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-16T07:28:31+00:00",
+ "updated": "2026-12-16T07:38:22+00:00",
  "topic_auto": true,
  "plan": {
   "title": "How De Beers Manufactured the Diamond Engagement Ring",
@@ -1333,5 +1335,6 @@
   "chart_imgs": [
    "long_026.jpg"
   ]
- }
+ },
+ "tts_engine": "kokoro"
 }
