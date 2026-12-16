@@ -21,7 +21,7 @@
  "status": "running",
  "stage": "plan",
  "progress": 2,
- "detail": "Researching and writing the script",
+ "detail": "Writing: chapter 0",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -35,6 +35,246 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-16T19:24:25+00:00",
- "topic_auto": true
+ "updated": "2026-12-16T19:28:44+00:00",
+ "topic_auto": true,
+ "plan_steps": {
+  "research": {
+   "text": "### Timeline of Amazon Web Services\nThis is a timeline of Amazon Web Services, which offers a suite of cloud computing services that make up an on-demand computing platform.\n\n== Background and development ==\n\n== Operation ==\n\n== Partnerships ==\n\n== Outages ==\n",
+   "sources": [
+    {
+     "title": "Wikipedia: Timeline of Amazon Web Services",
+     "url": "https://en.wikipedia.org/wiki/Timeline_of_Amazon_Web_Services"
+    }
+   ]
+  },
+  "outline": {
+   "title": "Why Netflix Paid Its Biggest Rival Billions",
+   "logline": "How Netflix outsourced its entire digital backbone to Amazon Web Services, fueling its global streaming empire even as Amazon launched its own direct competitor.",
+   "source": "Timeline of Amazon Web Services, public cloud documentation and corporate filings",
+   "characters": [
+    {
+     "id": "engineer_silhouette",
+     "name": "Lead Architect",
+     "look": "a dark silhouette of an engineer viewed from behind, wearing a hooded sweater, standing before glowing server status monitors, no visible facial features"
+    },
+    {
+     "id": "executive_silhouette",
+     "name": "Streaming Executive",
+     "look": "a silhouette of an executive in a sharp business suit standing in front of floor-to-ceiling glass windows overlooking a nighttime city skyline, no visible face"
+    }
+   ],
+   "style_extra": "cinematic documentary style, dramatic teal and deep orange color palette, high contrast moody lighting, atmospheric server room glow, minimalist modern corporate environments",
+   "chapters": [
+    {
+     "title": "The Ultimate Paradox",
+     "summary": "Introduce the contradiction: Netflix's rapid global expansion ran entirely on servers owned and maintained by Amazon, its fiercest competitor in streaming entertainment.",
+     "key_points": [
+      "A business reliant on its primary rival for basic survival",
+      "The massive infrastructure challenge of video on demand",
+      "The turning point where building private data centers became obsolete"
+     ],
+     "words": 190
+    },
+    {
+     "title": "The Data Center Disaster",
+     "summary": "Examine the early operational bottlenecks of hosting private hardware and why traditional physical architecture failed to meet surging streaming demands.",
+     "key_points": [
+      "Physical server maintenance and catastrophic scaling issues",
+      "Unpredictable traffic spikes crashing internal systems",
+      "The strategic realization that hardware management was a distraction"
+     ],
+     "words": 210
+    },
+    {
+     "title": "Betting on Amazon Web Services",
+     "summary": "Detail the controversial decision to migrate all computing operations to the emerging on-demand cloud platform developed by Amazon.",
+     "key_points": [
+      "AWS background and development as an on-demand computing platform",
+      "The technical gamble of trusting third-party elastic compute power",
+      "Early enterprise adoption and partnerships driving cloud legitimacy"
+     ],
+     "words": 229
+    },
+    {
+     "title": "Sleeping With the Enemy",
+     "summary": "Explore the commercial friction as Amazon rolled out Prime Video, directly challenging Netflix while collecting hosting fees from them.",
+     "key_points": [
+      "Amazon's dual role as essential vendor and aggressive competitor",
+      "Internal debates over data vulnerability and platform dependency",
+      "Why operational convenience outweighed competitive fear"
+     ],
+     "words": 240
+    },
+    {
+     "title": "Surviving the Storms",
+     "summary": "Analyze the operational realities and system vulnerabilities, including how massive AWS outages tested the relationship and forced new resilience engineering.",
+     "key_points": [
+      "Impact of major cloud outages on consumer video delivery",
+      "Engineering multi-region failover and fault tolerance",
+      "How outages revealed the shared fragility of modern cloud networks"
+     ],
+     "words": 220
+    },
+    {
+     "title": "The Asymmetric Advantage",
+     "summary": "Explain how offloading infrastructure allowed Netflix to pour capital into content and consumer experience while Amazon funded its own cloud expansion.",
+     "key_points": [
+      "Redirecting capital from data center real estate to software and content",
+      "Elastic compute powering international rollout in record time",
+      "How both rivals extracted mutual economic value from a bizarre alliance"
+     ],
+     "words": 220
+    },
+    {
+     "title": "The Core Business Lesson",
+     "summary": "Reflect on focus over ownership in modern enterprise strategy, concluding with a clear takeaway on core competencies and a call to action.",
+     "key_points": [
+      "Strategic lesson: outsource commodities to focus on differentiators",
+      "The enduring reality of co-opetition in digital markets",
+      "Final reflective thought and community prompt"
+     ],
+     "words": 190
+    }
+   ],
+   "shorts": [
+    {
+     "angle": "The catastrophic cloud outage that almost broke the streaming alliance",
+     "hook": "What happens when your worst competitor accidentally pulls the plug on your entire company?"
+    }
+   ],
+   "thumbnail": {
+    "visual": "A split composition: on one side, massive glowing cold-blue server racks stretching into darkness; on the other, an empty red cinema chair glowing under a single spotlight in a dark room.",
+    "text": "FRIENDS OR RIVALS?",
+    "chars": []
+   }
+  },
+  "chapter_0": [
+   {
+    "text": "Every time millions of viewers hit play on Netflix, they trigger one of tech's greatest paradoxes.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A glowing television screen illuminating a dark living room as an unseen hand holds a sleek remote control.",
+    "environment": "Dim contemporary apartment interior, midnight, soft ambient blue television glow.",
+    "composition": "Close-up shot focused on the remote pointing toward the bright display.",
+    "chars": [],
+    "camera": "push_in",
+    "delivery": "intrigue",
+    "sfx": "drone"
+   },
+   {
+    "text": "Beneath the slick interface lies an impossible reality: Netflix runs entirely on servers owned by its fiercest competitor.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A massive industrial data center corridor with endless rows of humming black server racks flashing tiny amber lights.",
+    "environment": "Cold, sterile modern server warehouse, dim blue overhead lighting with rhythmic led pulses.",
+    "composition": "Wide symmetrical perspective looking down an endless server aisle.",
+    "chars": [],
+    "camera": "pan_down",
+    "delivery": "tense",
+    "sfx": "drone"
+   },
+   {
+    "text": "To stream movies across the globe, the entertainment pioneer paid billions of dollars straight into Amazon's cloud empire, Amazon Web Services.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A silhouette of an executive in a sharp business suit standing in front of floor-to-ceiling glass windows overlooking a nighttime city skyline, no visible face.",
+    "environment": "High-rise executive boardroom at night, glittering metropolitan skyline outside, dark reflections.",
+    "composition": "Low angle silhouette shot framing the executive against expansive glass.",
+    "chars": [
+     "executive_silhouette"
+    ],
+    "camera": "pull_out",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Yet Amazon was actively building Prime Video, directly challenging Netflix for digital Hollywood supremacy.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Two large opposing glass corporate towers lit from within against a dark night sky, facing each other across a city plaza.",
+    "environment": "Urban corporate plaza at night, cold modern architecture, sleek steel and glass reflections.",
+    "composition": "Low angle wide shot looking up between two towering commercial headquarters.",
+    "chars": [],
+    "camera": "tilt_up",
+    "delivery": "intrigue",
+    "sfx": "none"
+   },
+   {
+    "text": "Delivering instant video on demand created an unprecedented infrastructure nightmare that threatened to crush the company's growth.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A dark silhouette of an engineer viewed from behind, wearing a hooded sweater, standing before glowing server status monitors, no visible facial features.",
+    "environment": "Dim network operations center, multiple red and amber monitoring displays glowing in the darkness.",
+    "composition": "Over-the-shoulder shot framing the engineer staring at chaotic telemetry readouts.",
+    "chars": [
+     "engineer_silhouette"
+    ],
+    "camera": "push_in",
+    "delivery": "tense",
+    "sfx": "riser"
+   },
+   {
+    "text": "Streaming video required storing petabytes of data, recalculating formats instantly, and handling massive evening traffic surges.",
+    "scripture": "",
+    "intro": "",
+    "visual": "Tangled bundles of fiber optic network cables pulsing with light along an elevated metal cable tray.",
+    "environment": "Underground telecommunications routing facility, industrial steel racks, faint electrical hum.",
+    "composition": "Macro close-up shot capturing woven fiber cables glowing with optical pulses.",
+    "chars": [],
+    "camera": "drift_right",
+    "delivery": "calm",
+    "sfx": "none"
+   },
+   {
+    "text": "Building enough private data centers to survive those spikes would have burned billions in capital.",
+    "scripture": "",
+    "intro": "",
+    "visual": "An abandoned construction zone of an unfinished server facility with exposed concrete pillars and raw rebar.",
+    "environment": "Overcast dusk, dusty industrial wasteland, cold gray mist hanging in the air.",
+    "composition": "Wide establishing shot of an imposing, half-built concrete skeleton.",
+    "chars": [],
+    "camera": "pan_left",
+    "delivery": "calm",
+    "sfx": "wind"
+   },
+   {
+    "text": "Even worse, traditional hardware could not scale fast enough when an entire continent logged on at once.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A holographic world map glowing across multiple dark screens, showing glowing nodes pulsing across North America and Europe.",
+    "environment": "High-tech operations room, dark environment lit purely by map projections.",
+    "composition": "Wide medium shot focusing on interconnected digital traffic lines spanning continents.",
+    "chars": [],
+    "camera": "drift_left",
+    "delivery": "tense",
+    "sfx": "heartbeat"
+   },
+   {
+    "text": "Leadership faced a brutal gamble: construct an in-house computing empire, or surrender critical operations to the cloud.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A silhouette of an executive in a sharp business suit standing in front of floor-to-ceiling glass windows overlooking a nighttime city skyline, no visible face.",
+    "environment": "Corner office, rain trickling down the panoramic glass, neon city lights blurred below.",
+    "composition": "Medium profile silhouette shot reflecting the executive's motionless posture.",
+    "chars": [
+     "executive_silhouette"
+    ],
+    "camera": "tilt_up",
+    "delivery": "intrigue",
+    "sfx": "none"
+   },
+   {
+    "text": "The choice transformed modern business, but only after a catastrophic collapse pushed Netflix over the edge.",
+    "scripture": "",
+    "intro": "",
+    "visual": "A bank of computer screens suddenly glitching into static in a shadowy command center, casting harsh light across the floor.",
+    "environment": "Network command room, darkness, flashing screens illuminating metal workstations.",
+    "composition": "Low angle dramatic shot looking upward at monitors turning to static.",
+    "chars": [],
+    "camera": "push_in",
+    "delivery": "urgent",
+    "sfx": "boom"
+   }
+  ]
+ }
 }
