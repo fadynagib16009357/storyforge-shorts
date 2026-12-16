@@ -4,8 +4,9 @@ name: Body Decoded samples
 on:
   push:
     branches: [samples]
+    paths-ignore: ["bd_samples/**"]
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: bd-samples
 jobs:
@@ -30,10 +31,12 @@ jobs:
         continue-on-error: true
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9.4" "misaki[en]>=0.9.4" soundfile numpy
+          pip install -q -r requirements.txt
           python tools/bd_samples.py kokoro
-      - uses: actions/upload-artifact@v4
+      - name: keep the samples on the samples branch
         if: always()
-        with:
-          name: bd-samples
-          path: bd_samples/
+        run: |
+          git config user.name "storyforge-bot"
+          git config user.email "storyforge-bot@users.noreply.github.com"
+          git add -f bd_samples
+          git commit -q -m "samples: Body Decoded voice and colour samples [skip ci]" && git push -q origin HEAD:samples || true
