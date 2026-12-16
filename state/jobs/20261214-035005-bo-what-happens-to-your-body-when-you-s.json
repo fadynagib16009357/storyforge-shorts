@@ -18,15 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-14T03:50:05+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 94,
- "detail": "2 Shorts already published today; the next one goes out Wed 14:00 UTC",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/CGOkuiJqZvQ/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save.",
-  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IXv2ZDtmOdQ/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save."
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IXv2ZDtmOdQ/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/31dS1KyAvgs/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save."
  ],
  "log": [
   "[2026-12-14T03:50:05+00:00] job created for body-decoded: What happens to your body when you start lifting weights (first session to first year) (fitness, 10 long min, 3 Shorts, publish=auto)",
@@ -46,7 +47,9 @@
   "[2026-12-14T04:17:26+00:00] Short 2 uploaded: https://youtube.com/shorts/IXv2ZDtmOdQ (public). Related video: manual_required",
   "[2026-12-14T04:17:26+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IXv2ZDtmOdQ/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save.",
   "[2026-12-15T16:51:19+00:00] restored saved work files from the previous run",
-  "[2026-12-16T18:58:29+00:00] restored saved work files from the previous run"
+  "[2026-12-16T18:58:29+00:00] restored saved work files from the previous run",
+  "[2026-12-16T18:58:38+00:00] Short 3 uploaded: https://youtube.com/shorts/31dS1KyAvgs (public). Related video: manual_required",
+  "[2026-12-16T18:58:38+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/31dS1KyAvgs/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save."
  ],
  "assets": {
   "shorts": [
@@ -101,7 +104,10 @@
     },
     "playlist": "What Happens If...",
     "comment_id": "UgylJ-3vytM_obSFZfN4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 114,
+    "is_short": true
    },
    {
     "n": 2,
@@ -119,7 +125,31 @@
     },
     "playlist": "What Happens If...",
     "comment_id": "UgwG1DI0UsI94ksX8tF4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 9,
+    "is_short": true
+   },
+   {
+    "n": 3,
+    "video_id": "31dS1KyAvgs",
+    "url": "https://youtube.com/shorts/31dS1KyAvgs",
+    "privacy": "public",
+    "uploaded_at": "2026-12-16T18:58:37+00:00",
+    "title": "Muscle Memory Is Real: What a Gym Break Does",
+    "related": {
+     "status": "manual_required",
+     "short_id": "31dS1KyAvgs",
+     "long_id": "eJeB3MPrymY",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/31dS1KyAvgs/edit → 'Related video' → choose “Start Lifting Weights and This Happens to Your Body” (https://youtu.be/eJeB3MPrymY) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "What Happens If...",
+    "comment_id": "UgwNMyFt6mynK-siTzB4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
    }
   ],
   "long": {
@@ -132,10 +162,12 @@
    "playlist": "What Happens If...",
    "comment_id": "Ugxr2ESIxv3hwtkkrF54AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "skipped to save YouTube quota (burned-in captions)"
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "processed",
+   "views": 471
   }
  },
- "updated": "2026-12-16T18:58:29+00:00",
+ "updated": "2026-12-16T18:58:41+00:00",
  "plan": {
   "title": "Start Lifting Weights and This Happens to Your Body",
   "logline": "A stage-by-stage timeline of a beginner's first months of lifting: the first session, day-two soreness and the repeated bout effect, the brain-driven strength of weeks 1-3, the first real growth (and swelling) of weeks 3-10, the huge individual range at week 12, muscle memory after a break, and the long-term health link.",
@@ -1922,5 +1954,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Start Lifting Weights and This Happens to Your Body”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
