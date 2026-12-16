@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-16T07:53:15+00:00
+Updated: 2026-12-16T07:54:43+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **How De Beers Created the Diamond Engagement Ring Illusion** — waiting · verify · 97% — YouTube is still processing 2 video(s)
+- **How De Beers Created the Diamond Engagement Ring Illusion** — done · done · 100% — Finished — see the related-video step for each Short
 - **Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Wed 14:00 UTC
 - **How Sega Beat Nintendo With Sonic Before Destroying Itself** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Sony Lost the Portable Music Crown to Apple's iPod** — done · done · 100% — Finished — see the related-video step for each Short
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-16T07:53:15+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-16T07:54:43+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
