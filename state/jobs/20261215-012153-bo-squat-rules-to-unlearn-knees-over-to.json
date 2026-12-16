@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -49,7 +49,9 @@
   "[2026-12-16T19:00:41+00:00] restored saved work files from the previous run",
   "[2026-12-16T19:00:47+00:00] Short 3 uploaded: https://youtube.com/shorts/poRbM8LTP-s (public). Related video: manual_required",
   "[2026-12-16T19:00:47+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/poRbM8LTP-s/edit → 'Related video' → choose “❌✅ Are You Squatting Wrong? 5 Rules to Unlearn” (https://youtu.be/jJ4Iu657-t4) → Save.",
-  "[2026-12-16T19:04:04+00:00] restored saved work files from the previous run"
+  "[2026-12-16T19:04:04+00:00] restored saved work files from the previous run",
+  "[2026-12-16T19:04:11+00:00] publishing verified: jJ4Iu657-t4=public, WWFYdhoVTbk=public, o8o9S-PovZw=public, poRbM8LTP-s=public",
+  "[2026-12-16T19:04:11+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -106,7 +108,7 @@
     "comment_id": "UgzV_ueMZv95N4MBrCN4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
     "upload_status": "processed",
-    "views": 143,
+    "views": 144,
     "is_short": true
    },
    {
@@ -147,9 +149,9 @@
     "playlist": "Myths Busted",
     "comment_id": "UgxU5FILXLDdYmEukJ54AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -167,7 +169,7 @@
    "views": 11
   }
  },
- "updated": "2026-12-16T19:04:04+00:00",
+ "updated": "2026-12-16T19:04:11+00:00",
  "plan": {
   "title": "Are You Squatting Wrong? 5 Rules to Unlearn",
   "logline": "Five squat rules everyone hears on day one, and what the research actually found: knees past toes, depth, deep squats and knees, stance width, and heel lifts, each with the fix.",
@@ -1961,5 +1963,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
