@@ -1,8 +1,16 @@
 # StoryForge status
-Updated: 2026-12-16T23:41:10+00:00
+Updated: 2026-12-17T07:39:13+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
+- gemini:gemini-flash-latest paused until 2026-12-17T08:05:00+00:00 ({
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,)
+- gemini:gemini-3.8-flash paused until 2026-12-17T08:05:00+00:00 ({
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -15,6 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **How Marvel Sold Its Best Superheroes to Escape Bankruptcy** — retrying · narrate · 45% — 'narrate' failed; retrying in the next run
 - **TEST (new voice, no music, no Shorts): Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick)** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **How Netflix Used AWS Cloud Infrastructure to Outgrow Amazon Video** — failed · narrate · 45% — Stopped at 'narrate': module 'torch.jit' has no attribute 'script'. Fix the cause and press Retry.
 - **How De Beers Created the Diamond Engagement Ring Illusion** — done · done · 100% — Finished — see the related-video step for each Short
@@ -22,9 +31,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **How Sega Beat Nintendo With Sonic Before Destroying Itself** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Sony Lost the Portable Music Crown to Apple's iPod** — done · done · 100% — Finished — see the related-video step for each Short
 - **What every push-up level says about your body (0 to 40+, norms, load and the firefighter heart study)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Thu 14:00 UTC
-- **THESE 5 exercises build more muscle than the popular versions (training at long muscle lengths)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Thu 14:00 UTC
 
 ## Last run log
 ```
-[2026-12-16T23:41:10+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-17T07:39:13+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
