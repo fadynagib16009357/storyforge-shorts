@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-17T15:07:31+00:00
+Updated: 2026-12-17T16:07:45+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -22,9 +22,9 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Thu 14:00 UTC
 - **How Sega Beat Nintendo With Sonic Before Destroying Itself** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Sony Lost the Portable Music Crown to Apple's iPod** — done · done · 100% — Finished — see the related-video step for each Short
-- **What every push-up level says about your body (0 to 40+, norms, load and the firefighter heart study)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Thu 14:00 UTC
+- **What every push-up level says about your body (0 to 40+, norms, load and the firefighter heart study)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Fri 14:00 UTC
 
 ## Last run log
 ```
-[2026-12-17T15:07:31+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-17T16:07:45+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
