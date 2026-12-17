@@ -344,7 +344,7 @@ def process_requests():
     for p in sorted(d.glob("*.json")) if d.exists() else []:
         try:
             req = json.loads(p.read_text())
-            if req.get("action") in ("set_private", "set_public") and state.paused_until("youtube"):
+            if req.get("action") in ("set_private", "set_public", "branding") and state.paused_until("youtube"):
                 handled.append(f"{p.name}: YouTube quota paused; kept for the next run")
                 continue  # needs the YouTube API: keep the request until the pause ends
             handled.append(handle_request(req))
@@ -502,6 +502,9 @@ def handle_request(req):
         return res
     if a == "set_private":  # take one channel's videos in one language off public view
         return make_private(str(req.get("channel", "")), str(req.get("language", "")), req.get("ids"))
+    if a == "branding":  # owner 2026-12-17: description, keywords, banner, name, old playlists hidden
+        from . import branding
+        return branding.apply(str(req.get("channel", "")))
     if a == "analytics":
         from . import discover
         discover.refresh_analytics(req.get("channel"))

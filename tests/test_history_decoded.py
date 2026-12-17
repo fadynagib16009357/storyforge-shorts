@@ -48,3 +48,68 @@ def test_descriptions_say_ai_reconstructions():
     sh = {"yt": {"hook_line": "Hook.", "hashtags": ["#Shorts"]}}
     assert "not historical photos" in jobs.short_description(job, sh, None)
     assert lang.s("ar", "about_history_docs")
+
+
+class _Exec:
+    def __init__(self, v):
+        self.v = v
+
+    def execute(self):
+        return self.v
+
+
+class _FakeYT:
+    def __init__(self, cid):
+        self.cid, self.updates, self.pl_updates, self.title = cid, [], [], "Money Mechanics"
+
+    def channels(self):
+        yt = self
+
+        class C:
+            def list(self, **k):
+                return _Exec({"items": [{"id": yt.cid, "snippet": {"title": yt.title},
+                                         "brandingSettings": {"channel": {"description": "old"}}}]})
+
+            def update(self, part, body):
+                yt.updates.append(body)
+                yt.title = body["brandingSettings"]["channel"].get("title", yt.title)
+                return _Exec({})
+        return C()
+
+    def channelBanners(self):
+        class B:
+            def insert(self, media_body):
+                return _Exec({"url": "https://banner/x"})
+        return B()
+
+    def playlists(self):
+        yt = self
+
+        class P:
+            def list(self, **k):
+                return _Exec({"items": [
+                    {"id": "P1", "snippet": {"title": "Company Origins"}, "status": {"privacyStatus": "public"}},
+                    {"id": "P2", "snippet": {"title": "History's Mysteries"}, "status": {"privacyStatus": "public"}}]})
+
+            def update(self, part, body):
+                yt.pl_updates.append(body)
+                return _Exec({})
+        return P()
+
+
+def test_branding_request(monkeypatch):
+    from storyforge import youtube
+    fake = _FakeYT("UCqzlj0m_r7MSnxF4XdxbqmQ")
+    monkeypatch.setattr(youtube, "client", lambda creds=None: fake)
+    jobs.write_request("branding", {"channel": "money-mechanics"})
+    out = jobs.process_requests()
+    assert "description and keywords updated" in out[0] and "banner uploaded" in out[0]
+    bs = fake.updates[-1]["brandingSettings"]
+    assert bs["channel"]["description"].startswith("History Decoded") and "history" in bs["channel"]["keywords"]
+    assert bs["image"]["bannerExternalUrl"] == "https://banner/x"
+    assert "name is now 'History Decoded'" in out[0]
+    assert [b["id"] for b in fake.pl_updates] == ["P1"] and fake.pl_updates[0]["status"]["privacyStatus"] == "private"
+    wrong = _FakeYT("UCother")
+    monkeypatch.setattr(youtube, "client", lambda creds=None: wrong)
+    from storyforge import branding
+    assert "different channel" in branding.apply("money-mechanics") and not wrong.updates

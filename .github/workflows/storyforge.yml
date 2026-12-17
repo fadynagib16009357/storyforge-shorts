@@ -8,7 +8,7 @@ on:
       action:
         description: "What to do"
         type: choice
-        options: [run, start, cancel, retry, publish, redo, schedule, analytics]
+        options: [run, start, cancel, retry, publish, redo, schedule, analytics, branding]
         default: run
       topic:
         description: "start: topic (e.g. The Story of Joseph)"
