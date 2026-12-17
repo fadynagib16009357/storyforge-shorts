@@ -18,28 +18,26 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-17T19:23:25+00:00",
- "status": "waiting",
- "stage": "render_long",
- "progress": 55,
- "detail": "Paused: not enough time left in this run for rendering the 9-minute video (~12 min). Continues automatically in the next run.",
+ "status": "running",
+ "stage": "images",
+ "progress": 18,
+ "detail": "Generating images: 8/65",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-17T19:23:25+00:00] job created for money-mechanics: auto (history_docs, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-17T19:27:24+00:00] topic chosen automatically: How the Tacoma Narrows Bridge Collapsed from Gentle Aerodynamic Winds",
-  "[2026-12-17T19:50:30+00:00] plan ready: 'Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze', 6 chapters, 74 scenes, 1343 words, 2 Shorts",
-  "[2026-12-17T19:52:45+00:00] 71 images ready",
-  "[2026-12-17T20:00:12+00:00] narration: 9.4 min at speed 1.00, 1343 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-17T20:03:05+00:00] plan ready: 'Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze', 6 chapters, 71 scenes, 1317 words, 2 Shorts"
  ],
  "assets": {
   "shorts": [],
-  "work": "897582404"
+  "work": "897594525"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-17T20:02:03+00:00",
+ "updated": "2026-12-17T20:03:24+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Flaw That Tore Down the Tacoma Narrows Bridge",
@@ -326,7 +324,7 @@
       "sfx": "none"
      },
      {
-      "text": "Early designs evolved from the 18-meter Annonay span to Geneva's 40-meter bridge, reaching 109 meters at Fairmount and 137 at Union Bridge.",
+      "text": "Early designs evolved from the Annonay span to Geneva's bridge, reaching 109 meters at Fairmount and 137 at Union Bridge.",
       "scripture": "",
       "intro": "",
       "visual": "A horizontal bar chart displaying span lengths of early nineteenth-century suspension bridges in meters., Clean archival backdrop, subtle technical grid lines., centered chart display",
@@ -904,138 +902,106 @@
     "title": "The Legacy in the Wind",
     "scenes": [
      {
-      "text": "The twisted wreckage resting in Puget Sound forced a fundamental reckoning across the entire field of civil engineering.",
-      "scripture": "",
+      "text": "Galloping Gertie fell in November 1940, but its violent collapse reshaped engineering forever. Nothing would ever be built the same way again.",
       "intro": "",
-      "visual": "Tangled steel cables and fractured roadway sections resting half-submerged in turbulent dark water, viewed from the rugged shoreline., Cold coastal shoreline, overcast morning sky, choppy saltwater, Wide establishing shot",
-      "environment": "Cold coastal shoreline, overcast morning sky, choppy saltwater",
-      "composition": "Wide establishing shot",
-      "chars": [],
-      "camera": "pan_right",
-      "delivery": "calm",
-      "sfx": "drone"
-     },
-     {
-      "text": "For over a century, since modern suspension spans emerged in the early nineteenth century, designers had focused primarily on dead load and live weight.",
       "scripture": "",
-      "intro": "",
-      "visual": "A historical drafting desk strewn with aged structural diagrams of nineteenth-century iron bridges beside compasses and calipers under soft lamplight., Vintage drafting room, quiet archival ambiance, dim interior lighting, Close-up",
-      "environment": "Vintage drafting room, quiet archival ambiance, dim interior lighting",
-      "composition": "Close-up",
-      "chars": [],
-      "camera": "drift_left",
-      "delivery": "calm",
-      "sfx": "none"
-     },
-     {
-      "text": "Never again could engineers calculate a long suspension span as merely a static highway anchored against downward gravity alone.",
-      "scripture": "",
-      "intro": "",
-      "visual": "A large blueprint displaying tension calculations, cable anchor details, and stress vectors illuminated under a single downward spotlight., Dim engineering office, interior, late afternoon light through blinds, Close-up",
-      "environment": "Dim engineering office, interior, late afternoon light through blinds",
-      "composition": "Close-up",
-      "chars": [],
-      "camera": "pull_out",
-      "delivery": "calm",
-      "sfx": "none"
-     },
-     {
-      "text": "The solid plate girders that caught the wind like sails were permanently abandoned on major long-span suspension crossings.",
-      "scripture": "",
-      "intro": "",
-      "visual": "A heavy solid steel plate girder sitting discarded in an industrial yard surrounded by rusted iron beams., Overcast shipyard, industrial yard, cold daylight, Low angle",
-      "environment": "Overcast shipyard, industrial yard, cold daylight",
-      "composition": "Low angle",
+      "visual": "A wide shot of a modern wind tunnel facility interior, with metal testing apparatus under dramatic studio lighting, seen from a distance., Modern laboratory, indoor, calm, clean., wide establishing shot",
+      "environment": "Modern laboratory, indoor, calm, clean.",
+      "composition": "wide establishing shot",
       "chars": [],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "wind"
+      "sfx": "none"
      },
      {
-      "text": "In their place, builders returned to deep, open-web stiffening trusswork that allowed fierce coastal gales to pass harmlessly straight through.",
-      "scripture": "",
+      "text": "Wind tunnel testing became mandatory for all future long-span bridges. Engineers had to understand aerodynamic forces before laying a single stone.",
       "intro": "",
-      "visual": "A newly fabricated open steel truss assembly with cross-bracing framing an open expanse of grey sky., Construction site over a broad waterway, brisk daylight, Wide establishing shot",
-      "environment": "Construction site over a broad waterway, brisk daylight",
-      "composition": "Wide establishing shot",
+      "scripture": "",
+      "visual": "A silhouette of a design engineer examining blueprints near a large industrial wind tunnel fan, viewed from behind., Engineering laboratory, daytime, bright artificial lights., over-the-shoulder",
+      "environment": "Engineering laboratory, daytime, bright artificial lights.",
+      "composition": "over-the-shoulder",
+      "chars": [
+       "engineer"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "drone"
+     },
+     {
+      "text": "Solid shallow plate girders were permanently abandoned. They invited disaster by catching the wind instead of letting it pass cleanly through.",
+      "intro": "",
+      "scripture": "",
+      "visual": "Close-up of metal trusswork models mounted on a testing platform inside a wind tunnel., Testing facility, indoor, shadows and highlights., close-up",
+      "environment": "Testing facility, indoor, shadows and highlights.",
+      "composition": "close-up",
       "chars": [],
-      "camera": "tilt_up",
-      "delivery": "calm",
+      "camera": "pan_right",
+      "delivery": "tense",
       "sfx": "wind"
      },
      {
-      "text": "Aerodynamic wind tunnel testing, once dismissed as an unnecessary expense, quickly became a mandatory safeguard for every subsequent design.",
-      "scripture": "",
+      "text": "Instead, designers turned to open trusswork and aerodynamic fairings. These allowed air currents to flow above and below the deck without creating deadly lift.",
       "intro": "",
-      "visual": "The silhouette of an engineer in a wool suit and dark fedora observing an illuminated scale model bridge inside an aerodynamic test tunnel., 1940s aeronautical research laboratory, low artificial lighting, Over-the-shoulder",
-      "environment": "1940s aeronautical research laboratory, low artificial lighting",
-      "composition": "Over-the-shoulder",
+      "scripture": "",
+      "visual": "A silhouette of the design engineer sketching bridge cross-sections on a drafting board, seen from behind., Architectural studio, dim lighting, drafting tools on desk., over-the-shoulder",
+      "environment": "Architectural studio, dim lighting, drafting tools on desk.",
+      "composition": "over-the-shoulder",
       "chars": [
        "engineer"
       ],
       "camera": "push_in",
       "delivery": "calm",
-      "sfx": "drone"
-     },
-     {
-      "text": "Engineers analyzed dynamic wind currents, developing streamlined fairings and slotted roadway decks to neutralize violent aerodynamic forces.",
-      "scripture": "",
-      "intro": "",
-      "visual": "A brass scale-model bridge deck with tapered aerodynamic edge fairings mounted on delicate balance arms., Laboratory test bench, focused directional lighting, Close-up",
-      "environment": "Laboratory test bench, focused directional lighting",
-      "composition": "Close-up",
-      "chars": [],
-      "camera": "drift_right",
-      "delivery": "calm",
       "sfx": "none"
      },
      {
-      "text": "When a replacement bridge finally opened across the Tacoma Narrows, it featured deep trusses, wider lanes, and open-grate center vents.",
-      "scripture": "",
+      "text": "Every massive suspension bridge built today carries the invisible DNA of the Tacoma Narrows failure in its steel cables and stiffened decks.",
       "intro": "",
-      "visual": "A sturdy modern suspension bridge with deep trusswork spanning the wide tidal strait under bright daylight., Puget Sound channel, brisk clear afternoon, Wide establishing shot",
-      "environment": "Puget Sound channel, brisk clear afternoon",
-      "composition": "Wide establishing shot",
+      "scripture": "",
+      "visual": "Wide angle shot of a modern suspension bridge spanning a wide river under an overcast sky, viewed from afar., River valley, daytime, overcast, windy., wide establishing shot",
+      "environment": "River valley, daytime, overcast, windy.",
+      "composition": "wide establishing shot",
       "chars": [],
-      "camera": "pull_out",
+      "camera": "pan_left",
       "delivery": "warm",
-      "sfx": "none"
-     },
-     {
-      "text": "The catastrophe proved that monumental engineering must never compromise aerodynamic stability for the sake of slender aesthetic ambition.",
-      "scripture": "",
-      "intro": "",
-      "visual": "Massive suspension bridge cables vanishing into the distance above a vast body of water at dusk., High above the sound, twilight sky with distant coastal hills, Low angle",
-      "environment": "High above the sound, twilight sky with distant coastal hills",
-      "composition": "Low angle",
-      "chars": [],
-      "camera": "drift_left",
-      "delivery": "calm",
-      "sfx": "drone"
-     },
-     {
-      "text": "As modern crossings stretch across ever-wider waters, how should engineers balance breathtaking elegance with the unyielding laws of physics?",
-      "scripture": "",
-      "intro": "",
-      "visual": "A lone figure in a dark trench coat standing on a coastal overlook, looking out across the expanse of a suspension bridge., Grassy bluff overlooking the strait, windy late afternoon, Wide establishing shot",
-      "environment": "Grassy bluff overlooking the strait, windy late afternoon",
-      "composition": "Wide establishing shot",
-      "chars": [],
-      "camera": "push_in",
-      "delivery": "intrigue",
       "sfx": "wind"
      },
      {
-      "text": "Subscribe for more history.",
-      "scripture": "",
+      "text": "We demand that our architecture is both breathtakingly elegant and utterly secure against the invisible fury of the wind.",
       "intro": "",
-      "visual": "A dramatic panoramic view of the suspension bridge towers glowing softly against the fading evening horizon., Deep blue hour twilight over calm waters, Wide establishing shot",
-      "environment": "Deep blue hour twilight over calm waters",
-      "composition": "Wide establishing shot",
+      "scripture": "",
+      "visual": "A distant silhouette of a traveler walking across a high suspension bridge deck, framed against a pale sky., Bridge deck, daytime, open air., wide shot",
+      "environment": "Bridge deck, daytime, open air.",
+      "composition": "wide shot",
+      "chars": [
+       "motorist"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "How do we balance the desire for aesthetic beauty with the absolute demand for structural safety in modern engineering?",
+      "intro": "",
+      "scripture": "",
+      "visual": "A graphic showing structural blueprints of suspension cables and steel deck reinforcement against a dark grid., Studio graphic backdrop, minimalist, clean., centered",
+      "environment": "Studio graphic backdrop, minimalist, clean.",
+      "composition": "centered",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "chime"
+     },
+     {
+      "text": "Let us know your thoughts in the comments below. And if you want to uncover more stories of historical engineering, subscribe for more history.",
+      "intro": "",
+      "scripture": "",
+      "visual": "A cinematic establishing shot of a classic suspension bridge tower standing tall against a fading sunset., River crossing, evening, warm sunset light., wide establishing shot",
+      "environment": "River crossing, evening, warm sunset light.",
+      "composition": "wide establishing shot",
       "chars": [],
       "camera": "pull_out",
       "delivery": "warm",
-      "sfx": "chime"
+      "sfx": "none"
      }
     ]
    }
@@ -1066,21 +1032,23 @@
   "research_text": "### Suspension bridge\nA suspension bridge is a type of bridge in which the deck is hung below suspension cables on vertical suspenders. The first modern examples of this type of bridge were built in the early 19th century. Simple suspension bridges, which lack vertical suspenders, have a long history in many mountainous regions worldwide.\nBesides the bridge type most commonly called suspension bridges, covered in this article, there are other types of suspension bridges. The type covered here has cables suspended between towers, with vertical suspender cables that transfer the live and dead loads of the deck below, upon which traffic crosses. This arrangement allows the deck to be level or to arc upward for additional clearance. Like other suspension bridge types, this type often is constructed without the use of falsework.\nThe suspension cables must be anchored at each end of the bridge, since any load applied to the bridge is transformed into tension in these main cables. The main cables continue beyond the pillars to deck-level supports, and further continue to connections with anchors in the ground. The roadway is supported by vertical suspender cables or rods, called hangers. In some circumstances, the towers may sit on a bluff or canyon edge where the road may proceed directly to the main span. Otherwise, the bridge will typically have two smaller spans, running between either pair of pillars and the highway, which may be supported by suspender cables or their own trusswork. In cases where trusswork supports the spans, there will be very little arc in the outboard main cables.\n\n== History ==\n\nThe earliest suspension bridges were ropes slung across a chasm, with a deck possibly at the same level or hung below the ropes such that the rope had a catenary shape.\n\n=== Precursors ===\n\nThe Tibetan siddha and bridge-builder Thangtong Gyalpo originated the use of iron chains in his version of simple suspension bridges. In 1433, Gyalpo built eight bridges in eastern Bhutan. The last surviving chain-linked bridge of Gyalpo's was the Thangtong Gyalpo Bridge in Duksum en route to Trashi Yangtse, which was finally washed away in 2004. Gyalpo's iron chain bridges did not include a suspended-deck bridge, which is the standard on all modern suspension bridges today. Instead, both the railing and the walking layer of Gyalpo's bridges used wires. The stress points that carried the screed were reinforced by the iron chains. Before the use of iron chains it is thought that Gyalpo used ropes from twisted willows or yak skins. He may have also used tightly bound cloth.\nThe Inca used rope bridges, documented as early as 1615. It is not known when they were first made. Queshuachaca is considered the last remaining Inca rope bridge and is rebuilt annually.\n\n=== Chain bridges ===\n\nThe first iron chain suspension bridge in the Western world was the Jacob's Creek Bridge (1801) in Westmoreland County, Pennsylvania, designed by inventor James Finley. Finley's bridge was the first to incorporate all of the necessary components of a modern suspension bridge, including a suspended deck which hung by trusses. Finley patented his design in 1808, and published it in the Philadelphia journal, The Port Folio, in 1810.\nEarly British chain bridges included the Dryburgh Abbey Bridge (1817) and 137 m Union Bridge (1820), with spans rapidly increasing to 176 m with the Menai Bridge (1826), \"the first important modern suspension bridge\". The first chain bridge on the German speaking territories was the Chain Bridge in Nuremberg. The Sagar Iron Suspension Bridge with a 200 feet span (also termed Beose Bridge) was constructed near Sagar, India during 1828–1830 by Duncan Presgrave, Mint and Assay Master. The Clifton Suspension Bridge (designed in 1831, completed in 1864 with a 214 m central span), is similar to the Sagar bridge. It is one of the longest of the parabolic arc chain type. The current Marlow suspension bridge was designed by William Tierney Clark and was built between 1829 and 1832, replacing a wooden bridge further downstream which collapsed in 1828. It is the only suspension bridge across the non-tidal Thames. The Széchenyi Chain Bridge, (designed in 1840, opened in 1849), spanning the River Danube in Budapest, was also designed by William Clark and it is a larger-scale version of Marlow Bridge.\nOne variation is the Thornewill and Warham's Ferry Bridge in Burton-on-Trent, Staffordshire (1889), where the chains are not attached to abutments as is usual, but instead are attached to the main girders, which are thus in compression. Here, the chains are made from flat wrought iron plates, eight inches (203 mm) wide by an inch and a half (38 mm) thick, rivetted together.\n\n=== Wire-cable ===\n The first wire-cable suspension bridge was the Spider Bridge at Falls of Schuylkill (1816), a modest and temporary footbridge built following the collapse of James Finley's nearby Chain Bridge at Falls of Schuylkill (1808). The footbridge's span was 124 m, although its deck was only 0.45 m wide.\n\nDevelopment of wire-cable suspension bridges dates to the temporary simple suspension bridge at Annonay built by Marc Seguin and his brothers in 1822. It spanned only 18 m. The first permanent wire cable suspension bridge was Guillaume Henri Dufour's Saint Antoine Bridge in Geneva of 1823, with two 40 m spans. The first with cables assembled in mid-air in the modern method was Joseph Chaley's Grand Pont Suspendu in Fribourg, in 1834.\nIn the United States, the first major wire-cable suspension bridge was the Wire Bridge at Fairmount in Philadelphia, Pennsylvania. Designed by Charles Ellet Jr. and completed in 1842, it had a span of 109 m. Ellet's Niagara Falls suspension bridge (1847–48) was abandoned before completion. It was used as scaffolding for John A. Roebling's double decker railroad and carriage bridge (1855).\nThe Otto Beit Bridge (1938–1939) was the first modern suspension bridge outside the United States built with parallel wire cables.\n\n== Structure ==\n\n=== Bridge main components ===\n\nTwo towers/pillars, two suspension cables, four suspension cable anchors, multiple suspender cables, the bridge deck.\n\n=== Structural analysis ===\n\nThe main cables of a suspension bridge will form a catenary when hanging under their own weight only. When supporting the deck, the cables will instead form a parabola, assuming the weight of the cables is small compared to the weight of the deck. One can see the shape from the constant increase of the gradient of the cable with linear (deck) distance, this increase in gradient at each connection with the deck providing a net upward support force. Combined with the relatively simple constraints placed upon the actual deck, that makes the suspension bridge much simpler to design and analyze than a cable-stayed bridge in which the deck is in compression.\n\n=== Comparison with cable-stayed bridge ===\nCable-stayed bridges and suspension bridges may appear to be similar, but are quite different in principle and in their construction.\nIn suspension bridges, large main cables (normally two) hang between the towers and are anchored at each end to the ground. The main cables, which are free to move on bearings in the towers, bear the load of the bridge deck. Before the deck is installed, the cables are under tension from their own weight. Along the main cables smaller cables or rods connect to the bridge deck, which is lifted in sections. As this is done, the tension in the cables increases, as it does with the live load of traffic crossing the bridge. The tension on the main cables is transferred to the ground at the anchorages and by downwards compression on the towers.\n\nIn cable-stayed bridges, the towers are the primary load-bearing structures that transmit the bridge loads to the ground. A cantilever approach is often used to support the bridge deck near the towers, but lengths further from them are supported by cables running directly to the towers. By design, all static horizontal forces of the cable-stayed bridge are balanced so that the supporting towers do not tend to tilt or slide and so must only resist horizontal forces from the live loads.\n\n=== Advantages ===\n\nLonger main spans are more achievable than with any other type of bridge.\nLess material may be required than other bridge types, even at spans they can achieve, leading to a reduced construction cost.\nExcept for installation of the initial temporary cables, little or no access from below is required during construction and so a waterway can remain open while the bridge is built above.\nThey may be better able to withstand earthquake movements than heavier and more rigid bridges.\nBridge decks can have deck sections replaced in order to widen traffic lanes for larger vehicles or add additional width for separated cycling/pedestrian paths.\n\n=== Disadvantages ===\nConsiderable stiffness or aerodynamic profiling may be required to prevent the bridge deck from vibrating under high winds.\nThe relatively low deck sti",
   "format": "documentary",
   "review": {
-   "score": 10,
-   "applied": 0,
-   "problems": []
+   "score": 9,
+   "applied": 1,
+   "problems": [
+    "Metrics mixed up or not in typical style"
+   ]
   },
   "shorts": [
    {
     "n": 1,
-    "angle": "Five hundred years before modern engineers built suspension bridges, a Tibetan monk was forging them out of iron chains.",
+    "angle": "Five centuries before modern suspension bridges, Tibetan builder Thangtong Gyalpo was forging iron chain bridges in 1433.",
     "scenes": [
      {
-      "text": "Five hundred years before modern suspension bridges, a Buddhist monk was forging them.",
+      "text": "Five hundred years before modern engineers, a Buddhist monk forged iron bridges.",
       "scripture": "",
       "intro": "",
-      "image_from": null,
-      "visual": "Cinematic wide shot of a deep mountain gorge shrouded in mist, with a primitive iron chain bridge spanning the abyss.",
+      "image_from": 27,
+      "visual": "Cinematic wide shot of a dark iron chain bridge stretching across a steep mountain gorge in mist.",
       "chars": [],
       "camera": "push_in",
       "sfx": "wind",
@@ -1088,47 +1056,47 @@
       "beat": "hook",
       "emphasis": [
        "Buddhist monk",
-       "forging them"
+       "iron bridges"
       ]
      },
      {
-      "text": "In fourteen thirty-three, the Tibetan builder Thangtong Gyalpo took a revolutionary leap.",
+      "text": "In 1433, Tibetan builder Thangtong Gyalpo made a revolutionary engineering leap.",
       "scripture": "",
       "intro": "",
       "image_from": 27,
-      "visual": "",
+      "visual": "Close-up of heavy hand-forged iron links resting on dark stone.",
       "chars": [],
-      "camera": "pan_left",
+      "camera": "pan_right",
       "sfx": "none",
       "delivery": "calm",
       "beat": "build",
       "emphasis": [
-       "fourteen thirty-three",
-       "revolutionary leap"
+       "Thangtong Gyalpo",
+       "revolutionary"
       ]
      },
      {
-      "text": "He forged heavy iron links by hand to span treacherous river chasms.",
+      "text": "He linked heavy iron chains across deep river chasms.",
       "scripture": "",
       "intro": "",
-      "image_from": null,
-      "visual": "Close-up of heavy, hand-forged iron chain links glowing faintly in a dark forge, struck by a hammer in silhouette.",
+      "image_from": 27,
+      "visual": "Distant silhouette of a figure inspecting anchor chains bolted into a cliff face.",
       "chars": [],
-      "camera": "drift_right",
-      "sfx": "boom",
+      "camera": "drift_left",
+      "sfx": "creak",
       "delivery": "tense",
       "beat": "build",
       "emphasis": [
-       "heavy iron links",
-       "hand"
+       "iron chains",
+       "chasms"
       ]
      },
      {
-      "text": "Yet Gyalpo's historic bridges lacked a suspended road deck for travelers.",
+      "text": "Yet Gyalpo's historic spans lacked a suspended road deck.",
       "scripture": "",
       "intro": "",
       "image_from": 28,
-      "visual": "",
+      "visual": "A narrow iron chain path hanging over rushing water, viewed from a distance.",
       "chars": [],
       "camera": "pull_out",
       "sfx": "wind",
@@ -1136,53 +1104,85 @@
       "beat": "twist",
       "emphasis": [
        "lacked",
-       "suspended road deck"
+       "road deck"
       ]
      },
      {
-      "text": "Brave villagers walked directly upon the swaying chains above rushing waters.",
+      "text": "Travelers walked directly upon the exposed metal links.",
       "scripture": "",
       "intro": "",
-      "image_from": null,
-      "visual": "Silhouette of a traveler walking cautiously across a stark iron chain bridge high above a churning river.",
+      "image_from": 28,
+      "visual": "A lone silhouette walking carefully across a high suspended chain.",
       "chars": [],
-      "camera": "drift_left",
-      "sfx": "drone",
+      "camera": "pan_left",
+      "sfx": "footsteps",
       "delivery": "tense",
       "beat": "build",
       "emphasis": [
-       "swaying chains",
-       "rushing waters"
+       "directly",
+       "exposed"
       ]
      },
      {
-      "text": "It took centuries more for engineers to add a flat floor beneath the cables.",
+      "text": "True vehicles required a level floor held beneath the cables.",
       "scripture": "",
       "intro": "",
       "image_from": 29,
-      "visual": "",
+      "visual": "Technical view of parallel suspension cables with vertical hangers dropping down.",
       "chars": [],
       "camera": "push_in",
       "sfx": "none",
       "delivery": "calm",
       "beat": "build",
       "emphasis": [
-       "flat floor",
-       "beneath the cables"
+       "level floor",
+       "beneath"
       ]
      },
      {
-      "text": "The full video is on the channel.",
+      "text": "That breakthrough arrived centuries later in America.",
       "scripture": "",
       "intro": "",
-      "image_from": null,
-      "visual": "Cinematic sunset view of a majestic modern suspension bridge spanning a wide expanse of water.",
+      "image_from": 30,
+      "visual": "Early nineteenth-century wooden and iron bridge design drawing on aged parchment.",
       "chars": [],
-      "camera": "pull_out",
-      "sfx": "chime",
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "intrigue",
+      "beat": "build",
+      "emphasis": [
+       "breakthrough",
+       "America"
+      ]
+     },
+     {
+      "text": "Every massive suspension bridge today carries this ancient heritage.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 67,
+      "visual": "A modern suspension bridge tower vanishing upward into thick clouds.",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "drone",
       "delivery": "warm",
       "beat": "end",
       "emphasis": [
+       "ancient heritage"
+      ]
+     },
+     {
+      "text": "Subscribe for more history. The full video is on the channel.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 67,
+      "visual": "Cinematic wide shot of suspension bridge cables sweeping into a dark anchorage.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "Subscribe",
        "full video"
       ]
      }
@@ -1190,56 +1190,51 @@
     "yt": {
      "titles": [
       "The Monk Who Built Iron Bridges in 1433",
-      "How a Tibetan Monk Invented Suspension Bridges",
-      "The Forgotten History of Iron Chain Bridges"
+      "How Tibetans Forged Bridges 500 Years Ago",
+      "The Origins of the Suspension Bridge"
      ],
      "best": 0,
-     "hook_line": "Before modern engineering, a monk forged bridges from iron chains.",
-     "screen_hook": "The Monk Who Built Bridges in 1433",
+     "hook_line": "Five hundred years before modern engineers, a Buddhist monk was forging iron bridges.",
+     "screen_hook": "The Monk Who Forged Iron Bridges",
      "hashtags": [
       "#Shorts",
       "#History",
       "#Engineering",
-      "#Architecture"
+      "#Tibet"
      ],
      "title": "The Monk Who Built Iron Bridges in 1433"
     },
-    "img_keys": [
-     0,
-     2,
-     4,
-     6
-    ]
+    "img_keys": []
    },
    {
     "n": 2,
-    "angle": "Explain why cable‑stayed bridges avoid massive ground anchors by balancing forces at the tower.",
+    "angle": "Cable‑stayed bridges achieve self‑balancing stability, eliminating the need for massive ground anchors.",
     "scenes": [
      {
-      "text": "Cable‑stayed bridges stay upright without buried concrete anchors.",
+      "text": "Cable‑stayed bridges stay upright without miles of buried concrete.",
       "scripture": "",
       "intro": "",
       "image_from": null,
-      "visual": "A sleek cable‑stayed bridge crossing a misty valley, towers rising, cables fanning, seen from a low angle in soft morning light.",
+      "visual": "A sleek, modern cable‑stayed bridge silhouetted against a bright sky, towers and fanned cables clearly visible, no obvious anchor blocks on the shoreline.",
       "chars": [],
-      "camera": "tilt_up",
-      "sfx": "wind",
+      "camera": "drift_left",
+      "sfx": "whoosh",
       "delivery": "intrigue",
       "beat": "hook",
       "emphasis": [
        "Cable‑stayed",
-       "anchors"
+       "buried concrete"
       ]
      },
      {
-      "text": "Suspension bridges tie their cables into massive anchor blocks.",
+      "text": "Suspension bridges use massive anchor blocks to hold tension.",
       "scripture": "",
       "intro": "",
-      "image_from": 18,
+      "image_from": 39,
       "visual": "",
       "chars": [],
-      "camera": "push_in",
-      "sfx": "none",
+      "camera": "pan_right",
+      "sfx": "boom",
       "delivery": "calm",
       "beat": "build",
       "emphasis": [
@@ -1248,142 +1243,135 @@
       ]
      },
      {
-      "text": "Those anchors can weigh millions of tons of concrete and steel.",
-      "scripture": "",
-      "intro": "",
-      "image_from": 18,
-      "visual": "",
-      "chars": [],
-      "camera": "pull_out",
-      "sfx": "creak",
-      "delivery": "calm",
-      "beat": "build",
-      "emphasis": [
-       "millions",
-       "tons"
-      ]
-     },
-     {
-      "text": "Cable‑stayed towers act as both support and counterweight.",
+      "text": "Cable‑stayed towers act as both pier and counterweight.",
       "scripture": "",
       "intro": "",
       "image_from": null,
-      "visual": "Side view of a cable‑stayed bridge, focus on the central tower where cables meet, rendered in crisp daylight, no ground anchors visible.",
+      "visual": "Close‑up of a cable‑stayed tower, cables fanning down to the deck, the tower appearing to bear its own load.",
       "chars": [],
       "camera": "drift_left",
-      "sfx": "whoosh",
-      "delivery": "calm",
-      "beat": "build",
-      "emphasis": [
-       "support",
-       "counterweight"
-      ]
-     },
-     {
-      "text": "Each deck cable pulls down while the tower pushes up.",
-      "scripture": "",
-      "intro": "",
-      "image_from": null,
-      "visual": "Close‑up of a single cable attached to the deck and the tower, arrows illustrating downward pull and upward push, against a clear sky.",
-      "chars": [],
-      "camera": "push_in",
-      "sfx": "tick",
-      "delivery": "calm",
-      "beat": "build",
-      "emphasis": [
-       "pulls down",
-       "pushes up"
-      ]
-     },
-     {
-      "text": "The forces meet at the tower apex, balancing without earth.",
-      "scripture": "",
-      "intro": "",
-      "image_from": null,
-      "visual": "Illustrated diagram overlay on a real bridge, showing tension lines converging at the tower top, equilibrium symbols, ground hidden.",
-      "chars": [],
-      "camera": "tilt_up",
       "sfx": "none",
       "delivery": "calm",
       "beat": "build",
       "emphasis": [
-       "forces",
-       "balancing"
+       "tower",
+       "counterweight"
       ]
      },
      {
-      "text": "No need for sprawling anchor foundations, saving cost and land.",
+      "text": "Each deck cable pulls the tower down while lifting the roadway.",
       "scripture": "",
       "intro": "",
       "image_from": null,
-      "visual": "Construction site showing cleared land, no massive concrete blocks, just tower foundations, with cost icons floating.",
+      "visual": "Illustrative view of a single cable under tension, arrow showing pull on tower and upward force on deck.",
       "chars": [],
-      "camera": "pan_right",
-      "sfx": "chime",
+      "camera": "tilt_up",
+      "sfx": "whoosh",
       "delivery": "warm",
       "beat": "build",
       "emphasis": [
-       "saving cost",
-       "land"
+       "pull",
+       "lifting"
       ]
      },
      {
-      "text": "This self‑balancing design also reduces seismic vulnerability.",
+      "text": "The forces close in the tower, needing only a shallow foundation.",
       "scripture": "",
       "intro": "",
       "image_from": null,
-      "visual": "Cable‑stayed bridge during a stylized earthquake wave, bridge remains steady while surrounding buildings sway.",
+      "visual": "Cross‑section of a tower base showing a shallow concrete footing embedded in earth, no deep anchor blocks.",
       "chars": [],
-      "camera": "drift_right",
-      "sfx": "riser",
-      "delivery": "urgent",
-      "beat": "twist",
+      "camera": "pan_down",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
       "emphasis": [
-       "self‑balancing",
-       "seismic"
+       "shallow foundation"
       ]
      },
      {
-      "text": "Discover the lessons that saved modern bridges. The full video is on the channel.",
+      "text": "No long horizontal cables means no need for giant ground anchors.",
       "scripture": "",
       "intro": "",
-      "image_from": 0,
+      "image_from": null,
+      "visual": "Side view comparing a suspension bridge with massive anchor blocks to a cable‑stayed bridge lacking them.",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "whoosh",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "ground anchors"
+      ]
+     },
+     {
+      "text": "This design cuts cost, construction time, and environmental impact.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Construction cranes installing deck sections on a cable‑stayed bridge, showing rapid progress.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "riser",
+      "delivery": "soft",
+      "beat": "build",
+      "emphasis": [
+       "cost",
+       "time"
+      ]
+     },
+     {
+      "text": "But the deck must stay stiff; otherwise wind can still twist it.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 11,
       "visual": "",
       "chars": [],
-      "camera": "pull_out",
-      "sfx": "boom",
-      "delivery": "urgent",
-      "beat": "end",
+      "camera": "drift_right",
+      "sfx": "wind",
+      "delivery": "tense",
+      "beat": "twist",
       "emphasis": [
-       "full video"
+       "wind",
+       "twist"
       ]
+     },
+     {
+      "text": "The full video is on the channel.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Fade to a dark silhouette of the same cable‑stayed bridge, lights dimming.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "chime",
+      "delivery": "soft",
+      "beat": "end",
+      "emphasis": []
      }
     ],
     "yt": {
      "titles": [
-      "Why Cable‑Stayed Bridges Need No Anchor Blocks",
-      "The Secret Behind Self‑Balancing Bridges",
-      "No Concrete Anchors? Cable‑Stays Explained"
+      "Why Cable‑Stayed Bridges Skip Giant Anchors",
+      "The Secret Behind Anchor‑Free Bridge Design",
+      "How Cable‑Stays Balance Themselves"
      ],
      "best": 0,
-     "hook_line": "Cable‑stayed bridges stay upright without buried concrete anchors.",
-     "screen_hook": "No Anchors Needed!",
+     "hook_line": "Cable‑stayed bridges stay upright without miles of buried concrete.",
+     "screen_hook": "No Massive Anchors Needed",
      "hashtags": [
       "#Shorts",
       "#Engineering",
       "#Bridges",
-      "#CableStayed",
-      "#Design"
+      "#CableStayed"
      ],
-     "title": "Why Cable‑Stayed Bridges Need No Anchor Blocks"
+     "title": "Why Cable‑Stayed Bridges Skip Giant Anchors"
     },
     "img_keys": [
      0,
      3,
-     4,
      5,
-     6,
-     7
+     8
     ]
    }
   ],
@@ -1394,25 +1382,23 @@
     "How Aerodynamics Destroyed the Tacoma Narrows Bridge"
    ],
    "best": 0,
-   "why_best": "It clearly highlights the surprising core paradox of the disaster—that a gentle breeze brought down a massive bridge—without using misleading clickbait.",
-   "description_intro": "Discover how a modern engineering marvel tore itself apart in 1940 under moderate winds. We explore the fatal aerodynamic blind spot that changed bridge design forever.",
+   "why_best": "It immediately highlights the surprising paradox of a bridge falling in a gentle breeze without using misleading clickbait.",
+   "description_intro": "Discover how a modern engineering marvel was torn apart by unexpected aerodynamic forces in 1940. Learn the critical design flaws that led to the collapse of Galloping Gertie and changed bridge building forever.",
    "hashtags": [
     "#EngineeringFailures",
     "#TacomaNarrows",
-    "#BridgeCollapse"
+    "#History"
    ],
    "tags": [
     "Tacoma Narrows Bridge",
     "Galloping Gertie",
+    "bridge collapse",
     "engineering failure",
-    "suspension bridge history",
-    "1940 bridge collapse",
+    "1940 bridge disaster",
+    "suspension bridge design",
     "aerodynamic instability",
-    "bridge design flaws",
-    "disasters that changed history",
-    "Leon Moisseiff",
-    "history",
     "history documentary",
+    "history",
     "history mysteries",
     "historical disasters",
     "unsolved mysteries",
@@ -1420,7 +1406,7 @@
     "history explained",
     "what really happened"
    ],
-   "pinned_comment": "What modern engineering marvel do you think we take for granted today? Let us know your thoughts below!",
+   "pinned_comment": "Have you ever seen a structure react to wind quite like Galloping Gertie? Let us know what you think in the comments below!",
    "playlist": "Engineering Failures",
    "title": "Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze"
   },
@@ -1438,54 +1424,54 @@
    2,
    3,
    4,
-   4,
-   6,
+   5,
+   5,
    7,
    8,
    9,
-   9,
+   10,
    11,
-   12,
+   11,
    13,
    14,
-   14,
+   15,
    16,
    17,
    18,
-   19,
+   18,
    20,
    21,
    22,
    23,
    24,
-   25,
-   25,
+   24,
+   26,
    27,
    28,
    29,
    30,
-   30,
-   32,
+   31,
+   31,
    33,
    34,
    35,
-   35,
+   36,
    37,
-   38,
+   37,
    39,
    40,
    41,
-   41,
+   42,
    43,
    44,
-   45,
+   44,
    46,
-   46,
+   47,
    48,
    49,
    50,
-   51,
-   51,
+   50,
+   52,
    53,
    54,
    55,
@@ -1496,22 +1482,14 @@
    60,
    61,
    62,
-   62,
-   64,
+   63,
+   63,
    65,
    66,
    67,
-   67,
-   69,
-   70,
-   70,
-   70,
-   73
-  ],
-  "chart_imgs": [
-   "long_021.jpg",
-   "long_033.jpg"
+   68,
+   68,
+   70
   ]
- },
- "tts_engine": "edge"
+ }
 }
