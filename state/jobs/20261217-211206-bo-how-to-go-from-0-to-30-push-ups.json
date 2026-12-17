@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-17T21:12:06+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-17T21:12:11+00:00] using the hand-written production plan 'How to Go From 0 to 30 Push-Ups: The Complete Guide' (seed)",
   "[2026-12-17T21:12:11+00:00] plan ready: 'How to Go From 0 to 30 Push-Ups: The Complete Guide', 12 chapters, 63 scenes, 1468 words, 2 Shorts",
   "[2026-12-17T21:12:21+00:00] 82 images ready",
-  "[2026-12-17T21:18:54+00:00] narration: 8.3 min at speed 1.00, 1468 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-17T21:18:54+00:00] narration: 8.3 min at speed 1.00, 1468 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-17T21:27:27+00:00] long video rendered in 472s: 1920x1080, 8.3 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "897882264"
+  "work": "897913435",
+  "long": {
+   "file": "20261217-211206-bo-how-to-go-from-0-to-30-push-ups-long.mp4",
+   "asset": "897912352",
+   "sha256": "f5b52efbb0c7917c27a9f766e351c19ce752e3521f41fdff3d615eb4c7c326b8",
+   "duration": 496.6
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-17T21:18:59+00:00",
+ "updated": "2026-12-17T21:27:33+00:00",
  "plan": {
   "title": "How to Go From 0 to 30 Push-Ups: The Complete Guide",
   "logline": "A ladder from the first push-up to thirty, with the form, the plan and the recovery.",
@@ -1304,5 +1311,55 @@
    62
   ]
  },
- "tts_engine": "edge"
+ "tts_engine": "edge",
+ "chapters": [
+  [
+   0.0,
+   "Can you do ten?"
+  ],
+  [
+   32.0,
+   "Test yourself"
+  ],
+  [
+   82.5,
+   "What you actually lift"
+  ],
+  [
+   128.1,
+   "Form first"
+  ],
+  [
+   203.4,
+   "The ladder, step one: the wall"
+  ],
+  [
+   235.7,
+   "Step two: the incline"
+  ],
+  [
+   266.0,
+   "Step three: knees and negatives"
+  ],
+  [
+   306.9,
+   "Your first full reps"
+  ],
+  [
+   341.3,
+   "A simple weekly plan"
+  ],
+  [
+   393.2,
+   "When it stops moving"
+  ],
+  [
+   424.3,
+   "Food, sleep, and listening to your body"
+  ],
+  [
+   467.7,
+   "Your ladder"
+  ]
+ ]
 }
