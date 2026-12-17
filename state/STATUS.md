@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-17T20:21:26+00:00
+Updated: 2026-12-17T21:28:41+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,6 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **How to go from 0 to 30 push-ups** — waiting · shorts · 73% — Waiting for the free Edge voice quota (resets 2026-12-17 22:28 UTC)
 - **How the Tacoma Narrows Bridge Collapsed from Gentle Aerodynamic Winds** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Marvel Sold Its Best Superheroes to Escape Bankruptcy** — failed · narrate · 45% — Stopped at 'narrate': module 'torch.jit' has no attribute 'script'. Fix the cause and press Retry.
 - **TEST (new voice, no music, no Shorts): Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick)** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
@@ -30,9 +31,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **How De Beers Created the Diamond Engagement Ring Illusion** — done · done · 100% — Finished — see the related-video step for each Short
 - **Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Fri 14:00 UTC
 - **How Sega Beat Nintendo With Sonic Before Destroying Itself** — done · done · 100% — Finished — see the related-video step for each Short
-- **How Sony Lost the Portable Music Crown to Apple's iPod** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-17T20:21:26+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-17T21:28:41+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

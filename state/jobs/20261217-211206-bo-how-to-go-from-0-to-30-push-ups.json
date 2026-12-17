@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-17T21:12:06+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "status": "waiting",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Waiting for the free Edge voice quota (resets 2026-12-17 22:28 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,11 +31,13 @@
   "[2026-12-17T21:12:11+00:00] plan ready: 'How to Go From 0 to 30 Push-Ups: The Complete Guide', 12 chapters, 63 scenes, 1468 words, 2 Shorts",
   "[2026-12-17T21:12:21+00:00] 82 images ready",
   "[2026-12-17T21:18:54+00:00] narration: 8.3 min at speed 1.00, 1468 timed words, voice en-US-AndrewNeural (edge)",
-  "[2026-12-17T21:27:27+00:00] long video rendered in 472s: 1920x1080, 8.3 min"
+  "[2026-12-17T21:27:27+00:00] long video rendered in 472s: 1920x1080, 8.3 min",
+  "[2026-12-17T21:27:35+00:00] thumbnail ready",
+  "[2026-12-17T21:28:36+00:00] Waiting for the free Edge voice quota (resets 2026-12-17 22:28 UTC)"
  ],
  "assets": {
   "shorts": [],
-  "work": "897913435",
+  "work": "897918126",
   "long": {
    "file": "20261217-211206-bo-how-to-go-from-0-to-30-push-ups-long.mp4",
    "asset": "897912352",
@@ -46,7 +48,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-17T21:27:33+00:00",
+ "updated": "2026-12-17T21:28:41+00:00",
  "plan": {
   "title": "How to Go From 0 to 30 Push-Ups: The Complete Guide",
   "logline": "A ladder from the first push-up to thirty, with the form, the plan and the recovery.",
@@ -1361,5 +1363,7 @@
    467.7,
    "Your ladder"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261217-211206-bo-how-to-go-from-0-to-30-push-ups/thumb.jpg",
+ "retry_after": "2026-12-17T22:28:36+00:00"
 }
