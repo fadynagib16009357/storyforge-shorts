@@ -20,7 +20,8 @@ shootings. Close the long video with "Subscribe for more history." Visuals: peri
 from behind or at a distance, no readable text. Up to 2 Shorts per script. Formats: see `storyforge/profiles.py` →
 `history_docs` → `formats`. Playlists: same place → `playlists`.
 
-**body-decoded** (fitness science, profile `fitness`) has its own rhythm (owner 2026-12-13, replaces "3 videos + 9 Shorts
+**body-decoded** (fitness science, profile `fitness`) has its own rhythm (owner 2026-12-17: a NEW long video EVERY day with
+exactly 2 Shorts each, so 2 Shorts a day; the Mon/Wed/Fri text below is older; earlier, 2026-12-13, replaced "3 videos + 9 Shorts
 every day"; details in `state/scripts/notes/body-decoded.md` → "Growth reset"):
 - **3 long videos a week** (Mon/Wed/Fri), one script per run, each a 10-minute video + 3 written Shorts; the styles
   rotate (Mon timeline, Wed myth_buster, Fri head_to_head). The app publishes at most 2 Shorts a day.

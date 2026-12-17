@@ -20,12 +20,14 @@ def test_edge_only_waits_instead_of_piper(monkeypatch):
 
 def test_body_decoded_settings():
     c = channels.get("body-decoded")
-    assert c["no_shorts"] and c["music"] is False and c["edge_only"]
+    assert not c.get("no_shorts") and c["music"] is False and c["edge_only"]
     assert channels.get("money-mechanics").get("music", True) is True
 
 
-def test_body_decoded_jobs_have_no_shorts():
-    o = jobs.clean_options({"channel": "body-decoded", "topic": "Farmer's walk", "long_minutes": 10, "shorts": 3})
-    assert o["shorts"] == 0 and o["long_minutes"] == 10
+def test_body_decoded_daily_long_video_with_two_shorts():
+    sch = channels.get("body-decoded")["schedule"]
+    assert sch["long_weekdays"] == [0, 1, 2, 3, 4, 5, 6] and sch["shorts_per_long"] == 2 and sch["shorts_per_day"] == 2
+    o = jobs.clean_options({"channel": "body-decoded", "topic": "Farmer's walk", "long_minutes": 10, "shorts": 2})
+    assert o["shorts"] == 2 and o["long_minutes"] == 10
     m = jobs.clean_options({"channel": "money-mechanics", "topic": "Costco", "long_minutes": 10, "shorts": 3})
     assert m["shorts"] == 3

@@ -60,7 +60,7 @@ So, from now on:
   ~$0.04, max $2 a video), keeps it in the library, and the video is published without anyone checking. Reuse
   pictures first. The mascot library is mostly push-up poses today: for other exercises ask for new pictures
   (skinny/muscular build, plain bodyweight poses, side view) instead of showing the wrong exercise.
-- Body Decoded publishes long videos only (no Shorts), 3 a week, as set in storyforge/channels.py.
+- Rhythm (owner 2026-12-17, wins over every older rhythm below): a NEW long video EVERY day, each with exactly 2 Shorts (so 2 Shorts are released a day). One script per run, the styles rotate; Shorts use the mascot pictures too.
 
 ## Growth reset (owner, 2026-12-13): READ FIRST, this wins over every older section below
 Why: after a week of 3 videos + 9 Shorts a day, the median video had 5 views. Shorts were watched ~17 s (26%), far
