@@ -33,3 +33,22 @@ def compose(rel_path, out, glow=None):
     out.parent.mkdir(parents=True, exist_ok=True)
     frame.save(out, quality=94)
     return out
+
+
+def compose_wide(rel_path, out, size=None):
+    """A library picture as one 16:9 frame for a long video: the whole picture fitted in (nothing cut off), the
+    picture's own background colour filling the rest."""
+    w, h = size or (config.LONG_W, config.LONG_H)
+    src = (config.ROOT / rel_path).resolve()
+    if LIBRARY.resolve() not in src.parents:
+        raise ValueError(f"not a library picture: {rel_path}")
+    im = Image.open(src).convert("RGB")
+    k = min(w / im.width, h / im.height)
+    im = im.resize((max(1, round(im.width * k)), max(1, round(im.height * k))), Image.LANCZOS)
+    edge = np.concatenate([np.asarray(im)[:6].reshape(-1, 3), np.asarray(im)[-6:].reshape(-1, 3)])
+    bg = tuple(int(v) for v in np.median(edge, axis=0))
+    frame = Image.new("RGB", (w, h), bg)
+    frame.paste(im, ((w - im.width) // 2, (h - im.height) // 2))
+    out.parent.mkdir(parents=True, exist_ok=True)
+    frame.save(out, quality=94)
+    return out

@@ -31,13 +31,17 @@ every day"; details in `state/scripts/notes/body-decoded.md` → "Growth reset")
   organisations; PubMed / Europe PMC) and list them in `sources`. Never invent studies, numbers or timelines;
   use broad stages ("first days", "after a few weeks") when evidence doesn't give exact timing.
 - Timeline structure where it fits: chapter titles like "Day 1", "Week 1", "Week 2", "Day 30" (shown on screen).
-- Look (owner 2026-12-12, the ONLY look; the old blue x-ray look is retired and `check-script` rejects it): top-level
-  `"visual_style": "anime_anatomy"`, characters from the library in `assets/characters/anatomy-guy/` (see its
-  README): `plan.characters` + `plan.char_refs` pointing at the library pictures (ids `skinny`, `beginner`, `athlete`,
-  as in `storyforge/profiles.py` → `LIBRARY_CHARACTERS`), and Short scenes may show a library picture as drawn with
-  `"image_file"` (+ optional `"glow"`, `"day"`). In each scene name the character, the view, the exercise's simplest
-  still moment and which muscle glows purple. If a pose you need is not in the library, add it (made with Gemini in
-  the same style, plus a README row) before using it; never fall back to the old look.
+- Look (owner 2026-12-17, the ONLY look; replaces the anime anatomy guy, and `check-script` rejects the old looks):
+  top-level `"visual_style": "mascot"`, the orange mascot from the library in `assets/characters/mascot/` (see its
+  README for every picture and what it shows): `plan.characters` + `plan.char_refs` with the ids `skinny` and
+  `muscular` (as in `storyforge/profiles.py` → `MASCOT_CHARACTERS`). Show a library picture as drawn with
+  `"image_file": "assets/characters/mascot/<file>"` in long scenes and Short scenes: this is free and is the
+  preferred way. Pictures are reused across videos, so pick from the README first.
+  If a pose you need is not in the README, give the scene an `"image_file"` with a NEW descriptive `.jpg` name in
+  that folder plus `"new_image": "what to draw: build (skinny/muscular), pose, side or front view, props"`. The app
+  draws it by itself while making the video (about $0.04, at most $2 a video, no approval step: the owner wants
+  videos to go out on their own), adds it to the README and keeps it for every later video. Reuse existing pictures
+  first and ask for new ones only where the story needs them (at most 6 per video). Never fall back to another look.
 - No guaranteed results, no spot fat loss, no dangerous challenges, no steroid or supplement hype; say results
   depend on training history, nutrition, intensity, genetics, sleep and recovery; educational, not medical advice.
 - Playlists: see `storyforge/profiles.py` → `fitness` → `playlists`.

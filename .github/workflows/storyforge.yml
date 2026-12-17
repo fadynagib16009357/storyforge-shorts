@@ -41,6 +41,8 @@ jobs:
     timeout-minutes: 58
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      FAL_KEY: ${{ secrets.FAL_KEY }}  # new mascot pictures (fal.ai, about $0.04 each, max $2 a video)
+      MASCOT_MAX_USD_PER_VIDEO: ${{ vars.MASCOT_MAX_USD_PER_VIDEO }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       # Arabic narration: Microsoft Azure Speech first (Egyptian Shakir), then Google Cloud TTS, then offline Piper
@@ -121,7 +123,7 @@ jobs:
         run: |
           git config user.name "storyforge-bot"
           git config user.email "storyforge-bot@users.noreply.github.com"
-          git add state/
+          git add state/ assets/characters/mascot
           if ! git diff --cached --quiet; then
             git commit -q -m "state: update $(date -u +%FT%TZ) [skip ci]"
             for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

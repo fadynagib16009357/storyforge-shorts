@@ -53,6 +53,15 @@ So, from now on:
    coach, no guaranteed results, no spot fat loss, no dangerous challenges, results-depend line once,
    "Educational only, not medical advice." in the description, the anime anatomy library look.
 
+## Look UPDATE (owner, 2026-12-17): THE ORANGE MASCOT. This wins over every "anime anatomy" / "anatomy-guy" line below
+- Every NEW Body Decoded video uses `"visual_style": "mascot"` and the library `assets/characters/mascot/` (read its
+  README): characters `skinny` and `muscular`; scenes use `"image_file"` library pictures. Needs a pose that is not
+  there? Use a new `.jpg` name in that folder plus `"new_image": "what to draw"`: the app draws it by itself (fal.ai,
+  ~$0.04, max $2 a video), keeps it in the library, and the video is published without anyone checking. Reuse
+  pictures first. The mascot library is mostly push-up poses today: for other exercises ask for new pictures
+  (skinny/muscular build, plain bodyweight poses, side view) instead of showing the wrong exercise.
+- Body Decoded publishes long videos only (no Shorts), 3 a week, as set in storyforge/channels.py.
+
 ## Growth reset (owner, 2026-12-13): READ FIRST, this wins over every older section below
 Why: after a week of 3 videos + 9 Shorts a day, the median video had 5 views. Shorts were watched ~17 s (26%), far
 below the ~60%+ that YouTube needs before it pushes a Short, and daily same-template uploads risk YouTube's

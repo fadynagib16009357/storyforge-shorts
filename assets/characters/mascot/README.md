@@ -1,0 +1,40 @@
+# Body Decoded character library: the orange mascot (owner, made with fal.ai nano-banana, 2026-12-17)
+
+One character: bald orange skin, dark navy visor with two white dots, black heartbeat line on the chest, navy shorts,
+flat cartoon style, thick outlines, plain dark navy background. Use with visual style `mascot`. Two builds:
+`skinny` (ids in profiles.MASCOT_CHARACTERS) and `muscular`. Landscape pictures (1344x768) fit the long video as they
+are; portrait ones (768x1344) are fitted in the middle of the 16:9 frame.
+
+In a plan a scene shows a picture as drawn with `"image_file": "assets/characters/mascot/<file>"`. If the pose you
+need is not listed, use a NEW descriptive `.jpg` name in this folder plus `"new_image": "what to draw"` on that
+scene: the app draws it by itself while making the video (fal.ai, about $0.04, at most $2 a video), adds it to
+this table and keeps it, so every later video can reuse it. If it cannot be drawn, the closest picture here is used.
+
+| file | what it shows | use it for |
+|---|---|---|
+| skinny-on-scale.jpg | skinny build standing on a scale, front, portrait | weigh-in / day 1 / starting point |
+| skinny-thinking.jpg | skinny build, hand on chin, thinking, portrait | question / doubt scenes |
+| skinny-pushup-from-above.jpg | skinny build, push-up seen from above, portrait | top-view push-up |
+| skinny-pushup-front-wide.jpg | skinny build, push-up seen from the front, portrait | front-view push-up |
+| skinny-pushup-struggle.jpg | skinny build, push-up with shaking arms and sweat, side view | struggling / failure / "can't do ten" |
+| skinny-pushup-top-a.jpg, skinny-pushup-top-b.jpg, skinny-pushup-top-c.jpg | skinny build, top of a strict push-up, side view | good form, top position |
+| skinny-pushup-bottom.jpg | skinny build, bottom of a push-up, chest just above the floor, side view | good form, bottom position |
+| skinny-pushup-half-rep-wrong.jpg | push-up half rep with a red X | mistake: half reps |
+| skinny-pushup-sagging-hips-wrong.jpg | push-up with sagging hips and a red X | mistake: sagging hips |
+| skinny-pushup-flared-elbows-wrong.jpg | push-up from above, elbows flared like a T, red X | mistake: flared elbows |
+| skinny-wall-pushup.jpg | wall push-up, side view | level 1 / easiest |
+| skinny-incline-pushup-bench.jpg | incline push-up, hands on a bench, side view | level 1 / easier push-up |
+| skinny-knee-pushup.jpg | knee push-up, side view | level 2 / easier push-up |
+| skinny-negative-pushup.jpg | slow negative push-up with a down arrow, side view | slow lowering / negatives |
+| skinny-resting-water-stopwatch.jpg | sitting, water bottle, stopwatch | rest between sets |
+| skinny-eating-meal.jpg | at a table with chicken, eggs, rice, vegetables | food / protein |
+| skinny-sleeping.jpg | asleep in a bed | sleep / recovery |
+| muscular-standing.jpg | muscular build standing, hands on hips, front, portrait | "after" / goal / strong |
+| muscular-pointing.jpg | muscular build pointing at the viewer, portrait | call to action / subscribe |
+| muscular-flexing-red.jpg | muscular build flexing both arms on a red burst, portrait | big result / hook |
+| muscular-thinking-closeup.jpg | muscular build, close-up, hand on chin, portrait | question / explanation |
+| muscular-on-scale.jpg | muscular build standing on a scale, portrait | weight / body weight scenes |
+| muscular-pushup-front.jpg | muscular build, push-up seen from the front, portrait | push-up, strong build |
+| muscular-pushup-from-above.jpg | muscular build, push-up seen from above, portrait | push-up, top view |
+
+<!-- new pictures are added below by storyforge/mascot.py -->

@@ -278,6 +278,10 @@ VISUAL_STYLES = {
                      "shading, the figure drawn in white with grey shading, plain dark navy-black background, the named muscle "
                      "filled with soft glowing purple-violet colour, everything else black and white except the dark "
                      "green shorts, educational fitness illustration, no text, no logos",
+    # Owner 2026-12-17: the orange mascot look (assets/characters/mascot). Replaces the profile style.
+    "mascot": "flat 2D cartoon vector illustration with thick dark outlines, a bald orange-skinned character with a dark "
+              "navy visor with two white dots, a black heartbeat line on the chest and navy shorts, plain dark navy "
+              "background, simple clear composition, educational fitness illustration, no text, no letters, no logos",
 }
 
 # Owner 2026-12-12: Body Decoded's character library (pictures made by the owner with Gemini). Plans in the
@@ -293,8 +297,23 @@ LIBRARY_CHARACTERS = {
                 "refs": {"default": LIB + "trained.png", "back": LIB + "trained-back.jpg", "lineup": LIB + "sheet.png"}},
 }
 
+# Owner 2026-12-17: the orange mascot (bald, dark navy visor with two white dots, heartbeat line on the chest, navy
+# shorts), made with fal.ai nano-banana. Pictures: assets/characters/mascot/ (see its README). New pictures are only
+# made with the owner's approval (workflow "Mascot new pictures") and then stay in the library for good.
+MASC = "assets/characters/mascot/"
+_MASC = ("bald orange-skinned cartoon character with a dark navy visor with two white dots over the eyes, a black "
+         "heartbeat line on the chest, plain navy shorts, barefoot, flat cartoon style with thick dark outlines")
+MASCOT_CHARACTERS = {
+    "skinny": {"name": "The skinny mascot", "look": f"thin skinny build, {_MASC}",
+               "refs": {"default": MASC + "skinny-on-scale.jpg"}},
+    "muscular": {"name": "The muscular mascot", "look": f"very muscular build, {_MASC}",
+                 "refs": {"default": MASC + "muscular-standing.jpg"}},
+}
+# visual style -> its character library (the channel's one allowed look is one of these)
+STYLE_LIBRARIES = {"anime_anatomy": LIBRARY_CHARACTERS, "mascot": MASCOT_CHARACTERS}
+
 # Visual styles that replace the profile's own look instead of being added in front of it
-REPLACE_STYLES = {"wooden", "anime_anatomy"}
+REPLACE_STYLES = {"wooden", "anime_anatomy", "mascot"}
 
 # Kokoro-82M voices (Apache-2.0). Only English voices are offered for now.
 VOICES = {

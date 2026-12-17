@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-from . import channels, jobs, planner
+from . import channels, config, jobs, planner, profiles
 from .errors import QualityRejected
 
 
@@ -45,12 +45,18 @@ def check(path):
         if len(sh.get("scenes", [])) < 6:
             problems.append(f"shorts[{i}] has fewer than 6 scenes")
     want = channels.get(key).get("visual_style")
-    if want == "anime_anatomy":  # owner 2026-12-12: Body Decoded = the character library's look only
+    if want in profiles.STYLE_LIBRARIES:  # owner 2026-12-12 / 2026-12-17: Body Decoded = the character library's look only
         import re
         text = json.dumps({k: plan.get(k) for k in ("characters", "chapters", "shorts", "thumbnail", "style_extra")})
         if re.search(r"(?i)x-ray|hologram|translucent blue|red-orange", text):
             problems.append("old Body Decoded look (blue x-ray / red-orange) in characters or visuals: use the "
-                            "anime anatomy guy from assets/characters/anatomy-guy (see profiles.LIBRARY_CHARACTERS)")
+                            "orange mascot from assets/characters/mascot (see profiles.MASCOT_CHARACTERS)")
+        for sc_ in [x for ch in plan.get("chapters", []) for x in ch.get("scenes", [])] + \
+                   [x for sh in plan.get("shorts", []) for x in sh.get("scenes", [])]:
+            f = sc_.get("image_file")
+            if f and not (config.ROOT / f).exists() and not sc_.get("new_image"):
+                problems.append(f'image_file "{f}" is not in the library: use one listed in the README, or add '
+                                f'"new_image" (what to draw) so the owner can approve making it')
         if sc.get("visual_style") not in (None, "", want):
             problems.append(f'top-level "visual_style" must be "{want}"')
     if problems:

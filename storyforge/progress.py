@@ -27,7 +27,7 @@ def push(force=False, message="progress"):
     try:
         git("config", "user.name", "storyforge-bot")
         git("config", "user.email", "storyforge-bot@users.noreply.github.com")
-        git("add", "state/")
+        git("add", "state/", "assets/characters/mascot")
         if git("diff", "--cached", "--quiet").returncode == 0:
             return False
         git("commit", "-q", "-m", f"state: {message} [skip ci]")

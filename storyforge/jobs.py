@@ -853,10 +853,49 @@ def stage_plan(job, deadline):
              f"{words} words, {len(plan['shorts'])} Shorts")
 
 
+def missing_library_pictures(job):
+    """Scenes that name a library picture ("image_file") that is not in the library yet. [(file, what to draw)]."""
+    out, seen = [], set()
+    plan = job.get("plan") or {}
+    scenes = list(long_scenes(job)) + [s for sh in plan.get("shorts", []) for s in sh.get("scenes", [])]
+    for sc in scenes:
+        f = sc.get("image_file")
+        if f and f not in seen and not (config.ROOT / f).exists():
+            seen.add(f)
+            out.append((f, str(sc.get("new_image") or sc.get("visual") or "").strip()))
+    return out
+
+
+def _make_missing_pictures(job, missing):
+    """Owner 2026-12-17: a pose that is not in the mascot library is drawn now (fal.ai, about $0.04), kept in the
+    library for every later video, and the video goes on by itself. Pictures that cannot be drawn fall back to the
+    closest library picture."""
+    from . import mascot
+    res, spent = mascot.ensure(missing)
+    swap = {}
+    for f, prompt in missing:
+        if not res.get(f, "").startswith("made"):
+            swap[f] = mascot.fallback_for(f, prompt)
+            log(job, f"new picture {f} not drawn ({res.get(f)}); using {swap[f]}", "warn")
+    plan = job.get("plan") or {}
+    for sc in list(long_scenes(job)) + [x for sh in plan.get("shorts", []) for x in sh.get("scenes", [])]:
+        if sc.get("image_file") in swap:
+            sc["image_file"] = swap[sc["image_file"]]
+    made = [f for f in res if res[f] == "made"]
+    if made:
+        job["fal_spend_usd"] = round(job.get("fal_spend_usd", 0) + spent, 4)
+        log(job, f"{len(made)} new mascot picture(s) drawn and added to the library (${spent:.2f}): "
+                 + ", ".join(Path(f).name for f in made))
+
+
 def stage_images(job, deadline):
     from . import images, libpic
     scenes = long_scenes(job)
     wd = work_dir(job)
+    missing = missing_library_pictures(job)
+    if missing:
+        _make_missing_pictures(job, missing)
+        save(job, push=True)  # the new pictures are committed to the library with this push
     if job.pop("wipe_images", False):
         shutil.rmtree(wd / "img", ignore_errors=True)
         (wd / "img").mkdir(parents=True, exist_ok=True)
@@ -891,6 +930,8 @@ def stage_images(job, deadline):
             from . import charts
             charts.render(scenes[k]["chart"], p)
             job["plan"].setdefault("chart_imgs", []).append(p.name)
+        elif kind == "L" and scenes[k].get("image_file"):  # a library picture, used as drawn (free)
+            libpic.compose_wide(scenes[k]["image_file"], p)
         elif kind == "L":
             images.generate(story, k, p, allow_local=config.JOB_LOCAL_IMAGES or job.get("allow_local_images", False))
         elif kind == "T":
@@ -1089,7 +1130,7 @@ def stage_shorts(job, deadline):
         story = {"id": f"{job['id']}-s{sh['n']}", "scenes": sh["scenes"], "voice": job.get("voice") or profiles.get(job["profile"])["short_voice"],
                  "mood": plan["mood"], "yt": sh["yt"], "label_start": "",  # top of a Short shows the hook headline
                  "label_end": plan.get("label_end", ""), "language": plan.get("language", "en"),
-                 "calm_camera": job.get("visual_style") == "anime_anatomy",
+                 "calm_camera": job.get("visual_style") in profiles.STYLE_LIBRARIES,
                  "scripture_tag": plan.get("scripture_tag", "WEB"), "variety": voice_variety(job),
                  "edge_only": bool(_chan(job, "edge_only"))}
         story["_img_map"] = [uniq[str(p)] for p in paths]
@@ -1203,8 +1244,8 @@ class _Restart(Exception):
 def publish_mode(job):
     from . import channels
     mode = job.get("publish", "auto")
-    if job.get("channel") == "body-decoded" and job.get("visual_style") != "anime_anatomy":
-        return "hold"  # owner 2026-12-12: Body Decoded only releases videos in the new library style
+    if job.get("channel") == "body-decoded" and job.get("visual_style") not in profiles.STYLE_LIBRARIES:
+        return "hold"  # owner 2026-12-12: Body Decoded only releases videos in a character-library style
     if mode == "auto":
         if job.get("channel", channels.DEFAULT) != channels.DEFAULT or job.get("profile") == "bible":
             mode = "public"  # upload as soon as QA passes (owner: other channels, and Bible stories again 2026-12-09)

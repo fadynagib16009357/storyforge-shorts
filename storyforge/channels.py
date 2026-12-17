@@ -58,10 +58,11 @@ CHANNELS = {
         "playlists": True, "post_pinned_comment": True,
         # owner 2026-12-08: save YouTube quota (about 450 units a long video); captions are already burned in
         "upload_captions": False,
-        # owner 2026-12-12: every Body Decoded video uses the new anime-anatomy look and the character library in
-        # assets/characters/anatomy-guy. New jobs are forced to it, and a job in any other (old) look is never
+        # owner 2026-12-17: every Body Decoded video uses the orange mascot and its library in
+        # assets/characters/mascot (before: anime anatomy guy, assets/characters/anatomy-guy, still allowed for
+        # jobs already made). New jobs are forced to the mascot look; a job in any other (old) look is never
         # uploaded (it stays "held"; job["override_style"] = true lets the owner release one anyway).
-        "visual_style": "anime_anatomy",
+        "visual_style": "mascot",
     }
 }
 
