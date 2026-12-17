@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-17T19:23:25+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-17T19:27:24+00:00] topic chosen automatically: How the Tacoma Narrows Bridge Collapsed from Gentle Aerodynamic Winds",
   "[2026-12-17T20:03:05+00:00] plan ready: 'Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze', 6 chapters, 71 scenes, 1317 words, 2 Shorts",
   "[2026-12-17T20:05:21+00:00] 65 images ready",
-  "[2026-12-17T20:07:32+00:00] narration: 9.1 min at speed 1.00, 1317 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-17T20:07:32+00:00] narration: 9.1 min at speed 1.00, 1317 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-17T20:14:56+00:00] long video rendered in 402s: 1920x1080, 9.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "897611229"
+  "work": "897640689",
+  "long": {
+   "file": "20261217-192325-mo-auto-long.mp4",
+   "asset": "897639029",
+   "sha256": "638886d290d09c9bf3de69f3d97dec6763ae037d2cf167fdaced3173897334fc",
+   "duration": 543.6
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-17T20:07:36+00:00",
+ "updated": "2026-12-17T20:15:00+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Flaw That Tore Down the Tacoma Narrows Bridge",
@@ -1498,5 +1505,31 @@
    "long_033.jpg"
   ]
  },
- "tts_engine": "edge"
+ "tts_engine": "edge",
+ "chapters": [
+  [
+   0.0,
+   "A Deadly Breeze"
+  ],
+  [
+   91.1,
+   "Anatomy of Tension"
+  ],
+  [
+   196.9,
+   "Centuries of Precursors"
+  ],
+  [
+   300.8,
+   "The Fatal Trade-Off"
+  ],
+  [
+   392.1,
+   "The Morning of the Fall"
+  ],
+  [
+   473.7,
+   "The Legacy in the Wind"
+  ]
+ ]
 }
