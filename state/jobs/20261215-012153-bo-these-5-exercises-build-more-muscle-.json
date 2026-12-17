@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-15T01:21:53+00:00",
- "status": "running",
+ "status": "waiting",
  "stage": "publish",
- "progress": 90,
- "detail": "2 Shorts already published today; the next one goes out Thu 14:00 UTC",
+ "progress": 94,
+ "detail": "2 Shorts already published today; the next one goes out Fri 14:00 UTC",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J1SMCCzlF4U/edit → 'Related video' → choose “THESE 5 Exercises Build More Muscle Than the Ones Everyone Does” (https://youtu.be/BGOjBLk6UHw) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/gJfB40lN__g/edit → 'Related video' → choose “THESE 5 Exercises Build More Muscle Than the Ones Everyone Does” (https://youtu.be/BGOjBLk6UHw) → Save."
+ ],
  "log": [
   "[2026-12-15T01:21:53+00:00] job created for body-decoded: THESE 5 exercises build more muscle than the popular versions (training at long muscle lengths) (fitness, 10 long min, 3 Shorts, publish=auto)",
   "[2026-12-15T01:43:19+00:00] using the hand-written production plan 'THESE 5 Exercises Build More Muscle Than the Ones Everyone Does' (seed)",
@@ -39,7 +42,11 @@
   "[2026-12-15T01:59:52+00:00] quality checks passed",
   "[2026-12-15T01:59:56+00:00] long video uploaded: https://youtu.be/BGOjBLk6UHw (public)",
   "[2026-12-16T19:04:13+00:00] restored saved work files from the previous run",
-  "[2026-12-17T15:07:12+00:00] restored saved work files from the previous run"
+  "[2026-12-17T15:07:12+00:00] restored saved work files from the previous run",
+  "[2026-12-17T15:07:24+00:00] Short 1 uploaded: https://youtube.com/shorts/J1SMCCzlF4U (public). Related video: manual_required",
+  "[2026-12-17T15:07:24+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J1SMCCzlF4U/edit → 'Related video' → choose “THESE 5 Exercises Build More Muscle Than the Ones Everyone Does” (https://youtu.be/BGOjBLk6UHw) → Save.",
+  "[2026-12-17T15:07:31+00:00] Short 2 uploaded: https://youtube.com/shorts/gJfB40lN__g (public). Related video: manual_required",
+  "[2026-12-17T15:07:31+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/gJfB40lN__g/edit → 'Related video' → choose “THESE 5 Exercises Build More Muscle Than the Ones Everyone Does” (https://youtu.be/BGOjBLk6UHw) → Save."
  ],
  "assets": {
   "shorts": [
@@ -77,7 +84,44 @@
   }
  },
  "youtube": {
-  "shorts": [],
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "J1SMCCzlF4U",
+    "url": "https://youtube.com/shorts/J1SMCCzlF4U",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T15:07:23+00:00",
+    "title": "This Triceps Exercise Beats the Pushdown",
+    "related": {
+     "status": "manual_required",
+     "short_id": "J1SMCCzlF4U",
+     "long_id": "BGOjBLk6UHw",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/J1SMCCzlF4U/edit → 'Related video' → choose “THESE 5 Exercises Build More Muscle Than the Ones Everyone Does” (https://youtu.be/BGOjBLk6UHw) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "Ugx6uyiGUBRrje9pUfB4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   },
+   {
+    "n": 2,
+    "video_id": "gJfB40lN__g",
+    "url": "https://youtube.com/shorts/gJfB40lN__g",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T15:07:30+00:00",
+    "title": "Stop Doing Leg Curls Lying Down",
+    "related": {
+     "status": "manual_required",
+     "short_id": "gJfB40lN__g",
+     "long_id": "BGOjBLk6UHw",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/gJfB40lN__g/edit → 'Related video' → choose “THESE 5 Exercises Build More Muscle Than the Ones Everyone Does” (https://youtu.be/BGOjBLk6UHw) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "Ugwa7jQE-LFlFCnYcvN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ],
   "long": {
    "video_id": "BGOjBLk6UHw",
    "url": "https://youtu.be/BGOjBLk6UHw",
@@ -91,7 +135,7 @@
    "captions": "skipped to save YouTube quota (burned-in captions)"
   }
  },
- "updated": "2026-12-17T15:07:12+00:00",
+ "updated": "2026-12-17T15:07:31+00:00",
  "plan": {
   "title": "THESE 5 Exercises Build More Muscle Than the Ones Everyone Does",
   "logline": "Five simple exercise swaps that put the muscle under load while it is stretched, each backed by a head-to-head study, plus the honest catch.",
@@ -1918,5 +1962,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “THESE 5 Exercises Build More Muscle Than the Ones Everyone Does”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-18T14:00:00+00:00"
 }
