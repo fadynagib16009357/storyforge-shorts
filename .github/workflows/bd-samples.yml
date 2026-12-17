@@ -4,7 +4,7 @@ name: Body Decoded samples
 on:
   push:
     branches: [samples]
-    paths-ignore: ["bd_samples/**"]
+    paths: ["tools/bd_samples.py"]
 permissions:
   contents: write
 concurrency:
