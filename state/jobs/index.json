@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:43:53+00:00",
+ "updated": "2026-12-17T07:44:10+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -93,12 +93,12 @@
    "profile": "business",
    "channel": "money-mechanics",
    "title": "How Marvel Sold Its Best Heroes to Survive",
-   "status": "running",
+   "status": "failed",
    "stage": "narrate",
    "progress": 45,
-   "detail": "'narrate' failed; retrying in the next run",
+   "detail": "Stopped at 'narrate': module 'torch.jit' has no attribute 'script'. Fix the cause and press Retry.",
    "created": "2026-12-17T07:27:43+00:00",
-   "updated": "2026-12-17T07:43:53+00:00",
+   "updated": "2026-12-17T07:44:10+00:00",
    "publish": "auto",
    "shorts": 1,
    "long_minutes": 10,
@@ -119,6 +119,11 @@
      "at": "2026-12-17T07:41:37+00:00",
      "stage": "narrate",
      "message": "narrate failed (attempt 2/3): AttributeError(\"module 'torch.jit' has no attribute 'script'\")"
+    },
+    {
+     "at": "2026-12-17T07:44:06+00:00",
+     "stage": "narrate",
+     "message": "narrate failed (attempt 3/3): AttributeError(\"module 'torch.jit' has no attribute 'script'\")"
     }
    ],
    "warnings": [],
