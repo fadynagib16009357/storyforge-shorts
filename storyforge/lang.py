@@ -32,6 +32,9 @@ STRINGS = {
         "about_business": "Charts are drawn from the figures in the sources listed. This video is for education and "
                           "entertainment only and is not financial or investment advice.",
         "short_note_business": " Educational only, not financial advice.",
+        "about_space": "Space scenes are AI-generated artist's impressions, not real photos. Charts are drawn from the "
+                       "figures in the sources listed.",
+        "short_note_space": " Space scenes are artist's impressions, not real photos.",
         "source": " Source: ",
         "playlist_suffix": "",
     },
@@ -52,6 +55,9 @@ STRINGS = {
         "about_business": "الرسوم البيانية مأخوذة من الأرقام الواردة في المصادر المذكورة. هذا الفيديو للتعليم والترفيه فقط "
                           "وليس نصيحة مالية أو استثمارية.",
         "short_note_business": " محتوى تعليمي فقط، وليس نصيحة مالية.",
+        "about_space": "مشاهد الفضاء رسوم تخيلية مولّدة بالذكاء الاصطناعي وليست صورًا حقيقية. الرسوم البيانية مأخوذة من "
+                       "الأرقام الواردة في المصادر المذكورة.",
+        "short_note_space": " مشاهد الفضاء رسوم تخيلية وليست صورًا حقيقية.",
         "source": " المصدر: ",
         "playlist_suffix": " (عربي)",
     },

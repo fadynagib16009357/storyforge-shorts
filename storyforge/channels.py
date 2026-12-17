@@ -27,13 +27,22 @@ CHANNELS = {
         # owner 2026-12-08: Bible Chronicles is Bible-only again; no copies of other channels' videos (also_upload)
         "accept_copies": False,
     },
+    # owner 2026-12-17: this channel left business storytelling for space and physics and is renamed Cosmos Decoded
+    # (renamed on YouTube by the owner). The key, secrets (_MM), release tag and state files keep their old names
+    # so nothing already set up breaks.
     "money-mechanics": {
-        "name": "Money Mechanics", "channel_id": "UCqzlj0m_r7MSnxF4XdxbqmQ", "secret_suffix": "_MM",
-        "release_tag": "money-mechanics-queue", "release_name": "Money Mechanics video queue (draft, private)",
-        "state_suffix": "_money-mechanics", "default_profile": "business", "profiles": ["business"],
-        # 3 long documentaries a week (Mon/Wed/Fri, UTC) with 7 Shorts each, Shorts released 3 a day
-        "schedule": {"long_weekdays": [0, 1, 2, 3, 4], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 2},
+        "name": "Cosmos Decoded", "channel_id": "UCqzlj0m_r7MSnxF4XdxbqmQ", "secret_suffix": "_MM",
+        "release_tag": "money-mechanics-queue", "release_name": "Cosmos Decoded video queue (draft, private)",
+        "state_suffix": "_money-mechanics", "default_profile": "space", "profiles": ["space"],
+        # the day the niche changed: topic discovery learns only from videos published since then
+        "niche_since": "2026-12-17",
+        # one 10-minute video a day with 2 Shorts, at most 2 Shorts published a day (no backlog builds up)
+        "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 2, "shorts_per_day": 2},
         "playlists": True, "post_pinned_comment": True,
+        # Edge voice only: if Edge can't be reached the video waits and retries, never the offline Piper voice
+        "edge_only": True,
+        # captions are burned in; save YouTube quota for uploads
+        "upload_captions": False,
     },
     "body-decoded": {
         "name": "Body Decoded", "channel_id": "UCuty1aIp9Mz7zwmKala7OUQ",  # @BodyDecoded-b4n

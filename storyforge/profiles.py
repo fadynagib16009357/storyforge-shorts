@@ -114,6 +114,44 @@ PROFILES = {
         "playlists": ["Company Origins", "How They Make Money", "Billion-Dollar Failures", "Business Rivalries",
                       "Billionaire Stories", "Marketing & Pricing", "Corporate Scandals", "Everyday Economics"],
     },
+    # Owner 2026-12-17: Money Mechanics left business storytelling for space and physics. In faceless-channel data
+    # (VIDIO, Nov 2026) science & space had the highest median Shorts views (104K) and money & business one of the
+    # lowest (3.8K); the channel is renamed Cosmos Decoded. Old business jobs keep the "business" profile above.
+    "space": {
+        "label": "Space & Physics",
+        "rules": """- Curiosity-driven space and physics: the scale of the universe, black holes, planets and moons, stars,
+  strange objects, real missions and discoveries, and "what if" thought experiments (what if you fell into a black
+  hole, what if the Moon disappeared). Hook with the most mind-bending fact in plain words, then build understanding
+  step by step; every chapter opens with a new question and pays it off.
+- Make scale tangible with everyday analogies and comparisons ("if the Sun were a beach ball, Earth would be a pea
+  26 metres away"), and work the numbers out correctly from the research notes.
+- Every number (distance, size, mass, temperature, date, mission detail) must come from the research notes. Never
+  invent discoveries, quotes, missions or figures. Mark hypotheses and open questions as open ("scientists think",
+  "one idea is", "nobody knows yet"). "What if" scenarios are thought experiments: say so, and base them on real physics.
+- No pseudoscience, astrology, conspiracy theories or fake alien claims; no doom fear-mongering (asteroid or solar
+  storm topics state the real risk calmly). Recent news only if it is in the notes.
+- Narrator voice: a curious, confident guide, short vivid sentences, "you". Never pose as a scientist or astronaut and
+  never invent personal experience. One natural call to action at the end: "Subscribe for more of the universe."
+- Charts: when the notes contain 3-8 comparable figures (planet sizes, distances, temperatures, star masses), add a
+  "chart" scene, using only numbers that appear in the notes, with the source.
+- Visuals: cinematic space scenes (planets, stars, nebulae, spacecraft, surfaces, diagrams of scale), no astronauts'
+  faces, no real people, no logos, flags, mission patches or readable text.""",
+        "research": ["wikipedia"],
+        "style": "cinematic photorealistic space art, deep black space, vivid nebula colours, dramatic rim light on "
+                 "planets, enormous sense of scale, IMAX documentary still, high detail, no people's faces, no logos, "
+                 "no flags, no text or letters anywhere",
+        # Edge "Andrew": the owner's chosen natural voice (Kokoro sounded slow and AI on Body Decoded)
+        "voice": "en-US-AndrewNeural", "short_voice": "en-US-AndrewNeural", "mood": "scifi", "category_id": "28",
+        "voice_variety": True,
+        "tags": ["space", "universe", "astronomy", "physics", "black holes", "planets", "science explained",
+                 "cosmos", "space documentary"],
+        "label_start": "", "label_end": "AI-generated visuals and narration · artist's impressions, not real photos",
+        "charts": True, "quick_shorts": True,
+        "hook_example": "A teaspoon of a neutron star weighs a billion tonnes.",
+        "short_cta": 'watch the full video, ending with exactly: "The full video is on the channel."',
+        "playlists": ["What If...", "Black Holes", "Planets & Moons", "Scale of the Universe", "Stars & Supernovae",
+                      "Space Missions", "Physics Explained", "Strange Space Objects"],
+    },
     "fitness": {
         "label": "Fitness & the Human Body",
         "rules": """- Curiosity-driven fitness science: what happens to the body with a habit, exercise or routine. When the

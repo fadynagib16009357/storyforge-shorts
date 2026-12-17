@@ -266,8 +266,9 @@ def short(job, plan, k):
     secs, words, nsc = ("32-42", "80-100", "8-11") if quick else ("35-55", "90-125", "9-13")
     if lang.is_ar(job):  # Arabic is read more slowly per word
         words = "48-60" if quick else "52-68"
-    hook_rule = ("Scene 1 is the most surprising fact or twist of the story, stated straight away (e.g. 'Nintendo once tried "
-                 "to shut Blockbuster down.'), under 12 words; change the picture every 2-3 seconds" if quick else
+    example = profiles.get(job["profile"]).get("hook_example") or "Nintendo once tried to shut Blockbuster down."
+    hook_rule = (f"Scene 1 is the most surprising fact or twist of the story, stated straight away (e.g. '{example}'), "
+                 "under 12 words; change the picture every 2-3 seconds" if quick else
                  "Scene 1 is the hook: under 14 words, creates a question in 2 seconds")
     prompt = f"""Write a standalone YouTube Short (vertical, {secs} seconds) {about}.
 Its focus: {idea.get('angle')}. Suggested hook idea: {idea.get('hook', '')}
