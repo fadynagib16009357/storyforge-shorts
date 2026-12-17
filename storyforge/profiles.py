@@ -152,6 +152,49 @@ PROFILES = {
         "playlists": ["What If...", "Black Holes", "Planets & Moons", "Scale of the Universe", "Stars & Supernovae",
                       "Space Missions", "Physics Explained", "Strange Space Objects"],
     },
+    # Owner 2026-12-17 (later the same day): the channel goes to everyday health instead of space. Built so YouTube
+    # can monetize it: evidence explained by a narrator, never an AI posing as a doctor giving personal advice
+    # (YouTube's inauthentic-content rule), and never against health-authority guidance (medical misinformation).
+    "health": {
+        "label": "Everyday Health",
+        "rules": """- Evidence-based everyday health: what science says about food and drinks, sleep, the heart, gut,
+  brain, skin, ageing, common symptoms and popular health myths. Gym training and workouts belong to Body Decoded:
+  do not make exercise or muscle videos here.
+- Open with the most surprising thing about the viewer's own body or daily habit, in plain words under 12 words.
+  Talk to "you" in short, clear sentences; every chapter opens with a question and answers it with a concrete fact
+  (a number, a study result, a mechanism). End with a practical, safe takeaway and a question for viewers.
+- Narrator, never a doctor: you explain what research and health authorities say. Never pose as a doctor, nurse,
+  dietitian or any human expert, never say "as a doctor", never invent patients or personal experience.
+- Use only facts from the research notes (systematic reviews, trials, WHO / NHS / CDC / NIH style sources). Never
+  invent studies, numbers or claims. Keep claims as strong as the evidence ("studies suggest", "in one trial") and
+  say when evidence is weak or mixed.
+- Never contradict health-authority guidance (vaccines, medicines, screenings, treatments). Never diagnose, never tell
+  viewers to start, stop or change a medicine or dose, never give supplement or drug doses, no cures or "miracle"
+  foods, no detoxes. When a symptom can be serious, say plainly when to see a doctor or get urgent help.
+- No extreme diets, fasting challenges, calorie targets or rapid weight-loss tips; no body shaming; no fear-mongering.
+- Educational only, not medical advice; say once that people with a health condition should talk to their doctor.
+- The channel's call to action is "Subscribe for more about your health." Use it once, as the closing line.
+- Charts: only when the notes contain 3-8 comparable figures (e.g. results of a study), with the source.
+- Visuals: clean, friendly 3D medical illustrations (organs, cells, blood vessels, the gut, the brain), foods and
+  everyday objects; people only as generic figures. Never doctors, white coats, stethoscopes on a presenter, pills
+  being taken, needles, blood or gore, real people, logos or readable text.""",
+        "research": ["papers", "wikipedia"], "clean_query": True,
+        "papers_context": "(health OR disease OR risk OR diet OR nutrition OR sleep OR mortality OR symptoms)",
+        "style": "clean modern 3D medical illustration, soft studio lighting, friendly teal and warm coral colour "
+                 "palette, glossy stylised organs and cells, simple uncluttered composition, educational health "
+                 "explainer look, no doctors, no white coats, no needles, no blood, no text, no logos",
+        # Edge "Andrew": the owner's chosen natural voice (Kokoro sounded slow and AI on Body Decoded)
+        "voice": "en-US-AndrewNeural", "short_voice": "en-US-AndrewNeural", "mood": "lesson", "category_id": "27",
+        "voice_variety": True,
+        "tags": ["health", "health tips", "healthy habits", "nutrition", "sleep", "gut health", "heart health",
+                 "health myths", "science explained"],
+        "label_start": "", "label_end": "AI-generated visuals and narration · educational, not medical advice",
+        "charts": True, "quick_shorts": True,
+        "hook_example": "Your gut makes most of your body's serotonin.",
+        "short_cta": 'watch the full video, ending with exactly: "The full video is on the channel."',
+        "playlists": ["Health Myths Busted", "Food & Drinks", "Sleep", "Heart & Blood", "Gut Health", "Brain Health",
+                      "What Your Body Is Telling You", "Healthy Ageing"],
+    },
     "fitness": {
         "label": "Fitness & the Human Body",
         "rules": """- Curiosity-driven fitness science: what happens to the body with a habit, exercise or routine. When the

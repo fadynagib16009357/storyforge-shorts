@@ -66,7 +66,7 @@ def do_research(job):
     query = research.search_terms(job["topic"]) if p.get("clean_query") else job["topic"]
     if "papers" in p["research"]:
         try:
-            w = research.papers(query)
+            w = research.papers(query, **({"context": p["papers_context"]} if p.get("papers_context") else {}))
             if w["text"]:
                 brief.append("SCIENTIFIC LITERATURE (abstracts):\n" + w["text"])
                 sources += w["sources"]

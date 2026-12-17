@@ -383,11 +383,11 @@ def test_business_publish_adds_playlist_and_comment(monkeypatch, tmp_path):
 
 def test_channel_options():
     o = jobs.clean_options({"channel": "money-mechanics", "long_minutes": 0, "shorts": 3})
-    assert (o["profile"], o["topic"], o["long_minutes"], o["shorts"]) == ("space", "auto", 0, 3)
+    assert (o["profile"], o["topic"], o["long_minutes"], o["shorts"]) == ("health", "auto", 0, 3)
     o = jobs.clean_options({"channel": "money-mechanics", "profile": "bible", "topic": "Black holes"})
-    assert o["profile"] == "space"  # a niche never leaks into the other channel
+    assert o["profile"] == "health"  # a niche never leaks into the other channel
     o = jobs.clean_options({"channel": "money-mechanics", "profile": "business", "topic": "auto"})
-    assert o["profile"] == "space"  # owner 2026-12-17: no more business videos on this channel
+    assert o["profile"] == "health"  # owner 2026-12-17: no more business videos on this channel
     o = jobs.clean_options({"topic": "Ruth"})
     assert o["channel"] == "bible-chronicles" and o["profile"] == "bible"
 

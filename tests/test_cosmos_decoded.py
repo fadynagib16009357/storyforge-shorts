@@ -4,9 +4,9 @@ from storyforge import channels, discover, jobs, lang, profiles, state
 
 def test_channel_is_space_only():
     c = channels.get("money-mechanics")
-    assert c["name"] == "Cosmos Decoded" and c["default_profile"] == "space" and c["profiles"] == ["space"]
+    assert c["name"] == "Health Decoded" and c["default_profile"] == "health" and c["profiles"] == ["health"]
     assert c["secret_suffix"] == "_MM" and c["state_suffix"] == "_money-mechanics"  # nothing set up breaks
-    assert channels.key_for_profile("space") == "money-mechanics"
+    assert channels.key_for_profile("health") == "money-mechanics"
     assert c["edge_only"] and c["schedule"]["shorts_per_long"] <= c["schedule"]["shorts_per_day"]
 
 
@@ -20,15 +20,16 @@ def test_space_profile():
 def test_topic_learning_ignores_business_videos(monkeypatch):
     state.save("analytics_money-mechanics", {"videos": [
         {"title": "The Pack-In Gamble That Beat Nintendo", "published": "2026-12-15T01:00:00Z", "views": 276},
-        {"title": "What If the Moon Disappeared?", "published": "2026-12-18T01:00:00Z", "views": 40}]})
-    assert discover.best_kinds("money-mechanics") == ["What If the Moon Disappeared?"]
-    assert discover.BRIEFS["money-mechanics"][2] is discover.SPACE_SEEDS
+        {"title": "Is Coffee Bad for Your Heart?", "published": "2026-12-18T01:00:00Z", "views": 40}]})
+    assert discover.best_kinds("money-mechanics") == ["Is Coffee Bad for Your Heart?"]
+    assert discover.BRIEFS["money-mechanics"][2] is discover.HEALTH_SEEDS
 
 
-def test_space_descriptions_say_artists_impressions():
-    job = {"profile": "space", "language": "en-US",
+def test_health_descriptions_say_not_medical_advice():
+    job = {"profile": "health", "language": "en-US",
            "plan": {"yt": {"description_intro": "Intro.", "hashtags": ["#space"]}, "sources": []}}
-    assert "artist's impressions" in jobs.long_description(job)
+    assert "not medical advice" in jobs.long_description(job)
     sh = {"yt": {"hook_line": "Hook.", "hashtags": ["#Shorts"]}}
-    assert "artist's impressions" in jobs.short_description(job, sh, None)
-    assert lang.s("ar", "about_space")
+    assert "not medical advice" in jobs.short_description(job, sh, None)
+    assert lang.s("ar", "about_health")
+    assert "doctor" in profiles.get("health")["rules"] and profiles.get("health")["papers_context"]

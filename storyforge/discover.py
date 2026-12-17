@@ -1,4 +1,4 @@
-"""Topic discovery, the per-channel schedule, and channel analytics (Cosmos Decoded and Body Decoded).
+"""Topic discovery, the per-channel schedule, and channel analytics (Health Decoded and Body Decoded).
 
 Topics come from a seed list + the model, never repeating a past topic, and lean toward the
 kinds of topics that performed best on the channel (views and average % viewed).
@@ -47,27 +47,27 @@ FITNESS_SEEDS = [
     "What Happens If You Sleep 5 Hours Every Night?", "What Happens If You Run Every Morning?",
     "What Happens If You Train Abs Every Day?", "What Happens If You Drink Coffee Before Every Workout?",
 ]
-# Owner 2026-12-17: Money Mechanics (channel key "money-mechanics") is now Cosmos Decoded, space and physics.
-SPACE_SEEDS = [
-    "What would happen if you fell into a black hole?", "What if the Moon disappeared tonight?",
-    "How big is the universe, really?", "Why Venus is hotter than Mercury", "What is inside a neutron star?",
-    "What happens when the Sun dies?", "How the Voyager probes are still talking to Earth",
-    "What if Earth stopped spinning?", "Why Saturn's rings are disappearing", "The coldest place in the universe",
-    "What is dark matter, and why can't we see it?", "How long would it take to travel to the nearest star?",
-    "What happened in the first second after the Big Bang?", "Why Jupiter's Great Red Spot is shrinking",
-    "What if a rogue planet entered the solar system?", "How a teaspoon of neutron star weighs a billion tonnes",
-    "The biggest star ever found", "What is a magnetar?", "Why there is water on the Moon",
-    "What does Mars look like from its surface?", "How the James Webb telescope sees the first galaxies",
-    "Why time slows down near a black hole", "What is the Great Attractor?", "Could we live on Titan?",
+# Owner 2026-12-17: Money Mechanics (channel key "money-mechanics") is now Health Decoded, everyday health.
+HEALTH_SEEDS = [
+    "What happens to your body when you drink water first thing in the morning?",
+    "Is breakfast really the most important meal of the day?", "What one night of bad sleep does to your brain",
+    "Why you wake up at 3 a.m.", "Is coffee good or bad for your heart?", "What sugar actually does inside your body",
+    "Why your gut is called your second brain", "Do you really need 8 glasses of water a day?",
+    "What happens when you sit all day", "Are eggs bad for your cholesterol?", "What ultra-processed food does to you",
+    "Why you get a headache when you're dehydrated", "What happens to your body when you stop eating sugar",
+    "Is it bad to crack your knuckles?", "What your blood pressure numbers really mean",
+    "Why some people need less sleep than others", "What happens when you hold in a sneeze",
+    "Is it bad to sleep with your phone next to you?", "What stress does to your heart",
+    "Why you feel tired after eating", "Is brown bread really healthier than white?",
 ]
 BRIEFS = {
-    "money-mechanics": ("a faceless English space and physics YouTube channel (Cosmos Decoded)",
-                        "mind-bending, well-known space questions people already search for: black holes, the scale "
-                        "of the universe, planets and moons, stars and supernovae, neutron stars, real missions "
-                        "(Voyager, James Webb, Apollo, Mars rovers), and 'what if' thought experiments based on real "
-                        "physics (what if the Moon disappeared, what if you fell into a black hole). Short, curious "
-                        "titles; factual and well documented (on Wikipedia), evergreen; never pseudoscience, "
-                        "conspiracy theories, fake alien claims or doom fear-mongering", SPACE_SEEDS),
+    "money-mechanics": ("a faceless English everyday-health YouTube channel (Health Decoded)",
+                        "common health questions and myths people already search for: food and drinks, sleep, the "
+                        "heart, gut, brain, skin, ageing, everyday symptoms and habits ('Is coffee bad for your "
+                        "heart?', 'Why you wake up at 3 a.m.'). Backed by systematic reviews and health authorities; "
+                        "evergreen; never gym or workout topics (another channel covers those), never cures, miracle "
+                        "foods, detoxes, extreme diets, rapid weight loss, medicine or supplement doses, or anything "
+                        "that contradicts health-authority guidance", HEALTH_SEEDS),
     "body-decoded": ("a faceless English fitness-science YouTube channel (Body Decoded)",
                      "'What happens if you ... every day / for 30 days' about exercises, habits, sleep, nutrition and "
                      "supplements, backed by scientific studies; safe, no dangerous challenges, no steroids, no "

@@ -35,6 +35,9 @@ STRINGS = {
         "about_space": "Space scenes are AI-generated artist's impressions, not real photos. Charts are drawn from the "
                        "figures in the sources listed.",
         "short_note_space": " Space scenes are artist's impressions, not real photos.",
+        "about_health": "Based on the research listed above. This video is for education only and is not medical "
+                        "advice: talk to your doctor about your own health, and get urgent help for serious symptoms.",
+        "short_note_health": " Educational only, not medical advice.",
         "source": " Source: ",
         "playlist_suffix": "",
     },
@@ -58,6 +61,9 @@ STRINGS = {
         "about_space": "مشاهد الفضاء رسوم تخيلية مولّدة بالذكاء الاصطناعي وليست صورًا حقيقية. الرسوم البيانية مأخوذة من "
                        "الأرقام الواردة في المصادر المذكورة.",
         "short_note_space": " مشاهد الفضاء رسوم تخيلية وليست صورًا حقيقية.",
+        "about_health": "مبني على الأبحاث المذكورة أعلاه. هذا الفيديو للتعليم فقط وليس نصيحة طبية: استشر طبيبك بشأن "
+                        "صحتك، واطلب المساعدة العاجلة عند الأعراض الخطيرة.",
+        "short_note_health": " محتوى تعليمي فقط، وليس نصيحة طبية.",
         "source": " المصدر: ",
         "playlist_suffix": " (عربي)",
     },
