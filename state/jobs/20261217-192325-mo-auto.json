@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-17T19:23:25+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -44,7 +44,9 @@
   "[2026-12-17T20:19:12+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vxheGtrnkhM/edit → 'Related video' → choose “Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze” (https://youtu.be/mRPJudLEsBE) → Save.",
   "[2026-12-17T20:19:17+00:00] Short 2 uploaded: https://youtube.com/shorts/8WN2v-tOg9w (public). Related video: manual_required",
   "[2026-12-17T20:19:17+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8WN2v-tOg9w/edit → 'Related video' → choose “Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze” (https://youtu.be/mRPJudLEsBE) → Save.",
-  "[2026-12-17T20:21:16+00:00] restored saved work files from the previous run"
+  "[2026-12-17T20:21:16+00:00] restored saved work files from the previous run",
+  "[2026-12-17T20:21:25+00:00] publishing verified: mRPJudLEsBE=public, vxheGtrnkhM=public, 8WN2v-tOg9w=public",
+  "[2026-12-17T20:21:25+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -92,9 +94,9 @@
     "playlist": "Engineering Failures",
     "comment_id": "UgxpvpZFiXszP9uhJ-x4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -113,9 +115,9 @@
     "playlist": "Engineering Failures",
     "comment_id": "UgxIIlAWds8IzycMLwB4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -128,11 +130,11 @@
    "comment_id": "UgzdJpCwDl4BTKNL5qV4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-17T20:21:16+00:00",
+ "updated": "2026-12-17T20:21:25+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Flaw That Tore Down the Tacoma Narrows Bridge",
@@ -1682,5 +1684,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
