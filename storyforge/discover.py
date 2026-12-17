@@ -1,4 +1,4 @@
-"""Topic discovery, the per-channel schedule, and channel analytics (Cosmos Decoded and Body Decoded).
+"""Topic discovery, the per-channel schedule, and channel analytics (History Decoded and Body Decoded).
 
 Topics come from a seed list + the model, never repeating a past topic, and lean toward the
 kinds of topics that performed best on the channel (views and average % viewed).
@@ -47,27 +47,25 @@ FITNESS_SEEDS = [
     "What Happens If You Sleep 5 Hours Every Night?", "What Happens If You Run Every Morning?",
     "What Happens If You Train Abs Every Day?", "What Happens If You Drink Coffee Before Every Workout?",
 ]
-# Owner 2026-12-17: Money Mechanics (channel key "money-mechanics") is now Cosmos Decoded, space and physics.
-SPACE_SEEDS = [
-    "What would happen if you fell into a black hole?", "What if the Moon disappeared tonight?",
-    "How big is the universe, really?", "Why Venus is hotter than Mercury", "What is inside a neutron star?",
-    "What happens when the Sun dies?", "How the Voyager probes are still talking to Earth",
-    "What if Earth stopped spinning?", "Why Saturn's rings are disappearing", "The coldest place in the universe",
-    "What is dark matter, and why can't we see it?", "How long would it take to travel to the nearest star?",
-    "What happened in the first second after the Big Bang?", "Why Jupiter's Great Red Spot is shrinking",
-    "What if a rogue planet entered the solar system?", "How a teaspoon of neutron star weighs a billion tonnes",
-    "The biggest star ever found", "What is a magnetar?", "Why there is water on the Moon",
-    "What does Mars look like from its surface?", "How the James Webb telescope sees the first galaxies",
-    "Why time slows down near a black hole", "What is the Great Attractor?", "Could we live on Titan?",
+# Owner 2026-12-17: Money Mechanics (channel key "money-mechanics") is now History Decoded.
+HISTORY_SEEDS = [
+    "Why the Titanic really sank", "The last day of Pompeii", "What happened to the lost colony of Roanoke?",
+    "The mystery of the Mary Celeste", "Why the Hindenburg burst into flames", "The Great Fire of London",
+    "How the Library of Alexandria was really lost", "The Great Molasses Flood of Boston",
+    "Why the Vasa warship sank 20 minutes into its first voyage", "The year without a summer, 1816",
+    "The Tunguska explosion: what flattened a Siberian forest?", "What happened to the Franklin expedition?",
+    "Why the Bronze Age civilisations collapsed", "Why the Tacoma Narrows Bridge tore itself apart",
+    "The Antikythera mechanism: an ancient computer", "How Krakatoa's 1883 eruption was heard 3,000 miles away",
+    "Gobekli Tepe: the temple older than farming", "Why Easter Island's society declined",
+    "The Dancing Plague of 1518", "How Apollo 13 made it home", "The Chernobyl disaster: the night it happened",
+    "Why the Maya abandoned their great cities",
 ]
 BRIEFS = {
-    "money-mechanics": ("a faceless English space and physics YouTube channel (Cosmos Decoded)",
-                        "mind-bending, well-known space questions people already search for: black holes, the scale "
-                        "of the universe, planets and moons, stars and supernovae, neutron stars, real missions "
-                        "(Voyager, James Webb, Apollo, Mars rovers), and 'what if' thought experiments based on real "
-                        "physics (what if the Moon disappeared, what if you fell into a black hole). Short, curious "
-                        "titles; factual and well documented (on Wikipedia), evergreen; never pseudoscience, "
-                        "conspiracy theories, fake alien claims or doom fear-mongering", SPACE_SEEDS),
+    "money-mechanics": ("a faceless English history YouTube channel (History Decoded)",
+                        "famous disasters, unsolved mysteries, lost cities and empires, engineering failures and "
+                        "turning points that people already know and search for, with a surprising angle. Factual, "
+                        "well documented (on Wikipedia), evergreen; never events from the last 30 years, terror "
+                        "attacks, genocides, school shootings, conspiracy theories or gore", HISTORY_SEEDS),
     "body-decoded": ("a faceless English fitness-science YouTube channel (Body Decoded)",
                      "'What happens if you ... every day / for 30 days' about exercises, habits, sleep, nutrition and "
                      "supplements, backed by scientific studies; safe, no dangerous challenges, no steroids, no "

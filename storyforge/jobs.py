@@ -1235,8 +1235,8 @@ def long_description(job):
         about.append(lang.s(job, "about_bible"))
     if job["profile"] == "business":
         about.append(lang.s(job, "about_business"))
-    if job["profile"] == "space":
-        about.append(lang.s(job, "about_space"))
+    if job["profile"] in ("space", "history_docs"):
+        about.append(lang.s(job, "about_" + job["profile"]))
     parts.append(" ".join(about))
     if job["profile"] == "fitness":
         parts.append(FITNESS_CTA)
@@ -1252,7 +1252,7 @@ def short_description(job, sh, long_id):
     note = lang.s(job, "short_note")
     if job["profile"] == "bible":
         note += lang.s(job, "short_note_bible")
-    if job["profile"] in ("business", "space"):
+    if job["profile"] in ("business", "space", "history_docs"):
         note += lang.s(job, "short_note_" + job["profile"])
         if plan.get("sources"):
             note += lang.s(job, "source") + plan["sources"][0]["title"]
@@ -1509,7 +1509,7 @@ def check_dependencies():
 
 
 # ======================================================================= main loop
-PRIORITY = ["money-mechanics"]  # channels to work on first (owner's current focus; now Cosmos Decoded)
+PRIORITY = ["money-mechanics"]  # channels to work on first (owner's current focus; now History Decoded)
 
 
 def active_jobs():

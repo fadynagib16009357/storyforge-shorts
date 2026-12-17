@@ -35,6 +35,9 @@ STRINGS = {
         "about_space": "Space scenes are AI-generated artist's impressions, not real photos. Charts are drawn from the "
                        "figures in the sources listed.",
         "short_note_space": " Space scenes are artist's impressions, not real photos.",
+        "about_history_docs": "Pictures are AI-generated reconstructions, not historical photos. Facts and figures come "
+                              "from the sources listed above.",
+        "short_note_history_docs": " Pictures are AI reconstructions, not historical photos.",
         "source": " Source: ",
         "playlist_suffix": "",
     },
@@ -58,6 +61,9 @@ STRINGS = {
         "about_space": "مشاهد الفضاء رسوم تخيلية مولّدة بالذكاء الاصطناعي وليست صورًا حقيقية. الرسوم البيانية مأخوذة من "
                        "الأرقام الواردة في المصادر المذكورة.",
         "short_note_space": " مشاهد الفضاء رسوم تخيلية وليست صورًا حقيقية.",
+        "about_history_docs": "الصور إعادة تخيل مولّدة بالذكاء الاصطناعي وليست صورًا تاريخية. الحقائق والأرقام من "
+                              "المصادر المذكورة أعلاه.",
+        "short_note_history_docs": " الصور إعادة تخيل بالذكاء الاصطناعي وليست صورًا تاريخية.",
         "source": " المصدر: ",
         "playlist_suffix": " (عربي)",
     },

@@ -116,7 +116,7 @@ PROFILES = {
     },
     # Owner 2026-12-17: Money Mechanics left business storytelling for space and physics. In faceless-channel data
     # (VIDIO, Nov 2026) science & space had the highest median Shorts views (104K) and money & business one of the
-    # lowest (3.8K); the channel is renamed Cosmos Decoded. Old business jobs keep the "business" profile above.
+    # lowest (3.8K); kept as an option; the channel went to "history_docs" instead (see below).
     "space": {
         "label": "Space & Physics",
         "rules": """- Curiosity-driven space and physics: the scale of the universe, black holes, planets and moons, stars,
@@ -151,6 +151,55 @@ PROFILES = {
         "short_cta": 'watch the full video, ending with exactly: "The full video is on the channel."',
         "playlists": ["What If...", "Black Holes", "Planets & Moons", "Scale of the Universe", "Stars & Supernovae",
                       "Space Missions", "Physics Explained", "Strange Space Objects"],
+    },
+    # Owner 2026-12-17 (final): the old Money Mechanics channel becomes History Decoded: famous disasters, mysteries
+    # and turning points. Chosen for earnings: strong Shorts AND long-video views in faceless-channel data (VIDIO, Nov
+    # 2026: history 79K / 27K median), long videos bring the watch hours monetization needs, and it is not a sensitive
+    # (health / finance) topic. Its own key so Bible Chronicles' "history" profile keeps going to Bible Chronicles.
+    "history_docs": {
+        "label": "History: Disasters, Mysteries & Turning Points",
+        "rules": """- Famous history people already search for: disasters (Titanic, Pompeii, the Hindenburg), unsolved
+  mysteries (Roanoke, the Mary Celeste), lost cities and empires, engineering failures and turning points. Hook with
+  the most surprising true detail in plain words, then tell it as a story with real people, decisions and
+  consequences, and end with why it still matters today and a question for viewers.
+- Accurate dates, names, places and numbers, only from the research notes. Never invent quotes, people, events or
+  figures. Clearly separate established fact from theory, legend and debate ("historians disagree", "one theory is").
+  No conspiracy theories, no fake "hidden history".
+- Have a point of view: one clear thesis in the first 30 seconds ("The Titanic didn't sink because of the iceberg
+  alone"), argued with evidence; add at least one thing most people miss.
+- Advertiser-friendly and respectful: no graphic descriptions of death, injury or violence (say what happened,
+  not how bodies looked), no sensationalising victims, and no events from the last 30 years, terror attacks,
+  genocides or school shootings. Wars only at the level of decisions and consequences, never combat gore.
+- Narrator, never a historian or eyewitness: no invented personal experience, no "as a historian".
+- The channel's call to action is "Subscribe for more history." Use it once, as the closing line.
+- Charts: when the notes contain 3-8 comparable figures (dates, sizes, costs, distances), add a "chart" scene using
+  only numbers from the notes, with the source.
+- Visuals: cinematic, period-accurate scenes, places, ships, buildings, objects and maps; real people only from
+  behind, in silhouette or at a distance (no realistic portraits of real people); no gore, no bodies, no logos,
+  flags with readable text, or readable text anywhere.""",
+        "research": ["wikipedia"],
+        "style": "cinematic historical documentary film still, period-accurate setting, costume and architecture, "
+                 "moody natural light, rich film colour grade, 35mm, epic sense of place, people only from behind, "
+                 "in silhouette or at a distance, no faces in close-up, no gore, no text or letters anywhere",
+        # Edge "Andrew": the owner's chosen natural voice (Kokoro sounded slow and AI on Body Decoded)
+        "voice": "en-US-AndrewNeural", "short_voice": "en-US-AndrewNeural", "mood": "mystery", "category_id": "27",
+        "voice_variety": True,
+        "tags": ["history", "history documentary", "history mysteries", "historical disasters", "unsolved mysteries",
+                 "ancient history", "history explained", "what really happened"],
+        "label_start": "", "label_end": "AI-generated visuals and narration · reconstructions, not historical photos",
+        "charts": True, "quick_shorts": True,
+        "hook_example": "The Titanic's lookouts had no binoculars.",
+        "short_cta": 'watch the full video, ending with exactly: "The full video is on the channel."',
+        # rotated by planner.pick_format so no two videos in a row share a shape
+        "formats": {
+            "documentary": "the full story in order, from the warning signs to the aftermath",
+            "investigation": "open with the mystery or question, test the theories one by one, reveal the best answer",
+            "countdown": "4-6 decisions, mistakes or moments that led to it, each a mini-story, best last",
+            "myth_vs_fact": "what most people believe about it, then what the evidence really shows, point by point",
+            "turning_point": "the one moment everything changed: before, the moment itself, and how the world after differs",
+        },
+        "playlists": ["History's Mysteries", "Disasters That Changed History", "Turning Points", "Lost Cities & Empires",
+                      "Engineering Failures", "Ancient Worlds", "Myths vs History"],
     },
     "fitness": {
         "label": "Fitness & the Human Body",

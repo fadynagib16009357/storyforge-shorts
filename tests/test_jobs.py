@@ -383,11 +383,11 @@ def test_business_publish_adds_playlist_and_comment(monkeypatch, tmp_path):
 
 def test_channel_options():
     o = jobs.clean_options({"channel": "money-mechanics", "long_minutes": 0, "shorts": 3})
-    assert (o["profile"], o["topic"], o["long_minutes"], o["shorts"]) == ("space", "auto", 0, 3)
+    assert (o["profile"], o["topic"], o["long_minutes"], o["shorts"]) == ("history_docs", "auto", 0, 3)
     o = jobs.clean_options({"channel": "money-mechanics", "profile": "bible", "topic": "Black holes"})
-    assert o["profile"] == "space"  # a niche never leaks into the other channel
+    assert o["profile"] == "history_docs"  # a niche never leaks into the other channel
     o = jobs.clean_options({"channel": "money-mechanics", "profile": "business", "topic": "auto"})
-    assert o["profile"] == "space"  # owner 2026-12-17: no more business videos on this channel
+    assert o["profile"] == "history_docs"  # owner 2026-12-17: no more business videos on this channel
     o = jobs.clean_options({"topic": "Ruth"})
     assert o["channel"] == "bible-chronicles" and o["profile"] == "bible"
 
@@ -414,17 +414,17 @@ def test_schedule_creates_business_jobs(monkeypatch):
     assert due[0][1]["long_minutes"] == 10 and due[0][1]["shorts"] == 2
     assert discover.due_jobs(monday) == []  # once per day
     sat = datetime(2026, 12, 12, 9, tzinfo=timezone.utc)
-    assert discover.due_jobs(sat)[0][1]["long_minutes"] == 10  # Cosmos Decoded: a video every day
+    assert discover.due_jobs(sat)[0][1]["long_minutes"] == 10  # History Decoded: a video every day
     discover.set_schedule("money-mechanics", paused=True)
     assert discover.due_jobs(datetime(2026, 12, 9, 9, tzinfo=timezone.utc)) == []
 
 
 def test_topic_discovery_avoids_repeats(monkeypatch):
     from storyforge import discover, llm
-    monkeypatch.setattr(discover, "past_topics", lambda ch: ["What would happen if you fell into a black hole?"])
+    monkeypatch.setattr(discover, "past_topics", lambda ch: ["Why the Titanic really sank"])
     monkeypatch.setattr(llm, "generate_json", lambda *a, **k: {"topics": [
-        {"topic": "What happens if you fall into a black hole"}, {"topic": "What is inside a neutron star?"}]})
-    assert discover.pick_topic("money-mechanics") == "What is inside a neutron star?"
+        {"topic": "Why the Titanic sank"}, {"topic": "The mystery of the Mary Celeste"}]})
+    assert discover.pick_topic("money-mechanics") == "The mystery of the Mary Celeste"
 
 
 def test_cloudflare_response_shapes():

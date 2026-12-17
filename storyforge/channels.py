@@ -27,13 +27,13 @@ CHANNELS = {
         # owner 2026-12-08: Bible Chronicles is Bible-only again; no copies of other channels' videos (also_upload)
         "accept_copies": False,
     },
-    # owner 2026-12-17: this channel left business storytelling for space and physics and is renamed Cosmos Decoded
-    # (renamed on YouTube by the owner). The key, secrets (_MM), release tag and state files keep their old names
-    # so nothing already set up breaks.
+    # owner 2026-12-17: this channel left business storytelling for history (disasters, mysteries, turning points)
+    # and is renamed History Decoded (renamed on YouTube by the owner). The key, secrets (_MM), release tag and state
+    # files keep their old names so nothing already set up breaks.
     "money-mechanics": {
-        "name": "Cosmos Decoded", "channel_id": "UCqzlj0m_r7MSnxF4XdxbqmQ", "secret_suffix": "_MM",
-        "release_tag": "money-mechanics-queue", "release_name": "Cosmos Decoded video queue (draft, private)",
-        "state_suffix": "_money-mechanics", "default_profile": "space", "profiles": ["space"],
+        "name": "History Decoded", "channel_id": "UCqzlj0m_r7MSnxF4XdxbqmQ", "secret_suffix": "_MM",
+        "release_tag": "money-mechanics-queue", "release_name": "History Decoded video queue (draft, private)",
+        "state_suffix": "_money-mechanics", "default_profile": "history_docs", "profiles": ["history_docs"],
         # the day the niche changed: topic discovery learns only from videos published since then
         "niche_since": "2026-12-17",
         # one 10-minute video a day with 2 Shorts, at most 2 Shorts published a day (no backlog builds up)

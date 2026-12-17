@@ -12,12 +12,13 @@ to `state/scripts/used/`. Files it cannot read go to `state/scripts/rejected/` w
 
 Channels (folder names): `bible-chronicles`, `money-mechanics`, `body-decoded`.
 
-**money-mechanics is now Cosmos Decoded** (owner 2026-12-17): space and physics, profile `space`, no more business.
-Topics: well-known, mind-bending space questions (black holes, scale of the universe, planets and moons, stars,
-neutron stars, real missions, "what if" thought experiments on real physics). Every number from your research notes;
-hypotheses marked as open; no pseudoscience, conspiracy, fake alien claims or doom fear-mongering. Close the long
-video with "Subscribe for more of the universe." Visuals: cinematic space scenes, no faces, logos, flags or text.
-Up to 2 Shorts per script. Playlists: see `storyforge/profiles.py` → `space` → `playlists`.
+**money-mechanics is now History Decoded** (owner 2026-12-17): history, profile `history_docs`, no more business.
+Topics: famous disasters, unsolved mysteries, lost cities and empires, engineering failures and turning points people
+already search for. Facts only from your research notes; theory and legend marked as such; no conspiracy theories.
+Advertiser-friendly: no gore or graphic deaths, no events from the last 30 years, terror attacks, genocides or school
+shootings. Close the long video with "Subscribe for more history." Visuals: period-accurate scenes, real people only
+from behind or at a distance, no readable text. Up to 2 Shorts per script. Formats: see `storyforge/profiles.py` →
+`history_docs` → `formats`. Playlists: same place → `playlists`.
 
 **body-decoded** (fitness science, profile `fitness`) has its own rhythm (owner 2026-12-13, replaces "3 videos + 9 Shorts
 every day"; details in `state/scripts/notes/body-decoded.md` → "Growth reset"):
@@ -55,7 +56,7 @@ every day"; details in `state/scripts/notes/body-decoded.md` → "Growth reset")
 {
   "topic": "short topic name",
   "format": "documentary | investigation | countdown | myth_vs_fact | versus | lesson",
-  "profile": "bible | space | fitness",
+  "profile": "bible | history_docs | fitness",
   "long_minutes": 10,
   "passage": "Bible only, e.g. 1 Samuel 17",
   "plan": { ...see below... }
@@ -76,11 +77,11 @@ structure):
   - Total narration for a 10-minute video: **1,250-1,650 words**, about **70-90 scenes**.
   - Bible: quote scripture only as a scene with `"scripture": "Book C:V"` (max 3 verses),
     optional short `"intro"` and **empty `text`**. Never type verse text yourself.
-  - Space and business: up to 2 chart scenes per chapter, max ~8 per video:
+  - History and business: up to 2 chart scenes per chapter, max ~8 per video:
     `"chart": {"kind": "bar|line", "title": "Blockbuster stores", "unit": "", "labels": ["1989", "1994", "2004"],
     "values": [1079, 3700, 9094], "source": "Wikipedia: Blockbuster LLC"}`.
     **Every value must appear verbatim in `research_text`**, or the chart is dropped.
-- `research_text`: (space and business, required) your research notes as plain text, including every
+- `research_text`: (history and business, required) your research notes as plain text, including every
   number you use, with where it came from.
 - `sources`: `[{"title": "...", "url": "..."}]`, the pages you actually used.
 - `thumbnail`: `{"visual": "...", "text": "2-4 WORDS", "chars": [ids]}`
@@ -90,8 +91,8 @@ structure):
     `"image_from": <index of a long-video scene to reuse its picture>` or `null` with its own `visual`.
     Long-video scene indexes count across all chapters from 0.
   - 90-125 words, 35-55 seconds. Scene 1 is the hook (under 14 words, no greeting).
-    **money-mechanics (Cosmos Decoded):** 80-100 words, 32-42 seconds, 8-11 scenes; scene 1 states the most
-    surprising fact straight away ("A teaspoon of a neutron star weighs a billion tonnes."). Prefer questions people
+    **money-mechanics (History Decoded):** 80-100 words, 32-42 seconds, 8-11 scenes; scene 1 states the most
+    surprising true detail straight away ("The Titanic's lookouts had no binoculars."). Prefer stories people
     already search for; last line "The full video is on the channel."
     Its own script, not a cut of the long video; one clear fact/moment/lesson;
     last line points to the full video ("The full story is on our channel.").
@@ -99,8 +100,8 @@ structure):
     "hook_line": "...", "screen_hook": "3-7 word headline", "hashtags": ["#Shorts", ...]}`
 - `yt` (long video): `{"title": "...", "titles": [3 options, max 70 chars], "best": 0,
   "description_intro": "2-3 sentences", "tags": [8-15], "hashtags": [3],
-  "pinned_comment": "a question for viewers (Cosmos Decoded, Body Decoded)", "playlist": "one of the channel's playlists"}`.
-  Cosmos Decoded playlists: see `storyforge/profiles.py` → `space` → `playlists`.
+  "pinned_comment": "a question for viewers (History Decoded, Body Decoded)", "playlist": "one of the channel's playlists"}`.
+  History Decoded playlists: see `storyforge/profiles.py` → `history_docs` → `playlists`.
 
 ## Make every video feel made by a person (YouTube "inauthentic content" rule)
 YouTube does not monetize channels whose videos look mass-produced from one template. So:

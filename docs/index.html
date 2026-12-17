@@ -63,7 +63,7 @@ a{color:var(--accent)}details summary{cursor:pointer;color:var(--muted);font-siz
     <div class="card">
       <h2>New video</h2>
       <label for="channelSel">Channel</label><select id="channelSel">
-        <option value="bible-chronicles" selected>Bible Chronicles</option><option value="money-mechanics">Cosmos Decoded (space)</option><option value="body-decoded">Body Decoded (fitness)</option></select>
+        <option value="bible-chronicles" selected>Bible Chronicles</option><option value="money-mechanics">History Decoded (history)</option><option value="body-decoded">Body Decoded (fitness)</option></select>
       <label for="topic">Topic <span class="muted small">(type <b>auto</b> to let the bot pick a new one)</span></label>
       <input id="topic" value="The Story of Joseph" maxlength="160" placeholder="e.g. The Story of Joseph">
       <div class="row">
@@ -72,7 +72,7 @@ a{color:var(--accent)}details summary{cursor:pointer;color:var(--muted);font-siz
           <option value="science">Science</option><option value="education">Educational</option>
           <option value="book_summary">Book Summaries</option><option value="biography">Biographies</option>
           <option value="technology">Technology</option><option value="philosophy">Philosophy</option>
-          <option value="storytelling">General Storytelling</option><option value="business">Business &amp; Money</option><option value="space">Space &amp; Physics</option><option value="fitness">Fitness &amp; Body</option></select></div>
+          <option value="storytelling">General Storytelling</option><option value="business">Business &amp; Money</option><option value="history_docs">History Decoded</option><option value="fitness">Fitness &amp; Body</option></select></div>
         <div><label for="language">Language</label><select id="language">
           <option value="en-US" selected>English (US)</option><option value="en-GB">English (UK)</option><option value="ar">العربية (Arabic)</option></select></div>
       </div>
@@ -105,7 +105,7 @@ a{color:var(--accent)}details summary{cursor:pointer;color:var(--muted);font-siz
       <details><summary>Advanced</summary>
         <label for="passage">Bible passage (optional)</label><input id="passage" placeholder="e.g. Genesis 37-50">
         <label class="flex"><input type="checkbox" id="use_seed" checked style="width:auto"> Use the ready-made script when one exists for this topic (Joseph)</label>
-        <label class="flex"><input type="checkbox" id="spread" style="width:auto"> Spread the Shorts out (max 2 per day on Cosmos Decoded) instead of publishing them all at once</label>
+        <label class="flex"><input type="checkbox" id="spread" style="width:auto"> Spread the Shorts out (max 2 per day on History Decoded) instead of publishing them all at once</label>
       </details>
       <div id="publishNote" class="note hidden"></div>
       <div class="actions">
@@ -202,12 +202,12 @@ async function request(action,payload){
 }
 
 function opts(){const o={};["topic","profile","language","long_minutes","shorts","short_seconds","visual_style","voice","publish","passage"].forEach(k=>o[k]=$("#"+k).value.trim());o.use_seed=$("#use_seed").checked;o.spread=$("#spread").checked;o.channel=$("#channelSel").value;return o}
-const CH_NAME={"bible-chronicles":"Bible Chronicles","money-mechanics":"Cosmos Decoded","body-decoded":"Body Decoded"};
-const CH_PROFILE={"bible-chronicles":"bible","money-mechanics":"space","body-decoded":"fitness"};
+const CH_NAME={"bible-chronicles":"Bible Chronicles","money-mechanics":"History Decoded","body-decoded":"Body Decoded"};
+const CH_PROFILE={"bible-chronicles":"bible","money-mechanics":"history_docs","body-decoded":"fitness"};
 function chName(j){return CH_NAME[j.channel||"bible-chronicles"]||j.channel}
 function lenText(j){return (j.long_minutes?j.long_minutes+" min + ":"Shorts only: ")+j.shorts+" Shorts"}
 function onChannel(){const c=$("#channelSel").value,own=c!=="bible-chronicles",pr=CH_PROFILE[c];
-  [...$("#profile").options].forEach(o=>o.disabled=own?o.value!==pr:["business","space","fitness"].includes(o.value));
+  [...$("#profile").options].forEach(o=>o.disabled=own?o.value!==pr:["business","history_docs","fitness"].includes(o.value));
   $("#profile").value=pr;
   if(own&&/joseph/i.test($("#topic").value))$("#topic").value="auto";
   if(!own&&$("#topic").value==="auto")$("#topic").value="The Story of Joseph";

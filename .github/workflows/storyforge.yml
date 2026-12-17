@@ -51,7 +51,7 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
-      # Cosmos Decoded (formerly Money Mechanics; secrets keep the _MM names): its own token (client id/secret fall back to the shared OAuth app)
+      # History Decoded (formerly Money Mechanics; secrets keep the _MM names): its own token (client id/secret fall back to the shared OAuth app)
       YT_REFRESH_TOKEN_MM: ${{ secrets.YT_REFRESH_TOKEN_MM }}
       YT_CLIENT_ID_MM: ${{ secrets.YT_CLIENT_ID_MM }}
       YT_CLIENT_SECRET_MM: ${{ secrets.YT_CLIENT_SECRET_MM }}

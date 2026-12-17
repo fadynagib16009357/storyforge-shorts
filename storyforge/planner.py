@@ -5,6 +5,7 @@ Work is split into several small requests (outline, one per chapter, review, one
 works with the smaller fallback models and so a quota pause loses at most one step: each finished step is saved
 in job["plan_steps"] and skipped when the job resumes.
 """
+import hashlib
 import json
 import random
 import re
@@ -99,16 +100,41 @@ def do_research(job):
 
 
 # ---------------------------------------------------------------- step 2: outline
+def pick_format(job):
+    """YouTube does not monetize channels whose videos look made from one template ("inauthentic content"), so a
+    profile with "formats" rotates them: the format used least recently on this channel comes next."""
+    fmts = list(profiles.get(job["profile"]).get("formats") or {})
+    if not fmts:
+        return None
+    from . import jobs as _jobs
+    recent = [(j.get("plan") or {}).get("format") or j.get("plan_steps", {}).get("outline", {}).get("format")
+              for j in _jobs.all_jobs() if j.get("channel") == job.get("channel") and j.get("id") != job.get("id")]
+    last = {f: max([i for i, r in enumerate(recent) if r == f], default=-1) for f in fmts}
+    return min(fmts, key=lambda f: (last[f], fmts.index(f)))
+
+
 def outline(job, brief):
     minutes = job["long_minutes"]
     total_words = int(minutes * lang.wpm(job))
     n_ch = max(4, min(9, round(minutes * 0.7)))
+    fmt = pick_format(job)
+    variety = ""
+    if fmt:
+        # vary the shape too: 5-8 chapters, picked per job (stable across retries)
+        n_ch = 5 + int(hashlib.sha1(str(job.get("id", job["topic"])).encode()).hexdigest(), 16) % 4
+        variety = f"""
+Format of this video: {fmt}: {profiles.get(job['profile'])['formats'][fmt]}
+Make it feel made by a person, not a template (YouTube's inauthentic-content rule):
+- State one clear, original thesis or angle in the first 30 seconds and argue it with evidence from the notes.
+- Include at least one "what most people miss" insight that a 10-second search would not give.
+- Give the chapters different lengths and the Shorts different kinds of hooks (question, number, contradiction).
+"""
     prompt = f"""Plan a long-form YouTube video.
 Topic: {job['topic']}
 Niche: {profiles.get(job['profile'])['label']}
 Target length: about {minutes} minutes of narration = about {total_words} words in total.
 Number of related Shorts to plan: {job['shorts']} (each must cover a DIFFERENT event, question, lesson or moment, with its own hook).
-
+{variety}
 RESEARCH NOTES (use these facts; do not invent others):
 {brief['text'][:12000] or '(none - rely only on well-established facts)'}
 
@@ -133,6 +159,8 @@ The "words" of all chapters must add up to about {total_words}."""
     for c in chs:  # rescale chapter word targets to the requested duration
         c["words"] = max(90, int((int(c.get("words") or tot / len(chs)) / tot) * total_words))
     out["chapters"] = chs
+    if fmt:
+        out["format"] = fmt
     out["characters"] = _clean_chars(out.get("characters", []))
     out["shorts"] = (out.get("shorts") or [])[: job["shorts"]]
     while len(out["shorts"]) < job["shorts"]:
@@ -352,6 +380,8 @@ def make_plan(job, save_step):
         "shorts_ideas": ol["shorts"], "thumbnail": ol.get("thumbnail") or {}, "sources": brief["sources"],
         "research_text": brief.get("text", ""),
     }
+    if ol.get("format"):
+        plan["format"] = ol["format"]
     if "review" not in steps:
         save_step("review", {"plan": plan, "result": review(job, plan)})
     plan = steps["review"]["plan"]

@@ -249,29 +249,30 @@ Publishing is mocked in tests; nothing is uploaded. `SF_OFFLINE=1` uses placehol
 - **Dashboard shows old data without a token:** raw GitHub files are cached for up to 5 minutes; with a token it reads live.
 
 
-## Second channel: Cosmos Decoded (space & physics; formerly Money Mechanics)
+## Second channel: History Decoded (history; formerly Money Mechanics)
 
-The same app runs a separate, faceless space-and-physics channel. Until 2026-12-17 it was Money Mechanics (business
+The same app runs a separate, faceless history channel (famous disasters, mysteries and turning points). Until 2026-12-17 it was Money Mechanics (business
 storytelling); its key `money-mechanics`, secret `YT_REFRESH_TOKEN_MM`, release and state files kept their old names.
 Everything is kept apart from Bible Chronicles:
 
-| | Bible Chronicles | Cosmos Decoded (`money-mechanics`) |
+| | Bible Chronicles | History Decoded (`money-mechanics`) |
 |---|---|---|
 | YouTube token secret | `YT_REFRESH_TOKEN` | `YT_REFRESH_TOKEN_MM` (its own sign-in; never falls back) |
 | Video storage | draft release `storyforge-queue` | draft release `money-mechanics-queue` |
 | State files | `state/channel.json`, … | `state/channel_money-mechanics.json`, `state/analytics_money-mechanics.json`, `state/schedule_money-mechanics.json` |
-| Niche | bible (and the other story niches) | space only (profile `space`) |
+| Niche | bible (and the other story niches) | history only (profile `history_docs`) |
 
 **Never the wrong channel:** before every upload the app asks YouTube which channel the token belongs to and compares the ID
 with the one saved in `storyforge/channels.py`. If they differ, nothing is uploaded and the job is marked *blocked*.
 
 **What it makes:** 8–12 min 16:9 documentaries with data charts (every number in a chart must appear in the research
 notes, otherwise the chart is dropped), 30–60 s Shorts with their own scripts, 3 title options with the strongest chosen,
-description with sources and an "artist's impressions" note, tags, hashtags, thumbnail, a playlist (created if missing),
+description with sources and an "AI reconstructions, not historical photos" note, tags, hashtags, thumbnail, a playlist (created if missing),
 and a pinned-comment suggestion that is posted as a comment (pin it in Studio; the API can't pin).
 
 **Schedule (off until you turn it on in the dashboard → YouTube tab):** a 10-minute video + 2 Shorts every day; at
-most 2 Shorts are published per day. Topic discovery learns only from videos published since the niche change. Topics are picked
+most 2 Shorts are published per day. Topic discovery learns only from videos published since the niche change. Formats rotate
+(documentary, investigation, countdown, myth vs fact, turning point) so videos never look made from one template. Topics are picked
 automatically (type `auto` as the topic), never repeating earlier ones and leaning toward what performed best.
 Requested batches (dashboard → Start, without "spread") are published as soon as quality checks pass.
 
@@ -280,7 +281,7 @@ refreshed daily into `state/analytics_money-mechanics.json`. CTR and swipe-away 
 
 **Connect it (once):** OAuth Playground (section 4 below) with scopes
 `https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/yt-analytics.readonly`, sign in and
-choose **Cosmos Decoded** (formerly Money Mechanics) on Google's account picker, then save the refresh token as the repo secret `YT_REFRESH_TOKEN_MM`.
+choose **History Decoded** (formerly Money Mechanics) on Google's account picker, then save the refresh token as the repo secret `YT_REFRESH_TOKEN_MM`.
 
 ## Known limits (honest)
 - Character consistency comes from fixed descriptions + a fixed seed per story. Faces stay similar, not identical.
