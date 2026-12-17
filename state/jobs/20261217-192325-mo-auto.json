@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-17T19:23:25+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vxheGtrnkhM/edit → 'Related video' → choose “Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze” (https://youtu.be/mRPJudLEsBE) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8WN2v-tOg9w/edit → 'Related video' → choose “Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze” (https://youtu.be/mRPJudLEsBE) → Save."
+ ],
  "log": [
   "[2026-12-17T19:23:25+00:00] job created for money-mechanics: auto (history_docs, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-17T19:27:24+00:00] topic chosen automatically: How the Tacoma Narrows Bridge Collapsed from Gentle Aerodynamic Winds",
@@ -34,7 +37,13 @@
   "[2026-12-17T20:14:56+00:00] long video rendered in 402s: 1920x1080, 9.1 min",
   "[2026-12-17T20:15:03+00:00] thumbnail ready",
   "[2026-12-17T20:17:02+00:00] Short 1 rendered: 42.8s — The Monk Who Built Iron Bridges in 1433",
-  "[2026-12-17T20:18:51+00:00] Short 2 rendered: 40.4s — Why Cable‑Stayed Bridges Skip Giant Anchors"
+  "[2026-12-17T20:18:51+00:00] Short 2 rendered: 40.4s — Why Cable‑Stayed Bridges Skip Giant Anchors",
+  "[2026-12-17T20:18:57+00:00] quality checks passed",
+  "[2026-12-17T20:19:03+00:00] long video uploaded: https://youtu.be/mRPJudLEsBE (public)",
+  "[2026-12-17T20:19:12+00:00] Short 1 uploaded: https://youtube.com/shorts/vxheGtrnkhM (public). Related video: manual_required",
+  "[2026-12-17T20:19:12+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vxheGtrnkhM/edit → 'Related video' → choose “Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze” (https://youtu.be/mRPJudLEsBE) → Save.",
+  "[2026-12-17T20:19:17+00:00] Short 2 uploaded: https://youtube.com/shorts/8WN2v-tOg9w (public). Related video: manual_required",
+  "[2026-12-17T20:19:17+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8WN2v-tOg9w/edit → 'Related video' → choose “Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze” (https://youtu.be/mRPJudLEsBE) → Save."
  ],
  "assets": {
   "shorts": [
@@ -55,7 +64,7 @@
     "title": "Why Cable‑Stayed Bridges Skip Giant Anchors"
    }
   ],
-  "work": "897640689",
+  "work": "897655479",
   "long": {
    "file": "20261217-192325-mo-auto-long.mp4",
    "asset": "897639029",
@@ -64,9 +73,65 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "vxheGtrnkhM",
+    "url": "https://youtube.com/shorts/vxheGtrnkhM",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T20:19:11+00:00",
+    "title": "The Monk Who Built Iron Bridges in 1433",
+    "related": {
+     "status": "manual_required",
+     "short_id": "vxheGtrnkhM",
+     "long_id": "mRPJudLEsBE",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/vxheGtrnkhM/edit → 'Related video' → choose “Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze” (https://youtu.be/mRPJudLEsBE) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Engineering Failures",
+    "comment_id": "UgxpvpZFiXszP9uhJ-x4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "8WN2v-tOg9w",
+    "url": "https://youtube.com/shorts/8WN2v-tOg9w",
+    "privacy": "public",
+    "uploaded_at": "2026-12-17T20:19:16+00:00",
+    "title": "Why Cable‑Stayed Bridges Skip Giant Anchors",
+    "related": {
+     "status": "manual_required",
+     "short_id": "8WN2v-tOg9w",
+     "long_id": "mRPJudLEsBE",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8WN2v-tOg9w/edit → 'Related video' → choose “Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze” (https://youtu.be/mRPJudLEsBE) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Engineering Failures",
+    "comment_id": "UgxIIlAWds8IzycMLwB4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "mRPJudLEsBE",
+   "url": "https://youtu.be/mRPJudLEsBE",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-17T20:19:03+00:00",
+   "thumbnail": "set",
+   "comment_id": "UgzdJpCwDl4BTKNL5qV4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-17T20:18:51+00:00",
+ "updated": "2026-12-17T20:19:18+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Flaw That Tore Down the Tacoma Narrows Bridge",
@@ -1552,5 +1617,69 @@
    "The Legacy in the Wind"
   ]
  ],
- "thumb_path": "state/jobs/20261217-192325-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261217-192325-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-17T20:18:57+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261217-192325-mo-auto-long.mp4",
+   "title": "Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze",
+   "description": "Discover how a modern engineering marvel was torn apart by unexpected aerodynamic forces in 1940. Learn the critical design flaws that led to the collapse of Galloping Gertie and changed bridge building forever.\n\nChapters\n00:00 A Deadly Breeze\n01:31 Anatomy of Tension\n03:16 Centuries of Precursors\n05:00 The Fatal Trade-Off\n06:32 The Morning of the Fall\n07:53 The Legacy in the Wind\n\nSources\n• Wikipedia: Suspension bridge — https://en.wikipedia.org/wiki/Suspension_bridge\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Pictures are AI-generated reconstructions, not historical photos. Facts and figures come from the sources listed above.\n\n#EngineeringFailures #TacomaNarrows #History",
+   "tags": "Tacoma Narrows Bridge, Galloping Gertie, bridge collapse, engineering failure, 1940 bridge disaster, suspension bridge design, aerodynamic instability, history documentary, history, history mysteries, historical disasters, unsolved mysteries, ancient history, history explained, what really happened",
+   "thumbnail": "state/jobs/20261217-192325-mo-auto/thumb.jpg",
+   "titles": [
+    "Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze",
+    "The Fatal Engineering Flaw That Brought Down Galloping Gertie",
+    "How Aerodynamics Destroyed the Tacoma Narrows Bridge"
+   ],
+   "pinned_comment": "Have you ever seen a structure react to wind quite like Galloping Gertie? Let us know what you think in the comments below!",
+   "playlist": "Engineering Failures"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261217-192325-mo-auto-short1.mp4",
+    "title": "The Monk Who Built Iron Bridges in 1433",
+    "description": "Five hundred years before modern engineers, a Buddhist monk was forging iron bridges.\n\n▶ Full video: Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos. Source: Wikipedia: Suspension bridge\n\n#Shorts #History #Engineering #Tibet",
+    "titles": [
+     "The Monk Who Built Iron Bridges in 1433",
+     "How Tibetans Forged Bridges 500 Years Ago",
+     "The Origins of the Suspension Bridge"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze”."
+   },
+   {
+    "n": 2,
+    "file": "20261217-192325-mo-auto-short2.mp4",
+    "title": "Why Cable‑Stayed Bridges Skip Giant Anchors",
+    "description": "Cable‑stayed bridges stay upright without miles of buried concrete.\n\n▶ Full video: Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos. Source: Wikipedia: Suspension bridge\n\n#Shorts #Engineering #Bridges #CableStayed",
+    "titles": [
+     "Why Cable‑Stayed Bridges Skip Giant Anchors",
+     "The Secret Behind Anchor‑Free Bridge Design",
+     "How Cable‑Stays Balance Themselves"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
