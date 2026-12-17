@@ -19,25 +19,27 @@
  "also_upload": "",
  "created": "2026-12-17T19:23:25+00:00",
  "status": "running",
- "stage": "images",
- "progress": 38,
- "detail": "Generating images: 56/71",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-17T19:23:25+00:00] job created for money-mechanics: auto (history_docs, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-17T19:27:24+00:00] topic chosen automatically: How the Tacoma Narrows Bridge Collapsed from Gentle Aerodynamic Winds",
-  "[2026-12-17T19:50:30+00:00] plan ready: 'Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze', 6 chapters, 74 scenes, 1343 words, 2 Shorts"
+  "[2026-12-17T19:50:30+00:00] plan ready: 'Why the Tacoma Narrows Bridge Collapsed in a Gentle Breeze', 6 chapters, 74 scenes, 1343 words, 2 Shorts",
+  "[2026-12-17T19:52:45+00:00] 71 images ready",
+  "[2026-12-17T20:00:12+00:00] narration: 9.4 min at speed 1.00, 1343 timed words, voice en-US-AndrewNeural (edge)"
  ],
  "assets": {
   "shorts": [],
-  "work": "897540674"
+  "work": "897581966"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-17T19:52:17+00:00",
+ "updated": "2026-12-17T20:00:16+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Flaw That Tore Down the Tacoma Narrows Bridge",
@@ -1510,5 +1512,6 @@
    "long_021.jpg",
    "long_033.jpg"
   ]
- }
+ },
+ "tts_engine": "edge"
 }
