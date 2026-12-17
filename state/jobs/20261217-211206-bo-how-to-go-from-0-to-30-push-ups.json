@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-17T21:12:06+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "2 Shorts already published today; the next one goes out Fri 14:00 UTC",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -36,7 +36,9 @@
   "[2026-12-17T21:28:36+00:00] Waiting for the free Edge voice quota (resets 2026-12-17 22:28 UTC)",
   "[2026-12-17T23:40:19+00:00] restored saved work files from the previous run",
   "[2026-12-17T23:41:48+00:00] Short 1 rendered: 34.9s — Can't Do 10 Push-Ups? Start Here",
-  "[2026-12-17T23:43:23+00:00] Short 2 rendered: 37.4s — Wall, Bench, Knees, Floor: The Push-Up Ladder"
+  "[2026-12-17T23:43:23+00:00] Short 2 rendered: 37.4s — Wall, Bench, Knees, Floor: The Push-Up Ladder",
+  "[2026-12-17T23:43:31+00:00] quality checks passed",
+  "[2026-12-17T23:43:34+00:00] long video uploaded: https://youtu.be/KZVZ3vqwfNc (public)"
  ],
  "assets": {
   "shorts": [
@@ -57,7 +59,7 @@
     "title": "Wall, Bench, Knees, Floor: The Push-Up Ladder"
    }
   ],
-  "work": "897918126",
+  "work": "898414714",
   "long": {
    "file": "20261217-211206-bo-how-to-go-from-0-to-30-push-ups-long.mp4",
    "asset": "897912352",
@@ -66,9 +68,20 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "KZVZ3vqwfNc",
+   "url": "https://youtu.be/KZVZ3vqwfNc",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-17T23:43:34+00:00",
+   "thumbnail": "set",
+   "comment_id": "UgytI9qvmEsToMZBINB4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-17T23:43:23+00:00",
+ "updated": "2026-12-17T23:43:38+00:00",
  "plan": {
   "title": "How to Go From 0 to 30 Push-Ups: The Complete Guide",
   "logline": "A ladder from the first push-up to thirty, with the form, the plan and the recovery.",
@@ -1384,5 +1397,69 @@
    "Your ladder"
   ]
  ],
- "thumb_path": "state/jobs/20261217-211206-bo-how-to-go-from-0-to-30-push-ups/thumb.jpg"
+ "thumb_path": "state/jobs/20261217-211206-bo-how-to-go-from-0-to-30-push-ups/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-17T23:43:29+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261217-211206-bo-how-to-go-from-0-to-30-push-ups-long.mp4",
+   "title": "How to Go From 0 to 30 Push-Ups: The Complete Guide",
+   "description": "A step-by-step ladder from your very first push-up to thirty clean reps: how to test yourself, fix your form, and train at the right level. General fitness information only, not medical advice. Visuals and voice are AI-generated.\n\nChapters\n00:00 Can you do ten?\n00:32 Test yourself\n01:22 What you actually lift\n02:08 Form first\n03:23 The ladder, step one: the wall\n03:55 Step two: the incline\n04:26 Step three: knees and negatives\n05:06 Your first full reps\n05:41 A simple weekly plan\n06:33 When it stops moving\n07:04 Food, sleep, and listening to your body\n07:47 Your ladder\n\nSources\n• Suprak et al. 2011: The effect of position on the percentage of body mass supported during traditional and modified push-up variants — https://pubmed.ncbi.nlm.nih.gov/20179649\n• The Cooper Institute: How much weight is really lifted during a push-up? — https://www.cooperinstitute.org/blog/how-much-weight-is-really-lifted-during-a-push-up\n• Wurm et al.: Kinetic analysis of several variations of push-ups — https://ojs.ub.uni-konstanz.de/cpa/article/view/4457\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#pushups #calisthenics #fitness",
+   "tags": "push ups, how to do push ups, push up progression, beginner push ups, calisthenics, bodyweight workout, home workout, push up form, knee push ups, incline push ups, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261217-211206-bo-how-to-go-from-0-to-30-push-ups/thumb.jpg",
+   "titles": [
+    "How to Go From 0 to 30 Push-Ups: The Complete Guide",
+    "Can't Do 10 Push-Ups? Do This Instead",
+    "The Push-Up Ladder: From Zero to Thirty"
+   ],
+   "pinned_comment": "What was your starting number? Comment it, and tell us which step of the ladder you're on.",
+   "playlist": "Push-Ups"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261217-211206-bo-how-to-go-from-0-to-30-push-ups-short1.mp4",
+    "title": "Can't Do 10 Push-Ups? Start Here",
+    "description": "Can't do ten push-ups? Wrong level.\n\n▶ Full video: How to Go From 0 to 30 Push-Ups: The Complete Guide\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #pushups #fitness",
+    "titles": [
+     "Can't Do 10 Push-Ups? Start Here",
+     "Why Push-Ups Feel Impossible",
+     "The Push-Up Level Nobody Tells You"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide”."
+   },
+   {
+    "n": 2,
+    "file": "20261217-211206-bo-how-to-go-from-0-to-30-push-ups-short2.mp4",
+    "title": "Wall, Bench, Knees, Floor: The Push-Up Ladder",
+    "description": "Four steps to your first push-up.\n\n▶ Full video: How to Go From 0 to 30 Push-Ups: The Complete Guide\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #pushups #fitness",
+    "titles": [
+     "Wall, Bench, Knees, Floor: The Push-Up Ladder",
+     "How to Reach Your First Push-Up",
+     "Push-Up Progression That Works"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-18T14:00:00+00:00"
 }
