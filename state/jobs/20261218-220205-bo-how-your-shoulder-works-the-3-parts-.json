@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-18T22:02:05+00:00",
- "status": "held",
- "stage": "publish",
+ "status": "running",
+ "stage": "images",
  "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
+ "detail": "Re-making from: Generating images",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -48,47 +48,19 @@
   "[2026-12-18T23:00:16+00:00] Short 1 rendered: 43.8s — ❌✅ You're Doing Side Raises Wrong",
   "[2026-12-18T23:02:22+00:00] Short 2 rendered: 44.0s — Nobody Talks About This Shoulder Muscle",
   "[2026-12-18T23:04:29+00:00] Short 3 rendered: 44.5s — POV: You Only Do Push-Ups",
-  "[2026-12-18T23:04:36+00:00] quality checks passed"
+  "[2026-12-18T23:04:36+00:00] quality checks passed",
+  "[2026-12-18T23:25:11+00:00] plan patched before redo: style/characters + 0 scene visuals + 1 narration lines",
+  "[2026-12-18T23:25:11+00:00] redo requested from images",
+  "[2026-12-18T23:25:12+00:00] restored saved work files from the previous run"
  ],
  "assets": {
-  "shorts": [
-   {
-    "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--short1.mp4",
-    "asset": "903424472",
-    "sha256": "3c040771a16388dfec2c049c6df3810af5e234c73af3dad850dcd5e20661c84b",
-    "n": 1,
-    "duration": 43.8,
-    "title": "❌✅ You're Doing Side Raises Wrong"
-   },
-   {
-    "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--short2.mp4",
-    "asset": "903432669",
-    "sha256": "09890b7951f4af1add20ea1079fdbe539ce61d2148807fdda4402daf41baf873",
-    "n": 2,
-    "duration": 44.0,
-    "title": "Nobody Talks About This Shoulder Muscle"
-   },
-   {
-    "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--short3.mp4",
-    "asset": "903440062",
-    "sha256": "42c86ee06b7c04cc8235bc268b0367efee5a01d836d4d81f1e8e8e19ae5cb039",
-    "n": 3,
-    "duration": 44.5,
-    "title": "POV: You Only Do Push-Ups"
-   }
-  ],
-  "work": "903440732",
-  "long": {
-   "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--long.mp4",
-   "asset": "903417283",
-   "sha256": "fa58565601dc58bc51a33eaf570798c3a6e083263849d530516103f32d7947dc",
-   "duration": 283.0
-  }
+  "shorts": [],
+  "work": "903440732"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T23:04:36+00:00",
+ "updated": "2026-12-18T23:25:12+00:00",
  "plan": {
   "title": "Your Shoulder Has 3 Parts. Are You Only Training One?",
   "logline": "The shoulder muscle has three parts with three jobs, and pushing only trains one of them well.",
@@ -148,7 +120,7 @@
       "image_file": "assets/characters/mascot/muscular-flexing-red.jpg"
      },
      {
-      "text": "So here's how your shoulder works, and four moves that cover all of it. Number three is the one almost nobody does right.",
+      "text": "The next four minutes will help you build a real shoulder. First, how it works. Then four moves that cover all of it. Number three is the one almost nobody does right.",
       "visual": "the mascot, muscular pointing",
       "chars": [
        "muscular"
@@ -678,7 +650,8 @@
    "text": "MISSING TWO?",
    "chars": [
     "muscular"
-   ]
+   ],
+   "image_file": "assets/characters/mascot/muscular-flexing-red-wide.jpg"
   },
   "shorts_ideas": [
    {
@@ -1513,71 +1486,7 @@
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
  "redo_narration": true,
- "qa": {
-  "checked": "2026-12-18T23:04:35+00:00",
-  "long": [],
-  "shorts": {
-   "1": [],
-   "2": [],
-   "3": []
-  },
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--long.mp4",
-   "title": "Your Shoulder Has 3 Parts. Are You Only Training One?",
-   "description": "Your shoulder muscle has three parts, and push-ups mostly train one. See how the front, side and rear parts work, and four simple moves that cover all three. Results depend on the person. Educational only, not medical advice. Visuals and voice are AI-generated.\n\nChapters\n00:00 Three parts, one shoulder\n00:25 How your shoulder works\n01:17 The push-up problem\n01:53 Move 1: overhead press\n02:22 Move 2: side raise\n02:58 Move 3: wide row\n03:30 Move 4: band pull-apart\n03:55 Put it together\n\nSources\n• Campos et al. 2020: Different Shoulder Exercises Affect the Activation of Deltoid Portions in Resistance-Trained Individuals — https://pmc.ncbi.nlm.nih.gov/articles/PMC7706677\n• Larsen et al. 2025: Dumbbell versus cable lateral raises for lateral deltoid hypertrophy — https://pmc.ncbi.nlm.nih.gov/articles/PMC12277279\n• Youdas et al. 2020: Recruitment of Shoulder Complex and Torso Stabilizer Muscles With Rowing Exercises Using a Suspension Strap Training System — https://pmc.ncbi.nlm.nih.gov/articles/PMC7734360\n• Fukunaga et al. 2022: Band Pull-Apart Exercise: Effects of Movement Direction and Hand Position on Shoulder Muscle Activity — https://pmc.ncbi.nlm.nih.gov/articles/PMC8975561\n• Coratella et al. 2020: An Electromyographic Analysis of Lateral Raise Variations and Frontal Raise in Competitive Bodybuilders — https://pmc.ncbi.nlm.nih.gov/articles/PMC7503819\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#shoulders #muscleanatomy #workout",
-   "tags": "shoulder workout, how the shoulder works, deltoid muscle, rear delts, side delts, wider shoulders, side raise, overhead press, band pull apart, muscle anatomy, fitness, workout, human body, exercise science, muscle, anatomy, health",
-   "thumbnail": "state/jobs/20261218-220205-bo-how-your-shoulder-works-the-3-parts-/thumb.jpg",
-   "titles": [
-    "Your Shoulder Has 3 Parts. Are You Only Training One?",
-    "Why Your Shoulders Still Look Narrow (4 Moves That Fix It)",
-    "THESE 4 Moves Train Your Whole Shoulder, Push-Ups Don't"
-   ],
-   "pinned_comment": "Which part of your shoulder have you been skipping: front, side or rear? Tell me below.",
-   "playlist": "Muscle Science"
-  },
-  "shorts": [
-   {
-    "n": 1,
-    "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--short1.mp4",
-    "title": "❌✅ You're Doing Side Raises Wrong",
-    "description": "You're doing side raises wrong.\n\n▶ Full video: Your Shoulder Has 3 Parts. Are You Only Training One?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #shoulders #sideraise",
-    "titles": [
-     "❌✅ You're Doing Side Raises Wrong",
-     "Stop Swinging Your Side Raises",
-     "❌✅ Want Wider Shoulders? Fix This"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Your Shoulder Has 3 Parts. Are You Only Training One?”."
-   },
-   {
-    "n": 2,
-    "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--short2.mp4",
-    "title": "Nobody Talks About This Shoulder Muscle",
-    "description": "Nobody talks about this shoulder muscle.\n\n▶ Full video: Your Shoulder Has 3 Parts. Are You Only Training One?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #shoulders #reardelts",
-    "titles": [
-     "Nobody Talks About This Shoulder Muscle",
-     "The Shoulder Muscle You Can't See in the Mirror",
-     "You're Forgetting a Third of Your Shoulder"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Your Shoulder Has 3 Parts. Are You Only Training One?”."
-   },
-   {
-    "n": 3,
-    "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--short3.mp4",
-    "title": "POV: You Only Do Push-Ups",
-    "description": "POV: you only do push-ups.\n\n▶ Full video: Your Shoulder Has 3 Parts. Are You Only Training One?\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #pushups #shoulders",
-    "titles": [
-     "POV: You Only Do Push-Ups",
-     "Only Doing Push-Ups? Your Shoulders Can Tell",
-     "Push-Ups Miss Most of Your Shoulder"
-    ],
-    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Your Shoulder Has 3 Parts. Are You Only Training One?”."
-   }
-  ]
- }
+ "redraw_images": [
+  "thumb"
+ ]
 }
