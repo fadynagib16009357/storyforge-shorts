@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-18T01:49:20+00:00",
  "status": "running",
- "stage": "images",
- "progress": 15,
- "detail": "Generating images",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,18 @@
   "[2026-12-18T01:49:20+00:00] job created for body-decoded: How to build incredible stamina (fitness, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-18T01:49:26+00:00] using the hand-written production plan 'How to Build Incredible Stamina: A Simple Plan That Works' (seed)",
   "[2026-12-18T01:49:26+00:00] plan ready: 'How to Build Incredible Stamina: A Simple Plan That Works', 10 chapters, 51 scenes, 1273 words, 2 Shorts",
-  "[2026-12-18T01:52:10+00:00] 13 new mascot picture(s) drawn and added to the library ($0.52): skinny-gasping-hands-on-knees.jpg, skinny-stop-hand-worried.jpg, skinny-jogging-easy.jpg, skinny-heart-rate-watch.jpg, muscular-jogging.jpg, skinny-brisk-walking.jpg, skinny-bodyweight-squat.jpg, skinny-jogging-talking.jpg, skinny-cycling.jpg, skinny-stairs-climbing.jpg, skinny-sprinting.jpg, skinny-plank.jpg, skinny-drinking-water.jpg"
+  "[2026-12-18T01:52:10+00:00] 13 new mascot picture(s) drawn and added to the library ($0.52): skinny-gasping-hands-on-knees.jpg, skinny-stop-hand-worried.jpg, skinny-jogging-easy.jpg, skinny-heart-rate-watch.jpg, muscular-jogging.jpg, skinny-brisk-walking.jpg, skinny-bodyweight-squat.jpg, skinny-jogging-talking.jpg, skinny-cycling.jpg, skinny-stairs-climbing.jpg, skinny-sprinting.jpg, skinny-plank.jpg, skinny-drinking-water.jpg",
+  "[2026-12-18T01:52:20+00:00] 69 images ready",
+  "[2026-12-18T01:56:23+00:00] narration: 7.6 min at speed 1.00, 1273 timed words, voice en-US-AndrewNeural (edge)"
  ],
  "assets": {
   "shorts": [],
-  "work": "898839360"
+  "work": "898865066"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T01:52:10+00:00",
+ "updated": "2026-12-18T01:56:28+00:00",
  "plan": {
   "title": "How to Build Incredible Stamina: A Simple Plan That Works",
   "logline": "An easy base, the talk test, one interval day, strength and recovery: a plan for real stamina.",
@@ -905,7 +907,18 @@
       "#stamina",
       "#cardio"
      ]
-    }
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
    },
    {
     "n": 2,
@@ -1053,7 +1066,17 @@
       "#stamina",
       "#cardio"
      ]
-    }
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
    }
   ],
   "yt": {
@@ -1108,7 +1131,61 @@
   "label_start": "",
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "language": "en",
-  "scripture_tag": "WEB"
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50
+  ]
  },
- "fal_spend_usd": 0.5174
+ "fal_spend_usd": 0.5174,
+ "tts_engine": "edge"
 }
