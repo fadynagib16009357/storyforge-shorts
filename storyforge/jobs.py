@@ -1044,6 +1044,18 @@ def ref_marks(scenes, timing, offset=0.0):
             for i, s in enumerate(scenes) if s.get("ref")]
 
 
+def scene_clips(scenes):
+    """{scene number: file} for long-video scenes with a "clip": a silent animation from the mascot library
+    (owner 2026-12-18: moving muscle explainers). A missing file falls back to the scene's still picture."""
+    root = (config.ROOT / "assets" / "characters").resolve()
+    out = {}
+    for i, s in enumerate(scenes):
+        p = (config.ROOT / str(s["clip"])).resolve() if s.get("clip") else None
+        if p and root in p.parents and p.suffix == ".mp4" and p.exists():
+            out[i] = p
+    return out
+
+
 def stage_render_long(job, deadline):
     import numpy as np
     from . import audio, render_long
@@ -1073,7 +1085,8 @@ def stage_render_long(job, deadline):
     save(job, push=True)
     living = ({str(paths[i]) for i, sc in enumerate(scenes) if sc.get("chars")}
               if job["plan"].get("living") else set())  # owner 2026-12-10: characters gently move (living.py)
-    render_long.render_long(job["plan"], paths, timing, wd / "long.wav", wd / "long.ass", out, total, living=living)
+    render_long.render_long(job["plan"], paths, timing, wd / "long.wav", wd / "long.ass", out, total, living=living,
+                            clips=scene_clips(scenes))
     (wd / "long.wav").unlink(missing_ok=True)
     job["chapters"] = [[round(t, 1), title] for t, title in marks]
     info = store_video(job, out)

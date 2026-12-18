@@ -10,6 +10,29 @@ need is not listed, use a NEW descriptive `.jpg` name in this folder plus `"new_
 scene: the app draws it by itself while making the video (fal.ai, about $0.04, at most $2 a video), adds it to
 this table and keeps it, so every later video can reuse it. If it cannot be drawn, the closest picture here is used.
 
+## Moving clips (long videos only)
+
+Silent 16:9 animations, 16 s, in `clips/`. On a long-video scene add `"clip": "assets/characters/mascot/clips/<file>"` next to the
+usual `"image_file"` (the still is the fallback). Scenes without a clip are unchanged; Shorts use stills.
+
+| clip | what it shows |
+|---|---|
+| shoulder-three-parts.mp4 | close-up, the 3 shoulder parts light up one by one, with labels |
+| shoulder-zoom.mp4 | zoom into the shoulder muscle, label DELTOID |
+| shoulder-front.mp4 | arm lifts forward, front part lit |
+| shoulder-side.mp4 | arms lift out, side part lit |
+| shoulder-rear.mp4 | arm pulls back, rear part lit |
+| shoulder-back-view.mp4 | from behind, rear part glows, YOU CAN'T SEE IT |
+| bench-bars.mp4 | bars: shoulder activity in the bench press (Campos 2020) |
+| move1-overhead-press.mp4 | MOVE 1 overhead press |
+| move2-side-raise.mp4 | MOVE 2 side raise |
+| side-raise-wrong-right.mp4 | split screen: swinging vs controlled side raise |
+| move3-wide-row.mp4 | MOVE 3 wide row from behind |
+| move4-pull-apart.mp4 | MOVE 4 band pull-apart from behind (28 s) |
+| recap-card.mp4 | the 4 shoulder moves on one card |
+
+## Pictures
+
 | file | what it shows | use it for |
 |---|---|---|
 | skinny-on-scale.jpg | skinny build standing on a scale, front, portrait | weigh-in / day 1 / starting point |

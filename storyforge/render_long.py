@@ -41,23 +41,52 @@ def prepare(path, mood, motion, raw=False):
     return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
 
 
-def plan_shots(scene_images, timing, total, fast_cuts=False):
+class Clip:
+    """A ready-made silent animation (mascot library, "clip" on a scene), read frame by frame from its first frame;
+    the last frame holds if the narration runs longer."""
+
+    def __init__(self, path, fps):
+        self.proc = subprocess.Popen(
+            ["ffmpeg", "-loglevel", "error", "-i", str(path), "-vf", f"fps={fps},scale={W}:{H}",
+             "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
+        self.fps, self.n, self.img = fps, -1, None
+
+    def frame(self, t):
+        want = max(0, int(round(t * self.fps)))
+        while self.proc and self.n < want:
+            data = self.proc.stdout.read(W * H * 3)
+            if len(data) < W * H * 3:
+                self.close()
+                break
+            self.img, self.n = Image.frombytes("RGB", (W, H), data), self.n + 1
+        return self.img
+
+    def close(self):
+        if self.proc:
+            self.proc.stdout.close()
+            self.proc.kill()
+            self.proc.wait()
+            self.proc = None
+
+
+def plan_shots(scene_images, timing, total, fast_cuts=False, clips=None):
     """Merge consecutive scenes that share an image into one shot; alternate push-in / pull-out.
     fast_cuts: a shot longer than ~4.5 s is cut in two: wide, then a closer framing of the same picture."""
     starts = [0.0] + [s["start"] for s in timing["scenes"][1:]]
     ends = starts[1:] + [total]
     shots = []
     for i, (a, b) in enumerate(zip(starts, ends)):
-        key = str(scene_images[i])
+        clip = (clips or {}).get(i)
+        key = f"clip:{clip}" if clip else str(scene_images[i])
         if shots and shots[-1]["key"] == key:
             shots[-1]["end"] = b
             continue
         shots.append({"key": key, "path": scene_images[i], "start": a, "end": b,
-                      "dir": 1 if len(shots) % 2 == 0 else -1, "scene": i})
+                      "dir": 1 if len(shots) % 2 == 0 else -1, "scene": i, "clip": clip})
     if fast_cuts:
         out = []
         for sh in shots:
-            if sh["end"] - sh["start"] > 4.5:
+            if sh["end"] - sh["start"] > 4.5 and not sh["clip"]:
                 mid = (sh["start"] + sh["end"]) / 2
                 out.append(dict(sh, end=mid))
                 out.append(dict(sh, start=mid, close=True, dir=-sh["dir"]))
@@ -67,13 +96,15 @@ def plan_shots(scene_images, timing, total, fast_cuts=False):
     return shots
 
 
-def render_long(plan, scene_images, timing, wav_path, ass_path, out_path, total, motion=None, fps=None, living=None):
-    """living: image paths (str) whose characters are cut out and gently animated (see living.py)."""
+def render_long(plan, scene_images, timing, wav_path, ass_path, out_path, total, motion=None, fps=None, living=None, clips=None):
+    """living: image paths (str) whose characters are cut out and gently animated (see living.py).
+    clips: {scene number: animation file} shown instead of that scene's picture (the scene has a "clip")."""
     from . import living as lv
     motion = config.LONG_MOTION if motion is None else motion
     fps = fps or config.LONG_FPS
     mood = plan.get("mood", "lesson")
-    shots = plan_shots(scene_images, timing, total, fast_cuts=bool(plan.get("fast_cuts")))
+    shots = plan_shots(scene_images, timing, total, fast_cuts=bool(plan.get("fast_cuts")), clips=clips)
+    readers = {}
     living = set(living or [])
     cache = {}
 
@@ -96,6 +127,13 @@ def render_long(plan, scene_images, timing, wav_path, ass_path, out_path, total,
         return cache[k]
 
     def frame_of(shot, t):
+        if shot["clip"]:
+            if shot["start"] not in readers:
+                readers[shot["start"]] = Clip(shot["clip"], fps)
+            img = readers[shot["start"]].frame(t - shot["start"])
+            if img is not None:
+                return img
+            shot.update(clip=None, key=str(shot["path"]))  # unreadable file: show the scene's still picture
         e = src(shot)
         img = e["img"]
         if not motion:
@@ -140,7 +178,9 @@ def render_long(plan, scene_images, timing, wav_path, ass_path, out_path, total,
             shot = shots[si]
             in_xfade = si > 0 and t - shot["start"] < xfade
             edge = t < 0.5 or total - t < 1.0
-            if not motion and not in_xfade and not edge and last_key == shot["key"]:
+            for k in [k for k in readers if si > 0 and k < shots[si - 1]["start"]]:
+                readers.pop(k).close()
+            if not shot["clip"] and not motion and not in_xfade and not edge and last_key == shot["key"]:
                 proc.stdin.write(last_bytes)  # identical still frame: no work at all
                 continue
             img = frame_of(shot, t)
@@ -154,6 +194,8 @@ def render_long(plan, scene_images, timing, wav_path, ass_path, out_path, total,
                 last_key, last_bytes = shot["key"], data
             proc.stdin.write(data)
     finally:
+        for r in readers.values():
+            r.close()
         proc.stdin.close()
         rc = proc.wait()
     if rc != 0:

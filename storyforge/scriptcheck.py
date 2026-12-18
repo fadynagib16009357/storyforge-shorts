@@ -53,6 +53,10 @@ def check(path):
                             "orange mascot from assets/characters/mascot (see profiles.MASCOT_CHARACTERS)")
         for sc_ in [x for ch in plan.get("chapters", []) for x in ch.get("scenes", [])] + \
                    [x for sh in plan.get("shorts", []) for x in sh.get("scenes", [])]:
+            if sc_.get("clip") and not (config.ROOT / sc_["clip"]).exists():
+                problems.append(f'clip "{sc_["clip"]}" is not in the library')
+            if sc_.get("clip") and not sc_.get("image_file"):
+                problems.append(f'scene with clip "{sc_["clip"]}" also needs an "image_file" (the still used as fallback)')
             f = sc_.get("image_file")
             if f and not (config.ROOT / f).exists() and not sc_.get("new_image"):
                 problems.append(f'image_file "{f}" is not in the library: use one listed in the README, or add '
