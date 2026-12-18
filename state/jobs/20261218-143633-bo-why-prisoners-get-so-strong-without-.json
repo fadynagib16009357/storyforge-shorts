@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-18T14:36:33+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -38,10 +38,21 @@
   "[2026-12-18T14:55:04+00:00] restored saved work files from the previous run",
   "[2026-12-18T14:55:17+00:00] 81 images ready",
   "[2026-12-18T14:56:27+00:00] narration: 5.7 min at speed 1.00, 945 timed words, voice en-US-AndrewNeural (edge)",
-  "[2026-12-18T15:04:01+00:00] long video rendered in 431s: 1920x1080, 5.7 min"
+  "[2026-12-18T15:04:01+00:00] long video rendered in 431s: 1920x1080, 5.7 min",
+  "[2026-12-18T15:04:10+00:00] thumbnail ready",
+  "[2026-12-18T15:06:45+00:00] Short 1 rendered: 47.6s — ❌✅ Stop Counting Push-Ups. Do This Instead"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261218-143633-bo-why-prisoners-get-so-strong-without--short1.mp4",
+    "asset": "901634854",
+    "sha256": "714dd109931455f79e5e0ddfa2ba2408cfdfa107d67532bfda1c1c69922e2379",
+    "n": 1,
+    "duration": 47.6,
+    "title": "❌✅ Stop Counting Push-Ups. Do This Instead"
+   }
+  ],
   "work": "901622552",
   "long": {
    "file": "20261218-143633-bo-why-prisoners-get-so-strong-without--long.mp4",
@@ -53,7 +64,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T15:04:07+00:00",
+ "updated": "2026-12-18T15:06:45+00:00",
  "plan": {
   "title": "Why Prisoners Get So Strong Without a Gym",
   "logline": "Five simple rules behind prison-style bodyweight strength, and the one almost nobody copies.",
@@ -1504,5 +1515,6 @@
    324.8,
    "The real secret"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261218-143633-bo-why-prisoners-get-so-strong-without-/thumb.jpg"
 }
