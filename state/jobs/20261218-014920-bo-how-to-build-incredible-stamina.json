@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-18T01:49:20+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/VTMdg4clc1c/edit → 'Related video' → choose “How to Build Incredible Stamina: A Simple Plan That Works” (https://youtu.be/1JOj3dttCNo) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qPK1loyDoII/edit → 'Related video' → choose “How to Build Incredible Stamina: A Simple Plan That Works” (https://youtu.be/1JOj3dttCNo) → Save."
+ ],
  "log": [
   "[2026-12-18T01:49:20+00:00] job created for body-decoded: How to build incredible stamina (fitness, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-18T01:49:26+00:00] using the hand-written production plan 'How to Build Incredible Stamina: A Simple Plan That Works' (seed)",
@@ -35,7 +38,13 @@
   "[2026-12-18T02:05:52+00:00] long video rendered in 528s: 1920x1080, 7.6 min",
   "[2026-12-18T02:05:59+00:00] thumbnail ready",
   "[2026-12-18T02:08:53+00:00] Short 1 rendered: 38.1s — The Talk Test: Are You Training Too Hard?",
-  "[2026-12-18T02:11:05+00:00] Short 2 rendered: 36.4s — Do This 1-Minute Workout Weekly for Stamina"
+  "[2026-12-18T02:11:05+00:00] Short 2 rendered: 36.4s — Do This 1-Minute Workout Weekly for Stamina",
+  "[2026-12-18T02:11:12+00:00] quality checks passed",
+  "[2026-12-18T02:11:17+00:00] long video uploaded: https://youtu.be/1JOj3dttCNo (public)",
+  "[2026-12-18T02:11:25+00:00] Short 1 uploaded: https://youtube.com/shorts/VTMdg4clc1c (public). Related video: manual_required",
+  "[2026-12-18T02:11:25+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/VTMdg4clc1c/edit → 'Related video' → choose “How to Build Incredible Stamina: A Simple Plan That Works” (https://youtu.be/1JOj3dttCNo) → Save.",
+  "[2026-12-18T02:11:30+00:00] Short 2 uploaded: https://youtube.com/shorts/qPK1loyDoII (public). Related video: manual_required",
+  "[2026-12-18T02:11:30+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qPK1loyDoII/edit → 'Related video' → choose “How to Build Incredible Stamina: A Simple Plan That Works” (https://youtu.be/1JOj3dttCNo) → Save."
  ],
  "assets": {
   "shorts": [
@@ -56,7 +65,7 @@
     "title": "Do This 1-Minute Workout Weekly for Stamina"
    }
   ],
-  "work": "898893153",
+  "work": "898908307",
   "long": {
    "file": "20261218-014920-bo-how-to-build-incredible-stamina-long.mp4",
    "asset": "898892214",
@@ -65,9 +74,65 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "VTMdg4clc1c",
+    "url": "https://youtube.com/shorts/VTMdg4clc1c",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T02:11:24+00:00",
+    "title": "The Talk Test: Are You Training Too Hard?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "VTMdg4clc1c",
+     "long_id": "1JOj3dttCNo",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/VTMdg4clc1c/edit → 'Related video' → choose “How to Build Incredible Stamina: A Simple Plan That Works” (https://youtu.be/1JOj3dttCNo) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Cardio",
+    "comment_id": "UgxzkhEwFGvtnbs5d2Z4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "qPK1loyDoII",
+    "url": "https://youtube.com/shorts/qPK1loyDoII",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T02:11:29+00:00",
+    "title": "Do This 1-Minute Workout Weekly for Stamina",
+    "related": {
+     "status": "manual_required",
+     "short_id": "qPK1loyDoII",
+     "long_id": "1JOj3dttCNo",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qPK1loyDoII/edit → 'Related video' → choose “How to Build Incredible Stamina: A Simple Plan That Works” (https://youtu.be/1JOj3dttCNo) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Cardio",
+    "comment_id": "UgxOMP5f-28IjKyWqHN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "1JOj3dttCNo",
+   "url": "https://youtu.be/1JOj3dttCNo",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-18T02:11:17+00:00",
+   "thumbnail": "set",
+   "comment_id": "UgzItMXYwIVlROjpGJF4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-18T02:11:05+00:00",
+ "updated": "2026-12-18T02:11:31+00:00",
  "plan": {
   "title": "How to Build Incredible Stamina: A Simple Plan That Works",
   "logline": "An easy base, the talk test, one interval day, strength and recovery: a plan for real stamina.",
@@ -1257,5 +1322,69 @@
    "Safety and the takeaway"
   ]
  ],
- "thumb_path": "state/jobs/20261218-014920-bo-how-to-build-incredible-stamina/thumb.jpg"
+ "thumb_path": "state/jobs/20261218-014920-bo-how-to-build-incredible-stamina/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-18T02:11:11+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261218-014920-bo-how-to-build-incredible-stamina-long.mp4",
+   "title": "How to Build Incredible Stamina: A Simple Plan That Works",
+   "description": "How to build real stamina: what it is, how much to do, the talk test, an easy base, one interval day a week, strength work and recovery, with a simple weekly plan. General fitness information only, not medical advice. Visuals and voice are AI-generated.\n\nChapters\n00:00 Why you run out of breath\n00:40 What stamina really is\n01:13 How much is enough\n01:53 The talk test\n02:32 Build the base\n03:27 Add intervals\n04:35 Strength helps your stamina\n05:12 Recovery, food and sleep\n05:58 Your first four weeks\n06:49 Safety and the takeaway\n\nSources\n• WHO 2020 guidelines on physical activity and sedentary behaviour (Bull et al., Br J Sports Med) — https://pmc.ncbi.nlm.nih.gov/articles/7719906/\n• CDC: How to Measure Physical Activity Intensity (talk test) — https://www.cdc.gov/physical-activity-basics/measuring/\n• Milanović et al. 2015: Effectiveness of HIT and continuous endurance training for VO2max improvements (Sports Medicine) — https://research.tees.ac.uk/en/publications/effectiveness-of-high-intensity-interval-training-hit-and-continu-3/\n• Sprint interval training effects on aerobic capacity: a systematic review and meta-analysis (Sports Medicine, 2014) — https://pubmed.ncbi.nlm.nih.gov/24129784/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#stamina #cardio #fitness",
+   "tags": "how to build stamina, increase stamina, cardio for beginners, run longer without getting tired, talk test, interval training, zone 2, endurance training, VO2 max, beginner running, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261218-014920-bo-how-to-build-incredible-stamina/thumb.jpg",
+   "titles": [
+    "How to Build Incredible Stamina: A Simple Plan That Works",
+    "Why You Run Out of Breath (and How to Fix It)",
+    "The Stamina Plan: Easy Base, Smart Intervals"
+   ],
+   "pinned_comment": "What's your stamina weak spot: stairs, running, or recovering between sets? Comment it below.",
+   "playlist": "Cardio"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261218-014920-bo-how-to-build-incredible-stamina-short1.mp4",
+    "title": "The Talk Test: Are You Training Too Hard?",
+    "description": "Can you talk while you run?\n\n▶ Full video: How to Build Incredible Stamina: A Simple Plan That Works\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #stamina #cardio",
+    "titles": [
+     "The Talk Test: Are You Training Too Hard?",
+     "Why You Run Out of Breath",
+     "The Easy Pace That Builds Stamina"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How to Build Incredible Stamina: A Simple Plan That Works”."
+   },
+   {
+    "n": 2,
+    "file": "20261218-014920-bo-how-to-build-incredible-stamina-short2.mp4",
+    "title": "Do This 1-Minute Workout Weekly for Stamina",
+    "description": "4 rounds. 1 minute hard.\n\n▶ Full video: How to Build Incredible Stamina: A Simple Plan That Works\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #stamina #cardio",
+    "titles": [
+     "Do This 1-Minute Workout Weekly for Stamina",
+     "A Simple Interval Workout for Beginners",
+     "4 Rounds to Better Stamina"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How to Build Incredible Stamina: A Simple Plan That Works”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
