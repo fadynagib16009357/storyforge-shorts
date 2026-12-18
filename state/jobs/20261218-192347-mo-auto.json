@@ -18,14 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-18T19:23:47+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
-  "Short 2 skipped: 67 words / 8 scenes"
+  "Short 2 skipped: 67 words / 8 scenes",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/DCN1ZhR_xKE/edit → 'Related video' → choose “How Three Lost Hills Created Boston” (https://youtu.be/zp3VIX1Xf3g) → Save."
  ],
  "log": [
   "[2026-12-18T19:23:47+00:00] job created for money-mechanics: auto (history_docs, 10 long min, 2 Shorts, publish=auto)",
@@ -36,7 +37,11 @@
   "[2026-12-18T19:47:29+00:00] narration: 9.7 min at speed 1.00, 1369 timed words, voice en-US-AndrewNeural (edge)",
   "[2026-12-18T19:58:35+00:00] long video rendered in 600s: 1920x1080, 9.7 min",
   "[2026-12-18T19:58:41+00:00] thumbnail ready",
-  "[2026-12-18T20:00:05+00:00] Short 1 rendered: 36.5s — Boston’s 7,000-Year-Old Secret Beneath the Sidewalk"
+  "[2026-12-18T20:00:05+00:00] Short 1 rendered: 36.5s — Boston’s 7,000-Year-Old Secret Beneath the Sidewalk",
+  "[2026-12-18T20:00:11+00:00] quality checks passed",
+  "[2026-12-18T20:00:17+00:00] long video uploaded: https://youtu.be/zp3VIX1Xf3g (public)",
+  "[2026-12-18T20:00:27+00:00] Short 1 uploaded: https://youtube.com/shorts/DCN1ZhR_xKE (public). Related video: manual_required",
+  "[2026-12-18T20:00:27+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/DCN1ZhR_xKE/edit → 'Related video' → choose “How Three Lost Hills Created Boston” (https://youtu.be/zp3VIX1Xf3g) → Save."
  ],
  "assets": {
   "shorts": [
@@ -49,7 +54,7 @@
     "title": "Boston’s 7,000-Year-Old Secret Beneath the Sidewalk"
    }
   ],
-  "work": "902774707",
+  "work": "902780398",
   "long": {
    "file": "20261218-192347-mo-auto-long.mp4",
    "asset": "902773223",
@@ -58,9 +63,44 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "DCN1ZhR_xKE",
+    "url": "https://youtube.com/shorts/DCN1ZhR_xKE",
+    "privacy": "public",
+    "uploaded_at": "2026-12-18T20:00:26+00:00",
+    "title": "Boston’s 7,000-Year-Old Secret Beneath the Sidewalk",
+    "related": {
+     "status": "manual_required",
+     "short_id": "DCN1ZhR_xKE",
+     "long_id": "zp3VIX1Xf3g",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/DCN1ZhR_xKE/edit → 'Related video' → choose “How Three Lost Hills Created Boston” (https://youtu.be/zp3VIX1Xf3g) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Turning Points",
+    "comment_id": "UgxpjkHLwZleg0cwHhx4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "zp3VIX1Xf3g",
+   "url": "https://youtu.be/zp3VIX1Xf3g",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-18T20:00:17+00:00",
+   "thumbnail": "set",
+   "comment_id": "Ugz3PVE12Pb_hK4VgOZ4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-18T20:00:05+00:00",
+ "updated": "2026-12-18T20:00:28+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Forgotten Geography of Boston: How Three Hills Built a City",
@@ -1374,5 +1414,56 @@
    "The Legacy of Shawmut"
   ]
  ],
- "thumb_path": "state/jobs/20261218-192347-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261218-192347-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-18T20:00:11+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261218-192347-mo-auto-long.mp4",
+   "title": "How Three Lost Hills Created Boston",
+   "description": "Discover the forgotten geography of Boston and how a barren, muddy peninsula was transformed by its three lost hills. Learn the true story of the hermit and the geography that shaped the cradle of American history.\n\nChapters\n00:00 The Vanished Peninsula\n01:19 The Lone Hermit\n02:27 The Letter That Decided Boston\n03:58 Naming St. Botolph's Town\n05:09 The Common Land Bargain\n06:34 The Clash of Trimountaine\n08:11 The Legacy of Shawmut\n\nSources\n• Wikipedia: History of Boston — https://en.wikipedia.org/wiki/History_of_Boston\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Pictures are AI-generated reconstructions, not historical photos. Facts and figures come from the sources listed above.\n\n#BostonHistory #LostCities #TurningPoints",
+   "tags": "Boston history, Boston geography, Trimountaine, Shawmut peninsula, American history, lost hills of boston, colonial boston, history documentary, history, history mysteries, historical disasters, unsolved mysteries, ancient history, history explained, what really happened",
+   "thumbnail": "state/jobs/20261218-192347-mo-auto/thumb.jpg",
+   "titles": [
+    "How Three Lost Hills Created Boston",
+    "The Forgotten Geography That Built Boston",
+    "How Boston's Lost Hills Shaped America"
+   ],
+   "pinned_comment": "If you could visit colonial Boston before the hills were leveled, where is the first place you would go? Let us know below!",
+   "playlist": "Turning Points"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261218-192347-mo-auto-short1.mp4",
+    "title": "Boston’s 7,000-Year-Old Secret Beneath the Sidewalk",
+    "description": "Beneath modern Boston sits a marvel five millennia older than the pyramids.\n\n▶ Full video: How Three Lost Hills Created Boston\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos. Source: Wikipedia: History of Boston\n\n#Shorts #Boston #History #Archaeology",
+    "titles": [
+     "Boston’s 7,000-Year-Old Secret Beneath the Sidewalk",
+     "The Ancient Engineering Hidden Under Modern Boston",
+     "What Lies Deep Beneath Boylston Street"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Three Lost Hills Created Boston”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
