@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-18T01:49:20+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -32,10 +32,21 @@
   "[2026-12-18T01:52:10+00:00] 13 new mascot picture(s) drawn and added to the library ($0.52): skinny-gasping-hands-on-knees.jpg, skinny-stop-hand-worried.jpg, skinny-jogging-easy.jpg, skinny-heart-rate-watch.jpg, muscular-jogging.jpg, skinny-brisk-walking.jpg, skinny-bodyweight-squat.jpg, skinny-jogging-talking.jpg, skinny-cycling.jpg, skinny-stairs-climbing.jpg, skinny-sprinting.jpg, skinny-plank.jpg, skinny-drinking-water.jpg",
   "[2026-12-18T01:52:20+00:00] 69 images ready",
   "[2026-12-18T01:56:23+00:00] narration: 7.6 min at speed 1.00, 1273 timed words, voice en-US-AndrewNeural (edge)",
-  "[2026-12-18T02:05:52+00:00] long video rendered in 528s: 1920x1080, 7.6 min"
+  "[2026-12-18T02:05:52+00:00] long video rendered in 528s: 1920x1080, 7.6 min",
+  "[2026-12-18T02:05:59+00:00] thumbnail ready",
+  "[2026-12-18T02:08:53+00:00] Short 1 rendered: 38.1s — The Talk Test: Are You Training Too Hard?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261218-014920-bo-how-to-build-incredible-stamina-short1.mp4",
+    "asset": "898901895",
+    "sha256": "f17ea015182f912204ed6324c06083a3ae12d174084ded598283a714c0b2f452",
+    "n": 1,
+    "duration": 38.1,
+    "title": "The Talk Test: Are You Training Too Hard?"
+   }
+  ],
   "work": "898893153",
   "long": {
    "file": "20261218-014920-bo-how-to-build-incredible-stamina-long.mp4",
@@ -47,7 +58,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T02:05:57+00:00",
+ "updated": "2026-12-18T02:08:53+00:00",
  "plan": {
   "title": "How to Build Incredible Stamina: A Simple Plan That Works",
   "logline": "An easy base, the talk test, one interval day, strength and recovery: a plan for real stamina.",
@@ -1236,5 +1247,6 @@
    409.0,
    "Safety and the takeaway"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261218-014920-bo-how-to-build-incredible-stamina/thumb.jpg"
 }
