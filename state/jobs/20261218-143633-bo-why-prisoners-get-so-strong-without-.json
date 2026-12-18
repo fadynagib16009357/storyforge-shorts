@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-18T14:36:33+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "2 Shorts already published today; the next one goes out Sat 14:00 UTC",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -42,7 +42,9 @@
   "[2026-12-18T15:04:10+00:00] thumbnail ready",
   "[2026-12-18T15:06:45+00:00] Short 1 rendered: 47.6s — ❌✅ Stop Counting Push-Ups. Do This Instead",
   "[2026-12-18T15:09:19+00:00] Short 2 rendered: 45.2s — The Deck of Cards Workout: Strong Without a Gym",
-  "[2026-12-18T15:11:42+00:00] Short 3 rendered: 49.7s — POV: Your Room Is Tiny and You Have No Gym"
+  "[2026-12-18T15:11:42+00:00] Short 3 rendered: 49.7s — POV: Your Room Is Tiny and You Have No Gym",
+  "[2026-12-18T15:11:51+00:00] quality checks passed",
+  "[2026-12-18T15:11:59+00:00] long video uploaded: https://youtu.be/085-lVc-idQ (public)"
  ],
  "assets": {
   "shorts": [
@@ -71,7 +73,7 @@
     "title": "POV: Your Room Is Tiny and You Have No Gym"
    }
   ],
-  "work": "901622552",
+  "work": "901656876",
   "long": {
    "file": "20261218-143633-bo-why-prisoners-get-so-strong-without--long.mp4",
    "asset": "901621454",
@@ -80,9 +82,21 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "085-lVc-idQ",
+   "url": "https://youtu.be/085-lVc-idQ",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-18T15:11:59+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "UgwGe62AGJyE5Mr5sc54AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-18T15:11:42+00:00",
+ "updated": "2026-12-18T15:12:04+00:00",
  "plan": {
   "title": "Why Prisoners Get So Strong Without a Gym",
   "logline": "Five simple rules behind prison-style bodyweight strength, and the one almost nobody copies.",
@@ -1534,5 +1548,82 @@
    "The real secret"
   ]
  ],
- "thumb_path": "state/jobs/20261218-143633-bo-why-prisoners-get-so-strong-without-/thumb.jpg"
+ "thumb_path": "state/jobs/20261218-143633-bo-why-prisoners-get-so-strong-without-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-18T15:11:50+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261218-143633-bo-why-prisoners-get-so-strong-without--long.mp4",
+   "title": "Why Prisoners Get So Strong Without a Gym",
+   "description": "No gym, no machines, barely any floor. How do some prisoners get so strong? Five simple rules you can use in your own room: harder push-ups, legs, the deck of cards workout, something to pull, and the one almost nobody copies. Results depend on the person. Educational only, not medical advice. Visuals and voice are AI-generated.\n\nChapters\n00:00 Strong without a gym\n00:22 The part the movies skip\n01:01 Rule 1: Make it harder, not longer\n01:55 Rule 2: Don't forget the legs\n02:33 Rule 3: Let the cards decide\n03:16 Rule 4: Find something to pull\n03:53 Rule 5: The one nobody copies\n04:46 Try it in your own room\n05:24 The real secret\n\nSources\n• Bondolfi et al. 2020: Impact of incarceration on cardiovascular risk factors, systematic review (BMJ Open) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7569938\n• Kikuchi & Nakazato 2017: Low-load bench press and push-up induce similar muscle hypertrophy and strength gain — https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864\n• Slate 2011: Do prisoners really spend all their time lifting weights? — https://www.slate.com/articles/news_and_politics/explainer/2011/05/do_prisoners_really_spend_all_their_time_lifting_weights.html\n• Prison Legal News 1996: Zimmer Amendment passed — https://prisonlegalnews.org/news/1996/jul/15/zimmer-amendment-passed\n• San Quentin News 2022: Fitness buffs find innovative ways to stay in shape — https://sanquentinnews.com/sq-athletes-fitness-buffs-find-innovative-ways-to-stay-in-shape/\n• Gear Patrol 2018: ConBody interview — https://gearpatrol.com/2018/04/02/conbody-workout-interview/\n• The Independent via AOL 2025: The deck of cards workout — https://www.aol.com/forget-gym-prison-workout-help-102429026.html\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#prisonworkout #homeworkout #calisthenics",
+   "tags": "prison workout, strong without a gym, bodyweight workout, deck of cards workout, home workout no equipment, calisthenics for beginners, push ups, build muscle at home, small space workout, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261218-143633-bo-why-prisoners-get-so-strong-without-/thumb.jpg",
+   "titles": [
+    "Why Prisoners Get So Strong Without a Gym",
+    "The Prison Workout: 5 Rules to Get Strong Without a Gym",
+    "No Gym, No Weights: How Prisoners Build Strength"
+   ],
+   "pinned_comment": "Which rule would be hardest for you: harder push-ups, legs, the cards, pulling, or showing up? Tell me below.",
+   "playlist": "Muscle Science"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261218-143633-bo-why-prisoners-get-so-strong-without--short1.mp4",
+    "title": "❌✅ Stop Counting Push-Ups. Do This Instead",
+    "description": "Stop counting your push-ups.\n\n▶ Full video: Why Prisoners Get So Strong Without a Gym\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #pushups #homeworkout",
+    "titles": [
+     "❌✅ Stop Counting Push-Ups. Do This Instead",
+     "❌✅ Your Push-Ups Are Too Easy",
+     "Why More Push-Ups Stopped Working"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Prisoners Get So Strong Without a Gym”."
+   },
+   {
+    "n": 2,
+    "file": "20261218-143633-bo-why-prisoners-get-so-strong-without--short2.mp4",
+    "title": "The Deck of Cards Workout: Strong Without a Gym",
+    "description": "Get strong with a pack of cards.\n\n▶ Full video: Why Prisoners Get So Strong Without a Gym\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #bodyweight #homeworkout",
+    "titles": [
+     "The Deck of Cards Workout: Strong Without a Gym",
+     "A Full Workout With a Pack of Cards",
+     "Flip a Card. Do the Reps."
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Prisoners Get So Strong Without a Gym”."
+   },
+   {
+    "n": 3,
+    "file": "20261218-143633-bo-why-prisoners-get-so-strong-without--short3.mp4",
+    "title": "POV: Your Room Is Tiny and You Have No Gym",
+    "description": "POV: no gym, no space.\n\n▶ Full video: Why Prisoners Get So Strong Without a Gym\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #POV #homeworkout",
+    "titles": [
+     "POV: Your Room Is Tiny and You Have No Gym",
+     "POV: You Have No Space to Work Out",
+     "No Space? No Gym? Watch This"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Prisoners Get So Strong Without a Gym”."
+   }
+  ]
+ },
+ "retry_after": "2026-12-19T14:00:00+00:00"
 }
