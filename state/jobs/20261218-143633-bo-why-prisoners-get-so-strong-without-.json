@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-18T14:36:33+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -37,16 +37,23 @@
   "[2026-12-18T14:55:03+00:00] redo requested from images",
   "[2026-12-18T14:55:04+00:00] restored saved work files from the previous run",
   "[2026-12-18T14:55:17+00:00] 81 images ready",
-  "[2026-12-18T14:56:27+00:00] narration: 5.7 min at speed 1.00, 945 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-18T14:56:27+00:00] narration: 5.7 min at speed 1.00, 945 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-18T15:04:01+00:00] long video rendered in 431s: 1920x1080, 5.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "901592852"
+  "work": "901622552",
+  "long": {
+   "file": "20261218-143633-bo-why-prisoners-get-so-strong-without--long.mp4",
+   "asset": "901621454",
+   "sha256": "5bd7aa63d52b0c1220aedb5bf942ecf291e87dfee93df98ef1c0b1bafb16bb49",
+   "duration": 341.5
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T14:56:34+00:00",
+ "updated": "2026-12-18T15:04:07+00:00",
  "plan": {
   "title": "Why Prisoners Get So Strong Without a Gym",
   "logline": "Five simple rules behind prison-style bodyweight strength, and the one almost nobody copies.",
@@ -1459,5 +1466,43 @@
  },
  "fal_spend_usd": 0.597,
  "tts_engine": "edge",
- "redo_narration": true
+ "redo_narration": true,
+ "chapters": [
+  [
+   0.0,
+   "Strong without a gym"
+  ],
+  [
+   22.8,
+   "The part the movies skip"
+  ],
+  [
+   61.3,
+   "Rule 1: Make it harder, not longer"
+  ],
+  [
+   115.0,
+   "Rule 2: Don't forget the legs"
+  ],
+  [
+   153.4,
+   "Rule 3: Let the cards decide"
+  ],
+  [
+   196.8,
+   "Rule 4: Find something to pull"
+  ],
+  [
+   233.6,
+   "Rule 5: The one nobody copies"
+  ],
+  [
+   286.0,
+   "Try it in your own room"
+  ],
+  [
+   324.8,
+   "The real secret"
+  ]
+ ]
 }
