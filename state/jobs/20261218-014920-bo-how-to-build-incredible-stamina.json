@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-18T01:49:20+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,16 +31,23 @@
   "[2026-12-18T01:49:26+00:00] plan ready: 'How to Build Incredible Stamina: A Simple Plan That Works', 10 chapters, 51 scenes, 1273 words, 2 Shorts",
   "[2026-12-18T01:52:10+00:00] 13 new mascot picture(s) drawn and added to the library ($0.52): skinny-gasping-hands-on-knees.jpg, skinny-stop-hand-worried.jpg, skinny-jogging-easy.jpg, skinny-heart-rate-watch.jpg, muscular-jogging.jpg, skinny-brisk-walking.jpg, skinny-bodyweight-squat.jpg, skinny-jogging-talking.jpg, skinny-cycling.jpg, skinny-stairs-climbing.jpg, skinny-sprinting.jpg, skinny-plank.jpg, skinny-drinking-water.jpg",
   "[2026-12-18T01:52:20+00:00] 69 images ready",
-  "[2026-12-18T01:56:23+00:00] narration: 7.6 min at speed 1.00, 1273 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-18T01:56:23+00:00] narration: 7.6 min at speed 1.00, 1273 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-18T02:05:52+00:00] long video rendered in 528s: 1920x1080, 7.6 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "898865066"
+  "work": "898893153",
+  "long": {
+   "file": "20261218-014920-bo-how-to-build-incredible-stamina-long.mp4",
+   "asset": "898892214",
+   "sha256": "02152f4c18d313afc72ed422b4a3b563ca7a1c8d9b50c8c55477f5eb52717f3a",
+   "duration": 454.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T01:56:28+00:00",
+ "updated": "2026-12-18T02:05:57+00:00",
  "plan": {
   "title": "How to Build Incredible Stamina: A Simple Plan That Works",
   "logline": "An easy base, the talk test, one interval day, strength and recovery: a plan for real stamina.",
@@ -1187,5 +1194,47 @@
   ]
  },
  "fal_spend_usd": 0.5174,
- "tts_engine": "edge"
+ "tts_engine": "edge",
+ "chapters": [
+  [
+   0.0,
+   "Why you run out of breath"
+  ],
+  [
+   40.7,
+   "What stamina really is"
+  ],
+  [
+   73.5,
+   "How much is enough"
+  ],
+  [
+   113.1,
+   "The talk test"
+  ],
+  [
+   152.9,
+   "Build the base"
+  ],
+  [
+   207.6,
+   "Add intervals"
+  ],
+  [
+   275.3,
+   "Strength helps your stamina"
+  ],
+  [
+   312.0,
+   "Recovery, food and sleep"
+  ],
+  [
+   358.4,
+   "Your first four weeks"
+  ],
+  [
+   409.0,
+   "Safety and the takeaway"
+  ]
+ ]
 }
