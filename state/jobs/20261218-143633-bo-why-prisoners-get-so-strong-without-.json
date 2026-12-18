@@ -19,20 +19,1347 @@
  "also_upload": "",
  "created": "2026-12-18T14:36:33+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "images",
+ "progress": 15,
+ "detail": "Generating images",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-18T14:36:33+00:00] job created for body-decoded: Why prisoners get so strong without a gym (fitness, 7 long min, 3 Shorts, publish=auto)"
+  "[2026-12-18T14:36:33+00:00] job created for body-decoded: Why prisoners get so strong without a gym (fitness, 7 long min, 3 Shorts, publish=auto)",
+  "[2026-12-18T14:39:00+00:00] using the hand-written production plan 'Why Prisoners Get So Strong Without a Gym' (seed)",
+  "[2026-12-18T14:39:00+00:00] plan ready: 'Why Prisoners Get So Strong Without a Gym', 9 chapters, 47 scenes, 946 words, 3 Shorts",
+  "[2026-12-18T14:43:13+00:00] 15 new mascot picture(s) drawn and added to the library ($0.60): muscular-prison-cell-standing.jpg, skinny-small-bedroom.jpg, skinny-deck-of-cards.jpg, skinny-prison-cell-bunk.jpg, skinny-empty-weight-rack.jpg, muscular-prison-cell-pushup.jpg, skinny-feet-elevated-pushup.jpg, muscular-squat.jpg, skinny-reverse-lunge.jpg, skinny-split-squat.jpg, skinny-mountain-climber.jpg, skinny-hanging-bar.jpg, muscular-pullup-bar.jpg, skinny-couch-phone.jpg, skinny-calendar-checkmarks.jpg"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "901520528"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T14:38:51+00:00"
+ "updated": "2026-12-18T14:43:13+00:00",
+ "plan": {
+  "title": "Why Prisoners Get So Strong Without a Gym",
+  "logline": "Five simple rules behind prison-style bodyweight strength, and the one almost nobody copies.",
+  "source": "BMJ Open 2020; Kikuchi & Nakazato 2017",
+  "style_extra": "",
+  "visual_style": "mascot",
+  "living": true,
+  "fast_cuts": true,
+  "characters": [
+   {
+    "id": "skinny",
+    "name": "The skinny mascot",
+    "look": "thin skinny build, bald orange-skinned cartoon character with a dark navy visor with two white dots over the eyes, a black heartbeat line on the chest, plain navy shorts, barefoot, flat cartoon style with thick dark outlines"
+   },
+   {
+    "id": "muscular",
+    "name": "The muscular mascot",
+    "look": "very muscular build, bald orange-skinned cartoon character with a dark navy visor with two white dots over the eyes, a black heartbeat line on the chest, plain navy shorts, barefoot, flat cartoon style with thick dark outlines"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "Strong without a gym",
+    "scenes": [
+     {
+      "text": "No gym. No machines. Barely enough floor to lie down. So why do some prisoners come out looking like this?",
+      "visual": "the mascot, muscular prison cell standing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/muscular-prison-cell-standing.jpg",
+      "new_image": "very muscular build standing with arms crossed inside a small plain prison cell, simple vertical bars in front, front view"
+     },
+     {
+      "text": "It isn't a secret exercise. It's five simple rules, and every one of them works in a bedroom.",
+      "visual": "the mascot, skinny small bedroom",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-small-bedroom.jpg",
+      "new_image": "skinny build standing in a small empty bedroom looking at the free floor space, hands on hips, determined, front view"
+     },
+     {
+      "text": "Rule three is a game you play with a pack of cards. And rule five is the one almost nobody copies, even though it matters most.",
+      "visual": "the mascot, skinny deck of cards",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-deck-of-cards.jpg",
+      "new_image": "skinny build sitting on the floor holding one playing card, a small face-down stack of cards beside him, card shows only plain red diamond shapes, no numbers"
+     }
+    ]
+   },
+   {
+    "title": "The part the movies skip",
+    "scenes": [
+     {
+      "text": "First, the truth. Prison doesn't make people strong.",
+      "visual": "the mascot, skinny prison cell bunk",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-prison-cell-bunk.jpg",
+      "new_image": "skinny build sitting on a simple metal bunk bed inside a small plain prison cell, bored, side view"
+     },
+     {
+      "text": "When researchers pooled the studies, they found that on average, people actually gain weight inside. Too much sitting, poor food, bad sleep, and a lot of stress.",
+      "visual": "the mascot, skinny on scale",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-on-scale.jpg"
+     },
+     {
+      "text": "So the strong ones aren't strong because of prison. They're strong because of what they do in spite of it.",
+      "visual": "the mascot, muscular thinking closeup",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-thinking-closeup.jpg"
+     },
+     {
+      "text": "And in America, many of them do it without weights. In the nineties, Congress stopped federal prisons from buying weightlifting equipment, and states like California took theirs away.",
+      "visual": "the mascot, skinny empty weight rack",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "door",
+      "image_file": "assets/characters/mascot/skinny-empty-weight-rack.jpg",
+      "new_image": "skinny build shrugging with open palms next to a completely empty weight rack, confused face, front view"
+     },
+     {
+      "text": "What was left? The floor, the wall, and their own body. Which turns out to be plenty.",
+      "visual": "the mascot, muscular prison cell pushup",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/muscular-prison-cell-pushup.jpg",
+      "new_image": "very muscular build doing a strict push-up on the floor of a small plain prison cell, bars behind, side view"
+     }
+    ]
+   },
+   {
+    "title": "Rule 1: Make it harder, not longer",
+    "scenes": [
+     {
+      "text": "Rule one. When an exercise gets easy, don't just do more. Make it harder.",
+      "visual": "the mascot, skinny pushup top a",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-pushup-top-a.jpg"
+     },
+     {
+      "text": "Your chest can't see a price tag. It doesn't know if the weight is an iron bar or your own body. It only knows how hard it has to work.",
+      "visual": "the mascot, muscular pushup front",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/muscular-pushup-front.jpg"
+     },
+     {
+      "text": "Researchers tested this. One group did light bench presses. The other did push-ups, set to match the same load. Both kept going until they couldn't do another rep.",
+      "visual": "the mascot, skinny pushup struggle",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-pushup-struggle.jpg"
+     },
+     {
+      "text": "After eight weeks, their chest muscles had grown by about the same amount.",
+      "visual": "the mascot, muscular flexing red",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/muscular-flexing-red.jpg"
+     },
+     {
+      "text": "So climb the ladder. Start at the wall. Then hands on a bench. Then the knees. Then the floor.",
+      "visual": "the mascot, skinny wall pushup",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-wall-pushup.jpg"
+     },
+     {
+      "text": "Floor too easy? Put your feet up on something solid. Now your arms and shoulders carry more of you.",
+      "visual": "the mascot, skinny feet elevated pushup",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-feet-elevated-pushup.jpg",
+      "new_image": "skinny build doing a push-up with both feet raised on a low bench and hands on the floor, body straight, side view"
+     },
+     {
+      "text": "The common mistake is racing. Half reps, sagging hips, a big number to brag about. Slow down, go all the way, and the same push-up suddenly feels twice as heavy.",
+      "visual": "the mascot, skinny pushup sagging hips wrong",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "static",
+      "image_file": "assets/characters/mascot/skinny-pushup-sagging-hips-wrong.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Rule 2: Don't forget the legs",
+    "scenes": [
+     {
+      "text": "Rule two. Train the half of your body that nobody sees in the mirror.",
+      "visual": "the mascot, muscular squat",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/muscular-squat.jpg",
+      "new_image": "very muscular build at the bottom of a deep bodyweight squat, arms forward, side view"
+     },
+     {
+      "text": "Big arms on skinny legs is the classic gym mistake, and it's just as easy to make in a small room.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg"
+     },
+     {
+      "text": "Start with a plain squat. Feet flat, sit down between your hips, stand up tall.",
+      "visual": "the mascot, skinny bodyweight squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-bodyweight-squat.jpg"
+     },
+     {
+      "text": "When that feels easy, use the same trick as before. Make it harder. Step back into a lunge, so one leg does most of the work.",
+      "visual": "the mascot, skinny reverse lunge",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-reverse-lunge.jpg",
+      "new_image": "skinny build doing a reverse lunge, back knee close to the floor, torso upright, side view"
+     },
+     {
+      "text": "Then rest your back foot on a low bench and go down slowly. No weights at all, and your front leg will be begging you to stop.",
+      "visual": "the mascot, skinny split squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/skinny-split-squat.jpg",
+      "new_image": "skinny build doing a split squat, back foot resting on a low bench, front knee bent, side view"
+     },
+     {
+      "text": "The mistake here is bouncing out of the bottom. Pause for a moment, then stand.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Rule 3: Let the cards decide",
+    "scenes": [
+     {
+      "text": "Rule three. This is the famous one. The deck of cards.",
+      "visual": "the mascot, skinny deck of cards",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-deck-of-cards.jpg",
+      "new_image": "skinny build sitting on the floor holding one playing card, a small face-down stack of cards beside him, card shows only plain red diamond shapes, no numbers"
+     },
+     {
+      "text": "Give every suit an exercise. Diamonds are push-ups. Spades are squats. Hearts are mountain climbers. Clubs are sit-ups, or a short plank.",
+      "visual": "the mascot, skinny mountain climber",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-mountain-climber.jpg",
+      "new_image": "skinny build doing a mountain climber, hands on the floor, one knee driven to the chest, side view"
+     },
+     {
+      "text": "Shuffle. Flip a card. The number on it is how many you do. Then flip the next one.",
+      "visual": "the mascot, skinny deck of cards",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-deck-of-cards.jpg",
+      "new_image": "skinny build sitting on the floor holding one playing card, a small face-down stack of cards beside him, card shows only plain red diamond shapes, no numbers"
+     },
+     {
+      "text": "Why does it work so well? You never know what's coming. Three easy squats, then a face card, and suddenly it's ten push-ups.",
+      "visual": "the mascot, skinny pushup struggle",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-pushup-struggle.jpg"
+     },
+     {
+      "text": "It also kills the hardest part of training, which is deciding what to do. The deck decides. You just move.",
+      "visual": "the mascot, muscular pointing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-pointing.jpg"
+     },
+     {
+      "text": "Don't try the whole pack on day one. That's hundreds of reps. Start with a quarter of it, and stop before your form falls apart.",
+      "visual": "the mascot, skinny gasping hands on knees",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-gasping-hands-on-knees.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Rule 4: Find something to pull",
+    "scenes": [
+     {
+      "text": "Rule four fixes the biggest hole in every home workout. Push-ups push. Squats push. So what trains your back?",
+      "visual": "the mascot, muscular thinking closeup",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/muscular-thinking-closeup.jpg"
+     },
+     {
+      "text": "You need to pull. Inside, people have used the rail of a bunk bed, and bags filled with water.",
+      "visual": "the mascot, skinny prison cell bunk",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "creak",
+      "image_file": "assets/characters/mascot/skinny-prison-cell-bunk.jpg",
+      "new_image": "skinny build sitting on a simple metal bunk bed inside a small plain prison cell, bored, side view"
+     },
+     {
+      "text": "You have a better option. A proper pull-up bar, or the bars in a park. Please don't hang from furniture. It tips over.",
+      "visual": "the mascot, skinny hanging bar",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-hanging-bar.jpg",
+      "new_image": "skinny build hanging from a simple straight pull-up bar with straight arms, front view"
+     },
+     {
+      "text": "Can't do a pull-up yet? Just hang. Then step up to the top, and lower yourself as slowly as you can.",
+      "visual": "the mascot, skinny hanging bar",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-hanging-bar.jpg",
+      "new_image": "skinny build hanging from a simple straight pull-up bar with straight arms, front view"
+     },
+     {
+      "text": "That slow way down builds the strength for the way up. One day, you'll pull, and you won't stop halfway.",
+      "visual": "the mascot, muscular pullup bar",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-pullup-bar.jpg",
+      "new_image": "very muscular build doing a pull-up on a simple straight bar, chin above the bar, front view"
+     }
+    ]
+   },
+   {
+    "title": "Rule 5: The one nobody copies",
+    "scenes": [
+     {
+      "text": "And now rule five. The real reason it works. It has nothing to do with exercise.",
+      "visual": "the mascot, muscular prison cell standing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/muscular-prison-cell-standing.jpg",
+      "new_image": "very muscular build standing with arms crossed inside a small plain prison cell, simple vertical bars in front, front view"
+     },
+     {
+      "text": "Think about a day inside. The same wake-up. The same meals. The same small room. Nothing to scroll, and nowhere to be.",
+      "visual": "the mascot, skinny prison cell bunk",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "drone",
+      "image_file": "assets/characters/mascot/skinny-prison-cell-bunk.jpg",
+      "new_image": "skinny build sitting on a simple metal bunk bed inside a small plain prison cell, bored, side view"
+     },
+     {
+      "text": "For the people who choose to train, the workout becomes the best part of the day. So they don't skip it.",
+      "visual": "the mascot, muscular prison cell pushup",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/muscular-prison-cell-pushup.jpg",
+      "new_image": "very muscular build doing a strict push-up on the floor of a small plain prison cell, bars behind, side view"
+     },
+     {
+      "text": "One former prisoner says he lost seventy pounds, training in his cell and running almost every day. That's his story, not a promise. But look at what's hiding in it. Almost every day.",
+      "visual": "the mascot, skinny jogging easy",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-jogging-easy.jpg"
+     },
+     {
+      "text": "Now look at us. We have gyms, apps, and fancy shoes. And we have a couch, and a phone that never runs out.",
+      "visual": "the mascot, skinny couch phone",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "phone",
+      "image_file": "assets/characters/mascot/skinny-couch-phone.jpg",
+      "new_image": "skinny build slumped on a couch staring at a phone, lazy posture, side view"
+     },
+     {
+      "text": "They don't have a better workout. They have fewer excuses.",
+      "visual": "the mascot, muscular pointing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/muscular-pointing.jpg"
+     },
+     {
+      "text": "So borrow the routine, not the cell. Same time, same spot on the floor, phone in another room.",
+      "visual": "the mascot, skinny small bedroom",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-small-bedroom.jpg",
+      "new_image": "skinny build standing in a small empty bedroom looking at the free floor space, hands on hips, determined, front view"
+     }
+    ]
+   },
+   {
+    "title": "Try it in your own room",
+    "scenes": [
+     {
+      "text": "Here's the whole thing, small enough to start today.",
+      "visual": "the mascot, skinny calendar checkmarks",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-calendar-checkmarks.jpg",
+      "new_image": "skinny build pointing at a wall calendar with plain empty squares and red check marks, no numbers, no letters"
+     },
+     {
+      "text": "Three days a week, flip cards for about fifteen minutes. Push-ups, squats, mountain climbers, and a plank. Pick the version you can do cleanly.",
+      "visual": "the mascot, skinny deck of cards",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-deck-of-cards.jpg",
+      "new_image": "skinny build sitting on the floor holding one playing card, a small face-down stack of cards beside him, card shows only plain red diamond shapes, no numbers"
+     },
+     {
+      "text": "Finish with a few slow hangs or pull-ups, if you have a safe bar. Then rest a day. Muscles grow while you recover.",
+      "visual": "the mascot, skinny sleeping",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-sleeping.jpg"
+     },
+     {
+      "text": "When it gets easy, don't add an hour. Go back to rule one, and make it harder.",
+      "visual": "the mascot, skinny feet elevated pushup",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-feet-elevated-pushup.jpg",
+      "new_image": "skinny build doing a push-up with both feet raised on a low bench and hands on the floor, body straight, side view"
+     },
+     {
+      "text": "Will it look the same on everyone? No. Results depend on your food, your sleep, and where you start. And if anything hurts sharply, or you feel chest pain, stop and get it checked.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg"
+     }
+    ]
+   },
+   {
+    "title": "The real secret",
+    "scenes": [
+     {
+      "text": "So why do some prisoners get so strong without a gym? Because they never needed one. They needed a floor, a plan, and a reason to show up again tomorrow.",
+      "visual": "the mascot, muscular prison cell standing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/muscular-prison-cell-standing.jpg",
+      "new_image": "very muscular build standing with arms crossed inside a small plain prison cell, simple vertical bars in front, front view"
+     },
+     {
+      "text": "You already have the floor.",
+      "visual": "the mascot, skinny small bedroom",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-small-bedroom.jpg",
+      "new_image": "skinny build standing in a small empty bedroom looking at the free floor space, hands on hips, determined, front view"
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the mascot, muscular flexing red",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/muscular-flexing-red.jpg"
+     }
+    ]
+   }
+  ],
+  "research_text": "Bondolfi 2020 (BMJ Open), review of 26 articles from high-income countries: mean weight increase of 5.3 kg at 2 years in prison; suggested explanations include sedentary lifestyle, unhealthy diet, medication and stress. Slate 2011 / PLN 1996: a 1996 appropriations rider barred federal funds for buying weightlifting equipment for federal prisons; many states including California made similar decisions. Kikuchi & Nakazato 2017: 18 male students, 8 weeks, twice a week, 3 sets to failure at about 40% 1RM; chest thickness grew about 18% with push-ups and 19% with bench press, no significant difference. San Quentin News 2022: calisthenics, water bags; Slate: pull-ups from bunk rails. Gear Patrol 2018: a former prisoner reports losing 70 pounds in six months training in his cell and running about two hours a day. Deck of cards workout: suit = exercise, number = reps, picture cards 10; a full deck is 380 reps.",
+  "sources": [
+   {
+    "title": "Bondolfi et al. 2020: Impact of incarceration on cardiovascular risk factors, systematic review (BMJ Open)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7569938"
+   },
+   {
+    "title": "Kikuchi & Nakazato 2017: Low-load bench press and push-up induce similar muscle hypertrophy and strength gain",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5812864"
+   },
+   {
+    "title": "Slate 2011: Do prisoners really spend all their time lifting weights?",
+    "url": "https://www.slate.com/articles/news_and_politics/explainer/2011/05/do_prisoners_really_spend_all_their_time_lifting_weights.html"
+   },
+   {
+    "title": "Prison Legal News 1996: Zimmer Amendment passed",
+    "url": "https://prisonlegalnews.org/news/1996/jul/15/zimmer-amendment-passed"
+   },
+   {
+    "title": "San Quentin News 2022: Fitness buffs find innovative ways to stay in shape",
+    "url": "https://sanquentinnews.com/sq-athletes-fitness-buffs-find-innovative-ways-to-stay-in-shape/"
+   },
+   {
+    "title": "Gear Patrol 2018: ConBody interview",
+    "url": "https://gearpatrol.com/2018/04/02/conbody-workout-interview/"
+   },
+   {
+    "title": "The Independent via AOL 2025: The deck of cards workout",
+    "url": "https://www.aol.com/forget-gym-prison-workout-help-102429026.html"
+   }
+  ],
+  "thumbnail": {
+   "visual": "very muscular orange mascot standing with arms crossed in a small prison cell behind simple bars, dramatic light, bold contrast",
+   "text": "NO GYM. HOW?",
+   "chars": [
+    "muscular"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "wrong vs right: rushed push-ups vs slow hard push-ups",
+    "hook": "Stop counting your push-ups."
+   },
+   {
+    "angle": "nobody talks about: a full workout without a gym, from a deck of cards",
+    "hook": "Get strong with a pack of cards."
+   },
+   {
+    "angle": "POV: your room is the size of a cell and you have no gym",
+    "hook": "POV: no gym, no space."
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "wrong vs right: rushed push-ups vs slow hard push-ups",
+    "scenes": [
+     {
+      "text": "Stop counting your push-ups.",
+      "visual": "the mascot, skinny pushup half rep wrong",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-pushup-half-rep-wrong.jpg",
+      "beat": "hook",
+      "emphasis": [
+       "STOP COUNTING"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Fifty fast ones, hips sagging, halfway down. That's not training. That's bouncing.",
+      "visual": "the mascot, skinny pushup sagging hips wrong",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "static",
+      "image_file": "assets/characters/mascot/skinny-pushup-sagging-hips-wrong.jpg",
+      "beat": "build",
+      "emphasis": [
+       "BOUNCING"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Your chest can't count. It only knows how hard it's working.",
+      "visual": "the mascot, muscular pushup front",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/muscular-pushup-front.jpg",
+      "beat": "build",
+      "emphasis": [
+       "HOW HARD"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "So make every rep harder.",
+      "visual": "the mascot, muscular pointing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/muscular-pointing.jpg",
+      "beat": "build",
+      "emphasis": [
+       "HARDER"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "One. Go down slowly, all the way, until your chest is just above the floor.",
+      "visual": "the mascot, skinny pushup bottom",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-pushup-bottom.jpg",
+      "beat": "build",
+      "emphasis": [
+       "SLOWLY"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Two. Squeeze your stomach and keep your body in one straight line.",
+      "visual": "the mascot, skinny pushup top b",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-pushup-top-b.jpg",
+      "beat": "build",
+      "emphasis": [
+       "STRAIGHT LINE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Three. Still easy? Put your feet up on something solid.",
+      "visual": "the mascot, skinny feet elevated pushup",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-feet-elevated-pushup.jpg",
+      "new_image": "skinny build doing a push-up with both feet raised on a low bench and hands on the floor, body straight, side view",
+      "beat": "build",
+      "emphasis": [
+       "FEET UP"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Now twelve feels like fifty.",
+      "visual": "the mascot, skinny pushup struggle",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-pushup-struggle.jpg",
+      "beat": "twist",
+      "emphasis": [
+       "TWELVE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "That's how people get strong in a tiny cell, with no bench and no bar.",
+      "visual": "the mascot, muscular prison cell pushup",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "door",
+      "image_file": "assets/characters/mascot/muscular-prison-cell-pushup.jpg",
+      "new_image": "very muscular build doing a strict push-up on the floor of a small plain prison cell, bars behind, side view",
+      "beat": "build",
+      "emphasis": [
+       "NO BENCH"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Too hard? Use the wall, then your knees. Same rules, every time.",
+      "visual": "the mascot, skinny wall pushup",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-wall-pushup.jpg",
+      "beat": "build",
+      "emphasis": [
+       "SAME RULES"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "So stop counting, and start slowing down. Full video on the channel.",
+      "visual": "the mascot, muscular flexing red",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-flexing-red.jpg",
+      "beat": "end",
+      "emphasis": [
+       "SLOWING DOWN"
+      ],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "❌✅ Stop Counting Push-Ups. Do This Instead",
+     "titles": [
+      "❌✅ Stop Counting Push-Ups. Do This Instead",
+      "❌✅ Your Push-Ups Are Too Easy",
+      "Why More Push-Ups Stopped Working"
+     ],
+     "best": 0,
+     "hook_line": "Stop counting your push-ups.",
+     "screen_hook": "Stop counting your push-ups.",
+     "hashtags": [
+      "#Shorts",
+      "#pushups",
+      "#homeworkout"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "angle": "nobody talks about: a full workout without a gym, from a deck of cards",
+    "scenes": [
+     {
+      "text": "Get strong with a pack of cards.",
+      "visual": "the mascot, skinny deck of cards",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-deck-of-cards.jpg",
+      "new_image": "skinny build sitting on the floor holding one playing card, a small face-down stack of cards beside him, card shows only plain red diamond shapes, no numbers",
+      "beat": "hook",
+      "emphasis": [
+       "PACK OF CARDS"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "No gym. No app. It's a famous prison workout, and it's simple.",
+      "visual": "the mascot, muscular prison cell standing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "door",
+      "image_file": "assets/characters/mascot/muscular-prison-cell-standing.jpg",
+      "new_image": "very muscular build standing with arms crossed inside a small plain prison cell, simple vertical bars in front, front view",
+      "beat": "build",
+      "emphasis": [
+       "PRISON WORKOUT"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Every suit is an exercise.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg",
+      "beat": "build",
+      "emphasis": [
+       "EVERY SUIT"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Diamonds, push-ups.",
+      "visual": "the mascot, skinny pushup top a",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-pushup-top-a.jpg",
+      "beat": "build",
+      "emphasis": [
+       "PUSH-UPS"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Spades, squats.",
+      "visual": "the mascot, skinny bodyweight squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-bodyweight-squat.jpg",
+      "beat": "build",
+      "emphasis": [
+       "SQUATS"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Hearts, mountain climbers.",
+      "visual": "the mascot, skinny mountain climber",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-mountain-climber.jpg",
+      "new_image": "skinny build doing a mountain climber, hands on the floor, one knee driven to the chest, side view",
+      "beat": "build",
+      "emphasis": [
+       "MOUNTAIN CLIMBERS"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Clubs, hold a plank, one slow breath for every point on the card.",
+      "visual": "the mascot, skinny plank",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-plank.jpg",
+      "beat": "build",
+      "emphasis": [
+       "PLANK"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Now shuffle and flip. The card tells you how many to do. Face cards count as ten.",
+      "visual": "the mascot, skinny deck of cards",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-deck-of-cards.jpg",
+      "new_image": "skinny build sitting on the floor holding one playing card, a small face-down stack of cards beside him, card shows only plain red diamond shapes, no numbers",
+      "beat": "build",
+      "emphasis": [
+       "FLIP"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Here's the trick. You never know what's next, so your brain has no time to argue.",
+      "visual": "the mascot, skinny pushup struggle",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-pushup-struggle.jpg",
+      "beat": "twist",
+      "emphasis": [
+       "NO TIME TO ARGUE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Don't do the whole pack today. Start with a quarter, keep your form clean, and add a few cards next week.",
+      "visual": "the mascot, skinny resting water stopwatch",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-resting-water-stopwatch.jpg",
+      "beat": "build",
+      "emphasis": [
+       "A QUARTER"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "What card would you hate to flip? Full video on the channel.",
+      "visual": "the mascot, muscular pointing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-pointing.jpg",
+      "beat": "end",
+      "emphasis": [],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "The Deck of Cards Workout: Strong Without a Gym",
+     "titles": [
+      "The Deck of Cards Workout: Strong Without a Gym",
+      "A Full Workout With a Pack of Cards",
+      "Flip a Card. Do the Reps."
+     ],
+     "best": 0,
+     "hook_line": "Get strong with a pack of cards.",
+     "screen_hook": "Get strong with a pack of cards.",
+     "hashtags": [
+      "#Shorts",
+      "#bodyweight",
+      "#homeworkout"
+     ]
+    }
+   },
+   {
+    "n": 3,
+    "angle": "POV: your room is the size of a cell and you have no gym",
+    "scenes": [
+     {
+      "text": "POV: you have no gym, and no space.",
+      "visual": "the mascot, skinny small bedroom",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-small-bedroom.jpg",
+      "new_image": "skinny build standing in a small empty bedroom looking at the free floor space, hands on hips, determined, front view",
+      "beat": "hook",
+      "emphasis": [
+       "NO SPACE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "You look at your room. You look at your phone. The phone wins.",
+      "visual": "the mascot, skinny couch phone",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "phone",
+      "image_file": "assets/characters/mascot/skinny-couch-phone.jpg",
+      "new_image": "skinny build slumped on a couch staring at a phone, lazy posture, side view",
+      "beat": "build",
+      "emphasis": [
+       "PHONE WINS"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "You'll start on Monday. You said that last Monday, too.",
+      "visual": "the mascot, skinny sleeping",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-sleeping.jpg",
+      "beat": "build",
+      "emphasis": [
+       "MONDAY"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Now picture a room even smaller than yours. A bunk, a wall, a bit of floor.",
+      "visual": "the mascot, skinny prison cell bunk",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "door",
+      "image_file": "assets/characters/mascot/skinny-prison-cell-bunk.jpg",
+      "new_image": "skinny build sitting on a simple metal bunk bed inside a small plain prison cell, bored, side view",
+      "beat": "build",
+      "emphasis": [
+       "EVEN SMALLER"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Some people build serious strength in there.",
+      "visual": "the mascot, muscular prison cell pushup",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/muscular-prison-cell-pushup.jpg",
+      "new_image": "very muscular build doing a strict push-up on the floor of a small plain prison cell, bars behind, side view",
+      "beat": "twist",
+      "emphasis": [
+       "SERIOUS STRENGTH"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Not with a secret exercise. They just do it at the same time, every day they train.",
+      "visual": "the mascot, muscular prison cell standing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/muscular-prison-cell-standing.jpg",
+      "new_image": "very muscular build standing with arms crossed inside a small plain prison cell, simple vertical bars in front, front view",
+      "beat": "build",
+      "emphasis": [
+       "SAME TIME"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "So steal that. Put the phone in another room.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg",
+      "beat": "build",
+      "emphasis": [
+       "ANOTHER ROOM"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Push-ups until it gets hard. Then squats. Then a plank.",
+      "visual": "the mascot, skinny pushup top c",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-pushup-top-c.jpg",
+      "beat": "build",
+      "emphasis": [
+       "PUSH-UPS"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Rest, and go around again. Three rounds, and you're done.",
+      "visual": "the mascot, skinny plank",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-plank.jpg",
+      "beat": "build",
+      "emphasis": [
+       "THREE ROUNDS"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Put a check on the calendar. Tomorrow you rest. The day after, you show up again.",
+      "visual": "the mascot, skinny calendar checkmarks",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-calendar-checkmarks.jpg",
+      "new_image": "skinny build pointing at a wall calendar with plain empty squares and red check marks, no numbers, no letters",
+      "beat": "build",
+      "emphasis": [
+       "SHOW UP"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Suddenly your room is big enough. Full video on the channel.",
+      "visual": "the mascot, skinny small bedroom",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-small-bedroom.jpg",
+      "new_image": "skinny build standing in a small empty bedroom looking at the free floor space, hands on hips, determined, front view",
+      "beat": "end",
+      "emphasis": [
+       "BIG ENOUGH"
+      ],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "POV: Your Room Is Tiny and You Have No Gym",
+     "titles": [
+      "POV: Your Room Is Tiny and You Have No Gym",
+      "POV: You Have No Space to Work Out",
+      "No Space? No Gym? Watch This"
+     ],
+     "best": 0,
+     "hook_line": "POV: no gym, no space.",
+     "screen_hook": "POV: no gym, no space.",
+     "hashtags": [
+      "#Shorts",
+      "#POV",
+      "#homeworkout"
+     ]
+    }
+   }
+  ],
+  "yt": {
+   "title": "Why Prisoners Get So Strong Without a Gym",
+   "titles": [
+    "Why Prisoners Get So Strong Without a Gym",
+    "The Prison Workout: 5 Rules to Get Strong Without a Gym",
+    "No Gym, No Weights: How Prisoners Build Strength"
+   ],
+   "best": 0,
+   "description_intro": "No gym, no machines, barely any floor. How do some prisoners get so strong? Five simple rules you can use in your own room: harder push-ups, legs, the deck of cards workout, something to pull, and the one almost nobody copies. Results depend on the person. Educational only, not medical advice. Visuals and voice are AI-generated.",
+   "tags": [
+    "prison workout",
+    "strong without a gym",
+    "bodyweight workout",
+    "deck of cards workout",
+    "home workout no equipment",
+    "calisthenics for beginners",
+    "push ups",
+    "build muscle at home",
+    "small space workout",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#prisonworkout",
+    "#homeworkout",
+    "#calisthenics"
+   ],
+   "pinned_comment": "Which rule would be hardest for you: harder push-ups, legs, the cards, pulling, or showing up? Tell me below.",
+   "playlist": "Muscle Science"
+  },
+  "char_refs": {
+   "skinny": {
+    "default": "assets/characters/mascot/skinny-on-scale.jpg"
+   },
+   "muscular": {
+    "default": "assets/characters/mascot/muscular-standing.jpg"
+   }
+  },
+  "style": "flat 2D cartoon vector illustration with thick dark outlines, a bald orange-skinned character with a dark navy visor with two white dots, a black heartbeat line on the chest and navy shorts, plain dark navy background, simple clear composition, educational fitness illustration, no text, no letters, no logos",
+  "voice": "en-US-AndrewNeural",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB"
+ },
+ "fal_spend_usd": 0.597
 }
