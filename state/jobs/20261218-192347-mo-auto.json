@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-18T19:23:47+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -33,16 +33,23 @@
   "[2026-12-18T19:38:22+00:00] Short 2 skipped: 67 words / 8 scenes",
   "[2026-12-18T19:38:22+00:00] plan ready: 'How Three Lost Hills Created Boston', 7 chapters, 75 scenes, 1369 words, 1 Shorts",
   "[2026-12-18T19:40:52+00:00] 66 images ready",
-  "[2026-12-18T19:47:29+00:00] narration: 9.7 min at speed 1.00, 1369 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-18T19:47:29+00:00] narration: 9.7 min at speed 1.00, 1369 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-18T19:58:35+00:00] long video rendered in 600s: 1920x1080, 9.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "902736373"
+  "work": "902774707",
+  "long": {
+   "file": "20261218-192347-mo-auto-long.mp4",
+   "asset": "902773223",
+   "sha256": "57c23a482c017d51bfddeaaf9a9f0ba655f691c8d25b13dd8f3f946479c424f1",
+   "duration": 581.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T19:47:36+00:00",
+ "updated": "2026-12-18T19:58:39+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Forgotten Geography of Boston: How Three Hills Built a City",
@@ -1325,5 +1332,35 @@
    74
   ]
  },
- "tts_engine": "edge"
+ "tts_engine": "edge",
+ "chapters": [
+  [
+   0.0,
+   "The Vanished Peninsula"
+  ],
+  [
+   79.6,
+   "The Lone Hermit"
+  ],
+  [
+   147.9,
+   "The Letter That Decided Boston"
+  ],
+  [
+   238.9,
+   "Naming St. Botolph's Town"
+  ],
+  [
+   309.5,
+   "The Common Land Bargain"
+  ],
+  [
+   394.2,
+   "The Clash of Trimountaine"
+  ],
+  [
+   491.7,
+   "The Legacy of Shawmut"
+  ]
+ ]
 }
