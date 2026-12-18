@@ -232,3 +232,6 @@ The owner wants to know whether Shorts clipped from the long video do as well as
 - In state/experiments/body-decoded-styles.json add "short_kinds": ["written", "written", "clip"] to each entry.
 - Compare clip Shorts with written Shorts (average views and % viewed, Shorts older than 48 hours) in the daily report.
   After 2026-12-18 the owner decides which kind to keep.
+
+## Length (owner 2026-12-18)
+With 3 long videos a day, length follows the topic: 5 to 10 minutes. Set `long_minutes` in the script to what the topic really needs (5, 6, 8 or 10) and never pad. Automatic topics aim for about 8 minutes.

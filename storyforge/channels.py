@@ -52,7 +52,7 @@ CHANNELS = {
         # owner 2026-12-13: fewer, better videos (YouTube's repetitive-content rule; Shorts were not being pushed):
         # 3 long videos a week (Mon/Wed/Fri script writer) with 3 Shorts each, at most 2 Shorts published a day
         # owner 2026-12-18: a long video every 8 hours (3 a day); the first of the day carries the 2 Shorts
-        "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 2, "shorts_per_day": 2,
+        "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 8, "shorts_per_long": 2, "shorts_per_day": 2,
                      "long_per_day": 3, "min_gap_hours": 7.5},
         # owner 2026-12-17 (evening): a new long video EVERY day, each with 2 Shorts, so 2 Shorts are released a day
         # (before: 3 long videos a week and no Shorts). No background music (sound effects stay), and the

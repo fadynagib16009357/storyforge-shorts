@@ -460,7 +460,7 @@ def test_body_decoded_long_video_every_8_hours(monkeypatch):
     assert first and first[0][1]["shorts"] == 2           # the first long video of the day carries the Shorts
     assert discover.due_jobs(t(3)) == []                   # too soon
     second = discover.due_jobs(t(8))
-    assert second and second[0][1]["shorts"] == 0 and second[0][1]["long_minutes"] == 10
+    assert second and second[0][1]["shorts"] == 0 and second[0][1]["long_minutes"] == 8
     assert discover.due_jobs(t(12)) == []
     assert discover.due_jobs(t(16)) and discover.due_jobs(t(20)) == [] # three a day at most
     assert discover.due_jobs(datetime(2026, 12, 20, 0, 17, tzinfo=timezone.utc))  # next day starts again
