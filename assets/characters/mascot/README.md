@@ -29,6 +29,7 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 | side-raise-wrong-right.mp4 | split screen: swinging vs controlled side raise |
 | move3-wide-row.mp4 | MOVE 3 wide row from behind |
 | move4-pull-apart.mp4 | MOVE 4 band pull-apart from behind (28 s) |
+| teaser-number-three.mp4 | NUMBER 3 with a mystery silhouette and a question mark |
 | recap-card.mp4 | the 4 shoulder moves on one card |
 
 ## Pictures
@@ -67,6 +68,8 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 | muscular-shoulders-front-view.jpg | muscular build, front view, arms down, front shoulder part blue, side part green (drawn with code, simpler lines) | whole shoulder / recap |
 
 | muscular-flexing-red-wide.jpg | muscular build flexing on a red burst, 16:9, empty left side | thumbnail: `"thumbnail": {"image_file": ...}` with text on the left |
+
+| muscular-number-three-teaser.jpg | black silhouette with a big question mark, text NUMBER 3 / Almost nobody does it right, 16:9 | teasing move 3 in an intro |
 
 <!-- new pictures are added below by storyforge/mascot.py -->
 | skinny-mirror-flexing.jpg | skinny build standing in front of a simple mirror flexing one arm and looking at his chest and shoulders, side view, no  | made automatically, 2026-12-18 |

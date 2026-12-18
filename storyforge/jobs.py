@@ -276,6 +276,10 @@ def apply_plan_patch(job, patch):
     for k in ("style", "style_extra", "characters", "char_refs", "hard_cuts", "living", "fast_cuts", "thumbnail"):
         if k in patch:
             plan[k] = patch[k]
+    for k, scenes in (patch.get("chapter_scenes") or {}).items():  # {"0": [scenes]}: e.g. one more picture in the intro
+        if str(k).isdigit() and int(k) < len(plan["chapters"]) and scenes and all(s.get("text") for s in scenes):
+            plan["chapters"][int(k)]["scenes"] = scenes
+            plan.pop("img_map", None)
     n = 0
     for path, (visual, env) in (patch.get("visuals") or {}).items():
         o = plan
