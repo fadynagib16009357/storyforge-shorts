@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-18T22:02:05+00:00",
  "status": "running",
- "stage": "images",
- "progress": 90,
- "detail": "Re-making from: Generating images",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -51,16 +51,25 @@
   "[2026-12-18T23:04:36+00:00] quality checks passed",
   "[2026-12-18T23:25:11+00:00] plan patched before redo: style/characters + 0 scene visuals + 1 narration lines",
   "[2026-12-18T23:25:11+00:00] redo requested from images",
-  "[2026-12-18T23:25:12+00:00] restored saved work files from the previous run"
+  "[2026-12-18T23:25:12+00:00] restored saved work files from the previous run",
+  "[2026-12-18T23:25:17+00:00] 79 images ready",
+  "[2026-12-18T23:25:57+00:00] narration: 4.8 min at speed 1.00, 836 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-18T23:29:25+00:00] long video rendered in 191s: 1920x1080, 4.8 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "903440732"
+  "work": "903524154",
+  "long": {
+   "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--long.mp4",
+   "asset": "903523374",
+   "sha256": "8cefce24ea367148317ddbd4dbb909739b7cc38c633b3735ca5ccfc0a54495c3",
+   "duration": 286.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T23:25:12+00:00",
+ "updated": "2026-12-18T23:29:29+00:00",
  "plan": {
   "title": "Your Shoulder Has 3 Parts. Are You Only Training One?",
   "logline": "The shoulder muscle has three parts with three jobs, and pushing only trains one of them well.",
@@ -1447,31 +1456,31 @@
    "Three parts, one shoulder"
   ],
   [
-   25.0,
+   28.2,
    "How your shoulder works"
   ],
   [
-   77.2,
+   80.3,
    "The push-up problem"
   ],
   [
-   113.7,
+   116.9,
    "Move 1: overhead press"
   ],
   [
-   142.2,
+   145.3,
    "Move 2: side raise"
   ],
   [
-   178.4,
+   181.5,
    "Move 3: wide row"
   ],
   [
-   210.0,
+   213.1,
    "Move 4: band pull-apart"
   ],
   [
-   235.7,
+   238.8,
    "Put it together"
   ]
  ],
@@ -1484,9 +1493,5 @@
   "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
- },
- "redo_narration": true,
- "redraw_images": [
-  "thumb"
- ]
+ }
 }
