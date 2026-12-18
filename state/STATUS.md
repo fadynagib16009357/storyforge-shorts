@@ -1,16 +1,8 @@
 # StoryForge status
-Updated: 2026-12-18T02:14:07+00:00
+Updated: 2026-12-18T14:36:51+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
-- gemini:gemini-flash-latest paused until 2026-12-18T08:05:00+00:00 ({
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota,)
-- gemini:gemini-3.8-flash paused until 2026-12-18T08:05:00+00:00 ({
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota,)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -23,16 +15,16 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **Why prisoners get so strong without a gym** — queued · plan · 0% — Waiting to start
 - **How to build incredible stamina** — done · done · 100% — Finished — see the related-video step for each Short
-- **How to go from 0 to 30 push-ups** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Fri 14:00 UTC
+- **How to go from 0 to 30 push-ups** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Sat 14:00 UTC
 - **How the Tacoma Narrows Bridge Collapsed from Gentle Aerodynamic Winds** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Marvel Sold Its Best Superheroes to Escape Bankruptcy** — failed · narrate · 45% — Stopped at 'narrate': module 'torch.jit' has no attribute 'script'. Fix the cause and press Retry.
 - **TEST (new voice, no music, no Shorts): Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick)** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **How Netflix Used AWS Cloud Infrastructure to Outgrow Amazon Video** — failed · narrate · 45% — Stopped at 'narrate': module 'torch.jit' has no attribute 'script'. Fix the cause and press Retry.
 - **How De Beers Created the Diamond Engagement Ring Illusion** — done · done · 100% — Finished — see the related-video step for each Short
-- **Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Fri 14:00 UTC
 
 ## Last run log
 ```
-[2026-12-18T02:14:07+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-18T14:36:51+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
