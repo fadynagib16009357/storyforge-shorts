@@ -44,10 +44,10 @@ this table and keeps it, so every later video can reuse it. If it cannot be draw
 | skinny-prison-cell-bunk.jpg | skinny build sitting on a simple metal bunk bed inside a small plain prison cell, bored, side view | made automatically, 2026-12-18 |
 | skinny-empty-weight-rack.jpg | skinny build shrugging with open palms next to a completely empty weight rack, confused face, front view | made automatically, 2026-12-18 |
 | muscular-prison-cell-pushup.jpg | very muscular build doing a strict push-up on the floor of a small plain prison cell, bars behind, side view | made automatically, 2026-12-18 |
-| skinny-feet-elevated-pushup.jpg | skinny build doing a push-up with both feet raised on a low bench and hands on the floor, body straight, side view | made automatically, 2026-12-18 |
+| skinny-feet-elevated-pushup.jpg | skinny build, push-up with both feet on a bench and hands on the floor, side view | harder push-up (corrected 2026-12-18) |
 | muscular-squat.jpg | very muscular build at the bottom of a deep bodyweight squat, arms forward, side view | made automatically, 2026-12-18 |
 | skinny-reverse-lunge.jpg | skinny build doing a reverse lunge, back knee close to the floor, torso upright, side view | made automatically, 2026-12-18 |
-| skinny-split-squat.jpg | skinny build doing a split squat, back foot resting on a low bench, front knee bent, side view | made automatically, 2026-12-18 |
+| skinny-split-squat.jpg | WRONG POSE, do not use: he kneels on the bench (not a split squat) | use skinny-reverse-lunge.jpg instead |
 | skinny-mountain-climber.jpg | skinny build doing a mountain climber, hands on the floor, one knee driven to the chest, side view | made automatically, 2026-12-18 |
 | skinny-hanging-bar.jpg | skinny build hanging from a simple straight pull-up bar with straight arms, front view | made automatically, 2026-12-18 |
 | muscular-pullup-bar.jpg | very muscular build doing a pull-up on a simple straight bar, chin above the bar, front view | made automatically, 2026-12-18 |
