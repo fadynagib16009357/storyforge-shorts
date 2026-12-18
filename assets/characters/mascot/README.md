@@ -38,3 +38,17 @@ this table and keeps it, so every later video can reuse it. If it cannot be draw
 | muscular-pushup-from-above.jpg | muscular build, push-up seen from above, portrait | push-up, top view |
 
 <!-- new pictures are added below by storyforge/mascot.py -->
+| skinny-gasping-hands-on-knees.jpg | skinny build bent over with hands on knees, out of breath, sweat drops flying, tired face, side view | made automatically, 2026-12-18 |
+| skinny-stop-hand-worried.jpg | skinny build with one hand on the chest and the other hand raised in a stop gesture, worried face, front view | made automatically, 2026-12-18 |
+| skinny-jogging-easy.jpg | skinny build jogging at an easy relaxed pace, side view, calm smile | made automatically, 2026-12-18 |
+| skinny-heart-rate-watch.jpg | skinny build looking at a smartwatch on the wrist after exercise, small heart symbol above the watch, no numbers, no tex | made automatically, 2026-12-18 |
+| muscular-jogging.jpg | very muscular build jogging steadily, side view, relaxed | made automatically, 2026-12-18 |
+| skinny-brisk-walking.jpg | skinny build walking briskly, arms swinging, side view, confident stride | made automatically, 2026-12-18 |
+| skinny-bodyweight-squat.jpg | skinny build doing a bodyweight squat, arms forward, side view | made automatically, 2026-12-18 |
+| skinny-jogging-talking.jpg | skinny build jogging easily with mouth open as if chatting, relaxed, side view, no speech bubble, no text | made automatically, 2026-12-18 |
+| skinny-cycling.jpg | skinny build riding a bicycle, side view, no text on the bike | made automatically, 2026-12-18 |
+| skinny-stairs-climbing.jpg | skinny build climbing a flight of stairs, side view | made automatically, 2026-12-18 |
+| skinny-sprinting.jpg | skinny build sprinting hard, leaning forward, speed lines behind, side view | made automatically, 2026-12-18 |
+| skinny-plank.jpg | skinny build holding a plank on the forearms, straight line, side view | made automatically, 2026-12-18 |
+| skinny-drinking-water.jpg | skinny build drinking from a water bottle after exercise, side view | made automatically, 2026-12-18 |
+
