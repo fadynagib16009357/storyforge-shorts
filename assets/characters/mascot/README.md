@@ -66,6 +66,8 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 | muscular-shoulder-rear-row.jpg | muscular build, side view, elbow pulled back, rear shoulder part pink (drawn with code, simpler lines) | rear part / row |
 | muscular-shoulders-front-view.jpg | muscular build, front view, arms down, front shoulder part blue, side part green (drawn with code, simpler lines) | whole shoulder / recap |
 
+| muscular-flexing-red-wide.jpg | muscular build flexing on a red burst, 16:9, empty left side | thumbnail: `"thumbnail": {"image_file": ...}` with text on the left |
+
 <!-- new pictures are added below by storyforge/mascot.py -->
 | skinny-mirror-flexing.jpg | skinny build standing in front of a simple mirror flexing one arm and looking at his chest and shoulders, side view, no  | made automatically, 2026-12-18 |
 | skinny-pike-pushup.jpg | pike push-up, hips high, side view, front shoulder part blue (drawn with code; the first fal picture showed a normal push-up) | overhead press at home |

@@ -273,7 +273,7 @@ def apply_plan_patch(job, patch):
     """patch: {"style", "style_extra", "characters", "char_refs": {id: repo path}, "hard_cuts",
     "visuals": {"/path/to/scene": [visual, environment]}}."""
     plan = job["plan"]
-    for k in ("style", "style_extra", "characters", "char_refs", "hard_cuts", "living", "fast_cuts"):
+    for k in ("style", "style_extra", "characters", "char_refs", "hard_cuts", "living", "fast_cuts", "thumbnail"):
         if k in patch:
             plan[k] = patch[k]
     n = 0
@@ -934,6 +934,9 @@ def stage_images(job, deadline):
             libpic.compose_wide(scenes[k]["image_file"], p)
         elif kind == "L":
             images.generate(story, k, p, allow_local=config.JOB_LOCAL_IMAGES or job.get("allow_local_images", False))
+        elif kind == "T" and (job["plan"]["thumbnail"].get("image_file")
+                              and (config.ROOT / job["plan"]["thumbnail"]["image_file"]).exists()):
+            libpic.compose_wide(job["plan"]["thumbnail"]["image_file"], p)  # a library picture: always on-model, free
         elif kind == "T":
             th = job["plan"]["thumbnail"]
             tstory = dict(story, scenes=[{"visual": th["visual"] + ", striking close-up, dramatic high-contrast lighting, "
