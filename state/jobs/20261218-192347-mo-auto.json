@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-18T19:23:47+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 2 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -42,7 +42,9 @@
   "[2026-12-18T20:00:17+00:00] long video uploaded: https://youtu.be/zp3VIX1Xf3g (public)",
   "[2026-12-18T20:00:27+00:00] Short 1 uploaded: https://youtube.com/shorts/DCN1ZhR_xKE (public). Related video: manual_required",
   "[2026-12-18T20:00:27+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/DCN1ZhR_xKE/edit → 'Related video' → choose “How Three Lost Hills Created Boston” (https://youtu.be/zp3VIX1Xf3g) → Save.",
-  "[2026-12-18T20:02:51+00:00] restored saved work files from the previous run"
+  "[2026-12-18T20:02:51+00:00] restored saved work files from the previous run",
+  "[2026-12-18T20:02:59+00:00] publishing verified: zp3VIX1Xf3g=public, DCN1ZhR_xKE=public",
+  "[2026-12-18T20:02:59+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -82,9 +84,9 @@
     "playlist": "Turning Points",
     "comment_id": "UgxpjkHLwZleg0cwHhx4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -97,11 +99,11 @@
    "comment_id": "Ugz3PVE12Pb_hK4VgOZ4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-18T20:02:51+00:00",
+ "updated": "2026-12-18T20:02:59+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Forgotten Geography of Boston: How Three Hills Built a City",
@@ -1466,5 +1468,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
