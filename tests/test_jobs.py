@@ -447,3 +447,20 @@ def test_ready_script_becomes_a_job(monkeypatch):
     assert made[0]["shorts"] == 3 and jobs.find_seed(made[0])["topic"] == "How Costco makes money"
     assert (config.STATE_DIR / "scripts" / "rejected" / "broken.json").exists()
     assert not list(q.glob("*.json"))
+
+
+def test_body_decoded_long_video_every_8_hours(monkeypatch):
+    from datetime import datetime, timezone
+    from storyforge import discover
+    for k, v in (("YT_CLIENT_ID", "x"), ("YT_CLIENT_SECRET", "z"), ("YT_REFRESH_TOKEN", "y")):
+        monkeypatch.setenv(k + "_BD", v)
+    discover.set_schedule("body-decoded", auto=True)
+    t = lambda h, m=17: datetime(2026, 12, 19, h, m, tzinfo=timezone.utc)
+    first = discover.due_jobs(t(0))
+    assert first and first[0][1]["shorts"] == 2           # the first long video of the day carries the Shorts
+    assert discover.due_jobs(t(3)) == []                   # too soon
+    second = discover.due_jobs(t(8))
+    assert second and second[0][1]["shorts"] == 0 and second[0][1]["long_minutes"] == 10
+    assert discover.due_jobs(t(12)) == []
+    assert discover.due_jobs(t(16)) and discover.due_jobs(t(20)) == [] # three a day at most
+    assert discover.due_jobs(datetime(2026, 12, 20, 0, 17, tzinfo=timezone.utc))  # next day starts again

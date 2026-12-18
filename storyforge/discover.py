@@ -5,7 +5,7 @@ kinds of topics that performed best on the channel (views and average % viewed).
 """
 import json
 import re
-from datetime import timedelta
+from datetime import datetime, timedelta
 
 from . import channels, state  # stdlib-only at import time: the workflow's planning step has no packages
 
@@ -153,14 +153,25 @@ def due_jobs(now=None, dry=False):
         if not sch or not st["auto"] or st["paused"] or not channels.connected(key):
             continue
         day = now.strftime("%Y-%m-%d")
-        if st["last"].get("day") == day:
+        last = st["last"]
+        per_day = int(sch.get("long_per_day", 1))
+        done_today = int(last.get("count", 1)) if last.get("day") == day else 0
+        if done_today >= per_day:
             continue
+        if done_today and sch.get("min_gap_hours"):
+            try:
+                at = datetime.fromisoformat(last["at"])
+                if (now - at).total_seconds() < sch["min_gap_hours"] * 3600:
+                    continue  # next long video of the day only after the gap (e.g. every 8 hours)
+            except (KeyError, ValueError):
+                pass
         open_jobs = [j for j in jobs.active_jobs() if j.get("channel") == key]
         if len(open_jobs) >= 2:
             continue  # don't pile up work if production is behind
         if now.weekday() in sch["long_weekdays"]:
             opts = {"channel": key, "topic": "auto", "long_minutes": sch["long_minutes"],
-                    "shorts": sch["shorts_per_long"], "spread": True, "auto": True}
+                    "shorts": sch["shorts_per_long"] if not done_today else 0,
+                    "spread": True, "auto": True}
         else:
             # days without a long video still get Shorts if the queue of unpublished ones is low
             waiting = sum(len(j.get("plan", {}).get("shorts", [])) - len(j.get("youtube", {}).get("shorts", []))
@@ -171,7 +182,7 @@ def due_jobs(now=None, dry=False):
                     "spread": True, "auto": True}
         out.append((key, opts))
         if not dry:
-            set_schedule(key, last={"day": day})
+            set_schedule(key, last={"day": day, "count": done_today + 1, "at": now.isoformat()})
     return out
 
 
