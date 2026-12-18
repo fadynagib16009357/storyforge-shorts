@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-18T22:02:05+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -32,10 +32,21 @@
   "[2026-12-18T22:02:55+00:00] 4 new mascot picture(s) drawn and added to the library ($0.16): skinny-mirror-flexing.jpg, skinny-pike-pushup.jpg, skinny-water-bottles.jpg, skinny-slouched-desk.jpg",
   "[2026-12-18T22:03:05+00:00] 79 images ready",
   "[2026-12-18T22:06:13+00:00] narration: 4.7 min at speed 1.00, 827 timed words, voice en-US-AndrewNeural (edge)",
-  "[2026-12-18T22:13:14+00:00] long video rendered in 392s: 1920x1080, 4.7 min"
+  "[2026-12-18T22:13:14+00:00] long video rendered in 392s: 1920x1080, 4.7 min",
+  "[2026-12-18T22:13:20+00:00] thumbnail ready",
+  "[2026-12-18T22:15:26+00:00] Short 1 rendered: 43.8s — ❌✅ You're Doing Side Raises Wrong"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--short1.mp4",
+    "asset": "903268274",
+    "sha256": "bb664af597bd81b8f46c1cc48d6ad947a65b6c7f360d54e7b4802c46633bb0bd",
+    "n": 1,
+    "duration": 43.8,
+    "title": "❌✅ You're Doing Side Raises Wrong"
+   }
+  ],
   "work": "903260384",
   "long": {
    "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--long.mp4",
@@ -47,7 +58,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T22:13:18+00:00",
+ "updated": "2026-12-18T22:15:26+00:00",
  "plan": {
   "title": "Your Shoulder Has 3 Parts. Are You Only Training One?",
   "logline": "The shoulder muscle has three parts with three jobs, and pushing only trains one of them well.",
@@ -1460,5 +1471,6 @@
    235.7,
    "Put it together"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261218-220205-bo-how-your-shoulder-works-the-3-parts-/thumb.jpg"
 }
