@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-18T22:02:05+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,16 +31,23 @@
   "[2026-12-18T22:02:11+00:00] plan ready: 'Your Shoulder Has 3 Parts. Are You Only Training One?', 8 chapters, 43 scenes, 827 words, 3 Shorts",
   "[2026-12-18T22:02:55+00:00] 4 new mascot picture(s) drawn and added to the library ($0.16): skinny-mirror-flexing.jpg, skinny-pike-pushup.jpg, skinny-water-bottles.jpg, skinny-slouched-desk.jpg",
   "[2026-12-18T22:03:05+00:00] 79 images ready",
-  "[2026-12-18T22:06:13+00:00] narration: 4.7 min at speed 1.00, 827 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-18T22:06:13+00:00] narration: 4.7 min at speed 1.00, 827 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-18T22:13:14+00:00] long video rendered in 392s: 1920x1080, 4.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "903234243"
+  "work": "903260384",
+  "long": {
+   "file": "20261218-220205-bo-how-your-shoulder-works-the-3-parts--long.mp4",
+   "asset": "903259580",
+   "sha256": "7d4632b3e0c5735f7150d79ff34a1748dea62471feee44444a0155d069f5605d",
+   "duration": 283.0
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-18T22:06:18+00:00",
+ "updated": "2026-12-18T22:13:18+00:00",
  "plan": {
   "title": "Your Shoulder Has 3 Parts. Are You Only Training One?",
   "logline": "The shoulder muscle has three parts with three jobs, and pushing only trains one of them well.",
@@ -1419,5 +1426,39 @@
   ]
  },
  "fal_spend_usd": 0.1592,
- "tts_engine": "edge"
+ "tts_engine": "edge",
+ "chapters": [
+  [
+   0.0,
+   "Three parts, one shoulder"
+  ],
+  [
+   25.0,
+   "How your shoulder works"
+  ],
+  [
+   77.2,
+   "The push-up problem"
+  ],
+  [
+   113.7,
+   "Move 1: overhead press"
+  ],
+  [
+   142.2,
+   "Move 2: side raise"
+  ],
+  [
+   178.4,
+   "Move 3: wide row"
+  ],
+  [
+   210.0,
+   "Move 4: band pull-apart"
+  ],
+  [
+   235.7,
+   "Put it together"
+  ]
+ ]
 }
