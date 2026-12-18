@@ -68,7 +68,7 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 
 <!-- new pictures are added below by storyforge/mascot.py -->
 | skinny-mirror-flexing.jpg | skinny build standing in front of a simple mirror flexing one arm and looking at his chest and shoulders, side view, no  | made automatically, 2026-12-18 |
-| skinny-pike-pushup.jpg | skinny build doing a pike push-up: hands and feet on the floor, hips high in the air, body in an upside-down V shape, he | made automatically, 2026-12-18 |
+| skinny-pike-pushup.jpg | pike push-up, hips high, side view, front shoulder part blue (drawn with code; the first fal picture showed a normal push-up) | overhead press at home |
 | skinny-water-bottles.jpg | skinny build standing, holding one plain water bottle in each hand at his sides, front view, no labels on the bottles | made automatically, 2026-12-18 |
 | skinny-slouched-desk.jpg | skinny build sitting at a plain desk with rounded shoulders, looking at a laptop, side view, no text on the screen | made automatically, 2026-12-18 |
 
