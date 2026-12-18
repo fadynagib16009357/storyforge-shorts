@@ -37,6 +37,12 @@ this table and keeps it, so every later video can reuse it. If it cannot be draw
 | muscular-pushup-front.jpg | muscular build, push-up seen from the front, portrait | push-up, strong build |
 | muscular-pushup-from-above.jpg | muscular build, push-up seen from above, portrait | push-up, top view |
 
+| muscular-shoulder-three-parts.jpg | muscular build, shoulder close-up from the side: rear part pink, side part green, front part blue (drawn with code, simpler lines) | explain the 3 parts of the shoulder |
+| muscular-shoulder-front-raise.jpg | muscular build, side view, arm raised forward, front shoulder part blue (drawn with code, simpler lines) | front part / front raise |
+| muscular-shoulder-side-raise.jpg | muscular build, front view, both arms raised out, side shoulder part green (drawn with code, simpler lines) | side part / side raise |
+| muscular-shoulder-rear-row.jpg | muscular build, side view, elbow pulled back, rear shoulder part pink (drawn with code, simpler lines) | rear part / row |
+| muscular-shoulders-front-view.jpg | muscular build, front view, arms down, front shoulder part blue, side part green (drawn with code, simpler lines) | whole shoulder / recap |
+
 <!-- new pictures are added below by storyforge/mascot.py -->
 | muscular-prison-cell-standing.jpg | very muscular build standing with arms crossed inside a small plain prison cell, simple vertical bars in front, front vi | made automatically, 2026-12-18 |
 | skinny-small-bedroom.jpg | skinny build standing in a small empty bedroom looking at the free floor space, hands on hips, determined, front view | made automatically, 2026-12-18 |
