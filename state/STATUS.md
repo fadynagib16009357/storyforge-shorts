@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-19T21:36:57+00:00
+Updated: 2026-12-19T21:38:41+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -16,7 +16,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 ## Topic jobs (long video + Shorts)
 
 - **How the 1858 Great Stink Forced London to Re-engineer Its Entire Underworld** — done · done · 100% — Finished — see the related-video step for each Short
-- **Skinny arms and a soft belly (low muscle at a normal weight): why dieting does not fix it and what does** — waiting · verify · 97% — YouTube is still processing 1 video(s)
+- **Skinny arms and a soft belly (low muscle at a normal weight): why dieting does not fix it and what does** — done · done · 100% — Finished
 - **How your shoulder works: the 3 parts of the deltoid and 4 moves to train all of it** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Sun 14:00 UTC
 - **How the Boston Molasses Flood Crushed an Entire Neighborhood** — done · done · 100% — Finished — see the related-video step for each Short
 - **Why prisoners get so strong without a gym** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Sun 14:00 UTC
@@ -26,5 +26,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-19T21:36:57+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-19T21:38:41+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
