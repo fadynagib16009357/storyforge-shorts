@@ -20,7 +20,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: pip install -q requests pillow
+      - run: pip install -q requests pillow numpy edge-tts soundfile && (which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null))
+      - run: python tools/bd_voice.py || true
       - run: python tools/bd_concepts.py
       - name: keep the pictures on the samples branch
         if: always()

@@ -400,16 +400,94 @@
   ]
  },
  {
-  "name": "refs",
-  "only_refs": 1,
+  "name": "v3-arm-soft",
   "model": "fal-ai/nano-banana-2/edit",
-  "prompt": "",
+  "prompt": "The FIRST reference image is a verified anatomical plate of the cross-section through the middle of the human upper arm. Follow its internal layout EXACTLY: the biceps as one large muscle at the top (front), the brachialis directly under it wrapping the front of the bone, the single round humerus bone with a hollow center placed left of the middle (not in the center), one large triceps mass filling the whole lower (back) half, a thin white septum on each side separating front and back, and one small bundle of vessels on the right side. Do not add or invent any other muscles. Render it like the SECOND reference image: an orange-skinned upper arm cut straight across, round cut surface facing the viewer, large on the right half of the frame, calm empty dark space on the left third. This is an arm with little muscle: the pale yellow fat layer under the skin is clearly thick, an even ring about one quarter of the total radius, and the red muscles inside are small but keep the same layout. Realistic scientific 3D medical visualization, highly detailed, dark navy background, cinematic light, clean and educational, not gory, no blood. Absolutely no text, letters, numbers, labels or lines anywhere.",
   "refs": [
    "web:https://commons.wikimedia.org/wiki/Special:FilePath/Gray413.png",
-   "web:https://commons.wikimedia.org/wiki/Special:FilePath/Gray1194.png",
+   "samples/bd_concepts/B-arm.jpg"
+  ]
+ },
+ {
+  "name": "v3-arm-strong",
+  "model": "fal-ai/nano-banana-2/edit",
+  "prompt": "The FIRST reference image is a verified anatomical plate of the cross-section through the middle of the human upper arm. Follow its internal layout EXACTLY: the biceps as one large muscle at the top (front), the brachialis directly under it wrapping the front of the bone, the single round humerus bone with a hollow center placed left of the middle (not in the center), one large triceps mass filling the whole lower (back) half, a thin white septum on each side separating front and back, and one small bundle of vessels on the right side. Do not add or invent any other muscles. Render it like the SECOND reference image: an orange-skinned upper arm cut straight across, round cut surface facing the viewer, large on the right half of the frame, calm empty dark space on the left third. This is a trained arm: the pale yellow fat layer under the skin is a thin even ring, less than one tenth of the total radius, and the same red muscles are big, full and bright with clear fiber bundles. Realistic scientific 3D medical visualization, highly detailed, dark navy background, cinematic light, clean and educational, not gory, no blood. Absolutely no text, letters, numbers, labels or lines anywhere.",
+  "refs": [
+   "web:https://commons.wikimedia.org/wiki/Special:FilePath/Gray413.png",
+   "samples/bd_concepts/B-arm.jpg"
+  ]
+ },
+ {
+  "name": "v3-torso",
+  "model": "fal-ai/nano-banana-2/edit",
+  "prompt": "The first two reference images are verified anatomical plates of the front of the trunk and the chest, shoulder and arm muscles. Create a translucent standing human torso, front view, head out of frame, glass-like skin, showing ONLY these superficial muscles exactly as in the plates: two pectoralis major chest muscles, deltoids, biceps, serratus on the ribs, external obliques at the sides and the rectus abdominis with its tendon lines in the middle. No ribs, no skeleton, no organs visible. Over the lower belly a soft translucent yellow fat layer glows and releases small light particles. Torso large on the right half, calm empty dark space on the left third. Realistic scientific 3D medical visualization, highly detailed, dark navy background, cinematic light, clean and educational, not gory, no blood. Absolutely no text, letters, numbers, labels or lines anywhere.",
+  "refs": [
    "web:https://commons.wikimedia.org/wiki/Special:FilePath/Gray392.png",
-   "web:https://commons.wikimedia.org/wiki/Special:FilePath/Cross_section_of_the_arm.png",
-   "web:https://commons.wikimedia.org/wiki/Special:FilePath/Gray410.png"
+   "web:https://commons.wikimedia.org/wiki/Special:FilePath/Gray410.png",
+   "samples/bd_concepts/v2-body-energy.jpg"
+  ]
+ },
+ {
+  "name": "v3-surprise",
+  "model": "fal-ai/nano-banana-2/edit",
+  "prompt": "Keep exactly the same character as in the reference pictures: bald smooth orange egg-shaped head, wide smooth glossy dark navy visor band wrapping around the head like a hard shell (solid, not cloth) with two white eye dots on it, one tiny simple line mouth, no nose, no ears, no hair, black heartbeat line on the bare chest, navy blue shorts, barefoot. The slim version of this character with a slightly soft belly jumping back in shock from a bathroom scale on the floor, both hands thrown up, eye dots huge and round, tiny open round mouth, one leg lifted. Bright modern bathroom with white and teal tiles and warm mirror lights. Dynamic diagonal pose, full body, slight fisheye. Style: cinematic sports documentary, premium stylized 3D animated film render of this character, realistic soft skin texture, warm orange key light and cool blue rim light, a touch of lime green glow, shallow depth of field. The subject is bright and well exposed, large in the frame. Correct human anatomy, exactly two arms and two legs. Absolutely no text, letters, numbers, logos or watermarks anywhere.",
+  "refs": [
+   "samples/bd_concepts/B-hook.jpg",
+   "samples/bd_concepts/v2-scale-look.jpg"
+  ]
+ },
+ {
+  "name": "v3-frustrated",
+  "model": "fal-ai/nano-banana-2/edit",
+  "prompt": "Keep exactly the same character as in the reference pictures: bald smooth orange egg-shaped head, wide smooth glossy dark navy visor band wrapping around the head like a hard shell (solid, not cloth) with two white eye dots on it, one tiny simple line mouth, no nose, no ears, no hair, black heartbeat line on the bare chest, navy blue shorts, barefoot. The slim version of this character with a slightly soft belly sitting on the edge of a bathtub, both hands gripping his head, eye dots squeezed into angry slanted shapes, mouth a tight wavy line, a bathroom scale lying upside down on the floor as if kicked away. Bright modern bathroom with teal tiles. Style: cinematic sports documentary, premium stylized 3D animated film render of this character, realistic soft skin texture, warm orange key light and cool blue rim light, a touch of lime green glow, shallow depth of field. The subject is bright and well exposed, large in the frame. Correct human anatomy, exactly two arms and two legs. Absolutely no text, letters, numbers, logos or watermarks anywhere.",
+  "refs": [
+   "samples/bd_concepts/B-hook.jpg",
+   "samples/bd_concepts/v2-scale-look.jpg"
+  ]
+ },
+ {
+  "name": "v3-confused",
+  "model": "fal-ai/nano-banana-2/edit",
+  "prompt": "Keep exactly the same character as in the reference pictures: bald smooth orange egg-shaped head, wide smooth glossy dark navy visor band wrapping around the head like a hard shell (solid, not cloth) with two white eye dots on it, one tiny simple line mouth, no nose, no ears, no hair, black heartbeat line on the bare chest, navy blue shorts, barefoot. The slim version of this character standing at a kitchen counter between two plates, a giant burger on the left and a tiny salad on the right, scratching his head with one hand, other palm up, head tilted, one eye dot big and one small, crooked mouth. Warm daylight kitchen with wooden cabinets. Style: cinematic sports documentary, premium stylized 3D animated film render of this character, realistic soft skin texture, warm orange key light and cool blue rim light, a touch of lime green glow, shallow depth of field. The subject is bright and well exposed, large in the frame. Correct human anatomy, exactly two arms and two legs. Absolutely no text, letters, numbers, logos or watermarks anywhere.",
+  "refs": [
+   "samples/bd_concepts/B-hook.jpg",
+   "samples/bd_concepts/v2-scale-look.jpg"
+  ]
+ },
+ {
+  "name": "v3-confident",
+  "model": "fal-ai/nano-banana-2/edit",
+  "prompt": "Keep exactly the same character as in the reference pictures: bald smooth orange egg-shaped head, wide smooth glossy dark navy visor band wrapping around the head like a hard shell (solid, not cloth) with two white eye dots on it, one tiny simple line mouth, no nose, no ears, no hair, black heartbeat line on the bare chest, navy blue shorts, barefoot. The muscular version of this character standing on a city rooftop at sunrise, hands on hips like a hero, chest out, chin up, confident smile, low camera angle, glowing orange sky and skyline behind him. Style: cinematic sports documentary, premium stylized 3D animated film render of this character, realistic soft skin texture, warm orange key light and cool blue rim light, a touch of lime green glow, shallow depth of field. The subject is bright and well exposed, large in the frame. Correct human anatomy, exactly two arms and two legs. Absolutely no text, letters, numbers, logos or watermarks anywhere.",
+  "refs": [
+   "samples/bd_concepts/v2-ending.jpg",
+   "samples/bd_concepts/v2-hero.jpg"
+  ]
+ },
+ {
+  "name": "v3-excited",
+  "model": "fal-ai/nano-banana-2/edit",
+  "prompt": "Keep exactly the same character as in the reference pictures: bald smooth orange egg-shaped head, wide smooth glossy dark navy visor band wrapping around the head like a hard shell (solid, not cloth) with two white eye dots on it, one tiny simple line mouth, no nose, no ears, no hair, black heartbeat line on the bare chest, navy blue shorts, barefoot. The slim, slowly getting fitter version of this character jumping in the air with both fists up, celebrating, eye dots as happy upward arcs, big open smile, in a bright living room with a sofa, plants and morning light through large windows. Full body, dynamic. Style: cinematic sports documentary, premium stylized 3D animated film render of this character, realistic soft skin texture, warm orange key light and cool blue rim light, a touch of lime green glow, shallow depth of field. The subject is bright and well exposed, large in the frame. Correct human anatomy, exactly two arms and two legs. Absolutely no text, letters, numbers, logos or watermarks anywhere.",
+  "refs": [
+   "samples/bd_concepts/v2-curl.jpg",
+   "samples/bd_concepts/v2-pushup.jpg"
+  ]
+ },
+ {
+  "name": "v3-teacher",
+  "model": "fal-ai/nano-banana-2/edit",
+  "prompt": "Keep exactly the same character as in the reference pictures: bald smooth orange egg-shaped head, wide smooth glossy dark navy visor band wrapping around the head like a hard shell (solid, not cloth) with two white eye dots on it, one tiny simple line mouth, no nose, no ears, no hair, black heartbeat line on the bare chest, navy blue shorts, barefoot. The muscular version of this character in a dark modern anatomy classroom, pointing with one finger at a large glowing 3D model of an arm muscle floating above a table, body turned toward the model, looking at the viewer, engaged teaching pose, warm lamps and shelves behind him. Style: cinematic sports documentary, premium stylized 3D animated film render of this character, realistic soft skin texture, warm orange key light and cool blue rim light, a touch of lime green glow, shallow depth of field. The subject is bright and well exposed, large in the frame. Correct human anatomy, exactly two arms and two legs. Absolutely no text, letters, numbers, logos or watermarks anywhere.",
+  "refs": [
+   "samples/bd_concepts/v2-ending.jpg",
+   "samples/bd_concepts/v2-hero.jpg"
+  ]
+ },
+ {
+  "name": "v3-roundback",
+  "model": "fal-ai/nano-banana-2/edit",
+  "prompt": "Keep exactly the same character as in the reference pictures: bald smooth orange egg-shaped head, wide smooth glossy dark navy visor band wrapping around the head like a hard shell (solid, not cloth) with two white eye dots on it, one tiny simple line mouth, no nose, no ears, no hair, black heartbeat line on the bare chest, navy blue shorts, barefoot. The slim, slowly getting fitter version of this character doing a dumbbell deadlift with BAD form, side view: his spine is clearly rounded like a hump, shoulders slumped forward, eye dots squeezed in pain, a soft red glow on the lower back (no flames), dumbbells hanging in front of his shins, full body in frame, outdoor training area in a garage with an open door and daylight. Style: cinematic sports documentary, premium stylized 3D animated film render of this character, realistic soft skin texture, warm orange key light and cool blue rim light, a touch of lime green glow, shallow depth of field. The subject is bright and well exposed, large in the frame. Correct human anatomy, exactly two arms and two legs. Absolutely no text, letters, numbers, logos or watermarks anywhere.",
+  "refs": [
+   "samples/bd_concepts/v2-hinge-b.jpg",
+   "samples/bd_concepts/v2-curl.jpg"
   ]
  }
 ]
