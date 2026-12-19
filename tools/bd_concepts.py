@@ -7,7 +7,7 @@ from PIL import Image
 
 OUT = Path("bd_concepts"); OUT.mkdir(exist_ok=True)
 LEDGER = OUT / "ledger.json"
-CAP = 3.00
+CAP = 6.00  # owner 2026-12-19: "finish the video" (estimate given: $3-6 per finished video)
 RAW = "https://raw.githubusercontent.com/fadynagib16009357/storyforge-shorts/"
 USD = {"fal-ai/nano-banana-2/edit": .08, "fal-ai/nano-banana-pro/edit": .15, "fal-ai/bytedance/seedream/v4.5/edit": .04}
 
