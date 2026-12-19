@@ -30,6 +30,22 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 | move3-wide-row.mp4 | MOVE 3 wide row from behind |
 | move4-pull-apart.mp4 | MOVE 4 band pull-apart from behind (28 s) |
 | teaser-number-three.mp4 | NUMBER 3 with a mystery silhouette and a question mark |
+| sf-hook.mp4 | SKINNY ARMS / SOFT BELLY with arrows |
+| sf-diet-trap.mp4 | eat less + more cardio = smaller, same shape |
+| sf-same-weight.mp4 | two bodies, same weight |
+| sf-inside-arm.mp4 | inside an arm: muscle grows, fat thins |
+| sf-diet-vs-lift.mp4 | what you lose: diet only vs diet + lifting (simplified) |
+| sf-fix-lift.mp4 | FIX 1 build muscle, body changes |
+| sf-move-squat.mp4 | MOVE 1 goblet squat |
+| sf-move-pushup.mp4 | MOVE 2 push-up |
+| sf-move-row.mp4 | MOVE 3 dumbbell row |
+| sf-move-hinge.mp4 | MOVE 4 hip hinge |
+| sf-crunch-wrong-right.mp4 | only crunches vs whole body |
+| sf-fix-protein.mp4 | FIX 2 protein at every meal |
+| sf-fix-sleep.mp4 | FIX 4 sleep, Nedeltcheva 2010 bars |
+| sf-track.mp4 | three things to watch instead of the scale |
+| sf-plan.mp4 | the 4-step plan card |
+| sf-morph.mp4 | soft body turns muscular, same weight |
 | recap-card.mp4 | the 4 shoulder moves on one card |
 
 ## Pictures
@@ -70,6 +86,17 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 | muscular-flexing-red-wide.jpg | muscular build flexing on a red burst, 16:9, empty left side | thumbnail: `"thumbnail": {"image_file": ...}` with text on the left |
 
 | muscular-number-three-teaser.jpg | black silhouette with a big question mark, text NUMBER 3 / Almost nobody does it right, 16:9 | teasing move 3 in an intro |
+
+| skinny-soft-belly.jpg | thin arms and a soft belly, front, portrait (drawn with code) | body shape, muscle and food topics |
+| muscular-recomp-after.jpg | same mascot with muscle, front, portrait (drawn with code) | body shape, muscle and food topics |
+| skinny-same-weight-split.jpg | split: soft body vs muscular body, portrait (drawn with code) | body shape, muscle and food topics |
+| skinny-arm-slice-low-muscle.jpg | slice through an arm: small muscle (red), thick fat (yellow) (drawn with code) | body shape, muscle and food topics |
+| muscular-arm-slice-more-muscle.jpg | slice through an arm: big muscle, thin fat (drawn with code) | body shape, muscle and food topics |
+| skinny-protein-plates.jpg | three plates: eggs, chicken, beans and rice (drawn with code) | body shape, muscle and food topics |
+| skinny-goblet-squat.jpg | bottom of a goblet squat, thighs lit (drawn with code) | body shape, muscle and food topics |
+| skinny-dumbbell-row.jpg | top of a bent-over dumbbell row (drawn with code) | body shape, muscle and food topics |
+| skinny-hip-hinge.jpg | bottom of a dumbbell hip hinge, hamstrings lit (drawn with code) | body shape, muscle and food topics |
+| skinny-before-after-wide.jpg | before and after side by side, 16:9, empty left side (thumbnail) (drawn with code) | body shape, muscle and food topics |
 
 <!-- new pictures are added below by storyforge/mascot.py -->
 | skinny-mirror-flexing.jpg | skinny build standing in front of a simple mirror flexing one arm and looking at his chest and shoulders, side view, no  | made automatically, 2026-12-18 |
