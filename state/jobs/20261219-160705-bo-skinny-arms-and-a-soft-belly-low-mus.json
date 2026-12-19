@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-19T16:07:05+00:00",
  "status": "running",
- "stage": "images",
- "progress": 90,
- "detail": "Re-making from: Generating images",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the 5.2-minute video",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -38,16 +38,18 @@
   "[2026-12-19T16:24:11+00:00] Short 3 rendered: 38.5s — POV: The Scale Won't Move, But Your Shirt Fits",
   "[2026-12-19T16:24:17+00:00] quality checks passed",
   "[2026-12-19T16:28:16+00:00] redo requested from images",
-  "[2026-12-19T16:28:18+00:00] restored saved work files from the previous run"
+  "[2026-12-19T16:28:18+00:00] restored saved work files from the previous run",
+  "[2026-12-19T16:28:25+00:00] 81 images ready",
+  "[2026-12-19T16:29:13+00:00] narration: 5.2 min at speed 1.00, 849 timed words, voice en-US-AndrewNeural (edge)"
  ],
  "assets": {
   "shorts": [],
-  "work": "906723238"
+  "work": "906742195"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-19T16:28:18+00:00",
+ "updated": "2026-12-19T16:29:43+00:00",
  "plan": {
   "title": "Skinny Arms, Soft Belly? Fix This First",
   "logline": "If your weight is normal, the problem is missing muscle, not extra weight.",
@@ -1394,7 +1396,55 @@
   "label_start": "",
   "label_end": "AI-generated visuals and narration · educational, not medical advice",
   "language": "en",
-  "scripture_tag": "WEB"
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45
+  ]
  },
  "tts_engine": "edge",
  "chapters": [
@@ -1441,6 +1491,5 @@
   "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
   "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
  },
- "wipe_images": true,
  "redo_narration": true
 }
