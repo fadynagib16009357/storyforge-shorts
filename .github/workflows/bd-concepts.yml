@@ -1,0 +1,31 @@
+name: Body Decoded visual concepts
+# Owner 2026-12-19: concept pictures only (approved up to $3 on fal.ai). Runs only on the "samples" branch, only when the
+# list below changes. Makes no video and changes no setting.
+on:
+  push:
+    branches: [samples]
+    paths: ["tools/bd_concepts.json"]
+permissions:
+  contents: write
+concurrency:
+  group: bd-concepts
+jobs:
+  concepts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      FAL_KEY: ${{ secrets.FAL_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests pillow
+      - run: python tools/bd_concepts.py
+      - name: keep the pictures on the samples branch
+        if: always()
+        run: |
+          git config user.name "storyforge-bot"
+          git config user.email "storyforge-bot@users.noreply.github.com"
+          git add -f bd_concepts
+          git commit -q -m "samples: Body Decoded concepts [skip ci]" && git push -q origin HEAD:samples || true
