@@ -8,7 +8,7 @@
  "short_seconds": 60,
  "visual_style": "mascot",
  "voice": "",
- "publish": "hold",
+ "publish": "public",
  "use_seed": true,
  "passage": "",
  "channel": "body-decoded",
@@ -18,11 +18,13 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-18T22:02:05+00:00",
- "status": "held",
+ "status": "running",
  "stage": "publish",
  "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
- "attempts": {},
+ "detail": "Publishing as public",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [],
  "warnings": [],
  "log": [
@@ -70,7 +72,9 @@
   "[2026-12-19T00:04:17+00:00] Short 1 rendered: 43.8s — ❌✅ You're Doing Side Raises Wrong",
   "[2026-12-19T00:06:17+00:00] Short 2 rendered: 44.0s — Nobody Talks About This Shoulder Muscle",
   "[2026-12-19T00:08:18+00:00] Short 3 rendered: 44.5s — POV: You Only Do Push-Ups",
-  "[2026-12-19T00:08:25+00:00] quality checks passed"
+  "[2026-12-19T00:08:25+00:00] quality checks passed",
+  "[2026-12-19T00:25:58+00:00] publish requested (public)",
+  "[2026-12-19T00:25:59+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [
@@ -110,7 +114,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-19T00:08:25+00:00",
+ "updated": "2026-12-19T00:25:59+00:00",
  "plan": {
   "title": "Your Shoulder Has 3 Parts. Are You Only Training One?",
   "logline": "The shoulder muscle has three parts with three jobs, and pushing only trains one of them well.",
