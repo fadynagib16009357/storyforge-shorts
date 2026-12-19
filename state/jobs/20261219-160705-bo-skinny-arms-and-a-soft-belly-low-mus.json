@@ -8,7 +8,7 @@
  "short_seconds": 60,
  "visual_style": "mascot",
  "voice": "",
- "publish": "hold",
+ "publish": "public",
  "use_seed": true,
  "passage": "",
  "channel": "body-decoded",
@@ -18,11 +18,13 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-19T16:07:05+00:00",
- "status": "held",
+ "status": "running",
  "stage": "publish",
  "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
- "attempts": {},
+ "detail": "Publishing as public",
+ "attempts": {
+  "publish": 0
+ },
  "errors": [],
  "warnings": [],
  "log": [
@@ -47,7 +49,9 @@
   "[2026-12-19T16:37:45+00:00] Short 2 rendered: 42.4s — Nobody Shows You the Inside of a Skinny Arm",
   "[2026-12-19T16:39:15+00:00] Short 3 rendered: 38.5s — POV: The Scale Won't Move, But Your Shirt Fits",
   "[2026-12-19T16:39:21+00:00] quality checks passed",
-  "[2026-12-19T21:33:42+00:00] owner approved V3 (new 3D look): long video, thumbnail, chapters and sources replaced; the 3 old-look Shorts are held"
+  "[2026-12-19T21:33:42+00:00] owner approved V3 (new 3D look): long video, thumbnail, chapters and sources replaced; the 3 old-look Shorts are held",
+  "[2026-12-19T21:36:35+00:00] publish requested (public)",
+  "[2026-12-19T21:36:36+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [
@@ -93,7 +97,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-19T21:33:42+00:00",
+ "updated": "2026-12-19T21:36:36+00:00",
  "plan": {
   "title": "Skinny Arms, Soft Belly? Fix This First",
   "logline": "If your weight is normal, the problem is missing muscle, not extra weight.",
