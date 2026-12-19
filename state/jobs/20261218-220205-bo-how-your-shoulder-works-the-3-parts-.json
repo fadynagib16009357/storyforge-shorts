@@ -18,15 +18,18 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-18T22:02:05+00:00",
- "status": "running",
+ "status": "waiting",
  "stage": "publish",
- "progress": 90,
- "detail": "Publishing as public",
+ "progress": 94,
+ "detail": "2 Shorts already published today; the next one goes out Sun 14:00 UTC",
  "attempts": {
   "publish": 0
  },
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6THeQaHz6vE/edit → 'Related video' → choose “Your Shoulder Has 3 Parts. Are You Only Training One?” (https://youtu.be/3VmQgVPPYLI) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ymDif94VAw8/edit → 'Related video' → choose “Your Shoulder Has 3 Parts. Are You Only Training One?” (https://youtu.be/3VmQgVPPYLI) → Save."
+ ],
  "log": [
   "[2026-12-18T22:02:05+00:00] job created for body-decoded: How your shoulder works: the 3 parts of the deltoid and 4 moves to train all of it (fitness, 6 long min, 3 Shorts, publish=hold)",
   "[2026-12-18T22:02:11+00:00] using the hand-written production plan 'Your Shoulder Has 3 Parts. Are You Only Training One?' (seed)",
@@ -74,7 +77,12 @@
   "[2026-12-19T00:08:18+00:00] Short 3 rendered: 44.5s — POV: You Only Do Push-Ups",
   "[2026-12-19T00:08:25+00:00] quality checks passed",
   "[2026-12-19T00:25:58+00:00] publish requested (public)",
-  "[2026-12-19T00:25:59+00:00] restored saved work files from the previous run"
+  "[2026-12-19T00:25:59+00:00] restored saved work files from the previous run",
+  "[2026-12-19T00:26:14+00:00] long video uploaded: https://youtu.be/3VmQgVPPYLI (public)",
+  "[2026-12-19T00:26:25+00:00] Short 1 uploaded: https://youtube.com/shorts/6THeQaHz6vE (public). Related video: manual_required",
+  "[2026-12-19T00:26:25+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6THeQaHz6vE/edit → 'Related video' → choose “Your Shoulder Has 3 Parts. Are You Only Training One?” (https://youtu.be/3VmQgVPPYLI) → Save.",
+  "[2026-12-19T00:26:32+00:00] Short 2 uploaded: https://youtube.com/shorts/ymDif94VAw8 (public). Related video: manual_required",
+  "[2026-12-19T00:26:32+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ymDif94VAw8/edit → 'Related video' → choose “Your Shoulder Has 3 Parts. Are You Only Training One?” (https://youtu.be/3VmQgVPPYLI) → Save."
  ],
  "assets": {
   "shorts": [
@@ -112,9 +120,58 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "6THeQaHz6vE",
+    "url": "https://youtube.com/shorts/6THeQaHz6vE",
+    "privacy": "public",
+    "uploaded_at": "2026-12-19T00:26:24+00:00",
+    "title": "❌✅ You're Doing Side Raises Wrong",
+    "related": {
+     "status": "manual_required",
+     "short_id": "6THeQaHz6vE",
+     "long_id": "3VmQgVPPYLI",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/6THeQaHz6vE/edit → 'Related video' → choose “Your Shoulder Has 3 Parts. Are You Only Training One?” (https://youtu.be/3VmQgVPPYLI) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "Ugw4Gr8gEKrerxRN2614AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   },
+   {
+    "n": 2,
+    "video_id": "ymDif94VAw8",
+    "url": "https://youtube.com/shorts/ymDif94VAw8",
+    "privacy": "public",
+    "uploaded_at": "2026-12-19T00:26:31+00:00",
+    "title": "Nobody Talks About This Shoulder Muscle",
+    "related": {
+     "status": "manual_required",
+     "short_id": "ymDif94VAw8",
+     "long_id": "3VmQgVPPYLI",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/ymDif94VAw8/edit → 'Related video' → choose “Your Shoulder Has 3 Parts. Are You Only Training One?” (https://youtu.be/3VmQgVPPYLI) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgyrHQoJLoKSlpuiR9l4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ],
+  "long": {
+   "video_id": "3VmQgVPPYLI",
+   "url": "https://youtu.be/3VmQgVPPYLI",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-19T00:26:14+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "UgwKp6tlOdVqWPHa5CR4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)"
+  }
  },
- "updated": "2026-12-19T00:25:59+00:00",
+ "updated": "2026-12-19T00:26:32+00:00",
  "plan": {
   "title": "Your Shoulder Has 3 Parts. Are You Only Training One?",
   "logline": "The shoulder muscle has three parts with three jobs, and pushing only trains one of them well.",
@@ -1619,5 +1676,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Your Shoulder Has 3 Parts. Are You Only Training One?”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-20T14:00:00+00:00"
 }
