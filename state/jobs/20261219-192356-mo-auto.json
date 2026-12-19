@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-19T19:23:56+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 9.4-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-19T19:25:53+00:00] topic chosen automatically: How the 1858 Great Stink Forced London to Re-engineer Its Entire Underworld",
   "[2026-12-19T19:35:30+00:00] plan ready: 'The Great Stink of 1858: How London Rebuilt Its Underworld', 8 chapters, 74 scenes, 1308 words, 2 Shorts",
   "[2026-12-19T19:37:25+00:00] 63 images ready",
-  "[2026-12-19T19:46:23+00:00] narration: 9.4 min at speed 1.00, 1308 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-19T19:46:23+00:00] narration: 9.4 min at speed 1.00, 1308 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-19T19:58:53+00:00] long video rendered in 666s: 1920x1080, 9.4 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "907453883"
+  "work": "907494930",
+  "long": {
+   "file": "20261219-192356-mo-auto-long.mp4",
+   "asset": "907493287",
+   "sha256": "1d1236be80ed609a950067e20438e801d51c03ad6a411f355d690cb653d853fd",
+   "duration": 564.2
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-19T19:47:47+00:00",
+ "updated": "2026-12-19T19:58:57+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Great Stink of 1858: How London Re-engineered Its Underworld",
@@ -1472,5 +1479,39 @@
    73
   ]
  },
- "tts_engine": "edge"
+ "tts_engine": "edge",
+ "chapters": [
+  [
+   0.0,
+   "The Summer of Rot"
+  ],
+  [
+   68.0,
+   "Mistake 5: The Flushing Trap"
+  ],
+  [
+   144.2,
+   "Mistake 4: Deadly Blindness"
+  ],
+  [
+   214.6,
+   "Mistake 3: Political Gridlock"
+  ],
+  [
+   281.3,
+   "Moment 2: Curtains Soaked in Lime"
+  ],
+  [
+   357.5,
+   "The Masterplan: Bazalgette's Tunnels"
+  ],
+  [
+   435.1,
+   "The Hidden Calculation"
+  ],
+  [
+   507.0,
+   "Beneath Our Feet"
+  ]
+ ]
 }
