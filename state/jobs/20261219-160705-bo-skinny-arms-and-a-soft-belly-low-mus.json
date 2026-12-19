@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-19T16:07:05+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-19T16:09:21+00:00] using the hand-written production plan 'Skinny Arms, Soft Belly? Fix This First' (seed)",
   "[2026-12-19T16:09:21+00:00] plan ready: 'Skinny Arms, Soft Belly? Fix This First', 8 chapters, 46 scenes, 849 words, 3 Shorts",
   "[2026-12-19T16:09:27+00:00] 81 images ready",
-  "[2026-12-19T16:12:22+00:00] narration: 5.2 min at speed 1.00, 849 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-19T16:12:22+00:00] narration: 5.2 min at speed 1.00, 849 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-19T16:18:37+00:00] long video rendered in 348s: 1920x1080, 5.2 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "906679825"
+  "work": "906704084",
+  "long": {
+   "file": "20261219-160705-bo-skinny-arms-and-a-soft-belly-low-mus-long.mp4",
+   "asset": "906703340",
+   "sha256": "c102dd7173c8334caba2cab8c59deb6a69c7fd7492d9874ff64acb2ffdb0950e",
+   "duration": 311.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-19T16:12:26+00:00",
+ "updated": "2026-12-19T16:18:41+00:00",
  "plan": {
   "title": "Skinny Arms, Soft Belly? Fix This First",
   "logline": "If your weight is normal, the problem is missing muscle, not extra weight.",
@@ -1436,5 +1443,39 @@
    45
   ]
  },
- "tts_engine": "edge"
+ "tts_engine": "edge",
+ "chapters": [
+  [
+   0.0,
+   "The wrong fix"
+  ],
+  [
+   29.7,
+   "Same weight, different body"
+  ],
+  [
+   67.7,
+   "Why eating less backfires"
+  ],
+  [
+   105.8,
+   "Fix 1: build muscle"
+  ],
+  [
+   188.6,
+   "Fix 2: feed the muscle"
+  ],
+  [
+   229.7,
+   "Fix 3 and 4: the boring ones"
+  ],
+  [
+   257.1,
+   "What to expect"
+  ],
+  [
+   292.0,
+   "Your plan"
+  ]
+ ]
 }
