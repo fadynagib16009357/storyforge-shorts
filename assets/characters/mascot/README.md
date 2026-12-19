@@ -33,7 +33,7 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 | sf-hook.mp4 | SKINNY ARMS / SOFT BELLY with arrows |
 | sf-diet-trap.mp4 | eat less + more cardio = smaller, same shape |
 | sf-same-weight.mp4 | two bodies, same weight |
-| sf-inside-arm.mp4 | inside an arm: muscle grows, fat thins |
+| sf-inside-arm.mp4 | inside an arm: small muscle, thick fat |
 | sf-diet-vs-lift.mp4 | what you lose: diet only vs diet + lifting (simplified) |
 | sf-fix-lift.mp4 | FIX 1 build muscle, body changes |
 | sf-move-squat.mp4 | MOVE 1 goblet squat |
