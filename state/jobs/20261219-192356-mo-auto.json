@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-19T19:23:56+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-19T19:35:30+00:00] plan ready: 'The Great Stink of 1858: How London Rebuilt Its Underworld', 8 chapters, 74 scenes, 1308 words, 2 Shorts",
   "[2026-12-19T19:37:25+00:00] 63 images ready",
   "[2026-12-19T19:46:23+00:00] narration: 9.4 min at speed 1.00, 1308 timed words, voice en-US-AndrewNeural (edge)",
-  "[2026-12-19T19:58:53+00:00] long video rendered in 666s: 1920x1080, 9.4 min"
+  "[2026-12-19T19:58:53+00:00] long video rendered in 666s: 1920x1080, 9.4 min",
+  "[2026-12-19T19:58:59+00:00] thumbnail ready",
+  "[2026-12-19T20:01:14+00:00] Short 1 rendered: 46.3s — Why Victorian Parliament Soaked Its Curtains in Bleach"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261219-192356-mo-auto-short1.mp4",
+    "asset": "907502360",
+    "sha256": "a6aa3838ee0fbd129eb6facf733448055316ab0ffc9e46635ccd5f828466aa97",
+    "n": 1,
+    "duration": 46.3,
+    "title": "Why Victorian Parliament Soaked Its Curtains in Bleach"
+   }
+  ],
   "work": "907494930",
   "long": {
    "file": "20261219-192356-mo-auto-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-19T19:58:57+00:00",
+ "updated": "2026-12-19T20:01:14+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Great Stink of 1858: How London Re-engineered Its Underworld",
@@ -1513,5 +1524,6 @@
    507.0,
    "Beneath Our Feet"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261219-192356-mo-auto/thumb.jpg"
 }
