@@ -18,15 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-19T16:07:05+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "Publishing as public",
- "attempts": {
-  "publish": 0
- },
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
+ "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "Short 1 not uploaded: it failed quality checks",
+  "Short 2 not uploaded: it failed quality checks",
+  "Short 3 not uploaded: it failed quality checks"
+ ],
  "log": [
   "[2026-12-19T16:07:05+00:00] job created for body-decoded: Skinny arms and a soft belly (low muscle at a normal weight): why dieting does not fix it and what does (fitness, 6 long min, 3 Shorts, publish=hold)",
   "[2026-12-19T16:09:21+00:00] using the hand-written production plan 'Skinny Arms, Soft Belly? Fix This First' (seed)",
@@ -51,7 +53,11 @@
   "[2026-12-19T16:39:21+00:00] quality checks passed",
   "[2026-12-19T21:33:42+00:00] owner approved V3 (new 3D look): long video, thumbnail, chapters and sources replaced; the 3 old-look Shorts are held",
   "[2026-12-19T21:36:35+00:00] publish requested (public)",
-  "[2026-12-19T21:36:36+00:00] restored saved work files from the previous run"
+  "[2026-12-19T21:36:36+00:00] restored saved work files from the previous run",
+  "[2026-12-19T21:36:53+00:00] long video uploaded: https://youtu.be/k2uqnSnZRaI (public)",
+  "[2026-12-19T21:36:57+00:00] Short 1 not uploaded: it failed quality checks",
+  "[2026-12-19T21:36:57+00:00] Short 2 not uploaded: it failed quality checks",
+  "[2026-12-19T21:36:57+00:00] Short 3 not uploaded: it failed quality checks"
  ],
  "assets": {
   "shorts": [
@@ -95,9 +101,23 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [],
+  "long": {
+   "video_id": "k2uqnSnZRaI",
+   "url": "https://youtu.be/k2uqnSnZRaI",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-19T21:36:53+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "Ugw_dBg52dLCq8e81UJ4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-19T21:36:36+00:00",
+ "updated": "2026-12-19T21:36:57+00:00",
  "plan": {
   "title": "Skinny Arms, Soft Belly? Fix This First",
   "logline": "If your weight is normal, the problem is missing muscle, not extra weight.",
@@ -1618,5 +1638,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Skinny Arms, Soft Belly? Fix This First”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
