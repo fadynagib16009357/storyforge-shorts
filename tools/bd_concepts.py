@@ -12,9 +12,21 @@ RAW = "https://raw.githubusercontent.com/fadynagib16009357/storyforge-shorts/"
 USD = {"fal-ai/nano-banana-2/edit": .08, "fal-ai/nano-banana-pro/edit": .15, "fal-ai/bytedance/seedream/v4.5/edit": .04}
 
 
+def ref(r):
+    """Repo path -> raw URL. "web:<url>" is downloaded here (public-domain anatomy plates) and sent inline."""
+    if not r.startswith("web:"):
+        return r if r.startswith("http") else RAW + r
+    import base64
+    d = requests.get(r[4:], timeout=60, headers={"User-Agent": "storyforge-concepts/1.0 (github.com/fadynagib16009357/storyforge-shorts)"})
+    d.raise_for_status()
+    im = Image.open(io.BytesIO(d.content)).convert("RGB"); im.thumbnail((1400, 1400)); b = io.BytesIO(); im.save(b, "JPEG", quality=90)
+    (OUT / "refs").mkdir(exist_ok=True); (OUT / "refs" / (r.rsplit("/", 1)[-1].split(".")[0] + ".jpg")).write_bytes(b.getvalue())
+    return "data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode()
+
+
 def draw(ep, prompt, refs):
     h = {"Authorization": f"Key {os.environ['FAL_KEY']}", "Content-Type": "application/json"}
-    args = {"prompt": prompt, "image_urls": [r if r.startswith("http") else RAW + r for r in refs], "num_images": 1}
+    args = {"prompt": prompt, "image_urls": [ref(r) for r in refs], "num_images": 1}
     args.update({"image_size": {"width": 2560, "height": 1440}} if "seedream" in ep else {"aspect_ratio": "16:9", "output_format": "jpeg"})
     r = requests.post(f"https://queue.fal.run/{ep}", headers=h, json=args, timeout=60)
     if r.status_code >= 400:
@@ -35,6 +47,13 @@ def draw(ep, prompt, refs):
 
 led = json.loads(LEDGER.read_text()) if LEDGER.exists() else {"spent": 0, "items": []}
 for it in json.loads(Path("tools/bd_concepts.json").read_text()):
+    if it.get("only_refs"):
+        for r in it["refs"]:
+            try:
+                ref(r); print("ref ok", r)
+            except Exception as e:
+                print("ref failed", r, e)
+        continue
     dest = OUT / f"{it['name']}.jpg"
     cost = USD[it["model"]]
     if dest.exists():
