@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-19T14:12:46+00:00
+Updated: 2026-12-19T16:07:13+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -15,16 +15,16 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **Skinny arms and a soft belly (low muscle at a normal weight): why dieting does not fix it and what does** — queued · plan · 0% — Waiting to start
 - **How your shoulder works: the 3 parts of the deltoid and 4 moves to train all of it** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Sun 14:00 UTC
 - **How the Boston Molasses Flood Crushed an Entire Neighborhood** — done · done · 100% — Finished — see the related-video step for each Short
 - **Why prisoners get so strong without a gym** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Sun 14:00 UTC
 - **How to build incredible stamina** — done · done · 100% — Finished — see the related-video step for each Short
-- **How to go from 0 to 30 push-ups** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Sat 14:00 UTC
+- **How to go from 0 to 30 push-ups** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Sun 14:00 UTC
 - **How the Tacoma Narrows Bridge Collapsed from Gentle Aerodynamic Winds** — done · done · 100% — Finished — see the related-video step for each Short
 - **How Marvel Sold Its Best Superheroes to Escape Bankruptcy** — failed · narrate · 45% — Stopped at 'narrate': module 'torch.jit' has no attribute 'script'. Fix the cause and press Retry.
-- **TEST (new voice, no music, no Shorts): Farmer's walk every day: grip, core, posture, hips, grip and health, suitcase carry (owner pick)** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 
 ## Last run log
 ```
-[2026-12-19T14:12:46+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-19T16:07:13+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
