@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-19T16:07:05+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 3",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-19T16:09:21+00:00] plan ready: 'Skinny Arms, Soft Belly? Fix This First', 8 chapters, 46 scenes, 849 words, 3 Shorts",
   "[2026-12-19T16:09:27+00:00] 81 images ready",
   "[2026-12-19T16:12:22+00:00] narration: 5.2 min at speed 1.00, 849 timed words, voice en-US-AndrewNeural (edge)",
-  "[2026-12-19T16:18:37+00:00] long video rendered in 348s: 1920x1080, 5.2 min"
+  "[2026-12-19T16:18:37+00:00] long video rendered in 348s: 1920x1080, 5.2 min",
+  "[2026-12-19T16:18:43+00:00] thumbnail ready",
+  "[2026-12-19T16:20:34+00:00] Short 1 rendered: 40.4s — ❌✅ Skinny Arms, Soft Belly? Stop Dieting"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261219-160705-bo-skinny-arms-and-a-soft-belly-low-mus-short1.mp4",
+    "asset": "906710417",
+    "sha256": "5e94f0bcdc2559a34335050f72fe2c18c4ffc7b0285491fdf9fda05981ddb8ea",
+    "n": 1,
+    "duration": 40.4,
+    "title": "❌✅ Skinny Arms, Soft Belly? Stop Dieting"
+   }
+  ],
   "work": "906704084",
   "long": {
    "file": "20261219-160705-bo-skinny-arms-and-a-soft-belly-low-mus-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-19T16:18:41+00:00",
+ "updated": "2026-12-19T16:20:34+00:00",
  "plan": {
   "title": "Skinny Arms, Soft Belly? Fix This First",
   "logline": "If your weight is normal, the problem is missing muscle, not extra weight.",
@@ -1477,5 +1488,6 @@
    292.0,
    "Your plan"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261219-160705-bo-skinny-arms-and-a-soft-belly-low-mus/thumb.jpg"
 }
