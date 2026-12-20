@@ -10,6 +10,63 @@ need is not listed, use a NEW descriptive `.jpg` name in this folder plus `"new_
 scene: the app draws it by itself while making the video (fal.ai, about $0.04, at most $2 a video), adds it to
 this table and keeps it, so every later video can reuse it. If it cannot be drawn, the closest picture here is used.
 
+## The new 3D look (owner, 2026-12-19): USE THESE FIRST
+
+Cinematic 3D version of the same mascot, landscape 1376x768, file names with `-3d-`. Look rules:
+`docs/BODY_DECODED_VISUAL_STANDARD.md`. Pick from this table first. Use the older flat pictures further down only for an
+exercise or idea that has no 3D picture, never two looks back to back when it can be avoided. A `new_image` is still
+drawn in the OLD flat look, so ask for one only when no picture here fits.
+
+**Shorts:** a landscape picture sits in the middle of the tall frame with one plain colour above and below. Use the
+dark-background ones there. Keep these bright ones for long videos: rooftop, burger-or-salad, excited-jump,
+frustrated-scale, surprised-scale, walking-park.
+
+| file | what it shows | use for |
+|---|---|---|
+| muscular-3d-rooftop-confident.jpg | muscular, hands on hips, city rooftop at sunset, full body | result, confidence, ending |
+| skinny-3d-confused-burger-or-salad.jpg | skinny, scratching his head between a big burger and a small salad, bright kitchen | food choices, confusion |
+| skinny-3d-excited-jump.jpg | slim and fitter, jumping for joy in a living room, upper arms lit green | progress, good news |
+| skinny-3d-frustrated-scale.jpg | skinny, sitting on a bathtub holding his head, scale on the floor | frustration with weight |
+| skinny-3d-surprised-scale.jpg | skinny, jumping back from a scale in a bright bathroom, shocked | surprise, hook |
+| anatomy-3d-arm-slice-soft.jpg | slice through an upper arm: thicker fat ring around the muscle (made from a Gray's Anatomy plate), empty left side | less muscle, more fat; simplified |
+| anatomy-3d-arm-slice-strong.jpg | the same arm slice with more muscle and a thin fat ring (made from a Gray's Anatomy plate), empty left side | more muscle, less fat; simplified |
+| anatomy-3d-torso-belly-fat.jpg | front of the torso with muscles and a glowing yellow belly area, empty left side | belly fat; simplified, not exact anatomy |
+| skinny-3d-pinching-arm.jpg | skinny, pinching his own upper arm, dark bedroom | skinny arms, self-check |
+| skinny-3d-awake-phone.jpg | skinny, in bed at night looking at a phone | bad sleep |
+| skinny-3d-backpack-lift.jpg | skinny, bent over lifting a backpack full of books at home, thighs lit green | home weight; not a form demonstration |
+| skinny-3d-building-brick-arm.jpg | skinny in a yellow helmet, building a giant arm out of bricks | muscle is built from protein and training |
+| skinny-3d-chair-squat.jpg | skinny, sitting back onto a chair, arms forward, side view | chair / box squat |
+| skinny-3d-crunch.jpg | skinny, crunch on the floor, belly lit red, side view | crunches, abs myths |
+| skinny-3d-dumbbell-curl.jpg | slim, dumbbell curl, upper arms lit green, front view, waist up | biceps curl |
+| skinny-3d-doctor-visit.jpg | skinny on an exam chair, a mascot doctor with a clipboard | see a doctor, study, evidence |
+| muscular-3d-arms-crossed.jpg | muscular, arms crossed, smiling, dark gym, waist up | ending, confidence |
+| muscular-3d-explaining.jpg | muscular, open hands, explaining, empty left side | explaining, text on the left |
+| skinny-3d-good-meal.jpg | slim, eating chicken, rice and vegetables at a table | eating enough, protein |
+| anatomy-3d-hand-dumbbell-grip.jpg | close-up: a hand gripping a dumbbell on the floor | grip, start of a lift |
+| scene-3d-gym-empty.jpg | empty dark gym with orange and green lights, nobody in it | background for text |
+| skinny-3d-treadmill-heart.jpg | skinny, running on a treadmill, heart lit green, side view | cardio, heart |
+| anatomy-3d-heels-lifting.jpg | close-up: heels coming off the floor in a squat, red glow under the feet | squat MISTAKE: heels lift |
+| muscular-3d-standing.jpg | muscular, standing, dark gym, front view, full body | strong body, intro |
+| skinny-3d-hip-hinge.jpg | slim, dumbbell hip hinge, hips back, back of the thigh lit green, side view | Romanian deadlift / hip hinge |
+| skinny-3d-mirror-sad.jpg | skinny with a soft belly, sad in front of a tall mirror | body image, hook |
+| anatomy-3d-muscle-fibres-active.jpg | close-up of muscle fibres with a green signal running through | muscle working; simplified |
+| muscular-3d-pointing.jpg | muscular, pointing at the viewer, waist up | call to action, "you" |
+| scene-3d-protein-foods.jpg | eggs, chicken, salmon, beans and yogurt on a dark table, nobody in it | protein foods |
+| skinny-3d-bench-pushup.jpg | skinny, push-up with the hands on a bench, side view | incline push-up |
+| skinny-3d-pushup-lower-back-red.jpg | skinny, top of a push-up, lower back lit red | lower back strain in a push-up (the hips do not clearly sag) |
+| skinny-3d-pushup.jpg | skinny, top of a push-up, chest lit green, side view | push-up |
+| skinny-3d-dumbbell-row.jpg | slim, bent-over dumbbell row, back and shoulder lit green | dumbbell row |
+| skinny-3d-running-night.jpg | skinny, running on a wet city street at night, full body | running, cardio |
+| anatomy-3d-feet-on-scale.jpg | close-up: two feet stepping onto a scale | weight, scale |
+| skinny-3d-scale-shrug.jpg | skinny with a soft belly, shrugging on a scale | the scale does not tell the whole story |
+| muscular-3d-shirt-fits.jpg | stronger build in a fitted white T-shirt, looking down, smiling | clothes fit better |
+| skinny-3d-tiny-salad.jpg | skinny, sad at a table with one lettuce leaf on a plate | eating too little |
+| skinny-3d-thinking.jpg | skinny with a soft belly, hand on the chin, empty left side | question, hook |
+| skinny-3d-tired-bench.jpg | skinny, sitting tired on a gym bench, dumbbell on the floor | tired, recovery, giving up |
+| skinny-muscular-3d-two-scales.jpg | skinny and muscular side by side, each on a scale | same weight, different body |
+| skinny-3d-walking-park.jpg | slim, walking in a sunny park, arms lightly lit green | walking, daily steps |
+| skinny-3d-walking-night.jpg | slim, walking on a forest path at night | walking, evening walk |
+
 ## Moving clips (long videos only)
 
 Silent 16:9 animations, 16 s, in `clips/`. On a long-video scene add `"clip": "assets/characters/mascot/clips/<file>"` next to the
