@@ -18,13 +18,16 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-18T14:36:33+00:00",
- "status": "running",
+ "status": "waiting",
  "stage": "publish",
- "progress": 90,
- "detail": "2 Shorts already published today; the next one goes out Sun 14:00 UTC",
+ "progress": 94,
+ "detail": "2 Shorts already published today; the next one goes out Mon 14:00 UTC",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dJ55kLASKtg/edit → 'Related video' → choose “Why Prisoners Get So Strong Without a Gym” (https://youtu.be/085-lVc-idQ) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dmGEclma1Lw/edit → 'Related video' → choose “Why Prisoners Get So Strong Without a Gym” (https://youtu.be/085-lVc-idQ) → Save."
+ ],
  "log": [
   "[2026-12-18T14:36:33+00:00] job created for body-decoded: Why prisoners get so strong without a gym (fitness, 7 long min, 3 Shorts, publish=auto)",
   "[2026-12-18T14:39:00+00:00] using the hand-written production plan 'Why Prisoners Get So Strong Without a Gym' (seed)",
@@ -46,7 +49,11 @@
   "[2026-12-18T15:11:51+00:00] quality checks passed",
   "[2026-12-18T15:11:59+00:00] long video uploaded: https://youtu.be/085-lVc-idQ (public)",
   "[2026-12-19T14:12:39+00:00] restored saved work files from the previous run",
-  "[2026-12-20T17:06:17+00:00] restored saved work files from the previous run"
+  "[2026-12-20T17:06:17+00:00] restored saved work files from the previous run",
+  "[2026-12-20T17:06:31+00:00] Short 1 uploaded: https://youtube.com/shorts/dJ55kLASKtg (public). Related video: manual_required",
+  "[2026-12-20T17:06:31+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dJ55kLASKtg/edit → 'Related video' → choose “Why Prisoners Get So Strong Without a Gym” (https://youtu.be/085-lVc-idQ) → Save.",
+  "[2026-12-20T17:06:36+00:00] Short 2 uploaded: https://youtube.com/shorts/dmGEclma1Lw (public). Related video: manual_required",
+  "[2026-12-20T17:06:36+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dmGEclma1Lw/edit → 'Related video' → choose “Why Prisoners Get So Strong Without a Gym” (https://youtu.be/085-lVc-idQ) → Save."
  ],
  "assets": {
   "shorts": [
@@ -84,7 +91,44 @@
   }
  },
  "youtube": {
-  "shorts": [],
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "dJ55kLASKtg",
+    "url": "https://youtube.com/shorts/dJ55kLASKtg",
+    "privacy": "public",
+    "uploaded_at": "2026-12-20T17:06:30+00:00",
+    "title": "❌✅ Stop Counting Push-Ups. Do This Instead",
+    "related": {
+     "status": "manual_required",
+     "short_id": "dJ55kLASKtg",
+     "long_id": "085-lVc-idQ",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dJ55kLASKtg/edit → 'Related video' → choose “Why Prisoners Get So Strong Without a Gym” (https://youtu.be/085-lVc-idQ) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgzyHPD7AA_DlwMfCOp4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   },
+   {
+    "n": 2,
+    "video_id": "dmGEclma1Lw",
+    "url": "https://youtube.com/shorts/dmGEclma1Lw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-20T17:06:35+00:00",
+    "title": "The Deck of Cards Workout: Strong Without a Gym",
+    "related": {
+     "status": "manual_required",
+     "short_id": "dmGEclma1Lw",
+     "long_id": "085-lVc-idQ",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/dmGEclma1Lw/edit → 'Related video' → choose “Why Prisoners Get So Strong Without a Gym” (https://youtu.be/085-lVc-idQ) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgzLkjdH0-AlpfyrrQh4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ],
   "long": {
    "video_id": "085-lVc-idQ",
    "url": "https://youtu.be/085-lVc-idQ",
@@ -98,7 +142,7 @@
    "captions": "skipped to save YouTube quota (burned-in captions)"
   }
  },
- "updated": "2026-12-20T17:06:17+00:00",
+ "updated": "2026-12-20T17:06:36+00:00",
  "plan": {
   "title": "Why Prisoners Get So Strong Without a Gym",
   "logline": "Five simple rules behind prison-style bodyweight strength, and the one almost nobody copies.",
@@ -1626,5 +1670,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Why Prisoners Get So Strong Without a Gym”."
    }
   ]
- }
+ },
+ "retry_after": "2026-12-21T14:00:00+00:00"
 }

@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-20T07:55:40+00:00
+Updated: 2026-12-20T17:06:37+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -19,12 +19,12 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Skinny arms and a soft belly (low muscle at a normal weight): why dieting does not fix it and what does** — done · done · 100% — Finished
 - **How your shoulder works: the 3 parts of the deltoid and 4 moves to train all of it** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Sun 14:00 UTC
 - **How the Boston Molasses Flood Crushed an Entire Neighborhood** — done · done · 100% — Finished — see the related-video step for each Short
-- **Why prisoners get so strong without a gym** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Sun 14:00 UTC
+- **Why prisoners get so strong without a gym** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Mon 14:00 UTC
 - **How to build incredible stamina** — done · done · 100% — Finished — see the related-video step for each Short
 - **How to go from 0 to 30 push-ups** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Sun 14:00 UTC
 - **How the Tacoma Narrows Bridge Collapsed from Gentle Aerodynamic Winds** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-20T07:55:40+00:00] production paused: queue full (25 ready)
+[2026-12-20T17:06:37+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
