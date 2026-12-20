@@ -10,16 +10,10 @@ need is not listed, use a NEW descriptive `.jpg` name in this folder plus `"new_
 scene: the app draws it by itself while making the video (fal.ai, about $0.04, at most $2 a video), adds it to
 this table and keeps it, so every later video can reuse it. If it cannot be drawn, the closest picture here is used.
 
-## The new 3D look (owner, 2026-12-19): USE THESE FIRST
+## 3D pictures (2026-12-19): DO NOT USE unless the owner asks
 
-Cinematic 3D version of the same mascot, landscape 1376x768, file names with `-3d-`. Look rules:
-`docs/BODY_DECODED_VISUAL_STANDARD.md`. Pick from this table first. Use the older flat pictures further down only for an
-exercise or idea that has no 3D picture, never two looks back to back when it can be avoided. A `new_image` is still
-drawn in the OLD flat look, so ask for one only when no picture here fits.
-
-**Shorts:** a landscape picture sits in the middle of the tall frame with one plain colour above and below. Use the
-dark-background ones there. Keep these bright ones for long videos: rooftop, burger-or-salad, excited-jump,
-frustrated-scale, surprised-scale, walking-park.
+Owner 2026-12-20: no more videos in this look (too expensive, he does not like it). Kept here because they are paid
+for. For every video use the flat pictures in the tables further down.
 
 | file | what it shows | use for |
 |---|---|---|

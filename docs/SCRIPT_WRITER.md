@@ -38,9 +38,9 @@ every day"; details in `state/scripts/notes/body-decoded.md` → "Growth reset")
   `muscular` (as in `storyforge/profiles.py` → `MASCOT_CHARACTERS`). Show a library picture as drawn with
   `"image_file": "assets/characters/mascot/<file>"` in long scenes and Short scenes: this is free and is the
   preferred way. Pictures are reused across videos, so pick from the README first.
-  **Use the new 3D pictures first** (owner 2026-12-20; README section "The new 3D look", file names with `-3d-`), in
-  long scenes, Shorts and the thumbnail; follow `docs/BODY_DECODED_VISUAL_STANDARD.md`. The older flat pictures are
-  only for an exercise or idea with no 3D picture. In Shorts use the dark-background ones (list in the README). Show the right exercise before the right look.
+  **Use the flat mascot pictures only** (owner 2026-12-20: no more videos like "Skinny Arms, Soft Belly" V3, too
+  expensive and he does not like it). Do NOT use the `-3d-` pictures, in long videos, Shorts or thumbnails, unless
+  the owner asks for them. Do not follow the V3 production standard.
   If a pose you need is not in the README, give the scene an `"image_file"` with a NEW descriptive `.jpg` name in
   that folder plus `"new_image": "what to draw: build (skinny/muscular), pose, side or front view, props"`. The app
   draws it by itself while making the video (about $0.04, at most $2 a video, no approval step: the owner wants

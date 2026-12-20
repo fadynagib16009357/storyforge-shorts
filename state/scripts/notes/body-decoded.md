@@ -53,9 +53,10 @@ So, from now on:
    coach, no guaranteed results, no spot fat loss, no dangerous challenges, results-depend line once,
    "Educational only, not medical advice." in the description, the anime anatomy library look.
 
-## Look UPDATE (owner, 2026-12-20): THE NEW 3D PICTURES FIRST
-- The mascot library now has 43 pictures in the new 3D look (`-3d-` in the file name; first table of its README). Use
-  them first in long videos, Shorts and thumbnails. Flat mascot pictures only fill in where no 3D picture fits.
+## Look UPDATE (owner, 2026-12-20): NO MORE VIDEOS LIKE "SKINNY ARMS, SOFT BELLY" V3
+- Too expensive (about $5.66 of pictures) and the owner does not like it. Use the flat orange mascot pictures (below).
+  Do not use the `-3d-` library pictures and do not make paid concept pictures unless the owner asks.
+- Reuse library pictures first; ask for a `new_image` (about $0.04) only where the right exercise is missing, at most 6.
 
 ## Look UPDATE (owner, 2026-12-17): THE ORANGE MASCOT. This wins over every "anime anatomy" / "anatomy-guy" line below
 - Every NEW Body Decoded video uses `"visual_style": "mascot"` and the library `assets/characters/mascot/` (read its

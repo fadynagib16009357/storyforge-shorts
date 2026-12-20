@@ -1,5 +1,8 @@
 # Body Decoded: visual and production standard (owner, 2026-12-19)
 
+> **ON HOLD (owner, 2026-12-20): do not make videos to this standard.** Too expensive and he does not like the result.
+> Use the flat orange mascot look in `docs/SCRIPT_WRITER.md` instead, unless the owner asks for this one again.
+
 Baseline: "Skinny Arms, Soft Belly" V3. Build on this look; do not redesign the brand without the owner's approval.
 
 ## Identity
