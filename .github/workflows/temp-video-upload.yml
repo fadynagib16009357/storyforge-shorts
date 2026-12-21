@@ -1,0 +1,19 @@
+name: temp video upload
+# One-time: joins the parts and stores the finished video on the private Body Decoded draft release. Publishes nothing.
+on:
+  push:
+    branches: [temp-recover-upload]
+permissions:
+  contents: write
+jobs:
+  store:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat part* > 20261221-034500-bo-how-to-help-your-body-recover-faster-long.mp4
+          echo "aa9e48d5a161bc91ba2583c0c4f70743c1202d7c8f04b3c04a448fe763a9a258  20261221-034500-bo-how-to-help-your-body-recover-faster-long.mp4" | sha256sum -c
+          curl -sS --fail-with-body -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @20261221-034500-bo-how-to-help-your-body-recover-faster-long.mp4 "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/469753740/assets?name=20261221-034500-bo-how-to-help-your-body-recover-faster-long.mp4" | python3 -c "import json,sys; d=json.load(sys.stdin); print('ASSET', d['id'], d['size'], d['state'])"
