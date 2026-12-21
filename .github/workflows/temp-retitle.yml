@@ -1,0 +1,24 @@
+name: temp retitle
+# One-time (owner 2026-12-21): rename one Body Decoded video. Changes only its title.
+on:
+  push:
+    branches: [temp-retitle]
+permissions:
+  contents: read
+jobs:
+  retitle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN_BD: ${{ secrets.YT_REFRESH_TOKEN_BD }}
+      YT_CLIENT_ID_BD: ${{ secrets.YT_CLIENT_ID_BD }}
+      YT_CLIENT_SECRET_BD: ${{ secrets.YT_CLIENT_SECRET_BD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests google-api-python-client google-auth
+      - run: python tools/retitle_once.py
