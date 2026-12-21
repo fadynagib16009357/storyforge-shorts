@@ -1,0 +1,19 @@
+name: temp video upload
+# One-time: joins the parts and stores the finished video on the private Body Decoded draft release. Publishes nothing.
+on:
+  push:
+    branches: [temp-gym-upload]
+permissions:
+  contents: write
+jobs:
+  store:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat part* > 20261221-031500-bo-what-happens-if-you-become-a-gym-addict-long.mp4
+          echo "3e7d3ffca1774d8a02f31d8b4f6d950169dd6aa3b21053a08e466dbf1d2221f9  20261221-031500-bo-what-happens-if-you-become-a-gym-addict-long.mp4" | sha256sum -c
+          curl -sS --fail-with-body -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @20261221-031500-bo-what-happens-if-you-become-a-gym-addict-long.mp4 "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/469753740/assets?name=20261221-031500-bo-what-happens-if-you-become-a-gym-addict-long.mp4" | python3 -c "import json,sys; d=json.load(sys.stdin); print('ASSET', d['id'], d['size'], d['state'])"
