@@ -17,13 +17,11 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-21T10:26:25+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "Publishing as public",
- "attempts": {
-  "publish": 0
- },
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 4 video(s)",
+ "attempts": {},
  "assets": {
   "long": {
    "file": "20261221-120000-bo-sore-after-the-gym-long.mp4",
@@ -207,13 +205,103 @@
   "blocked": [],
   "passed": true
  },
- "updated": "2026-12-21T10:28:23+00:00",
+ "updated": "2026-12-21T10:28:56+00:00",
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/HGPONcsHTZg/edit → 'Related video' → choose “Sore After the Gym? What's Really Happening Inside” (https://youtu.be/VUJmInmBEYc) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7L9VH3rrpF0/edit → 'Related video' → choose “Sore After the Gym? What's Really Happening Inside” (https://youtu.be/VUJmInmBEYc) → Save.",
+  "ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qO27EOvVbCc/edit → 'Related video' → choose “Sore After the Gym? What's Really Happening Inside” (https://youtu.be/VUJmInmBEYc) → Save."
+ ],
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "HGPONcsHTZg",
+    "url": "https://youtube.com/shorts/HGPONcsHTZg",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T10:28:48+00:00",
+    "title": "Should You Train When You're Sore?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "HGPONcsHTZg",
+     "long_id": "VUJmInmBEYc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/HGPONcsHTZg/edit → 'Related video' → choose “Sore After the Gym? What's Really Happening Inside” (https://youtu.be/VUJmInmBEYc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgwbZQCS9EGXUMUQ_1d4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "7L9VH3rrpF0",
+    "url": "https://youtube.com/shorts/7L9VH3rrpF0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T10:28:51+00:00",
+    "title": "Ice Bath or Massage After the Gym?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "7L9VH3rrpF0",
+     "long_id": "VUJmInmBEYc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7L9VH3rrpF0/edit → 'Related video' → choose “Sore After the Gym? What's Really Happening Inside” (https://youtu.be/VUJmInmBEYc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgyiJlRfePOozPC1nGZ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "qO27EOvVbCc",
+    "url": "https://youtube.com/shorts/qO27EOvVbCc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T10:28:55+00:00",
+    "title": "Why You Get Less Sore the More You Train",
+    "related": {
+     "status": "manual_required",
+     "short_id": "qO27EOvVbCc",
+     "long_id": "VUJmInmBEYc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qO27EOvVbCc/edit → 'Related video' → choose “Sore After the Gym? What's Really Happening Inside” (https://youtu.be/VUJmInmBEYc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "Ugxzc0loGtJ4WkGeoLZ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "VUJmInmBEYc",
+   "url": "https://youtu.be/VUJmInmBEYc",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-21T10:28:43+00:00",
+   "thumbnail": "set",
+   "playlist": "Muscle Science",
+   "comment_id": "UgyIhhzr2nvJ3Aw51lt4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "log": [
-  "[2026-12-21T10:26:25+00:00] hand-made video (owner 2026-12-21: three soreness topics merged into one ~4 min video), rendered outside the app; thumbnail picture from fal.ai; owner approved publishing it and 3 Shorts."
- ]
+  "[2026-12-21T10:26:25+00:00] hand-made video (owner 2026-12-21: three soreness topics merged into one ~4 min video), rendered outside the app; thumbnail picture from fal.ai; owner approved publishing it and 3 Shorts.",
+  "[2026-12-21T10:28:43+00:00] long video uploaded: https://youtu.be/VUJmInmBEYc (public)",
+  "[2026-12-21T10:28:49+00:00] Short 1 uploaded: https://youtube.com/shorts/HGPONcsHTZg (public). Related video: manual_required",
+  "[2026-12-21T10:28:49+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/HGPONcsHTZg/edit → 'Related video' → choose “Sore After the Gym? What's Really Happening Inside” (https://youtu.be/VUJmInmBEYc) → Save.",
+  "[2026-12-21T10:28:52+00:00] Short 2 uploaded: https://youtube.com/shorts/7L9VH3rrpF0 (public). Related video: manual_required",
+  "[2026-12-21T10:28:52+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7L9VH3rrpF0/edit → 'Related video' → choose “Sore After the Gym? What's Really Happening Inside” (https://youtu.be/VUJmInmBEYc) → Save.",
+  "[2026-12-21T10:28:56+00:00] Short 3 uploaded: https://youtube.com/shorts/qO27EOvVbCc (public). Related video: manual_required",
+  "[2026-12-21T10:28:56+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/qO27EOvVbCc/edit → 'Related video' → choose “Sore After the Gym? What's Really Happening Inside” (https://youtu.be/VUJmInmBEYc) → Save."
+ ],
+ "verify_tries": 1
 }
