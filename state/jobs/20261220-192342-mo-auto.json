@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-20T19:23:42+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Waiting for the free Edge voice quota (resets 2026-12-20 23:31 UTC)",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -33,16 +33,17 @@
   "[2026-12-20T19:45:43+00:00] Waiting for the free Edge voice quota (resets 2026-12-20 20:45 UTC)",
   "[2026-12-20T22:25:42+00:00] restored saved work files from the previous run",
   "[2026-12-20T22:31:37+00:00] Waiting for the free Edge voice quota (resets 2026-12-20 23:31 UTC)",
-  "[2026-12-21T01:16:21+00:00] restored saved work files from the previous run"
+  "[2026-12-21T01:16:21+00:00] restored saved work files from the previous run",
+  "[2026-12-21T01:26:47+00:00] narration: 9.5 min at speed 1.00, 1320 timed words, voice en-US-AndrewNeural (edge)"
  ],
  "assets": {
   "shorts": [],
-  "work": "912848563"
+  "work": "913396768"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-21T01:16:21+00:00",
+ "updated": "2026-12-21T01:26:51+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Mud City Myth: How Chicago Really Raised Its Streets",
@@ -1507,5 +1508,6 @@
    73,
    75
   ]
- }
+ },
+ "tts_engine": "edge"
 }
