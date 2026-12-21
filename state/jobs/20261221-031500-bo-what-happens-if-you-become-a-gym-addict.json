@@ -17,10 +17,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-21T01:14:22+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 2 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -36,7 +36,9 @@
   "[2026-12-21T02:35:23+00:00] Short 1 uploaded: https://youtube.com/shorts/HwmLxTHl5Pk (public). Related video: manual_required",
   "[2026-12-21T02:35:23+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/HwmLxTHl5Pk/edit → 'Related video' → choose “What Happens If You Become a Gym Addict?” (https://youtu.be/ayChyOVj2f0) → Save.",
   "[2026-12-21T02:35:27+00:00] Short 2 uploaded: https://youtube.com/shorts/j8iMpbO7V1A (public). Related video: manual_required",
-  "[2026-12-21T02:35:27+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/j8iMpbO7V1A/edit → 'Related video' → choose “What Happens If You Become a Gym Addict?” (https://youtu.be/ayChyOVj2f0) → Save."
+  "[2026-12-21T02:35:27+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/j8iMpbO7V1A/edit → 'Related video' → choose “What Happens If You Become a Gym Addict?” (https://youtu.be/ayChyOVj2f0) → Save.",
+  "[2026-12-21T02:37:35+00:00] publishing verified: ayChyOVj2f0=public, HwmLxTHl5Pk=public, j8iMpbO7V1A=public",
+  "[2026-12-21T02:37:35+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -83,9 +85,9 @@
     "playlist": "What Happens If...",
     "comment_id": "UgwgP0jJ_zUGJN8Yxrd4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -104,9 +106,9 @@
     "playlist": "What Happens If...",
     "comment_id": "UgxtMcS1I8a8QS4lqA54AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -124,7 +126,7 @@
    "views": 0
   }
  },
- "updated": "2026-12-21T02:37:23+00:00",
+ "updated": "2026-12-21T02:37:35+00:00",
  "plan": {
   "title": "What Happens If You Become a Gym Addict?",
   "logline": "Muscles grow while you rest; skip the rest and the damage wins.",
@@ -248,5 +250,5 @@
   "blocked": [],
   "passed": true
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
