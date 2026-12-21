@@ -21,4 +21,4 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -q requests google-api-python-client google-auth
-      - run: python tools/retitle_once.py
+      - run: PYTHONPATH=. python tools/retitle_once.py
