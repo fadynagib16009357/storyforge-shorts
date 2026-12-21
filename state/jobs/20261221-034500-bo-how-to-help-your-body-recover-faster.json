@@ -17,10 +17,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-21T01:47:42+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished",
  "attempts": {},
  "assets": {
   "shorts": [],
@@ -128,7 +128,7 @@
   "blocked": [],
   "passed": true
  },
- "updated": "2026-12-21T02:13:39+00:00",
+ "updated": "2026-12-21T02:13:54+00:00",
  "errors": [],
  "warnings": [],
  "youtube": {
@@ -144,14 +144,16 @@
    "comment_id": "UgzOfBo9WdJLOUgUMFh4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
  "log": [
   "[2026-12-21T01:47:42+00:00] hand-made part 2 (owner request 2026-12-21), rendered outside the app at no cost; owner approved publishing a day after part 1. Thumbnail picture from fal.ai (owner OK).",
   "[2026-12-21T02:09:40+00:00] owner: publish now, not tomorrow",
-  "[2026-12-21T02:11:57+00:00] long video uploaded: https://youtu.be/pMIoKvAE7Ms (public)"
+  "[2026-12-21T02:11:57+00:00] long video uploaded: https://youtu.be/pMIoKvAE7Ms (public)",
+  "[2026-12-21T02:13:54+00:00] publishing verified: pMIoKvAE7Ms=public",
+  "[2026-12-21T02:13:54+00:00] job finished"
  ],
- "verify_tries": 1
+ "verify_tries": 2
 }
