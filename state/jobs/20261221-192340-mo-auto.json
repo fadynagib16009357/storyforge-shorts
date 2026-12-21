@@ -18,15 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-21T19:23:40+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
   "chart dropped (chart needs 2-8 labelled values): The completed bridge possessed staggering dimensions. It str",
-  "chart dropped (chart needs 2-8 labelled values): Below the towering deck, ships passed safely beneath a massi"
+  "chart dropped (chart needs 2-8 labelled values): Below the towering deck, ships passed safely beneath a massi",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/YjwOLXYl6c8/edit → 'Related video' → choose “The Invisible Danger Beneath the Brooklyn Bridge” (https://youtu.be/VjpD_Eefi50) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8PSOBFkFLnE/edit → 'Related video' → choose “The Invisible Danger Beneath the Brooklyn Bridge” (https://youtu.be/VjpD_Eefi50) → Save."
  ],
  "log": [
   "[2026-12-21T19:23:40+00:00] job created for money-mechanics: auto (history_docs, 10 long min, 2 Shorts, publish=auto)",
@@ -40,7 +42,13 @@
   "[2026-12-21T20:03:23+00:00] thumbnail ready",
   "[2026-12-21T20:05:19+00:00] restored saved work files from the previous run",
   "[2026-12-21T20:09:04+00:00] Short 1 rendered: 51.4s — Chief Engineer Washington Roebling was forced to watch the opening of the Brooklyn Bridge",
-  "[2026-12-21T20:11:38+00:00] Short 2 rendered: 46.2s — The Wire Fraud That Weakened the Brooklyn Bridge"
+  "[2026-12-21T20:11:38+00:00] Short 2 rendered: 46.2s — The Wire Fraud That Weakened the Brooklyn Bridge",
+  "[2026-12-21T20:11:49+00:00] quality checks passed",
+  "[2026-12-21T20:11:54+00:00] long video uploaded: https://youtu.be/VjpD_Eefi50 (public)",
+  "[2026-12-21T20:12:01+00:00] Short 1 uploaded: https://youtube.com/shorts/YjwOLXYl6c8 (public). Related video: manual_required",
+  "[2026-12-21T20:12:01+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/YjwOLXYl6c8/edit → 'Related video' → choose “The Invisible Danger Beneath the Brooklyn Bridge” (https://youtu.be/VjpD_Eefi50) → Save.",
+  "[2026-12-21T20:12:05+00:00] Short 2 uploaded: https://youtube.com/shorts/8PSOBFkFLnE (public). Related video: manual_required",
+  "[2026-12-21T20:12:05+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8PSOBFkFLnE/edit → 'Related video' → choose “The Invisible Danger Beneath the Brooklyn Bridge” (https://youtu.be/VjpD_Eefi50) → Save."
  ],
  "assets": {
   "shorts": [
@@ -61,7 +69,7 @@
     "title": "The Wire Fraud That Weakened the Brooklyn Bridge"
    }
   ],
-  "work": "917646800",
+  "work": "917678112",
   "long": {
    "file": "20261221-192340-mo-auto-long.mp4",
    "asset": "917644703",
@@ -70,9 +78,66 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "YjwOLXYl6c8",
+    "url": "https://youtube.com/shorts/YjwOLXYl6c8",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T20:12:00+00:00",
+    "title": "Chief Engineer Washington Roebling was forced to watch the opening of the Brooklyn Bridge",
+    "related": {
+     "status": "manual_required",
+     "short_id": "YjwOLXYl6c8",
+     "long_id": "VjpD_Eefi50",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/YjwOLXYl6c8/edit → 'Related video' → choose “The Invisible Danger Beneath the Brooklyn Bridge” (https://youtu.be/VjpD_Eefi50) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Engineering Failures",
+    "comment_id": "UgyHXIGtsdVA-EuJXMV4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "8PSOBFkFLnE",
+    "url": "https://youtube.com/shorts/8PSOBFkFLnE",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T20:12:04+00:00",
+    "title": "The Wire Fraud That Weakened the Brooklyn Bridge",
+    "related": {
+     "status": "manual_required",
+     "short_id": "8PSOBFkFLnE",
+     "long_id": "VjpD_Eefi50",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/8PSOBFkFLnE/edit → 'Related video' → choose “The Invisible Danger Beneath the Brooklyn Bridge” (https://youtu.be/VjpD_Eefi50) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Engineering Failures",
+    "comment_id": "UgxqzJ7dgAMTV_pfb1B4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "VjpD_Eefi50",
+   "url": "https://youtu.be/VjpD_Eefi50",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-21T20:11:54+00:00",
+   "thumbnail": "set",
+   "playlist": "Engineering Failures",
+   "comment_id": "Ugy2_LbdaM6yNq_LrGB4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-21T20:11:38+00:00",
+ "updated": "2026-12-21T20:12:05+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Invisible Danger Beneath the East River",
@@ -1579,5 +1644,75 @@
    "Enduring Lessons"
   ]
  ],
- "thumb_path": "state/jobs/20261221-192340-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261221-192340-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-21T20:11:45+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261221-192340-mo-auto-long.mp4",
+   "title": "The Invisible Danger Beneath the Brooklyn Bridge",
+   "description": "Discover how a terrifying, unknown illness struck workers deep beneath the East River during the construction of the Brooklyn Bridge. Learn how Chief Engineer Washington Roebling fought through the crippling disease to complete one of history's greatest engineering marvels.\n\nChapters\n00:00 The Sickness in the Depths\n00:59 Entering the Caissons\n02:16 The Unseen Malady\n03:42 The Turning Point\n05:09 A Crucial Decision\n06:15 The Bridge by Proxy\n07:22 Rising Above the River\n08:45 Enduring Lessons\n\nSources\n• Wikipedia: Brooklyn Bridge — https://en.wikipedia.org/wiki/Brooklyn_Bridge\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Pictures are AI-generated reconstructions, not historical photos. Facts and figures come from the sources listed above.\n\n#BrooklynBridge #EngineeringHistory #HistoryMysteries",
+   "tags": "Brooklyn Bridge history, caisson disease, bends history, Washington Roebling, East River construction, 19th century engineering, industrial history, engineering failures, civil engineering, John Roebling, historical mysteries, history, history documentary, history mysteries, historical disasters, unsolved mysteries, ancient history, history explained, what really happened",
+   "thumbnail": "state/jobs/20261221-192340-mo-auto/thumb.jpg",
+   "titles": [
+    "The Invisible Danger Beneath the Brooklyn Bridge",
+    "How Caisson Disease Nearly Stopped the Brooklyn Bridge",
+    "The Hidden Toll of Building the Brooklyn Bridge"
+   ],
+   "pinned_comment": "Would you have continued working on the bridge knowing the extreme risks hidden beneath the river? Let us know your thoughts below!",
+   "playlist": "Engineering Failures"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261221-192340-mo-auto-short1.mp4",
+    "title": "Chief Engineer Washington Roebling was forced to watch the opening of the Brooklyn Bridge",
+    "description": "Why was the man who built the Brooklyn Bridge forced to watch opening day through a bedroom telescope?\n\n▶ Full video: The Invisible Danger Beneath the Brooklyn Bridge\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos. Source: Wikipedia: Brooklyn Bridge\n\n#Shorts #BrooklynBridge #History #Engineering",
+    "titles": [
+     {
+      "title": "Why the Builder Missed the Brooklyn Bridge Opening"
+     },
+     {
+      "title": "The Engineer Who Watched His Bridge Through a Telescope"
+     },
+     {
+      "title": "Why the Brooklyn Bridge Chief Engineer Never Visited"
+     }
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Invisible Danger Beneath the Brooklyn Bridge”."
+   },
+   {
+    "n": 2,
+    "file": "20261221-192340-mo-auto-short2.mp4",
+    "title": "The Wire Fraud That Weakened the Brooklyn Bridge",
+    "description": "A single corrupt contractor secretly reduced the Brooklyn Bridge's strength.\n\n▶ Full video: The Invisible Danger Beneath the Brooklyn Bridge\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos. Source: Wikipedia: Brooklyn Bridge\n\n#Shorts #BrooklynBridge #History #Engineering",
+    "titles": [
+     "The Wire Fraud That Weakened the Brooklyn Bridge",
+     "How a Corrupt Supplier Almost Doomed the Brooklyn Bridge",
+     "The Hidden Wire Scandal Beneath the Brooklyn Bridge"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “The Invisible Danger Beneath the Brooklyn Bridge”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
