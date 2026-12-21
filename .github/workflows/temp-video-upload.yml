@@ -1,0 +1,19 @@
+name: temp video upload
+# One-time: stores the finished soreness video and its 3 Shorts on the private Body Decoded draft release. Publishes nothing.
+on:
+  push:
+    branches: [temp-sore-upload]
+permissions:
+  contents: write
+jobs:
+  store:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for p in $(ls *.part.aa 2>/dev/null); do b=${p%.part.aa}; cat $b.part.* > $b; done
+          sha256sum -c SHA256SUMS
+          for f in *.mp4; do curl -sS --fail-with-body -X POST -H "Authorization: Bearer $GH_TOKEN" -H "Content-Type: application/octet-stream" --data-binary @$f "https://uploads.github.com/repos/$GITHUB_REPOSITORY/releases/469753740/assets?name=$f" | python3 -c "import json,sys; d=json.load(sys.stdin); print('ASSET', d['name'], d['id'], d['state'])"; done
