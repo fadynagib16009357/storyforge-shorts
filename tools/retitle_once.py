@@ -1,7 +1,7 @@
 """One-time (owner 2026-12-21): rename one Body Decoded video. Changes only the title; keeps every other snippet field."""
 import sys
 from storyforge import youtube, channels
-VID, NEW = "ayChyOVj2f0", "What Happens If You Overtrain?"
+VID, NEW = "pMIoKvAE7Ms", "How to Help Your Body Recover Faster"
 youtube.use_channel("body-decoded")
 chan = youtube.channel_info()
 assert chan["id"] == channels.get("body-decoded")["channel_id"], chan
