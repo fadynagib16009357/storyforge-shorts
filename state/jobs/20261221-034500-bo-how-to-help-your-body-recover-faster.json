@@ -4,7 +4,7 @@
  "profile": "fitness",
  "language": "en-US",
  "long_minutes": 2,
- "shorts": 0,
+ "shorts": 2,
  "short_seconds": 60,
  "visual_style": "mascot",
  "voice": "",
@@ -12,18 +12,37 @@
  "use_seed": false,
  "passage": "",
  "channel": "body-decoded",
- "spread": true,
+ "spread": false,
  "auto": false,
  "first": false,
  "also_upload": "",
  "created": "2026-12-21T01:47:42+00:00",
- "status": "done",
- "stage": "done",
+ "status": "queued",
+ "stage": "publish",
  "progress": 100,
- "detail": "Finished",
- "attempts": {},
+ "detail": "Publishing 2 Shorts",
+ "attempts": {
+  "publish": 0
+ },
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261221-034500-bo-how-to-help-your-body-recover-faster-short1.mp4",
+    "asset": "913571129",
+    "sha256": "8eb3c2506e06b466fa52c2f3ad06389b6b10de12a57620c07d399971a9edb4b2",
+    "n": 1,
+    "duration": 20.7,
+    "title": "Sore Muscles? Massage vs Stretching"
+   },
+   {
+    "file": "20261221-034500-bo-how-to-help-your-body-recover-faster-short2.mp4",
+    "asset": "913571207",
+    "sha256": "02957222420ac877f74e9f2c9585037052423cc1283156bdc8cbef7c70242d1c",
+    "n": 2,
+    "duration": 16.7,
+    "title": "How Much Protein Do You Actually Need?"
+   }
+  ],
   "long": {
    "file": "20261221-034500-bo-how-to-help-your-body-recover-faster-long.mp4",
    "asset": "913467449",
@@ -53,7 +72,34 @@
     "url": "https://www.cochrane.org/CD004577"
    }
   ],
-  "shorts": [],
+  "shorts": [
+   {
+    "n": 1,
+    "yt": {
+     "title": "Sore Muscles? Massage vs Stretching",
+     "hook_line": "Sore after training? Here's what research says helps, and what barely does.",
+     "hashtags": [
+      "#Shorts",
+      "#recovery",
+      "#fitness"
+     ],
+     "playlist": "What Happens If..."
+    }
+   },
+   {
+    "n": 2,
+    "yt": {
+     "title": "How Much Protein Do You Actually Need?",
+     "hook_line": "How much protein helps muscle gains, according to a review of 49 trials.",
+     "hashtags": [
+      "#Shorts",
+      "#protein",
+      "#gym"
+     ],
+     "playlist": "What Happens If..."
+    }
+   }
+  ],
   "chapters": [],
   "yt": {
    "title": "How to Help Your Body Recover Faster (Part 2)",
@@ -122,7 +168,10 @@
  "qa": {
   "checked": "2026-12-21T01:14:22+00:00",
   "long": [],
-  "shorts": {},
+  "shorts": {
+   "1": [],
+   "2": []
+  },
   "thumbnail": [],
   "metadata": [],
   "blocked": [],
@@ -153,7 +202,7 @@
   "[2026-12-21T02:09:40+00:00] owner: publish now, not tomorrow",
   "[2026-12-21T02:11:57+00:00] long video uploaded: https://youtu.be/pMIoKvAE7Ms (public)",
   "[2026-12-21T02:13:54+00:00] publishing verified: pMIoKvAE7Ms=public",
-  "[2026-12-21T02:13:54+00:00] job finished"
- ],
- "verify_tries": 2
+  "[2026-12-21T02:13:54+00:00] job finished",
+  "[2026-12-21T02:24:15+00:00] owner (2026-12-21): make Shorts from this video and publish them now; 2 Shorts cut from the video"
+ ]
 }
