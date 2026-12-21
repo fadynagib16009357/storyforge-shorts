@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-21T01:48:27+00:00
+Updated: 2026-12-21T01:50:46+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -16,7 +16,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 ## Topic jobs (long video + Shorts)
 
 - **How to help your body recover faster (part 2 of the gym addict video)** — waiting · publish · 90% — Scheduled: goes out Tue 16:00 UTC (a day after part 1)
-- **What happens if you become a gym addict (inside the body: damage, repair, no rest)** — waiting · verify · 97% — YouTube is still processing 1 video(s)
+- **What happens if you become a gym addict (inside the body: damage, repair, no rest)** — done · done · 100% — Finished
 - **How Chicago Raised Its Entire Downtown Streets Out of the Mud** — done · done · 100% — Finished — see the related-video step for each Short
 - **How the 1858 Great Stink Forced London to Re-engineer Its Entire Underworld** — done · done · 100% — Finished — see the related-video step for each Short
 - **Skinny arms and a soft belly (low muscle at a normal weight): why dieting does not fix it and what does** — waiting · publish · 100% — 2 Shorts already published today; the next one goes out Mon 14:00 UTC
@@ -26,5 +26,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-21T01:48:27+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-21T01:50:46+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

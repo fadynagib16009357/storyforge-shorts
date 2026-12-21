@@ -17,16 +17,18 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-21T01:14:22+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-21T01:14:22+00:00] hand-made video (owner request 2026-12-21: 'How your body actually works' format, the repair crew inside the muscle). Rendered outside the app at no cost; owner approved publishing.",
-  "[2026-12-21T01:48:24+00:00] long video uploaded: https://youtu.be/ayChyOVj2f0 (public)"
+  "[2026-12-21T01:48:24+00:00] long video uploaded: https://youtu.be/ayChyOVj2f0 (public)",
+  "[2026-12-21T01:50:46+00:00] publishing verified: ayChyOVj2f0=public",
+  "[2026-12-21T01:50:46+00:00] job finished"
  ],
  "assets": {
   "shorts": [],
@@ -50,11 +52,11 @@
    "comment_id": "UgyF5OnX1F_cbWYB6l94AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-21T01:50:31+00:00",
+ "updated": "2026-12-21T01:50:46+00:00",
  "plan": {
   "title": "What Happens If You Become a Gym Addict?",
   "logline": "Muscles grow while you rest; skip the rest and the damage wins.",
@@ -148,5 +150,5 @@
   "blocked": [],
   "passed": true
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
