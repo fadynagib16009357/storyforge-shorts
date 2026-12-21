@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-21T19:23:40+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "status": "waiting",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Paused: not enough time left in this run for Short 1. Continues automatically in the next run.",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -36,11 +36,12 @@
   "[2026-12-21T19:40:59+00:00] plan ready: 'The Invisible Danger Beneath the Brooklyn Bridge', 8 chapters, 74 scenes, 1422 words, 2 Shorts",
   "[2026-12-21T19:44:41+00:00] 61 images ready",
   "[2026-12-21T19:55:26+00:00] narration: 9.8 min at speed 1.00, 1422 timed words, voice en-US-AndrewNeural (edge)",
-  "[2026-12-21T20:03:17+00:00] long video rendered in 419s: 1920x1080, 9.8 min"
+  "[2026-12-21T20:03:17+00:00] long video rendered in 419s: 1920x1080, 9.8 min",
+  "[2026-12-21T20:03:23+00:00] thumbnail ready"
  ],
  "assets": {
   "shorts": [],
-  "work": "917646353",
+  "work": "917646800",
   "long": {
    "file": "20261221-192340-mo-auto-long.mp4",
    "asset": "917644703",
@@ -51,7 +52,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-21T20:03:21+00:00",
+ "updated": "2026-12-21T20:03:29+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Invisible Danger Beneath the East River",
@@ -1557,5 +1558,6 @@
    525.2,
    "Enduring Lessons"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261221-192340-mo-auto/thumb.jpg"
 }
