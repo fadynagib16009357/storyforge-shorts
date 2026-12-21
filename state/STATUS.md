@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-21T20:12:06+00:00
+Updated: 2026-12-21T20:14:23+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **How Caisson Disease Nearly Stopped the Brooklyn Bridge From Being Built** — waiting · verify · 97% — YouTube is still processing 3 video(s)
+- **How Caisson Disease Nearly Stopped the Brooklyn Bridge From Being Built** — done · done · 100% — Finished — see the related-video step for each Short
 - **Sore after the gym: should you train sore, ice bath or massage, and why soreness fades** — done · done · 100% — Finished — see the related-video step for each Short
 - **How to help your body recover faster (part 2 of the gym addict video)** — done · done · 100% — Finished — see the related-video step for each Short
 - **What happens if you become a gym addict (inside the body: damage, repair, no rest)** — done · done · 100% — Finished — see the related-video step for each Short
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-21T20:12:06+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-21T20:14:23+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
