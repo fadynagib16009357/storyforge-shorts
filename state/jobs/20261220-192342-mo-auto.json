@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-20T19:23:42+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/voB_7jGVVEM/edit → 'Related video' → choose “How Chicago Raised Its Entire Downtown Out of the Mud” (https://youtu.be/vbU4PH6GGgM) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/OQljVFVeJx8/edit → 'Related video' → choose “How Chicago Raised Its Entire Downtown Out of the Mud” (https://youtu.be/vbU4PH6GGgM) → Save."
+ ],
  "log": [
   "[2026-12-20T19:23:42+00:00] job created for money-mechanics: auto (history_docs, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-20T19:24:18+00:00] topic chosen automatically: How Chicago Raised Its Entire Downtown Streets Out of the Mud",
@@ -38,7 +41,13 @@
   "[2026-12-21T01:39:54+00:00] long video rendered in 698s: 1920x1080, 9.5 min",
   "[2026-12-21T01:40:01+00:00] thumbnail ready",
   "[2026-12-21T01:43:21+00:00] Short 1 rendered: 40.7s — The Garlic Swamp That Built an Empire",
-  "[2026-12-21T01:45:31+00:00] Short 2 rendered: 39.4s — The 1830 Map That Trapped Chicago in Mud"
+  "[2026-12-21T01:45:31+00:00] Short 2 rendered: 39.4s — The 1830 Map That Trapped Chicago in Mud",
+  "[2026-12-21T01:45:38+00:00] quality checks passed",
+  "[2026-12-21T01:45:44+00:00] long video uploaded: https://youtu.be/vbU4PH6GGgM (public)",
+  "[2026-12-21T01:45:51+00:00] Short 1 uploaded: https://youtube.com/shorts/voB_7jGVVEM (public). Related video: manual_required",
+  "[2026-12-21T01:45:51+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/voB_7jGVVEM/edit → 'Related video' → choose “How Chicago Raised Its Entire Downtown Out of the Mud” (https://youtu.be/vbU4PH6GGgM) → Save.",
+  "[2026-12-21T01:45:55+00:00] Short 2 uploaded: https://youtube.com/shorts/OQljVFVeJx8 (public). Related video: manual_required",
+  "[2026-12-21T01:45:55+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/OQljVFVeJx8/edit → 'Related video' → choose “How Chicago Raised Its Entire Downtown Out of the Mud” (https://youtu.be/vbU4PH6GGgM) → Save."
  ],
  "assets": {
   "shorts": [
@@ -59,7 +68,7 @@
     "title": "The 1830 Map That Trapped Chicago in Mud"
    }
   ],
-  "work": "913442004",
+  "work": "913462039",
   "long": {
    "file": "20261220-192342-mo-auto-long.mp4",
    "asset": "913440039",
@@ -68,9 +77,66 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "voB_7jGVVEM",
+    "url": "https://youtube.com/shorts/voB_7jGVVEM",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T01:45:51+00:00",
+    "title": "The Garlic Swamp That Built an Empire",
+    "related": {
+     "status": "manual_required",
+     "short_id": "voB_7jGVVEM",
+     "long_id": "vbU4PH6GGgM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/voB_7jGVVEM/edit → 'Related video' → choose “How Chicago Raised Its Entire Downtown Out of the Mud” (https://youtu.be/vbU4PH6GGgM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Turning Points",
+    "comment_id": "Ugxn1u6bcLZhIjYbv454AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "OQljVFVeJx8",
+    "url": "https://youtube.com/shorts/OQljVFVeJx8",
+    "privacy": "public",
+    "uploaded_at": "2026-12-21T01:45:54+00:00",
+    "title": "The 1830 Map That Trapped Chicago in Mud",
+    "related": {
+     "status": "manual_required",
+     "short_id": "OQljVFVeJx8",
+     "long_id": "vbU4PH6GGgM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/OQljVFVeJx8/edit → 'Related video' → choose “How Chicago Raised Its Entire Downtown Out of the Mud” (https://youtu.be/vbU4PH6GGgM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Turning Points",
+    "comment_id": "UgzKfjkhjbUIljklWi14AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "vbU4PH6GGgM",
+   "url": "https://youtu.be/vbU4PH6GGgM",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-21T01:45:44+00:00",
+   "thumbnail": "set",
+   "playlist": "Turning Points",
+   "comment_id": "Ugyt2uHlYrWguP75SLt4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-21T01:45:31+00:00",
+ "updated": "2026-12-21T01:45:55+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Mud City Myth: How Chicago Really Raised Its Streets",
@@ -1559,5 +1625,69 @@
    "A Metropolis Built Upward"
   ]
  ],
- "thumb_path": "state/jobs/20261220-192342-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261220-192342-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-21T01:45:37+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261220-192342-mo-auto-long.mp4",
+   "title": "How Chicago Raised Its Entire Downtown Out of the Mud",
+   "description": "In the mid-19th century, Chicago faced a public health crisis as raw sewage and rain turned unpaved streets into a sinking quagmire. Discover the radical engineering campaign that physically jacked up entire downtown blocks, hotels, and sidewalks to install America's first comprehensive sewer system. Learn why the city wasn't an accident of foolish speculators, but a deliberate transformation into a modern metropolis.\n\nChapters\n00:00 The Sunken City Myth\n01:52 Trading Post to Mud Basin\n03:49 The Dismal Swamp Reality\n05:44 The Elevation Compromise\n07:52 A Metropolis Built Upward\n\nSources\n• Wikipedia: History of Chicago — https://en.wikipedia.org/wiki/History_of_Chicago\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Pictures are AI-generated reconstructions, not historical photos. Facts and figures come from the sources listed above.\n\n#ChicagoHistory #CivilEngineering #AmericanHistory",
+   "tags": "chicago street raising, raising of chicago, chicago history documentary, 19th century engineering, chicago mud city, ellis chesbrough, historic civil engineering, chicago sewers history, how chicago raised its streets, american urban history, history, history documentary, history mysteries, historical disasters, unsolved mysteries, ancient history, history explained, what really happened",
+   "thumbnail": "state/jobs/20261220-192342-mo-auto/thumb.jpg",
+   "titles": [
+    "How Chicago Raised Its Entire Downtown Out of the Mud",
+    "The Forgotten Engineering Feat That Saved Chicago",
+    "Why 19th-Century Chicago Had to Lift Its Own Streets"
+   ],
+   "pinned_comment": "Would you have supported raising entire city blocks while businesses remained open inside, or would you have started over somewhere else? Let us know your thoughts below.",
+   "playlist": "Turning Points"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261220-192342-mo-auto-short1.mp4",
+    "title": "The Garlic Swamp That Built an Empire",
+    "description": "Chicago was named after smelly wild swamp garlic.\n\n▶ Full video: How Chicago Raised Its Entire Downtown Out of the Mud\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos. Source: Wikipedia: History of Chicago\n\n#Shorts #ChicagoHistory #Geography #HistoryMysteries",
+    "titles": [
+     "The Garlic Swamp That Built an Empire",
+     "Why Chicago Was Built in a Stinking Swamp",
+     "The Wild Garlic Bog That Became Chicago"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Chicago Raised Its Entire Downtown Out of the Mud”."
+   },
+   {
+    "n": 2,
+    "file": "20261220-192342-mo-auto-short2.mp4",
+    "title": "The 1830 Map That Trapped Chicago in Mud",
+    "description": "In 1830, fewer than 100 people lived here—yet they drew a grid across a swamp.\n\n▶ Full video: How Chicago Raised Its Entire Downtown Out of the Mud\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos. Source: Wikipedia: History of Chicago\n\n#Shorts #ChicagoHistory #UrbanPlanning #HistoryFacts",
+    "titles": [
+     "The 1830 Map That Trapped Chicago in Mud",
+     "Why Chicago Built a City on Top of a Swamp",
+     "The Fatal Flaw in Chicago's First City Map"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Chicago Raised Its Entire Downtown Out of the Mud”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }

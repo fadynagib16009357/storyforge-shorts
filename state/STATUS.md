@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-20T22:31:44+00:00
+Updated: 2026-12-21T01:45:55+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -15,16 +15,16 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **How Chicago Raised Its Entire Downtown Streets Out of the Mud** — waiting · narrate · 45% — Waiting for the free Edge voice quota (resets 2026-12-20 23:31 UTC)
+- **What happens if you become a gym addict (inside the body: damage, repair, no rest)** — queued · publish · 90% — Publishing as public
+- **How Chicago Raised Its Entire Downtown Streets Out of the Mud** — waiting · verify · 97% — YouTube is still processing 3 video(s)
 - **How the 1858 Great Stink Forced London to Re-engineer Its Entire Underworld** — done · done · 100% — Finished — see the related-video step for each Short
 - **Skinny arms and a soft belly (low muscle at a normal weight): why dieting does not fix it and what does** — waiting · publish · 100% — 2 Shorts already published today; the next one goes out Mon 14:00 UTC
 - **How your shoulder works: the 3 parts of the deltoid and 4 moves to train all of it** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Mon 14:00 UTC
 - **How the Boston Molasses Flood Crushed an Entire Neighborhood** — done · done · 100% — Finished — see the related-video step for each Short
 - **Why prisoners get so strong without a gym** — waiting · publish · 94% — 2 Shorts already published today; the next one goes out Mon 14:00 UTC
 - **How to build incredible stamina** — done · done · 100% — Finished — see the related-video step for each Short
-- **How to go from 0 to 30 push-ups** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Mon 14:00 UTC
 
 ## Last run log
 ```
-[2026-12-20T22:31:44+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-21T01:45:55+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
