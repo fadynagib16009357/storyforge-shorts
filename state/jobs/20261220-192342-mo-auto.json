@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-20T19:23:42+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 9.5-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -34,16 +34,23 @@
   "[2026-12-20T22:25:42+00:00] restored saved work files from the previous run",
   "[2026-12-20T22:31:37+00:00] Waiting for the free Edge voice quota (resets 2026-12-20 23:31 UTC)",
   "[2026-12-21T01:16:21+00:00] restored saved work files from the previous run",
-  "[2026-12-21T01:26:47+00:00] narration: 9.5 min at speed 1.00, 1320 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-21T01:26:47+00:00] narration: 9.5 min at speed 1.00, 1320 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-21T01:39:54+00:00] long video rendered in 698s: 1920x1080, 9.5 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "913396768"
+  "work": "913442004",
+  "long": {
+   "file": "20261220-192342-mo-auto-long.mp4",
+   "asset": "913440039",
+   "sha256": "e90ba5e47b1330c2448741870dcc584f3bdbd29bdca6fd0dd43b6734e452effd",
+   "duration": 570.5
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-21T01:28:16+00:00",
+ "updated": "2026-12-21T01:39:59+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Mud City Myth: How Chicago Really Raised Its Streets",
@@ -1509,5 +1516,27 @@
    75
   ]
  },
- "tts_engine": "edge"
+ "tts_engine": "edge",
+ "chapters": [
+  [
+   0.0,
+   "The Sunken City Myth"
+  ],
+  [
+   112.5,
+   "Trading Post to Mud Basin"
+  ],
+  [
+   229.5,
+   "The Dismal Swamp Reality"
+  ],
+  [
+   344.8,
+   "The Elevation Compromise"
+  ],
+  [
+   472.2,
+   "A Metropolis Built Upward"
+  ]
+ ]
 }
