@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T01:47:57+00:00",
+ "updated": "2026-12-21T01:48:27+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
    "channel_id": "UCtiIRJT_o16Gx9X5DYckWfw",
-   "connected": false,
+   "connected": true,
    "schedule": {
     "long_weekdays": [
      0,
@@ -38,7 +38,7 @@
   "money-mechanics": {
    "name": "History Decoded",
    "channel_id": "UCqzlj0m_r7MSnxF4XdxbqmQ",
-   "connected": false,
+   "connected": true,
    "schedule": {
     "long_weekdays": [
      0,
@@ -66,7 +66,7 @@
   "body-decoded": {
    "name": "Body Decoded",
    "channel_id": "UCuty1aIp9Mz7zwmKala7OUQ",
-   "connected": false,
+   "connected": true,
    "schedule": {
     "long_weekdays": [
      0,
@@ -136,17 +136,30 @@
    "profile": "fitness",
    "channel": "body-decoded",
    "title": "What Happens If You Become a Gym Addict?",
-   "status": "queued",
-   "stage": "publish",
-   "progress": 90,
-   "detail": "Publishing as public",
+   "status": "waiting",
+   "stage": "verify",
+   "progress": 97,
+   "detail": "YouTube is still processing 1 video(s)",
    "created": "2026-12-21T01:14:22+00:00",
-   "updated": "2026-12-21T01:14:22+00:00",
+   "updated": "2026-12-21T01:48:27+00:00",
    "publish": "public",
    "shorts": 0,
    "long_minutes": 2,
    "thumb": "state/jobs/20261221-031500-bo-what-happens-if-you-become-a-gym-addict/thumb.jpg",
-   "long": null,
+   "long": {
+    "video_id": "ayChyOVj2f0",
+    "url": "https://youtu.be/ayChyOVj2f0",
+    "privacy": "public",
+    "requested": "public",
+    "uploaded_at": "2026-12-21T01:48:24+00:00",
+    "thumbnail": "set",
+    "playlist": "What Happens If...",
+    "comment_id": "UgyF5OnX1F_cbWYB6l94AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "captions": "skipped to save YouTube quota (burned-in captions)",
+    "upload_status": "uploaded",
+    "views": 0
+   },
    "short_videos": [],
    "files": {
     "long": "20261221-031500-bo-what-happens-if-you-become-a-gym-addict-long.mp4",
@@ -171,12 +184,12 @@
    "profile": "history_docs",
    "channel": "money-mechanics",
    "title": "How Chicago Raised Its Entire Downtown Out of the Mud",
-   "status": "running",
-   "stage": "verify",
-   "progress": 97,
-   "detail": "YouTube is still processing 3 video(s)",
+   "status": "done",
+   "stage": "done",
+   "progress": 100,
+   "detail": "Finished — see the related-video step for each Short",
    "created": "2026-12-20T19:23:42+00:00",
-   "updated": "2026-12-21T01:47:57+00:00",
+   "updated": "2026-12-21T01:48:18+00:00",
    "publish": "auto",
    "shorts": 2,
    "long_minutes": 10,
@@ -192,7 +205,7 @@
     "comment_id": "Ugyt2uHlYrWguP75SLt4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
     "captions": "skipped to save YouTube quota (burned-in captions)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0
    },
    "short_videos": [
@@ -213,9 +226,9 @@
      "playlist": "Turning Points",
      "comment_id": "Ugxn1u6bcLZhIjYbv454AaABAg",
      "pin": "posted; pin it in Studio (the API can't pin)",
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     },
     {
      "n": 2,
@@ -234,9 +247,9 @@
      "playlist": "Turning Points",
      "comment_id": "UgzKfjkhjbUIljklWi14AaABAg",
      "pin": "posted; pin it in Studio (the API can't pin)",
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     }
    ],
    "files": {
@@ -263,7 +276,48 @@
     "blocked": [],
     "passed": true
    },
-   "upload_kit": null
+   "upload_kit": {
+    "long": {
+     "file": "20261220-192342-mo-auto-long.mp4",
+     "title": "How Chicago Raised Its Entire Downtown Out of the Mud",
+     "description": "In the mid-19th century, Chicago faced a public health crisis as raw sewage and rain turned unpaved streets into a sinking quagmire. Discover the radical engineering campaign that physically jacked up entire downtown blocks, hotels, and sidewalks to install America's first comprehensive sewer system. Learn why the city wasn't an accident of foolish speculators, but a deliberate transformation into a modern metropolis.\n\nChapters\n00:00 The Sunken City Myth\n01:52 Trading Post to Mud Basin\n03:49 The Dismal Swamp Reality\n05:44 The Elevation Compromise\n07:52 A Metropolis Built Upward\n\nSources\n• Wikipedia: History of Chicago — https://en.wikipedia.org/wiki/History_of_Chicago\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Pictures are AI-generated reconstructions, not historical photos. Facts and figures come from the sources listed above.\n\n#ChicagoHistory #CivilEngineering #AmericanHistory",
+     "tags": "chicago street raising, raising of chicago, chicago history documentary, 19th century engineering, chicago mud city, ellis chesbrough, historic civil engineering, chicago sewers history, how chicago raised its streets, american urban history, history, history documentary, history mysteries, historical disasters, unsolved mysteries, ancient history, history explained, what really happened",
+     "thumbnail": "state/jobs/20261220-192342-mo-auto/thumb.jpg",
+     "titles": [
+      "How Chicago Raised Its Entire Downtown Out of the Mud",
+      "The Forgotten Engineering Feat That Saved Chicago",
+      "Why 19th-Century Chicago Had to Lift Its Own Streets"
+     ],
+     "pinned_comment": "Would you have supported raising entire city blocks while businesses remained open inside, or would you have started over somewhere else? Let us know your thoughts below.",
+     "playlist": "Turning Points"
+    },
+    "shorts": [
+     {
+      "n": 1,
+      "file": "20261220-192342-mo-auto-short1.mp4",
+      "title": "The Garlic Swamp That Built an Empire",
+      "description": "Chicago was named after smelly wild swamp garlic.\n\n▶ Full video: How Chicago Raised Its Entire Downtown Out of the Mud\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos. Source: Wikipedia: History of Chicago\n\n#Shorts #ChicagoHistory #Geography #HistoryMysteries",
+      "titles": [
+       "The Garlic Swamp That Built an Empire",
+       "Why Chicago Was Built in a Stinking Swamp",
+       "The Wild Garlic Bog That Became Chicago"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Chicago Raised Its Entire Downtown Out of the Mud”."
+     },
+     {
+      "n": 2,
+      "file": "20261220-192342-mo-auto-short2.mp4",
+      "title": "The 1830 Map That Trapped Chicago in Mud",
+      "description": "In 1830, fewer than 100 people lived here—yet they drew a grid across a swamp.\n\n▶ Full video: How Chicago Raised Its Entire Downtown Out of the Mud\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos. Source: Wikipedia: History of Chicago\n\n#Shorts #ChicagoHistory #UrbanPlanning #HistoryFacts",
+      "titles": [
+       "The 1830 Map That Trapped Chicago in Mud",
+       "Why Chicago Built a City on Top of a Swamp",
+       "The Fatal Flaw in Chicago's First City Map"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How Chicago Raised Its Entire Downtown Out of the Mud”."
+     }
+    ]
+   }
   },
   {
    "id": "20261219-192356-mo-auto",
