@@ -17,10 +17,10 @@
  "script": "used/20261222-overtraining-recovery.json",
  "also_upload": "",
  "created": "2026-12-22T11:14:25+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished",
  "attempts": {},
  "errors": [
   {
@@ -86,7 +86,9 @@
   "[2026-12-22T17:51:03+00:00] publish requested (public)",
   "[2026-12-22T17:51:05+00:00] restored saved work files from the previous run",
   "[2026-12-22T17:51:22+00:00] long video uploaded: https://youtu.be/5ORie_tcVq0 (public)",
-  "[2026-12-22T17:53:38+00:00] restored saved work files from the previous run"
+  "[2026-12-22T17:53:38+00:00] restored saved work files from the previous run",
+  "[2026-12-22T17:54:02+00:00] publishing verified: 5ORie_tcVq0=public",
+  "[2026-12-22T17:54:02+00:00] job finished"
  ],
  "assets": {
   "shorts": [],
@@ -111,11 +113,11 @@
    "comment_id": "UgyhGDC-Aw6jPI4I2I94AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-22T17:53:38+00:00",
+ "updated": "2026-12-22T17:54:02+00:00",
  "fal_spend_usd": 0.2388,
  "redo_narration": true,
  "tts_engine": "edge",
@@ -837,5 +839,5 @@
   },
   "shorts": []
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
