@@ -100,4 +100,4 @@ def test_channel_picks_chatterbox_for_english_lessons():
     job2 = jobs.create({"channel": "money-mechanics", "topic": "Pompeii"})
     s2 = {"edge_only": True}
     jobs._voice_engine(job2, s2, time.time() + 600)
-    assert "engine" not in s2  # History Decoded keeps its Edge voice
+    assert s2["engine"] == "chatterbox"  # owner 2026-12-23: every channel

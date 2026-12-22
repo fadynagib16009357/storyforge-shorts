@@ -49,7 +49,8 @@ CHANNELS = {
         "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 2, "shorts_per_day": 2},
         "playlists": True, "post_pinned_comment": True,
         # Edge voice only: if Edge can't be reached the video waits and retries, never the offline Piper voice
-        "edge_only": True,
+        # owner 2026-12-23: narrated by Chatterbox (no daily limit); the Edge voice only if Chatterbox can't run
+        "edge_only": True, "tts_engine": "chatterbox",
         # captions are burned in; save YouTube quota for uploads
         "upload_captions": False,
     },
@@ -66,7 +67,8 @@ CHANNELS = {
         # owner 2026-12-17 (evening): a new long video EVERY day, each with 2 Shorts, so 2 Shorts are released a day
         # (before: 3 long videos a week and no Shorts). No background music (sound effects stay), and the
         # Edge voice only: if Edge can't be reached the video waits and retries, never the offline Piper voice
-        "music": False, "edge_only": True,
+        # owner 2026-12-23: narrated by Chatterbox (no daily limit); the Edge voice only if Chatterbox can't run
+        "music": False, "edge_only": True, "tts_engine": "chatterbox",
         "playlists": True, "post_pinned_comment": True,
         # owner 2026-12-08: save YouTube quota (about 450 units a long video); captions are already burned in
         "upload_captions": False,
