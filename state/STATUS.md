@@ -1,16 +1,8 @@
 # StoryForge status
-Updated: 2026-12-22T01:31:02+00:00
+Updated: 2026-12-22T11:03:20+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
-- gemini:gemini-flash-latest paused until 2026-12-22T08:05:00+00:00 ({
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota,)
-- gemini:gemini-3.8-flash paused until 2026-12-22T08:05:00+00:00 ({
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota,)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -23,6 +15,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **Overtraining and Recovery: What Happens When You Train Too Much, and How to Recover Faster** — retrying · plan · 2% — 'plan' failed; retrying in the next run
 - **How Caisson Disease Nearly Stopped the Brooklyn Bridge From Being Built** — done · done · 100% — Finished — see the related-video step for each Short
 - **Sore after the gym: should you train sore, ice bath or massage, and why soreness fades** — done · done · 100% — Finished — see the related-video step for each Short
 - **How to help your body recover faster (part 2 of the gym addict video)** — done · done · 100% — Finished — see the related-video step for each Short
@@ -30,9 +23,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **How Chicago Raised Its Entire Downtown Streets Out of the Mud** — done · done · 100% — Finished — see the related-video step for each Short
 - **How the 1858 Great Stink Forced London to Re-engineer Its Entire Underworld** — done · done · 100% — Finished — see the related-video step for each Short
 - **Skinny arms and a soft belly (low muscle at a normal weight): why dieting does not fix it and what does** — waiting · publish · 92% — 2 Shorts already published today; the next one goes out Wed 14:00 UTC
-- **How your shoulder works: the 3 parts of the deltoid and 4 moves to train all of it** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-22T01:31:02+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-22T11:03:20+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
