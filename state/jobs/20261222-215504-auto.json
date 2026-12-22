@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-22T21:55:04+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 1",
  "attempts": {},
  "errors": [
   {
@@ -42,10 +42,21 @@
   "[2026-12-22T22:10:33+00:00] narrate failed (attempt 1/3): AttributeError(\"module 'storyforge.config' has no attribute 'WHISPER_ALIGN'\")",
   "[2026-12-22T22:14:17+00:00] restored saved work files from the previous run",
   "[2026-12-22T22:42:26+00:00] narration: 8.2 min at speed 0.90, 1302 timed words, voice en-US-AndrewNeural (chatterbox)",
-  "[2026-12-22T22:51:55+00:00] long video rendered in 505s: 1920x1080, 8.2 min"
+  "[2026-12-22T22:51:55+00:00] long video rendered in 505s: 1920x1080, 8.2 min",
+  "[2026-12-22T22:52:15+00:00] thumbnail ready",
+  "[2026-12-22T22:55:07+00:00] Short 1 rendered: 30.5s — Get On vs Get In: Stop Making This Mistake"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261222-215504-auto-short1.mp4",
+    "asset": "924400885",
+    "sha256": "4eb70bed5ba86b8a052818dcf46393da51820053b7d256727a1788fbe15aa421",
+    "n": 1,
+    "duration": 30.5,
+    "title": "Get On vs Get In: Stop Making This Mistake"
+   }
+  ],
   "work": "924386910",
   "long": {
    "file": "20261222-215504-auto-long.mp4",
@@ -57,7 +68,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T22:52:13+00:00",
+ "updated": "2026-12-22T22:55:07+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Natural Everyday English: 12 Real Phrasal Verbs in Context",
@@ -1443,5 +1454,6 @@
    414.6,
    "Review and Daily Challenge"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261222-215504-auto/thumb.jpg"
 }
