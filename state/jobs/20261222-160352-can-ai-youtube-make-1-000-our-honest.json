@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-22T16:03:52+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "status": "held",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,11 +31,13 @@
   "[2026-12-22T16:04:09+00:00] plan ready: 'Can AI + YouTube Make $1,000? Our Honest Numbers After a Month', 7 chapters, 29 scenes, 544 words, 0 Shorts",
   "[2026-12-22T16:04:56+00:00] 30 images ready",
   "[2026-12-22T16:06:57+00:00] narration: 3.8 min at speed 1.00, 544 timed words, voice en-US-AndrewNeural (piper)",
-  "[2026-12-22T16:10:53+00:00] long video rendered in 203s: 1920x1080, 3.8 min"
+  "[2026-12-22T16:10:53+00:00] long video rendered in 203s: 1920x1080, 3.8 min",
+  "[2026-12-22T16:10:59+00:00] thumbnail ready",
+  "[2026-12-22T16:11:03+00:00] quality checks passed"
  ],
  "assets": {
   "shorts": [],
-  "work": "922576077",
+  "work": "922576523",
   "long": {
    "file": "20261222-160352-can-ai-youtube-make-1-000-our-honest-long.mp4",
    "asset": "922575361",
@@ -46,7 +48,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T16:10:57+00:00",
+ "updated": "2026-12-22T16:11:03+00:00",
  "plan": {
   "title": "Can AI + YouTube Make $1,000? Our Honest Numbers After a Month",
   "logline": "We let AI run a YouTube channel for a month. The real numbers, the cost, and five rules that decide who earns and who doesn't.",
@@ -478,5 +480,41 @@
    210.2,
    "The real difference"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261222-160352-can-ai-youtube-make-1-000-our-honest/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-22T16:11:03+00:00",
+  "long": [],
+  "shorts": {},
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261222-160352-can-ai-youtube-make-1-000-our-honest-long.mp4",
+   "title": "Can AI + YouTube Make $1,000? Our Honest Numbers After a Month",
+   "description": "Can Claude and YouTube really make you $1,000? We let AI run a real YouTube channel for a month: the real numbers (views, subscribers, watch hours, cost), why posting more made it worse, what YouTube's rules say about AI and mass-produced videos, and five rules that decide who earns and who doesn't. Not financial advice; results depend on you. Visuals and voice are AI-generated.\n\nChapters\n00:00 Same AI, different results\n00:18 Rule 1: The money isn't on day one\n01:01 Rule 2: Volume is a trap\n01:39 Rule 3: AI does the work, you do the taste\n02:19 Rule 4: Copy formulas, not videos\n02:54 Rule 5: Do the math\n03:30 The real difference\n\nSources\n• YouTube Help: YouTube Partner Programme overview and eligibility — https://support.google.com/youtube/answer/72851?hl=en-GB\n• vidIQ: YouTube Monetization Requirements Are Changing in 2027 — https://vidiq.com/blog/post/youtube-partner-program-changes-2027/\n• MediaPost: YouTube doubles eligibility requirements for creators — https://www.mediapost.com/publications/article/417147/youtube-doubles-eligibility-requirements-for-creator\n• TechCrunch: YouTube clarifies policies around AI slop and upsetting videos — https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/\n• Tubefilter: YouTube inauthentic content monetization policy update — https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\n#makemoneyonline #youtubeautomation #ai",
+   "tags": "make money online, youtube automation, ai youtube channel, claude ai, make money with ai, youtube partner program, faceless youtube channel, youtube monetization 2027, ai side hustle, passive income, technology, tech explained",
+   "thumbnail": "state/jobs/20261222-160352-can-ai-youtube-make-1-000-our-honest/thumb.jpg",
+   "titles": [
+    "Can AI + YouTube Make $1,000? Our Honest Numbers After a Month",
+    "We Let AI Run a YouTube Channel. Here's What It Really Earned",
+    "AI YouTube Automation: 5 Rules Nobody Tells You"
+   ],
+   "pinned_comment": "Want us to share next month's numbers too? Tell us what you'd test.",
+   "playlist": "AI Autopilot Experiments"
+  },
+  "shorts": []
+ }
 }
