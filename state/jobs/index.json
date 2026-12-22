@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-22T19:47:15+00:00",
+ "updated": "2026-12-22T21:55:05+00:00",
  "channels": {
   "bible-chronicles": {
-   "name": "AI Autopilot",
+   "name": "English@studios",
    "channel_id": "UCtiIRJT_o16Gx9X5DYckWfw",
    "connected": true,
    "schedule": {
@@ -11,11 +11,13 @@
      1,
      2,
      3,
-     4
+     4,
+     5,
+     6
     ],
     "long_minutes": 10,
-    "shorts_per_long": 3,
-    "shorts_per_day": 3
+    "shorts_per_long": 2,
+    "shorts_per_day": 2
    },
    "settings": {
     "auto": false,
@@ -23,6 +25,7 @@
     "last": {}
    },
    "profiles": [
+    "english_lessons",
     "bible",
     "history",
     "science",
@@ -96,17 +99,44 @@
  },
  "jobs": [
   {
+   "id": "20261222-215504-auto",
+   "topic": "auto",
+   "profile": "english_lessons",
+   "channel": "bible-chronicles",
+   "title": null,
+   "status": "queued",
+   "stage": "plan",
+   "progress": 0,
+   "detail": "Waiting to start",
+   "created": "2026-12-22T21:55:04+00:00",
+   "updated": "2026-12-22T21:55:04+00:00",
+   "publish": "public",
+   "shorts": 2,
+   "long_minutes": 10,
+   "thumb": null,
+   "long": null,
+   "short_videos": [],
+   "files": {
+    "long": null,
+    "shorts": []
+   },
+   "errors": [],
+   "warnings": [],
+   "qa": null,
+   "upload_kit": null
+  },
+  {
    "id": "20261222-192425-mo-auto",
    "topic": "How the Thames Tunnel Conquered Underwater Mining Despite Repeated Catastrophic Floods",
    "profile": "history_docs",
    "channel": "money-mechanics",
    "title": "How the Brunels Conquered the Impossible Thames Tunnel",
-   "status": "waiting",
+   "status": "running",
    "stage": "narrate",
    "progress": 45,
    "detail": "Waiting for the free Edge voice quota (resets 2026-12-22 20:47 UTC)",
    "created": "2026-12-22T19:24:25+00:00",
-   "updated": "2026-12-22T19:47:13+00:00",
+   "updated": "2026-12-22T21:55:05+00:00",
    "publish": "auto",
    "shorts": 2,
    "long_minutes": 10,
