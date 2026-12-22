@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:07:48+00:00",
+ "updated": "2026-12-22T11:08:08+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "Bible Chronicles",
@@ -101,12 +101,12 @@
    "profile": "fitness",
    "channel": "body-decoded",
    "title": null,
-   "status": "running",
+   "status": "failed",
    "stage": "plan",
    "progress": 2,
-   "detail": "'plan' failed; retrying in the next run",
+   "detail": "Stopped at 'plan': Body Decoded only makes videos from scripts written for the picture library. Fix the cause and press Retry.",
    "created": "2026-12-22T11:03:03+00:00",
-   "updated": "2026-12-22T11:07:48+00:00",
+   "updated": "2026-12-22T11:08:08+00:00",
    "publish": "public",
    "shorts": 0,
    "long_minutes": 6,
@@ -127,6 +127,11 @@
      "at": "2026-12-22T11:05:28+00:00",
      "stage": "plan",
      "message": "plan failed (attempt 2/3): QualityRejected('Body Decoded only makes videos from scripts written for the picture library')"
+    },
+    {
+     "at": "2026-12-22T11:08:08+00:00",
+     "stage": "plan",
+     "message": "plan failed (attempt 3/3): QualityRejected('Body Decoded only makes videos from scripts written for the picture library')"
     }
    ],
    "warnings": [],

@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-22T11:05:28+00:00
+Updated: 2026-12-22T11:08:08+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -15,7 +15,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **Overtraining and Recovery: What Happens When You Train Too Much, and How to Recover Faster** — retrying · plan · 2% — 'plan' failed; retrying in the next run
+- **Overtraining and Recovery: What Happens When You Train Too Much, and How to Recover Faster** — failed · plan · 2% — Stopped at 'plan': Body Decoded only makes videos from scripts written for the picture library. Fix the cause and press Retry.
 - **How Caisson Disease Nearly Stopped the Brooklyn Bridge From Being Built** — done · done · 100% — Finished — see the related-video step for each Short
 - **Sore after the gym: should you train sore, ice bath or massage, and why soreness fades** — done · done · 100% — Finished — see the related-video step for each Short
 - **How to help your body recover faster (part 2 of the gym addict video)** — done · done · 100% — Finished — see the related-video step for each Short
@@ -26,5 +26,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-22T11:05:28+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-22T11:08:08+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
