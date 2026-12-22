@@ -4,6 +4,9 @@
 The owner said "you take too long to start the main video" (overtraining video: habit 1 started at ~1:52).
 - Long video: the hook is 2-3 lines (about 15 seconds), then item 1 of the list starts by 0:20. No intro chapter of
   background science before the list.
+- The FIRST line is a question or a surprising claim that makes the viewer curious about their own body (owner
+  2026-12-22), e.g. "What if training harder is the reason your muscles stopped growing?". Never a plain statement
+  of the topic. Same for the first line of every Short.
 - Background (how the body works, definitions, warnings) goes INSIDE the items it explains, in 1-2 lines, or near the end.
 - Check before saving: count the words before item 1; at about 160 words a minute, keep it under ~50 words.
 
