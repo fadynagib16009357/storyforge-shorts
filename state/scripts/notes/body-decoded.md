@@ -1,5 +1,12 @@
 # Owner notes: Body Decoded
 
+## GET TO THE LIST FAST (owner, 2026-12-22): wins over every section below
+The owner said "you take too long to start the main video" (overtraining video: habit 1 started at ~1:52).
+- Long video: the hook is 2-3 lines (about 15 seconds), then item 1 of the list starts by 0:20. No intro chapter of
+  background science before the list.
+- Background (how the body works, definitions, warnings) goes INSIDE the items it explains, in 1-2 lines, or near the end.
+- Check before saving: count the words before item 1; at about 160 words a minute, keep it under ~50 words.
+
 ## COPY THE WINNERS (owner, 2026-12-15): READ FIRST, this wins over every section below, the Growth reset included
 Why: the owner watched "Start Lifting Weights and This Happens to Your Body" (2026-12-14) and called it lame: a lecture
 of ~25 study numbers, no story, no takeaway. Owner's order: stop inventing our own style; copy what big gym channels do.
