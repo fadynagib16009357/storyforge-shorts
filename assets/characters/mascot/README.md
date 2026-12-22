@@ -150,6 +150,8 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 | skinny-before-after-wide.jpg | before and after side by side, 16:9, empty left side (thumbnail) (drawn with code) | body shape, muscle and food topics |
 
 <!-- new pictures are added below by storyforge/mascot.py -->
+| two-mascots-same-workout.jpg | two mascots side by side doing the same push-up on the floor, the left one muscular and confident, the right one skinny, | made automatically, 2026-12-22 |
+
 | mascot-repair-crew-arm.jpg | the skinny build asleep in bed, his upper arm muscle glowing green, three tiny mascots in yellow hard hats repairing the | made automatically, 2026-12-22 |
 | skinny-awake-in-bed-night.jpg | skinny build lying in bed at night wide awake, staring at the ceiling, tired eyes, dark bedroom, side view, no text | made automatically, 2026-12-22 |
 | skinny-massage-table.jpg | skinny build lying face down on a plain massage table, relaxed, a muscular mascot massaging his calf, side view, no text | made automatically, 2026-12-22 |
