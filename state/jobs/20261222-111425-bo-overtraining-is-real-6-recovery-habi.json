@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-22T11:14:25+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -60,16 +60,23 @@
   "[2026-12-22T16:38:17+00:00] Waiting for the free Edge voice quota (resets 2026-12-22 17:38 UTC)",
   "[2026-12-22T16:41:26+00:00] redo requested from narrate",
   "[2026-12-22T16:41:27+00:00] restored saved work files from the previous run",
-  "[2026-12-22T16:51:22+00:00] narration: 4.8 min at speed 0.90, 688 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-22T16:51:22+00:00] narration: 4.8 min at speed 0.90, 688 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-22T16:58:47+00:00] long video rendered in 426s: 1920x1080, 4.8 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "922770744"
+  "work": "922806008",
+  "long": {
+   "file": "20261222-111425-bo-overtraining-is-real-6-recovery-habi-long.mp4",
+   "asset": "922804817",
+   "sha256": "366319518d7f99ebfac5f452d28d8a6da43e34b62ad663ec71e97a1661b20f4f",
+   "duration": 289.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T16:51:27+00:00",
+ "updated": "2026-12-22T16:58:53+00:00",
  "fal_spend_usd": 0.2388,
  "redo_narration": true,
  "tts_engine": "edge",
@@ -729,5 +736,39 @@
    38,
    39
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "Muscles grow after the gym"
+  ],
+  [
+   25.0,
+   "Habit 1: Each muscle, twice a week"
+  ],
+  [
+   75.5,
+   "Habit 2: Feed the repair"
+  ],
+  [
+   113.2,
+   "Habit 3: The free one"
+  ],
+  [
+   148.3,
+   "Habit 4: Move on rest days"
+  ],
+  [
+   171.2,
+   "Habit 5: Massage beats the ice"
+  ],
+  [
+   199.8,
+   "Habit 6: Know when tired becomes overtraining"
+  ],
+  [
+   263.6,
+   "Rest is part of the plan"
+  ]
+ ]
 }
