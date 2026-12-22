@@ -150,6 +150,12 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 | skinny-before-after-wide.jpg | before and after side by side, 16:9, empty left side (thumbnail) (drawn with code) | body shape, muscle and food topics |
 
 <!-- new pictures are added below by storyforge/mascot.py -->
+| mascot-repair-crew-arm.jpg | the skinny build asleep in bed, his upper arm muscle glowing green, three tiny mascots in yellow hard hats repairing the | made automatically, 2026-12-22 |
+| skinny-awake-in-bed-night.jpg | skinny build lying in bed at night wide awake, staring at the ceiling, tired eyes, dark bedroom, side view, no text | made automatically, 2026-12-22 |
+| skinny-massage-table.jpg | skinny build lying face down on a plain massage table, relaxed, a muscular mascot massaging his calf, side view, no text | made automatically, 2026-12-22 |
+| skinny-foam-roller.jpg | skinny build rolling the back of his thigh on a plain foam roller on the floor, hands on the floor behind him, side view | made automatically, 2026-12-22 |
+| skinny-ice-bath.jpg | skinny build sitting in a plain tub of ice water up to the chest, ice cubes floating, shivering, side view, no text | made automatically, 2026-12-22 |
+
 | skinny-mirror-flexing.jpg | skinny build standing in front of a simple mirror flexing one arm and looking at his chest and shoulders, side view, no  | made automatically, 2026-12-18 |
 | skinny-pike-pushup.jpg | pike push-up, hips high, side view, front shoulder part blue (drawn with code; the first fal picture showed a normal push-up) | overhead press at home |
 | skinny-water-bottles.jpg | skinny build standing, holding one plain water bottle in each hand at his sides, front view, no labels on the bottles | made automatically, 2026-12-18 |
