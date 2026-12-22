@@ -114,6 +114,23 @@ jobs:
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q -r requirements.txt
 
+      - name: Cache Chatterbox voice
+        if: steps.plan.outputs.work == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/sf-chatterbox
+          key: sf-chatterbox-${{ runner.os }}-${{ hashFiles('requirements-chatterbox.txt') }}
+
+      - name: Install Chatterbox voice (own environment; the app uses the normal voice if this fails)
+        if: steps.plan.outputs.work == 'true'
+        continue-on-error: true
+        run: |
+          if [ ! -x ~/.cache/sf-chatterbox/bin/python ]; then
+            python -m venv ~/.cache/sf-chatterbox
+            ~/.cache/sf-chatterbox/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            ~/.cache/sf-chatterbox/bin/pip install -q -r requirements-chatterbox.txt
+          fi
+
       - name: Produce and publish
         if: steps.plan.outputs.work == 'true'
         run: python -m storyforge run --budget 45

@@ -29,6 +29,9 @@ CHANNELS = {
         "niche_since": "2026-12-22",
         "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 2, "shorts_per_day": 4,
                      "long_per_day": 2},
+        # owner 2026-12-23: English lessons are voiced by Chatterbox Turbo (free, no daily quota), with Whisper
+        # timing the captions; if Chatterbox can't run, the Edge voice is used and never the Arabic Piper voice
+        "tts_engine": "chatterbox", "edge_only": True,
         "playlists": False, "post_pinned_comment": False,
         # owner 2026-12-08: Bible Chronicles is Bible-only again; no copies of other channels' videos (also_upload)
         "accept_copies": False,

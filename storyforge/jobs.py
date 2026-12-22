@@ -1018,6 +1018,17 @@ def _chan(job, key, default=None):
     return channels.get(job.get("channel")).get(key, default)
 
 
+def _voice_engine(job, story, deadline):
+    """Pick the narration engine for this job: a cloud fallback the job already switched to, or Chatterbox for a
+    channel whose "tts_engine" is "chatterbox" (English only; a job that already fell back keeps its normal voice)."""
+    if job.get("tts_engine") in ("piper", "gcloud", "azure") and not story["edge_only"]:
+        story["engine"] = job["tts_engine"]
+    elif (_chan(job, "tts_engine") == "chatterbox" and config.CHATTERBOX and not lang.is_ar(job)
+          and job.get("tts_engine") in (None, "", "chatterbox")):
+        story["engine"] = "chatterbox"
+        story["_cbx"] = {"cache_dir": str(work_dir(job) / "tts_cache"), "deadline": deadline}
+
+
 def _narrate_fit(story, lo, hi, target, max_speed=1.15):
     from . import tts
     from .errors import in_hours
@@ -1025,6 +1036,8 @@ def _narrate_fit(story, lo, hi, target, max_speed=1.15):
     for _ in range(5):
         try:
             nar = tts.narrate(story, speed)
+        except tts.OutOfTime as e:  # Chatterbox: finished lines are cached in the work folder for the next run
+            raise Deadline(str(e))
         except tts.EdgeUnavailable as e:
             if not story.get("edge_only"):
                 raise
@@ -1032,6 +1045,8 @@ def _narrate_fit(story, lo, hi, target, max_speed=1.15):
             raise QuotaExhausted("Edge voice", in_hours(1), str(e)[:200])
         if nar.get("engine") in ("piper", "gcloud") and story.get("engine") != nar["engine"]:
             story["engine"] = nar["engine"]  # a cloud voice failed: keep the voice that worked for the next attempt
+        if story.get("engine") == "chatterbox" and nar.get("engine") != "chatterbox":
+            story["engine"] = nar["engine"]  # Chatterbox failed: the rest of this job keeps the normal voice
         total = nar["duration"] + 1.6
         if total > hi and speed < max_speed:
             speed = min(max_speed, speed * total / target)
@@ -1060,8 +1075,7 @@ def stage_narrate(job, deadline):
             scenes.append(s2)
     story = {"scenes": scenes, "voice": plan["voice"], "variety": voice_variety(job),
              "edge_only": bool(_chan(job, "edge_only"))}
-    if job.get("tts_engine") in ("piper", "gcloud", "azure") and not story["edge_only"]:
-        story["engine"] = job["tts_engine"]
+    _voice_engine(job, story, deadline)
     tmin = job["long_minutes"] * 60
     nar, total, speed = _narrate_fit(story, tmin * 0.75, tmin * 1.25, tmin)
     from .planner import _words
@@ -1195,13 +1209,14 @@ def stage_shorts(job, deadline):
                  "scripture_tag": plan.get("scripture_tag", "WEB"), "variety": voice_variety(job),
                  "edge_only": bool(_chan(job, "edge_only"))}
         story["_img_map"] = [uniq[str(p)] for p in paths]
-        if job.get("tts_engine") in ("piper", "gcloud", "azure") and not story["edge_only"]:  # same voice as the long video
-            story["engine"] = job["tts_engine"]
+        _voice_engine(job, story, deadline)  # same voice as the long video
         max_speed = 1.3 if lang.is_ar(job) else 1.15  # Arabic voices read slowly; a little faster still sounds natural
         while True:
             nar, total, _speed = _narrate_fit(story, config.SHORT_MIN_SECONDS + 3, lmax - 2, min(lmax - 5, 52.0), max_speed)
             if nar.get("engine") in ("piper", "gcloud") and story.get("engine") != nar["engine"]:
                 job["tts_engine"] = story["engine"] = nar["engine"]  # keep every Short of this job on the same voice
+            if nar.get("engine") and not job.get("tts_engine"):
+                job["tts_engine"] = nar["engine"]  # Shorts-only job: its other Shorts use the same voice
             if total <= lmax - 0.3:
                 break
             # still too long: drop one middle "build" scene (never the hook, the twist or the ending) and try again
