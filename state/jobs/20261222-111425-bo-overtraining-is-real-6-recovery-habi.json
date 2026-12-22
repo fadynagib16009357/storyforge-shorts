@@ -18,10 +18,10 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-22T11:14:25+00:00",
- "status": "held",
- "stage": "publish",
- "progress": 90,
- "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
+ "status": "running",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -62,22 +62,17 @@
   "[2026-12-22T16:38:17+00:00] Waiting for the free Edge voice quota (resets 2026-12-22 17:38 UTC)",
   "[2026-12-22T16:41:26+00:00] redo requested from narrate",
   "[2026-12-22T16:41:27+00:00] restored saved work files from the previous run",
-  "[2026-12-22T17:01:00+00:00] could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/922708716); missing files will be regenerated"
+  "[2026-12-22T17:01:00+00:00] could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/922708716); missing files will be regenerated",
+  "[2026-12-22T17:02:50+00:00] narration: 4.8 min at speed 0.90, 688 timed words, voice en-US-AndrewNeural (edge)"
  ],
  "assets": {
   "shorts": [],
-  "work": "922806577",
-  "long": {
-   "file": "20261222-111425-bo-overtraining-is-real-6-recovery-habi-long.mp4",
-   "asset": "922804817",
-   "sha256": "366319518d7f99ebfac5f452d28d8a6da43e34b62ad663ec71e97a1661b20f4f",
-   "duration": 289.9
-  }
+  "work": "922825482"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T17:01:00+00:00",
+ "updated": "2026-12-22T17:02:55+00:00",
  "fal_spend_usd": 0.2388,
  "redo_narration": true,
  "tts_engine": "edge",
@@ -737,66 +732,5 @@
    38,
    39
   ]
- },
- "chapters": [
-  [
-   0.0,
-   "Muscles grow after the gym"
-  ],
-  [
-   25.0,
-   "Habit 1: Each muscle, twice a week"
-  ],
-  [
-   75.5,
-   "Habit 2: Feed the repair"
-  ],
-  [
-   113.2,
-   "Habit 3: The free one"
-  ],
-  [
-   148.3,
-   "Habit 4: Move on rest days"
-  ],
-  [
-   171.2,
-   "Habit 5: Massage beats the ice"
-  ],
-  [
-   199.8,
-   "Habit 6: Know when tired becomes overtraining"
-  ],
-  [
-   263.6,
-   "Rest is part of the plan"
-  ]
- ],
- "thumb_path": "state/jobs/20261222-111425-bo-overtraining-is-real-6-recovery-habi/thumb.jpg",
- "qa": {
-  "checked": "2026-12-22T16:59:04+00:00",
-  "long": [],
-  "shorts": {},
-  "thumbnail": [],
-  "metadata": [],
-  "blocked": [],
-  "passed": true
- },
- "upload_kit": {
-  "long": {
-   "file": "20261222-111425-bo-overtraining-is-real-6-recovery-habi-long.mp4",
-   "title": "Overtraining Is Real: 6 Recovery Habits That Grow More Muscle",
-   "description": "Your muscles don't grow in the gym; they grow while you recover. What overtraining really is (and how it differs from being tired), plus six recovery habits backed by research: train each muscle about twice a week, enough protein, sleep, easy movement on rest days, massage over ice, and an easier week when you need it. Results depend on the person. Educational only, not medical advice. Visuals and voice are AI-generated.\n\nChapters\n00:00 Muscles grow after the gym\n00:25 Habit 1: Each muscle, twice a week\n01:15 Habit 2: Feed the repair\n01:53 Habit 3: The free one\n02:28 Habit 4: Move on rest days\n02:51 Habit 5: Massage beats the ice\n03:19 Habit 6: Know when tired becomes overtraining\n04:23 Rest is part of the plan\n\nSources\n• MacDougall et al. 1995: Time course for elevated muscle protein synthesis after heavy resistance exercise (Can J Appl Physiol) — https://pubmed.ncbi.nlm.nih.gov/8563679/\n• Meeusen et al. 2013: Prevention, diagnosis and treatment of the overtraining syndrome, ECSS/ACSM joint consensus statement — https://pubmed.ncbi.nlm.nih.gov/23247672/\n• Schoenfeld, Ogborn & Krieger 2016: Effects of resistance training frequency on muscle hypertrophy (Sports Med) — https://pubmed.ncbi.nlm.nih.gov/27102172/\n• Morton et al. 2018: Protein supplementation and resistance training gains, meta-analysis (Br J Sports Med) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5867436/\n• Lamon et al. 2021: Acute sleep deprivation and skeletal muscle protein synthesis (Physiol Rep) — https://pmc.ncbi.nlm.nih.gov/articles/PMC7785053\n• Dupuy et al. 2018: Choosing post-exercise recovery techniques, systematic review with meta-analysis (Front Physiol) — https://pmc.ncbi.nlm.nih.gov/articles/PMC5932411\n• Roberts et al. 2015: Post-exercise cold water immersion attenuates adaptations to strength training (J Physiol) — https://pubmed.ncbi.nlm.nih.gov/26174323/\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#recovery #overtraining #musclegrowth",
-   "tags": "overtraining, muscle recovery, how to recover faster, rest days, recovery after workout, sleep and muscle growth, protein for muscle, massage vs ice bath, overtraining syndrome, build muscle, fitness, workout, human body, exercise science, muscle, anatomy, health",
-   "thumbnail": "state/jobs/20261222-111425-bo-overtraining-is-real-6-recovery-habi/thumb.jpg",
-   "titles": [
-    "Overtraining Is Real: 6 Recovery Habits That Grow More Muscle",
-    "THESE 6 Recovery Habits Build More Muscle Than Training Harder",
-    "Train Every Day? What Overtraining Does to Your Muscles"
-   ],
-   "pinned_comment": "Which habit do you skip the most: rest days, protein, sleep, easy movement, massage, or the easy week? Tell us below.",
-   "playlist": "Muscle Science"
-  },
-  "shorts": []
  }
 }
