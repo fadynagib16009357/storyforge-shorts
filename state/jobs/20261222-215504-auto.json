@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-22T21:55:04+00:00",
  "status": "waiting",
- "stage": "publish",
- "progress": 90,
- "detail": "Paused: not enough time left in this run for uploading long. Continues automatically in the next run.",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 2 video(s)",
  "attempts": {},
  "errors": [
   {
@@ -31,7 +31,8 @@
   }
  ],
  "warnings": [
-  "Short 2 skipped: 61 words / 7 scenes"
+  "Short 2 skipped: 61 words / 7 scenes",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/gICNCk795Lc/edit → 'Related video' → choose “12 Everyday Phrasal Verbs to Sound Like a Native” (https://youtu.be/vw4zat8Z9fk) → Save."
  ],
  "log": [
   "[2026-12-22T21:55:04+00:00] job created for bible-chronicles: auto (english_lessons, 10 long min, 2 Shorts, publish=public)",
@@ -45,7 +46,11 @@
   "[2026-12-22T22:51:55+00:00] long video rendered in 505s: 1920x1080, 8.2 min",
   "[2026-12-22T22:52:15+00:00] thumbnail ready",
   "[2026-12-22T22:55:07+00:00] Short 1 rendered: 30.5s — Get On vs Get In: Stop Making This Mistake",
-  "[2026-12-22T22:55:16+00:00] quality checks passed"
+  "[2026-12-22T22:55:16+00:00] quality checks passed",
+  "[2026-12-22T23:55:28+00:00] restored saved work files from the previous run",
+  "[2026-12-22T23:55:33+00:00] long video uploaded: https://youtu.be/vw4zat8Z9fk (public)",
+  "[2026-12-22T23:55:38+00:00] Short 1 uploaded: https://youtube.com/shorts/gICNCk795Lc (public). Related video: manual_required",
+  "[2026-12-22T23:55:38+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/gICNCk795Lc/edit → 'Related video' → choose “12 Everyday Phrasal Verbs to Sound Like a Native” (https://youtu.be/vw4zat8Z9fk) → Save."
  ],
  "assets": {
   "shorts": [
@@ -67,9 +72,38 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "gICNCk795Lc",
+    "url": "https://youtube.com/shorts/gICNCk795Lc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-22T23:55:38+00:00",
+    "title": "Get On vs Get In: Stop Making This Mistake",
+    "related": {
+     "status": "manual_required",
+     "short_id": "gICNCk795Lc",
+     "long_id": "vw4zat8Z9fk",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/gICNCk795Lc/edit → 'Related video' → choose “12 Everyday Phrasal Verbs to Sound Like a Native” (https://youtu.be/vw4zat8Z9fk) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "vw4zat8Z9fk",
+   "url": "https://youtu.be/vw4zat8Z9fk",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-22T23:55:33+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-22T22:55:26+00:00",
+ "updated": "2026-12-22T23:55:38+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Natural Everyday English: 12 Real Phrasal Verbs in Context",
@@ -1506,5 +1540,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “12 Everyday Phrasal Verbs to Sound Like a Native”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }

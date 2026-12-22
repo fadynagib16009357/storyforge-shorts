@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T19:24:25+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -49,7 +49,9 @@
   "[2026-12-22T23:52:20+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7b2bw7WrZbc/edit → 'Related video' → choose “How the Brunels Conquered the Impossible Thames Tunnel” (https://youtu.be/uiX67KMsuNk) → Save.",
   "[2026-12-22T23:52:24+00:00] Short 2 uploaded: https://youtube.com/shorts/uEZu2amodgc (public). Related video: manual_required",
   "[2026-12-22T23:52:24+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/uEZu2amodgc/edit → 'Related video' → choose “How the Brunels Conquered the Impossible Thames Tunnel” (https://youtu.be/uiX67KMsuNk) → Save.",
-  "[2026-12-22T23:55:14+00:00] restored saved work files from the previous run"
+  "[2026-12-22T23:55:14+00:00] restored saved work files from the previous run",
+  "[2026-12-22T23:55:26+00:00] publishing verified: uiX67KMsuNk=public, 7b2bw7WrZbc=public, uEZu2amodgc=public",
+  "[2026-12-22T23:55:27+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -97,9 +99,9 @@
     "playlist": "Turning Points",
     "comment_id": "UgyMpHNQvO-QToEC8ZF4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -118,9 +120,9 @@
     "playlist": "Turning Points",
     "comment_id": "Ugwr9Hbn5X2nJcj1JqB4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -134,11 +136,11 @@
    "comment_id": "UgzRu5dJUke5Zfzt_8d4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-22T23:55:14+00:00",
+ "updated": "2026-12-22T23:55:27+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Impossible River: How the Thames Tunnel Defied the Abyss",
@@ -1643,5 +1645,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
