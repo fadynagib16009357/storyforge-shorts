@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T17:09:47+00:00",
+ "updated": "2026-12-22T17:48:53+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "AI Autopilot",
    "channel_id": "UCtiIRJT_o16Gx9X5DYckWfw",
-   "connected": true,
+   "connected": false,
    "schedule": {
     "long_weekdays": [
      0,
@@ -38,7 +38,7 @@
   "money-mechanics": {
    "name": "History Decoded",
    "channel_id": "UCqzlj0m_r7MSnxF4XdxbqmQ",
-   "connected": true,
+   "connected": false,
    "schedule": {
     "long_weekdays": [
      0,
@@ -66,7 +66,7 @@
   "body-decoded": {
    "name": "Body Decoded",
    "channel_id": "UCuty1aIp9Mz7zwmKala7OUQ",
-   "connected": true,
+   "connected": false,
    "schedule": {
     "long_weekdays": [
      0,
@@ -185,20 +185,20 @@
    "profile": "fitness",
    "channel": "body-decoded",
    "title": "Overtraining Is Real: 6 Recovery Habits That Grow More Muscle",
-   "status": "failed",
-   "stage": "render_long",
-   "progress": 55,
-   "detail": "Stopped at 'render_long': [Errno 2] No such file or directory: '/home/runner/work/storyforge-shorts/storyforge-shorts/work/job-20261222-111425-bo-overtraining-is-real-6-recovery-habi/img/long_000.jpg'. Fix the cause and press Retry.",
+   "status": "queued",
+   "stage": "publish",
+   "progress": 90,
+   "detail": "Publishing as public",
    "created": "2026-12-22T11:14:25+00:00",
-   "updated": "2026-12-22T17:09:47+00:00",
-   "publish": "hold",
+   "updated": "2026-12-22T17:48:50+00:00",
+   "publish": "public",
    "shorts": 0,
    "long_minutes": 6,
-   "thumb": null,
+   "thumb": "state/jobs/20261222-111425-bo-overtraining-is-real-6-recovery-habi/thumb.jpg",
    "long": null,
    "short_videos": [],
    "files": {
-    "long": null,
+    "long": "20261222-111425-bo-overtraining-is-real-6-recovery-habi-long.mp4",
     "shorts": []
    },
    "errors": [
@@ -218,10 +218,16 @@
      "message": "render_long failed (attempt 3/3): FileNotFoundError(2, 'No such file or directory')"
     }
    ],
-   "warnings": [
-    "could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/922708716); missing files will be regenerated"
-   ],
-   "qa": null,
+   "warnings": [],
+   "qa": {
+    "checked": "2026-12-22T16:59:04+00:00",
+    "long": [],
+    "shorts": {},
+    "thumbnail": [],
+    "metadata": [],
+    "blocked": [],
+    "passed": true
+   },
    "upload_kit": null
   },
   {
