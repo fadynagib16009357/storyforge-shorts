@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-22T14:47:11+00:00
+Updated: 2026-12-22T15:09:10+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -15,7 +15,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **Overtraining Is Real: 6 Recovery Habits That Grow More Muscle** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
+- **Overtraining Is Real: 6 Recovery Habits That Grow More Muscle** — waiting · narrate · 45% — Waiting for the free Edge voice quota (resets 2026-12-22 16:09 UTC)
 - **Overtraining and Recovery: What Happens When You Train Too Much, and How to Recover Faster** — cancelled · plan · 2% — Cancelled by you
 - **How Caisson Disease Nearly Stopped the Brooklyn Bridge From Being Built** — done · done · 100% — Finished — see the related-video step for each Short
 - **Sore after the gym: should you train sore, ice bath or massage, and why soreness fades** — done · done · 100% — Finished — see the related-video step for each Short
@@ -26,5 +26,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-22T14:47:11+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-22T15:09:10+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
