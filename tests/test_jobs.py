@@ -390,6 +390,8 @@ def test_channel_options():
     assert o["profile"] == "history_docs"  # owner 2026-12-17: no more business videos on this channel
     o = jobs.clean_options({"topic": "Ruth"})
     assert o["channel"] == "bible-chronicles" and o["profile"] == "bible"
+    o = jobs.clean_options({"channel": "bible-chronicles", "profile": "english_lessons", "topic": "auto"})
+    assert o["profile"] == "english_lessons" and o["topic"] == "auto"  # owner 2026-12-22: English lessons
 
 
 def test_chart_values_must_come_from_research():

@@ -60,7 +60,20 @@ HISTORY_SEEDS = [
     "The Dancing Plague of 1518", "How Apollo 13 made it home", "The Chernobyl disaster: the night it happened",
     "Why the Maya abandoned their great cities",
 ]
+ENGLISH_SEEDS = [
+    "10 English phrases to sound more natural in conversation", "Make or do: when to use which",
+    "Common English mistakes even advanced learners make", "How to order food in a restaurant in English",
+    "Present perfect vs past simple made simple", "Phrasal verbs with 'get' you hear every day",
+    "Say, tell, speak or talk: the difference", "English small talk: how to start a conversation",
+    "Stop saying 'very': better English words to use", "English at the airport: words and phrases",
+    "Polite English: how to ask for things the right way", "In, on or at: prepositions of time and place",
+]
 BRIEFS = {
+    "bible-chronicles": ("a faceless English-learning YouTube channel (English@studios) for learners from any country",
+                         "one practical English lesson: everyday phrases, common mistakes, words learners confuse, "
+                         "simple grammar points, phrasal verbs and idioms, pronunciation tips, and English for real "
+                         "situations (travel, work, shopping, small talk); useful for intermediate learners and "
+                         "evergreen", ENGLISH_SEEDS),
     "money-mechanics": ("a faceless English history YouTube channel (History Decoded)",
                         "famous disasters, unsolved mysteries, lost cities and empires, engineering failures and "
                         "turning points that people already know and search for, with a surprising angle. Factual, "

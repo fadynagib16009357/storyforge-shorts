@@ -251,6 +251,48 @@ PROFILES = {
         "playlists": ["30-Day Challenges", "What Happens If...", "Muscle Science", "Nutrition & Supplements",
                       "Recovery & Sleep", "Myths Busted"],
     },
+    # Owner 2026-12-22: the default channel (repo key "bible-chronicles", on YouTube "English@studios") becomes an
+    # English-learning channel for learners everywhere, taught in simple English only. 1 long video + 2 Shorts a day.
+    "english_lessons": {
+        "label": "Learn English",
+        "rules": """- Teach English to learners from any country, in simple, clear English only (no other language).
+  Aim at intermediate learners (about CEFR B1): common words, short sentences, a calm steady pace.
+- One clear lesson per video: everyday phrases, phrasal verbs, idioms, common mistakes, words that are often
+  confused, grammar made simple, pronunciation tips, or English for real situations (travel, work, the doctor, small
+  talk). Name the lesson in the first 10 seconds and promise what the viewer will be able to say by the end.
+- Teach by example: for every word, phrase or rule give its meaning in plain words and at least two short natural
+  example sentences from daily life. Show a wrong example next to the right one when explaining a mistake.
+- The narration is shown as captions, so learners read along: keep each scene to one idea, spell everything
+  correctly, and say each new word or phrase clearly, then repeat it once ("Run out of. Run out of.").
+- Be correct: standard, natural modern English (say when British and American English differ). Never invent
+  etymologies, statistics or "rules" that are not true; say "usually" when a rule has exceptions.
+- Recap every word or rule at the end, then give the viewer a tiny practice task ("Write your own sentence with
+  ... in the comments").
+- Friendly, encouraging teacher-narrator; never pose as a certified teacher and never invent personal experience.
+- The channel's call to action is "Subscribe to learn English every day." Use it once, as the closing line.
+- Visuals: warm, bright illustrated everyday scenes that show the situation (a café, an airport, an office, a
+  kitchen, friends talking); people shown naturally, no logos or brand marks, no readable text inside images.""",
+        "research": ["wikipedia"],
+        "style": "bright friendly illustrated everyday scene, clean modern flat-shaded digital illustration, warm soft "
+                 "light, cheerful colours, uncluttered composition, no text, no letters, no logos",
+        "voice": "en-US-AndrewNeural", "short_voice": "en-US-AndrewNeural", "mood": "lesson", "category_id": "27",
+        "tags": ["learn english", "english lesson", "english vocabulary", "english grammar", "speak english",
+                 "esl", "english phrases", "english for beginners"],
+        "label_start": "", "label_end": "AI-generated visuals and narration",
+        "quick_shorts": True,
+        "hook_example": "Stop saying 'very good'. Say this instead.",
+        "short_cta": 'watch the full lesson, ending with exactly: "The full lesson is on the channel."',
+        # rotated by planner.pick_format so no two videos in a row share a shape
+        "formats": {
+            "phrases": "10-15 useful words or phrases on one theme, each with meaning and two example sentences",
+            "mistakes": "5-8 common learner mistakes: the wrong sentence, the right one, and why",
+            "situation": "a real-life situation (ordering food, a job interview) taught step by step with a model dialogue",
+            "grammar": "one grammar point made simple: the rule, many examples, the exceptions, a quick quiz",
+            "confused_words": "pairs of words learners mix up (make/do, say/tell), each explained with examples and a quiz",
+        },
+        "playlists": ["Everyday English Phrases", "Common English Mistakes", "English Grammar Made Simple",
+                      "Phrasal Verbs & Idioms", "English for Real Life", "Vocabulary Builder"],
+    },
     "storytelling": {
         "label": "General Storytelling",
         "rules": """- Original fiction unless the topic is a real event. If fiction, never present it as true.""",

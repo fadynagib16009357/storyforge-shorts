@@ -17,14 +17,16 @@ CHANNELS = {
     "bible-chronicles": {
         # owner 2026-12-22: the channel becomes "AI Autopilot" (how to make money online with AI, honest numbers);
         # the old Bible videos stay up. The key, secrets, release tag and state files keep their old names.
-        "name": "AI Autopilot", "channel_id": "UCtiIRJT_o16Gx9X5DYckWfw", "secret_suffix": "",
+        # owner 2026-12-22 (later): renamed English@studios on YouTube; English lessons ("english_lessons") instead.
+        "name": "English@studios", "channel_id": "UCtiIRJT_o16Gx9X5DYckWfw", "secret_suffix": "",
         "release_tag": "storyforge-queue", "release_name": "StoryForge video queue (draft, private)",
-        "state_suffix": "", "default_profile": "bible",
-        "profiles": ["bible", "history", "science", "education", "book_summary", "biography", "technology",
-                     "philosophy", "storytelling"],
-        # auto stays off for this channel (a daily scheduled task queues one Arabic Bible story); shorts_per_day
-        # spreads its Shorts (3 = one story's Shorts a day)
-        "schedule": {"long_weekdays": [0, 1, 2, 3, 4], "long_minutes": 10, "shorts_per_long": 3, "shorts_per_day": 3},
+        "state_suffix": "", "default_profile": "bible",  # app default kept; the daily task asks for english_lessons
+        "profiles": ["english_lessons", "bible", "history", "science", "education", "book_summary", "biography",
+                     "technology", "philosophy", "storytelling"],
+        # owner 2026-12-22 (later): the channel ("English@studios" on YouTube) teaches English to learners
+        # everywhere: one 10-minute lesson + 2 Shorts a day, queued by a daily scheduled task (auto stays off)
+        "niche_since": "2026-12-22",
+        "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 2, "shorts_per_day": 2},
         "playlists": False, "post_pinned_comment": False,
         # owner 2026-12-08: Bible Chronicles is Bible-only again; no copies of other channels' videos (also_upload)
         "accept_copies": False,
