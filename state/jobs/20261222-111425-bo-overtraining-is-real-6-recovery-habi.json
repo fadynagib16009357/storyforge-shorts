@@ -18,12 +18,12 @@
  "first": true,
  "also_upload": "",
  "created": "2026-12-22T11:14:25+00:00",
- "status": "running",
+ "status": "failed",
  "stage": "render_long",
  "progress": 55,
- "detail": "'render_long' failed; retrying in the next run",
+ "detail": "Stopped at 'render_long': [Errno 2] No such file or directory: '/home/runner/work/storyforge-shorts/storyforge-shorts/work/job-20261222-111425-bo-overtraining-is-real-6-recovery-habi/img/long_000.jpg'. Fix the cause and press Retry.",
  "attempts": {
-  "render_long": 2
+  "render_long": 3
  },
  "errors": [
   {
@@ -35,6 +35,11 @@
    "at": "2026-12-22T17:06:59+00:00",
    "stage": "render_long",
    "message": "render_long failed (attempt 2/3): FileNotFoundError(2, 'No such file or directory')"
+  },
+  {
+   "at": "2026-12-22T17:09:40+00:00",
+   "stage": "render_long",
+   "message": "render_long failed (attempt 3/3): FileNotFoundError(2, 'No such file or directory')"
   }
  ],
  "warnings": [
@@ -80,16 +85,17 @@
   "[2026-12-22T17:03:36+00:00] render_long failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')",
   "[2026-12-22T17:06:17+00:00] restored saved work files from the previous run",
   "[2026-12-22T17:06:59+00:00] render_long failed (attempt 2/3): FileNotFoundError(2, 'No such file or directory')",
-  "[2026-12-22T17:08:57+00:00] restored saved work files from the previous run"
+  "[2026-12-22T17:08:57+00:00] restored saved work files from the previous run",
+  "[2026-12-22T17:09:40+00:00] render_long failed (attempt 3/3): FileNotFoundError(2, 'No such file or directory')"
  ],
  "assets": {
   "shorts": [],
-  "work": "922844706"
+  "work": "922858216"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T17:08:57+00:00",
+ "updated": "2026-12-22T17:09:47+00:00",
  "fal_spend_usd": 0.2388,
  "redo_narration": true,
  "tts_engine": "edge",
