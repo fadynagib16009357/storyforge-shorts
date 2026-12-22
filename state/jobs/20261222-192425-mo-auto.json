@@ -18,26 +18,28 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T19:24:25+00:00",
- "status": "running",
- "stage": "images",
- "progress": 40,
- "detail": "Generating images: 56/67",
+ "status": "waiting",
+ "stage": "narrate",
+ "progress": 45,
+ "detail": "Waiting for the free Edge voice quota (resets 2026-12-22 20:47 UTC)",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-22T19:24:25+00:00] job created for money-mechanics: auto (history_docs, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-22T19:25:55+00:00] topic chosen automatically: How the Thames Tunnel Conquered Underwater Mining Despite Repeated Catastrophic Floods",
-  "[2026-12-22T19:42:19+00:00] plan ready: 'How the Brunels Conquered the Impossible Thames Tunnel', 6 chapters, 74 scenes, 1288 words, 2 Shorts"
+  "[2026-12-22T19:42:19+00:00] plan ready: 'How the Brunels Conquered the Impossible Thames Tunnel', 6 chapters, 74 scenes, 1288 words, 2 Shorts",
+  "[2026-12-22T19:45:15+00:00] 67 images ready",
+  "[2026-12-22T19:47:09+00:00] Waiting for the free Edge voice quota (resets 2026-12-22 20:47 UTC) [scene 6 ('When their pickaxes pierced the earth, liquid silt collapsed'): Edge TTS failed for voice en-US-AndrewNeural: The service closed the connection before sending any audio (close code 1006, rec]"
  ],
  "assets": {
   "shorts": [],
-  "work": "923570227"
+  "work": "923590347"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T19:44:51+00:00",
+ "updated": "2026-12-22T19:47:13+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Impossible River: How the Thames Tunnel Defied the Abyss",
@@ -1450,5 +1452,6 @@
    71,
    73
   ]
- }
+ },
+ "retry_after": "2026-12-22T20:47:09+00:00"
 }
