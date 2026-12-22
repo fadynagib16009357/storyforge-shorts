@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T21:55:04+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 73,
- "detail": "Rendering Short 1 of 1",
+ "status": "waiting",
+ "stage": "publish",
+ "progress": 90,
+ "detail": "Paused: not enough time left in this run for uploading long. Continues automatically in the next run.",
  "attempts": {},
  "errors": [
   {
@@ -44,7 +44,8 @@
   "[2026-12-22T22:42:26+00:00] narration: 8.2 min at speed 0.90, 1302 timed words, voice en-US-AndrewNeural (chatterbox)",
   "[2026-12-22T22:51:55+00:00] long video rendered in 505s: 1920x1080, 8.2 min",
   "[2026-12-22T22:52:15+00:00] thumbnail ready",
-  "[2026-12-22T22:55:07+00:00] Short 1 rendered: 30.5s — Get On vs Get In: Stop Making This Mistake"
+  "[2026-12-22T22:55:07+00:00] Short 1 rendered: 30.5s — Get On vs Get In: Stop Making This Mistake",
+  "[2026-12-22T22:55:16+00:00] quality checks passed"
  ],
  "assets": {
   "shorts": [
@@ -57,7 +58,7 @@
     "title": "Get On vs Get In: Stop Making This Mistake"
    }
   ],
-  "work": "924386910",
+  "work": "924402036",
   "long": {
    "file": "20261222-215504-auto-long.mp4",
    "asset": "924385341",
@@ -68,7 +69,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T22:55:07+00:00",
+ "updated": "2026-12-22T22:55:26+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Natural Everyday English: 12 Real Phrasal Verbs in Context",
@@ -1455,5 +1456,55 @@
    "Review and Daily Challenge"
   ]
  ],
- "thumb_path": "state/jobs/20261222-215504-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261222-215504-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-22T22:55:16+00:00",
+  "long": [],
+  "shorts": {
+   "1": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261222-215504-auto-long.mp4",
+   "title": "12 Everyday Phrasal Verbs to Sound Like a Native",
+   "description": "Stop memorizing long vocabulary lists and learn how native speakers actually connect daily actions. In this lesson, you will master twelve essential phrasal verbs for your everyday conversations, from morning routines to winding down at night.\n\nChapters\n00:00 Stop Memorizing Word Lists\n01:02 Morning Routine Essentials\n02:21 What Most Learners Miss\n03:29 Workplace and Study Connections\n04:42 Socializing and Meeting Friends\n05:44 Winding Down the Day\n06:54 Review and Daily Challenge\n\nSources\n• Wikipedia: English as a second or foreign language — https://en.wikipedia.org/wiki/English_as_a_second_or_foreign_language\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\n#EnglishPhrasalVerbs #LearnEnglish #EnglishSpeaking",
+   "tags": "phrasal verbs in English, everyday English phrases, intermediate English lesson, daily English conversation, speak English naturally, English vocabulary builder, common phrasal verbs, learn English online, English listening practice, learn english, english lesson, english vocabulary, english grammar, speak english, esl, english phrases, english for beginners",
+   "thumbnail": "state/jobs/20261222-215504-auto/thumb.jpg",
+   "titles": [
+    "12 Everyday Phrasal Verbs to Sound Like a Native",
+    "Master 12 Natural Phrasal Verbs for Daily English",
+    "Speak Better English With 12 Essential Phrasal Verbs"
+   ],
+   "pinned_comment": "Which of these phrasal verbs is new to you? Write your own sentence with it in the comments!",
+   "playlist": "Phrasal Verbs & Idioms"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261222-215504-auto-short1.mp4",
+    "title": "Get On vs Get In: Stop Making This Mistake",
+    "description": "Why do we say get on the bus, but get in the car?\n\n▶ Full video: 12 Everyday Phrasal Verbs to Sound Like a Native\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishGrammar #SpeakEnglish",
+    "titles": [
+     "Get On vs Get In: Stop Making This Mistake",
+     "Why Do We Say Get On The Bus?",
+     "Bus vs Car Preposition Trap Explained"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “12 Everyday Phrasal Verbs to Sound Like a Native”."
+   }
+  ]
+ }
 }

@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-22T22:10:42+00:00
+Updated: 2026-12-22T22:55:26+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **50 Essential Phrasal Verbs for Daily English Conversations** — retrying · narrate · 45% — 'narrate' failed; retrying in the next run
+- **50 Essential Phrasal Verbs for Daily English Conversations** — waiting · publish · 90% — Paused: not enough time left in this run for uploading long. Continues automatically in the next run.
 - **How the Thames Tunnel Conquered Underwater Mining Despite Repeated Catastrophic Floods** — waiting · narrate · 45% — Waiting for the free Edge voice quota (resets 2026-12-22 23:00 UTC)
 - **Can AI + YouTube Make $1,000? Our Honest Numbers After a Month** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **Can AI + YouTube Make $1,000? Our Honest Numbers After a Month** — cancelled · narrate · 45% — Cancelled by you
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-22T22:10:42+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-22T22:55:26+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
