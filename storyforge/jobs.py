@@ -348,7 +348,7 @@ def process_requests():
     for p in sorted(d.glob("*.json")) if d.exists() else []:
         try:
             req = json.loads(p.read_text())
-            if req.get("action") in ("set_private", "set_public", "branding") and state.paused_until("youtube"):
+            if req.get("action") in ("set_private", "set_public", "branding", "delete_videos") and state.paused_until("youtube"):
                 handled.append(f"{p.name}: YouTube quota paused; kept for the next run")
                 continue  # needs the YouTube API: keep the request until the pause ends
             handled.append(handle_request(req))
@@ -359,6 +359,45 @@ def process_requests():
             handled.append(f"bad request {p.name}: {e}")
         p.unlink()
     return handled
+
+
+def delete_videos(key, ids):
+    """Delete long videos from YouTube for good (owner 2026-12-22). Only ids recorded as a job's long video on
+    this channel are touched; Shorts are never deleted here. The job keeps the record, marked deleted."""
+    from googleapiclient.errors import HttpError
+    from . import channels, youtube
+    ids = [str(i) for i in (ids or []) if re.fullmatch(r"[A-Za-z0-9_-]{11}", str(i))]
+    if key not in channels.CHANNELS or not ids:
+        return f"delete_videos: need a known channel and video ids, got {key!r} {ids!r}"
+    owners = {}
+    for j in all_jobs():
+        rec = (j.get("youtube") or {}).get("long") or {}
+        if (j.get("upload_channel") or j.get("channel")) == key and rec.get("video_id") in ids:
+            owners[rec["video_id"]] = j["id"]
+    out = []
+    youtube.use_channel(key)
+    try:
+        for vid in ids:
+            if vid not in owners:
+                out.append(f"{vid}: not a long video of {key}, skipped")
+                continue
+            job = load(owners[vid])
+            rec = job["youtube"]["long"]
+            if not rec.get("deleted"):
+                try:
+                    youtube.client().videos().delete(id=vid).execute()
+                except HttpError as e:
+                    if getattr(e.resp, "status", None) != 404:  # 404: already gone
+                        youtube.handle_http_error(e)  # quota: request kept for the next run; else raises
+            rec.update(deleted=state.iso(), privacy="deleted")
+            if vid not in job.setdefault("replaced_uploads", []):
+                job["replaced_uploads"].append(vid)
+            log(job, f"long video {vid} deleted from YouTube by owner request")
+            save(job)
+            out.append(f"{vid}: deleted")
+    finally:
+        youtube.use_channel(None)
+    return "delete_videos " + "; ".join(out)
 
 
 def make_private(key, language, ids=None):
@@ -506,6 +545,8 @@ def handle_request(req):
         return res
     if a == "set_private":  # take one channel's videos in one language off public view
         return make_private(str(req.get("channel", "")), str(req.get("language", "")), req.get("ids"))
+    if a == "delete_videos":  # owner 2026-12-22: delete our own long videos from YouTube for good
+        return delete_videos(str(req.get("channel", "")), req.get("ids"))
     if a == "branding":  # owner 2026-12-17: description, keywords, banner, name, old playlists hidden
         from . import branding
         return branding.apply(str(req.get("channel", "")))
