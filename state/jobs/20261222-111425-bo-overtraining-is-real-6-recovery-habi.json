@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-22T11:14:25+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -36,16 +36,23 @@
   "[2026-12-22T13:05:48+00:00] Waiting for the free Edge voice quota (resets 2026-12-22 14:05 UTC)",
   "[2026-12-22T14:28:03+00:00] redo requested from narrate",
   "[2026-12-22T14:28:04+00:00] restored saved work files from the previous run",
-  "[2026-12-22T14:38:05+00:00] narration: 5.0 min at speed 1.00, 800 timed words, voice en-US-AndrewNeural (edge)"
+  "[2026-12-22T14:38:05+00:00] narration: 5.0 min at speed 1.00, 800 timed words, voice en-US-AndrewNeural (edge)",
+  "[2026-12-22T14:46:58+00:00] long video rendered in 502s: 1920x1080, 5.0 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "922125481"
+  "work": "922170351",
+  "long": {
+   "file": "20261222-111425-bo-overtraining-is-real-6-recovery-habi-long.mp4",
+   "asset": "922169209",
+   "sha256": "c6eda5500202f38680c0dc14196f6696ad0e7949db1fee432f30d1523b3e9223",
+   "duration": 300.1
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T14:38:11+00:00",
+ "updated": "2026-12-22T14:47:03+00:00",
  "plan": {
   "title": "Overtraining Is Real: 6 Recovery Habits That Grow More Muscle",
   "logline": "Muscles grow after the workout, not during it. What overtraining really is, and six recovery habits that let your body build what you trained.",
@@ -789,5 +796,47 @@
  },
  "fal_spend_usd": 0.199,
  "redo_narration": true,
- "tts_engine": "edge"
+ "tts_engine": "edge",
+ "chapters": [
+  [
+   0.0,
+   "Muscles grow after the gym"
+  ],
+  [
+   31.2,
+   "What rest really does"
+  ],
+  [
+   56.7,
+   "Overtraining: tired or broken?"
+  ],
+  [
+   108.5,
+   "Habit 1: Each muscle, twice a week"
+  ],
+  [
+   140.1,
+   "Habit 2: Feed the repair"
+  ],
+  [
+   174.1,
+   "Habit 3: The free one"
+  ],
+  [
+   205.7,
+   "Habit 4: Move on rest days"
+  ],
+  [
+   226.3,
+   "Habit 5: Massage beats the ice"
+  ],
+  [
+   252.0,
+   "Habit 6: Listen to the signs"
+  ],
+  [
+   277.7,
+   "Rest is part of the plan"
+  ]
+ ]
 }
