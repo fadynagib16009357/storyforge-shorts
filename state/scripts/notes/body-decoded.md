@@ -7,6 +7,10 @@ The owner said "you take too long to start the main video" (overtraining video: 
 - The FIRST line is a question or a surprising claim that makes the viewer curious about their own body (owner
   2026-12-22), e.g. "What if training harder is the reason your muscles stopped growing?". Never a plain statement
   of the topic. Same for the first line of every Short.
+- Favourite hook shape (owner 2026-12-22): a COMPARISON. Two people who do the same thing get different results,
+  then ask why: "Two guys do the exact same workout, every day. One keeps growing. The other is stuck. What's the
+  difference?" Show both on screen (two mascots side by side). The video answers it, and the last lines loop back to
+  them ("That's the difference between those two guys.").
 - Background (how the body works, definitions, warnings) goes INSIDE the items it explains, in 1-2 lines, or near the end.
 - Check before saving: count the words before item 1; at about 160 words a minute, keep it under ~50 words.
 
