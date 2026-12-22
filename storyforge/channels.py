@@ -15,7 +15,9 @@ DEFAULT = "bible-chronicles"
 
 CHANNELS = {
     "bible-chronicles": {
-        "name": "Bible Chronicles", "channel_id": "UCtiIRJT_o16Gx9X5DYckWfw", "secret_suffix": "",
+        # owner 2026-12-22: the channel becomes "AI Autopilot" (how to make money online with AI, honest numbers);
+        # the old Bible videos stay up. The key, secrets, release tag and state files keep their old names.
+        "name": "AI Autopilot", "channel_id": "UCtiIRJT_o16Gx9X5DYckWfw", "secret_suffix": "",
         "release_tag": "storyforge-queue", "release_name": "StoryForge video queue (draft, private)",
         "state_suffix": "", "default_profile": "bible",
         "profiles": ["bible", "history", "science", "education", "book_summary", "biography", "technology",
