@@ -55,6 +55,9 @@ AZURE_SPEECH_KEY = env("AZURE_SPEECH_KEY")  # Microsoft Azure Speech (free F0 ti
 AZURE_SPEECH_REGION = env("AZURE_SPEECH_REGION", "westeurope")
 GOOGLE_TTS_API_KEY = env("GOOGLE_TTS_API_KEY")  # Google Cloud Text-to-Speech: clear Arabic voice (WaveNet)
 GOOGLE_TTS_VOICE = env("GOOGLE_TTS_VOICE", "ar-XA-Wavenet-B")  # Arabic male; ar-XA-Wavenet-C is another male
+# Whisper (faster-whisper, free, CPU): times captions from the audio when a voice gives no word timings (Piper, fallbacks)
+WHISPER_ALIGN = env_bool("WHISPER_ALIGN", True)
+WHISPER_MODEL = env("WHISPER_MODEL", "base")  # tiny / base / small: bigger hears Arabic better but is slower
 GEMINI_MODEL = env("GEMINI_MODEL")  # optional; auto-picks the newest Flash model
 FAL_KEY = env("FAL_KEY")  # fal.ai: new mascot pictures (paid, prepaid balance; see storyforge/mascot.py)
 MASCOT_MAX_USD_PER_VIDEO = float(env("MASCOT_MAX_USD_PER_VIDEO") or 2)
