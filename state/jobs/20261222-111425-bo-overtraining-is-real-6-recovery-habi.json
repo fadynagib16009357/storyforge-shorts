@@ -24,7 +24,9 @@
  "detail": "Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/922708716); missing files will be regenerated"
+ ],
  "log": [
   "[2026-12-22T11:14:25+00:00] job created for body-decoded: Overtraining Is Real: 6 Recovery Habits That Grow More Muscle (fitness, 6 long min, 0 Shorts, publish=hold)",
   "[2026-12-22T11:14:45+00:00] using the hand-written production plan 'Overtraining Is Real: 6 Recovery Habits That Grow More Muscle' (seed)",
@@ -60,10 +62,7 @@
   "[2026-12-22T16:38:17+00:00] Waiting for the free Edge voice quota (resets 2026-12-22 17:38 UTC)",
   "[2026-12-22T16:41:26+00:00] redo requested from narrate",
   "[2026-12-22T16:41:27+00:00] restored saved work files from the previous run",
-  "[2026-12-22T16:51:22+00:00] narration: 4.8 min at speed 0.90, 688 timed words, voice en-US-AndrewNeural (edge)",
-  "[2026-12-22T16:58:47+00:00] long video rendered in 426s: 1920x1080, 4.8 min",
-  "[2026-12-22T16:58:55+00:00] thumbnail ready",
-  "[2026-12-22T16:59:04+00:00] quality checks passed"
+  "[2026-12-22T17:01:00+00:00] could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/922708716); missing files will be regenerated"
  ],
  "assets": {
   "shorts": [],
@@ -78,7 +77,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T16:59:04+00:00",
+ "updated": "2026-12-22T17:01:00+00:00",
  "fal_spend_usd": 0.2388,
  "redo_narration": true,
  "tts_engine": "edge",
