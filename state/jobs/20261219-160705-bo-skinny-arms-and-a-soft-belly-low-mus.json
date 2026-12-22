@@ -20,13 +20,15 @@
  "created": "2026-12-19T16:07:05+00:00",
  "status": "waiting",
  "stage": "publish",
- "progress": 100,
- "detail": "2 Shorts already published today; the next one goes out Mon 14:00 UTC",
+ "progress": 92,
+ "detail": "2 Shorts already published today; the next one goes out Wed 14:00 UTC",
  "attempts": {
   "publish": 0
  },
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/q6VHhJMo9O0/edit → 'Related video' → choose “Skinny Arms, Soft Belly? Fix This First” (https://youtu.be/k2uqnSnZRaI) → Save."
+ ],
  "log": [
   "[2026-12-19T16:07:05+00:00] job created for body-decoded: Skinny arms and a soft belly (low muscle at a normal weight): why dieting does not fix it and what does (fitness, 6 long min, 3 Shorts, publish=hold)",
   "[2026-12-19T16:09:21+00:00] using the hand-written production plan 'Skinny Arms, Soft Belly? Fix This First' (seed)",
@@ -61,7 +63,10 @@
   "[2026-12-19T21:38:41+00:00] job finished",
   "[2026-12-20T17:07:20+00:00] owner OK (2026-12-20): hold removed, the 3 Shorts go out as they are, at most 2 a day",
   "[2026-12-20T17:09:15+00:00] publish requested (public)",
-  "[2026-12-20T17:13:18+00:00] restored saved work files from the previous run"
+  "[2026-12-20T17:13:18+00:00] restored saved work files from the previous run",
+  "[2026-12-22T01:30:55+00:00] restored saved work files from the previous run",
+  "[2026-12-22T01:31:02+00:00] Short 1 uploaded: https://youtube.com/shorts/q6VHhJMo9O0 (public). Related video: manual_required",
+  "[2026-12-22T01:31:02+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/q6VHhJMo9O0/edit → 'Related video' → choose “Skinny Arms, Soft Belly? Fix This First” (https://youtu.be/k2uqnSnZRaI) → Save."
  ],
  "assets": {
   "shorts": [
@@ -105,7 +110,26 @@
   }
  },
  "youtube": {
-  "shorts": [],
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "q6VHhJMo9O0",
+    "url": "https://youtube.com/shorts/q6VHhJMo9O0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-22T01:31:01+00:00",
+    "title": "❌✅ Skinny Arms, Soft Belly? Stop Dieting",
+    "related": {
+     "status": "manual_required",
+     "short_id": "q6VHhJMo9O0",
+     "long_id": "k2uqnSnZRaI",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/q6VHhJMo9O0/edit → 'Related video' → choose “Skinny Arms, Soft Belly? Fix This First” (https://youtu.be/k2uqnSnZRaI) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Muscle Science",
+    "comment_id": "UgyeLPh6CVn-93dCDah4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ],
   "long": {
    "video_id": "k2uqnSnZRaI",
    "url": "https://youtu.be/k2uqnSnZRaI",
@@ -121,7 +145,7 @@
    "views": 0
   }
  },
- "updated": "2026-12-20T17:13:26+00:00",
+ "updated": "2026-12-22T01:31:02+00:00",
  "plan": {
   "title": "Skinny Arms, Soft Belly? Fix This First",
   "logline": "If your weight is normal, the problem is missing muscle, not extra weight.",
@@ -1640,5 +1664,5 @@
   ]
  },
  "verify_tries": 2,
- "retry_after": "2026-12-21T14:00:00+00:00"
+ "retry_after": "2026-12-23T14:00:00+00:00"
 }
