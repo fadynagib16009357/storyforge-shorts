@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-22T23:41:25+00:00
+Updated: 2026-12-22T23:52:25+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -27,12 +27,12 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **5 mistakes that quietly stop your gym progress (owner pick 2026-12-23)** — queued · plan · 0% — Waiting to start
 - **auto** — queued · plan · 0% — Waiting to start
 - **50 Essential Phrasal Verbs for Daily English Conversations** — waiting · publish · 90% — Paused: not enough time left in this run for uploading long. Continues automatically in the next run.
-- **How the Thames Tunnel Conquered Underwater Mining Despite Repeated Catastrophic Floods** — waiting · shorts · 73% — Paused: not enough time left in this run for Short 1. Continues automatically in the next run.
+- **How the Thames Tunnel Conquered Underwater Mining Despite Repeated Catastrophic Floods** — waiting · verify · 97% — YouTube is still processing 3 video(s)
 - **Can AI + YouTube Make $1,000? Our Honest Numbers After a Month** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 - **Can AI + YouTube Make $1,000? Our Honest Numbers After a Month** — cancelled · narrate · 45% — Cancelled by you
 - **Overtraining Is Real: 6 Recovery Habits That Grow More Muscle** — done · done · 100% — Finished
 
 ## Last run log
 ```
-[2026-12-22T23:41:25+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-22T23:52:25+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

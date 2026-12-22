@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T19:24:25+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7b2bw7WrZbc/edit → 'Related video' → choose “How the Brunels Conquered the Impossible Thames Tunnel” (https://youtu.be/uiX67KMsuNk) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/uEZu2amodgc/edit → 'Related video' → choose “How the Brunels Conquered the Impossible Thames Tunnel” (https://youtu.be/uiX67KMsuNk) → Save."
+ ],
  "log": [
   "[2026-12-22T19:24:25+00:00] job created for money-mechanics: auto (history_docs, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-22T19:25:55+00:00] topic chosen automatically: How the Thames Tunnel Conquered Underwater Mining Despite Repeated Catastrophic Floods",
@@ -39,7 +42,13 @@
   "[2026-12-22T23:41:12+00:00] thumbnail ready",
   "[2026-12-22T23:46:14+00:00] restored saved work files from the previous run",
   "[2026-12-22T23:49:14+00:00] Short 1 rendered: 39.9s — The Parasite That Built London's Subways",
-  "[2026-12-22T23:51:53+00:00] Short 2 rendered: 40.2s — How an Air Pocket Saved Isambard Brunel"
+  "[2026-12-22T23:51:53+00:00] Short 2 rendered: 40.2s — How an Air Pocket Saved Isambard Brunel",
+  "[2026-12-22T23:52:05+00:00] quality checks passed",
+  "[2026-12-22T23:52:11+00:00] long video uploaded: https://youtu.be/uiX67KMsuNk (public)",
+  "[2026-12-22T23:52:20+00:00] Short 1 uploaded: https://youtube.com/shorts/7b2bw7WrZbc (public). Related video: manual_required",
+  "[2026-12-22T23:52:20+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7b2bw7WrZbc/edit → 'Related video' → choose “How the Brunels Conquered the Impossible Thames Tunnel” (https://youtu.be/uiX67KMsuNk) → Save.",
+  "[2026-12-22T23:52:24+00:00] Short 2 uploaded: https://youtube.com/shorts/uEZu2amodgc (public). Related video: manual_required",
+  "[2026-12-22T23:52:24+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/uEZu2amodgc/edit → 'Related video' → choose “How the Brunels Conquered the Impossible Thames Tunnel” (https://youtu.be/uiX67KMsuNk) → Save."
  ],
  "assets": {
   "shorts": [
@@ -60,7 +69,7 @@
     "title": "How an Air Pocket Saved Isambard Brunel"
    }
   ],
-  "work": "924595337",
+  "work": "924635912",
   "long": {
    "file": "20261222-192425-mo-auto-long.mp4",
    "asset": "924591881",
@@ -69,9 +78,66 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "7b2bw7WrZbc",
+    "url": "https://youtube.com/shorts/7b2bw7WrZbc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-22T23:52:18+00:00",
+    "title": "The Parasite That Built London's Subways",
+    "related": {
+     "status": "manual_required",
+     "short_id": "7b2bw7WrZbc",
+     "long_id": "uiX67KMsuNk",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7b2bw7WrZbc/edit → 'Related video' → choose “How the Brunels Conquered the Impossible Thames Tunnel” (https://youtu.be/uiX67KMsuNk) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Turning Points",
+    "comment_id": "UgyMpHNQvO-QToEC8ZF4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "uEZu2amodgc",
+    "url": "https://youtube.com/shorts/uEZu2amodgc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-22T23:52:23+00:00",
+    "title": "How an Air Pocket Saved Isambard Brunel",
+    "related": {
+     "status": "manual_required",
+     "short_id": "uEZu2amodgc",
+     "long_id": "uiX67KMsuNk",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/uEZu2amodgc/edit → 'Related video' → choose “How the Brunels Conquered the Impossible Thames Tunnel” (https://youtu.be/uiX67KMsuNk) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Turning Points",
+    "comment_id": "Ugwr9Hbn5X2nJcj1JqB4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "uiX67KMsuNk",
+   "url": "https://youtu.be/uiX67KMsuNk",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-22T23:52:11+00:00",
+   "thumbnail": "set",
+   "playlist": "Turning Points",
+   "comment_id": "UgzRu5dJUke5Zfzt_8d4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-22T23:51:53+00:00",
+ "updated": "2026-12-22T23:52:25+00:00",
  "topic_auto": true,
  "plan": {
   "title": "The Impossible River: How the Thames Tunnel Defied the Abyss",
@@ -1512,5 +1578,69 @@
    "The Eighth Wonder"
   ]
  ],
- "thumb_path": "state/jobs/20261222-192425-mo-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261222-192425-mo-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-22T23:52:01+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261222-192425-mo-auto-long.mp4",
+   "title": "How the Brunels Conquered the Impossible Thames Tunnel",
+   "description": "In 1825, Marc Brunel and his son Isambard set out to accomplish what leading engineers declared impossible: dig a tunnel beneath the Thames. You will discover how a humble shipworm inspired the world's first tunneling shield, and how the Brunels endured five catastrophic floods, financial ruin, and deadly riverbed collapses to complete the Eighth Wonder of the World.\n\nChapters\n00:00 A Graveyard Under Water\n01:38 The Shipworm's Secret\n02:50 Breach in the Dark\n04:29 The Fatal Blow\n05:45 The Resurrected Shield\n07:13 The Eighth Wonder\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original. Pictures are AI-generated reconstructions, not historical photos. Facts and figures come from the sources listed above.\n\n#EngineeringHistory #ThamesTunnel #VictorianEra",
+   "tags": "thames tunnel, isambard kingdom brunel, marc brunel, victorian engineering, tunneling shield, london history, engineering disasters, industrial revolution, underwater mining, river thames history, history, history documentary, history mysteries, historical disasters, unsolved mysteries, ancient history, history explained, what really happened",
+   "thumbnail": "state/jobs/20261222-192425-mo-auto/thumb.jpg",
+   "titles": [
+    "How the Brunels Conquered the Impossible Thames Tunnel",
+    "The Deadly Riverbed: Building London's First Underwater Tunnel",
+    "The Thames Tunnel: 18 Years of Disaster Under the River"
+   ],
+   "pinned_comment": "Would you have set foot inside the Thames Tunnel during its construction, knowing it had already flooded multiple times? Share your thoughts below!",
+   "playlist": "Turning Points"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261222-192425-mo-auto-short1.mp4",
+    "title": "The Parasite That Built London's Subways",
+    "description": "The world's first underwater tunnel wasn't inspired by machines—it was copied from a worm.\n\n▶ Full video: How the Brunels Conquered the Impossible Thames Tunnel\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos.\n\n#Shorts #History #Engineering #VictorianEra",
+    "titles": [
+     "The Parasite That Built London's Subways",
+     "How a Worm Solved the Impossible Tunnel",
+     "The Underwater Disaster Solved by a Mollusk"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How the Brunels Conquered the Impossible Thames Tunnel”."
+   },
+   {
+    "n": 2,
+    "file": "20261222-192425-mo-auto-short2.mp4",
+    "title": "How an Air Pocket Saved Isambard Brunel",
+    "description": "Six men died around him in total blackness, but trapped air saved him.\n\n▶ Full video: How the Brunels Conquered the Impossible Thames Tunnel\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music. Pictures are AI reconstructions, not historical photos.\n\n#Shorts #History #Engineering #VictorianEra",
+    "titles": [
+     "How an Air Pocket Saved Isambard Brunel",
+     "The Tunnel Flood That Almost Killed Brunel",
+     "How Brunel Survived the Thames Tunnel Disaster"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How the Brunels Conquered the Impossible Thames Tunnel”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
