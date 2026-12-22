@@ -24,9 +24,11 @@ CHANNELS = {
         "profiles": ["english_lessons", "bible", "history", "science", "education", "book_summary", "biography",
                      "technology", "philosophy", "storytelling"],
         # owner 2026-12-22 (later): the channel ("English@studios" on YouTube) teaches English to learners
-        # everywhere: one 10-minute lesson + 2 Shorts a day, queued by a daily scheduled task (auto stays off)
+        # everywhere: two 10-minute lessons + 4 Shorts a day (2 per lesson), queued twice a day by a scheduled task
+        # (auto stays off)
         "niche_since": "2026-12-22",
-        "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 2, "shorts_per_day": 2},
+        "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 2, "shorts_per_day": 4,
+                     "long_per_day": 2},
         "playlists": False, "post_pinned_comment": False,
         # owner 2026-12-08: Bible Chronicles is Bible-only again; no copies of other channels' videos (also_upload)
         "accept_copies": False,

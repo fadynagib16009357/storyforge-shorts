@@ -269,7 +269,8 @@ PROFILES = {
 - Recap every word or rule at the end, then give the viewer a tiny practice task ("Write your own sentence with
   ... in the comments").
 - Friendly, encouraging teacher-narrator; never pose as a certified teacher and never invent personal experience.
-- The channel's call to action is "Subscribe to learn English every day." Use it once, as the closing line.
+- The channel's call to action is "Subscribe and become a fluent English speaker, one lesson at a time." Use it
+  once, as the closing line of every long video (owner 2026-12-22: every video and every Short ends with it).
 - Visuals: warm, bright illustrated everyday scenes that show the situation (a café, an airport, an office, a
   kitchen, friends talking); people shown naturally, no logos or brand marks, no readable text inside images.""",
         "research": ["wikipedia"],
@@ -281,7 +282,7 @@ PROFILES = {
         "label_start": "", "label_end": "AI-generated visuals and narration",
         "quick_shorts": True,
         "hook_example": "Stop saying 'very good'. Say this instead.",
-        "short_cta": 'watch the full lesson, ending with exactly: "The full lesson is on the channel."',
+        "short_cta": 'watch the full lesson and subscribe, ending with exactly: "Full lesson on the channel. Subscribe and become a fluent English speaker."',
         # rotated by planner.pick_format so no two videos in a row share a shape
         "formats": {
             "phrases": "10-15 useful words or phrases on one theme, each with meaning and two example sentences",
