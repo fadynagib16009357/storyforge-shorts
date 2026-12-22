@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:58:36+00:00",
+ "updated": "2026-12-22T23:59:13+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "English@studios",
@@ -155,16 +155,16 @@
   },
   {
    "id": "20261222-230134-auto",
-   "topic": "auto",
+   "topic": "Stop Saying 'Very': 10 Advanced Alternatives for Daily Conversation",
    "profile": "english_lessons",
    "channel": "bible-chronicles",
    "title": null,
-   "status": "queued",
+   "status": "retrying",
    "stage": "plan",
-   "progress": 0,
-   "detail": "Waiting to start",
+   "progress": 2,
+   "detail": "'plan' failed; retrying in the next run",
    "created": "2026-12-22T23:01:34+00:00",
-   "updated": "2026-12-22T23:01:34+00:00",
+   "updated": "2026-12-22T23:59:12+00:00",
    "publish": "public",
    "shorts": 6,
    "long_minutes": 0,
@@ -175,7 +175,13 @@
     "long": null,
     "shorts": []
    },
-   "errors": [],
+   "errors": [
+    {
+     "at": "2026-12-22T23:59:12+00:00",
+     "stage": "plan",
+     "message": "plan failed (attempt 1/3): QualityRejected('Short 4 has too few scenes')"
+    }
+   ],
    "warnings": [],
    "qa": null,
    "upload_kit": null
@@ -186,12 +192,12 @@
    "profile": "english_lessons",
    "channel": "bible-chronicles",
    "title": "12 Everyday Phrasal Verbs to Sound Like a Native",
-   "status": "running",
-   "stage": "verify",
-   "progress": 97,
-   "detail": "YouTube is still processing 2 video(s)",
+   "status": "done",
+   "stage": "done",
+   "progress": 100,
+   "detail": "Finished — see the related-video step for each Short",
    "created": "2026-12-22T21:55:04+00:00",
-   "updated": "2026-12-22T23:58:36+00:00",
+   "updated": "2026-12-22T23:58:51+00:00",
    "publish": "public",
    "shorts": 2,
    "long_minutes": 10,
@@ -203,7 +209,7 @@
     "requested": "public",
     "uploaded_at": "2026-12-22T23:55:33+00:00",
     "thumbnail": "set",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0
    },
    "short_videos": [
@@ -221,9 +227,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/gICNCk795Lc/edit → 'Related video' → choose “12 Everyday Phrasal Verbs to Sound Like a Native” (https://youtu.be/vw4zat8Z9fk) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     }
    ],
    "files": {
@@ -254,7 +260,36 @@
     "blocked": [],
     "passed": true
    },
-   "upload_kit": null
+   "upload_kit": {
+    "long": {
+     "file": "20261222-215504-auto-long.mp4",
+     "title": "12 Everyday Phrasal Verbs to Sound Like a Native",
+     "description": "Stop memorizing long vocabulary lists and learn how native speakers actually connect daily actions. In this lesson, you will master twelve essential phrasal verbs for your everyday conversations, from morning routines to winding down at night.\n\nChapters\n00:00 Stop Memorizing Word Lists\n01:02 Morning Routine Essentials\n02:21 What Most Learners Miss\n03:29 Workplace and Study Connections\n04:42 Socializing and Meeting Friends\n05:44 Winding Down the Day\n06:54 Review and Daily Challenge\n\nSources\n• Wikipedia: English as a second or foreign language — https://en.wikipedia.org/wiki/English_as_a_second_or_foreign_language\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\n#EnglishPhrasalVerbs #LearnEnglish #EnglishSpeaking",
+     "tags": "phrasal verbs in English, everyday English phrases, intermediate English lesson, daily English conversation, speak English naturally, English vocabulary builder, common phrasal verbs, learn English online, English listening practice, learn english, english lesson, english vocabulary, english grammar, speak english, esl, english phrases, english for beginners",
+     "thumbnail": "state/jobs/20261222-215504-auto/thumb.jpg",
+     "titles": [
+      "12 Everyday Phrasal Verbs to Sound Like a Native",
+      "Master 12 Natural Phrasal Verbs for Daily English",
+      "Speak Better English With 12 Essential Phrasal Verbs"
+     ],
+     "pinned_comment": "Which of these phrasal verbs is new to you? Write your own sentence with it in the comments!",
+     "playlist": "Phrasal Verbs & Idioms"
+    },
+    "shorts": [
+     {
+      "n": 1,
+      "file": "20261222-215504-auto-short1.mp4",
+      "title": "Get On vs Get In: Stop Making This Mistake",
+      "description": "Why do we say get on the bus, but get in the car?\n\n▶ Full video: 12 Everyday Phrasal Verbs to Sound Like a Native\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishGrammar #SpeakEnglish",
+      "titles": [
+       "Get On vs Get In: Stop Making This Mistake",
+       "Why Do We Say Get On The Bus?",
+       "Bus vs Car Preposition Trap Explained"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “12 Everyday Phrasal Verbs to Sound Like a Native”."
+     }
+    ]
+   }
   },
   {
    "id": "20261222-192425-mo-auto",
