@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-22T15:59:25+00:00
+Updated: 2026-12-22T16:02:01+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -15,7 +15,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **Can AI + YouTube Make $1,000? Our Honest Numbers After a Month** — retrying · narrate · 45% — 'narrate' failed; retrying in the next run
+- **Can AI + YouTube Make $1,000? Our Honest Numbers After a Month** — cancelled · narrate · 45% — Cancelled by you
 - **Overtraining Is Real: 6 Recovery Habits That Grow More Muscle** — waiting · narrate · 45% — Waiting for the free Edge voice quota (resets 2026-12-22 16:32 UTC)
 - **Overtraining and Recovery: What Happens When You Train Too Much, and How to Recover Faster** — cancelled · plan · 2% — Cancelled by you
 - **How Caisson Disease Nearly Stopped the Brooklyn Bridge From Being Built** — done · done · 100% — Finished — see the related-video step for each Short
@@ -26,5 +26,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-22T15:59:25+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-22T16:02:01+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
