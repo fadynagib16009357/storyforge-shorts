@@ -402,7 +402,10 @@ def _narrate(story, speed_scale, engine):
             spd, pause, gain, pitch, rise = tune(sc, i)
         else:
             spd, pause, gain = DELIVERY.get(sc.get("delivery", "calm"), DELIVERY["calm"])
-        audio, words = synth_line(sc["text"], voice, spd * speed_scale, engine)
+        try:
+            audio, words = synth_line(sc["text"], voice, spd * speed_scale, engine)
+        except EdgeUnavailable as ex:  # say which scene failed, so the job log shows it
+            raise type(ex)(f"scene {i + 1} ({sc['text'][:60]!r}): {ex}") from ex
         if lively and not config.OFFLINE:
             audio = pitch_shift(audio, pitch)
             if rise:

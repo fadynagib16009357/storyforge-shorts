@@ -1717,7 +1717,7 @@ def _run_one(job, deadline):
             job["status"] = "waiting"
             job["retry_after"] = state.iso(e.reset_at)
             job["detail"] = f"Waiting for the free {e.service} quota (resets {e.reset_at:%Y-%m-%d %H:%M} UTC)"
-            log(job, job["detail"])
+            log(job, job["detail"] + (f" [{e.detail}]" if e.detail else ""))
             _checkpoint(job)
             return
         except Exception as e:
