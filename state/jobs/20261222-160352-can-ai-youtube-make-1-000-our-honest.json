@@ -19,20 +19,427 @@
  "also_upload": "",
  "created": "2026-12-22T16:03:52+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-22T16:03:52+00:00] job created for bible-chronicles: Can AI + YouTube Make $1,000? Our Honest Numbers After a Month (technology, 4 long min, 0 Shorts, publish=hold)"
+  "[2026-12-22T16:03:52+00:00] job created for bible-chronicles: Can AI + YouTube Make $1,000? Our Honest Numbers After a Month (technology, 4 long min, 0 Shorts, publish=hold)",
+  "[2026-12-22T16:04:09+00:00] using the hand-written production plan 'Can AI + YouTube Make $1,000? Our Honest Numbers After a Month' (seed)",
+  "[2026-12-22T16:04:09+00:00] plan ready: 'Can AI + YouTube Make $1,000? Our Honest Numbers After a Month', 7 chapters, 29 scenes, 544 words, 0 Shorts",
+  "[2026-12-22T16:04:56+00:00] 30 images ready",
+  "[2026-12-22T16:06:57+00:00] narration: 3.8 min at speed 1.00, 544 timed words, voice en-US-AndrewNeural (piper)"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "922557035"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T16:03:52+00:00"
+ "updated": "2026-12-22T16:07:00+00:00",
+ "plan": {
+  "title": "Can AI + YouTube Make $1,000? Our Honest Numbers After a Month",
+  "logline": "We let AI run a YouTube channel for a month. The real numbers, the cost, and five rules that decide who earns and who doesn't.",
+  "source": "YouTube Help; vidIQ; MediaPost; TechCrunch; Tubefilter; our own channel data",
+  "style_extra": "",
+  "characters": [
+   {
+    "id": "creator",
+    "name": "the creator",
+    "look": "adult creator always seen from behind or as a silhouette, no face visible, dark hoodie, short hair, sitting or standing at a desk with a laptop"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "Same AI, different results",
+    "scenes": [
+     {
+      "text": "Two people use the same AI to make YouTube videos. One starts earning. The other makes a pile of videos nobody watches. What's the difference?",
+      "visual": "split composition: left, a person seen from behind at a glowing desk with a rising soft green line on the monitor; right, an identical desk with a tall stack of unwatched video thumbnails as blank grey cards, cool blue light",
+      "chars": [
+       "creator"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom"
+     },
+     {
+      "text": "We tested it for a month on a real channel. Here are the honest numbers, and five rules we learned the hard way.",
+      "visual": "a laptop on a dark desk showing a simple bar chart with no numbers or , a notebook and coffee beside it, moody teal light",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     }
+    ]
+   },
+   {
+    "title": "Rule 1: The money isn't on day one",
+    "scenes": [
+     {
+      "text": "Rule one. YouTube doesn't pay you for views on day one.",
+      "visual": "a closed glass door with a soft golden light behind it, a person seen from behind standing in front of it, dark corridor",
+      "chars": [
+       "creator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "To earn from ads, a channel first needs a thousand subscribers, plus either four thousand hours of watch time in a year, or ten million Shorts views in ninety days.",
+      "visual": "a long staircase rising into soft light, each step glowing faintly, no",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And from February 2027, the hours and the Shorts views both double for new channels.",
+      "visual": "the same staircase stretching twice as high into the clouds, cool dawn light",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "riser"
+     },
+     {
+      "text": "Our fitness channel, after its first month: forty-nine new subscribers, and less than a hundred hours watched. Ad money so far: zero.",
+      "visual": "a phone lying on a desk with a dim screen showing an abstract small upward graph, no numbers, single desk lamp",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "tick"
+     },
+     {
+      "text": "That's not failure. That's the normal start. Anyone selling you a thousand dollars a day is selling you the dream, not the plan.",
+      "visual": "a glossy fake billboard of stacked gold coins in a dark city at night, slightly flickering, no",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Rule 2: Volume is a trap",
+    "scenes": [
+     {
+      "text": "Rule two. More videos is not more money.",
+      "visual": "a conveyor belt carrying identical grey video cards into darkness, industrial light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "In our first week, the AI made three long videos and nine Shorts every day. The typical video got five views.",
+      "visual": "a giant wall of identical tiny screens all showing the same dim image, one person seen from behind looking up at it",
+      "chars": [
+       "creator"
+      ],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "static"
+     },
+     {
+      "text": "Viewers swiped away from the Shorts after about seventeen seconds. YouTube had no reason to push them.",
+      "visual": "a thumb swiping up on a vertical phone screen, motion blur, the screen content blurred and abstract",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "And YouTube's rules say mass-produced, repetitive videos made from the same template can't earn money at all. Using AI is allowed. Copy-paste channels are not.",
+      "visual": "a rubber stamp hovering over a stack of identical papers, red light, no  on the stamp",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "boom"
+     },
+     {
+      "text": "So we cut back. Three long videos a week, each one different. Fewer, better.",
+      "visual": "a single clean desk with one finished film reel under a warm spotlight",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Rule 3: AI does the work, you do the taste",
+    "scenes": [
+     {
+      "text": "Rule three. Let the AI do the work. You keep the taste.",
+      "visual": "a person seen from behind directing a calm glowing robotic arm that edits a film strip, warm and cool light",
+      "chars": [
+       "creator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "Here's what runs on its own every hour. Claude researches the topic and writes the script from real sources.",
+      "visual": "a glowing document floating above a desk, lines of soft light instead of , open books beside it",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "The app draws the pictures, adds a free AI voice, edits the video, and uploads it to YouTube.",
+      "visual": "an assembly of simple glowing modules connected by light: a paintbrush, a sound wave, a film strip, an upload arrow, dark background, no logos",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The cost? A few cents for each new picture, never more than two dollars a video. The servers run on free plans.",
+      "visual": "a few small copper coins on a dark desk next to a laptop, shallow depth of field",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "tick"
+     },
+     {
+      "text": "But the AI can't tell you what's boring. The best change we made came from a human watching a video and saying: this is a lecture, not a story.",
+      "visual": "a person seen from behind watching a video on a monitor in a dark room, arms crossed, frowning silhouette",
+      "chars": [
+       "creator"
+      ],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Rule 4: Copy formulas, not videos",
+    "scenes": [
+     {
+      "text": "Rule four. Study the winners, and copy the formula, never the video.",
+      "visual": "a wall of blank thumbnail frames with one glowing brighter than the rest, a person seen from behind studying it",
+      "chars": [
+       "creator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "Big channels win with patterns: a title that promises a clear payoff, a hook in the first seconds, a list you can use.",
+      "visual": "three glowing simple icons floating in a row: a key, a hook, a checklist, dark background, no",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Take the pattern. Write your own words. Copying someone's script or footage gets you strikes, and reused content can't be monetized.",
+      "visual": "a broken copy machine sparking in a dark office, papers scattered",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "static"
+     },
+     {
+      "text": "And get to the point. When our list started almost two minutes in, viewers left. Now it starts in the first twenty seconds.",
+      "visual": "a stopwatch on a desk with its hand near the top, light streaks of motion, no numbers",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "tick"
+     }
+    ]
+   },
+   {
+    "title": "Rule 5: Do the math",
+    "scenes": [
+     {
+      "text": "Rule five. Do the math before you dream.",
+      "visual": "a chalkboard in a dark room with simple drawn arrows and circles, no numbers or",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "boom"
+     },
+     {
+      "text": "Ad rates vary a lot by topic and country. But say a channel earns five dollars for every thousand views.",
+      "visual": "a small stack of coins growing taller step by step on a dark table, side light",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A thousand dollars a month would then take about two hundred thousand views every month. That's months of steady, good videos, not a weekend.",
+      "visual": "a long road at sunrise stretching to the horizon, a lone figure seen from behind walking on it",
+      "chars": [
+       "creator"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Ads are not the only way, either. Many creators earn more from their own products, services or partner links than from ads.",
+      "visual": "three glowing paths splitting from one point in a dark landscape, each leading to a different soft light",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "This isn't financial advice, and results depend on you. But the pattern is clear.",
+      "visual": "a calm desk at night with a laptop closed and a plant, soft lamp light",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "The real difference",
+    "scenes": [
+     {
+      "text": "So, those two people with the same AI. The one who earns posts less, tests more, and cares what the viewer feels.",
+      "visual": "split composition: left, the person at the glowing desk smiling silhouette with a rising green line; right, the stack of grey cards collapsing, cool light",
+      "chars": [
+       "creator"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     },
+     {
+      "text": "The other one just presses generate.",
+      "visual": "a single finger hovering over a glowing button on a dark keyboard, no  on the button",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "We'll keep sharing the real numbers as this channel grows. Subscribe to follow the experiment.",
+      "visual": "a person seen from behind standing at a window at dawn over a city, laptop open on the desk behind them",
+      "chars": [
+       "creator"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   }
+  ],
+  "research_text": "RESEARCH NOTES (checked 2026-12-22). Educational only, not financial advice.\n1) YouTube Help 72851 (YouTube Partner Program eligibility): 1,000 subscribers with 4,000 qualified watch hours in the past 12 months, or 1,000 subscribers with 10 million qualified Shorts views in the past 90 days. Updates start 1 February 2027.\n2) vidIQ and MediaPost (Aug 10, 2026): from February 1, 2027 new creators need 1,000 subscribers plus 8,000 qualified public watch hours in 365 days or 20 million qualified public Shorts views in 90 days (\"effectively doubled\").\n3) TechCrunch (July 20, 2026) and Tubefilter (July 13, 2026): inauthentic content (generic or repetitive, mass-produced from templates; off-putting; AI personas posing as experts on sensitive topics) cannot be monetized; AI use itself is allowed (\"you can create a higher volume of high-quality content that we want to encourage\").\n4) Own channel data (StoryForge state, Body Decoded): totals for 2026-11-23..2026-12-21: 17,660 views, 5,297 minutes watched (about 88 hours), 49 subscribers gained; not in YPP, so $0 ad revenue. Growth reset note 2026-12-13: after a week of 3 long videos + 9 Shorts a day the median video had 5 views; Shorts were watched about 17 s (26%). Picture cost about $0.04 each, max $2 a video; Edge voice free; GitHub Actions and Gemini free tiers.\n5) RPM example ($5 per 1,000 views) is a hypothetical for the arithmetic only: 1,000 / 5 * 1,000 = 200,000 views.",
+  "sources": [
+   {
+    "title": "YouTube Help: YouTube Partner Programme overview and eligibility",
+    "url": "https://support.google.com/youtube/answer/72851?hl=en-GB"
+   },
+   {
+    "title": "vidIQ: YouTube Monetization Requirements Are Changing in 2027",
+    "url": "https://vidiq.com/blog/post/youtube-partner-program-changes-2027/"
+   },
+   {
+    "title": "MediaPost: YouTube doubles eligibility requirements for creators",
+    "url": "https://www.mediapost.com/publications/article/417147/youtube-doubles-eligibility-requirements-for-creator"
+   },
+   {
+    "title": "TechCrunch: YouTube clarifies policies around AI slop and upsetting videos",
+    "url": "https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/"
+   },
+   {
+    "title": "Tubefilter: YouTube inauthentic content monetization policy update",
+    "url": "https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/"
+   }
+  ],
+  "thumbnail": {
+   "visual": "a person seen from behind at a dark desk, the laptop screen glowing with a single small green upward line, a few coins on the desk, dramatic teal and amber contrast",
+   "text": "$1,000? THE TRUTH",
+   "chars": [
+    "creator"
+   ]
+  },
+  "shorts": [],
+  "yt": {
+   "title": "Can AI + YouTube Make $1,000? Our Honest Numbers After a Month",
+   "titles": [
+    "Can AI + YouTube Make $1,000? Our Honest Numbers After a Month",
+    "We Let AI Run a YouTube Channel. Here's What It Really Earned",
+    "AI YouTube Automation: 5 Rules Nobody Tells You"
+   ],
+   "best": 0,
+   "description_intro": "Can Claude and YouTube really make you $1,000? We let AI run a real YouTube channel for a month: the real numbers (views, subscribers, watch hours, cost), why posting more made it worse, what YouTube's rules say about AI and mass-produced videos, and five rules that decide who earns and who doesn't. Not financial advice; results depend on you. Visuals and voice are AI-generated.",
+   "tags": [
+    "make money online",
+    "youtube automation",
+    "ai youtube channel",
+    "claude ai",
+    "make money with ai",
+    "youtube partner program",
+    "faceless youtube channel",
+    "youtube monetization 2027",
+    "ai side hustle",
+    "passive income",
+    "technology",
+    "tech explained"
+   ],
+   "hashtags": [
+    "#makemoneyonline",
+    "#youtubeautomation",
+    "#ai"
+   ],
+   "pinned_comment": "Want us to share next month's numbers too? Tell us what you'd test.",
+   "playlist": "AI Autopilot Experiments"
+  },
+  "style": "sleek cinematic tech still, cool tones, shallow depth of field",
+  "voice": "en-US-AndrewNeural",
+  "mood": "scifi",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated images and narration",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ]
+ },
+ "tts_engine": "piper"
 }
