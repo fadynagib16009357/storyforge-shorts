@@ -138,7 +138,7 @@ def _edge(text, voice, speed):
             pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", "pipe:0", "-f", "f32le", "-ac", "1", "-ar", str(SR), "pipe:1"],
                                  input=mp3, capture_output=True, check=True).stdout
             audio = np.frombuffer(pcm, np.float32).copy()
-            return audio, (words or _estimate_words(text, len(audio) / SR))
+            return audio, (words or _timed(text, audio))
         except Exception as e:  # network hiccup or service throttling: wait and retry
             last = e
             time.sleep(3 * (attempt + 1))
@@ -208,7 +208,7 @@ def _azure_call(text, voice):
             raw = bytes(res.audio_data)
             pcm = raw[44:] if raw[:4] == b"RIFF" else raw
             audio = (np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0)
-            return audio, (words or _estimate_words(text, len(audio) / SR))
+            return audio, (words or _timed(text, audio))
         det = getattr(res, "cancellation_details", None)
         last = f"{getattr(det, 'reason', res.reason)}: {getattr(det, 'error_details', '')}"
         if any(k in str(last) for k in ("401", "403", "Authentication", "Unauthorized")):
@@ -261,7 +261,7 @@ def _gcloud(text, speed, voice=None):
                 if m:
                     starts[int(m.group(1))] = float(tp.get("timeSeconds", 0.0))
             if len(starts) < len(tokens):
-                return audio, _estimate_words(text, dur)
+                return audio, _timed(text, audio)
             words = [(w, starts[i], starts[i + 1] if i + 1 < len(tokens) else dur) for i, w in enumerate(tokens)]
             return audio, words
         except GcloudUnavailable:
@@ -297,7 +297,7 @@ def _piper(text, speed):
     sr = chunks[0].sample_rate
     a = np.concatenate([c.audio_float_array.astype(np.float32).reshape(-1) for c in chunks])
     a = np.interp(np.arange(int(len(a) * SR / sr)) * sr / SR, np.arange(len(a)), a).astype(np.float32)
-    return a, _estimate_words(text, len(a) / SR)
+    return a, _timed(text, a)
 
 
 def is_edge(voice):
@@ -330,7 +330,7 @@ def synth_line(text, voice, speed, engine=None):
         offset += len(audio) / SR
     audio = np.concatenate(chunks) if chunks else np.zeros(SR // 2, np.float32)
     if not words:
-        words = _estimate_words(text, len(audio) / SR)
+        words = _timed(text, audio)
     return audio, words
 
 
@@ -346,6 +346,12 @@ def align_to_text(text, words):
     weights = np.array([len(re.sub(r"\W", "", w)) + 1 for w in orig], float)
     edges = t0 + np.concatenate([[0], np.cumsum(weights)]) / weights.sum() * (t1 - t0)
     return [(w, float(edges[i]), float(edges[i + 1])) for i, w in enumerate(orig)]
+
+
+def _timed(text, audio):
+    """Word timings for a voice that reported none: heard by Whisper when it can, else estimated from word length."""
+    from . import stt
+    return stt.align(text, audio, SR) or _estimate_words(text, len(audio) / SR)
 
 
 def _estimate_words(text, dur):
