@@ -15,13 +15,13 @@
  "spread": true,
  "auto": false,
  "script": "used/20261222-overtraining-recovery.json",
- "first": false,
+ "first": true,
  "also_upload": "",
  "created": "2026-12-22T11:14:25+00:00",
- "status": "waiting",
+ "status": "running",
  "stage": "narrate",
  "progress": 45,
- "detail": "Waiting for the free Edge voice quota (resets 2026-12-22 14:05 UTC)",
+ "detail": "Re-making from: Recording the narration",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -33,7 +33,9 @@
   "[2026-12-22T11:15:48+00:00] 48 images ready",
   "[2026-12-22T11:16:56+00:00] Waiting for the free Edge voice quota (resets 2026-12-22 12:16 UTC)",
   "[2026-12-22T13:03:14+00:00] restored saved work files from the previous run",
-  "[2026-12-22T13:05:48+00:00] Waiting for the free Edge voice quota (resets 2026-12-22 14:05 UTC)"
+  "[2026-12-22T13:05:48+00:00] Waiting for the free Edge voice quota (resets 2026-12-22 14:05 UTC)",
+  "[2026-12-22T14:28:03+00:00] redo requested from narrate",
+  "[2026-12-22T14:28:04+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [],
@@ -42,7 +44,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T13:05:53+00:00",
+ "updated": "2026-12-22T14:28:04+00:00",
  "plan": {
   "title": "Overtraining Is Real: 6 Recovery Habits That Grow More Muscle",
   "logline": "Muscles grow after the workout, not during it. What overtraining really is, and six recovery habits that let your body build what you trained.",
@@ -785,5 +787,5 @@
   ]
  },
  "fal_spend_usd": 0.199,
- "retry_after": "2026-12-22T14:05:48+00:00"
+ "redo_narration": true
 }
