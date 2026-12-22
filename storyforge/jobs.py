@@ -522,6 +522,22 @@ def handle_request(req):
         kw = {k: bool(req[k]) for k in ("auto", "paused") if k in req}
         discover.set_schedule(key, **kw)
         return f"schedule {key}: {kw}"
+    if a == "voice_sample":  # owner 2026-12-23: hear the Chatterbox voice; saved to state/previews/ as an MP3
+        import subprocess
+        import numpy as np
+        from . import tts
+        text = str(req.get("topic") or "") or (
+            "Stop saying very good. Say this instead. Excellent. Your work is excellent. Amazing. The food here is "
+            "amazing. Subscribe and become a fluent English speaker, one lesson at a time.")
+        parts = [x.strip() + "." for x in re.split(r"(?<=[.!?])\s+", text[:600]) if x.strip(" .")]
+        cache = config.WORK_DIR / "voice-sample"
+        audio = np.concatenate([np.concatenate([tts._chatterbox(tts._speakable(x), 1.0, {"cache_dir": str(cache)})[0],
+                                                np.zeros(int(0.35 * tts.SR), np.float32)]) for x in parts])
+        out = config.STATE_DIR / "previews" / f"chatterbox-sample-{state.now().strftime('%Y%m%d-%H%M%S')}.mp3"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(tts.SR), "-ac", "1", "-i", "pipe:0",
+                        "-b:a", "96k", str(out)], input=np.clip(audio, -1, 1).astype(np.float32).tobytes(), check=True)
+        return f"voice_sample: {out.name} ({len(audio) / tts.SR:.1f} s)"
     if a == "captions":  # add CC subtitles to an already-published long video
         from . import channels, storage, youtube
         job = load(str(req.get("id", "")))
