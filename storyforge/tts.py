@@ -231,13 +231,13 @@ def _chatterbox(text, speed, ctx):
         p = _cbx_start()
         p.stdin.write(json.dumps({"text": text, "out": str(f) + ".tmp.npy"}) + "\n")
         p.stdin.flush()
-        r = _cbx_reply(max(180, 6 * len(text.split()) * config.CHATTERBOX_MAX_RTF))
+        r = _cbx_reply(max(600, 60 * len(text.split())))  # only a stuck worker times out
         if not r.get("ok"):
             raise ChatterboxUnavailable(f"Chatterbox failed: {r.get('error')}")
         os.replace(str(f) + ".tmp.npy", f)
         _cbx["gen"] += r.get("gen", 0.0)
         _cbx["sec"] += r.get("sec", 0.0)
-        if _cbx["sec"] >= 30 and _cbx["gen"] / _cbx["sec"] > config.CHATTERBOX_MAX_RTF:
+        if config.CHATTERBOX_MAX_RTF > 0 and _cbx["sec"] >= 30 and _cbx["gen"] / _cbx["sec"] > config.CHATTERBOX_MAX_RTF:
             _cbx["failed"] = (f"Chatterbox too slow here ({_cbx['gen'] / _cbx['sec']:.1f} s of work per second "
                               f"of speech; limit {config.CHATTERBOX_MAX_RTF})")
             raise ChatterboxUnavailable(_cbx["failed"])

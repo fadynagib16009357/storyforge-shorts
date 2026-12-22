@@ -65,7 +65,15 @@ def test_missing_install_uses_normal_voice(cbx, monkeypatch, tmp_path):
     assert tts.narrate(story(tmp_path / "c"))["engine"] == "edge"
 
 
-def test_too_slow_falls_back(cbx, monkeypatch):
+def test_slow_is_fine_without_a_limit(cbx):
+    from storyforge import tts
+    cache = cbx(slow=9.0)
+    s = story(cache)
+    s["scenes"] = [{"text": " ".join(["word"] * 40) + f" {i}"} for i in range(3)]
+    assert tts.narrate(s)["engine"] == "chatterbox"  # owner 2026-12-23: no limit
+
+
+def test_too_slow_falls_back_only_with_a_limit(cbx, monkeypatch):
     from storyforge import config, tts
     cache = cbx(slow=9.0)
     monkeypatch.setattr(config, "CHATTERBOX_MAX_RTF", 4.0)

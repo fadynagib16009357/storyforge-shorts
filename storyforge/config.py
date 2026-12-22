@@ -59,11 +59,13 @@ GOOGLE_TTS_VOICE = env("GOOGLE_TTS_VOICE", "ar-XA-Wavenet-B")  # Arabic male; ar
 WHISPER_ALIGN = env_bool("WHISPER_ALIGN", True)
 WHISPER_MODEL = env("WHISPER_MODEL", "base")  # tiny / base / small: bigger hears Arabic better but is slower
 # Chatterbox Turbo (Resemble AI, MIT, free, CPU): English narration with no daily quota, for channels whose
-# "tts_engine" is "chatterbox". It runs in its own Python environment (the workflow builds it); if that is missing,
-# fails, or is slower than CHATTERBOX_MAX_RTF seconds of work per second of speech, the video uses its normal voice.
+# "tts_engine" is "chatterbox". It runs in its own Python environment (the workflow builds it); if that is missing
+# or fails, the video uses its normal voice. Owner 2026-12-23: no limit on Chatterbox: however slow it is, it keeps
+# going (finished lines are cached, so a long narration continues over several runs). CHATTERBOX_MAX_RTF > 0 would
+# bring back a speed limit (seconds of work per second of speech).
 CHATTERBOX = env_bool("CHATTERBOX", True)
 CHATTERBOX_PYTHON = env("CHATTERBOX_PYTHON", os.path.expanduser("~/.cache/sf-chatterbox/bin/python"))
-CHATTERBOX_MAX_RTF = float(env("CHATTERBOX_MAX_RTF") or 4.0)
+CHATTERBOX_MAX_RTF = float(env("CHATTERBOX_MAX_RTF") or 0)
 GEMINI_MODEL = env("GEMINI_MODEL")  # optional; auto-picks the newest Flash model
 FAL_KEY = env("FAL_KEY")  # fal.ai: new mascot pictures (paid, prepaid balance; see storyforge/mascot.py)
 MASCOT_MAX_USD_PER_VIDEO = float(env("MASCOT_MAX_USD_PER_VIDEO") or 2)
