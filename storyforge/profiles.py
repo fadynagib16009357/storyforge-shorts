@@ -281,7 +281,7 @@ PROFILES = {
         "short_cta": 'watch the full video, ending with exactly: "الحكاية كاملة على القناة."',
         # owner 2026-12-23: every long video and Short starts and ends with these lines (added by planner._bookend)
         "open_line": "صلّوا على النبي، عليه الصلاة والسلام.",
-        "close_line": "صلّوا على النبي، وماتنسوش تعملوا لايك واشتراك، عشان تعرفوا حكاوي أكتر.",
+        "close_line": "ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
         # owner 2026-12-23: VoiceTut is trained on Egyptian Arabic only; narration in فصحى came out slurred and read.
         # The narration is now told in Egyptian colloquial, like a café storyteller.
         "ar_rule": """LANGUAGE: the narration ("text" of every scene, in the long video and the Shorts) is spoken EGYPTIAN
