@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "running",
- "stage": "images",
- "progress": 32,
- "detail": "Generating images: 32/56",
+ "status": "waiting",
+ "stage": "narrate",
+ "progress": 45,
+ "detail": "Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -60,17 +60,18 @@
   "[2026-12-23T21:11:07+00:00] script ready: waiting for review before pictures and narration",
   "[2026-12-23T22:03:29+00:00] plan patched before redo: style/characters + 2 scene visuals + 2 narration lines",
   "[2026-12-23T22:03:29+00:00] script reviewed and approved with corrections",
-  "[2026-12-23T22:03:29+00:00] restored saved work files from the previous run"
+  "[2026-12-23T22:03:29+00:00] restored saved work files from the previous run",
+  "[2026-12-23T22:05:48+00:00] 56 images ready"
  ],
  "assets": {
   "shorts": [],
-  "work": "930477968"
+  "work": "930892526"
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-23T22:04:57+00:00",
+ "updated": "2026-12-23T22:43:30+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
