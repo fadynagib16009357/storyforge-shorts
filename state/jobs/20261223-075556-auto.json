@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T07:55:56+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 85,
- "detail": "Rendering Short 5 of 5",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 5 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -37,7 +37,13 @@
   "[2026-12-23T08:05:48+00:00] Short 2 rendered: 31.0s — Stop Saying 'I Think' in Meetings",
   "[2026-12-23T08:09:06+00:00] Short 3 rendered: 31.4s — Stop Saying 'I Think' in English",
   "[2026-12-23T08:12:15+00:00] Short 4 rendered: 30.5s — Stop Saying I Think (Use This Instead)",
-  "[2026-12-23T08:15:57+00:00] Short 5 rendered: 34.9s — Stop Saying 'I Think' in English"
+  "[2026-12-23T08:15:57+00:00] Short 5 rendered: 34.9s — Stop Saying 'I Think' in English",
+  "[2026-12-23T08:16:03+00:00] quality checks passed",
+  "[2026-12-23T08:16:09+00:00] Short 1 uploaded: https://youtube.com/shorts/v_4r9HYXw7g (public). Related video: none",
+  "[2026-12-23T08:16:12+00:00] Short 2 uploaded: https://youtube.com/shorts/_CSLVa8K_jw (public). Related video: none",
+  "[2026-12-23T08:16:16+00:00] Short 3 uploaded: https://youtube.com/shorts/csMXfBi7qgY (public). Related video: none",
+  "[2026-12-23T08:16:20+00:00] Short 4 uploaded: https://youtube.com/shorts/popfPdO726A (public). Related video: none",
+  "[2026-12-23T08:16:24+00:00] Short 5 uploaded: https://youtube.com/shorts/nv1jWr9sVX0 (public). Related video: none"
  ],
  "assets": {
   "shorts": [
@@ -82,12 +88,83 @@
     "title": "Stop Saying 'I Think' in English"
    }
   ],
-  "work": "926633330"
+  "work": "926708705"
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "v_4r9HYXw7g",
+    "url": "https://youtube.com/shorts/v_4r9HYXw7g",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T08:16:09+00:00",
+    "title": "Stop Saying 'I Think' For Better English",
+    "related": {
+     "status": "none"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": true
+   },
+   {
+    "n": 2,
+    "video_id": "_CSLVa8K_jw",
+    "url": "https://youtube.com/shorts/_CSLVa8K_jw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T08:16:12+00:00",
+    "title": "Stop Saying 'I Think' in Meetings",
+    "related": {
+     "status": "none"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": true
+   },
+   {
+    "n": 3,
+    "video_id": "csMXfBi7qgY",
+    "url": "https://youtube.com/shorts/csMXfBi7qgY",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T08:16:16+00:00",
+    "title": "Stop Saying 'I Think' in English",
+    "related": {
+     "status": "none"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 4,
+    "video_id": "popfPdO726A",
+    "url": "https://youtube.com/shorts/popfPdO726A",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T08:16:20+00:00",
+    "title": "Stop Saying I Think (Use This Instead)",
+    "related": {
+     "status": "none"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 5,
+    "video_id": "nv1jWr9sVX0",
+    "url": "https://youtube.com/shorts/nv1jWr9sVX0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T08:16:24+00:00",
+    "title": "Stop Saying 'I Think' in English",
+    "related": {
+     "status": "none"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ]
  },
- "updated": "2026-12-23T08:15:57+00:00",
+ "updated": "2026-12-23T08:16:27+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Stop Saying 'I Think': 5 Better Ways to Express Your Opinion",
@@ -978,5 +1055,95 @@
   "scripture_tag": "WEB",
   "img_map": []
  },
- "tts_engine": "chatterbox"
+ "tts_engine": "chatterbox",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-23T08:16:03+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": [],
+   "4": [],
+   "5": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": null,
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261223-075556-auto-short1.mp4",
+    "title": "Stop Saying 'I Think' For Better English",
+    "description": "Stop saying 'I think' all the time. Here is a better way to share your opinion.\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishSpeaking #EnglishTips",
+    "titles": [
+     "Stop Saying 'I Think' For Better English",
+     "Sound More Confident Without 'I Think'",
+     "How To Share Opinions Like A Native Speaker"
+    ],
+    "related_video": ""
+   },
+   {
+    "n": 2,
+    "file": "20261223-075556-auto-short2.mp4",
+    "title": "Stop Saying 'I Think' in Meetings",
+    "description": "Want to sound smarter in meetings? Stop using 'I think'.\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishSpeaking #Vocabulary",
+    "titles": [
+     "Stop Saying 'I Think' in Meetings",
+     "Sound Smarter Using This One Phrase",
+     "Better Ways to Express Your Opinion"
+    ],
+    "related_video": ""
+   },
+   {
+    "n": 3,
+    "file": "20261223-075556-auto-short3.mp4",
+    "title": "Stop Saying 'I Think' in English",
+    "description": "Stop saying 'I think' and use this natural phrase instead.\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishSpeaking #EnglishPhrases",
+    "titles": [
+     "Stop Saying 'I Think' in English",
+     "Sound Smarter: Better Ways to Give Opinions",
+     "Stop Saying 'I Think' - Use This Instead"
+    ],
+    "related_video": ""
+   },
+   {
+    "n": 4,
+    "file": "20261223-075556-auto-short4.mp4",
+    "title": "Stop Saying I Think (Use This Instead)",
+    "description": "Stop saying I think and use this polite phrase.\n\nAI-generated narration and images. Original music.\n\n#Shorts #EnglishLearning #SpeakEnglish #EnglishTips",
+    "titles": [
+     "Stop Saying I Think (Use This Instead)",
+     "Sound Smarter When You Share Opinions",
+     "How To Sound Polite In English"
+    ],
+    "related_video": ""
+   },
+   {
+    "n": 5,
+    "file": "20261223-075556-auto-short5.mp4",
+    "title": "Stop Saying 'I Think' in English",
+    "description": "Stop saying 'I think' and use these 5 better phrases.\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishSpeaking #Vocabulary",
+    "titles": [
+     "Stop Saying 'I Think' in English",
+     "5 Better Ways Than 'I Think'",
+     "Sound Smarter Than 'I Think'"
+    ],
+    "related_video": ""
+   }
+  ]
+ },
+ "verify_tries": 1
 }
