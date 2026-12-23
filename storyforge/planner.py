@@ -314,6 +314,8 @@ Return JSON: {{"angle": "...", "scenes": [{{"text": "...", "scripture": "", "int
     raw = llm.generate_json(prompt, system=_system(job), temperature=0.9)
     out = _obj(raw)
     out["scenes"] = [x for x in _obj(raw, "scenes") if isinstance(x, dict)]
+    for x in out["scenes"]:
+        x["chars"] = _char_ids(x.get("chars"))
     out["yt"] = out.get("yt") if isinstance(out.get("yt"), dict) else {}
     titles = [t for t in (out["yt"].get("titles") or []) if isinstance(t, str) and t.strip()]
     if titles and not out["yt"].get("title"):
@@ -577,14 +579,14 @@ def _use_library(plan, style="anime_anatomy"):
     used = set()
     for sc in [s for ch in plan.get("chapters", []) for s in ch.get("scenes", [])] + \
               [s for sh in plan.get("shorts", []) if isinstance(sh, dict) for s in sh.get("scenes", [])]:
-        sc["chars"] = list(dict.fromkeys(remap.get(c, _library_id(c, "", style)) for c in sc.get("chars") or []))
+        sc["chars"] = list(dict.fromkeys(remap.get(c, _library_id(c, "", style)) for c in _char_ids(sc.get("chars"))))
         used.update(sc["chars"])
     used = used or set(remap.values()) or {next(reversed(lib))}
     plan["characters"] = [{"id": k, "name": lib[k]["name"], "look": lib[k]["look"]} for k in lib if k in used]
     plan["char_refs"] = {k: dict(lib[k]["refs"]) for k in lib if k in used}
     th = plan.get("thumbnail")
     if isinstance(th, dict):
-        th["chars"] = [c for c in dict.fromkeys(remap.get(c, _library_id(c, "", style)) for c in th.get("chars") or []) if c in used]
+        th["chars"] = [c for c in dict.fromkeys(remap.get(c, _library_id(c, "", style)) for c in _char_ids(th.get("chars"))) if c in used]
 
 
 def finalize(job, plan):
@@ -656,8 +658,18 @@ def finalize(job, plan):
     if all_scenes(plan):
         th.setdefault("visual", all_scenes(plan)[0]["visual"])
     th["text"] = " ".join((th.get("text") or plan["title"]).split()[:4]).upper()
-    th["chars"] = [c for c in th.get("chars", []) if c in ids]
+    th["chars"] = [c for c in _char_ids(th.get("chars")) if c in ids]
     return plan
+
+
+def _char_ids(chars):
+    """Scene character ids. The model sometimes returns whole character objects instead of ids: keep their id."""
+    out = []
+    for c in chars if isinstance(chars, list) else []:
+        c = c.get("id") if isinstance(c, dict) else c
+        if isinstance(c, str) and c:
+            out.append(c)
+    return out
 
 
 def _clean_scene(s, ids, warnings, short=False, n_long=0, language="en"):
@@ -691,7 +703,7 @@ def _clean_scene(s, ids, warnings, short=False, n_long=0, language="en"):
     for extra in ("environment", "composition"):
         if s.get(extra) and s[extra] not in s["visual"]:
             s["visual"] = f"{s['visual']}, {s[extra]}"
-    s["chars"] = [c for c in (s.get("chars") or []) if c in ids]
+    s["chars"] = [c for c in _char_ids(s.get("chars")) if c in ids]
     s["camera"] = s.get("camera") if s.get("camera") in CAMERAS else random.choice(CAMERAS)
     s["sfx"] = s.get("sfx") if s.get("sfx") in SFX else "none"
     s["delivery"] = s.get("delivery") if s.get("delivery") in DELIVERY else ("calm" if not ref else "soft")
