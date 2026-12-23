@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T14:12:59+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [
   {
@@ -53,7 +53,9 @@
   "[2026-12-23T20:47:49+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/jM9Ryfxzewg/edit → 'Related video' → choose “Make vs Do: 14 Common Verbs You Are Mixing Up” (https://youtu.be/8tYu3vTPDAI) → Save.",
   "[2026-12-23T20:47:52+00:00] Short 2 uploaded: https://youtube.com/shorts/-OLps762Vd4 (public). Related video: manual_required",
   "[2026-12-23T20:47:52+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-OLps762Vd4/edit → 'Related video' → choose “Make vs Do: 14 Common Verbs You Are Mixing Up” (https://youtu.be/8tYu3vTPDAI) → Save.",
-  "[2026-12-23T20:50:27+00:00] restored saved work files from the previous run"
+  "[2026-12-23T20:50:27+00:00] restored saved work files from the previous run",
+  "[2026-12-23T20:50:43+00:00] publishing verified: 8tYu3vTPDAI=public, jM9Ryfxzewg=public, -OLps762Vd4=public",
+  "[2026-12-23T20:50:44+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -98,9 +100,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/jM9Ryfxzewg/edit → 'Related video' → choose “Make vs Do: 14 Common Verbs You Are Mixing Up” (https://youtu.be/8tYu3vTPDAI) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -116,9 +118,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-OLps762Vd4/edit → 'Related video' → choose “Make vs Do: 14 Common Verbs You Are Mixing Up” (https://youtu.be/8tYu3vTPDAI) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -128,11 +130,11 @@
    "requested": "public",
    "uploaded_at": "2026-12-23T20:47:43+00:00",
    "thumbnail": "set",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-23T20:50:27+00:00",
+ "updated": "2026-12-23T20:50:44+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Make vs Do: Stop Mixing Up These 14 English Verbs",
@@ -1675,5 +1677,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
