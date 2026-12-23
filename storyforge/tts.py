@@ -332,7 +332,9 @@ def _voicetut(text, speed, voice, ctx):
             best, best_score = a, score
         if score >= 0.9:
             break
-    return _finish_line(best, text, speed)
+    # owner 2026-12-23: never time-stretch VoiceTut (ffmpeg tempo changes made it sound read and smeared); the video
+    # is as long as the natural narration
+    return _finish_line(best, text, 1.0)
 
 
 def take_score(text, audio):

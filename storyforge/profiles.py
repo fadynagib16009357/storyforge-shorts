@@ -242,9 +242,9 @@ PROFILES = {
   build suspense with questions and turns ("لكن..."، "وفجأة..."، "وهنا بدأت الحكاية الحقيقية."), tell what people
   did, decided and felt, then what happened next. Never a row of dates, numbers or names: at most one date per
   chapter. Every scene moves the story forward; recap nothing.
-- Write for the voice: commas where a storyteller takes a breath, "..." for a dramatic pause, and full vowel marks
-  (تشكيل) on names and on any word the voice could misread (عَنْتَرة، عَبْس، شَدّاد). Never put two sentences that
-  start with the same words next to each other.
+- Write for the voice: commas where a storyteller takes a breath, "..." for a dramatic pause, vowel marks only on a
+  name or word the voice would clearly misread (not everywhere). Never put two sentences that start with the same words
+  next to each other.
 - Narrator, never a historian or eyewitness: no invented personal experience.
 - The app itself adds "صلّوا على النبي" as the first line and the call to action as the last line of every video and
   Short (owner 2026-12-23): do NOT write any greeting, prayer line or like/subscribe request yourself.
