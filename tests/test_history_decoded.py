@@ -120,4 +120,6 @@ def test_arab_history_is_arabic_and_never_depicts_the_prophet():
     o = jobs.clean_options({"channel": "money-mechanics", "topic": "غزوة بدر"})
     assert (o["profile"], o["language"]) == ("arab_history", "ar") and o["voice"] == "ar-VoiceTut-Mohammed"
     r = profiles.get("arab_history")["rules"]
-    assert "NEVER depict the Prophet" in r and "ﷺ" in r and "اشترك" in r
+    assert "NEVER depict the Prophet" in r and "ﷺ" in r
+    p = profiles.get("arab_history")
+    assert "صلّوا على النبي" in p["open_line"] and "الاشتراك" in p["close_line"]  # owner 2026-12-23

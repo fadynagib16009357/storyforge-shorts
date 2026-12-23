@@ -610,6 +610,32 @@ def _use_library(plan, style="anime_anatomy"):
         th["chars"] = [c for c in dict.fromkeys(remap.get(c, _library_id(c, "", style)) for c in _char_ids(th.get("chars"))) if c in used]
 
 
+def _bookend(plan, prof):
+    """A channel's fixed first and last lines (owner 2026-12-23, History Decoded: "صلّوا على النبي" at the start and
+    the end of every long video and Short, then like and subscribe). Added here so the model can never skip them."""
+    first, last = prof.get("open_line"), prof.get("close_line")
+    if not (first or last):
+        return
+
+    def line(sc, text):
+        return {**{k: v for k, v in sc.items() if k not in ("chart", "scripture", "intro", "emphasis")},
+                "text": text, "sfx": "none", "delivery": "warm", "beat": "build"}
+    lists = [plan["chapters"][0]["scenes"], plan["chapters"][-1]["scenes"]] if plan.get("chapters") else []
+    for i, scenes in enumerate([lists[0]] if lists else []):
+        if first and scenes and scenes[0].get("text") != first:
+            scenes.insert(0, line(scenes[0], first))
+    if lists and last and lists[1] and lists[1][-1].get("text") != last:
+        lists[1].append(line(lists[1][-1], last))
+    for sh in plan.get("shorts", []):
+        sc = sh["scenes"]
+        if first and sc and sc[0].get("text") != first:
+            hook = sc[0]
+            sc.insert(0, line(hook, first))
+            sc[0]["beat"] = "hook"  # the hook headline still shows on the first seconds
+        if last and sc and sc[-1].get("text") != last:
+            sc.append({**line(sc[-1], last), "beat": "end"})
+
+
 def finalize(job, plan):
     """Validate + clean a plan (AI-written or a hand-written seed). Resolves scripture to exact WEB text."""
     plan.setdefault("chapters", [])
@@ -669,6 +695,7 @@ def finalize(job, plan):
         yt["title"] = (yt.get("title") or sh.get("angle") or plan["title"]).strip()[:90]
         shorts.append({"n": len(shorts) + 1, "angle": sh.get("angle", ""), "scenes": sc, "yt": yt})
     plan["shorts"] = shorts
+    _bookend(plan, prof)
     if not shorts and job["shorts"]:
         raise QualityRejected("no valid Shorts scripts")
     yt = plan.setdefault("yt", {})

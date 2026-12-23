@@ -220,7 +220,9 @@ PROFILES = {
   العرب"): heroes, poets and tribes of old Arabia (عنترة بن شداد، حاتم الطائي، امرؤ القيس، الزير سالم وحرب البسوس، داحس
   والغبراء، زرقاء اليمامة), famous Arab sayings and the stories behind them, and tales from Arab history.
 - The Prophet's battles: tell them with deep respect, following the well-known accounts of the Sira and the research
-  notes: say "النبي محمد ﷺ" / "رسول الله ﷺ" (with ﷺ after his name every time), "رضي الله عنه" after a companion's name;
+  notes: say "النبي محمد صلى الله عليه وسلم" (in narration write
+  "صلى الله عليه وسلم" in full after his name every time, because the voice cannot read the ﷺ sign; ﷺ only in titles,
+  descriptions and pinned comments), "رضي الله عنه" after a companion's name;
   never invent words, thoughts or dialogue for the Prophet or the companions, never joke about them, and say "تذكر كتب
   السيرة" when an event comes from the Sira. Battles at the level of plans, decisions, places and consequences.
 - Arab tales: many are legend or poetry tradition: say so clearly ("تروي الحكاية"، "تقول الرواية"، "يختلف المؤرخون"),
@@ -235,7 +237,8 @@ PROFILES = {
   gatherings, "footsteps" for walking; about one scene in three gets an effect, not every scene. Calm desert music plays
   softly under the voice by itself.
 - Narrator, never a historian or eyewitness: no invented personal experience.
-- The channel's call to action is "اشترك ليصلك المزيد من حكايات التاريخ العربي." Use it once, as the closing line.
+- The app itself adds "صلّوا على النبي" as the first line and the call to action as the last line of every video and
+  Short (owner 2026-12-23): do NOT write any greeting, prayer line or like/subscribe request yourself.
 - Charts: when the notes contain 3-8 comparable figures (dates, sizes, distances), add a "chart" scene using only
   numbers from the notes, with the source.
 - Visuals: cinematic, period-accurate scenes of places, cities, markets, ships, manuscripts, buildings, objects and
@@ -256,6 +259,9 @@ PROFILES = {
         "charts": True, "quick_shorts": True,
         "hook_example": "سقطت غرناطة دون معركة كبيرة.",
         "short_cta": 'watch the full video, ending with exactly: "الحكاية كاملة على القناة."',
+        # owner 2026-12-23: every long video and Short starts and ends with these lines (added by planner._bookend)
+        "open_line": "صلّوا على النبي، صلى الله عليه وسلم.",
+        "close_line": "صلّوا على النبي، ولا تنسَوا الإعجاب والاشتراك، لتعرفوا قصصًا أكثر.",
         "formats": {
             "documentary": "the full story in order, from the beginning to what it left behind",
             "investigation": "open with the mystery or question, test the explanations one by one, reveal the best answer",
