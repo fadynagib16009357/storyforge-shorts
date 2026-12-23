@@ -22,4 +22,9 @@ for speaker in ("Mohammed", "Yasmin"):
         assert nar["duration"] > 3, "audio too short"
         sf.write(out / f"{speaker}-{name}.wav", nar["audio"], nar["sr"])
         print(f"{speaker} {name}: {nar['duration']:.1f} s of audio in {time.time() - t0:.0f} s, {len(nar['words'])} words")
+from faster_whisper import WhisperModel  # noqa: E402
+
+w = WhisperModel("small", device="cpu", compute_type="int8")
+for f in sorted(out.glob("*.wav")):  # what a listener (Whisper) hears, to compare with LINES
+    print(f"{f.stem} heard: " + " ".join(s.text.strip() for s in w.transcribe(str(f), language="ar")[0]))
 print(f"speed: {tts._vt['gen'] / tts._vt['sec']:.1f} s of work per second of speech")

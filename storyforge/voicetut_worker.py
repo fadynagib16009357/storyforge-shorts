@@ -16,7 +16,7 @@ def main():
     from voicetut_tts import VoiceTutTTS
 
     torch.set_num_threads(max(1, os.cpu_count() or 1))
-    steps = int(os.environ.get("VOICETUT_STEPS") or 32)
+    steps = int(os.environ.get("VOICETUT_STEPS") or 16)
     # float32: half precision is slow or unsupported on CPUs
     model = VoiceTutTTS.from_pretrained(os.environ.get("VOICETUT_MODEL") or "mohammedaly22/VoiceTut-TTS",
                                         device="cpu", dtype="float32")
