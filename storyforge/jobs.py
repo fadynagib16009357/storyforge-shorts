@@ -1096,6 +1096,8 @@ def stage_narrate(job, deadline):
         return
     _need(deadline, 600, "narration")
     plan = job["plan"]
+    from . import planner
+    planner._bookend(plan, profiles.get(job["profile"]))  # plans written before the owner's fixed lines get them too
     scenes = []
     for ch in plan["chapters"]:
         for j, s in enumerate(ch["scenes"]):
@@ -1211,6 +1213,8 @@ def stage_shorts(job, deadline):
     wd = work_dir(job)
     plan = job["plan"]
     imap = plan["img_map"]
+    from . import planner
+    planner._bookend(plan, profiles.get(job["profile"]))  # plans written before the owner's fixed lines get them too
     done = {s["n"] for s in job["assets"]["shorts"]}
     lmax = float(job.get("short_seconds", 60))
     for sh in plan["shorts"]:
