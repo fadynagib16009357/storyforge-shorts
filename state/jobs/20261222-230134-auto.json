@@ -18,25 +18,31 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "plan",
  "progress": 2,
  "detail": "'plan' failed; retrying in the next run",
  "attempts": {
-  "plan": 1
+  "plan": 2
  },
  "errors": [
   {
    "at": "2026-12-22T23:59:12+00:00",
    "stage": "plan",
    "message": "plan failed (attempt 1/3): QualityRejected('Short 4 has too few scenes')"
+  },
+  {
+   "at": "2026-12-23T00:02:01+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 2/3): TypeError(\"unhashable type: 'dict'\")"
   }
  ],
  "warnings": [],
  "log": [
   "[2026-12-22T23:01:34+00:00] job created for bible-chronicles: auto (english_lessons, no long min, 6 Shorts, publish=public)",
   "[2026-12-22T23:58:56+00:00] topic chosen automatically: Stop Saying 'Very': 10 Advanced Alternatives for Daily Conversation",
-  "[2026-12-22T23:59:12+00:00] plan failed (attempt 1/3): QualityRejected('Short 4 has too few scenes')"
+  "[2026-12-22T23:59:12+00:00] plan failed (attempt 1/3): QualityRejected('Short 4 has too few scenes')",
+  "[2026-12-23T00:02:01+00:00] plan failed (attempt 2/3): TypeError(\"unhashable type: 'dict'\")"
  ],
  "assets": {
   "shorts": []
@@ -44,7 +50,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T00:01:42+00:00",
+ "updated": "2026-12-23T00:02:01+00:00",
  "topic_auto": true,
  "plan_steps": {
   "research": {
@@ -562,6 +568,429 @@
      "#SpeakEnglish"
     ],
     "title": "Stop Saying Very Angry"
+   }
+  },
+  "short_3": {
+   "angle": "vertical",
+   "scenes": [
+    {
+     "text": "Stop saying very happy. Say ecstatic.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A person smiling brightly in a sunlit living room, holding a glowing gift box, warm golden light, cinematic soft focus",
+     "chars": [
+      {
+       "id": "narrator",
+       "name": "Teacher",
+       "look": "friendly teacher in a bright cozy room, warm natural light, casual attire"
+      }
+     ],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "intrigue",
+     "beat": "hook",
+     "emphasis": [
+      "very happy",
+      "ecstatic"
+     ]
+    },
+    {
+     "text": "Ecstatic means extremely happy and excited.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Close up of hands clapping with joy, bright cheerful background, indoor warm lighting",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "Ecstatic",
+      "extremely happy"
+     ]
+    },
+    {
+     "text": "She was ecstatic when she won the prize.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A happy woman holding a golden trophy in a bright room, natural soft lighting",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "ecstatic"
+     ]
+    },
+    {
+     "text": "They were ecstatic about their new home.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A joyful couple standing in an empty sunlit apartment, smiling and laughing",
+     "chars": [],
+     "camera": "pan_left",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "ecstatic"
+     ]
+    },
+    {
+     "text": "Stop saying very happy.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A person looking at a notebook with a pen, cozy wooden desk, soft morning light",
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "none",
+     "delivery": "urgent",
+     "beat": "build",
+     "emphasis": [
+      "very happy"
+     ]
+    },
+    {
+     "text": "Say ecstatic instead!",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A close up of a bright green checkmark drawn on paper, friendly bright atmosphere",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "ecstatic"
+     ]
+    },
+    {
+     "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Friendly teacher smiling in a warm cozy study room, soft glowing lights in the background",
+     "chars": [
+      {
+       "id": "narrator",
+       "name": "Teacher",
+       "look": "friendly teacher in a bright cozy room, warm natural light, casual attire"
+      }
+     ],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "fluent English speaker"
+     ]
+    }
+   ],
+   "yt": {
+    "titles": [
+     "Stop Saying Very Happy",
+     "Sound Like a Native Speaker",
+     "Advanced English Vocabulary"
+    ],
+    "best": 0,
+    "hook_line": "Stop saying very happy. Sound like a native speaker today.",
+    "screen_hook": "Stop saying very happy.",
+    "hashtags": [
+     "#Shorts",
+     "#LearnEnglish",
+     "#EnglishVocabulary",
+     "#SpeakEnglish"
+    ],
+    "title": "Stop Saying Very Happy"
+   }
+  },
+  "short_4": {
+   "angle": "English vocabulary lesson focusing on stopping the use of 'very big' and using 'massive' instead.",
+   "scenes": [
+    {
+     "text": "Stop saying very big. Use this advanced word instead.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A bright, cozy room with a large glowing sign showing the word huge crossed out.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "whoosh",
+     "delivery": "intrigue",
+     "beat": "hook",
+     "emphasis": [
+      "very big",
+      "massive"
+     ]
+    },
+    {
+     "text": "Instead of very big, say massive.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A teacher smiling warmly in front of a clean white wall holding a card with the word massive.",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "chime",
+     "delivery": "warm",
+     "build": "",
+     "beat": "build",
+     "emphasis": [
+      "massive"
+     ]
+    },
+    {
+     "text": "Massive means extremely large in size or degree.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A large modern building viewed from below against a bright sunny sky.",
+     "chars": [],
+     "camera": "tilt_up",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "massive",
+      "extremely large"
+     ]
+    },
+    {
+     "text": "For example: The company made a massive profit.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A bright modern office desk with a laptop and a cup of coffee near a sunny window.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "massive profit"
+     ]
+    },
+    {
+     "text": "Another example: They built a massive bridge over the river.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A wide shot of a long steel bridge crossing a calm blue river on a clear day.",
+     "chars": [],
+     "camera": "pan_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "massive bridge"
+     ]
+    },
+    {
+     "text": "Stop saying very big. Start saying massive today.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A friendly teacher pointing cheerfully at the text massive on a bright screen.",
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "twist",
+     "emphasis": [
+      "massive"
+     ]
+    },
+    {
+     "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A warm, bright home office with a glowing subscribe button icon on a clean desk.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "fluent English speaker"
+     ]
+    }
+   ],
+   "yt": {
+    "titles": [
+     "Stop Saying Very Big",
+     "Improve Your English Vocabulary",
+     "Speak English More Naturally"
+    ],
+    "best": 0,
+    "hook_line": "Stop saying very big. Use this advanced word instead.",
+    "screen_hook": "Stop Saying Very Big!",
+    "hashtags": [
+     "#Shorts",
+     "#LearnEnglish",
+     "#EnglishVocabulary",
+     "#SpeakEnglish"
+    ],
+    "title": "Stop Saying Very Big"
+   }
+  },
+  "short_5": {
+   "angle": "Stop saying very small. Say tiny.",
+   "scenes": [
+    {
+     "text": "Stop saying very small. Let's upgrade your English.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A friendly teacher smiling in a bright, cozy room with warm natural light.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "intrigue",
+     "beat": "hook",
+     "emphasis": [
+      "very small",
+      "tiny"
+     ]
+    },
+    {
+     "text": "Instead of very small, say tiny.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A close-up of a tiny green plant sprout growing out of rich dark soil.",
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "tiny"
+     ]
+    },
+    {
+     "text": "Tiny. Say it twice. Tiny. Tiny.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A person gently holding a tiny ladybug on the tip of their finger outdoors.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "Tiny",
+      "Tiny"
+     ]
+    },
+    {
+     "text": "Here is a natural example from daily life.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A cozy kitchen counter with a cup of coffee and a small ceramic bowl.",
+     "chars": [],
+     "camera": "pan_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "natural example"
+     ]
+    },
+    {
+     "text": "The kitten is tiny.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A very small fluffy kitten sitting on a soft woolen blanket.",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "kitten",
+      "tiny"
+     ]
+    },
+    {
+     "text": "Not very small. Tiny.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A hand holding a tiny vintage key against a softly blurred background.",
+     "chars": [],
+     "camera": "pull_out",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "very small",
+      "Tiny"
+     ]
+    },
+    {
+     "text": "Write your own sentence with tiny in the comments.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A wooden desk with a notebook and pen in warm afternoon sunlight.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "tiny",
+      "comments"
+     ]
+    },
+    {
+     "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "The friendly teacher smiling warmly and waving goodbye in the cozy room.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "pull_out",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "Subscribe",
+      "fluent English speaker"
+     ]
+    }
+   ],
+   "yt": {
+    "titles": [
+     "Stop Saying Very Small",
+     "Improve Your English Vocabulary",
+     "Advanced Alternatives for Daily Conversation"
+    ],
+    "best": 0,
+    "hook_line": "Stop saying very small. Let's make your English sound natural.",
+    "screen_hook": "Stop saying very small.",
+    "hashtags": [
+     "#Shorts",
+     "#LearnEnglish",
+     "#EnglishVocabulary",
+     "#SpeakEnglish"
+    ],
+    "title": "Stop Saying Very Small"
    }
   }
  }
