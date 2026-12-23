@@ -96,6 +96,9 @@ def do_research(job):
                                     "url": "https://ebible.org/web/"})
         except RuntimeError:
             pass
+    if p.get("needs_research") and not any(b.strip() and not b.startswith("(") for b in brief):
+        # owner 2026-12-23: with no notes the model invented events and even the Prophet's words; never write blind
+        raise QualityRejected(f"no research found for '{job['topic']}' (Wikipedia returned nothing)")
     return {"text": "\n\n".join(brief)[:14000], "sources": sources}
 
 
@@ -662,6 +665,10 @@ def _bookend(plan, prof):
     scene (never new scenes, so picture numbering stays the same and a plan that already has pictures can get them too).
     Safe to run more than once."""
     first, last = prof.get("open_line"), prof.get("close_line")
+    for x in [x for c in plan.get("chapters", []) for x in c.get("scenes", [])] + \
+             [x for sh in plan.get("shorts", []) for x in sh.get("scenes", [])]:
+        if isinstance(x, dict) and "ﷺ" in str(x.get("text", "")):  # the voice cannot read the sign: say it in full
+            x["text"] = re.sub(r"\s*ﷺ", " صلى الله عليه وسلم", x["text"])
     if not (first or last):
         return
 

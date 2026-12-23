@@ -67,10 +67,23 @@ def strip_quran(text):
 
 
 # ---------------------------------------------------------------- Wikipedia
+WIKI_AR = "https://ar.wikipedia.org"
+
+
 def wikipedia(topic, max_articles=3, max_chars=9000):
-    """Returns {'text': plain-text extracts, 'sources': [{'title','url'}]} for the best-matching articles."""
+    """Returns {'text': plain-text extracts, 'sources': [{'title','url'}]} for the best-matching articles.
+    An Arabic topic is searched on the Arabic Wikipedia (the English one finds nothing for Arabic words: the Badr
+    script of 2026-12-23 was written with no research at all), then on the English one if that finds nothing."""
     if config.OFFLINE:
         return {"text": "", "sources": []}
+    if re.search(r"[\u0600-\u06FF]", topic):
+        out = _wikipedia(WIKI_AR, topic, max_articles, max_chars)
+        if out["text"]:
+            return out
+    return _wikipedia(WIKI, topic, max_articles, max_chars)
+
+
+def _wikipedia(WIKI, topic, max_articles, max_chars):
     s = _get(f"{WIKI}/w/api.php", {"action": "query", "list": "search", "srsearch": topic, "srlimit": max_articles,
                                    "format": "json"})
     titles = [h["title"] for h in (s or {}).get("query", {}).get("search", [])]

@@ -245,6 +245,10 @@ PROFILES = {
 - Write for the voice: commas where a storyteller takes a breath, "..." for a dramatic pause, vowel marks only on a
   name or word the voice would clearly misread (not everywhere). Never put two sentences that start with the same words
   next to each other.
+- The narrator was NOT there: never "we", "us", "our army", "قررنا"، "اجتمعنا"، "جيشنا"; always "المسلمين"، "قريش"، "هم".
+- NEVER put words in the mouth of the Prophet or a companion: no "قال النبي إن..." and no invented speech or thoughts.
+  Tell what they did ("استشار أصحابه"، "اختار المكان جنب الآبار") and, only if the research notes quote it, a famous
+  saying word for word with "زي ما بتقول كتب السيرة". No invented details at all: if it is not in the notes, leave it out.
 - Narrator, never a historian or eyewitness: no invented personal experience.
 - The app itself adds "صلّوا على النبي" as the first line and the call to action as the last line of every video and
   Short (owner 2026-12-23): do NOT write any greeting, prayer line or like/subscribe request yourself.
@@ -265,7 +269,7 @@ PROFILES = {
   silhouette, from behind or as a light: in their scenes show only places, landscapes, the desert, wells, tents,
   camels, palm trees, distant armies of unidentifiable figures, maps, swords or banners without text. Never write a
   "visual" that names them.""",
-        "research": ["wikipedia"],
+        "research": ["wikipedia"], "needs_research": True,
         # owner 2026-12-23: the first pictures showed mosques and street lamps in a pre-Islamic story: the look follows
         # the story's era, set in each scene's "visual" (see the rules), never a generic Islamic city
         "style": "cinematic historical documentary film still, period-accurate setting for the story's exact era, natural "
