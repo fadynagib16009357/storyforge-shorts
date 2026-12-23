@@ -202,6 +202,62 @@ PROFILES = {
         "playlists": ["History's Mysteries", "Disasters That Changed History", "Turning Points", "Lost Cities & Empires",
                       "Engineering Failures", "Ancient Worlds", "Myths vs History"],
     },
+    # Owner 2026-12-23: History Decoded becomes an ARABIC channel about Arab history, narrated by VoiceTut (Mohammed).
+    "arab_history": {
+        "label": "Arab History (Arabic)",
+        "rules": """- Famous stories from Arab history that Arabic-speaking viewers already know or search for: pre-Islamic Arabia
+  and its kingdoms (Petra and the Nabataeans, Palmyra and Queen Zenobia, the kingdom of Saba), the great Arab cities
+  and states (Damascus of the Umayyads, Abbasid Baghdad and the House of Wisdom, Fatimid and Mamluk Cairo, Kairouan,
+  Al-Andalus from Cordoba to the fall of Granada), famous figures (scientists, travellers, rulers, poets: Ibn Battuta,
+  Ibn Khaldun, Al-Khwarizmi, Ibn al-Haytham, Saladin, Shajar al-Durr), turning points, lost cities, mysteries and
+  great building projects. Hook with the most surprising true detail, then tell it as a story with real people,
+  decisions and consequences, and end with why it still matters and a question for viewers.
+- Accurate dates, names, places and numbers, only from the research notes. Never invent quotes, people, events or
+  figures. Clearly separate established fact from legend, tradition and debate ("يقول المؤرخون", "تروي الحكاية",
+  "اختلف المؤرخون"). No conspiracy theories, no fake "hidden history".
+- The Prophet's life and battles (owner 2026-12-23): the battles of the Prophet ﷺ with Quraysh and the events around
+  them (the Hijra, Badr, Uhud, the Trench, Hudaybiyya, the conquest of Mecca) are welcome topics. Tell them with deep
+  respect, following the well-known accounts of the Sira and the research notes: say "النبي محمد ﷺ" / "رسول الله ﷺ"
+  (with ﷺ after his name every time), "رضي الله عنه" after a companion's name; never invent words, thoughts or dialogue
+  for the Prophet or the companions, never joke about them, and say "تذكر كتب السيرة" when an event comes from the
+  Sira. Battles at the level of plans, decisions, places and consequences, never gore.
+- Respectful and neutral on religion, sects and today's countries and politics: tell history, never take sides in
+  religious or sectarian disputes, never insult a people, faith or country, and nothing about events of the last 30
+  years.
+- Advertiser-friendly: no graphic descriptions of death, injury or violence; wars only at the level of decisions and
+  consequences, never combat gore.
+- Narrator, never a historian or eyewitness: no invented personal experience.
+- The channel's call to action is "اشترك ليصلك المزيد من حكايات التاريخ العربي." Use it once, as the closing line.
+- Charts: when the notes contain 3-8 comparable figures (dates, sizes, distances), add a "chart" scene using only
+  numbers from the notes, with the source.
+- Visuals: cinematic, period-accurate scenes of places, cities, markets, ships, manuscripts, buildings, objects and
+  maps; people only from behind, in silhouette or at a distance (no realistic portraits of real people); no gore, no
+  flags or readable text anywhere.
+- NEVER depict the Prophet ﷺ, any prophet, the Prophet's family or the companions in any picture, not even as a
+  silhouette, from behind or as a light: in their scenes show only places, landscapes, the desert, wells, tents,
+  camels, palm trees, distant armies of unidentifiable figures, maps, swords or banners without text. Never write a
+  "visual" that names them.""",
+        "research": ["wikipedia"],
+        "style": "cinematic historical documentary film still, period-accurate Arab and Islamic-world setting, costume and "
+                 "architecture, warm desert and lamp light, rich film colour grade, 35mm, epic sense of place, people only "
+                 "from behind, in silhouette or at a distance, no faces in close-up, no gore, no text or letters anywhere",
+        "voice": "ar-VoiceTut-Mohammed", "short_voice": "ar-VoiceTut-Mohammed", "mood": "mystery", "category_id": "27",
+        "tags": ["تاريخ العرب", "التاريخ العربي", "حكايات التاريخ", "تاريخ", "قصص تاريخية", "الأندلس", "التاريخ الإسلامي",
+                 "وثائقي"],
+        "label_start": "", "label_end": "صور وتعليق صوتي بالذكاء الاصطناعي · مشاهد تخيلية وليست صورًا تاريخية",
+        "charts": True, "quick_shorts": True,
+        "hook_example": "سقطت غرناطة دون معركة كبيرة.",
+        "short_cta": 'watch the full video, ending with exactly: "الحكاية كاملة على القناة."',
+        "formats": {
+            "documentary": "the full story in order, from the beginning to what it left behind",
+            "investigation": "open with the mystery or question, test the explanations one by one, reveal the best answer",
+            "countdown": "4-6 decisions, moments or achievements that shaped it, each a mini-story, best last",
+            "myth_vs_fact": "what most people believe about it, then what the sources really say, point by point",
+            "turning_point": "the one moment everything changed: before, the moment itself, and what came after",
+        },
+        "playlists": ["حكايات من تاريخ العرب", "مدن عربية مفقودة", "علماء ورحالة عرب", "الأندلس", "لحظات غيرت التاريخ",
+                      "ألغاز التاريخ العربي"],
+    },
     "fitness": {
         "label": "Fitness & the Human Body",
         "rules": """- Curiosity-driven fitness science: what happens to the body with a habit, exercise or routine. When the

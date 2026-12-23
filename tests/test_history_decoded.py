@@ -4,8 +4,8 @@ from storyforge import channels, discover, jobs, lang, planner, profiles, state
 
 def test_channel_is_history_only():
     c = channels.get("money-mechanics")
-    assert c["name"] == "History Decoded" and c["default_profile"] == "history_docs"
-    assert c["profiles"] == ["history_docs"]
+    assert c["name"] == "History Decoded" and c["default_profile"] == "arab_history"  # owner 2026-12-23: Arabic
+    assert c["profiles"] == ["arab_history", "history_docs"] and c["language"] == "ar"
     assert c["secret_suffix"] == "_MM" and c["state_suffix"] == "_money-mechanics"  # nothing set up breaks
     assert c["edge_only"] and c["schedule"]["shorts_per_long"] <= c["schedule"]["shorts_per_day"]
     # Bible Chronicles' own "history" profile still goes to Bible Chronicles
@@ -36,9 +36,10 @@ def test_formats_rotate(monkeypatch):
 def test_topic_learning_ignores_business_videos():
     state.save("analytics_money-mechanics", {"videos": [
         {"title": "The Pack-In Gamble That Beat Nintendo", "published": "2026-12-15T01:00:00Z", "views": 276},
-        {"title": "Why the Titanic Really Sank", "published": "2026-12-18T01:00:00Z", "views": 40}]})
-    assert discover.best_kinds("money-mechanics") == ["Why the Titanic Really Sank"]
-    assert discover.BRIEFS["money-mechanics"][2] is discover.HISTORY_SEEDS
+        {"title": "Why the Titanic Really Sank", "published": "2026-12-18T01:00:00Z", "views": 40},
+        {"title": "سقوط غرناطة", "published": "2026-12-24T01:00:00Z", "views": 40}]})
+    assert discover.best_kinds("money-mechanics") == ["سقوط غرناطة"]  # owner 2026-12-23: Arabic since then
+    assert discover.BRIEFS["money-mechanics"][2] is discover.ARAB_HISTORY_SEEDS
 
 
 def test_descriptions_say_ai_reconstructions():
@@ -113,3 +114,10 @@ def test_branding_request(monkeypatch):
     monkeypatch.setattr(youtube, "client", lambda creds=None: wrong)
     from storyforge import branding
     assert "different channel" in branding.apply("money-mechanics") and not wrong.updates
+
+
+def test_arab_history_is_arabic_and_never_depicts_the_prophet():
+    o = jobs.clean_options({"channel": "money-mechanics", "topic": "غزوة بدر"})
+    assert (o["profile"], o["language"]) == ("arab_history", "ar") and o["voice"] == "ar-VoiceTut-Mohammed"
+    r = profiles.get("arab_history")["rules"]
+    assert "NEVER depict the Prophet" in r and "ﷺ" in r and "اشترك" in r

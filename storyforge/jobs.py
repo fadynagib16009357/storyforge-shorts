@@ -151,6 +151,8 @@ def clean_options(opts):
     elif len(o["topic"]) < 3:
         raise ValueError("topic is too short")
     o["profile"] = o["profile"] if o["profile"] in profiles.PROFILES else "storytelling"
+    if "language" not in given and ch.get("language"):  # owner 2026-12-23: History Decoded is an Arabic channel
+        o["language"] = ch["language"]
     o["language"] = o["language"] if o["language"] in profiles.LANGUAGES else "en-US"
     lm = int(o["long_minutes"])
     o["long_minutes"] = 0 if lm <= 0 else min(config.LONG_MAX_MINUTES + 3, max(3, lm))  # 0 = Shorts only
@@ -1387,6 +1389,8 @@ def long_description(job):
         about.append(lang.s(job, "about_business"))
     if job["profile"] in ("space", "history_docs"):
         about.append(lang.s(job, "about_" + job["profile"]))
+    if job["profile"] == "arab_history":
+        about.append(lang.s(job, "about_history_docs"))  # same note: AI reconstructions, facts from the sources
     parts.append(" ".join(about))
     if job["profile"] == "fitness":
         parts.append(FITNESS_CTA)

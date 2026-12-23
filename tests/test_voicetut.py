@@ -107,7 +107,7 @@ def test_switched_off(monkeypatch):
 
 
 def test_installed_only_when_arabic_work_waits():
-    jobs.create({"topic": "Pompeii", "channel": "money-mechanics"})
+    jobs.create({"topic": "Pompeii", "channel": "money-mechanics", "language": "en-US"})
     assert not jobs.needs_voicetut()
     jobs.write_request("start", {"options": {"topic": "Joseph", "language": "ar"}})
     assert jobs.needs_voicetut()

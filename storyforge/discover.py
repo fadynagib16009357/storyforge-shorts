@@ -68,17 +68,31 @@ ENGLISH_SEEDS = [
     "Stop saying 'very': better English words to use", "English at the airport: words and phrases",
     "Polite English: how to ask for things the right way", "In, on or at: prepositions of time and place",
 ]
+ARAB_HISTORY_SEEDS = [
+    "سقوط غرناطة آخر ممالك الأندلس", "بيت الحكمة في بغداد العباسية", "رحلة ابن بطوطة حول العالم",
+    "البتراء مدينة الأنباط المنحوتة في الصخر", "الملكة زنوبيا وتحدي روما", "الخوارزمي وولادة علم الجبر",
+    "ابن الهيثم ولغز الضوء", "شجرة الدر المرأة التي حكمت مصر", "قرطبة أعظم مدن أوروبا في القرن العاشر",
+    "مكتبة الإسكندرية بين الحقيقة والأسطورة", "سد مأرب وانهيار مملكة سبأ", "معركة عين جالوت ووقف زحف المغول",
+    # owner 2026-12-23: the Prophet's battles with Quraysh and the events around them
+    "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية", "غزوة أحد ودرس الرماة على الجبل",
+    "غزوة الخندق: الحفرة التي أوقفت عشرة آلاف مقاتل", "صلح الحديبية: الاتفاق الذي بدا هزيمة وكان فتحًا",
+    "فتح مكة دون قتال", "الهجرة إلى المدينة: الرحلة التي بدأ بها التاريخ الهجري",
+]
 BRIEFS = {
     "bible-chronicles": ("a faceless English-learning YouTube channel (English@studios) for learners from any country",
                          "one practical English lesson: everyday phrases, common mistakes, words learners confuse, "
                          "simple grammar points, phrasal verbs and idioms, pronunciation tips, and English for real "
                          "situations (travel, work, shopping, small talk); useful for intermediate learners and "
                          "evergreen", ENGLISH_SEEDS),
-    "money-mechanics": ("a faceless English history YouTube channel (History Decoded)",
-                        "famous disasters, unsolved mysteries, lost cities and empires, engineering failures and "
-                        "turning points that people already know and search for, with a surprising angle. Factual, "
-                        "well documented (on Wikipedia), evergreen; never events from the last 30 years, terror "
-                        "attacks, genocides, school shootings, conspiracy theories or gore", HISTORY_SEEDS),
+    # owner 2026-12-23: History Decoded is now an Arabic channel about Arab history (topics written in Arabic)
+    "money-mechanics": ("a faceless ARABIC history YouTube channel about Arab history; write each topic in Arabic",
+                        "famous stories from Arab history that Arabic speakers know and search for: ancient Arabia and its "
+                        "kingdoms, Umayyad Damascus, Abbasid Baghdad, Fatimid and Mamluk Cairo, Al-Andalus, famous Arab "
+                        "scientists, travellers, rulers and poets, the Prophet's battles with Quraysh and the events "
+                        "around them (Hijra, Badr, Uhud, the Trench, Hudaybiyya, the conquest of Mecca), lost cities, mysteries and turning points, with a "
+                        "surprising angle. Factual, well documented (on Wikipedia), evergreen; respectful and neutral on "
+                        "religion and sects; nothing from the last 30 years, no conspiracy theories or gore",
+                        ARAB_HISTORY_SEEDS),
     "body-decoded": ("a faceless English fitness-science YouTube channel (Body Decoded)",
                      "'What happens if you ... every day / for 30 days' about exercises, habits, sleep, nutrition and "
                      "supplements, backed by scientific studies; safe, no dangerous challenges, no steroids, no "

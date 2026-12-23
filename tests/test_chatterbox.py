@@ -97,7 +97,7 @@ def test_channel_picks_chatterbox_for_english_lessons():
     s = {"edge_only": True}
     jobs._voice_engine(job, s, time.time() + 600)
     assert s["engine"] == "chatterbox" and s["_cbx"]["cache_dir"].endswith("tts_cache")
-    job2 = jobs.create({"channel": "money-mechanics", "topic": "Pompeii"})
+    job2 = jobs.create({"channel": "body-decoded", "topic": "Push-ups"})
     s2 = {"edge_only": True}
     jobs._voice_engine(job2, s2, time.time() + 600)
     assert s2["engine"] == "chatterbox"  # owner 2026-12-23: every channel
