@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 83,
- "detail": "Rendering Short 3 of 3",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [
   {
@@ -78,7 +78,11 @@
   "[2026-12-23T01:47:24+00:00] 16 images ready",
   "[2026-12-23T01:50:58+00:00] Short 1 rendered: 35.4s — Stop Saying Very Tired",
   "[2026-12-23T01:53:47+00:00] Short 2 rendered: 33.1s — Stop Saying Very Cold",
-  "[2026-12-23T01:56:37+00:00] Short 3 rendered: 32.4s — Stop Saying Very Big"
+  "[2026-12-23T01:56:37+00:00] Short 3 rendered: 32.4s — Stop Saying Very Big",
+  "[2026-12-23T01:56:42+00:00] quality checks passed",
+  "[2026-12-23T01:56:46+00:00] Short 1 uploaded: https://youtube.com/shorts/OtfD2wh9CV8 (public). Related video: none",
+  "[2026-12-23T01:56:48+00:00] Short 2 uploaded: https://youtube.com/shorts/MW-_ia6_Rlo (public). Related video: none",
+  "[2026-12-23T01:56:51+00:00] Short 3 uploaded: https://youtube.com/shorts/8g2gRULrhKw (public). Related video: none"
  ],
  "assets": {
   "shorts": [
@@ -107,12 +111,55 @@
     "title": "Stop Saying Very Big"
    }
   ],
-  "work": "925100659"
+  "work": "925138848"
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "OtfD2wh9CV8",
+    "url": "https://youtube.com/shorts/OtfD2wh9CV8",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T01:56:46+00:00",
+    "title": "Stop Saying Very Tired",
+    "related": {
+     "status": "none"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "MW-_ia6_Rlo",
+    "url": "https://youtube.com/shorts/MW-_ia6_Rlo",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T01:56:48+00:00",
+    "title": "Stop Saying Very Cold",
+    "related": {
+     "status": "none"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 3,
+    "video_id": "8g2gRULrhKw",
+    "url": "https://youtube.com/shorts/8g2gRULrhKw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T01:56:51+00:00",
+    "title": "Stop Saying Very Big",
+    "related": {
+     "status": "none"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ]
  },
- "updated": "2026-12-23T01:56:37+00:00",
+ "updated": "2026-12-23T01:56:52+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Stop Saying Very",
@@ -799,5 +846,69 @@
   "scripture_tag": "WEB",
   "img_map": []
  },
- "tts_engine": "chatterbox"
+ "tts_engine": "chatterbox",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-23T01:56:42+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": [],
+   "3": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": null,
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261222-230134-auto-short1.mp4",
+    "title": "Stop Saying Very Tired",
+    "description": "Stop saying very tired. Say this instead!\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishVocabulary #SpeakEnglish",
+    "titles": [
+     "Stop Saying Very Tired",
+     "Advanced English Vocabulary: Exhausted",
+     "Sound More Natural in English"
+    ],
+    "related_video": ""
+   },
+   {
+    "n": 2,
+    "file": "20261222-230134-auto-short2.mp4",
+    "title": "Stop Saying Very Cold",
+    "description": "Stop saying very cold. Upgrade your daily English right now.\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishVocabulary #SpeakEnglish",
+    "titles": [
+     "Stop Saying Very Cold",
+     "Upgrade Your English Vocabulary",
+     "Speak Better English Today"
+    ],
+    "related_video": ""
+   },
+   {
+    "n": 3,
+    "file": "20261222-230134-auto-short3.mp4",
+    "title": "Stop Saying Very Big",
+    "description": "Stop saying very big. Use this advanced word instead.\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishVocabulary #SpeakEnglish",
+    "titles": [
+     "Stop Saying Very Big",
+     "Use Massive Instead of Very Big",
+     "Advanced English Vocabulary: Massive"
+    ],
+    "related_video": ""
+   }
+  ]
+ },
+ "verify_tries": 1
 }
