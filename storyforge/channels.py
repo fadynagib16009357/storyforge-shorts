@@ -40,10 +40,10 @@ CHANNELS = {
     # and is renamed History Decoded (renamed on YouTube by the owner). The key, secrets (_MM), release tag and state
     # files keep their old names so nothing already set up breaks.
     "money-mechanics": {
-        "name": "History Decoded", "channel_id": "UCqzlj0m_r7MSnxF4XdxbqmQ", "secret_suffix": "_MM",
+        "name": "حكاوي تاريخ", "channel_id": "UCqzlj0m_r7MSnxF4XdxbqmQ", "secret_suffix": "_MM",
         "release_tag": "money-mechanics-queue", "release_name": "History Decoded video queue (draft, private)",
         "state_suffix": "_money-mechanics", "default_profile": "arab_history", "profiles": ["arab_history", "history_docs"],
-        # owner 2026-12-23: the channel becomes ARABIC: Arab history stories, narrated by VoiceTut (Mohammed)
+        # owner 2026-12-23: the channel becomes ARABIC ("حكاوي تاريخ"): Arab tales and the Prophet's battles, VoiceTut (Mohammed)
         "language": "ar",
         # the day the niche changed: topic discovery learns only from videos published since then
         "niche_since": "2026-12-23",
