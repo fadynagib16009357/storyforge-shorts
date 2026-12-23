@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,16 +31,23 @@
   "[2026-12-23T00:44:17+00:00] plan ready: 'THESE 5 Brain Changes Start When You Lift Weights', 7 chapters, 47 scenes, 760 words, 2 Shorts",
   "[2026-12-23T00:45:37+00:00] 6 new mascot picture(s) drawn and added to the library ($0.24): two-mascots-couch-vs-squat.jpg, skinny-brain-glowing.jpg, brain-green-sprouts.jpg, skinny-stressed-desk-cloud.jpg, skinny-calm-after-workout.jpg, muscular-walking-brain-glow.jpg",
   "[2026-12-23T00:45:46+00:00] 68 images ready",
-  "[2026-12-23T00:57:04+00:00] narration: 4.7 min at speed 1.00, 760 timed words, voice en-US-AndrewNeural (chatterbox)"
+  "[2026-12-23T00:57:04+00:00] narration: 4.7 min at speed 1.00, 760 timed words, voice en-US-AndrewNeural (chatterbox)",
+  "[2026-12-23T01:03:19+00:00] long video rendered in 355s: 1920x1080, 4.7 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "924897818"
+  "work": "924924050",
+  "long": {
+   "file": "20261222-230134-bo-how-the-gym-changes-your-brain-5-cha-long.mp4",
+   "asset": "924923072",
+   "sha256": "d6cacc752c1f073fe72bf8d656d66b347345eedb627dad89a8ad326e76a701da",
+   "duration": 280.7
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T00:57:10+00:00",
+ "updated": "2026-12-23T01:03:26+00:00",
  "plan": {
   "title": "THESE 5 Brain Changes Start When You Lift Weights",
   "logline": "Lifting doesn't only change your muscles. Five changes in your brain, from the first workout to a memory center that can grow.",
@@ -1168,5 +1175,35 @@
   ]
  },
  "fal_spend_usd": 0.2388,
- "tts_engine": "chatterbox"
+ "tts_engine": "chatterbox",
+ "chapters": [
+  [
+   0.0,
+   "Same week, different brain"
+  ],
+  [
+   18.9,
+   "Change 1: Your brain gets fertilizer"
+  ],
+  [
+   63.4,
+   "Change 2: Low moods lose their grip"
+  ],
+  [
+   116.6,
+   "Change 3: Stress hits softer"
+  ],
+  [
+   158.1,
+   "Change 4: You sleep deeper"
+  ],
+  [
+   199.1,
+   "Change 5: Your memory center grows"
+  ],
+  [
+   240.0,
+   "Your brain plan"
+  ]
+ ]
 }
