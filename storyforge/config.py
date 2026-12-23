@@ -73,7 +73,8 @@ CHATTERBOX_MAX_RTF = float(env("CHATTERBOX_MAX_RTF") or 0)
 VOICETUT = env_bool("VOICETUT", True)
 VOICETUT_HOME = env("VOICETUT_HOME", os.path.expanduser("~/.cache/sf-voicetut"))
 VOICETUT_PYTHON = env("VOICETUT_PYTHON", os.path.join(VOICETUT_HOME, "bin", "python"))
-VOICETUT_STEPS = env_int("VOICETUT_STEPS", 16)
+VOICETUT_STEPS = env_int("VOICETUT_STEPS", 32)  # owner 2026-12-23: quality first (16 sounded rushed and slurred)
+VOICETUT_TAKES = env_int("VOICETUT_TAKES", 3)  # takes per line at most; Whisper picks the one that matches the script
 # owner 2026-12-23: "VoiceTut only": an Arabic video never switches to the Microsoft/Google/Piper voices; if VoiceTut
 # can't run, the job waits and tries VoiceTut again (VOICETUT_ONLY=0 brings the normal Arabic voice back as fallback)
 VOICETUT_ONLY = env_bool("VOICETUT_ONLY", True)

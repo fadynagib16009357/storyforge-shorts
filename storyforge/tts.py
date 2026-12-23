@@ -260,9 +260,14 @@ def _cached_line(prefix, key, req, st, start, name, err, ctx, words):
 def _finish_line(a, text, speed):
     """Trim, level and re-time a worker's line, then find its word timings (Whisper, see stt.py)."""
     import subprocess
-    loud = np.nonzero(np.abs(a) > 0.01)[0]  # trim the silence the model adds around a line (keep 60 ms)
+    # trim the silence the model adds around a line. Owner 2026-12-23: Arabic word endings sounded cut ("متاكل"): the
+    # threshold follows the line's own level (about -36 dB of its peak) and a generous tail is kept
+    pk = float(np.max(np.abs(a))) if len(a) else 0.0
+    loud = np.nonzero(np.abs(a) > max(0.003, pk * 0.016))[0]
     if len(loud):
-        a = a[max(0, loud[0] - int(0.06 * SR)): loud[-1] + int(0.06 * SR)]
+        a = a[max(0, loud[0] - int(0.08 * SR)): loud[-1] + int(0.22 * SR)]
+        fade = min(len(a), int(0.04 * SR))
+        a[-fade:] *= np.linspace(1, 0, fade)
     peak = float(np.max(np.abs(a))) if len(a) else 0.0
     if peak > 0:
         a = a * (0.89 / peak)
@@ -312,9 +317,40 @@ def _voicetut(text, speed, voice, ctx):
     """Egyptian Arabic narration with VoiceTut-TTS; voice is "ar-VoiceTut-<speaker>"."""
     from . import lang
     speaker = lang.voicetut_speaker(voice) or lang.voicetut_speaker(lang.AR_VOICE)
-    a = _cached_line("vt", f"{speaker}|{config.VOICETUT_STEPS}|{text}", {"text": text, "speaker": speaker}, _vt, _vt_start,
-                     "VoiceTut", VoicetutUnavailable, ctx, len(text.split()))
-    return _finish_line(a, text, speed)
+    # owner 2026-12-23: the voice sometimes repeated or swallowed words. Whisper listens to each take; a take that does
+    # not match the script is made again with a new seed (up to VOICETUT_TAKES takes, the best one is kept)
+    best, best_score = None, -1.0
+    for seed in range(max(1, config.VOICETUT_TAKES)):
+        key = f"{speaker}|{config.VOICETUT_STEPS}|{text}" + (f"|seed{seed}" if seed else "")
+        a = _cached_line("vt", key, {"text": text, "speaker": speaker, "seed": seed}, _vt, _vt_start,
+                         "VoiceTut", VoicetutUnavailable, ctx, len(text.split()))
+        score = take_score(text, a)
+        if score is None:  # Whisper unavailable: keep the first take
+            best = a
+            break
+        if score > best_score:
+            best, best_score = a, score
+        if score >= 0.9:
+            break
+    return _finish_line(best, text, speed)
+
+
+def take_score(text, audio):
+    """How well a take matches its script, 0..1 (1 = every word once, in order); None if Whisper can't listen.
+    Repeated words and missing words both lower it."""
+    import difflib
+    from . import stt
+    if not stt.enabled():
+        return None
+    heard = stt.heard_words(audio, SR, text)
+    if heard is None:
+        return None
+    want = [w for w in (stt._norm(x) for x in text.split()) if w]
+    got = [w for w in (stt._norm(x[0]) for x in heard) if w]
+    if not want:
+        return 1.0
+    sm = difflib.SequenceMatcher(None, want, got, autojunk=False)
+    return 2 * sum(b.size for b in sm.get_matching_blocks()) / (len(want) + len(got) or 1)
 
 
 def voicetut_close():

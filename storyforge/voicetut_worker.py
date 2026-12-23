@@ -30,7 +30,7 @@ def main():
         try:
             req = json.loads(line)
             t0 = time.time()
-            torch.manual_seed(0)
+            torch.manual_seed(int(req.get("seed", 0)))  # a new seed gives a new take of the same line
             with torch.inference_mode():
                 a = np.asarray(model.synthesize(req["text"], speaker=req["speaker"], num_step=steps), dtype=np.float32)
             np.save(req["out"], a.reshape(-1))
