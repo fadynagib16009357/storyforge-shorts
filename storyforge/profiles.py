@@ -292,6 +292,11 @@ PROFILES = {
             "situation": "a real-life situation (ordering food, a job interview) taught step by step with a model dialogue",
             "grammar": "one grammar point made simple: the rule, many examples, the exceptions, a quick quiz",
             "confused_words": "pairs of words learners mix up (make/do, say/tell), each explained with examples and a quiz",
+            # owner 2026-12-23: expressions quiz; viewers comment how many they got right
+            "expressions_quiz": "a quiz on 8-10 everyday English expressions: for each, show it in a sentence, ask what "
+                                "it means with three choices (A, B, C), tell the viewer to pause and answer, then reveal "
+                                "the right answer with two more examples; recap all of them at the end and ask viewers "
+                                "to write in the comments how many they got right",
         },
         "playlists": ["Everyday English Phrases", "Common English Mistakes", "English Grammar Made Simple",
                       "Phrasal Verbs & Idioms", "English for Real Life", "Vocabulary Builder"],
