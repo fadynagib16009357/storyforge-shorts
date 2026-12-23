@@ -4,7 +4,7 @@ from storyforge import channels, discover, jobs, lang, planner, profiles, state
 
 def test_channel_is_history_only():
     c = channels.get("money-mechanics")
-    assert c["name"] == "حكاوي تاريخ" and c["default_profile"] == "arab_history"  # owner 2026-12-23: Arabic
+    assert c["name"] == "قهوة الحكاوي" and c["default_profile"] == "arab_history"  # owner 2026-12-23: Arabic
     assert c["profiles"] == ["arab_history", "history_docs"] and c["language"] == "ar"
     assert c["secret_suffix"] == "_MM" and c["state_suffix"] == "_money-mechanics"  # nothing set up breaks
     assert c["edge_only"] and c["schedule"]["shorts_per_long"] <= c["schedule"]["shorts_per_day"]
@@ -106,9 +106,9 @@ def test_branding_request(monkeypatch):
     out = jobs.process_requests()
     assert "description and keywords updated" in out[0] and "banner uploaded" in out[0]
     bs = fake.updates[-1]["brandingSettings"]
-    assert bs["channel"]["description"].startswith("حكاوي تاريخ") and "تاريخ العرب" in bs["channel"]["keywords"]
+    assert bs["channel"]["description"].startswith("قهوة الحكاوي") and "تاريخ العرب" in bs["channel"]["keywords"]
     assert bs["image"]["bannerExternalUrl"] == "https://banner/x"
-    assert "name is now 'حكاوي تاريخ'" in out[0]
+    assert "name is now 'قهوة الحكاوي'" in out[0]
     assert [b["id"] for b in fake.pl_updates] == ["P1"] and fake.pl_updates[0]["status"]["privacyStatus"] == "private"
     wrong = _FakeYT("UCother")
     monkeypatch.setattr(youtube, "client", lambda creds=None: wrong)
