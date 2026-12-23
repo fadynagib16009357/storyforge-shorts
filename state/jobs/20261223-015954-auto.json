@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T01:59:54+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-wUbjbHFbtw/edit → 'Related video' → choose “Stop Making These 5 Common English Grammar Mistakes” (https://youtu.be/s7wcrM3Ssl8) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/j-A-3iwvFm4/edit → 'Related video' → choose “Stop Making These 5 Common English Grammar Mistakes” (https://youtu.be/s7wcrM3Ssl8) → Save."
+ ],
  "log": [
   "[2026-12-23T01:59:54+00:00] job created for bible-chronicles: auto (english_lessons, 10 long min, 2 Shorts, publish=public)",
   "[2026-12-23T02:00:16+00:00] topic chosen automatically: Stop Making These 10 Common English Grammar Mistakes",
@@ -35,7 +38,13 @@
   "[2026-12-23T02:37:33+00:00] thumbnail ready",
   "[2026-12-23T02:40:09+00:00] Short 1 rendered: 32.2s — Stop Saying I Am Agree Right Now!",
   "[2026-12-23T02:43:15+00:00] restored saved work files from the previous run",
-  "[2026-12-23T02:46:30+00:00] Short 2 rendered: 32.2s — Stop Mixing Up Lend and Borrow!"
+  "[2026-12-23T02:46:30+00:00] Short 2 rendered: 32.2s — Stop Mixing Up Lend and Borrow!",
+  "[2026-12-23T02:46:45+00:00] quality checks passed",
+  "[2026-12-23T02:46:52+00:00] long video uploaded: https://youtu.be/s7wcrM3Ssl8 (public)",
+  "[2026-12-23T02:46:58+00:00] Short 1 uploaded: https://youtube.com/shorts/-wUbjbHFbtw (public). Related video: manual_required",
+  "[2026-12-23T02:46:58+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-wUbjbHFbtw/edit → 'Related video' → choose “Stop Making These 5 Common English Grammar Mistakes” (https://youtu.be/s7wcrM3Ssl8) → Save.",
+  "[2026-12-23T02:47:02+00:00] Short 2 uploaded: https://youtube.com/shorts/j-A-3iwvFm4 (public). Related video: manual_required",
+  "[2026-12-23T02:47:02+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/j-A-3iwvFm4/edit → 'Related video' → choose “Stop Making These 5 Common English Grammar Mistakes” (https://youtu.be/s7wcrM3Ssl8) → Save."
  ],
  "assets": {
   "shorts": [
@@ -56,7 +65,7 @@
     "title": "Stop Mixing Up Lend and Borrow!"
    }
   ],
-  "work": "925314299",
+  "work": "925341787",
   "long": {
    "file": "20261223-015954-auto-long.mp4",
    "asset": "925302507",
@@ -65,9 +74,56 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "-wUbjbHFbtw",
+    "url": "https://youtube.com/shorts/-wUbjbHFbtw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T02:46:58+00:00",
+    "title": "Stop Saying I Am Agree Right Now!",
+    "related": {
+     "status": "manual_required",
+     "short_id": "-wUbjbHFbtw",
+     "long_id": "s7wcrM3Ssl8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/-wUbjbHFbtw/edit → 'Related video' → choose “Stop Making These 5 Common English Grammar Mistakes” (https://youtu.be/s7wcrM3Ssl8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "j-A-3iwvFm4",
+    "url": "https://youtube.com/shorts/j-A-3iwvFm4",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T02:47:02+00:00",
+    "title": "Stop Mixing Up Lend and Borrow!",
+    "related": {
+     "status": "manual_required",
+     "short_id": "j-A-3iwvFm4",
+     "long_id": "s7wcrM3Ssl8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/j-A-3iwvFm4/edit → 'Related video' → choose “Stop Making These 5 Common English Grammar Mistakes” (https://youtu.be/s7wcrM3Ssl8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "s7wcrM3Ssl8",
+   "url": "https://youtu.be/s7wcrM3Ssl8",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-23T02:46:52+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-23T02:46:30+00:00",
+ "updated": "2026-12-23T02:47:02+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Stop Making These 5 Common English Grammar Mistakes",
@@ -1473,5 +1529,69 @@
    "Everyday Versus Every Day"
   ]
  ],
- "thumb_path": "state/jobs/20261223-015954-auto/thumb.jpg"
+ "thumb_path": "state/jobs/20261223-015954-auto/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-23T02:46:40+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261223-015954-auto-long.mp4",
+   "title": "Stop Making These 5 Common English Grammar Mistakes",
+   "description": "Fix five hidden grammar traps that even advanced English learners stumble over. Learn the correct rules with simple daily examples and sound naturally fluent.\n\nChapters\n00:00 The Dangerous 'I Am Agree'\n01:25 Lend Versus Borrow\n03:06 Depends Of Or Depends On?\n04:36 Make Versus Do\n06:14 Everyday Versus Every Day\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\n#EnglishGrammar #LearnEnglish #EnglishMistakes",
+   "tags": "common english mistakes, english grammar made simple, learn english grammar, english grammar rules, stop making mistakes in english, improve your english, fluent english speaking, english grammar lessons, learn english, english lesson, english vocabulary, english grammar, speak english, esl, english phrases, english for beginners",
+   "thumbnail": "state/jobs/20261223-015954-auto/thumb.jpg",
+   "titles": [
+    "Stop Making These 5 Common English Grammar Mistakes",
+    "Fix These 5 Tricky English Grammar Mistakes",
+    "5 English Grammar Mistakes Most Learners Make"
+   ],
+   "pinned_comment": "Which of these grammar mistakes surprised you the most? Write your own sentence in the comments below!",
+   "playlist": "Common English Mistakes"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261223-015954-auto-short1.mp4",
+    "title": "Stop Saying I Am Agree Right Now!",
+    "description": "Stop saying I am agree right now!\n\n▶ Full video: Stop Making These 5 Common English Grammar Mistakes\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishGrammar #SpeakEnglish",
+    "titles": [
+     "Stop Saying I Am Agree Right Now!",
+     "Are You Making This English Grammar Mistake?",
+     "Fix Your English: I Am Agree vs I Agree"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Stop Making These 5 Common English Grammar Mistakes”."
+   },
+   {
+    "n": 2,
+    "file": "20261223-015954-auto-short2.mp4",
+    "title": "Stop Mixing Up Lend and Borrow!",
+    "description": "Can I borrow you my pen? Wait, is that wrong?\n\n▶ Full video: Stop Making These 5 Common English Grammar Mistakes\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishGrammar #SpeakEnglish",
+    "titles": [
+     "Stop Mixing Up Lend and Borrow!",
+     "Lend vs Borrow: Are You Making This Mistake?",
+     "English Grammar: Lend or Borrow?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “Stop Making These 5 Common English Grammar Mistakes”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
