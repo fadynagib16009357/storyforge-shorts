@@ -270,6 +270,7 @@ PROFILES = {
   camels, palm trees, distant armies of unidentifiable figures, maps, swords or banners without text. Never write a
   "visual" that names them.""",
         "research": ["wikipedia"], "needs_research": True,
+        "dialect": "egyptian",  # planner.to_egyptian: the Egyptian agent re-reads every line
         # owner 2026-12-23: the first pictures showed mosques and street lamps in a pre-Islamic story: the look follows
         # the story's era, set in each scene's "visual" (see the rules), never a generic Islamic city
         "style": "cinematic historical documentary film still, period-accurate setting for the story's exact era, natural "

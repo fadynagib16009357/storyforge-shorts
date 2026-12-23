@@ -620,6 +620,48 @@ def _use_library(plan, style="anime_anatomy"):
         th["chars"] = [c for c in dict.fromkeys(remap.get(c, _library_id(c, "", style)) for c in _char_ids(th.get("chars"))) if c in used]
 
 
+EGYPTIAN_AGENT = """You are an Egyptian storyteller and editor. Rewrite each narration line in natural spoken EGYPTIAN
+COLLOQUIAL Arabic (العامية المصرية), as a man would tell it to his friends on an ahwa in Cairo: warm, simple, alive.
+Rules:
+- Same meaning and same facts. Add nothing, remove nothing important, invent nothing.
+- Egyptian words and grammar everywhere (ده، دي، اللي، مش، عايز، راح، جه، إزاي، ليه، عشان، دلوقتي، بقى، أوي)
+  instead of فصحى structures (الذي، التي، لكنّ، سوف، ليس، لم، لن، إنّ).
+- Keep names, places, dates, numbers, and any Quran verse, hadith or poetry line exactly as written.
+- Keep "صلى الله عليه وسلم" and "رضي الله عنه" after the names, written in full.
+- The narrator was not there: never "we"/"us" for the people in the story.
+- Never add words, quotes or thoughts for the Prophet or the companions.
+- Roughly the same length; short spoken sentences; keep "..." and commas as pauses.
+- A line that is already good Egyptian stays as it is.
+Return JSON: {"lines": ["line 1", "line 2", ...]} in the same order and count."""
+
+
+def to_egyptian(plan):
+    """The Egyptian agent (owner 2026-12-23): turns every narration line of a plan into natural Egyptian colloquial,
+    in one model call per 40 lines, keeping meaning, names and quotes. A batch that comes back with the wrong number of
+    lines is left as it was. Returns how many lines changed."""
+    import re as _re
+    scenes = [x for c in plan.get("chapters", []) for x in c.get("scenes", [])] + \
+             [x for sh in plan.get("shorts", []) for x in sh.get("scenes", [])]
+    scenes = [x for x in scenes if isinstance(x, dict) and _re.search(r"[\u0600-\u06FF]", str(x.get("text", "")))]
+    changed = 0
+    for start in range(0, len(scenes), 40):
+        batch = scenes[start:start + 40]
+        try:
+            out = _obj(llm.generate_json(EGYPTIAN_AGENT + "\nLINES:\n" + json.dumps([x["text"] for x in batch],
+                                                                                    ensure_ascii=False),
+                                         temperature=0.4), "lines")
+        except Exception as e:
+            print(f"[planner] Egyptian agent unavailable: {e}")
+            continue
+        if not (isinstance(out, list) and len(out) == len(batch)):
+            continue
+        for x, new in zip(batch, out):
+            if isinstance(new, str) and new.strip() and new.strip() != x["text"]:
+                x["text"] = new.strip()
+                changed += 1
+    return changed
+
+
 def english_visuals(plan):
     """Picture prompts must be English: the image model does not understand Arabic, and Arabic prompts came out as
     generic mosques and street lamps (Antarah, 2026-12-23: 56 of 70 visuals were written in Arabic). One model call
@@ -747,6 +789,10 @@ def finalize(job, plan):
         yt["title"] = (yt.get("title") or sh.get("angle") or plan["title"]).strip()[:90]
         shorts.append({"n": len(shorts) + 1, "angle": sh.get("angle", ""), "scenes": sc, "yt": yt})
     plan["shorts"] = shorts
+    if lang.is_ar(job) and prof.get("dialect") == "egyptian":
+        n = to_egyptian(plan)
+        if n:
+            warnings.append(f"Egyptian agent rewrote {n} narration lines into Egyptian colloquial")
     _bookend(plan, prof)
     if lang.is_ar(job):
         english_visuals(plan)
