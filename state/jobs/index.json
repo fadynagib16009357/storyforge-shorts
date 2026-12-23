@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:19:13+00:00",
+ "updated": "2026-12-23T16:20:51+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "English@studios",
@@ -133,12 +133,12 @@
    "profile": "english_lessons",
    "channel": "bible-chronicles",
    "title": null,
-   "status": "queued",
+   "status": "running",
    "stage": "plan",
-   "progress": 0,
-   "detail": "Waiting to start",
+   "progress": 2,
+   "detail": "Writing: chapter 0",
    "created": "2026-12-23T12:20:03+00:00",
-   "updated": "2026-12-23T12:20:03+00:00",
+   "updated": "2026-12-23T16:20:51+00:00",
    "publish": "public",
    "shorts": 2,
    "long_minutes": 10,
@@ -328,12 +328,12 @@
    "profile": "english_lessons",
    "channel": "bible-chronicles",
    "title": "English Expressions Quiz: 10 Everyday Phrases",
-   "status": "running",
-   "stage": "verify",
-   "progress": 97,
-   "detail": "YouTube is still processing 3 video(s)",
+   "status": "done",
+   "stage": "done",
+   "progress": 100,
+   "detail": "Finished — see the related-video step for each Short",
    "created": "2026-12-23T10:13:28+00:00",
-   "updated": "2026-12-23T16:19:13+00:00",
+   "updated": "2026-12-23T16:19:34+00:00",
    "publish": "public",
    "shorts": 2,
    "long_minutes": 10,
@@ -345,8 +345,8 @@
     "requested": "public",
     "uploaded_at": "2026-12-23T11:28:36+00:00",
     "thumbnail": "set",
-    "upload_status": "uploaded",
-    "views": 0
+    "upload_status": "processed",
+    "views": 8
    },
    "short_videos": [
     {
@@ -363,9 +363,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7ive54JjKqc/edit → 'Related video' → choose “English Expressions Quiz: 10 Everyday Phrases” (https://youtu.be/xIg3VY8jQU8) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     },
     {
      "n": 2,
@@ -381,9 +381,9 @@
       "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Cw-jOkO4BPs/edit → 'Related video' → choose “English Expressions Quiz: 10 Everyday Phrases” (https://youtu.be/xIg3VY8jQU8) → Save.",
       "doc": "https://support.google.com/youtube/answer/14075157"
      },
-     "upload_status": "uploaded",
+     "upload_status": "processed",
      "views": 0,
-     "is_short": false
+     "is_short": true
     }
    ],
    "files": {
@@ -410,7 +410,48 @@
     "blocked": [],
     "passed": true
    },
-   "upload_kit": null
+   "upload_kit": {
+    "long": {
+     "file": "20261223-101328-english-expressions-quiz-10-everyday-long.mp4",
+     "title": "English Expressions Quiz: 10 Everyday Phrases",
+     "description": "Test your English with ten real-life expressions and learn how to use them naturally like a native speaker. In this quiz, you will see each phrase in a sentence and choose the correct meaning.\n\nChapters\n00:00 The Daily Quiz\n01:05 At the Coffee Shop\n02:14 The Job Interview\n03:08 Talking About Money\n04:09 Handling Mistakes\n05:28 Reviewing Your Score\n06:49 Keep Practicing\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\n#EnglishQuiz #LearnEnglish #EnglishPhrases",
+     "tags": "english expressions, english quiz, everyday english, learn english, english phrases, vocabulary test, speak english naturally, intermediate english, english practice, english lesson, english vocabulary, english grammar, speak english, esl, english for beginners",
+     "thumbnail": "state/jobs/20261223-101328-english-expressions-quiz-10-everyday/thumb.jpg",
+     "titles": [
+      "English Expressions Quiz: 10 Everyday Phrases",
+      "Test Your English: 10 Common Daily Expressions",
+      "Can You Pass This Everyday English Expressions Quiz?"
+     ],
+     "pinned_comment": "Which expression was the trickiest for you in this quiz? Let us know in the comments!",
+     "playlist": "Everyday English Phrases"
+    },
+    "shorts": [
+     {
+      "n": 1,
+      "file": "20261223-101328-english-expressions-quiz-10-everyday-short1.mp4",
+      "title": "What Does 'Cost An Arm And A Leg' Mean?",
+      "description": "Do you think this phrase means body parts or expensive prices?\n\n▶ Full video: English Expressions Quiz: 10 Everyday Phrases\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #EnglishIdioms #LearnEnglish #EnglishVocabulary",
+      "titles": [
+       "What Does 'Cost An Arm And A Leg' Mean?",
+       "Stop Translating English Idioms Literally",
+       "Learn Common English Money Idioms Fast"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “English Expressions Quiz: 10 Everyday Phrases”."
+     },
+     {
+      "n": 2,
+      "file": "20261223-101328-english-expressions-quiz-10-everyday-short2.mp4",
+      "title": "What Does 'Call It A Day' Really Mean?",
+      "description": "Stop translating 'call it a day' literally; here is what it really means.\n\n▶ Full video: English Expressions Quiz: 10 Everyday Phrases\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishIdioms #SpeakEnglish",
+      "titles": [
+       "What Does 'Call It A Day' Really Mean?",
+       "Stop Translating This Common English Phrase",
+       "Master The Idiom Call It A Day Fast"
+      ],
+      "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “English Expressions Quiz: 10 Everyday Phrases”."
+     }
+    ]
+   }
   },
   {
    "id": "20261223-075556-auto",
