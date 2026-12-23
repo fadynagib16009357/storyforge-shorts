@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T07:55:56+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 5 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -44,7 +44,9 @@
   "[2026-12-23T08:16:16+00:00] Short 3 uploaded: https://youtube.com/shorts/csMXfBi7qgY (public). Related video: none",
   "[2026-12-23T08:16:20+00:00] Short 4 uploaded: https://youtube.com/shorts/popfPdO726A (public). Related video: none",
   "[2026-12-23T08:16:24+00:00] Short 5 uploaded: https://youtube.com/shorts/nv1jWr9sVX0 (public). Related video: none",
-  "[2026-12-23T08:19:12+00:00] restored saved work files from the previous run"
+  "[2026-12-23T08:19:12+00:00] restored saved work files from the previous run",
+  "[2026-12-23T08:19:32+00:00] publishing verified: v_4r9HYXw7g=public, _CSLVa8K_jw=public, csMXfBi7qgY=public, popfPdO726A=public, nv1jWr9sVX0=public",
+  "[2026-12-23T08:19:32+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -103,7 +105,7 @@
     "related": {
      "status": "none"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
     "is_short": true
    },
@@ -117,7 +119,7 @@
     "related": {
      "status": "none"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
     "is_short": true
    },
@@ -131,9 +133,9 @@
     "related": {
      "status": "none"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 4,
@@ -145,9 +147,9 @@
     "related": {
      "status": "none"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 5,
@@ -159,13 +161,13 @@
     "related": {
      "status": "none"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ]
  },
- "updated": "2026-12-23T08:19:12+00:00",
+ "updated": "2026-12-23T08:19:32+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Stop Saying 'I Think': 5 Better Ways to Express Your Opinion",
@@ -1146,5 +1148,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
