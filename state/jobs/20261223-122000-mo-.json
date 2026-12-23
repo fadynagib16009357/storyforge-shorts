@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T12:20:00+00:00",
- "status": "held",
+ "status": "queued",
  "stage": "images",
  "progress": 15,
- "detail": "Waiting for the script review (approve_script)",
+ "detail": "Script approved: making pictures",
  "attempts": {},
  "errors": [
   {
@@ -61,7 +61,9 @@
   "[2026-12-23T20:43:26+00:00] chart dropped (value 70.0 not found in the research notes): تخيل إن قريش خسرت سبعين قتيل وسبعين أسير، بينما المسلمين ما ",
   "[2026-12-23T20:43:26+00:00] Egyptian agent rewrote 8 narration lines into Egyptian colloquial",
   "[2026-12-23T20:43:26+00:00] plan ready: 'غزوة بدر: تفاصيل اليوم الذي غير موازين القوة', 6 chapters, 43 scenes, 813 words, 2 Shorts",
-  "[2026-12-23T20:43:29+00:00] script ready: waiting for review before pictures and narration"
+  "[2026-12-23T20:43:29+00:00] script ready: waiting for review before pictures and narration",
+  "[2026-12-23T21:07:44+00:00] plan patched before redo: style/characters + 4 scene visuals + 8 narration lines",
+  "[2026-12-23T21:07:44+00:00] script reviewed and approved with corrections"
  ],
  "assets": {
   "shorts": [],
@@ -71,7 +73,7 @@
   "shorts": []
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-23T20:43:29+00:00",
+ "updated": "2026-12-23T21:07:44+00:00",
  "wipe_images": true,
  "plan": {
   "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
@@ -123,8 +125,7 @@
       "text": "العدد كان تلاتمية وبضعة عشر راجل بس... ومعاهم فرسان اتنين بس وسبعون جمل، يعني كانوا بيتبادلوا ركوب الجمال سوا.",
       "scripture": "",
       "intro": "",
-      "visual": "Three men walking on foot beside a single loaded camel in a dry rocky valley, Rocky desert path, harsh daylight, sparse vegetation, medium shot",
-      "environment": "Rocky desert path, harsh daylight, sparse vegetation",
+      "visual": "Several loaded camels resting in a dry rocky desert valley at midday, saddles and water skins on the sand, no people",
       "composition": "medium shot",
       "chars": [],
       "camera": "drift_right",
@@ -351,8 +352,7 @@
      },
      {
       "text": "وهنا بقى ظهرت المعضلة الحقيقية.. النبي عليه الصلاة والسلام استشار أصحابه، وكان لازم يعرف موقفهم بعد ما الوضع اتحول من قافلة لجيش عدو.",
-      "visual": "Group of men sitting around a small campfire in the desert at twilight, silhouettes against the dusk, desert camp, twilight, cool air, medium group shot",
-      "environment": "desert camp, twilight, cool air",
+      "visual": "A small campfire burning alone in the desert at twilight, empty sand around it, no people",
       "composition": "medium group shot",
       "chars": [],
       "camera": "drift_left",
@@ -371,8 +371,7 @@
      },
      {
       "text": "لكن النبي عليه الصلاة والسلام استمر يستشير أصحابه، وكان النبي صلى الله عليه وسلم بينتظر موقف الأنصار وتأكيد بيعتهم.",
-      "visual": "Distant figures of men gathered in a circle under palm trees in a desert oasis, bathed in soft afternoon light, oasis, afternoon, palm grove, wide shot",
-      "environment": "oasis, afternoon, palm grove",
+      "visual": "Palm trees of a desert oasis in golden evening light, empty palm grove, no people",
       "composition": "wide shot",
       "chars": [],
       "camera": "pan_right",
@@ -381,8 +380,7 @@
      },
      {
       "text": "وهنا قام رجال الأنصار والمهاجرين وأعلنوا استعدادهم الكامل للثبات مع النبي أينما أخذهم، وقالوا كلمتهم اللي ريحت قلبه وشجعت المسلمين.",
-      "visual": "A lone Arabian horse standing on a rocky hill overlooking a vast valley at sunrise, rocky hills, early morning, soft light, wide shot",
-      "environment": "rocky hills, early morning, soft light",
+      "visual": "A lone Arabian horse standing on a rocky hill overlooking a vast valley at sunrise, no people",
       "composition": "wide shot",
       "chars": [],
       "camera": "pan_right",
@@ -760,8 +758,8 @@
       "قصة فضلات الإبل التي غيرت مجرى غزوة بدر"
      ],
      "best": 0,
-     "hook_line": "تصدّق إن فضلات إبل كشفت خطة النبي في الصحراء؟",
-     "screen_hook": "سر فضلات الإبل في بدر!",
+     "hook_line": "تصدّق إن شوية بعر جمال كشفوا تحركات المسلمين في الصحرا؟",
+     "screen_hook": "بعر الجمال كشف كل حاجة!",
      "hashtags": [
       "#Shorts",
       "#غزوة_بدر",
@@ -769,7 +767,7 @@
       "#تاريخ_الإسلام",
       "#حكايات_عربية"
      ],
-     "title": "كيف كشف أبو سفيان خطة المسلمين في بدر؟"
+     "title": "إزاي عرف أبو سفيان إن المسلمين في بدر؟"
     }
    },
    {
@@ -924,7 +922,7 @@
       "لماذا رفض أبو جهل العودة رغم نجاة القافلة؟"
      ],
      "best": 0,
-     "hook_line": "ليه رفض أبو جهل يرجع مكة والقاتل لم يبدأ بعد؟",
+     "hook_line": "ليه أبو جهل رفض يرجع مكة، والقتال لسه ما بدأش؟",
      "screen_hook": "ليه رفض أبو جهل الرجوع؟",
      "hashtags": [
       "#Shorts",
@@ -932,7 +930,7 @@
       "#السيرة_النبوية",
       "#تاريخ_الإسلام"
      ],
-     "title": "ليه رفض أبو جهل يرجع مكة في غزوة بدر؟"
+     "title": "ليه أبو جهل رفض يرجع مكة في غزوة بدر؟"
     }
    }
   ],
@@ -944,7 +942,7 @@
    ],
    "best": 0,
    "why_best": "يعرض العنوان بوضوح موضوع الفيديو التاريخي بشكل جذاب ومباشر دون مبالغة أو تهويل.",
-   "description_intro": "تعالوا نعرف مع بعض حكاية غزوة بدر بكل تفاصيلها من كتب السيرة، وإزاي ثلاثمائة رجل واجهوا جيش قريش الضخم عشان يغيروا تاريخ الجزيرة العربية للأبد. شاهد القصة كاملة واعرف قرارات النبي عليه الصلاة والسلام والمفاجآت اللي غيرت مجرى الأحداث.",
+   "description_intro": "تعالوا نعرف مع بعض حكاية غزوة بدر من كتب السيرة: القافلة اللي نجت، وضمضم اللي فزّع مكة، وأبو جهل اللي رفض يرجع، وإزاي تلاتمية وبضعة عشر راجل وقفوا قدام جيش قريش وغيّروا تاريخ الجزيرة العربية. اتفرجوا على الحكاية كلها.",
    "hashtags": [
     "#غزوة_بدر",
     "#السيرة_النبوية",
@@ -970,9 +968,9 @@
     "التاريخ الإسلامي",
     "وثائقي"
    ],
-   "pinned_comment": "يا ترى إيه أكتر مشهد أثر فيكم في حكاية غزوة بدر واختيار الصحابة للمكان؟ شاركوني برأيكم في التعليقات.",
+   "pinned_comment": "يا ترى إيه أكتر لحظة شدّتك في حكاية غزوة بدر؟ اكتبها في الكومنتات.",
    "playlist": "غزوات الرسول ﷺ",
-   "title": "غزوة بدر: تفاصيل اليوم الذي غير موازين القوة"
+   "title": "غزوة بدر: إزاي تلاتمية راجل وقفوا قدام جيش قريش كله؟"
   },
   "style": "cinematic historical documentary film still, period-accurate setting for the story's exact era, natural desert sunlight or campfire light, rich film colour grade, 35mm, epic sense of place, people only from behind, in silhouette or at a distance, no faces in close-up, no gore, no text, letters, signs or calligraphy anywhere, no modern objects, no street lamps, cinematic historical documentary style, 2nd year of Hijra, pre-Islamic and early Islamic Arabia, desert landscapes, warm natural lighting, mud-brick architecture, no human faces visible",
   "voice": "ar-VoiceTut-Mohammed",
@@ -986,5 +984,6 @@
   "label_end": "صور وتعليق صوتي مولّدة بالذكاء الاصطناعي",
   "language": "ar",
   "scripture_tag": "ترجمة فاندايك"
- }
+ },
+ "script_approved": true
 }
