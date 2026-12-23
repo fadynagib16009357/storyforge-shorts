@@ -204,8 +204,8 @@ PROFILES = {
     },
     # Owner 2026-12-23: History Decoded becomes an ARABIC channel about Arab history, narrated by VoiceTut (Mohammed).
     "arab_history": {
-        "label": "Arab History (Arabic)",
-        "rules": """- Famous stories from Arab history that Arabic-speaking viewers already know or search for: pre-Islamic Arabia
+        "label": "Arab Tales & History (Arabic)",
+        "rules": """- Famous Arab tales and stories from Arab history that Arabic-speaking viewers already know or search for: pre-Islamic Arabia
   and its kingdoms (Petra and the Nabataeans, Palmyra and Queen Zenobia, the kingdom of Saba), the great Arab cities
   and states (Damascus of the Umayyads, Abbasid Baghdad and the House of Wisdom, Fatimid and Mamluk Cairo, Kairouan,
   Al-Andalus from Cordoba to the fall of Granada), famous figures (scientists, travellers, rulers, poets: Ibn Battuta,
@@ -215,12 +215,12 @@ PROFILES = {
 - Accurate dates, names, places and numbers, only from the research notes. Never invent quotes, people, events or
   figures. Clearly separate established fact from legend, tradition and debate ("يقول المؤرخون", "تروي الحكاية",
   "اختلف المؤرخون"). No conspiracy theories, no fake "hidden history".
-- The Prophet's life and battles (owner 2026-12-23): the battles of the Prophet ﷺ with Quraysh and the events around
-  them (the Hijra, Badr, Uhud, the Trench, Hudaybiyya, the conquest of Mecca) are welcome topics. Tell them with deep
-  respect, following the well-known accounts of the Sira and the research notes: say "النبي محمد ﷺ" / "رسول الله ﷺ"
-  (with ﷺ after his name every time), "رضي الله عنه" after a companion's name; never invent words, thoughts or dialogue
-  for the Prophet or the companions, never joke about them, and say "تذكر كتب السيرة" when an event comes from the
-  Sira. Battles at the level of plans, decisions, places and consequences, never gore.
+- Arab tales (owner 2026-12-23, later: "حكايات العرب" instead of the Prophet's battles): the famous stories of Arab
+  heritage, told as stories: heroes, poets and tribes of old Arabia (عنترة بن شداد، حاتم الطائي، امرؤ القيس، الزير سالم
+  وحرب البسوس، داحس والغبراء، زرقاء اليمامة، الشنفرى، سيف بن ذي يزن), famous Arab sayings and the stories behind them,
+  and tales from Arab history. Many of these are legend or poetry tradition: say so clearly ("تروي الحكاية"، "تقول
+  الرواية"، "يختلف المؤرخون"), keep what the sources say, never present legend as proven fact. Do NOT make videos
+  about the Prophet's life or battles.
 - Respectful and neutral on religion, sects and today's countries and politics: tell history, never take sides in
   religious or sectarian disputes, never insult a people, faith or country, and nothing about events of the last 30
   years.
@@ -255,7 +255,7 @@ PROFILES = {
             "myth_vs_fact": "what most people believe about it, then what the sources really say, point by point",
             "turning_point": "the one moment everything changed: before, the moment itself, and what came after",
         },
-        "playlists": ["حكايات من تاريخ العرب", "مدن عربية مفقودة", "علماء ورحالة عرب", "الأندلس", "لحظات غيرت التاريخ",
+        "playlists": ["حكايات العرب", "أبطال وشعراء العرب", "حكايات من تاريخ العرب", "مدن عربية مفقودة", "علماء ورحالة عرب", "الأندلس", "لحظات غيرت التاريخ",
                       "ألغاز التاريخ العربي"],
     },
     "fitness": {
