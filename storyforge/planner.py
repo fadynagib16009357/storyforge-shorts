@@ -289,6 +289,67 @@ def _short_ok(job, sh):
     return isinstance(sh, dict) and sum(_words(x.get("text")) for x in sh.get("scenes", []) if isinstance(x, dict)) >= _short_min_words(job)
 
 
+def _title_key(t):
+    return re.sub(r"[^a-z0-9]+", " ", str(t or "").lower()).strip()
+
+
+def recent_titles(job, n=20):
+    """Titles of this channel's latest uploads (other jobs), newest first: profiles with "unique_titles" show them
+    to the writer so titles don't repeat (owner 2026-12-23, English@studios audit)."""
+    if not (isinstance(job, dict) and profiles.get(job["profile"]).get("unique_titles")):
+        return []
+    from . import jobs as _jobs
+    out = []
+    try:
+        mine = [j for j in _jobs.all_jobs() if j.get("id") != job.get("id")
+                and (j.get("upload_channel") or j.get("channel")) == job.get("channel")
+                and j.get("profile") == job.get("profile")]
+    except Exception:
+        return []
+    for j in reversed(mine):
+        yt = j.get("youtube") or {}
+        for r in [yt.get("long") or {}] + list(yt.get("shorts") or []):
+            t = r.get("title") if isinstance(r, dict) else None
+            if t and t not in out:
+                out.append(t)
+        kit = j.get("upload_kit") or {}
+        if isinstance(kit.get("long"), dict) and kit["long"].get("title") and kit["long"]["title"] not in out:
+            out.append(kit["long"]["title"])
+        if len(out) >= n:
+            break
+    return out[:n]
+
+
+def _titles_note(job):
+    used = recent_titles(job)
+    if not used:
+        return ""
+    return ("\nTitles already used on this channel (newest first). Do not repeat any of them, and do not start with "
+            f"the same first two words as the newest three: {json.dumps(used, ensure_ascii=False)}")
+
+
+def unique_titles(job, plan):
+    """Profiles with "unique_titles": no Short title repeats another Short's, the long video's or a recent one.
+    Swaps in an unused alternative from the model's own title options; never invents a title."""
+    if not profiles.get(job["profile"]).get("unique_titles"):
+        return []
+    seen = {_title_key(t) for t in recent_titles(job)}
+    changed = []
+    yts = [plan.get("yt")] + [sh.get("yt") for sh in plan.get("shorts", []) if isinstance(sh, dict)]
+    for i, yt in enumerate(yts):
+        if not isinstance(yt, dict) or not yt.get("title"):
+            continue
+        if _title_key(yt["title"]) in seen:
+            alt = next((t for t in yt.get("titles") or [] if isinstance(t, str) and t.strip()
+                        and _title_key(t) not in seen), None)
+            if alt:
+                changed.append(f"{'long video' if i == 0 else f'Short {i}'} title '{yt['title']}' was already used; "
+                               f"now '{alt}'")
+                yt["title"] = alt
+        seen.add(_title_key(yt["title"]))
+    return changed
+
+
 def short(job, plan, k):
     idea = plan["shorts_ideas"][k]
     others = [s.get("angle") for j, s in enumerate(plan["shorts_ideas"]) if j != k]
@@ -330,6 +391,7 @@ Return JSON: {{"angle": "...", "scenes": [{{"text": "...", "scripture": "", "int
 "camera": "{'|'.join(CAMERAS)}", "sfx": "{'|'.join(SFX)}", "delivery": "{'|'.join(DELIVERY)}",
 "beat": "hook|build|twist|end", "emphasis": ["1-2 key words"]}}],
 "yt": {{"titles": ["3 different honest curiosity titles under 60 characters"], "best": 0, "hook_line": "one-line teaser", "screen_hook": "3-7 word headline for the first 3 seconds", "hashtags": ["#Shorts", "3-5 relevant"]}}}}"""
+    prompt += _titles_note(job)
     raw = llm.generate_json(prompt, system=_system(job), temperature=0.9)
     lo = _short_min_words(job)
     got = sum(_words(x.get("text")) for x in _obj(raw, "scenes") if isinstance(x, dict))
@@ -369,6 +431,7 @@ Return JSON: {{"titles": ["3 different compelling, accurate titles, max 70 chara
 "tags": ["8-15 search keywords and phrases"],
 "pinned_comment": "a friendly question to start discussion in the comments (1-2 sentences, no links)",
 "playlist": "one playlist name from the list above, or empty"}}"""
+    prompt += _titles_note(job)
     out = _obj(llm.generate_json(prompt, system=_system(job), temperature=0.6))
     titles = [t for t in (out.get("titles") or []) if isinstance(t, str) and t.strip()]
     if titles:

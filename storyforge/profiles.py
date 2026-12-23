@@ -369,7 +369,18 @@ word the voice would clearly misread.""",
   Aim at intermediate learners (about CEFR B1): common words, short sentences, a calm steady pace.
 - One clear lesson per video: everyday phrases, phrasal verbs, idioms, common mistakes, words that are often
   confused, grammar made simple, pronunciation tips, or English for real situations (travel, work, the doctor, small
-  talk). Name the lesson in the first 10 seconds and promise what the viewer will be able to say by the end.
+  talk).
+- The opening (owner 2026-12-23, channel audit): the very first sentence, under 15 words, IS the lesson's sharpest
+  example - the exact wrong sentence ("Do you say 'I am agree'?"), the confusing phrase in a sentence, or the first
+  quiz question. Never open with "Have you ever", a greeting, or a general claim about learning. The second sentence
+  names the lesson and what the viewer will be able to say, in under 15 words. Never use the wording "By the end of
+  this lesson/video/quiz". Get to the first real example within 15 seconds.
+- Titles (owner 2026-12-23, channel audit): name the exact word, phrase or mistake taught, and vary the shape
+  between videos: a question ("What Does 'Call It a Day' Mean?"), "X vs Y", a number ("7 Phrases for ..."), a
+  challenge ("Can You Answer These 3?"), a situation ("English at the Doctor's"). Start a title with "Stop" only
+  rarely, never two videos in a row. Every Short gets its own distinct title.
+- Thumbnail text: 2-4 words of grammatically correct English (an English-teaching channel cannot have a mistake on
+  its thumbnail: "SPEAK LIKE A NATIVE", never "SPEAK LIKE NATIVE"), saying something the title does not repeat.
 - Teach by example: for every word, phrase or rule give its meaning in plain words and at least two short natural
   example sentences from daily life. Show a wrong example next to the right one when explaining a mistake.
 - The narration is shown as captions, so learners read along: keep each scene to one idea, spell everything
@@ -391,7 +402,9 @@ word the voice would clearly misread.""",
                  "esl", "english phrases", "english for beginners"],
         "label_start": "", "label_end": "AI-generated visuals and narration",
         "quick_shorts": True,
-        "hook_example": "Stop saying 'very good'. Say this instead.",
+        "hook_example": "Do you say 'I am agree'? Here is the right way.",
+        # owner 2026-12-23 (channel audit): show the writer the channel's recent titles and keep every title unique
+        "unique_titles": True,
         "short_cta": 'watch the full lesson and subscribe, ending with exactly: "Full lesson on the channel. Subscribe and become a fluent English speaker."',
         # Shorts with no long lesson (Shorts packs): the same subscribe line (owner 2026-12-22)
         "solo_cta": 'subscribe, ending with exactly: "Subscribe and become a fluent English speaker."',

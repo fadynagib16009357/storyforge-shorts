@@ -902,6 +902,8 @@ def stage_plan(job, deadline):
             _need(deadline, 150, "the next writing step")
         plan = planner.make_plan(job, save_step)
     plan = planner.finalize(job, plan)
+    for w in planner.unique_titles(job, plan):  # e.g. English@studios: no two Shorts with one title
+        log(job, w)
     prof = profiles.get(job["profile"])
     src = plan.get("source") or job.get("passage") or job["topic"]
     plan["label_start"] = prof["label_start"].format(source=src) if prof["label_start"] else ""
