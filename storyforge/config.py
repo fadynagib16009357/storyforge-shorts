@@ -74,6 +74,9 @@ VOICETUT = env_bool("VOICETUT", True)
 VOICETUT_HOME = env("VOICETUT_HOME", os.path.expanduser("~/.cache/sf-voicetut"))
 VOICETUT_PYTHON = env("VOICETUT_PYTHON", os.path.join(VOICETUT_HOME, "bin", "python"))
 VOICETUT_STEPS = env_int("VOICETUT_STEPS", 16)
+# owner 2026-12-23: "VoiceTut only": an Arabic video never switches to the Microsoft/Google/Piper voices; if VoiceTut
+# can't run, the job waits and tries VoiceTut again (VOICETUT_ONLY=0 brings the normal Arabic voice back as fallback)
+VOICETUT_ONLY = env_bool("VOICETUT_ONLY", True)
 VOICETUT_SKIPPED = env_bool("VOICETUT_SKIPPED")  # this run did not install it (no Arabic job was waiting at the start)
 GEMINI_MODEL = env("GEMINI_MODEL")  # optional; auto-picks the newest Flash model
 FAL_KEY = env("FAL_KEY")  # fal.ai: new mascot pictures (paid, prepaid balance; see storyforge/mascot.py)

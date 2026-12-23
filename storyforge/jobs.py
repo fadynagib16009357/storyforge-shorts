@@ -1042,7 +1042,7 @@ def _voice_engine(job, story, deadline):
     """Pick the narration engine for this job: a cloud fallback the job already switched to, or Chatterbox for a
     channel whose "tts_engine" is "chatterbox" (English only; a job that already fell back keeps its normal voice)."""
     if lang.voicetut_speaker(story.get("voice")):
-        if config.VOICETUT and job.get("tts_engine") in (None, "", "voicetut"):
+        if config.VOICETUT and (config.VOICETUT_ONLY or job.get("tts_engine") in (None, "", "voicetut")):
             story["engine"] = "voicetut"
             story["_cbx"] = {"cache_dir": str(work_dir(job) / "tts_cache"), "deadline": deadline}
             return
@@ -1064,6 +1064,8 @@ def _narrate_fit(story, lo, hi, target, max_speed=1.15):
             nar = tts.narrate(story, speed)
         except tts.OutOfTime as e:  # Chatterbox: finished lines are cached in the work folder for the next run
             raise Deadline(str(e))
+        except tts.VoicetutUnavailable as e:  # owner 2026-12-23: VoiceTut only: wait and try it again later
+            raise QuotaExhausted("VoiceTut voice", in_hours(1), str(e)[:200])
         except tts.EdgeUnavailable as e:
             if not story.get("edge_only"):
                 raise

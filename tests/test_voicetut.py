@@ -56,7 +56,17 @@ def test_narrates_with_the_chosen_speaker_and_caches(vt, tmp_path):
     assert len(list((tmp_path / "c").glob("vt-*.npy"))) == 2
 
 
+def test_voicetut_only_never_switches_voice(vt, tmp_path, monkeypatch):
+    vt(fail=True)  # owner 2026-12-23: "VoiceTut only": the job waits instead of using another Arabic voice
+    monkeypatch.setattr(tts, "_edge", lambda *a: pytest.fail("no other Arabic voice allowed"))
+    with pytest.raises(tts.VoicetutUnavailable):
+        tts.narrate(story(tmp_path / "c", edge_only=True))
+    with pytest.raises(jobs.QuotaExhausted):
+        jobs._narrate_fit(story(tmp_path / "c", edge_only=True), 0, 999, 10)
+
+
 def test_failure_uses_a_normal_voice_of_the_same_gender(vt, tmp_path, monkeypatch):
+    monkeypatch.setattr(config, "VOICETUT_ONLY", False)
     vt(fail=True)
     used = []
     monkeypatch.setattr(tts, "_edge", lambda t, voice, s: (used.append(voice), (np.zeros(24000, np.float32), [("x", 0, 1)]))[1])
@@ -73,7 +83,8 @@ def test_waits_for_the_next_run_when_not_installed_in_this_one(vt, tmp_path, mon
         tts.narrate(story(tmp_path / "c"))
 
 
-def test_arabic_jobs_use_voicetut_on_every_channel_and_keep_a_fallback():
+def test_arabic_jobs_use_voicetut_on_every_channel_and_keep_a_fallback(monkeypatch):
+    monkeypatch.setattr(config, "VOICETUT_ONLY", False)
     for ch in ("bible-chronicles", "money-mechanics"):
         job = jobs.create({"channel": ch, "topic": "Pompeii", "language": "ar"})
         assert job["voice"] == lang.AR_VOICE and job["tts_engine"] == "voicetut"

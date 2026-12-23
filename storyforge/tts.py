@@ -556,6 +556,8 @@ def narrate(story, speed_scale=1.0):
         try:
             return _narrate(story, speed_scale, "voicetut")
         except VoicetutUnavailable as e:  # the whole video switches to the normal Arabic voice (never a mix)
+            if config.VOICETUT_ONLY:  # owner 2026-12-23: VoiceTut only, no other Arabic voice
+                raise
             story["voice"] = lang.fallback_voice(story["voice"])
             engine = ("edge" if story.get("edge_only") else "azure" if config.AZURE_SPEECH_KEY else
                       "gcloud" if config.GOOGLE_TTS_API_KEY else "piper")
