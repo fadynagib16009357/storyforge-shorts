@@ -18,13 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "custom thumbnail not set (forbidden: The thumbnail can't be set for the specified video. The request might not be properly authorized.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rOAGxdNdEv0/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Brw5lFDFQto/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save."
+ ],
  "log": [
   "[2026-12-23T11:32:46+00:00] job created for money-mechanics: عنترة بن شداد: من عبد إلى فارس العرب (arab_history, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-23T11:43:54+00:00] plan ready: 'عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس', 6 chapters, 53 scenes, 880 words, 2 Shorts",
@@ -36,7 +40,14 @@
   "[2026-12-23T13:53:52+00:00] long video rendered in 447s: 1920x1080, 8.1 min",
   "[2026-12-23T13:54:00+00:00] thumbnail ready",
   "[2026-12-23T14:01:52+00:00] Short 1 rendered: 42.4s — كيف حَرَّر عنترة بن شداد قبيلته بسيفه؟",
-  "[2026-12-23T14:07:53+00:00] Short 2 rendered: 33.6s — لماذا لا يزال شعر عنترة يصدح عبر الزمان؟"
+  "[2026-12-23T14:07:53+00:00] Short 2 rendered: 33.6s — لماذا لا يزال شعر عنترة يصدح عبر الزمان؟",
+  "[2026-12-23T14:08:01+00:00] quality checks passed",
+  "[2026-12-23T14:08:06+00:00] long video uploaded: https://youtu.be/huHkzPZE2BA (public)",
+  "[2026-12-23T14:08:06+00:00] custom thumbnail not set (forbidden: The thumbnail can't be set for the specified video. The request might not be properly authorized.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
+  "[2026-12-23T14:08:12+00:00] Short 1 uploaded: https://youtube.com/shorts/rOAGxdNdEv0 (public). Related video: manual_required",
+  "[2026-12-23T14:08:12+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rOAGxdNdEv0/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
+  "[2026-12-23T14:08:15+00:00] Short 2 uploaded: https://youtube.com/shorts/Brw5lFDFQto (public). Related video: manual_required",
+  "[2026-12-23T14:08:15+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Brw5lFDFQto/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save."
  ],
  "assets": {
   "shorts": [
@@ -57,7 +68,7 @@
     "title": "لماذا لا يزال شعر عنترة يصدح عبر الزمان؟"
    }
   ],
-  "work": "928326464",
+  "work": "928397230",
   "long": {
    "file": "20261223-113246-mo--long.mp4",
    "asset": "928325228",
@@ -66,10 +77,66 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "rOAGxdNdEv0",
+    "url": "https://youtube.com/shorts/rOAGxdNdEv0",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T14:08:11+00:00",
+    "title": "كيف حَرَّر عنترة بن شداد قبيلته بسيفه؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "rOAGxdNdEv0",
+     "long_id": "huHkzPZE2BA",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rOAGxdNdEv0/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "حكايات العرب (عربي)",
+    "comment_id": "UgzrxEzqBjfHJsq4W8d4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "Brw5lFDFQto",
+    "url": "https://youtube.com/shorts/Brw5lFDFQto",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T14:08:14+00:00",
+    "title": "لماذا لا يزال شعر عنترة يصدح عبر الزمان؟",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Brw5lFDFQto",
+     "long_id": "huHkzPZE2BA",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Brw5lFDFQto/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "حكايات العرب (عربي)",
+    "comment_id": "Ugy2Ol0SZ5VQGBIopPZ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "huHkzPZE2BA",
+   "url": "https://youtu.be/huHkzPZE2BA",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-23T14:08:06+00:00",
+   "thumbnail": "not set: forbidden: The thumbnail can't be set for the specified video. The request might not be properly authorized.",
+   "comment_id": "UgxA0p5t8IMJC0Kq6lB4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-23T14:07:53+00:00",
+ "updated": "2026-12-23T14:08:16+00:00",
  "plan": {
   "title": "عنترة بن شداد: من عبد إلى فارس العرب",
   "logline": "قصة تحول عنترة بن شداد من العبودية إلى زعامة قبيلة عبس بحد السيف وشعر الحكمة، وكيف خلد التاريخ ذكره.",
@@ -1234,5 +1301,69 @@
    "الخاتمة والأثر"
   ]
  ],
- "thumb_path": "state/jobs/20261223-113246-mo-/thumb.jpg"
+ "thumb_path": "state/jobs/20261223-113246-mo-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-23T14:08:01+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261223-113246-mo--long.mp4",
+   "title": "عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس",
+   "description": "تستعرض هذه الحلقة القصة الحقيقية لتحول عنترة بن شداد من قيود العبودية إلى زعامة قبيلة عبس. نتعرف معاً على تفاصيل حياته، ودوره في حرب داحس والغبراء، وكيف خلد شعره وشجاعته اسمه في تاريخ العرب.\n\nالفصول\n00:00 اللغز والبداية\n01:29 قيود الأسر والنسب\n02:55 يوم داحس والغبراء\n04:25 فارس عبس الأول\n05:58 الشاعر الفيلسوف\n07:16 الخاتمة والأثر\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الصور إعادة تخيل مولّدة بالذكاء الاصطناعي وليست صورًا تاريخية. الحقائق والأرقام من المصادر المذكورة أعلاه.\n\n#عنترة_بن_شداد #حكايات_العرب #تاريخ_العرب",
+   "tags": "عنترة بن شداد, فارس العرب, قبيلة عبس, حرب داحس والغبراء, الشعر الجاهلي, عبلة, تاريخ العرب, أبطال العرب, قصص العرب القديمة, شعر الحكمة, التاريخ العربي, حكايات التاريخ, تاريخ, قصص تاريخية, الأندلس, التاريخ الإسلامي, وثائقي",
+   "thumbnail": "state/jobs/20261223-113246-mo-/thumb.jpg",
+   "titles": [
+    "عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس",
+    "كيف أصبح عنترة بن شداد فارس العرب الأبرز؟",
+    "قصة عنترة بن شداد: الشجاعة التي خلدها التاريخ"
+   ],
+   "pinned_comment": "برأيك، ما هو البيت الشعر الأخلد لعنترة بن شداد والذي يعبر عن شخصيته الحقيقية؟ شاركنا برأيك في التعليقات!",
+   "playlist": "حكايات العرب"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261223-113246-mo--short1.mp4",
+    "title": "كيف حَرَّر عنترة بن شداد قبيلته بسيفه؟",
+    "description": "كيف أجبر فارس عبس قومه على الاعتراف به بسيفه؟\n\n▶ الفيديو الكامل: عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية.\n\n#Shorts #تاريخ #عرب #عنترة #أساطير",
+    "titles": [
+     "كيف حَرَّر عنترة بن شداد قبيلته بسيفه؟",
+     "الشرط الذي جعل عنترة فارس عبس الأول",
+     "من عبيد إلى أسطورة: لحظة عنترة الحاسمة"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس”."
+   },
+   {
+    "n": 2,
+    "file": "20261223-113246-mo--short2.mp4",
+    "title": "لماذا لا يزال شعر عنترة يصدح عبر الزمان؟",
+    "description": "معلقة عنترة وثيقة تاريخية تسجل معارك عبس.\n\n▶ الفيديو الكامل: عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية.\n\n#Shorts #عنترة #الشعر_العربي #تاريخ_الجزيرة #حكايات_العرب",
+    "titles": [
+     "لماذا لا يزال شعر عنترة يصدح عبر الزمان؟",
+     "سر بقاء معلقة عنترة تاريخيةً حيةً حتى الآن",
+     "كيف تحولت أغنية حب إلى وثيقة تاريخية؟"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
