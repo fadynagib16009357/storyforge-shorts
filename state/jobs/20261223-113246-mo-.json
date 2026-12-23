@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -48,7 +48,9 @@
   "[2026-12-23T14:08:12+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rOAGxdNdEv0/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
   "[2026-12-23T14:08:15+00:00] Short 2 uploaded: https://youtube.com/shorts/Brw5lFDFQto (public). Related video: manual_required",
   "[2026-12-23T14:08:15+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Brw5lFDFQto/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
-  "[2026-12-23T14:16:27+00:00] restored saved work files from the previous run"
+  "[2026-12-23T14:16:27+00:00] restored saved work files from the previous run",
+  "[2026-12-23T14:16:42+00:00] publishing verified: huHkzPZE2BA=public, rOAGxdNdEv0=public, Brw5lFDFQto=public",
+  "[2026-12-23T14:16:42+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -96,9 +98,9 @@
     "playlist": "حكايات العرب (عربي)",
     "comment_id": "UgzrxEzqBjfHJsq4W8d4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -117,9 +119,9 @@
     "playlist": "حكايات العرب (عربي)",
     "comment_id": "Ugy2Ol0SZ5VQGBIopPZ4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -132,12 +134,12 @@
    "comment_id": "UgxA0p5t8IMJC0Kq6lB4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-23T14:16:27+00:00",
+ "updated": "2026-12-23T14:16:42+00:00",
  "plan": {
   "title": "عنترة بن شداد: من عبد إلى فارس العرب",
   "logline": "قصة تحول عنترة بن شداد من العبودية إلى زعامة قبيلة عبس بحد السيف وشعر الحكمة، وكيف خلد التاريخ ذكره.",
@@ -1366,5 +1368,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
