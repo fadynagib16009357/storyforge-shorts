@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T14:12:59+00:00",
  "status": "running",
- "stage": "images",
- "progress": 42,
- "detail": "Generating images: 64/69",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [
   {
@@ -36,16 +36,18 @@
   "[2026-12-23T18:55:28+00:00] topic chosen automatically: Master 10 Phrasal Verbs for Travel and Airports",
   "[2026-12-23T18:57:29+00:00] plan failed (attempt 1/3): QualityRejected('long script has 1011 words; expected 1080-1950 for 10 min')",
   "[2026-12-23T19:07:34+00:00] Short 2 title 'Can You Pass This Make vs Do Quiz?' was already used; now 'Test Your English: Make vs Do Level Check'",
-  "[2026-12-23T19:07:34+00:00] plan ready: 'Make vs Do: 14 Common Verbs You Are Mixing Up', 5 chapters, 70 scenes, 1237 words, 2 Shorts"
+  "[2026-12-23T19:07:34+00:00] plan ready: 'Make vs Do: 14 Common Verbs You Are Mixing Up', 5 chapters, 70 scenes, 1237 words, 2 Shorts",
+  "[2026-12-23T19:09:46+00:00] 69 images ready",
+  "[2026-12-23T19:29:22+00:00] narration: 7.8 min at speed 1.00, 1237 timed words, voice en-US-AndrewNeural (chatterbox)"
  ],
  "assets": {
   "shorts": [],
-  "work": "929897495"
+  "work": "930002516"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T19:09:34+00:00",
+ "updated": "2026-12-23T19:29:29+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Make vs Do: Stop Mixing Up These 14 English Verbs",
@@ -1500,5 +1502,6 @@
    67,
    69
   ]
- }
+ },
+ "tts_engine": "chatterbox"
 }
