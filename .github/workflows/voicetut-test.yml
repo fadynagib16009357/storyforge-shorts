@@ -1,0 +1,29 @@
+name: VoiceTut test
+# Speaks a few Arabic lines through the app's own code and keeps the audio as an artifact. Publishes nothing.
+on:
+  workflow_dispatch:
+  push:
+    branches: [voicetut-arabic]
+permissions:
+  contents: read
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/sf-voicetut
+          key: sf-voicetut-${{ runner.os }}-${{ hashFiles('requirements-voicetut.txt', 'tools/install_voicetut.sh') }}
+      - run: bash tools/install_voicetut.sh
+      - run: pip install -q numpy requests soundfile faster-whisper
+      - run: python tools/voicetut_sample.py samples
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voicetut-samples
+          path: samples/

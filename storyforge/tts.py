@@ -1,4 +1,5 @@
-"""Narration with Kokoro-82M (Apache-2.0, runs free on CPU; English) or Arabic voices (Google Cloud TTS, Edge, or offline Piper)
+"""Narration with Kokoro-82M (Apache-2.0, runs free on CPU; English) or Arabic voices (VoiceTut-TTS first; Azure, Google
+Cloud TTS, Edge or offline Piper when it can't run)
 + word-level timestamps for captions.
 
 Emotional delivery is approximated per line: speaking rate, pause length and level change
@@ -161,36 +162,40 @@ class ChatterboxUnavailable(RuntimeError):
     """Chatterbox can't be used (not installed, failed, or too slow): the whole video uses its normal voice."""
 
 
+class VoicetutUnavailable(RuntimeError):
+    """VoiceTut can't be used (not installed or failed): the whole video uses the normal Arabic voice."""
+
+
 class OutOfTime(RuntimeError):
     """Not enough time left in this run to voice the next line; finished lines are cached for the next run."""
 
 
-# ------------------------------------------------------------------ Chatterbox Turbo (own Python env, see worker)
-_cbx = {}
+# ------------------------------------------------------------------ voices with their own Python env (see the workers)
+_cbx = {}  # Chatterbox worker state
+_vt = {}   # VoiceTut worker state
 
 
-def _cbx_reply(timeout):
+def _reply(st, name, err, timeout):
     import queue
     try:
-        return _cbx["q"].get(timeout=timeout)
+        return st["q"].get(timeout=timeout)
     except queue.Empty:
-        raise ChatterboxUnavailable(f"Chatterbox did not answer within {int(timeout)} s")
+        raise err(f"{name} did not answer within {int(timeout)} s")
 
 
-def _cbx_start():
-    p = _cbx.get("p")
+def _worker_start(st, name, py, script, err, close, env=None):
+    p = st.get("p")
     if p and p.poll() is None:
         return p
-    if _cbx.get("failed"):
-        raise ChatterboxUnavailable(_cbx["failed"])
+    if st.get("failed"):
+        raise err(st["failed"])
     import json, os, queue, subprocess, threading
     from pathlib import Path
-    py = config.CHATTERBOX_PYTHON
     if not py or not os.path.exists(py):
-        _cbx["failed"] = f"Chatterbox is not installed ({py} missing)"
-        raise ChatterboxUnavailable(_cbx["failed"])
-    p = subprocess.Popen([py, str(Path(__file__).with_name("chatterbox_worker.py"))], stdin=subprocess.PIPE,
-                         stdout=subprocess.PIPE, text=True, bufsize=1)
+        st["failed"] = f"{name} is not installed ({py} missing)"
+        raise err(st["failed"])
+    p = subprocess.Popen([py, str(Path(__file__).with_name(script))], stdin=subprocess.PIPE,
+                         stdout=subprocess.PIPE, text=True, bufsize=1, env=env)
     q = queue.Queue()
 
     def pump():
@@ -201,54 +206,67 @@ def _cbx_start():
                 except ValueError:
                     pass
             else:
-                print("[chatterbox] " + line.rstrip()[:300])
+                print(f"[{name.lower()}] " + line.rstrip()[:300])
         q.put({"ok": False, "error": f"worker exited ({p.poll()})"})
 
     threading.Thread(target=pump, daemon=True).start()
     import atexit
-    atexit.register(chatterbox_close)
-    _cbx.update(p=p, q=q, gen=0.0, sec=0.0)
-    first = _cbx_reply(1200)  # first run downloads the model (about 1.5 GB) and loads it
+    atexit.register(close)
+    st.update(p=p, q=q, gen=0.0, sec=0.0)
+    first = _reply(st, name, err, 1200)  # the first run may still have to download the model
     if not first.get("ready"):
-        _cbx["failed"] = f"Chatterbox did not start: {first.get('error')}"
+        st["failed"] = f"{name} did not start: {first.get('error')}"
         p.kill()
-        raise ChatterboxUnavailable(_cbx["failed"])
+        raise err(st["failed"])
     return p
 
 
-def _chatterbox(text, speed, ctx):
-    """English narration with Chatterbox Turbo. Each finished line is cached in the job's work folder, so a run that
-    runs out of time continues where it stopped. Word timings come from Whisper (stt.py)."""
-    import hashlib, json, os, subprocess, time
+def _worker_close(st):
+    p = st.pop("p", None)
+    if p and p.poll() is None:
+        try:
+            p.stdin.close()
+            p.wait(timeout=10)
+        except Exception:
+            p.kill()
+
+
+def _cached_line(prefix, key, req, st, start, name, err, ctx, words):
+    """One narrated line from a worker. Finished lines are cached in the job's work folder, so a run that runs out of
+    time continues where it stopped."""
+    import hashlib, json, os, time
     from pathlib import Path
     ctx = ctx or {}
     cache = Path(ctx.get("cache_dir") or config.WORK_DIR / "tts_cache")
     cache.mkdir(parents=True, exist_ok=True)
-    f = cache / f"cbx-{hashlib.sha1(text.encode()).hexdigest()[:16]}.npy"
+    f = cache / f"{prefix}-{hashlib.sha1(key.encode()).hexdigest()[:16]}.npy"
     if not f.exists():
-        if ctx.get("deadline") and ctx["deadline"] - time.time() < 120:
+        need = max(120, 1.5 * st.get("per_word", 0) * words)  # what this line should take on this machine
+        if ctx.get("deadline") and ctx["deadline"] - time.time() < need:
             raise OutOfTime("not enough time left in this run for the next narration line")
-        p = _cbx_start()
-        p.stdin.write(json.dumps({"text": text, "out": str(f) + ".tmp.npy"}) + "\n")
+        p = start()
+        p.stdin.write(json.dumps({**req, "out": str(f) + ".tmp.npy"}) + "\n")
         p.stdin.flush()
-        r = _cbx_reply(max(600, 60 * len(text.split())))  # only a stuck worker times out
+        r = _reply(st, name, err, max(600, 60 * words))  # only a stuck worker times out
         if not r.get("ok"):
-            raise ChatterboxUnavailable(f"Chatterbox failed: {r.get('error')}")
+            raise err(f"{name} failed: {r.get('error')}")
         os.replace(str(f) + ".tmp.npy", f)
-        _cbx["gen"] += r.get("gen", 0.0)
-        _cbx["sec"] += r.get("sec", 0.0)
-        if config.CHATTERBOX_MAX_RTF > 0 and _cbx["sec"] >= 30 and _cbx["gen"] / _cbx["sec"] > config.CHATTERBOX_MAX_RTF:
-            _cbx["failed"] = (f"Chatterbox too slow here ({_cbx['gen'] / _cbx['sec']:.1f} s of work per second "
-                              f"of speech; limit {config.CHATTERBOX_MAX_RTF})")
-            raise ChatterboxUnavailable(_cbx["failed"])
-    a = np.load(f).astype(np.float32).reshape(-1)
+        st["gen"] += r.get("gen", 0.0)
+        st["sec"] += r.get("sec", 0.0)
+        st["per_word"] = max(st.get("per_word", 0), r.get("gen", 0.0) / max(3, words))
+    return np.load(f).astype(np.float32).reshape(-1)
+
+
+def _finish_line(a, text, speed):
+    """Trim, level and re-time a worker's line, then find its word timings (Whisper, see stt.py)."""
+    import subprocess
     loud = np.nonzero(np.abs(a) > 0.01)[0]  # trim the silence the model adds around a line (keep 60 ms)
     if len(loud):
         a = a[max(0, loud[0] - int(0.06 * SR)): loud[-1] + int(0.06 * SR)]
     peak = float(np.max(np.abs(a))) if len(a) else 0.0
     if peak > 0:
         a = a * (0.89 / peak)
-    if abs(speed - 1.0) > 0.01:  # Chatterbox has no speed control: change the tempo without changing the pitch
+    if abs(speed - 1.0) > 0.01:  # lines are cached at normal speed: change the tempo without changing the pitch
         pcm = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "pipe:0",
                               "-filter:a", f"atempo={min(2.0, max(0.5, speed)):.3f}", "-f", "f32le", "pipe:1"],
                              input=a.astype(np.float32).tobytes(), capture_output=True, check=True).stdout
@@ -256,14 +274,51 @@ def _chatterbox(text, speed, ctx):
     return a, _timed(text, a)
 
 
+def _cbx_start():
+    return _worker_start(_cbx, "Chatterbox", config.CHATTERBOX_PYTHON, "chatterbox_worker.py", ChatterboxUnavailable,
+                         chatterbox_close)
+
+
+def _chatterbox(text, speed, ctx):
+    """English narration with Chatterbox Turbo."""
+    a = _cached_line("cbx", text, {"text": text}, _cbx, _cbx_start, "Chatterbox", ChatterboxUnavailable, ctx,
+                     len(text.split()))
+    if config.CHATTERBOX_MAX_RTF > 0 and _cbx.get("sec", 0) >= 30 and _cbx["gen"] / _cbx["sec"] > config.CHATTERBOX_MAX_RTF:
+        _cbx["failed"] = (f"Chatterbox too slow here ({_cbx['gen'] / _cbx['sec']:.1f} s of work per second "
+                          f"of speech; limit {config.CHATTERBOX_MAX_RTF})")
+        raise ChatterboxUnavailable(_cbx["failed"])
+    return _finish_line(a, text, speed)
+
+
 def chatterbox_close():
-    p = _cbx.pop("p", None)
-    if p and p.poll() is None:
-        try:
-            p.stdin.close()
-            p.wait(timeout=10)
-        except Exception:
-            p.kill()
+    _worker_close(_cbx)
+
+
+def _vt_start():
+    import os
+    if config.VOICETUT_SKIPPED and not os.path.exists(config.VOICETUT_PYTHON):
+        raise OutOfTime("VoiceTut was not installed in this run (the Arabic job came later); the next run installs it")
+    env = {k: v for k, v in os.environ.items()  # the voice needs none of the app's keys
+           if not re.search(r"KEY|TOKEN|SECRET|CLIENT_ID|ACCOUNT_ID", k)}
+    env.update(HF_HOME=os.path.join(config.VOICETUT_HOME, "hf"), VOICETUT_STEPS=str(config.VOICETUT_STEPS))
+    model = os.path.join(config.VOICETUT_HOME, "model")
+    if os.path.isdir(model):
+        env["VOICETUT_MODEL"] = model
+    return _worker_start(_vt, "VoiceTut", config.VOICETUT_PYTHON, "voicetut_worker.py", VoicetutUnavailable,
+                         voicetut_close, env)
+
+
+def _voicetut(text, speed, voice, ctx):
+    """Egyptian Arabic narration with VoiceTut-TTS; voice is "ar-VoiceTut-<speaker>"."""
+    from . import lang
+    speaker = lang.voicetut_speaker(voice) or lang.voicetut_speaker(lang.AR_VOICE)
+    a = _cached_line("vt", f"{speaker}|{config.VOICETUT_STEPS}|{text}", {"text": text, "speaker": speaker}, _vt, _vt_start,
+                     "VoiceTut", VoicetutUnavailable, ctx, len(text.split()))
+    return _finish_line(a, text, speed)
+
+
+def voicetut_close():
+    _worker_close(_vt)
 
 
 _azure_cache = {}  # (voice, text) -> (audio at normal speed, words): each line is billed by Azure only once per run
@@ -419,6 +474,8 @@ def synth_line(text, voice, speed, engine=None, ctx=None):
         return _placeholder(text, speed)
     if engine == "chatterbox":
         return _chatterbox(_speakable(text), speed, ctx)
+    if engine == "voicetut":
+        return _voicetut(_speakable(text), speed, voice, ctx)
     if engine == "piper":
         return _piper(_speakable(text), speed)
     if engine == "gcloud":
@@ -492,7 +549,17 @@ def narrate(story, speed_scale=1.0):
     """Synthesizes the whole story. Returns dict with audio, per-scene timing, word timings and the engine used.
     An Edge voice that can't be reached switches the WHOLE story to the offline Piper voice (never a mix of voices);
     story["engine"] = "piper" forces Piper (so a video's Shorts match its long video)."""
-    engine = story.get("engine") or ("edge" if is_edge(story["voice"]) else "kokoro")
+    from . import lang
+    engine = story.get("engine") or ("voicetut" if lang.voicetut_speaker(story["voice"]) else
+                                     "edge" if is_edge(story["voice"]) else "kokoro")
+    if engine == "voicetut":
+        try:
+            return _narrate(story, speed_scale, "voicetut")
+        except VoicetutUnavailable as e:  # the whole video switches to the normal Arabic voice (never a mix)
+            story["voice"] = lang.fallback_voice(story["voice"])
+            engine = ("edge" if story.get("edge_only") else "azure" if config.AZURE_SPEECH_KEY else
+                      "gcloud" if config.GOOGLE_TTS_API_KEY else "piper")
+            print(f"[tts] {e} -> using the normal Arabic voice ({engine})")
     if engine == "chatterbox":
         try:
             return _narrate(story, speed_scale, "chatterbox")
