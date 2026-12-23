@@ -18,16 +18,25 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T14:12:59+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "plan",
  "progress": 2,
- "detail": "Writing: chapter 4",
- "attempts": {},
- "errors": [],
+ "detail": "'plan' failed; retrying in the next run",
+ "attempts": {
+  "plan": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-23T18:57:29+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 1/3): QualityRejected('long script has 1011 words; expected 1080-1950 for 10 min')"
+  }
+ ],
  "warnings": [],
  "log": [
   "[2026-12-23T14:12:59+00:00] job created for bible-chronicles: auto (english_lessons, 10 long min, 2 Shorts, publish=public)",
-  "[2026-12-23T18:55:28+00:00] topic chosen automatically: Master 10 Phrasal Verbs for Travel and Airports"
+  "[2026-12-23T18:55:28+00:00] topic chosen automatically: Master 10 Phrasal Verbs for Travel and Airports",
+  "[2026-12-23T18:57:29+00:00] plan failed (attempt 1/3): QualityRejected('long script has 1011 words; expected 1080-1950 for 10 min')"
  ],
  "assets": {
   "shorts": []
@@ -35,7 +44,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T18:56:28+00:00",
+ "updated": "2026-12-23T18:57:29+00:00",
  "topic_auto": true,
  "plan_steps": {
   "research": {
@@ -909,7 +918,7 @@
     "sfx": "none"
    },
    {
-    "text": "Mastering these fourteen verbs takes a little practice, but you are already making great progress.",
+    "text": "Mastering these verbs takes practice, but you are already making great progress. Keep practicing daily.",
     "scripture": "",
     "intro": "",
     "visual": "A cheerful person writing notes in a blank journal with a smile.",
@@ -972,6 +981,1736 @@
     "delivery": "warm",
     "sfx": "chime"
    }
-  ]
+  ],
+  "review": {
+   "plan": {
+    "title": "Make vs Do: Stop Mixing Up These 14 English Verbs",
+    "logline": "Mastering the difference between make and do unlocks natural English and stops common daily errors.",
+    "source": "Standard English grammar and usage",
+    "characters": [
+     {
+      "id": "narrator",
+      "name": "The Teacher",
+      "look": "friendly adult, casual neat sweater, warm smile, soft lighting"
+     }
+    ],
+    "style_extra": "warm minimalist studio, bright natural light, clean pastel tones",
+    "chapters": [
+     {
+      "title": "The Secret Rule",
+      "scenes": [
+       {
+        "text": "Do you say I make a mistake or I do a mistake? Let us fix this once and for all.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person looking thoughtfully at a notebook on a wooden table, warm indoor lighting., Cozy study room, daytime, natural light, medium shot",
+        "environment": "Cozy study room, daytime, natural light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Today we look at the secret rule behind make versus do, and why it is much simpler than you think.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A teacher pointing gently at a clean whiteboard with simple diagrams., Bright classroom, daytime, soft daylight, wide shot",
+        "environment": "Bright classroom, daytime, soft daylight",
+        "composition": "wide shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Most textbooks make this topic very confusing with long lists and endless rules. Let us ignore them.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A pile of heavy old books resting on a rustic wooden desk., Library corner, afternoon, soft warm light, close-up",
+        "environment": "Library corner, afternoon, soft warm light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Here is the core secret. Make equals creation. Make means to build, produce, or bring something new into existence.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A baker shaping fresh dough on a floured wooden kitchen counter., Sunny kitchen, morning, bright window light, medium shot",
+        "environment": "Sunny kitchen, morning, bright window light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Think of a baker in a kitchen. They make bread. They make a cake. Something new is physically created.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A tray of golden brown cookies fresh out of the oven., Warm kitchen, morning, cozy atmosphere, close-up",
+        "environment": "Warm kitchen, morning, cozy atmosphere",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Now let us look at the other side. Do equals action. Do means to perform a task, activity, or duty.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A pair of hands organizing papers neatly on a clean desk., Modern office, daytime, bright natural light, close-up",
+        "environment": "Modern office, daytime, bright natural light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "You do your laundry. You do your homework. You are performing an action, not building a physical object.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person folding clean clothes beside a sunny window., Bright bedroom, afternoon, gentle sunlight, medium shot",
+        "environment": "Bright bedroom, afternoon, gentle sunlight",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Make is about the result. You make a plan. You make a choice. A new thing now exists.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A hand drawing a simple flowchart on a large sheet of paper., Studio desk, daytime, clean lighting, close-up",
+        "environment": "Studio desk, daytime, clean lighting",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do is about the process. You do research. You do exercise. You are busy doing an activity.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person stretching in a quiet, sunlit room during a morning workout., Living room, morning, bright and airy, wide shot",
+        "environment": "Living room, morning, bright and airy",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Textbooks love to complicate this with dozens of random exceptions. But the basic rule remains wonderfully steady.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A calm teacher smiling warmly while holding a simple notebook., Cozy room, daytime, soft warm lighting, medium shot",
+        "environment": "Cozy room, daytime, soft warm lighting",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Ask yourself one simple question when you speak. Am I creating something new, or am I just doing an activity?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person looking thoughtfully out a window at a peaceful garden., Quiet room, afternoon, soft natural light, medium shot",
+        "environment": "Quiet room, afternoon, soft natural light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "If you create something, use make. Make. If you perform an action, use do. Do.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A clean desk with a pen resting beside an open journal., Study desk, daytime, clear lighting, close-up",
+        "environment": "Study desk, daytime, clear lighting",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Remember this core secret. Make equals creation. Do equals action. Keep it simple and clear.",
+        "scripture": "",
+        "intro": "",
+        "visual": "The friendly teacher gesturing gently toward the camera with an encouraging smile., Cozy room, daytime, soft warm light, medium shot",
+        "environment": "Cozy room, daytime, soft warm light",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "In the next chapter, we will master all the most common ways to use make every single day.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A steaming cup of tea resting on a wooden table next to a green plant., Sunny patio, morning, bright gentle light, close-up",
+        "environment": "Sunny patio, morning, bright gentle light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Mastering Make",
+      "scenes": [
+       {
+        "text": "When you create something new, use the verb make. Make. Physical or mental creation.",
+        "visual": "A person writing notes in a notebook at a wooden desk with soft morning light., Bright cozy room, morning, clear weather, notebook and pen., medium close-up",
+        "environment": "Bright cozy room, morning, clear weather, notebook and pen.",
+        "composition": "medium close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "For example, you prepare food. You make dinner. Make dinner.",
+        "visual": "A person chopping fresh vegetables on a wooden cutting board in a bright kitchen., Modern kitchen, daytime, natural window light, vegetables and knife., medium shot",
+        "environment": "Modern kitchen, daytime, natural window light, vegetables and knife.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Never say do dinner. That is incorrect. Always say make dinner.",
+        "visual": "A red warning cross symbol beside a kitchen counter with fresh ingredients., Kitchen interior, daytime, warm lighting., close-up",
+        "environment": "Kitchen interior, daytime, warm lighting.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Next, think about choices in your life. You make a decision. Make a decision.",
+        "visual": "A person looking thoughtfully at two different paths in a sunny park., Green park, afternoon, bright sunlight, trees and walking paths., wide shot",
+        "environment": "Green park, afternoon, bright sunlight, trees and walking paths.",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do not say do a decision. Use make. Make a decision.",
+        "visual": "A notebook open on a table with a pen resting near a blank page., Quiet study room, daytime, soft lighting., close-up",
+        "environment": "Quiet study room, daytime, soft lighting.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "What about errors? When you get something wrong, you make a mistake. Make a mistake.",
+        "visual": "An eraser resting on a piece of paper with a corrected word., Wooden desk, indoor, bright daylight., close-up",
+        "environment": "Wooden desk, indoor, bright daylight.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "People often say do a mistake by accident. That is wrong. Make a mistake.",
+        "visual": "A hand holding a pencil over a notebook page with a clear correction., Bright desk, daytime, indoor lighting., medium shot",
+        "environment": "Bright desk, daytime, indoor lighting.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "You also produce sounds or noise. You make a sound. Make a sound.",
+        "visual": "A person gently tapping a glass with a small spoon to test the sound., Dining table, indoor, warm afternoon light., medium close-up",
+        "environment": "Dining table, indoor, warm afternoon light.",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do not use do here. Make a sound is correct.",
+        "visual": "A quiet living room with soft natural light coming through a large window., Living room, daytime, bright and airy., wide shot",
+        "environment": "Living room, daytime, bright and airy.",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Plans for the future? You make plans. Make plans.",
+        "visual": "Two people looking at a map together on a sunny outdoor café table., Outdoor café, daytime, sunny, coffee cups on the table., medium shot",
+        "environment": "Outdoor café, daytime, sunny, coffee cups on the table.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Never say do plans. Always choose make. Make plans.",
+        "visual": "A calendar open on a wooden table with a pen beside it., Desk, indoor, bright daylight., close-up",
+        "environment": "Desk, indoor, bright daylight.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Money and business also use this verb. You make money. Make money.",
+        "visual": "A small potted plant sitting on a clean wooden desk next to a notebook., Office desk, daytime, bright natural light., medium shot",
+        "environment": "Office desk, daytime, bright natural light.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do not say do money. Make money is the correct phrase.",
+        "visual": "A notepad with neat handwritten English notes on a clean surface., Study table, daytime, indoor lighting., close-up",
+        "environment": "Study table, daytime, indoor lighting.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Remember, make is for creation and results. Practice these every single day.",
+        "visual": "Friendly teacher smiling warmly while sitting at a bright desk with books., Cozy study room, daytime, warm lighting., medium shot",
+        "environment": "Cozy study room, daytime, warm lighting.",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Mastering Do",
+      "scenes": [
+       {
+        "text": "Do you say 'make your homework'? Stop. We use do for general tasks and activities.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A student sitting at a wooden desk with notebooks, writing carefully under a warm desk lamp, A quiet cozy study room, evening, indoor lighting, medium close-up",
+        "environment": "A quiet cozy study room, evening, indoor lighting",
+        "composition": "medium close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do homework. Do homework. Always use do when you talk about school assignments.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An open textbook and a red pen next to a cup of tea on a wooden table, Bright cozy room, afternoon, natural window light, close-up",
+        "environment": "Bright cozy room, afternoon, natural window light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Next, household chores and duties. We use do for cleaning and regular work at home.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A basket of clean colorful clothes folded neatly on a wooden chair, Bright bedroom, sunny morning, natural light, medium shot",
+        "environment": "Bright bedroom, sunny morning, natural light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do laundry. Do laundry. This means washing your clothes. Never say make laundry.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A pair of clean white towels resting on a wooden shelf, Clean laundry room, bright daylight, close-up",
+        "environment": "Clean laundry room, bright daylight",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do the dishes. Do the dishes. We use do when we clean plates and cups after eating.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A shiny silver sink with clean ceramic plates drying on a rack, Modern clean kitchen, daytime, soft natural light, medium shot",
+        "environment": "Modern clean kitchen, daytime, soft natural light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do housework. Do housework. This covers all general cleaning tasks around the house.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A wooden broom leaning against a clean white wall in a sunlit hallway, Bright home interior, morning, warm light, wide establishing shot",
+        "environment": "Bright home interior, morning, warm light",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "We also use do for our jobs, work, and efforts. Let us look at three common ones.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A wooden table with a planner, a pen, and a warm cup of coffee, Cozy home office, daylight, quiet atmosphere, medium shot",
+        "environment": "Cozy home office, daylight, quiet atmosphere",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do your best. Do your best. Use this phrase when you encourage someone to try hard.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A pair of running shoes placed near a door, ready for a morning workout, Bright entryway, morning sunlight, close-up",
+        "environment": "Bright entryway, morning sunlight",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do a good job. Do a good job. We say this to praise someone's completed work.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A painted wooden shelf neatly organized with small potted plants, Bright living room, daytime, soft lighting, medium shot",
+        "environment": "Bright living room, daytime, soft lighting",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do business. Do business. This means buying and selling or working with a company.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Two coffee cups sitting on a wooden table during a friendly meeting, Bright cafe, daytime, natural light, medium close-up",
+        "environment": "Bright cafe, daytime, natural light",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Watch out for learner mistakes. Many students say make an exercise, but the correct phrase is do an exercise.",
+        "scripture": "",
+        "intro": "",
+        "visual": "An open notebook with a neat pencil drawing on the page, Bright study desk, afternoon light, close-up",
+        "environment": "Bright study desk, afternoon light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do an exercise. Do an exercise. Use do for practice tasks and grammar questions.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A black pen resting on top of a lined paper notebook, Simple wooden desk, bright indoor light, medium shot",
+        "environment": "Simple wooden desk, bright indoor light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Let us review. We use do for homework, laundry, chores, and general work.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A neatly arranged wooden desk with a calendar and a small green plant, Quiet room, bright daylight, wide establishing shot",
+        "environment": "Quiet room, bright daylight",
+        "composition": "wide establishing shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Write your own sentence with do homework in the comments below.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A friendly person typing on a laptop keyboard near a sunny window, Cozy apartment, daytime, soft natural light, medium close-up",
+        "environment": "Cozy apartment, daytime, soft natural light",
+        "composition": "medium close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "chime"
+       }
+      ]
+     },
+     {
+      "title": "Tricky Exceptions",
+      "scenes": [
+       {
+        "text": "Some expressions break the basic rules. You just have to memorize them.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A person looking at a colorful mind map on a wooden desk, soft warm light., Cozy home study, daytime, soft natural light, notebooks and pens., close-up",
+        "environment": "Cozy home study, daytime, soft natural light, notebooks and pens.",
+        "composition": "close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Take the telephone. You do not create anything physical, but you say: make a phone call.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A vintage rotary telephone sitting on a clean wooden table., Bright minimalist room, daytime, warm sunlight., medium shot",
+        "environment": "Bright minimalist room, daytime, warm sunlight.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Make a phone call. Make a phone call. Practice this fixed collocation carefully.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A person holding a modern smartphone to their ear, smiling lightly., Bright living room, daytime, indoor lighting., close-up",
+        "environment": "Bright living room, daytime, indoor lighting.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "What about work and money? We use do for general tasks, like do business.",
+        "intro": "",
+        "scripture": "",
+        "visual": "Two people shaking hands across a clean modern desk in an office., Bright office interior, daytime, large windows., medium shot",
+        "environment": "Bright office interior, daytime, large windows.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do business. Do business. It is a fixed phrase for working with companies and partners.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A neat desk with a laptop, a pen, and a cup of coffee., Modern office, morning light, clean setup., close-up",
+        "environment": "Modern office, morning light, clean setup.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Compare that with money you earn. You make a profit, or you make a loss.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A simple bar chart drawn on a piece of paper with a pencil., Wooden desk, bright daylight, tidy workspace., medium shot",
+        "environment": "Wooden desk, bright daylight, tidy workspace.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Make a profit. Make a profit. You produce a financial result from your efforts.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A small green plant sitting next to a glass of water on a table., Sunny windowsill, bright afternoon light., close-up",
+        "environment": "Sunny windowsill, bright afternoon light.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "Here is a quick memory trick for business. Do the work, make the money.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A person writing notes in a spiral notebook with a thoughtful expression., Cozy café table, daytime, warm ambient light., medium shot",
+        "environment": "Cozy café table, daytime, warm ambient light.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do the work. Make the money. Repeat this simple rule to remember the difference.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A close-up of a hand writing the  work and money on paper., Wooden desk, bright daylight, clean stationery.",
+        "environment": "Wooden desk, bright daylight, clean stationery.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Another tricky pair involves plans and arrangements. We always say make a plan.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A calendar open on a wooden table with a pen resting beside it., Bright study room, morning light, neat props., medium shot",
+        "environment": "Bright study room, morning light, neat props.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Make a plan. Make a plan. You build a strategy for the future step by step.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A cup of tea and a small notepad with a checklist on a table., Cozy kitchen counter, soft morning light., close-up",
+        "environment": "Cozy kitchen counter, soft morning light.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "Yet when we discuss chores, we switch back to do. Do the housework.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A neatly folded stack of clean laundry resting on a wooden chair., Bright bedroom, daytime, soft natural light., medium shot",
+        "environment": "Bright bedroom, daytime, soft natural light.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "tilt_up",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do the housework. Do the housework. It is a routine daily action around the home.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A spray bottle and a cleaning cloth on a clean kitchen counter., Modern kitchen, bright daylight, clean surfaces., close-up",
+        "environment": "Modern kitchen, bright daylight, clean surfaces.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Memorize these fixed expressions. They are the keys to sounding completely natural.",
+        "intro": "",
+        "scripture": "",
+        "visual": "A friendly teacher smiling warmly while sitting at a wooden desk., Warm cozy study, soft lighting, bookshelf background., medium shot",
+        "environment": "Warm cozy study, soft lighting, bookshelf background.",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Quiz and Summary",
+      "scenes": [
+       {
+        "text": "Time for a quick quiz to test your new skills. Make or do? Question one: Can you ... a decision?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A friendly teacher looking at the camera with an encouraging smile in a bright cozy room., Cozy living room, warm daytime light, bookshelf in background, Medium close-up shot",
+        "environment": "Cozy living room, warm daytime light, bookshelf in background",
+        "composition": "Medium close-up shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "chime"
+       },
+       {
+        "text": "The answer is make a decision. We make choices that create a new path forward.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person pointing at a notebook with a pen, deciding between two options., Wooden desk, morning sunlight, a notebook and pen, Over-the-shoulder shot",
+        "environment": "Wooden desk, morning sunlight, a notebook and pen",
+        "composition": "Over-the-shoulder shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Question two: Do you ... the laundry or make the laundry? Think carefully.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A basket of colorful clothes sitting on a wooden chair in a bright sunny room., Bright bedroom, soft daylight, folded clothes, Medium shot",
+        "environment": "Bright bedroom, soft daylight, folded clothes",
+        "composition": "Medium shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "You do the laundry. We use do for chores, tasks, and everyday activities.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A pair of hands neatly folding a clean white cotton shirt., Clean laundry room, warm lighting, Close-up shot",
+        "environment": "Clean laundry room, warm lighting",
+        "composition": "Close-up shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Question three: Is it make a mistake or do a mistake? What do you think?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A hand holding a red pencil hovering over an eraser on a wooden desk., Simple desk, bright soft daylight, Close-up shot",
+        "environment": "Simple desk, bright soft daylight",
+        "composition": "Close-up shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "It is make a mistake. We always make a mistake when something goes wrong.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person smiling gently while shaking their head in a friendly way., Bright cozy room, indoor plants, Medium close-up shot",
+        "environment": "Bright cozy room, indoor plants",
+        "composition": "Medium close-up shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "chime"
+       },
+       {
+        "text": "Let us review the core rule one final time to keep it fresh in your mind.",
+        "scripture": "",
+        "intro": "",
+        "visual": "The teacher smiling warmly and gesturing with open hands., Warm cozy room, soft window light, Medium shot",
+        "environment": "Warm cozy room, soft window light",
+        "composition": "Medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Use make when you create, build, or produce something new from scratch.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A wooden table with ceramic pottery pieces drying in the sun., Art studio, warm golden hour light, Medium shot",
+        "environment": "Art studio, warm golden hour light",
+        "composition": "Medium shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Use do when you perform an action, complete a task, or handle everyday chores.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person washing a ceramic cup in a clean kitchen sink., Bright modern kitchen, morning light, Medium close-up shot",
+        "environment": "Bright modern kitchen, morning light",
+        "composition": "Medium close-up shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Mastering these verbs takes practice, but you are already making great progress. Keep practicing daily.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A cheerful person writing notes in a blank journal with a smile., Sunny desk, coffee mug, houseplants, Over-the-shoulder shot",
+        "environment": "Sunny desk, coffee mug, houseplants",
+        "composition": "Over-the-shoulder shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Write your own sentence using make or do down in the comments below.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A laptop open on a wooden table with soft light reflecting on the screen., Quiet cozy room, afternoon sun, Medium shot",
+        "environment": "Quiet cozy room, afternoon sun",
+        "composition": "Medium shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "I read every single comment and love seeing your fantastic examples.",
+        "scripture": "",
+        "intro": "",
+        "visual": "The teacher nodding approvingly with a warm, encouraging smile., Cozy living room, warm soft light, Medium close-up shot",
+        "environment": "Cozy living room, warm soft light",
+        "composition": "Medium close-up shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Thank you for watching and learning English with me today.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A peaceful room filled with soft warm sunlight and green plants., Bright indoor space, morning light, Wide establishing shot",
+        "environment": "Bright indoor space, morning light",
+        "composition": "Wide establishing shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
+        "scripture": "",
+        "intro": "",
+        "visual": "The teacher waving goodbye with a bright, welcoming smile., Cozy living room, warm indoor light, Medium shot",
+        "environment": "Cozy living room, warm indoor light",
+        "composition": "Medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "chime"
+       }
+      ]
+     }
+    ],
+    "shorts_ideas": [
+     {
+      "angle": "Make a bed vs Do a bed",
+      "hook": "Do you say 'make a bed' or 'do a bed'?"
+     },
+     {
+      "angle": "Make money vs Earn money",
+      "hook": "Stop saying 'earn money' until you know this rule."
+     }
+    ],
+    "thumbnail": {
+     "visual": "A person looking thoughtfully at a bright sticky note on a wooden desk, soft warm morning light",
+     "text": "MAKE VS DO",
+     "chars": [
+      "narrator"
+     ]
+    },
+    "sources": [],
+    "research_text": "",
+    "format": "confused_words",
+    "review": {
+     "score": 9,
+     "applied": 1,
+     "problems": [
+      "Length constraint and slight AI filler."
+     ]
+    },
+    "shorts": [
+     {
+      "angle": "Make vs Do Quiz on Bed",
+      "scenes": [
+       {
+        "text": "Do you say make a bed or do a bed?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A neatly made white bed in a bright, sunlit bedroom, cozy aesthetic.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "sfx": "tick",
+        "delivery": "calm",
+        "beat": "hook",
+        "emphasis": [
+         "make a bed",
+         "do a bed"
+        ]
+       },
+       {
+        "text": "Question one: Do you make or do a bed?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A person smoothing out a blanket on a comfortable bed in the morning.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "Question one"
+        ]
+       },
+       {
+        "text": "Choice A: Make. Choice B: Do.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Two large text boxes showing option A and option B over a soft bedroom background.",
+        "chars": [],
+        "camera": "drift_right",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "Choice A",
+         "Choice B"
+        ]
+       },
+       {
+        "text": "The answer is A. You make a bed.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Pillows being placed neatly at the head of a clean bed.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "twist",
+        "emphasis": [
+         "make a bed"
+        ]
+       },
+       {
+        "text": "Question two: Is it make a choice or do a choice?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A wooden signpost at a fork in a quiet park path.",
+        "chars": [],
+        "camera": "pan_left",
+        "sfx": "tick",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "Question two"
+        ]
+       },
+       {
+        "text": "Choice A: Make. Choice B: Do.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Close-up of a person standing thoughtfully at the path split.",
+        "chars": [],
+        "camera": "drift_right",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "Choice A",
+         "Choice B"
+        ]
+       },
+       {
+        "text": "The answer is A. You make a choice.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A smiling person walking down one clear path in the park.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "twist",
+        "emphasis": [
+         "make a choice"
+        ]
+       },
+       {
+        "text": "Question three: Do you make your homework or do your homework?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A notebook and pen resting on a neat wooden desk.",
+        "chars": [],
+        "camera": "tilt_up",
+        "sfx": "tick",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "Question three"
+        ]
+       },
+       {
+        "text": "Choice A: Make. Choice B: Do.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A student writing answers in a notebook with focused attention.",
+        "chars": [],
+        "camera": "drift_left",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "Choice A",
+         "Choice B"
+        ]
+       },
+       {
+        "text": "The answer is B. You do your homework.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A closed notebook with a pen neatly placed on top.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "twist",
+        "emphasis": [
+         "do your homework"
+        ]
+       },
+       {
+        "text": "Write in the comments how many you got right out of 3. Full lesson on the channel. Subscribe and become a fluent English speaker.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A friendly teacher smiling warmly in a bright, cozy modern room.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "comments",
+         "Subscribe"
+        ]
+       }
+      ],
+      "yt": {
+       "titles": [
+        "Can You Ace This Make vs Do Quiz?",
+        "Make a Bed or Do a Bed? Quick Quiz",
+        "Test Your English: Make vs Do 3 Questions"
+       ],
+       "best": 0,
+       "hook_line": "Do you say make a bed or do a bed?",
+       "screen_hook": "Make or Do Quiz",
+       "hashtags": [
+        "#Shorts",
+        "#EnglishQuiz",
+        "#LearnEnglish",
+        "#EnglishVocabulary"
+       ],
+       "title": "Can You Ace This Make vs Do Quiz?"
+      }
+     },
+     {
+      "angle": "Quick level check quiz on make vs do, specifically focusing on make money vs earn money at B2 level.",
+      "scenes": [
+       {
+        "text": "Stop saying earn money until you know this rule.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 25,
+        "visual": "",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "whoosh",
+        "delivery": "urgent",
+        "beat": "hook",
+        "emphasis": [
+         "earn money"
+        ]
+       },
+       {
+        "text": "Quiz time! Level A2: Do you make or do your bed?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A neat bedroom with a freshly made bed in warm morning light, cinematic shot.",
+        "chars": [],
+        "camera": "drift_left",
+        "sfx": "tick",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "A2",
+         "make or do"
+        ]
+       },
+       {
+        "text": "Answer: Make your bed. You create order.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Close up of hands smoothing out a clean white bedsheet.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "Make your bed"
+        ]
+       },
+       {
+        "text": "Level B1: Do you make or do a phone call?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 44,
+        "visual": "",
+        "chars": [],
+        "camera": "drift_right",
+        "sfx": "tick",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "B1",
+         "phone call"
+        ]
+       },
+       {
+        "text": "Answer: Make a phone call. It is a fixed phrase.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A person holding a modern smartphone near a wooden table indoors.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "Make a phone call"
+        ]
+       },
+       {
+        "text": "Level B2: Do you make money or earn money?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 25,
+        "visual": "",
+        "chars": [],
+        "camera": "drift_left",
+        "sfx": "tick",
+        "delivery": "intrigue",
+        "beat": "twist",
+        "emphasis": [
+         "B2",
+         "make money"
+        ]
+       },
+       {
+        "text": "Answer: Both! But make money means to generate profit.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 47,
+        "visual": "",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "make money"
+        ]
+       },
+       {
+        "text": "1 right is A2. 2 right is B1. 3 right is B2.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A notebook on a desk with a pen resting neatly on the pages.",
+        "chars": [],
+        "camera": "drift_right",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "end",
+        "emphasis": [
+         "A2",
+         "B1",
+         "B2"
+        ]
+       },
+       {
+        "text": "Write your level in the comments.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A person typing on a laptop keyboard in a cozy room.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "Write your level"
+        ]
+       },
+       {
+        "text": "Full lesson on the channel. Subscribe and become a fluent English speaker.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A smiling teacher holding an open book near a sunlit window.",
+        "chars": [],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "Subscribe"
+        ]
+       }
+      ],
+      "yt": {
+       "titles": [
+        "Can You Pass This Make vs Do Quiz?",
+        "Make Money vs Earn Money Quiz",
+        "Test Your English: Make or Do?"
+       ],
+       "best": 0,
+       "hook_line": "Stop saying earn money until you know this rule.",
+       "screen_hook": "Make vs Do Quiz",
+       "hashtags": [
+        "#Shorts",
+        "#EnglishQuiz",
+        "#LearnEnglish",
+        "#EnglishVocabulary"
+       ],
+       "title": "Can You Pass This Make vs Do Quiz?"
+      }
+     }
+    ],
+    "yt": {
+     "titles": [
+      "Make vs Do: 14 Common Verbs You Are Mixing Up",
+      "Make vs Do Differences Explained Clearly",
+      "How to Choose Between Make and Do in English"
+     ],
+     "best": 0,
+     "why_best": "It clearly highlights the exact verbs taught and addresses the specific mistake learners make, fitting the channel style.",
+     "description_intro": "Learn the simple rules to finally stop mixing up make and do in English. Master fourteen common everyday verbs with clear examples and natural practice.",
+     "hashtags": [
+      "#LearnEnglish",
+      "#EnglishGrammar",
+      "#CommonMistakes"
+     ],
+     "tags": [
+      "make vs do",
+      "english grammar made simple",
+      "common english mistakes",
+      "english verbs",
+      "learn english grammar",
+      "difference between make and do",
+      "english lessons",
+      "improve english speaking",
+      "english vocabulary",
+      "esl grammar"
+     ],
+     "pinned_comment": "Do you usually say 'make a mistake' or 'do a mistake'? Let us know in the comments!",
+     "playlist": "English Grammar Made Simple",
+     "title": "Make vs Do: 14 Common Verbs You Are Mixing Up"
+    },
+    "style": "bright friendly illustrated everyday scene, clean modern flat-shaded digital illustration, warm soft light, cheerful colours, uncluttered composition, no text, no letters, no logos, warm minimalist studio, bright natural light, clean pastel tones",
+    "voice": "en-US-AndrewNeural",
+    "mood": "lesson",
+    "warnings": []
+   },
+   "result": {
+    "score": 9,
+    "applied": 1,
+    "problems": [
+     "Length constraint and slight AI filler."
+    ]
+   }
+  },
+  "short_0": {
+   "angle": "Make vs Do Quiz on Bed",
+   "scenes": [
+    {
+     "text": "Do you say make a bed or do a bed?",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A neatly made white bed in a bright, sunlit bedroom, cozy aesthetic.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "tick",
+     "delivery": "calm",
+     "beat": "hook",
+     "emphasis": [
+      "make a bed",
+      "do a bed"
+     ]
+    },
+    {
+     "text": "Question one: Do you make or do a bed?",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A person smoothing out a blanket on a comfortable bed in the morning.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "drift_left",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "Question one"
+     ]
+    },
+    {
+     "text": "Choice A: Make. Choice B: Do.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Two large text boxes showing option A and option B over a soft bedroom background.",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "Choice A",
+      "Choice B"
+     ]
+    },
+    {
+     "text": "The answer is A. You make a bed.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Pillows being placed neatly at the head of a clean bed.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "twist",
+     "emphasis": [
+      "make a bed"
+     ]
+    },
+    {
+     "text": "Question two: Is it make a choice or do a choice?",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A wooden signpost at a fork in a quiet park path.",
+     "chars": [],
+     "camera": "pan_left",
+     "sfx": "tick",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "Question two"
+     ]
+    },
+    {
+     "text": "Choice A: Make. Choice B: Do.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Close-up of a person standing thoughtfully at the path split.",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "Choice A",
+      "Choice B"
+     ]
+    },
+    {
+     "text": "The answer is A. You make a choice.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A smiling person walking down one clear path in the park.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "twist",
+     "emphasis": [
+      "make a choice"
+     ]
+    },
+    {
+     "text": "Question three: Do you make your homework or do your homework?",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A notebook and pen resting on a neat wooden desk.",
+     "chars": [],
+     "camera": "tilt_up",
+     "sfx": "tick",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "Question three"
+     ]
+    },
+    {
+     "text": "Choice A: Make. Choice B: Do.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A student writing answers in a notebook with focused attention.",
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "Choice A",
+      "Choice B"
+     ]
+    },
+    {
+     "text": "The answer is B. You do your homework.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A closed notebook with a pen neatly placed on top.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "twist",
+     "emphasis": [
+      "do your homework"
+     ]
+    },
+    {
+     "text": "Write in the comments how many you got right out of 3. Full lesson on the channel. Subscribe and become a fluent English speaker.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A friendly teacher smiling warmly in a bright, cozy modern room.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "comments",
+      "Subscribe"
+     ]
+    }
+   ],
+   "yt": {
+    "titles": [
+     "Can You Ace This Make vs Do Quiz?",
+     "Make a Bed or Do a Bed? Quick Quiz",
+     "Test Your English: Make vs Do 3 Questions"
+    ],
+    "best": 0,
+    "hook_line": "Do you say make a bed or do a bed?",
+    "screen_hook": "Make or Do Quiz",
+    "hashtags": [
+     "#Shorts",
+     "#EnglishQuiz",
+     "#LearnEnglish",
+     "#EnglishVocabulary"
+    ],
+    "title": "Can You Ace This Make vs Do Quiz?"
+   }
+  },
+  "short_1": {
+   "angle": "Quick level check quiz on make vs do, specifically focusing on make money vs earn money at B2 level.",
+   "scenes": [
+    {
+     "text": "Stop saying earn money until you know this rule.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 25,
+     "visual": "",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "whoosh",
+     "delivery": "urgent",
+     "beat": "hook",
+     "emphasis": [
+      "earn money"
+     ]
+    },
+    {
+     "text": "Quiz time! Level A2: Do you make or do your bed?",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A neat bedroom with a freshly made bed in warm morning light, cinematic shot.",
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "tick",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "A2",
+      "make or do"
+     ]
+    },
+    {
+     "text": "Answer: Make your bed. You create order.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Close up of hands smoothing out a clean white bedsheet.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "Make your bed"
+     ]
+    },
+    {
+     "text": "Level B1: Do you make or do a phone call?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 44,
+     "visual": "",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "tick",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "B1",
+      "phone call"
+     ]
+    },
+    {
+     "text": "Answer: Make a phone call. It is a fixed phrase.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A person holding a modern smartphone near a wooden table indoors.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "Make a phone call"
+     ]
+    },
+    {
+     "text": "Level B2: Do you make money or earn money?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 25,
+     "visual": "",
+     "chars": [],
+     "camera": "drift_left",
+     "sfx": "tick",
+     "delivery": "intrigue",
+     "beat": "twist",
+     "emphasis": [
+      "B2",
+      "make money"
+     ]
+    },
+    {
+     "text": "Answer: Both! But make money means to generate profit.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 47,
+     "visual": "",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "make money"
+     ]
+    },
+    {
+     "text": "1 right is A2. 2 right is B1. 3 right is B2.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A notebook on a desk with a pen resting neatly on the pages.",
+     "chars": [],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "end",
+     "emphasis": [
+      "A2",
+      "B1",
+      "B2"
+     ]
+    },
+    {
+     "text": "Write your level in the comments.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A person typing on a laptop keyboard in a cozy room.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "Write your level"
+     ]
+    },
+    {
+     "text": "Full lesson on the channel. Subscribe and become a fluent English speaker.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A smiling teacher holding an open book near a sunlit window.",
+     "chars": [],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "Subscribe"
+     ]
+    }
+   ],
+   "yt": {
+    "titles": [
+     "Can You Pass This Make vs Do Quiz?",
+     "Make Money vs Earn Money Quiz",
+     "Test Your English: Make or Do?"
+    ],
+    "best": 0,
+    "hook_line": "Stop saying earn money until you know this rule.",
+    "screen_hook": "Make vs Do Quiz",
+    "hashtags": [
+     "#Shorts",
+     "#EnglishQuiz",
+     "#LearnEnglish",
+     "#EnglishVocabulary"
+    ],
+    "title": "Can You Pass This Make vs Do Quiz?"
+   }
+  },
+  "metadata": {
+   "titles": [
+    "Make vs Do: 14 Common Verbs You Are Mixing Up",
+    "Make vs Do Differences Explained Clearly",
+    "How to Choose Between Make and Do in English"
+   ],
+   "best": 0,
+   "why_best": "It clearly highlights the exact verbs taught and addresses the specific mistake learners make, fitting the channel style.",
+   "description_intro": "Learn the simple rules to finally stop mixing up make and do in English. Master fourteen common everyday verbs with clear examples and natural practice.",
+   "hashtags": [
+    "#LearnEnglish",
+    "#EnglishGrammar",
+    "#CommonMistakes"
+   ],
+   "tags": [
+    "make vs do",
+    "english grammar made simple",
+    "common english mistakes",
+    "english verbs",
+    "learn english grammar",
+    "difference between make and do",
+    "english lessons",
+    "improve english speaking",
+    "english vocabulary",
+    "esl grammar"
+   ],
+   "pinned_comment": "Do you usually say 'make a mistake' or 'do a mistake'? Let us know in the comments!",
+   "playlist": "English Grammar Made Simple",
+   "title": "Make vs Do: 14 Common Verbs You Are Mixing Up"
+  }
  }
 }
