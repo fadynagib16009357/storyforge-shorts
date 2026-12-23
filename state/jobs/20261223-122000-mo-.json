@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T12:20:00+00:00",
- "status": "running",
- "stage": "plan",
- "progress": 45,
- "detail": "Writing: chapter 3",
+ "status": "held",
+ "stage": "images",
+ "progress": 15,
+ "detail": "Waiting for the script review (approve_script)",
  "attempts": {},
  "errors": [
   {
@@ -32,7 +32,10 @@
  ],
  "warnings": [
   "Egyptian agent rewrote 14 narration lines into Egyptian colloquial",
-  "Egyptian agent rewrote 3 narration lines into Egyptian colloquial"
+  "Egyptian agent rewrote 3 narration lines into Egyptian colloquial",
+  "chart dropped (value 1000.0 not found in the research notes): وخرج جيش قريش الجبار، جيش كبير ومجهز بكل سلاح، عشان يواجهوا ",
+  "chart dropped (value 70.0 not found in the research notes): تخيل إن قريش خسرت سبعين قتيل وسبعين أسير، بينما المسلمين ما ",
+  "Egyptian agent rewrote 8 narration lines into Egyptian colloquial"
  ],
  "log": [
   "[2026-12-23T12:20:00+00:00] job created for money-mechanics: غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية (arab_history, 10 long min, 2 Shorts, publish=auto)",
@@ -53,434 +56,935 @@
   "[2026-12-23T17:21:28+00:00] 58 images ready",
   "[2026-12-23T17:56:17+00:00] restored saved work files from the previous run",
   "[2026-12-23T18:43:14+00:00] cancelled by request",
-  "[2026-12-23T20:41:14+00:00] redo requested from plan: new research and script"
+  "[2026-12-23T20:41:14+00:00] redo requested from plan: new research and script",
+  "[2026-12-23T20:43:26+00:00] chart dropped (value 1000.0 not found in the research notes): وخرج جيش قريش الجبار، جيش كبير ومجهز بكل سلاح، عشان يواجهوا ",
+  "[2026-12-23T20:43:26+00:00] chart dropped (value 70.0 not found in the research notes): تخيل إن قريش خسرت سبعين قتيل وسبعين أسير، بينما المسلمين ما ",
+  "[2026-12-23T20:43:26+00:00] Egyptian agent rewrote 8 narration lines into Egyptian colloquial",
+  "[2026-12-23T20:43:26+00:00] plan ready: 'غزوة بدر: تفاصيل اليوم الذي غير موازين القوة', 6 chapters, 43 scenes, 813 words, 2 Shorts",
+  "[2026-12-23T20:43:29+00:00] script ready: waiting for review before pictures and narration"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "930353282"
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-23T20:42:37+00:00",
- "plan_steps": {
-  "research": {
-   "text": "### غزوة بدر\nغَزْوَةُ بَدْرٍ وتُسمّى أيضاً غَزْوَةُ بَدْرٍ الكُبْرَى أو بَدْرُ القِتَالِ أو مَعْرَكَةُ يَوْمِ الفُرْقَانِ هي غزوة وقعت في السابع عشر من رمضان في العام الثاني من الهجرة (الموافق 13 مارس 624م) بين المسلمين بقيادة الرسول محمد صلى الله عليه وسلم، وقبيلة قريش ومن حالفها من العرب بقيادة عمرو بن هشام المخزومي القرشي. وتُعد غزوةُ بدر أولَ معركةٍ من معارك الإسلام الفاصلة، وقد سُميت بهذا الاسم نسبةً إلى منطقة بدر التي وقعت المعركة فيها، وبدر بئرٌ مشهورةٌ تقع بين مكة والمدينة المنورة.\nبدأت المعركة بمحاولة المسلمين اعتراضَ عيرٍ لقريشٍ متوجهةٍ من الشام إلى مكة يقودها أبو سفيان بن حرب تعويضاً عن أموالهم التي سُلبت بمكة، ولكن أبا سفيان تمكن من الفرار بالقافلة، وأرسل رسولًا إلى قريش يطلب عونهم ونجدتهم، فاستجابت قريشٌ وخرجت لقتال المسلمين. كان عددُ المسلمين في غزوة بدر ثلاثمائة وبضعة عشر رجلًا، معهم فَرَسان وسبعون جملًا، وكان تعدادُ جيش قريش ألفَ رجلٍ معهم مئتا فرس، أي كانوا يشكِّلون ثلاثة أضعاف جيش المسلمين من حيث العدد تقريبًا. وانتهت غزوة بدر بانتصار المسلمين على قريش وقتل قائدهم عمرو بن هشام، وكان عدد من قُتل من قريش في غزوة بدر سبعين رجلًا وأُسر منهم سبعون آخرون، أما المسلمون فلم يُقتل منهم سوى أربعة عشر رجلًا، ستة منهم من المهاجرين وثمانية من الأنصار. تمخَّضت عن غزوة بدر عدة نتائج نافعةٍ بالنسبة للمسلمين، منها أنهم أصبحوا مهابين في المدينة وما جاورها، وأصبح لدولتهم مصدرٌ جديدٌ للدخل وهو غنائم المعارك، وبذلك تحسّن حالُ المسلمين الماديّ والاقتصاديّ والمعنويّ.\n\n== قبل المعركة ==\n\n=== سبب المعركة ===\nخرج الرسول محمد في شهري جمادى الأولى وجمادى الآخرة سنة 2 هـ في مائة وخمسين أو مئتين من المهاجرين لاعتراض عير لقريش ذاهبة من مكة إلى الشام، فلما وصل مكاناً يُسمى «ذا العشيرة» وجد العير قد فاتته بأيام فصالح بها بني مدلج وحلفاءهم من بني ضمرة وكلهم من قبيلة كنانة. فلما اقترب رجوع العير من الشام إلى مكة، بعث الرسول محمدٌ طلحة بن عبيد الله وسعيد بن زيد إلى الشَّمال ليقوما باكتشاف خبرها، فوصلا إلى منطقة تسمى الحوراء، ومكثا حتى مر بهما أبو سفيان بن حرب بالعير، فأسرعا إلى المدينة وأخبرا الرسول محمداً بالخبر. وقد كانت هذه العير قافلةً تجاريةً كبيرةً قادمةً من الشام تحمل أموالاً عظيمةً لقريش، وكان يقودها أبو سفيان، ويقوم على حراستها بين ثلاثين وأربعين رجلاً.\nلقد أرسل الرسول محمدٌ بَسْبَس بن عمرو ليقوم بجمع المعلومات عن القافلة، فلما عاد بسبس بالخبر اليقين، ندب الرسول محمدٌ أصحابه للخروج وقال لهم: «هذه عير قريش فيها أموالهم فاخرجوا إليها لعل الله ينفلكموها»، ولكن الرسول محمداً لم يعزم على أحد بالخروج، لأنه لم يكن يتوقع عند هذا الخروج أنه خارج للقتال في معركة مع قريش، ولذلك تخلَّف كثير من الصحابة في المدينة، ولم يُنكِر على أحد تخلفه في هذه الغزوة، ومن المؤكد أنه حين خرج الرسول محمد من المدينة لم يكن في نيته قتال، وإنما كان قصده عيرَ قريشٍ التي كانت فيها أموالٌ كان جزءٌ منها للمهاجرين المسلمين من أهل مكة، وقد استولت عليها قريش ظلمًا وعدوانًا.\n\n=== خروج المسلمين من المدينة المنورة ===\nخرج الرسول محمدٌ والمسلمون من المدينة المنورة في اليوم الثاني عشر من شهر رمضان في السنة الثانية للهجرة، وعندما خرج المسلمون إلى بدر كلّف الرسولُ عبدَ الله بنَ أم مكتوم بالصلاة بالناس في المدينة المنورة، ثم أعاد أبا لبابة الأنصاري من منطقة تسمى الروحاء إلى المدينة وعيَّنه أميرًا عليها. وأرسل الرسول اثنين من أصحابه إلى بدر، وهما عدي بن أبي الزغباء الجهني وبسبس بن عمرو الجهني طليعةً للتعرف على أخبار القافلة، فرجعا إليه بخبرها.\nوقد كان عددُ الصحابة الذين رافقوا الرسول محمداً في غزوته هذه إلى بدر بضعةَ عشر وثلاثمئة رجل، وقيل بأنهم ثلاثمئة وتسعة عشرة رجلاً، وقيل أن عدد الصحابة البدريين ثلاثمئة وأربعون صحابياً، وقيل هم ثلاثمئة وثلاثة عشر أو أربعة عشر أو سبعة عشر، واحد وستون منهم من الأوس، ومئة وسبعون من الخزرج، والباقي من المهاجرين. وكانت قوات المسلمين في غزوة بدر لا تمثل القدرة العسكرية القصوى للدولة الإسلامية، ذلك أنهم إنما خرجوا لاعتراض قافلة واحتوائها، ولم يكونوا يعلمون أنهم سوف يواجهون قوات قريش وأحلافها مجتمعة للحرب. فلم يكن معهم إلا فَرَسان، فرس للزبير بن العوام، وفرس للمقداد بن الأسود الكندي، وكان معهم سبعون بعيراً، ونظراً لقلة عدد البعير مقارنة بعدد المسلمين، فإن المسلمين كانوا يتناوبون ركوب البعير، قال ابن مسعود: كنا يوم بدر كل ثلاثة على بعير، كان أبو لبابة وعلي بن أبي طالب زميلَي رسول الله صلى الله عليه وسلم، وكانت عقبة رسول الله، فقالا: «نحن نمشي عنك»، فقال: «ما أنتما بأقوى مني، ولا أنا بأغنى عن الأجر منكما».\nوقد كتم النبي خبر الجهة التي يقصدها عندما أراد الخروج إلى بدر، حيث قال: «إن لنا طلبةً فمن كان ظهره حاضرًا فليركب معنا». وبعد خروج المسلمين من المدينة في طريقهم إلى ملاقاة عير أبي سفيان، وصلوا إلى منطقة تُسمى «بيوت السقيا» خارج المدينة، فعسكر فيها المسلمون، واستعرض الرسول محمدٌ من خرج معه فَرَدَّ من ليس له قدرة على المضي والقتال من جيش المسلمين، ومنهم البراء بن عازب، وعبد الله بن عمر لصغرهما، وكانا قد خرجا مع جيش المسلمين راغبين وعازمين على الاشتراك في الجهاد.\nودفع الرسولُ محمدٌ لواءَ القيادة العامة إلى مصعب بن عمير العبدري القرشي، وكان هذا اللواء أبيض اللون، وقسم جيشه إلى كتيبتين: كتيبة المهاجرين، وأعطى علمها علي بن أبي طالب، وكتيبة الأنصار، وأعطى علمها سعداً بن معاذ، وجعل على قيادة الميمنة الزبير بن العوام، وعلى الميسرة المقداد بن عمرو -وكانا هما الفارسين الوحيدين في الجيش- وجعل على الساقة قيس بن أبي صعصعة، وظلت القيادة العامة في يده هو.\nوفي أثناء سير الرسول محمدٍ وصحبه، التحق أحد المشركين راغبًا بالقتال مع قومه، فردّه الرسول وقال: «ارجع فلن أستعين بمشرك»، وكرّر الرجل المحاولة فرفض الرسولُ حتى أسلم الرجل والتحق بالمسلمين.\n\n=== خروج قريش من مكة ===\n\nبلغ أبا سفيانَ خبرُ مسير الرسول محمدٍ بأصحابه من المدينة المنورة بقصد اعتراض قافلته واحتوائها، فبادر إلى تحويل مسارها إلى طريق الساحل، كما أرسل ضمضم بن عمرو الغفاري الكناني إلى قريش ليستنفرهم لإنقاذ أموالهم وليخبرهم أن النبي محمداً عرض لها في أصحابه، فقد كان أبو سفيان يتلقط أخبار المسلمين ويسأل عن تحركاتهم، بل يتحسس أخبارهم بنفسه، فقد تقدم إلى بدر بنفسه، وسأل من كان هناك: «هل رأيتم من أحد؟»، قالوا: «لا، إلا رجلين»، قال: «أروني مناخ ركابهما»، فأروه، فأخذ البعر ففته فإذا هو فيه النوى، فقال: «هذا والله علائف يثرب»، فقد استطاع أن يعرف تحركات عدوه، حتى خبر السرية الاستطلاعية عن طريق غذاء دوابها، بفحصه البعر الذي خلفته الإبل، إذ عرف أن الرجلين من المدينة أي من المسلمين، وبالتالي فقافلته في خطر، فأرسل ضمضم بن عمرو الغفاري الكناني إلى قريش وغيَّر طريق القافلة، واتجه نحو ساحل بحر القلزم (البحر الأحمر حالياً).\nوصل ضمضم بن عمرو الغفاري إلى مكة، وقد حول رحله وجدع أنف بعيره، وشق قميصه من قُبُل ومن دُبُر، ودخل مكة وهو ينادي بأعلى صوته: «يا معشر قريش، اللطيمةَ، اللطيمةَ، أموالكم مع أبي سفيان قد عرض لها محمد في أصحابه، لا أرى أن تدركوها، الغوثَ، الغوثَ». فتحفز الناس سراعاً، وقالوا: «أيظن محمد وأصحابه أن تكون كعير ابن الحضرمي؟ كلا، والله ليعلمن غير ذلك»، فكانوا بين رجلين: إما خارج، وإما باعث مكانه رجلاً، وأوعبوا في الخروج، فلم يتخلف من أشرافهم أحد سوى أبي لهب بن عبد المطلب الهاشمي القرشي، فإنه عوض عنه رجلاً كان له عليه دَين، ولم يتخلف عنهم أحد من بطون قريش إلا بني عدي، فلم يخرج منهم أحد.\nولما فرغوا من جهازهم وأجمعوا على المسير تذكرت قريش ما كان بينهم وبين بني بكر بن عبد مناة بن كنانة من الحرب، وكاد ذلك أن يثنيهم عن الخروج وقالوا: «إنا نخشى أن يأتونا من خلفنا»، وكانت الحرب بين قريش وبني بكر بن عبد مناة لدماء بينهم، ويعتقد المسلمون أن إبليس تمثل لهم على صورة سراقة بن مالك المدلجي الكناني، وكان سراقة أحد أشراف كنانة، وقال لهم: «لا غالب لكم اليوم من الناس وأنا جار لكم من أن تأتيكم كنانة بشيء تكرهونه»، فخرجوا سراعاً. وقد نزل قول الله تعالى في القرآن يصف هذه الحادثة: ﴿وَإِذْ زَيَّنَ لَهُمُ الشَّيْطَانُ أَعْمَالَهُمْ وَقَالَ لَا غَالِبَ لَكُمُ الْيَوْمَ مِنَ النَّاسِ وَإِنِّي جَارٌ لَكُمْ فَلَمَّا تَرَاءَتِ الْفِئَتَانِ نَكَصَ عَلَى عَقِبَيْهِ وَقَالَ إِنِّي بَرِيءٌ مِنْكُمْ إِنِّي أَرَى مَا لَا تَرَوْنَ إِنِّي أَخَافُ اللَّهَ وَاللَّهُ شَدِيدُ الْعِقَابِ ۝٤٨﴾.\nوكان قوام جيش قريش نحو ألف وثلاثمئة مقاتل في بداية سيره، وكان معه مئة فرس وستمئة درع، وجِمال كثيرة لا يُعرف عددُها بالضبط، وكان قائده العام أبا جهل وهو عمرو بن هشام المخزومي القرشي، وكان القائمون بتموينه تسعة رجال من أشراف قريش، فكانوا ينحرون يوماً تسعاً ويوماً عشراً من الإبل. وقيل أن عدد جيش قريش كان ألفاً، وكان معهم مئتا فرس يقودونها إلى جانب جمالهم، ومعهم القيان يضربون بالدفوف، ويغنين بهجاء المسلمين.\nوعندما تأكد أبو سفيان من سلامة القافلة أرسل إلى زعماء قريش وهو بالجحفة برسالة أخبرهم فيها بنجاته والقافلة، وطلب منهم العودة إلى مكة، إلا أن أبا جهل قام فقال: «والله لا نرجع حتى نرد بدراً، فنقيم بها ثلاثاً فننحر الجزور، ونطعم الطعام، ونسقي الخمر، وتعزف لنا القيان، وتسمع بنا العرب وبمسيرنا وجمعنا، فلا يزالون يهابوننا أبداً»، ولكنَّ بني زهرة عصوه وانشقوا عن الجيش وعادوا إلى مكة، وكانت بنو عدي قبلهم قد تخلفت عن الخروج، أما غالبية قوات قريش وأحلافهم فقد تقدمت حتى وصلت بدرًا.\n\n=== وصول خبر خروج قريش للمسلمين ===\nلما بلغ الرسولَ محمداً خبرُ نجاة القافلة وإصرار زعماء مكة على قتال المسلمين استشار أصحابَه في الأمر، وحينئذ تزعزعت قلوب فريق من الناس، وخافوا اللقاء الدامي، فنزلت فيهم آيات من سورة الأنفال تصف أمرهم: ﴿كَمَا أَخْرَجَكَ رَبُّكَ مِنْ بَيْتِكَ بِالْحَقِّ وَإِنَّ فَرِيقًا مِنَ الْمُؤْمِنِينَ لَكَارِهُونَ ۝٥ يُجَادِلُونَكَ فِي الْحَقِّ بَعْدَ مَا تَبَيَّنَ كَأَنَّمَا يُسَاقُونَ إِلَى الْمَوْتِ وَهُمْ يَنْظُرُونَ ۝٦ وَإِذْ يَعِدُكُمُ اللَّهُ إِحْدَى الطَّائِفَتَيْنِ أَنَّهَا لَكُمْ وَتَوَدُّونَ أَنَّ غَيْرَ ذَاتِ الشَّوْكَةِ تَكُونُ لَكُمْ وَيُرِيدُ اللَّهُ أَنْ يُحِقَّ الْحَقَّ بِكَلِمَاتِهِ وَيَقْطَعَ دَابِرَ الْكَافِرِينَ ۝٧ لِيُحِقَّ الْحَقَّ وَيُبْطِلَ الْبَاطِلَ وَلَوْ كَرِهَ الْمُجْرِمُونَ ۝٨﴾. وقد أجمع قادة المهاجرين على تأييد فكرة التقدم لملاقاة العدو، ومنهم أبو بكر وعمر بن الخطاب والمقد",
-   "sources": [
-    {
-     "title": "Wikipedia: غزوة بدر",
-     "url": "https://ar.wikipedia.org/wiki/غزوة_بدر"
-    }
+ "updated": "2026-12-23T20:43:29+00:00",
+ "wipe_images": true,
+ "plan": {
+  "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
+  "logline": "كيف واجه ثلاثمائة رجل جيشاً ضخماً في بدر ليغيروا تاريخ الجزيرة العربية للأبد؟",
+  "source": "كتب السيرة النبوية والمصادر التاريخية",
+  "characters": [],
+  "style_extra": "cinematic historical documentary style, 2nd year of Hijra, pre-Islamic and early Islamic Arabia, desert landscapes, warm natural lighting, mud-brick architecture, no human faces visible",
+  "chapters": [
+   {
+    "title": "قافلة أبو سفيان",
+    "scenes": [
+     {
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. صلّوا على النبي يا جماعة... تخيّلوا معايا المدينة المنورة في السنة التانية للهجرة، والناس دي خارجة مش ناوية حرب خالص.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Wide shot of a small desert town with mud-brick houses and palm groves under a bright afternoon sun, no people visible, Medina, afternoon, dry desert air, palm trees and simple houses, wide establishing shot",
+      "environment": "Medina, afternoon, dry desert air, palm trees and simple houses",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "النبي عليه الصلاة والسلام استشار أصحابه، وذكرت كتب السيرة إن خروجهم في البداية كان لاعتراض قافلة قريش التجارية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of a leather saddle and a wooden spear leaning against a mud-brick wall in the desert shade, Medina outskirts, clear daylight, simple historical props, close-up",
+      "environment": "Medina outskirts, clear daylight, simple historical props",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "بص بقى يا سيدي، الحكاية بدأت لما قافلة تجارية كبيرة لقريش راجعة من الشام، ومحمّلة بأموال عظيمة تحت قيادة أبو سفيان.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A long caravan of camels carrying bales of goods walking slowly through a wide sandy valley, Open desert, bright daylight, rolling sand dunes, wide shot",
+      "environment": "Open desert, bright daylight, rolling sand dunes",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "sand"
+     },
+     {
+      "text": "العدد كان تلاتمية وبضعة عشر راجل بس... ومعاهم فرسان اتنين بس وسبعون جمل، يعني كانوا بيتبادلوا ركوب الجمال سوا.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Three men walking on foot beside a single loaded camel in a dry rocky valley, Rocky desert path, harsh daylight, sparse vegetation, medium shot",
+      "environment": "Rocky desert path, harsh daylight, sparse vegetation",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "تصدّق إنهم مكنوش عاملين حسابهم لمعركة ولا حرب؟ كانوا طالعين يسيطروا على القافلة وبس، عشان كده ناس كتير تخلفت في المدينة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Distant figures of travelers walking away on a dusty track toward hazy horizon hills, Desert track, late afternoon, warm dusty light, wide shot",
+      "environment": "Desert track, late afternoon, warm dusty light",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "wind"
+     },
+     {
+      "text": "لكن أبو سفيان كان ذكي وعارف أخبارهم كويس، وبعث يطلب النجدة والعون من قريش في مكة بسرعة البرق!",
+      "scripture": "",
+      "intro": "",
+      "visual": "A lone horseman riding fast across a flat desert plain kicking up a trail of dust, Flat desert plain, bright sunlight, dust kicked up by hooves, wide tracking shot",
+      "environment": "Flat desert plain, bright sunlight, dust kicked up by hooves",
+      "composition": "wide tracking shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "urgent",
+      "sfx": "horses"
+     },
+     {
+      "text": "وهنا بقى يا سيدي، بدأت الأمور تاخد اتجاه تاني خالص... وهنا الحكاية الكبيرة هتبتدي يا ترى إيه اللي حصل بعدها؟",
+      "scripture": "",
+      "intro": "",
+      "visual": "A dramatic rocky mountain pass under a vast desert sky with the sun setting on the horizon, Rocky mountain pass, sunset, golden hour light, dramatic shadows, wide establishing shot",
+      "environment": "Rocky mountain pass, sunset, golden hour light, dramatic shadows",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "فحص آثار الدواب",
+    "scenes": [
+     {
+      "text": "بص بقى يا سيدي، أبو سفيان وهو في طريقه، كان مصحصح وقلقان، وبيسأل كل اللي يقابله عن أي تحركات للمسلمين.",
+      "intro": "",
+      "visual": "Wide desert landscape with a lone caravan leader scanning the horizon from a rocky hill, cinematic lighting, realistic style, open desert, daytime, sunny, rocky terrain, dust in the air, wide establishing shot",
+      "environment": "open desert, daytime, sunny, rocky terrain, dust in the air",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "wind"
+     },
+     {
+      "text": "وصل بنفسه لحد منطقة بدر، وبدأ يدور حواليه بعين فاحصة، عشان يعرف إيه اللي بيحصل في المكان.",
+      "intro": "",
+      "visual": "Close-up of camel footprints and tracks in the sand near a dry well, high detail, warm desert tones, well area in the desert, daytime, dry earth, scattered stones, close-up",
+      "environment": "well area in the desert, daytime, dry earth, scattered stones",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "sand"
+     },
+     {
+      "text": "سأل الناس اللي هناك: حد شاف هنا أي غريب؟ قالوا له: لأ، مفيش غير رجلين عدوا من هنا وخلاص.",
+      "intro": "",
+      "visual": "Distant view of a couple of travellers riding camels across a vast valley, hazy horizon, minimalist composition, vast desert valley, daytime, bright sun, wide shot",
+      "environment": "vast desert valley, daytime, bright sun",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "هنا بقى ظهر ذكاء أبو سفيان الحقيقي! قال لهم: طيب وروني مكان ما ركابهم قعدت واستريحت.",
+      "intro": "",
+      "visual": "A Bedouin man bending down to examine camel dung left on the ground, dusty hands, detailed textures, desert ground, daytime, dry sand and small rocks, medium shot",
+      "environment": "desert ground, daytime, dry sand and small rocks",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "أخد البعر وفتحه بإيده، ولاقى جوه فضلات الإبل نواة التمر اللي الجمال دي كانت كايلاها.",
+      "intro": "",
+      "visual": "Close-up of hands breaking apart dry camel dung revealing date pits inside, dramatic soft lighting, ground level, daytime, close-up details",
+      "environment": "ground level, daytime, close-up details",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "صرخ وقال الكلمة الشهيرة: ده والله علائف يثرب! يعني دي جمال المدينة ومن غير شك هم المسلمين.",
+      "intro": "",
+      "visual": "A caravan leader looking up sharply with a realization expression, dusty background, dramatic shadows, desert camp edge, daytime, harsh sunlight, medium close-up",
+      "environment": "desert camp edge, daytime, harsh sunlight",
+      "composition": "medium close-up",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "wind"
+     },
+     {
+      "text": "عرف إن قافلته في خطر كبير، فقرر بسرعة يغير طريق القافلة ويطلع بيه على ساحل البحر الأحمر.",
+      "intro": "",
+      "visual": "A long caravan of loaded camels changing direction towards the coastal horizon, dusty trail, epic scale, coastal desert path near the Red Sea, daytime, bright light, wide establishing shot",
+      "environment": "coastal desert path near the Red Sea, daytime, bright light",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "urgent",
+      "sfx": "sand"
+     }
+    ]
+   },
+   {
+    "title": "صرخة ضمضم في مكة",
+    "scenes": [
+     {
+      "text": "تخيّل يا سيدي أهل مكة، وفجأة يوصلهم الخبر المرعب إن قافلتهم الكبيرة في خطر، وأبو سفيان بعث يستنجد بيهم عشان يحموا أموالهم.",
+      "visual": "Cinematic wide establishing shot of ancient Mecca with dry hills and stone houses under a bright desert sun, dust rising in the distance., Mecca, daytime, hot desert sun, dusty air.",
+      "environment": "Mecca, daytime, hot desert sun, dusty air.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "wind"
+     },
+     {
+      "text": "هنا بقى ظهر ضمضم بن عمرو الغفاري، ودخل مكة في حالة جنون، مبهدل هدومه عشان يلفظ أنظار الناس ويصرخ في وسطهم.",
+      "visual": "Cinematic medium shot of a dusty desert messenger riding furiously on a camel into a town, dramatic lighting., Mecca streets, daytime, dust, camel.",
+      "environment": "Mecca streets, daytime, dust, camel.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "horses"
+     },
+     {
+      "text": "قطع قميصه من قدام ومن ورا، وجدع أنف بعيره، وعمل كل حركة ممكنة عشان يجنن قريش ويخليهم ينزلوا عن بكرة أبيهم.",
+      "visual": "Close-up of a tattered traditional garment and a camel's saddle in the dusty desert marketplace, dramatic shadows., Mecca market, daytime, dust and sand., close-up",
+      "environment": "Mecca market, daytime, dust and sand.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "crowd"
+     },
+     {
+      "text": "وصرخ بكل قوة: يا قريش، العير العير! أموالكم مع أبو سفيان، محمد وأصحابه تعرضوا لها، الحقوا أموالكم!",
+      "visual": "Wide shot of a tense Arabian tribal gathering in the valley, men standing in agitation and talking urgently., Mecca valley, daytime, tense atmosphere., wide shot",
+      "environment": "Mecca valley, daytime, tense atmosphere.",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "تصدّق؟ الكل تحرك واستجاب للنداء، ما عدا أبو لهب اللي تخلّف وفضل قاعد في مكة، بينما أشراف قريش كلهم طلعوا.",
+      "visual": "Medium shot of stone buildings and narrow alleys in ancient Mecca, with shadows of men walking away to prepare for war., Mecca, late afternoon, warm light., medium shot",
+      "environment": "Mecca, late afternoon, warm light.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "وخرج جيش قريش الجبار، جيش كبير ومجهز بكل سلاح، عشان يواجهوا المسلمين وينهوا الأمر خالص.",
+      "visual": "Cinematic wide shot of a massive army caravan moving across the desert dunes with horses and spears., Desert outskirts of Mecca, daytime, dust and sand., wide establishing shot",
+      "environment": "Desert outskirts of Mecca, daytime, dust and sand.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "horses"
+     },
+     {
+      "text": "يا ترى إيه اللي كان مستنيهم في بئر بدر؟ ده اللي هنعرفه في الحكاية الجاية.",
+      "visual": "Cinematic shot of a lonely desert well surrounded by palm trees under a vast sky, serene and mysterious., Desert well, sunset, calm wind., wide shot",
+      "environment": "Desert well, sunset, calm wind.",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "wind"
+     }
+    ]
+   },
+   {
+    "title": "معضلة الاختيار",
+    "scenes": [
+     {
+      "text": "تخيّل يا سيدي.. المسلمين في الأول ماكنوش طالعين لحرب ولا قتال، كانوا طالعين يسيطروا على قافلة قريش وبس.",
+      "visual": "Wide shot of a caravan of camels walking through a dusty desert valley under a bright sun, arid desert, daytime, bright harsh sunlight, wide establishing shot",
+      "environment": "arid desert, daytime, bright harsh sunlight",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "لكن الخبر جه فجأة.. أبو سفيان نجا بالقافلة وراح على طريق الساحل، وقريش خرجت بجيش كامل عشان تقاتل النبي صلى الله عليه وسلم وأصحابه.",
+      "visual": "A rider on a camel galloping fast across the sand, kicking up dust, open desert, afternoon, windy, medium tracking shot",
+      "environment": "open desert, afternoon, windy",
+      "composition": "medium tracking shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "horses"
+     },
+     {
+      "text": "وهنا بقى ظهرت المعضلة الحقيقية.. النبي عليه الصلاة والسلام استشار أصحابه، وكان لازم يعرف موقفهم بعد ما الوضع اتحول من قافلة لجيش عدو.",
+      "visual": "Group of men sitting around a small campfire in the desert at twilight, silhouettes against the dusk, desert camp, twilight, cool air, medium group shot",
+      "environment": "desert camp, twilight, cool air",
+      "composition": "medium group shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "تذكر كتب السيرة إن بعض الصحابة حسّوا بقلق، لأنهم ماكنوش خارجين لمعركة ولا مهيأين لقاء جيش قريش الجبار.",
+      "visual": "Close-up of an old leather water skin and a traveler's sword resting on the sand by a tent, bedouin camp, evening, close-up",
+      "environment": "bedouin camp, evening",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "whisper",
+      "sfx": "none"
+     },
+     {
+      "text": "لكن النبي عليه الصلاة والسلام استمر يستشير أصحابه، وكان النبي صلى الله عليه وسلم بينتظر موقف الأنصار وتأكيد بيعتهم.",
+      "visual": "Distant figures of men gathered in a circle under palm trees in a desert oasis, bathed in soft afternoon light, oasis, afternoon, palm grove, wide shot",
+      "environment": "oasis, afternoon, palm grove",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "وهنا قام رجال الأنصار والمهاجرين وأعلنوا استعدادهم الكامل للثبات مع النبي أينما أخذهم، وقالوا كلمتهم اللي ريحت قلبه وشجعت المسلمين.",
+      "visual": "A lone Arabian horse standing on a rocky hill overlooking a vast valley at sunrise, rocky hills, early morning, soft light, wide shot",
+      "environment": "rocky hills, early morning, soft light",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "يا ترى إيه اللي حصل بعد ما اتخذ القرار الصعب ده.. وإزاي استعد المسلمين للمواجهة الكبرى في بدر؟",
+      "visual": "An ancient parchment map spread on the ground with old leather pouches and a metallic bowl next to it, tent interior, warm lantern light, overhead shot",
+      "environment": "tent interior, warm lantern light",
+      "composition": "overhead shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "انقسام صف قريش",
+    "scenes": [
+     {
+      "text": "صلّوا على النبي... تخيّل يا سيدي اللحظة دي، القافلة نجت ورجعت مكة في أمان، لكن أبو جهل رفض يرجع!",
+      "visual": "A wide cinematic establishing shot of the vast Arabian desert at dusk, an open rocky valley with a lone campfire burning in the distance, dramatic lighting, pre-Islamic Arabia, evening, windy desert, wide establishing shot",
+      "environment": "pre-Islamic Arabia, evening, windy desert",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "wind"
+     },
+     {
+      "text": "أبو جهل أصرّ إن الجيش يكمل طريقه لبدر، ويقيموا حفلة كبيرة هناك عشان العرب كلهّم يسمعوا بيهم!",
+      "visual": "A medium shot of several dark silhouette figures of tribal leaders gathered around a large campfire in the desert night, discussing animatedly, desert camp at night, glowing embers",
+      "environment": "desert camp at night, glowing embers",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "يا نهار أبيض! ناس كتير من جيش قريش بدأت تقلق، وشافت إن مفيش داعي للحروب دي كلها بعد ما القافلة نجت.",
+      "visual": "A close-up of a camel's head resting on the sand near old leather saddles and water skins, lit by the warm glow of a fading fire, bedouin camp, night",
+      "environment": "bedouin camp, night",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "وهنا بقى حصل الانقسام الكبير! بني زهرة اعترضوا على كلام أبو جهل، وقالوا إحنا مش هنكمل في القتال ده.",
+      "visual": "A wide shot of a group of horsemen and camel riders turning back, silhouetted against the dark mountains under a starry sky, rocky valley, night",
+      "environment": "rocky valley, night",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "horses"
+     },
+     {
+      "text": "عارف عملوا إيه؟ بنو زهرة عَصوا أمره وخدوا بعضهم ورجعوا على مكة، ورفضوا يشاركوا في المعركة دي نهائي.",
+      "visual": "A medium shot from behind of travelers walking away on a sandy track leading back toward distant dark hills, desert path, early morning",
+      "environment": "desert path, early morning",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "لكن أبو جهل ومن معه كملوا طريقهم، لحد ما وصلوا بالفعل لبئر بدر، وهناك كانت الساعة بتعد تنازلي للمواجهة.",
+      "visual": "A wide cinematic view of an ancient desert well surrounded by palm trees in a dry valley, under the bright sun, oasis, day, wide shot",
+      "environment": "oasis, day",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "wind"
+     },
+     {
+      "text": "تفتكر إيه اللي كان بيستنى أبو جهل وجيش قريش على أراضي بدر؟ شاركنا برأيك في التعليقات.",
+      "visual": "A dramatic low-angle shot of a lone ancient tree standing against a vast sky with gathering clouds over the desert, open desert, day, low angle",
+      "environment": "open desert, day",
+      "composition": "low angle",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "يوم الفرقان",
+    "scenes": [
+     {
+      "text": "بص بقى يا سيدي المعركة خلصت، وانتصر المسلمين انتصار كبير غير موازين القوة في الجزيرة العربية كلها.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A wide cinematic shot of the valley of Badr after the battle, with warm sunlight breaking through dust and smoke, showing desert landscape and scattered shields on the sand, no people visible., Badr valley, daytime, bright sun, dusty air, desert sand., wide establishing shot",
+      "environment": "Badr valley, daytime, bright sun, dusty air, desert sand.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "وفي المعركة دي اتقتل أبو جهل قائد المشركين، وده كان ضربة قوية جداً لقريش لم تجرؤ بعدها على الاستهانة بالمسلمين.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A close-up shot of an old Arabian sword lying on the sand near some rocks, bathed in golden light., desert rocky ground, daytime, warm sunlight.",
+      "environment": "desert rocky ground, daytime, warm sunlight.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "swords"
+     },
+     {
+      "text": "وموقف المسلمين المادي والمعنوی اتحسن خالص، بعد ما بقى عندهم غنائم حرب ومصدر دخل جديد يقوي دولتهم الناشئة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A medium shot of several camels carrying wooden crates and supplies through a narrow mountain pass, seen from behind., mountain pass near Medina, daytime, clear sky.",
+      "environment": "mountain pass near Medina, daytime, clear sky.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "sand"
+     },
+     {
+      "text": "تخيل إن قريش خسرت سبعين قتيل وسبعين أسير، بينما المسلمين ما ماتش منهم إلا أربعة عشر راجل بس.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A top-down view of an ancient parchment map of the Arabian Peninsula, illuminated by a soft lantern light., interior of a modest mud-brick room, warm lantern glow., high angle shot",
+      "environment": "interior of a modest mud-brick room, warm lantern glow.",
+      "composition": "high angle shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "دولة الإسلام اتحولت بقدرة قادر لقوة مهابة في المدينة وما جاورها، وكل القبائل بقت تحسب لها ألف حساب.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A wide landscape shot of Medina in the distance surrounded by palm groves under a bright blue sky., outskirts of Medina, daytime, palm trees, mud-brick walls far away.",
+      "environment": "outskirts of Medina, daytime, palm trees, mud-brick walls far away.",
+      "composition": "wide landscape shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "يوم الفرقان عرف الكل إن النصر مش بالعدد ولا الكترة، ده بالإيمان والثبات والتدبير الصح.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A close-up shot of an old clay water pitcher sitting on a woven mat inside a simple tent, lit by sunlight., bedouin tent interior, daytime, warm natural light.",
+      "environment": "bedouin tent interior, daytime, warm natural light.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "وهنا اتفتحت صفحة جديدة في تاريخ الجزيرة العربية، صفحة كان بطلها مجتمع بيبني نفسه خطوة بخطوة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A wide cinematic shot of the sun setting over the vast Arabian desert, casting long shadows on the dunes., Arabian desert, sunset, golden hour, vast sand dunes., wide establishing shot",
+      "environment": "Arabian desert, sunset, golden hour, vast sand dunes.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "يا ترى لو كنت مكان الصحابة وقتها، كنت هتحس بايه بعد النصر ده كله؟ ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouette of a lone traveler walking with a camel across a distant ridge against the twilight sky., desert ridge, twilight, dim light., wide shot",
+      "environment": "desert ridge, twilight, dim light.",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
+   }
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "كيف كشف أبو سفيان تحركات المسلمين بالذكاء البدوي",
+    "hook": "تصدّق إن فضلات إبل كشفت خطة النبي محمد في الصحراء؟"
+   },
+   {
+    "angle": "لماذا أصر أبو جهل على القتال رغم نجاة القافلة؟",
+    "hook": "ليه رفض أبو جهل يرجع مكة والقاتل لم يبدأ بعد؟"
+   }
+  ],
+  "thumbnail": {
+   "visual": "Wide cinematic shot of the desert at sunset with two distant groups of camels and riders approaching a dry valley with a single well, dramatic lighting, no faces",
+   "text": "سر معركة بدر",
+   "chars": []
+  },
+  "sources": [
+   {
+    "title": "Wikipedia: غزوة بدر",
+    "url": "https://ar.wikipedia.org/wiki/غزوة_بدر"
+   }
+  ],
+  "research_text": "### غزوة بدر\nغَزْوَةُ بَدْرٍ وتُسمّى أيضاً غَزْوَةُ بَدْرٍ الكُبْرَى أو بَدْرُ القِتَالِ أو مَعْرَكَةُ يَوْمِ الفُرْقَانِ هي غزوة وقعت في السابع عشر من رمضان في العام الثاني من الهجرة (الموافق 13 مارس 624م) بين المسلمين بقيادة الرسول محمد صلى الله عليه وسلم، وقبيلة قريش ومن حالفها من العرب بقيادة عمرو بن هشام المخزومي القرشي. وتُعد غزوةُ بدر أولَ معركةٍ من معارك الإسلام الفاصلة، وقد سُميت بهذا الاسم نسبةً إلى منطقة بدر التي وقعت المعركة فيها، وبدر بئرٌ مشهورةٌ تقع بين مكة والمدينة المنورة.\nبدأت المعركة بمحاولة المسلمين اعتراضَ عيرٍ لقريشٍ متوجهةٍ من الشام إلى مكة يقودها أبو سفيان بن حرب تعويضاً عن أموالهم التي سُلبت بمكة، ولكن أبا سفيان تمكن من الفرار بالقافلة، وأرسل رسولًا إلى قريش يطلب عونهم ونجدتهم، فاستجابت قريشٌ وخرجت لقتال المسلمين. كان عددُ المسلمين في غزوة بدر ثلاثمائة وبضعة عشر رجلًا، معهم فَرَسان وسبعون جملًا، وكان تعدادُ جيش قريش ألفَ رجلٍ معهم مئتا فرس، أي كانوا يشكِّلون ثلاثة أضعاف جيش المسلمين من حيث العدد تقريبًا. وانتهت غزوة بدر بانتصار المسلمين على قريش وقتل قائدهم عمرو بن هشام، وكان عدد من قُتل من قريش في غزوة بدر سبعين رجلًا وأُسر منهم سبعون آخرون، أما المسلمون فلم يُقتل منهم سوى أربعة عشر رجلًا، ستة منهم من المهاجرين وثمانية من الأنصار. تمخَّضت عن غزوة بدر عدة نتائج نافعةٍ بالنسبة للمسلمين، منها أنهم أصبحوا مهابين في المدينة وما جاورها، وأصبح لدولتهم مصدرٌ جديدٌ للدخل وهو غنائم المعارك، وبذلك تحسّن حالُ المسلمين الماديّ والاقتصاديّ والمعنويّ.\n\n== قبل المعركة ==\n\n=== سبب المعركة ===\nخرج الرسول محمد في شهري جمادى الأولى وجمادى الآخرة سنة 2 هـ في مائة وخمسين أو مئتين من المهاجرين لاعتراض عير لقريش ذاهبة من مكة إلى الشام، فلما وصل مكاناً يُسمى «ذا العشيرة» وجد العير قد فاتته بأيام فصالح بها بني مدلج وحلفاءهم من بني ضمرة وكلهم من قبيلة كنانة. فلما اقترب رجوع العير من الشام إلى مكة، بعث الرسول محمدٌ طلحة بن عبيد الله وسعيد بن زيد إلى الشَّمال ليقوما باكتشاف خبرها، فوصلا إلى منطقة تسمى الحوراء، ومكثا حتى مر بهما أبو سفيان بن حرب بالعير، فأسرعا إلى المدينة وأخبرا الرسول محمداً بالخبر. وقد كانت هذه العير قافلةً تجاريةً كبيرةً قادمةً من الشام تحمل أموالاً عظيمةً لقريش، وكان يقودها أبو سفيان، ويقوم على حراستها بين ثلاثين وأربعين رجلاً.\nلقد أرسل الرسول محمدٌ بَسْبَس بن عمرو ليقوم بجمع المعلومات عن القافلة، فلما عاد بسبس بالخبر اليقين، ندب الرسول محمدٌ أصحابه للخروج وقال لهم: «هذه عير قريش فيها أموالهم فاخرجوا إليها لعل الله ينفلكموها»، ولكن الرسول محمداً لم يعزم على أحد بالخروج، لأنه لم يكن يتوقع عند هذا الخروج أنه خارج للقتال في معركة مع قريش، ولذلك تخلَّف كثير من الصحابة في المدينة، ولم يُنكِر على أحد تخلفه في هذه الغزوة، ومن المؤكد أنه حين خرج الرسول محمد من المدينة لم يكن في نيته قتال، وإنما كان قصده عيرَ قريشٍ التي كانت فيها أموالٌ كان جزءٌ منها للمهاجرين المسلمين من أهل مكة، وقد استولت عليها قريش ظلمًا وعدوانًا.\n\n=== خروج المسلمين من المدينة المنورة ===\nخرج الرسول محمدٌ والمسلمون من المدينة المنورة في اليوم الثاني عشر من شهر رمضان في السنة الثانية للهجرة، وعندما خرج المسلمون إلى بدر كلّف الرسولُ عبدَ الله بنَ أم مكتوم بالصلاة بالناس في المدينة المنورة، ثم أعاد أبا لبابة الأنصاري من منطقة تسمى الروحاء إلى المدينة وعيَّنه أميرًا عليها. وأرسل الرسول اثنين من أصحابه إلى بدر، وهما عدي بن أبي الزغباء الجهني وبسبس بن عمرو الجهني طليعةً للتعرف على أخبار القافلة، فرجعا إليه بخبرها.\nوقد كان عددُ الصحابة الذين رافقوا الرسول محمداً في غزوته هذه إلى بدر بضعةَ عشر وثلاثمئة رجل، وقيل بأنهم ثلاثمئة وتسعة عشرة رجلاً، وقيل أن عدد الصحابة البدريين ثلاثمئة وأربعون صحابياً، وقيل هم ثلاثمئة وثلاثة عشر أو أربعة عشر أو سبعة عشر، واحد وستون منهم من الأوس، ومئة وسبعون من الخزرج، والباقي من المهاجرين. وكانت قوات المسلمين في غزوة بدر لا تمثل القدرة العسكرية القصوى للدولة الإسلامية، ذلك أنهم إنما خرجوا لاعتراض قافلة واحتوائها، ولم يكونوا يعلمون أنهم سوف يواجهون قوات قريش وأحلافها مجتمعة للحرب. فلم يكن معهم إلا فَرَسان، فرس للزبير بن العوام، وفرس للمقداد بن الأسود الكندي، وكان معهم سبعون بعيراً، ونظراً لقلة عدد البعير مقارنة بعدد المسلمين، فإن المسلمين كانوا يتناوبون ركوب البعير، قال ابن مسعود: كنا يوم بدر كل ثلاثة على بعير، كان أبو لبابة وعلي بن أبي طالب زميلَي رسول الله صلى الله عليه وسلم، وكانت عقبة رسول الله، فقالا: «نحن نمشي عنك»، فقال: «ما أنتما بأقوى مني، ولا أنا بأغنى عن الأجر منكما».\nوقد كتم النبي خبر الجهة التي يقصدها عندما أراد الخروج إلى بدر، حيث قال: «إن لنا طلبةً فمن كان ظهره حاضرًا فليركب معنا». وبعد خروج المسلمين من المدينة في طريقهم إلى ملاقاة عير أبي سفيان، وصلوا إلى منطقة تُسمى «بيوت السقيا» خارج المدينة، فعسكر فيها المسلمون، واستعرض الرسول محمدٌ من خرج معه فَرَدَّ من ليس له قدرة على المضي والقتال من جيش المسلمين، ومنهم البراء بن عازب، وعبد الله بن عمر لصغرهما، وكانا قد خرجا مع جيش المسلمين راغبين وعازمين على الاشتراك في الجهاد.\nودفع الرسولُ محمدٌ لواءَ القيادة العامة إلى مصعب بن عمير العبدري القرشي، وكان هذا اللواء أبيض اللون، وقسم جيشه إلى كتيبتين: كتيبة المهاجرين، وأعطى علمها علي بن أبي طالب، وكتيبة الأنصار، وأعطى علمها سعداً بن معاذ، وجعل على قيادة الميمنة الزبير بن العوام، وعلى الميسرة المقداد بن عمرو -وكانا هما الفارسين الوحيدين في الجيش- وجعل على الساقة قيس بن أبي صعصعة، وظلت القيادة العامة في يده هو.\nوفي أثناء سير الرسول محمدٍ وصحبه، التحق أحد المشركين راغبًا بالقتال مع قومه، فردّه الرسول وقال: «ارجع فلن أستعين بمشرك»، وكرّر الرجل المحاولة فرفض الرسولُ حتى أسلم الرجل والتحق بالمسلمين.\n\n=== خروج قريش من مكة ===\n\nبلغ أبا سفيانَ خبرُ مسير الرسول محمدٍ بأصحابه من المدينة المنورة بقصد اعتراض قافلته واحتوائها، فبادر إلى تحويل مسارها إلى طريق الساحل، كما أرسل ضمضم بن عمرو الغفاري الكناني إلى قريش ليستنفرهم لإنقاذ أموالهم وليخبرهم أن النبي محمداً عرض لها في أصحابه، فقد كان أبو سفيان يتلقط أخبار المسلمين ويسأل عن تحركاتهم، بل يتحسس أخبارهم بنفسه، فقد تقدم إلى بدر بنفسه، وسأل من كان هناك: «هل رأيتم من أحد؟»، قالوا: «لا، إلا رجلين»، قال: «أروني مناخ ركابهما»، فأروه، فأخذ البعر ففته فإذا هو فيه النوى، فقال: «هذا والله علائف يثرب»، فقد استطاع أن يعرف تحركات عدوه، حتى خبر السرية الاستطلاعية عن طريق غذاء دوابها، بفحصه البعر الذي خلفته الإبل، إذ عرف أن الرجلين من المدينة أي من المسلمين، وبالتالي فقافلته في خطر، فأرسل ضمضم بن عمرو الغفاري الكناني إلى قريش وغيَّر طريق القافلة، واتجه نحو ساحل بحر القلزم (البحر الأحمر حالياً).\nوصل ضمضم بن عمرو الغفاري إلى مكة، وقد حول رحله وجدع أنف بعيره، وشق قميصه من قُبُل ومن دُبُر، ودخل مكة وهو ينادي بأعلى صوته: «يا معشر قريش، اللطيمةَ، اللطيمةَ، أموالكم مع أبي سفيان قد عرض لها محمد في أصحابه، لا أرى أن تدركوها، الغوثَ، الغوثَ». فتحفز الناس سراعاً، وقالوا: «أيظن محمد وأصحابه أن تكون كعير ابن الحضرمي؟ كلا، والله ليعلمن غير ذلك»، فكانوا بين رجلين: إما خارج، وإما باعث مكانه رجلاً، وأوعبوا في الخروج، فلم يتخلف من أشرافهم أحد سوى أبي لهب بن عبد المطلب الهاشمي القرشي، فإنه عوض عنه رجلاً كان له عليه دَين، ولم يتخلف عنهم أحد من بطون قريش إلا بني عدي، فلم يخرج منهم أحد.\nولما فرغوا من جهازهم وأجمعوا على المسير تذكرت قريش ما كان بينهم وبين بني بكر بن عبد مناة بن كنانة من الحرب، وكاد ذلك أن يثنيهم عن الخروج وقالوا: «إنا نخشى أن يأتونا من خلفنا»، وكانت الحرب بين قريش وبني بكر بن عبد مناة لدماء بينهم، ويعتقد المسلمون أن إبليس تمثل لهم على صورة سراقة بن مالك المدلجي الكناني، وكان سراقة أحد أشراف كنانة، وقال لهم: «لا غالب لكم اليوم من الناس وأنا جار لكم من أن تأتيكم كنانة بشيء تكرهونه»، فخرجوا سراعاً. وقد نزل قول الله تعالى في القرآن يصف هذه الحادثة: ﴿وَإِذْ زَيَّنَ لَهُمُ الشَّيْطَانُ أَعْمَالَهُمْ وَقَالَ لَا غَالِبَ لَكُمُ الْيَوْمَ مِنَ النَّاسِ وَإِنِّي جَارٌ لَكُمْ فَلَمَّا تَرَاءَتِ الْفِئَتَانِ نَكَصَ عَلَى عَقِبَيْهِ وَقَالَ إِنِّي بَرِيءٌ مِنْكُمْ إِنِّي أَرَى مَا لَا تَرَوْنَ إِنِّي أَخَافُ اللَّهَ وَاللَّهُ شَدِيدُ الْعِقَابِ ۝٤٨﴾.\nوكان قوام جيش قريش نحو ألف وثلاثمئة مقاتل في بداية سيره، وكان معه مئة فرس وستمئة درع، وجِمال كثيرة لا يُعرف عددُها بالضبط، وكان قائده العام أبا جهل وهو عمرو بن هشام المخزومي القرشي، وكان القائمون بتموينه تسعة رجال من أشراف قريش، فكانوا ينحرون يوماً تسعاً ويوماً عشراً من الإبل. وقيل أن عدد جيش قريش كان ألفاً، وكان معهم مئتا فرس يقودونها إلى جانب جمالهم، ومعهم القيان يضربون بالدفوف، ويغنين بهجاء المسلمين.\nوعندما تأكد أبو سفيان من سلامة القافلة أرسل إلى زعماء قريش وهو بالجحفة برسالة أخبرهم فيها بنجاته والقافلة، وطلب منهم العودة إلى مكة، إلا أن أبا جهل قام فقال: «والله لا نرجع حتى نرد بدراً، فنقيم بها ثلاثاً فننحر الجزور، ونطعم الطعام، ونسقي الخمر، وتعزف لنا القيان، وتسمع بنا العرب وبمسيرنا وجمعنا، فلا يزالون يهابوننا أبداً»، ولكنَّ بني زهرة عصوه وانشقوا عن الجيش وعادوا إلى مكة، وكانت بنو عدي قبلهم قد تخلفت عن الخروج، أما غالبية قوات قريش وأحلافهم فقد تقدمت حتى وصلت بدرًا.\n\n=== وصول خبر خروج قريش للمسلمين ===\nلما بلغ الرسولَ محمداً خبرُ نجاة القافلة وإصرار زعماء مكة على قتال المسلمين استشار أصحابَه في الأمر، وحينئذ تزعزعت قلوب فريق من الناس، وخافوا اللقاء الدامي، فنزلت فيهم آيات من سورة الأنفال تصف أمرهم: ﴿كَمَا أَخْرَجَكَ رَبُّكَ مِنْ بَيْتِكَ بِالْحَقِّ وَإِنَّ فَرِيقًا مِنَ الْمُؤْمِنِينَ لَكَارِهُونَ ۝٥ يُجَادِلُونَكَ فِي الْحَقِّ بَعْدَ مَا تَبَيَّنَ كَأَنَّمَا يُسَاقُونَ إِلَى الْمَوْتِ وَهُمْ يَنْظُرُونَ ۝٦ وَإِذْ يَعِدُكُمُ اللَّهُ إِحْدَى الطَّائِفَتَيْنِ أَنَّهَا لَكُمْ وَتَوَدُّونَ أَنَّ غَيْرَ ذَاتِ الشَّوْكَةِ تَكُونُ لَكُمْ وَيُرِيدُ اللَّهُ أَنْ يُحِقَّ الْحَقَّ بِكَلِمَاتِهِ وَيَقْطَعَ دَابِرَ الْكَافِرِينَ ۝٧ لِيُحِقَّ الْحَقَّ وَيُبْطِلَ الْبَاطِلَ وَلَوْ كَرِهَ الْمُجْرِمُونَ ۝٨﴾. وقد أجمع قادة المهاجرين على تأييد فكرة التقدم لملاقاة العدو، ومنهم أبو بكر وعمر بن الخطاب والمقد",
+  "format": "countdown",
+  "review": {
+   "score": 9,
+   "applied": 3,
+   "problems": [
+    "Invented quote/words for the Prophet in the narration.",
+    "Slight overlap with scene 1 and scene 2, better flow.",
+    "Invented intent/words for the Prophet."
    ]
   },
-  "outline": {
-   "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
-   "logline": "كيف واجه ثلاثمائة رجل جيشاً ضخماً في بدر ليغيروا تاريخ الجزيرة العربية للأبد؟",
-   "source": "كتب السيرة النبوية والمصادر التاريخية",
-   "characters": [],
-   "style_extra": "cinematic historical documentary style, 2nd year of Hijra, pre-Islamic and early Islamic Arabia, desert landscapes, warm natural lighting, mud-brick architecture, no human faces visible",
-   "chapters": [
-    {
-     "title": "قافلة أبو سفيان",
-     "summary": "بداية الأحداث وخروج المسلمين لاعتراض عير قريش دون نية قتال مسبق.",
-     "key_points": [
-      "خروج النبي محمد لاعتراض عير قريش",
-      "هروب أبو سفيان بالقافلة نحو الساحل",
-      "قلة عدد المسلمين وعدم توقع المعركة"
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "كيف كشف أبو سفيان تحركات المسلمين بالذكاء البدوي في غزوة بدر",
+    "scenes": [
+     {
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. تصدّق إن فضلات إبل كشفت خطة النبي في الصحراء؟",
+      "scripture": "",
+      "intro": "",
+      "image_from": 11,
+      "visual": "Close-up of dry desert sand and camel tracks under a bright sun, cinematic, photorealistic",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "wind",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "فضلات إبل",
+       "كشفت خطة"
+      ]
+     },
+     {
+      "text": "أبو سفيان وصل لمنطقة بدر يدور حواليه بعين فاحصة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 8,
+      "visual": "Wide cinematic view of a solitary Bedouin figure examining the desert ground near an oasis from behind, dramatic lighting",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "footsteps",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "أبو سفيان",
+       "بدر"
+      ]
+     },
+     {
+      "text": "سأل الناس اللي هناك: حد شاف هنا أي غريب؟",
+      "scripture": "",
+      "intro": "",
+      "image_from": 9,
+      "visual": "Distant silhouette of men talking near a desert well, sunset light, cinematic composition",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "غريب"
+      ]
+     },
+     {
+      "text": "قالوا له: مفيش غير رجلين عدوا من هنا وخلاص.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 9,
+      "visual": "Two shadowy figures walking away across a vast desert valley, wide shot, warm golden hour light",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "sand",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "رجلين"
+      ]
+     },
+     {
+      "text": "هنا بقى ظهر ذكاء أبو سفيان الحقيقي!",
+      "scripture": "",
+      "intro": "",
+      "image_from": 10,
+      "visual": "Close-up of rough hands examining date stones in the desert sand, cinematic lighting",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "urgent",
+      "beat": "twist",
+      "emphasis": [
+       "ذكاء أبو سفيان"
+      ]
+     },
+     {
+      "text": "فتح البعر ولقى جوه فضلات الإبل نواة التمر!",
+      "scripture": "",
+      "intro": "",
+      "image_from": 11,
+      "visual": "Macro shot of date pits on dry sand, cinematic depth of field, warm tones",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "tense",
+      "beat": "twist",
+      "emphasis": [
+       "نواة التمر"
+      ]
+     },
+     {
+      "text": "صرخ وقال: ده والله علائف يثرب، دي جمال المدينة!",
+      "scripture": "",
+      "intro": "",
+      "image_from": 12,
+      "visual": "A herd of camels resting near desert shrubs in a wide valley, soft sunlight, cinematic",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "urgent",
+      "beat": "twist",
+      "emphasis": [
+       "علائف يثرب"
+      ]
+     },
+     {
+      "text": "عرف إن قافلته في خطر، فقرر يغير طريقه للساحل فوراً.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 13,
+      "visual": "A caravan of camels turning towards a coastal desert track near the Red Sea, aerial view, cinematic",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "wind",
+      "delivery": "tense",
+      "beat": "end",
+      "emphasis": [
+       "يغير طريقه"
+      ]
+     },
+     {
+      "text": "الحكاية كاملة على القناة. ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 20,
+      "visual": "Cinematic wide shot of the desert hills of Badr at sunset, golden light, peaceful and epic",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "الحكاية كاملة"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "كيف كشف أبو سفيان خطة المسلمين في بدر؟",
+      "الذكاء البدوي الذي أنقذ قافلة قريش",
+      "قصة فضلات الإبل التي غيرت مجرى غزوة بدر"
      ],
-     "words": 155
-    },
-    {
-     "title": "فحص آثار الدواب",
-     "summary": "ذكاء أبو سفيان في اكتشاف تحركات المسلمين من خلال فحص فضلات الإبل.",
-     "key_points": [
-      "أبو سفيان يفحص بعر الإبل ويعرف أنها من يثرب",
-      "إرسال ضمضم بن عمرو إلى مكة للاستنجاد",
-      "تغيير مسار القافلة نحو البحر الأحمر"
+     "best": 0,
+     "hook_line": "تصدّق إن فضلات إبل كشفت خطة النبي في الصحراء؟",
+     "screen_hook": "سر فضلات الإبل في بدر!",
+     "hashtags": [
+      "#Shorts",
+      "#غزوة_بدر",
+      "#السيرة_النبوية",
+      "#تاريخ_الإسلام",
+      "#حكايات_عربية"
      ],
-     "words": 150
-    },
-    {
-     "title": "صرخة ضمضم في مكة",
-     "summary": "كيف استنفر أبو جهل وقريش للخروج لحماية أموالهم وتحدي المسلمين.",
-     "key_points": [
-      "ضمضم يشق قميصه وينادي في مكة",
-      "تخلف أبو لهب ومشاركة أشراف قريش",
-      "جيش قريش يبلغ ألف مقاتل مع الخيول والدروع"
-     ],
-     "words": 150
-    },
-    {
-     "title": "معضلة الاختيار",
-     "summary": "نزول الآيات وبيان موقف الصحابة بين رغبة القافلة وخوف المعركة.",
-     "key_points": [
-      "علم النبي بنجاة القافلة وإصرار قريش على القتال",
-      "استشارة الصحابة وتخوف فريق من اللقاء",
-      "تأييد قادة المهاجرين للتقدم"
-     ],
-     "words": 150
-    },
-    {
-     "title": "انقسام صف قريش",
-     "summary": "إصرار أبو جهل على المضي ورفض بني زهرة للقتال.",
-     "key_points": [
-      "أبو جهل يرفض العودة ويصر على الاحتفال في بدر",
-      "بنو زهرة يعصون أمره ويعودون إلى مكة",
-      "وصول غالبية جيش قريش إلى بئر بدر"
-     ],
-     "words": 145
-    },
-    {
-     "title": "يوم الفرقان",
-     "summary": "نتائج المعركة الكبرى وكيف تحولت موازين القوة في الجزيرة العربية.",
-     "key_points": [
-      "انتصار المسلمين ومقتل أبي جهل",
-      "تحسن وضع المسلمين المادي والمعنوي",
-      "دولة الإسلام تصبح قوة مهابة في المنطقة"
-     ],
-     "words": 170
+     "title": "كيف كشف أبو سفيان خطة المسلمين في بدر؟"
     }
-   ],
-   "shorts": [
-    {
-     "angle": "كيف كشف أبو سفيان تحركات المسلمين بالذكاء البدوي",
-     "hook": "تصدّق إن فضلات إبل كشفت خطة النبي محمد في الصحراء؟"
-    },
-    {
-     "angle": "لماذا أصر أبو جهل على القتال رغم نجاة القافلة؟",
-     "hook": "ليه رفض أبو جهل يرجع مكة والقاتل لم يبدأ بعد؟"
-    }
-   ],
-   "thumbnail": {
-    "visual": "Wide cinematic shot of the desert at sunset with two distant groups of camels and riders approaching a dry valley with a single well, dramatic lighting, no faces",
-    "text": "سر معركة بدر",
-    "chars": []
    },
-   "format": "countdown"
+   {
+    "n": 2,
+    "angle": "لماذا أصر أبو جهل على القتال رغم نجاة القافلة؟",
+    "scenes": [
+     {
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. ليه رفض أبو جهل يرجع مكة والقاتل لم يبدأ بعد؟",
+      "scripture": "",
+      "intro": "",
+      "image_from": 28,
+      "visual": "Cinematic wide shot of the desert under a harsh sun, distant silhouette of Quraysh army camp tents.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "wind",
+      "delivery": "urgent",
+      "beat": "hook",
+      "emphasis": [
+       "أبو جهل",
+       "القاتل"
+      ]
+     },
+     {
+      "text": "القافلة نجت ورجعت مكة في أمان تام.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 28,
+      "visual": "A caravan of camels walking away into the horizon on a coastal trade route, warm dusty light.",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "القافلة",
+       "أمان"
+      ]
+     },
+     {
+      "text": "لكن أبو جهل رفض يرجع وقال لازم نكمل.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 29,
+      "visual": "Close-up of a sharp Arabian sword stuck in the desert sand, dramatic side lighting.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "tense",
+      "beat": "twist",
+      "emphasis": [
+       "أبو جهل",
+       "نكمل"
+      ]
+     },
+     {
+      "text": "عشان يقيموا حفلة كبيرة ويسمع بهم كل العرب.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 29,
+      "visual": "Wide desert plain with multiple campfires glowing at dusk, figures of men gathered in the distance.",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "intrigue",
+      "beat": "build",
+      "emphasis": [
+       "حفلة",
+       "العرب"
+      ]
+     },
+     {
+      "text": "يا نهار أبيض! ناس كتير في الجيش بدأت تقلق.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 30,
+      "visual": "Group of men sitting by a dying campfire in the dark, shadows and worried silhouettes.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "تقلق"
+      ]
+     },
+     {
+      "text": "وهنا حصل الانقسام وبنو زهرة رجعوا مكة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 32,
+      "visual": "A group of camel riders turning back and riding away from a larger encampment, dusty trail.",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "sand",
+      "delivery": "urgent",
+      "beat": "twist",
+      "emphasis": [
+       "الانقسام",
+       "رجعوا"
+      ]
+     },
+     {
+      "text": "لكن أبو جهل كمل لحد بئر بدر.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 33,
+      "visual": "A barren rocky valley with an old stone well, desolate and silent under the sun.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "بئر بدر"
+      ]
+     },
+     {
+      "text": "وهناك كانت الساعة بتعد تنازلي للنهاية الكبرى.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 33,
+      "visual": "Wide panoramic view of rocky hills surrounding a dry basin, dramatic shadows stretching long.",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "drone",
+      "delivery": "tense",
+      "beat": "end",
+      "emphasis": [
+       "النهاية"
+      ]
+     },
+     {
+      "text": "الحكاية كاملة على القناة. ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 41,
+      "visual": "An ancient parchment map rolled out on wooden boards, lit by a soft warm lantern.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "الحكاية كاملة"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "ليه رفض أبو جهل يرجع مكة في غزوة بدر؟",
+      "السر الخطير وراء إصرار أبو جهل على القتال",
+      "لماذا رفض أبو جهل العودة رغم نجاة القافلة؟"
+     ],
+     "best": 0,
+     "hook_line": "ليه رفض أبو جهل يرجع مكة والقاتل لم يبدأ بعد؟",
+     "screen_hook": "ليه رفض أبو جهل الرجوع؟",
+     "hashtags": [
+      "#Shorts",
+      "#غزوة_بدر",
+      "#السيرة_النبوية",
+      "#تاريخ_الإسلام"
+     ],
+     "title": "ليه رفض أبو جهل يرجع مكة في غزوة بدر؟"
+    }
+   }
+  ],
+  "yt": {
+   "titles": [
+    "غزوة بدر: تفاصيل اليوم الذي غير موازين القوة",
+    "كيف واجه ثلاثمائة رجل جيش قريش الضخم في بدر؟",
+    "حكاية غزوة بدر: من القافلة إلى يوم الفرقان"
+   ],
+   "best": 0,
+   "why_best": "يعرض العنوان بوضوح موضوع الفيديو التاريخي بشكل جذاب ومباشر دون مبالغة أو تهويل.",
+   "description_intro": "تعالوا نعرف مع بعض حكاية غزوة بدر بكل تفاصيلها من كتب السيرة، وإزاي ثلاثمائة رجل واجهوا جيش قريش الضخم عشان يغيروا تاريخ الجزيرة العربية للأبد. شاهد القصة كاملة واعرف قرارات النبي عليه الصلاة والسلام والمفاجآت اللي غيرت مجرى الأحداث.",
+   "hashtags": [
+    "#غزوة_بدر",
+    "#السيرة_النبوية",
+    "#تاريخ_العرب"
+   ],
+   "tags": [
+    "غزوة بدر",
+    "السيرة النبوية",
+    "النبي محمد",
+    "جيش قريش",
+    "يوم الفرقان",
+    "تاريخ الجزيرة العربية",
+    "معارك الإسلام",
+    "أبو سفيان",
+    "الهجرة النبوية",
+    "قصص التاريخ الإسلامي",
+    "تاريخ العرب",
+    "التاريخ العربي",
+    "حكايات التاريخ",
+    "تاريخ",
+    "قصص تاريخية",
+    "الأندلس",
+    "التاريخ الإسلامي",
+    "وثائقي"
+   ],
+   "pinned_comment": "يا ترى إيه أكتر مشهد أثر فيكم في حكاية غزوة بدر واختيار الصحابة للمكان؟ شاركوني برأيكم في التعليقات.",
+   "playlist": "غزوات الرسول ﷺ",
+   "title": "غزوة بدر: تفاصيل اليوم الذي غير موازين القوة"
   },
-  "chapter_0": [
-   {
-    "text": "صلّوا على النبي يا جماعة... تخيّلوا معايا المدينة المنورة في السنة التانية للهجرة، والناس دي خارجة مش ناوية حرب خالص.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Wide shot of a small desert town with mud-brick houses and palm groves under a bright afternoon sun, no people visible",
-    "environment": "Medina, afternoon, dry desert air, palm trees and simple houses",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "wind"
-   },
-   {
-    "text": "النبي عليه الصلاة والسلام دعا أصحابه وقالهم: دي عير قريش فيها أموالكم اللي اتسرقت... اخرجوا يمكن ربنا ينفلكموها!",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up of a leather saddle and a wooden spear leaning against a mud-brick wall in the desert shade",
-    "environment": "Medina outskirts, clear daylight, simple historical props",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "بص بقى يا سيدي، الحكاية بدأت لما قافلة تجارية كبيرة لقريش راجعة من الشام، ومحمّلة بأموال عظيمة تحت قيادة أبو سفيان.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A long caravan of camels carrying bales of goods walking slowly through a wide sandy valley",
-    "environment": "Open desert, bright daylight, rolling sand dunes",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "sand"
-   },
-   {
-    "text": "العدد كان تلاتمية وبضعة عشر راجل بس... ومعاهم فرسان اتنين بس وسبعون جمل، يعني كانوا بيتبادلوا ركوب الجمال سوا.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Three men walking on foot beside a single loaded camel in a dry rocky valley",
-    "environment": "Rocky desert path, harsh daylight, sparse vegetation",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "footsteps"
-   },
-   {
-    "text": "تصدّق إنهم مكنوش عاملين حسابهم لمعركة ولا حرب؟ كانوا طالعين يسيطروا على القافلة وبس، عشان كده ناس كتير تخلفت في المدينة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Distant figures of travelers walking away on a dusty track toward hazy horizon hills",
-    "environment": "Desert track, late afternoon, warm dusty light",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "intrigue",
-    "sfx": "wind"
-   },
-   {
-    "text": "لكن أبو سفيان كان ذكي وعارف أخبارهم كويس، وبعث يطلب النجدة والعون من قريش في مكة بسرعة البرق!",
-    "scripture": "",
-    "intro": "",
-    "visual": "A lone horseman riding fast across a flat desert plain kicking up a trail of dust",
-    "environment": "Flat desert plain, bright sunlight, dust kicked up by hooves",
-    "composition": "wide tracking shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "urgent",
-    "sfx": "horses"
-   },
-   {
-    "text": "وهنا بقى يا سيدي، بدأت الأمور تاخد اتجاه تاني خالص... وهنا الحكاية الكبيرة هتبتدي يا ترى إيه اللي حصل بعدها؟",
-    "scripture": "",
-    "intro": "",
-    "visual": "A dramatic rocky mountain pass under a vast desert sky with the sun setting on the horizon",
-    "environment": "Rocky mountain pass, sunset, golden hour light, dramatic shadows",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "none"
-   }
+  "style": "cinematic historical documentary film still, period-accurate setting for the story's exact era, natural desert sunlight or campfire light, rich film colour grade, 35mm, epic sense of place, people only from behind, in silhouette or at a distance, no faces in close-up, no gore, no text, letters, signs or calligraphy anywhere, no modern objects, no street lamps, cinematic historical documentary style, 2nd year of Hijra, pre-Islamic and early Islamic Arabia, desert landscapes, warm natural lighting, mud-brick architecture, no human faces visible",
+  "voice": "ar-VoiceTut-Mohammed",
+  "mood": "desert",
+  "warnings": [
+   "chart dropped (value 1000.0 not found in the research notes): وخرج جيش قريش الجبار، جيش كبير ومجهز بكل سلاح، عشان يواجهوا ",
+   "chart dropped (value 70.0 not found in the research notes): تخيل إن قريش خسرت سبعين قتيل وسبعين أسير، بينما المسلمين ما ",
+   "Egyptian agent rewrote 8 narration lines into Egyptian colloquial"
   ],
-  "chapter_1": [
-   {
-    "text": "بص بقى يا سيدي، أبو سفيان وهو في طريقه، كان مصحصح وقلقان، وبيسأل كل اللي يقابله عن أي تحركات للمسلمين.",
-    "intro": "",
-    "visual": "Wide desert landscape with a lone caravan leader scanning the horizon from a rocky hill, cinematic lighting, realistic style",
-    "environment": "open desert, daytime, sunny, rocky terrain, dust in the air",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "wind"
-   },
-   {
-    "text": "وصل بنفسه لحد منطقة بدر، وبدأ يدور حواليه بعين فاحصة، عشان يعرف إيه اللي بيحصل في المكان.",
-    "intro": "",
-    "visual": "Close-up of camel footprints and tracks in the sand near a dry well, high detail, warm desert tones",
-    "environment": "well area in the desert, daytime, dry earth, scattered stones",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "tense",
-    "sfx": "sand"
-   },
-   {
-    "text": "سأل الناس اللي هناك: حد شاف هنا أي غريب؟ قالوا له: لأ، مفيش غير رجلين عدوا من هنا وخلاص.",
-    "intro": "",
-    "visual": "Distant view of a couple of travellers riding camels across a vast valley, hazy horizon, minimalist composition",
-    "environment": "vast desert valley, daytime, bright sun",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "هنا بقى ظهر ذكاء أبو سفيان الحقيقي! قال لهم: طيب وروني مكان ما ركابهم قعدت واستريحت.",
-    "intro": "",
-    "visual": "A Bedouin man bending down to examine camel dung left on the ground, dusty hands, detailed textures",
-    "environment": "desert ground, daytime, dry sand and small rocks",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "أخد البعر وفتحه بإيده، ولاقى جوه فضلات الإبل نواة التمر اللي الجمال دي كانت كايلاها.",
-    "intro": "",
-    "visual": "Close-up of hands breaking apart dry camel dung revealing date pits inside, dramatic soft lighting",
-    "environment": "ground level, daytime, close-up details",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "tense",
-    "sfx": "none"
-   },
-   {
-    "text": "صرخ وقال الكلمة الشهيرة: ده والله علائف يثرب! يعني دي جمال المدينة ومن غير شك هم المسلمين.",
-    "intro": "",
-    "visual": "A caravan leader looking up sharply with a realization expression, dusty background, dramatic shadows",
-    "environment": "desert camp edge, daytime, harsh sunlight",
-    "composition": "medium close-up",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "urgent",
-    "sfx": "wind"
-   },
-   {
-    "text": "عرف إن قافلته في خطر كبير، فقرر بسرعة يغير طريق القافلة ويطلع بيه على ساحل البحر الأحمر.",
-    "intro": "",
-    "visual": "A long caravan of loaded camels changing direction towards the coastal horizon, dusty trail, epic scale",
-    "environment": "coastal desert path near the Red Sea, daytime, bright light",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "urgent",
-    "sfx": "sand"
-   }
-  ],
-  "chapter_2": [
-   {
-    "text": "تخيّل يا سيدي أهل مكة، وفجأة يوصلهم الخبر المرعب إن قافلتهم الكبيرة في خطر، وأبو سفيان بعث يستنجد بيهم عشان يحموا أموالهم.",
-    "visual": "Cinematic wide establishing shot of ancient Mecca with dry hills and stone houses under a bright desert sun, dust rising in the distance.",
-    "environment": "Mecca, daytime, hot desert sun, dusty air.",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "wind"
-   },
-   {
-    "text": "هنا بقى ظهر ضمضم بن عمرو الغفاري، ودخل مكة في حالة جنون، مبهدل هدومه عشان يلفظ أنظار الناس ويصرخ في وسطهم.",
-    "visual": "Cinematic medium shot of a dusty desert messenger riding furiously on a camel into a town, dramatic lighting.",
-    "environment": "Mecca streets, daytime, dust, camel.",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "tense",
-    "sfx": "horses"
-   },
-   {
-    "text": "قطع قميصه من قدام ومن ورا، وجدع أنف بعيره، وعمل كل حركة ممكنة عشان يجنن قريش ويخليهم ينزلوا عن بكرة أبيهم.",
-    "visual": "Close-up of a tattered traditional garment and a camel's saddle in the dusty desert marketplace, dramatic shadows.",
-    "environment": "Mecca market, daytime, dust and sand.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "crowd"
-   },
-   {
-    "text": "وصرخ بكل قوة: يا قريش، العير العير! أموالكم مع أبو سفيان، محمد وأصحابه تعرضوا لها، الحقوا أموالكم!",
-    "visual": "Wide shot of a tense Arabian tribal gathering in the valley, men standing in agitation and talking urgently.",
-    "environment": "Mecca valley, daytime, tense atmosphere.",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "تصدّق؟ الكل تحرك واستجاب للنداء، ما عدا أبو لهب اللي تخلّف وفضل قاعد في مكة، بينما أشراف قريش كلهم طلعوا.",
-    "visual": "Medium shot of stone buildings and narrow alleys in ancient Mecca, with shadows of men walking away to prepare for war.",
-    "environment": "Mecca, late afternoon, warm light.",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "وخرج جيش قريش الجبار، جيش كبير ومجهز بكل سلاح، عشان يواجهوا المسلمين وينهوا الأمر خالص.",
-    "chart": {
-     "kind": "bar",
-     "title": "تعداد جيش قريش",
-     "unit": "مقاتل",
-     "labels": [
-      "المقاتلين",
-      "الفرسان"
-     ],
-     "values": [
-      1000,
-      200
-     ],
-     "source": "تاريخ غزوة بدر"
-    },
-    "visual": "Cinematic wide shot of a massive army caravan moving across the desert dunes with horses and spears.",
-    "environment": "Desert outskirts of Mecca, daytime, dust and sand.",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "tense",
-    "sfx": "horses"
-   },
-   {
-    "text": "يا ترى إيه اللي كان مستنيهم في بئر بدر؟ ده اللي هنعرفه في الحكاية الجاية.",
-    "visual": "Cinematic shot of a lonely desert well surrounded by palm trees under a vast sky, serene and mysterious.",
-    "environment": "Desert well, sunset, calm wind.",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "wind"
-   }
-  ],
-  "chapter_3": [
-   {
-    "text": "تخيّل يا سيدي... المسلمين كانوا طالعين في الأول لاعتراض القافلة التجارية مش عشان حرب ولا قتال...",
-    "visual": "Wide shot of a caravan of camels walking through a dusty desert valley under a bright sun",
-    "environment": "arid desert, daytime, bright harsh sunlight",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "warm",
-    "sfx": "wind"
-   },
-   {
-    "text": "لكن الخبر جه فجأة.. أبو سفيان نجا بالقافلة وراح على طريق الساحل، وقريش خرجت بجيش كامل عشان تقاتل النبي صلى الله عليه وسلم وأصحابه.",
-    "visual": "A rider on a camel galloping fast across the sand, kicking up dust",
-    "environment": "open desert, afternoon, windy",
-    "composition": "medium tracking shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "horses"
-   },
-   {
-    "text": "وهنا بقى ظهرت المعضلة الحقيقية.. النبي عليه الصلاة والسلام استشار أصحابه، وكان لازم يعرف موقفهم بعد ما الوضع اتحول من قافلة لجيش عدو.",
-    "visual": "Group of men sitting around a small campfire in the desert at twilight, silhouettes against the dusk",
-    "environment": "desert camp, twilight, cool air",
-    "composition": "medium group shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "تذكر كتب السيرة إن بعض الصحابة حسّوا بقلق، لأنهم ماكنوش خارجين لمعركة ولا مهيأين لقاء جيش قريش الجبار.",
-    "visual": "Close-up of an old leather water skin and a traveler's sword resting on the sand by a tent",
-    "environment": "bedouin camp, evening",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "whisper",
-    "sfx": "none"
-   },
-   {
-    "text": "لكن النبي عليه الصلاة والسلام استمر يستشير الناس، وكان عاوزه يسمع رأي الأنصار بالذات لأنهم بايعوه على الدفاع عنه في المدينة بس.",
-    "visual": "Distant figures of men gathered in a circle under palm trees in a desert oasis, bathed in soft afternoon light",
-    "environment": "oasis, afternoon, palm grove",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "وهنا قام رجال الأنصار والمهاجرين وأعلنوا استعدادهم الكامل للثبات مع النبي أينما أخذهم، وقالوا كلمتهم اللي ريحت قلبه وشجعت المسلمين.",
-    "visual": "A lone Arabian horse standing on a rocky hill overlooking a vast valley at sunrise",
-    "environment": "rocky hills, early morning, soft light",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "warm",
-    "sfx": "wind"
-   },
-   {
-    "text": "يا ترى إيه اللي حصل بعد ما اتخذ القرار الصعب ده.. وإزاي استعد المسلمين للمواجهة الكبرى في بدر؟",
-    "visual": "An ancient parchment map spread on the ground with old leather pouches and a metallic bowl next to it",
-    "environment": "tent interior, warm lantern light",
-    "composition": "overhead shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "intrigue",
-    "sfx": "none"
-   }
-  ]
- },
- "wipe_images": true
+  "label_start": "",
+  "label_end": "صور وتعليق صوتي مولّدة بالذكاء الاصطناعي",
+  "language": "ar",
+  "scripture_tag": "ترجمة فاندايك"
+ }
 }
