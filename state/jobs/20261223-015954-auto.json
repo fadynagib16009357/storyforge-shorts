@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T01:59:54+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-23T02:01:34+00:00] plan ready: 'Stop Making These 5 Common English Grammar Mistakes', 5 chapters, 70 scenes, 1214 words, 2 Shorts",
   "[2026-12-23T02:09:23+00:00] 61 images ready",
   "[2026-12-23T02:27:43+00:00] narration: 7.8 min at speed 0.90, 1214 timed words, voice en-US-AndrewNeural (chatterbox)",
-  "[2026-12-23T02:37:26+00:00] long video rendered in 506s: 1920x1080, 7.8 min"
+  "[2026-12-23T02:37:26+00:00] long video rendered in 506s: 1920x1080, 7.8 min",
+  "[2026-12-23T02:37:33+00:00] thumbnail ready",
+  "[2026-12-23T02:40:09+00:00] Short 1 rendered: 32.2s — Stop Saying I Am Agree Right Now!"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261223-015954-auto-short1.mp4",
+    "asset": "925313592",
+    "sha256": "0c40ce0a04861cc047a409d07103e8e84ebd6fb435e4ddf178af7b6f36c27262",
+    "n": 1,
+    "duration": 32.2,
+    "title": "Stop Saying I Am Agree Right Now!"
+   }
+  ],
   "work": "925303820",
   "long": {
    "file": "20261223-015954-auto-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T02:37:31+00:00",
+ "updated": "2026-12-23T02:40:09+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Stop Making These 5 Common English Grammar Mistakes",
@@ -1451,5 +1462,6 @@
    374.9,
    "Everyday Versus Every Day"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261223-015954-auto/thumb.jpg"
 }
