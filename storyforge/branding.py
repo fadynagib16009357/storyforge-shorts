@@ -14,7 +14,10 @@ from . import channels, config, state
 OLD_PLAYLISTS = {
     "money-mechanics": ["Company Origins", "How They Make Money", "Billion-Dollar Failures", "Business Rivalries",
                         "Billionaire Stories", "Marketing & Pricing", "Corporate Scandals", "Everyday Economics",
-                        "Business Rivalries (عربي)"],
+                        "Business Rivalries (عربي)",
+                        # owner 2026-12-23: the channel is Arabic now; the English history playlists leave the page
+                        "History's Mysteries", "Disasters That Changed History", "Turning Points", "Lost Cities & Empires",
+                        "Engineering Failures", "Ancient Worlds", "Myths vs History"],
 }
 
 
