@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:58:44+00:00",
+ "updated": "2026-12-23T20:58:56+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "English@studios",
@@ -106,12 +106,12 @@
    "profile": "english_lessons",
    "channel": "bible-chronicles",
    "title": null,
-   "status": "running",
+   "status": "failed",
    "stage": "plan",
    "progress": 2,
-   "detail": "'plan' failed; retrying in the next run",
+   "detail": "Stopped at 'plan': long script has 1066 words; expected 1080-1950 for 10 min. Fix the cause and press Retry.",
    "created": "2026-12-23T20:41:14+00:00",
-   "updated": "2026-12-23T20:58:43+00:00",
+   "updated": "2026-12-23T20:58:56+00:00",
    "publish": "public",
    "shorts": 2,
    "long_minutes": 10,
@@ -132,6 +132,11 @@
      "at": "2026-12-23T20:55:42+00:00",
      "stage": "plan",
      "message": "plan failed (attempt 2/3): QualityRejected('long script has 1066 words; expected 1080-1950 for 10 min')"
+    },
+    {
+     "at": "2026-12-23T20:58:56+00:00",
+     "stage": "plan",
+     "message": "plan failed (attempt 3/3): QualityRejected('long script has 1066 words; expected 1080-1950 for 10 min')"
     }
    ],
    "warnings": [],

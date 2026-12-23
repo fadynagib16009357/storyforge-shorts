@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-23T20:55:42+00:00
+Updated: 2026-12-23T20:58:56+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **10 Everyday English Idioms for Small Talk and Workplace Conversations** — retrying · plan · 2% — 'plan' failed; retrying in the next run
+- **10 Everyday English Idioms for Small Talk and Workplace Conversations** — failed · plan · 2% — Stopped at 'plan': long script has 1066 words; expected 1080-1950 for 10 min. Fix the cause and press Retry.
 - **Master 10 Phrasal Verbs for Travel and Airports** — done · done · 100% — Finished — see the related-video step for each Short
 - **What Is Your English Level? A1, A2, B1, B2 or C1 - Take This Quick Test. 15 questions in 5 rounds that get harder (A1, A2, B1, B2, C1). At the end: If you got 0** — done · done · 100% — Finished — see the related-video step for each Short
 - **غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية** — held · images · 15% — Waiting for the script review (approve_script)
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-23T20:55:42+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-23T20:58:56+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
