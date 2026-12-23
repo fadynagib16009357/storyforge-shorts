@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -32,10 +32,21 @@
   "[2026-12-23T00:05:32+00:00] 4 new mascot picture(s) drawn and added to the library ($0.16): two-mascots-one-year-later.jpg, skinny-same-dumbbell-bored.jpg, skinny-half-squat-wrong.jpg, skinny-notebook-writing.jpg",
   "[2026-12-23T00:05:42+00:00] 58 images ready",
   "[2026-12-23T00:18:07+00:00] narration: 3.5 min at speed 1.00, 576 timed words, voice en-US-AndrewNeural (chatterbox)",
-  "[2026-12-23T00:26:33+00:00] long video rendered in 483s: 1920x1080, 3.5 min"
+  "[2026-12-23T00:26:33+00:00] long video rendered in 483s: 1920x1080, 3.5 min",
+  "[2026-12-23T00:26:40+00:00] thumbnail ready",
+  "[2026-12-23T00:30:40+00:00] Short 1 rendered: 41.0s — ❌✅ You're Doing Squats Wrong. Do This Instead"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy-short1.mp4",
+    "asset": "924788763",
+    "sha256": "5b2356c197506642d1c5d15f2a819b3a076974f44f060f8102e666573086f5d3",
+    "n": 1,
+    "duration": 41.0,
+    "title": "❌✅ You're Doing Squats Wrong. Do This Instead"
+   }
+  ],
   "work": "924773960",
   "long": {
    "file": "20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy-long.mp4",
@@ -47,7 +58,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T00:26:38+00:00",
+ "updated": "2026-12-23T00:30:40+00:00",
  "plan": {
   "title": "THESE 5 Gym Mistakes Quietly Stop Your Progress",
   "logline": "Two guys, same gym, same hours, a year later only one has changed. Five quiet mistakes that stall progress and how to fix each.",
@@ -1080,5 +1091,6 @@
    174.8,
    "The guy who changed"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy/thumb.jpg"
 }
