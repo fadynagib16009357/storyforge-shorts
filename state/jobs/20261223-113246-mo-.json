@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Paused: not enough time left in this run for rendering the 8-minute video (~11 min). Continues automatically in the next run.",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -32,17 +32,24 @@
   "[2026-12-23T12:20:04+00:00] restored saved work files from the previous run",
   "[2026-12-23T13:06:18+00:00] restored saved work files from the previous run",
   "[2026-12-23T13:40:15+00:00] narration: 8.1 min at speed 0.90, 886 timed words, voice ar-VoiceTut-Mohammed (voicetut)",
-  "[2026-12-23T13:45:15+00:00] restored saved work files from the previous run"
+  "[2026-12-23T13:45:15+00:00] restored saved work files from the previous run",
+  "[2026-12-23T13:53:52+00:00] long video rendered in 447s: 1920x1080, 8.1 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "928257383"
+  "work": "928326464",
+  "long": {
+   "file": "20261223-113246-mo--long.mp4",
+   "asset": "928325228",
+   "sha256": "73aa4524e513768b8adee8edee9207270e8e849bb1b5f3716532269d3ae00a66",
+   "duration": 486.5
+  }
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-23T13:45:15+00:00",
+ "updated": "2026-12-23T13:53:58+00:00",
  "plan": {
   "title": "عنترة بن شداد: من عبد إلى فارس العرب",
   "logline": "قصة تحول عنترة بن شداد من العبودية إلى زعامة قبيلة عبس بحد السيف وشعر الحكمة، وكيف خلد التاريخ ذكره.",
@@ -1180,5 +1187,31 @@
    51,
    52
   ]
- }
+ },
+ "chapters": [
+  [
+   0.0,
+   "اللغز والبداية"
+  ],
+  [
+   89.1,
+   "قيود الأسر والنسب"
+  ],
+  [
+   175.9,
+   "يوم داحس والغبراء"
+  ],
+  [
+   265.1,
+   "فارس عبس الأول"
+  ],
+  [
+   358.2,
+   "الشاعر الفيلسوف"
+  ],
+  [
+   436.6,
+   "الخاتمة والأثر"
+  ]
+ ]
 }
