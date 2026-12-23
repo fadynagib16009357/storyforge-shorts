@@ -309,6 +309,8 @@ def short(job, plan, k):
                  "Scene 1 is the hook: under 14 words, creates a question in 2 seconds")
     quiz = profiles.get(job["profile"]).get("short_quiz")
     every = profiles.get(job["profile"]).get("short_quiz_skip_every") or 0
+    if isinstance(quiz, list):  # several kinds of quiz Short: rotate them
+        quiz = quiz[k % len(quiz)] if quiz else None
     if quiz and not (every and k % every == every - 1):  # e.g. every=3: Shorts 1, 2, 4, 5 are quizzes, 3 and 6 are not
         hook_rule = "Scene 1 asks the quiz question straight away, under 12 words; change the picture every 2-3 seconds"
         about += f". Make it a quiz Short: {quiz}"

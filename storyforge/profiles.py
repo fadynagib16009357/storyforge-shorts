@@ -357,10 +357,18 @@ PROFILES = {
         # Shorts with no long lesson (Shorts packs): the same subscribe line (owner 2026-12-22)
         "solo_cta": 'subscribe, ending with exactly: "Subscribe and become a fluent English speaker."',
         # owner 2026-12-23: more quiz Shorts. Most Shorts are quizzes (every 3rd is a normal mini-lesson for variety)
-        "short_quiz": "three quick questions about everyday English expressions or words (what it means, or which "
-                      "sentence is correct), each with two short choices A and B and a one-second pause, the answer "
-                      "revealed right after each; then say exactly: \"Write in the comments how many you got right "
-                      "out of 3.\" and then the closing line",
+        # quiz Shorts alternate between these two kinds (owner 2026-12-23: level checks too)
+        "short_quiz": [
+            "three quick questions about everyday English expressions or words (what it means, or which sentence is "
+            "correct), each with two short choices A and B and a one-second pause, the answer revealed right after "
+            "each; then say exactly: \"Write in the comments how many you got right out of 3.\" and then the "
+            "closing line",
+            "a quick level check: three questions that get harder (one at A2, one at B1, one at B2, name the level "
+            "of each), each with two short choices A and B, the answer revealed right after each; then read the key "
+            "as plain sentences: \"If you got 1 or none right, your level is A2 or below. If you got 2 right, your level is B1. If you "
+            "got all 3 right, your level is B2 or higher.\" (only a quick guide) and say exactly: \"Write your "
+            "level in the comments.\" and then the closing line",
+        ],
         "short_quiz_skip_every": 3,
         # rotated by planner.pick_format so no two videos in a row share a shape
         "formats": {
@@ -375,6 +383,14 @@ PROFILES = {
                                 "the right answer with two more examples; recap all of them at the end, then say exactly: "
                                 "\"Write in the comments how many you got right out of 10.\" (use the real number of "
                                 "questions) before the closing line",
+            # owner 2026-12-23: level tests (A1, A2, B1, B2, C1)
+            "level_test": "an English level test: 15 questions in 5 rounds of 3 that get harder, round 1 at A1, then "
+                          "A2, B1, B2 and C1 (CEFR); name the level of each round as it starts; each question has three "
+                          "choices A, B, C, a pause to answer, then the right answer and a short reason; at the end "
+                          "read the score key as plain sentences: \"If you got 0 to 3 right, your level is A1. If you "
+                          "got 4 to 6 right, your level is A2.\" and so on (7-9: B1, 10-12: B2, 13-15: C1), and say it is "
+                          "only a quick guide, not an official test; then say exactly: \"Write your score and your "
+                          "level in the comments.\" before the closing line",
         },
         "playlists": ["Everyday English Phrases", "Common English Mistakes", "English Grammar Made Simple",
                       "Phrasal Verbs & Idioms", "English for Real Life", "Vocabulary Builder"],
