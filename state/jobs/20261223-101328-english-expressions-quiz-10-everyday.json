@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T10:13:28+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,23 @@
   "[2026-12-23T10:43:34+00:00] plan ready: 'English Expressions Quiz: 10 Everyday Phrases', 7 chapters, 75 scenes, 1310 words, 2 Shorts",
   "[2026-12-23T10:45:34+00:00] 64 images ready",
   "[2026-12-23T11:00:11+00:00] restored saved work files from the previous run",
-  "[2026-12-23T11:14:38+00:00] narration: 7.6 min at speed 1.00, 1310 timed words, voice en-US-AndrewNeural (chatterbox)"
+  "[2026-12-23T11:14:38+00:00] narration: 7.6 min at speed 1.00, 1310 timed words, voice en-US-AndrewNeural (chatterbox)",
+  "[2026-12-23T11:23:24+00:00] long video rendered in 464s: 1920x1080, 7.6 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "927560525"
+  "work": "927600233",
+  "long": {
+   "file": "20261223-101328-english-expressions-quiz-10-everyday-long.mp4",
+   "asset": "927598656",
+   "sha256": "a1b5baf8a015a5664f236c1c08dd50e8c26926605048b49eef91d74f5e900ae1",
+   "duration": 457.9
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T11:14:44+00:00",
+ "updated": "2026-12-23T11:23:30+00:00",
  "plan": {
   "title": "English Expressions Quiz: 10 Everyday Phrases",
   "logline": "Test your English with ten real-life expressions and learn how to use them naturally like a native speaker.",
@@ -1429,5 +1436,35 @@
    74
   ]
  },
- "tts_engine": "chatterbox"
+ "tts_engine": "chatterbox",
+ "chapters": [
+  [
+   0.0,
+   "The Daily Quiz"
+  ],
+  [
+   65.3,
+   "At the Coffee Shop"
+  ],
+  [
+   134.2,
+   "The Job Interview"
+  ],
+  [
+   188.5,
+   "Talking About Money"
+  ],
+  [
+   249.4,
+   "Handling Mistakes"
+  ],
+  [
+   328.5,
+   "Reviewing Your Score"
+  ],
+  [
+   409.8,
+   "Keep Practicing"
+  ]
+ ]
 }
