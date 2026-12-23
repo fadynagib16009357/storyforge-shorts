@@ -122,4 +122,4 @@ def test_arab_history_is_arabic_and_never_depicts_the_prophet():
     r = profiles.get("arab_history")["rules"]
     assert "NEVER depict the Prophet" in r and "ﷺ" in r
     p = profiles.get("arab_history")
-    assert "صلّوا على النبي" in p["open_line"] and "الاشتراك" in p["close_line"]  # owner 2026-12-23
+    assert "صلّوا على النبي" in p["open_line"] and "اشتراك" in p["close_line"] and "العامية المصرية" in p["ar_rule"]  # owner 2026-12-23

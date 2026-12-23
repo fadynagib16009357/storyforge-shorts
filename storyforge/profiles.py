@@ -220,8 +220,8 @@ PROFILES = {
   العرب"): heroes, poets and tribes of old Arabia (عنترة بن شداد، حاتم الطائي، امرؤ القيس، الزير سالم وحرب البسوس، داحس
   والغبراء، زرقاء اليمامة), famous Arab sayings and the stories behind them, and tales from Arab history.
 - The Prophet's battles: tell them with deep respect, following the well-known accounts of the Sira and the research
-  notes: say "النبي محمد صلى الله عليه وسلم" (in narration write
-  "صلى الله عليه وسلم" in full after his name every time, because the voice cannot read the ﷺ sign; ﷺ only in titles,
+  notes: say "النبي محمد صلى الله عليه وسلم" or "النبي عليه الصلاة والسلام" (in narration write
+  the blessing in full after his name every time, because the voice cannot read the ﷺ sign; ﷺ only in titles,
   descriptions and pinned comments), "رضي الله عنه" after a companion's name;
   never invent words, thoughts or dialogue for the Prophet or the companions, never joke about them, and say "تذكر كتب
   السيرة" when an event comes from the Sira. Battles at the level of plans, decisions, places and consequences.
@@ -237,8 +237,8 @@ PROFILES = {
   gatherings, "footsteps" for walking; about one scene in three gets an effect, not every scene. Calm desert music plays
   softly under the voice by itself.
 - STORYTELLING, not reading (owner 2026-12-23: "it sounds like someone reading, not someone telling a story"):
-  narrate like a حكواتي telling the story to listeners around a fire. Short spoken sentences of 6-14 words, one idea
-  each, simple فصحى (no rare or bookish words). Put the listener inside the scene ("تخيّل الصحراء في تلك الليلة..."),
+  narrate like a حكواتي telling the story to friends, in Egyptian colloquial (see the LANGUAGE rule). Short spoken
+  sentences of 6-14 words, one idea each, everyday words. Put the listener inside the scene ("تخيّل الصحراء في تلك الليلة..."),
   build suspense with questions and turns ("لكن..."، "وفجأة..."، "وهنا بدأت الحكاية الحقيقية."), tell what people
   did, decided and felt, then what happened next. Never a row of dates, numbers or names: at most one date per
   chapter. Every scene moves the story forward; recap nothing.
@@ -280,8 +280,20 @@ PROFILES = {
         "hook_example": "سقطت غرناطة دون معركة كبيرة.",
         "short_cta": 'watch the full video, ending with exactly: "الحكاية كاملة على القناة."',
         # owner 2026-12-23: every long video and Short starts and ends with these lines (added by planner._bookend)
-        "open_line": "صلّوا على النبي، صلى الله عليه وسلم.",
-        "close_line": "صلّوا على النبي، ولا تنسَوا الإعجاب والاشتراك، لتعرفوا قصصًا أكثر.",
+        "open_line": "صلّوا على النبي، عليه الصلاة والسلام.",
+        "close_line": "صلّوا على النبي، وماتنسوش تعملوا لايك واشتراك، عشان تعرفوا حكاوي أكتر.",
+        # owner 2026-12-23: VoiceTut is trained on Egyptian Arabic only; narration in فصحى came out slurred and read.
+        # The narration is now told in Egyptian colloquial, like a café storyteller.
+        "ar_rule": """LANGUAGE: the narration ("text" of every scene, in the long video and the Shorts) is spoken EGYPTIAN
+COLLOQUIAL Arabic (العامية المصرية), like a storyteller at a Cairo café telling the story to friends: "تخيّل يا سيدي...",
+"بص بقى..."، "وهنا بقى الحكاية قلبت"، "عارف حصل إيه؟". Natural Egyptian words and grammar (ده، دي، كان عايز، راح، مش،
+إزاي، ليه، عشان، دلوقتي), never فصحى sentence structure. Names, places, poetry lines and any Quran verse or hadith stay in
+their original wording (say "زي ما بيقول القرآن" / "زي ما قال الشاعر" before them). EVERYTHING else the viewer
+sees is Egyptian colloquial too (owner 2026-12-23: "خلي كله بالعامية المصرية"): titles, hook lines, screen hooks,
+thumbnail text, chapter titles, descriptions, hashtags and pinned comments ("إزاي عنترة اتحول من عبد لأشهر فارس
+عند العرب؟"). Keep the main names and keywords people search for (عنترة بن شداد، غزوة بدر) in every title. Keep JSON keys, "visual" descriptions (ENGLISH), "camera", "sfx", "delivery"
+and "beat" values in English. Write numbers as words. No English words inside the narration. Vowel marks only on a
+word the voice would clearly misread.""",
         "formats": {
             "documentary": "the full story in order, from the beginning to what it left behind",
             "investigation": "open with the mystery or question, test the explanations one by one, reveal the best answer",

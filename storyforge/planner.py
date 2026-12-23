@@ -30,7 +30,7 @@ def _system(job):
     if isinstance(job, dict) and lang.is_ar(job):
         text = text.replace("Plain, vivid spoken English", "Plain, vivid spoken language").replace(
             "the exact World English Bible wording", "the exact Smith & Van Dyke Arabic Bible wording")
-        text += "\n" + lang.AR_RULE
+        text += "\n" + (p.get("ar_rule") or lang.AR_RULE)  # a profile may ask for a dialect instead of فصحى
     return text
 
 
