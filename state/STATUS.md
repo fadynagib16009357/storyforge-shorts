@@ -1,8 +1,16 @@
 # StoryForge status
-Updated: 2026-12-23T08:19:32+00:00
+Updated: 2026-12-23T10:56:54+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
+- gemini:gemini-flash-latest paused until 2026-12-24T08:05:00+00:00 ({
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,)
+- gemini:gemini-3.8-flash paused until 2026-12-24T08:05:00+00:00 ({
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -15,6 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
+- **English Expressions Quiz: 10 everyday English expressions. For each one, show the expression in a sentence, ask the viewer what it means with 3 choices (A, B, C** — waiting · narrate · 45% — Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.
 - **Stop Saying 'I Think': 5 Better Ways to Express Your Opinion** — done · done · 100% — Finished
 - **Stop Making These 10 Common English Grammar Mistakes** — done · done · 100% — Finished — see the related-video step for each Short
 - **How the gym changes your brain: 5 changes (owner pick 2026-12-23)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Thu 14:00 UTC
@@ -22,9 +31,8 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Stop Saying 'Very': 10 Advanced Alternatives for Daily Conversation** — done · done · 100% — Finished
 - **50 Essential Phrasal Verbs for Daily English Conversations** — done · done · 100% — Finished — see the related-video step for each Short
 - **How the Thames Tunnel Conquered Underwater Mining Despite Repeated Catastrophic Floods** — done · done · 100% — Finished — see the related-video step for each Short
-- **Can AI + YouTube Make $1,000? Our Honest Numbers After a Month** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
 
 ## Last run log
 ```
-[2026-12-23T08:19:32+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-23T10:56:54+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
