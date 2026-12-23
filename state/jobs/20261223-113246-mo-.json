@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -33,10 +33,21 @@
   "[2026-12-23T13:06:18+00:00] restored saved work files from the previous run",
   "[2026-12-23T13:40:15+00:00] narration: 8.1 min at speed 0.90, 886 timed words, voice ar-VoiceTut-Mohammed (voicetut)",
   "[2026-12-23T13:45:15+00:00] restored saved work files from the previous run",
-  "[2026-12-23T13:53:52+00:00] long video rendered in 447s: 1920x1080, 8.1 min"
+  "[2026-12-23T13:53:52+00:00] long video rendered in 447s: 1920x1080, 8.1 min",
+  "[2026-12-23T13:54:00+00:00] thumbnail ready",
+  "[2026-12-23T14:01:52+00:00] Short 1 rendered: 42.4s — كيف حَرَّر عنترة بن شداد قبيلته بسيفه؟"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261223-113246-mo--short1.mp4",
+    "asset": "928363960",
+    "sha256": "20d16c2482650c3dbb096c00445392044874ed1df10aaa97ebe1df52d72cb4b1",
+    "n": 1,
+    "duration": 42.4,
+    "title": "كيف حَرَّر عنترة بن شداد قبيلته بسيفه؟"
+   }
+  ],
   "work": "928326464",
   "long": {
    "file": "20261223-113246-mo--long.mp4",
@@ -49,7 +60,7 @@
   "shorts": []
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-23T13:53:58+00:00",
+ "updated": "2026-12-23T14:01:52+00:00",
  "plan": {
   "title": "عنترة بن شداد: من عبد إلى فارس العرب",
   "logline": "قصة تحول عنترة بن شداد من العبودية إلى زعامة قبيلة عبس بحد السيف وشعر الحكمة، وكيف خلد التاريخ ذكره.",
@@ -1213,5 +1224,6 @@
    436.6,
    "الخاتمة والأثر"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261223-113246-mo-/thumb.jpg"
 }
