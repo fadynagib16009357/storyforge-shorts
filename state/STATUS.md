@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-23T16:15:59+00:00
+Updated: 2026-12-23T17:04:10+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -24,15 +24,15 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 ## Topic jobs (long video + Shorts)
 
 - **auto** — queued · plan · 0% — Waiting to start
-- **What Is Your English Level? A1, A2, B1, B2 or C1 - Take This Quick Test. 15 questions in 5 rounds that get harder (A1, A2, B1, B2, C1). At the end: If you got 0** — queued · plan · 0% — Waiting to start
+- **What Is Your English Level? A1, A2, B1, B2 or C1 - Take This Quick Test. 15 questions in 5 rounds that get harder (A1, A2, B1, B2, C1). At the end: If you got 0** — waiting · shorts · 73% — Paused: not enough time left in this run for Short 1. Continues automatically in the next run.
 - **غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية** — cancelled · narrate · 45% — Cancelled by you
 - **عنترة بن شداد: من عبد إلى فارس العرب** — done · done · 100% — Finished — see the related-video step for each Short
-- **English Expressions Quiz: 10 everyday English expressions. For each one, show the expression in a sentence, ask the viewer what it means with 3 choices (A, B, C** — waiting · verify · 97% — YouTube is still processing 3 video(s)
+- **English Expressions Quiz: 10 everyday English expressions. For each one, show the expression in a sentence, ask the viewer what it means with 3 choices (A, B, C** — done · done · 100% — Finished — see the related-video step for each Short
 - **Stop Saying 'I Think': 5 Better Ways to Express Your Opinion** — done · done · 100% — Finished
 - **Stop Making These 10 Common English Grammar Mistakes** — done · done · 100% — Finished — see the related-video step for each Short
 - **How the gym changes your brain: 5 changes (owner pick 2026-12-23)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Thu 14:00 UTC
 
 ## Last run log
 ```
-[2026-12-23T16:15:59+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-23T17:04:10+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```

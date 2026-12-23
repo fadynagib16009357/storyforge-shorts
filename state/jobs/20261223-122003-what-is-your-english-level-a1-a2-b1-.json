@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T12:20:03+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "status": "waiting",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Paused: not enough time left in this run for Short 1. Continues automatically in the next run.",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,11 +30,12 @@
   "[2026-12-23T16:27:20+00:00] plan ready: 'What is your English level? A1 to C1 quick test', 8 chapters, 80 scenes, 1283 words, 2 Shorts",
   "[2026-12-23T16:31:37+00:00] 71 images ready",
   "[2026-12-23T16:52:06+00:00] narration: 8.2 min at speed 1.00, 1283 timed words, voice en-US-AndrewNeural (chatterbox)",
-  "[2026-12-23T17:03:55+00:00] long video rendered in 573s: 1920x1080, 8.2 min"
+  "[2026-12-23T17:03:55+00:00] long video rendered in 573s: 1920x1080, 8.2 min",
+  "[2026-12-23T17:04:04+00:00] thumbnail ready"
  ],
  "assets": {
   "shorts": [],
-  "work": "929295294",
+  "work": "929296159",
   "long": {
    "file": "20261223-122003-what-is-your-english-level-a1-a2-b1--long.mp4",
    "asset": "929292949",
@@ -45,7 +46,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T17:04:02+00:00",
+ "updated": "2026-12-23T17:04:10+00:00",
  "plan": {
   "title": "What Is Your English Level? A1 to C1 Quick Test",
   "logline": "Test your English level across five difficulty rounds and discover your true CEFR grade from A1 to C1.",
@@ -1637,5 +1638,6 @@
    455.5,
    "Your Next Big Step"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261223-122003-what-is-your-english-level-a1-a2-b1-/thumb.jpg"
 }
