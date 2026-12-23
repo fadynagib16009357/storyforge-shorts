@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T12:20:03+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -44,7 +44,9 @@
   "[2026-12-23T18:51:49+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MhhQ5glrU-o/edit → 'Related video' → choose “What is your English level? A1 to C1 quick test” (https://youtu.be/lemV9pELMpM) → Save.",
   "[2026-12-23T18:51:54+00:00] Short 2 uploaded: https://youtube.com/shorts/0umlMv-K3yw (public). Related video: manual_required",
   "[2026-12-23T18:51:54+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0umlMv-K3yw/edit → 'Related video' → choose “What is your English level? A1 to C1 quick test” (https://youtu.be/lemV9pELMpM) → Save.",
-  "[2026-12-23T18:55:00+00:00] restored saved work files from the previous run"
+  "[2026-12-23T18:55:00+00:00] restored saved work files from the previous run",
+  "[2026-12-23T18:55:26+00:00] publishing verified: lemV9pELMpM=public, MhhQ5glrU-o=public, 0umlMv-K3yw=public",
+  "[2026-12-23T18:55:27+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -89,9 +91,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MhhQ5glrU-o/edit → 'Related video' → choose “What is your English level? A1 to C1 quick test” (https://youtu.be/lemV9pELMpM) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -107,9 +109,9 @@
      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0umlMv-K3yw/edit → 'Related video' → choose “What is your English level? A1 to C1 quick test” (https://youtu.be/lemV9pELMpM) → Save.",
      "doc": "https://support.google.com/youtube/answer/14075157"
     },
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -119,11 +121,11 @@
    "requested": "public",
    "uploaded_at": "2026-12-23T18:51:43+00:00",
    "thumbnail": "set",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-23T18:55:00+00:00",
+ "updated": "2026-12-23T18:55:27+00:00",
  "plan": {
   "title": "What Is Your English Level? A1 to C1 Quick Test",
   "logline": "Test your English level across five difficulty rounds and discover your true CEFR grade from A1 to C1.",
@@ -1780,5 +1782,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
