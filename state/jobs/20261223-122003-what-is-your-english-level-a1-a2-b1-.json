@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T12:20:03+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MhhQ5glrU-o/edit → 'Related video' → choose “What is your English level? A1 to C1 quick test” (https://youtu.be/lemV9pELMpM) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0umlMv-K3yw/edit → 'Related video' → choose “What is your English level? A1 to C1 quick test” (https://youtu.be/lemV9pELMpM) → Save."
+ ],
  "log": [
   "[2026-12-23T12:20:03+00:00] job created for bible-chronicles: What Is Your English Level? A1, A2, B1, B2 or C1 - Take This Quick Test. 15 questions in 5 rounds that get harder (A1, A2, B1, B2, C1). At the end: If you got 0 (english_lessons, 10 long min, 2 Shorts, publish=public)",
   "[2026-12-23T16:27:20+00:00] plan ready: 'What is your English level? A1 to C1 quick test', 8 chapters, 80 scenes, 1283 words, 2 Shorts",
@@ -34,7 +37,13 @@
   "[2026-12-23T17:04:04+00:00] thumbnail ready",
   "[2026-12-23T18:43:18+00:00] restored saved work files from the previous run",
   "[2026-12-23T18:47:00+00:00] Short 1 rendered: 35.4s — Stop Saying This Past Tense Mistake!",
-  "[2026-12-23T18:51:26+00:00] Short 2 rendered: 50.0s — Quick English Level Quiz: A2 to B2 in 30 Sec"
+  "[2026-12-23T18:51:26+00:00] Short 2 rendered: 50.0s — Quick English Level Quiz: A2 to B2 in 30 Sec",
+  "[2026-12-23T18:51:36+00:00] quality checks passed",
+  "[2026-12-23T18:51:43+00:00] long video uploaded: https://youtu.be/lemV9pELMpM (public)",
+  "[2026-12-23T18:51:49+00:00] Short 1 uploaded: https://youtube.com/shorts/MhhQ5glrU-o (public). Related video: manual_required",
+  "[2026-12-23T18:51:49+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MhhQ5glrU-o/edit → 'Related video' → choose “What is your English level? A1 to C1 quick test” (https://youtu.be/lemV9pELMpM) → Save.",
+  "[2026-12-23T18:51:54+00:00] Short 2 uploaded: https://youtube.com/shorts/0umlMv-K3yw (public). Related video: manual_required",
+  "[2026-12-23T18:51:54+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0umlMv-K3yw/edit → 'Related video' → choose “What is your English level? A1 to C1 quick test” (https://youtu.be/lemV9pELMpM) → Save."
  ],
  "assets": {
   "shorts": [
@@ -55,7 +64,7 @@
     "title": "Quick English Level Quiz: A2 to B2 in 30 Sec"
    }
   ],
-  "work": "929296159",
+  "work": "929819246",
   "long": {
    "file": "20261223-122003-what-is-your-english-level-a1-a2-b1--long.mp4",
    "asset": "929292949",
@@ -64,9 +73,56 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "MhhQ5glrU-o",
+    "url": "https://youtube.com/shorts/MhhQ5glrU-o",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T18:51:49+00:00",
+    "title": "Stop Saying This Past Tense Mistake!",
+    "related": {
+     "status": "manual_required",
+     "short_id": "MhhQ5glrU-o",
+     "long_id": "lemV9pELMpM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MhhQ5glrU-o/edit → 'Related video' → choose “What is your English level? A1 to C1 quick test” (https://youtu.be/lemV9pELMpM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "0umlMv-K3yw",
+    "url": "https://youtube.com/shorts/0umlMv-K3yw",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T18:51:54+00:00",
+    "title": "Quick English Level Quiz: A2 to B2 in 30 Sec",
+    "related": {
+     "status": "manual_required",
+     "short_id": "0umlMv-K3yw",
+     "long_id": "lemV9pELMpM",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/0umlMv-K3yw/edit → 'Related video' → choose “What is your English level? A1 to C1 quick test” (https://youtu.be/lemV9pELMpM) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "lemV9pELMpM",
+   "url": "https://youtu.be/lemV9pELMpM",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-23T18:51:43+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-23T18:51:26+00:00",
+ "updated": "2026-12-23T18:51:54+00:00",
  "plan": {
   "title": "What Is Your English Level? A1 to C1 Quick Test",
   "logline": "Test your English level across five difficulty rounds and discover your true CEFR grade from A1 to C1.",
@@ -1659,5 +1715,69 @@
    "Your Next Big Step"
   ]
  ],
- "thumb_path": "state/jobs/20261223-122003-what-is-your-english-level-a1-a2-b1-/thumb.jpg"
+ "thumb_path": "state/jobs/20261223-122003-what-is-your-english-level-a1-a2-b1-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-23T18:51:34+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261223-122003-what-is-your-english-level-a1-a2-b1--long.mp4",
+   "title": "What is your English level? A1 to C1 quick test",
+   "description": "Test your English level across five difficulty rounds and discover your true CEFR grade from A1 to C1. Answer fifteen questions designed to challenge every stage of your language learning journey.\n\nChapters\n00:00 Finding Your True Level\n00:57 Round One: A1 Basics\n02:07 Round Two: A2 Elementary\n03:12 Round Three: B1 Intermediate\n04:33 Round Four: B2 Upper-Intermediate\n05:31 Round Five: C1 Advanced\n06:45 Calculate Your Score\n07:35 Your Next Big Step\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\n#EnglishLevelTest #LearnEnglish #CEFRLevels",
+   "tags": "english level test, cefr english levels, a1 a2 b1 b2 c1 test, test your english, english proficiency test, improve your english, english grammar quiz, english vocabulary test, learn english, english lesson, english vocabulary, english grammar, speak english, esl, english phrases, english for beginners",
+   "thumbnail": "state/jobs/20261223-122003-what-is-your-english-level-a1-a2-b1-/thumb.jpg",
+   "titles": [
+    "What is your English level? A1 to C1 quick test",
+    "Test your English level from beginner to advanced",
+    "Discover your English CEFR level with this quick test"
+   ],
+   "pinned_comment": "What level did you get on the test today? Let us know your score in the comments below!",
+   "playlist": "English Grammar Made Simple"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261223-122003-what-is-your-english-level-a1-a2-b1--short1.mp4",
+    "title": "Stop Saying This Past Tense Mistake!",
+    "description": "Stop saying I go to the store yesterday!\n\n▶ Full video: What is your English level? A1 to C1 quick test\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #EnglishQuiz #LearnEnglish #EnglishGrammar",
+    "titles": [
+     "Stop Saying This Past Tense Mistake!",
+     "A1 vs B1 English Past Tense Quiz",
+     "Are You Making This Simple English Mistake?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What is your English level? A1 to C1 quick test”."
+   },
+   {
+    "n": 2,
+    "file": "20261223-122003-what-is-your-english-level-a1-a2-b1--short2.mp4",
+    "title": "Quick English Level Quiz: A2 to B2 in 30 Sec",
+    "description": "Can you answer three quick English questions and know your level?\n\n▶ Full video: What is your English level? A1 to C1 quick test\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #EnglishQuiz #LearnEnglish #CEFR",
+    "titles": [
+     "Quick English Level Quiz: A2 to B2 in 30 Sec",
+     "Test Your English Level Fast – 3 Questions",
+     "Find Out If You're B1 or B2 in Seconds"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “What is your English level? A1 to C1 quick test”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
