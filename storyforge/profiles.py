@@ -356,6 +356,11 @@ PROFILES = {
         "short_cta": 'watch the full lesson and subscribe, ending with exactly: "Full lesson on the channel. Subscribe and become a fluent English speaker."',
         # Shorts with no long lesson (Shorts packs): the same subscribe line (owner 2026-12-22)
         "solo_cta": 'subscribe, ending with exactly: "Subscribe and become a fluent English speaker."',
+        # owner 2026-12-23: more quiz Shorts. Most Shorts are quizzes (every 3rd is a normal mini-lesson for variety)
+        "short_quiz": "ask the viewer one question about an everyday English expression or word (what it means, or "
+                      "which sentence is correct) with three choices A, B and C, tell them to pause and comment their "
+                      "answer, then reveal the right answer and why with one more example, then the closing line",
+        "short_quiz_skip_every": 3,
         # rotated by planner.pick_format so no two videos in a row share a shape
         "formats": {
             "phrases": "10-15 useful words or phrases on one theme, each with meaning and two example sentences",

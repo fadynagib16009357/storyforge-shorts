@@ -307,6 +307,11 @@ def short(job, plan, k):
     hook_rule = (f"Scene 1 is the most surprising fact or twist of the story, stated straight away (e.g. '{example}'), "
                  "under 12 words; change the picture every 2-3 seconds" if quick else
                  "Scene 1 is the hook: under 14 words, creates a question in 2 seconds")
+    quiz = profiles.get(job["profile"]).get("short_quiz")
+    every = profiles.get(job["profile"]).get("short_quiz_skip_every") or 0
+    if quiz and not (every and k % every == every - 1):  # e.g. every=3: Shorts 1, 2, 4, 5 are quizzes, 3 and 6 are not
+        hook_rule = "Scene 1 asks the quiz question straight away, under 12 words; change the picture every 2-3 seconds"
+        about += f". Make it a quiz Short: {quiz}"
     prompt = f"""Write a standalone YouTube Short (vertical, {secs} seconds) {about}.
 Its focus: {idea.get('angle')}. Suggested hook idea: {idea.get('hook', '')}
 It must NOT overlap with the other Shorts: {json.dumps(others, ensure_ascii=False)}
