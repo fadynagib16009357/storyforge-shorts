@@ -18,12 +18,12 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
- "status": "running",
+ "status": "failed",
  "stage": "plan",
  "progress": 2,
- "detail": "'plan' failed; retrying in the next run",
+ "detail": "Stopped at 'plan': no valid Shorts scripts. Fix the cause and press Retry.",
  "attempts": {
-  "plan": 2
+  "plan": 3
  },
  "errors": [
   {
@@ -50,6 +50,11 @@
    "at": "2026-12-23T00:41:29+00:00",
    "stage": "plan",
    "message": "plan failed (attempt 2/3): QualityRejected('no valid Shorts scripts')"
+  },
+  {
+   "at": "2026-12-23T00:44:12+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 3/3): QualityRejected('no valid Shorts scripts')"
   }
  ],
  "warnings": [],
@@ -61,7 +66,8 @@
   "[2026-12-23T00:04:40+00:00] plan failed (attempt 3/3): TypeError(\"unhashable type: 'dict'\")",
   "[2026-12-23T00:38:02+00:00] retry requested at stage plan",
   "[2026-12-23T00:38:14+00:00] plan failed (attempt 1/3): QualityRejected('no valid Shorts scripts')",
-  "[2026-12-23T00:41:29+00:00] plan failed (attempt 2/3): QualityRejected('no valid Shorts scripts')"
+  "[2026-12-23T00:41:29+00:00] plan failed (attempt 2/3): QualityRejected('no valid Shorts scripts')",
+  "[2026-12-23T00:44:12+00:00] plan failed (attempt 3/3): QualityRejected('no valid Shorts scripts')"
  ],
  "assets": {
   "shorts": []
@@ -69,7 +75,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T00:44:01+00:00",
+ "updated": "2026-12-23T00:44:12+00:00",
  "topic_auto": true,
  "plan_steps": {
   "research": {

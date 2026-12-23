@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
- "status": "waiting",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 3 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -44,7 +44,10 @@
   "[2026-12-23T00:35:24+00:00] Short 1 uploaded: https://youtube.com/shorts/782BT-sZ1Ik (public). Related video: manual_required",
   "[2026-12-23T00:35:24+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/782BT-sZ1Ik/edit → 'Related video' → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress” (https://youtu.be/ZF4E_YRGsfI) → Save.",
   "[2026-12-23T00:35:27+00:00] Short 2 uploaded: https://youtube.com/shorts/shUxz8cyZws (public). Related video: manual_required",
-  "[2026-12-23T00:35:27+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/shUxz8cyZws/edit → 'Related video' → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress” (https://youtu.be/ZF4E_YRGsfI) → Save."
+  "[2026-12-23T00:35:27+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/shUxz8cyZws/edit → 'Related video' → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress” (https://youtu.be/ZF4E_YRGsfI) → Save.",
+  "[2026-12-23T00:44:13+00:00] restored saved work files from the previous run",
+  "[2026-12-23T00:44:17+00:00] publishing verified: ZF4E_YRGsfI=public, 782BT-sZ1Ik=public, shUxz8cyZws=public",
+  "[2026-12-23T00:44:17+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -92,9 +95,9 @@
     "playlist": "Myths Busted",
     "comment_id": "UgxAOZEkKE90Le4aM0p4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
-    "views": 0,
-    "is_short": false
+    "upload_status": "processed",
+    "views": 4,
+    "is_short": true
    },
    {
     "n": 2,
@@ -113,9 +116,9 @@
     "playlist": "Myths Busted",
     "comment_id": "UgxdBbixEhI0gXPqJIF4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -129,11 +132,11 @@
    "comment_id": "Ugyrgua-cWPTg76qRcp4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
- "updated": "2026-12-23T00:35:28+00:00",
+ "updated": "2026-12-23T00:44:17+00:00",
  "plan": {
   "title": "THESE 5 Gym Mistakes Quietly Stop Your Progress",
   "logline": "Two guys, same gym, same hours, a year later only one has changed. Five quiet mistakes that stall progress and how to fix each.",
@@ -1231,5 +1234,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }

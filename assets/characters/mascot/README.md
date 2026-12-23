@@ -150,6 +150,13 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 | skinny-before-after-wide.jpg | before and after side by side, 16:9, empty left side (thumbnail) (drawn with code) | body shape, muscle and food topics |
 
 <!-- new pictures are added below by storyforge/mascot.py -->
+| two-mascots-couch-vs-squat.jpg | two skinny mascots side by side: the left one slumped on a plain couch looking stressed with a small dark storm cloud ab | made automatically, 2026-12-23 |
+| skinny-brain-glowing.jpg | skinny build standing in profile, his brain drawn glowing bright green inside his head, small sparkles around the head,  | made automatically, 2026-12-23 |
+| brain-green-sprouts.jpg | a simple cartoon brain in the same flat orange mascot art style, small green plant sprouts growing on top of it, soft gl | made automatically, 2026-12-23 |
+| skinny-stressed-desk-cloud.jpg | skinny build sitting at a plain desk holding his head in both hands, a small dark storm cloud above him, side view, no t | made automatically, 2026-12-23 |
+| skinny-calm-after-workout.jpg | skinny build sitting cross-legged on the floor after a workout, eyes closed, calm smile, relaxed shoulders, a towel arou | made automatically, 2026-12-23 |
+| muscular-walking-brain-glow.jpg | very muscular build walking briskly, his brain drawn glowing bright green inside his head, side view, no text | made automatically, 2026-12-23 |
+
 | two-mascots-one-year-later.jpg | two mascots standing side by side, front view: the left one now very muscular and proud, the right one still skinny and  | made automatically, 2026-12-23 |
 | skinny-same-dumbbell-bored.jpg | skinny build curling the same small light dumbbell with a bored face, a few cobwebs on the dumbbell, side view, no text  | made automatically, 2026-12-23 |
 | skinny-half-squat-wrong.jpg | skinny build doing a very shallow quarter squat, knees barely bent, a big red X next to him, side view, no text | made automatically, 2026-12-23 |

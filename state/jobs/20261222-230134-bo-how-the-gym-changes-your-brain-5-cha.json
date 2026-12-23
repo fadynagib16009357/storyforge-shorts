@@ -18,21 +18,1079 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
- "status": "queued",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "status": "running",
+ "stage": "images",
+ "progress": 15,
+ "detail": "Generating images",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-22T23:01:34+00:00] job created for body-decoded: How the gym changes your brain: 5 changes (owner pick 2026-12-23) (fitness, 5 long min, 2 Shorts, publish=auto)"
+  "[2026-12-22T23:01:34+00:00] job created for body-decoded: How the gym changes your brain: 5 changes (owner pick 2026-12-23) (fitness, 5 long min, 2 Shorts, publish=auto)",
+  "[2026-12-23T00:44:17+00:00] using the hand-written production plan 'THESE 5 Brain Changes Start When You Lift Weights' (seed)",
+  "[2026-12-23T00:44:17+00:00] plan ready: 'THESE 5 Brain Changes Start When You Lift Weights', 7 chapters, 47 scenes, 760 words, 2 Shorts",
+  "[2026-12-23T00:45:37+00:00] 6 new mascot picture(s) drawn and added to the library ($0.24): two-mascots-couch-vs-squat.jpg, skinny-brain-glowing.jpg, brain-green-sprouts.jpg, skinny-stressed-desk-cloud.jpg, skinny-calm-after-workout.jpg, muscular-walking-brain-glow.jpg"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "924845806"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T23:01:34+00:00"
+ "updated": "2026-12-23T00:45:37+00:00",
+ "plan": {
+  "title": "THESE 5 Brain Changes Start When You Lift Weights",
+  "logline": "Lifting doesn't only change your muscles. Five changes in your brain, from the first workout to a memory center that can grow.",
+  "source": "Szuhany 2015; Gordon 2018; Noetel 2024; Gordon 2017; PeerJ 2018; Erickson 2011",
+  "style_extra": "",
+  "visual_style": "mascot",
+  "living": true,
+  "fast_cuts": true,
+  "characters": [
+   {
+    "id": "skinny",
+    "name": "The skinny mascot",
+    "look": "thin skinny build, bald orange-skinned cartoon character with a dark navy visor with two white dots over the eyes, a black heartbeat line on the chest, plain navy shorts, barefoot, flat cartoon style with thick dark outlines"
+   },
+   {
+    "id": "muscular",
+    "name": "The muscular mascot",
+    "look": "very muscular build, bald orange-skinned cartoon character with a dark navy visor with two white dots over the eyes, a black heartbeat line on the chest, plain navy shorts, barefoot, flat cartoon style with thick dark outlines"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "Same week, different brain",
+    "scenes": [
+     {
+      "text": "Two guys. Same job. Same terrible week. One goes to the gym after work. The other goes home to the couch.",
+      "visual": "the mascot, two mascots couch vs squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/two-mascots-couch-vs-squat.jpg",
+      "new_image": "two skinny mascots side by side: the left one slumped on a plain couch looking stressed with a small dark storm cloud above his head, the right one doing a bodyweight squat with a calm smile, side view, no text"
+     },
+     {
+      "text": "Months later, one handles stress better, sleeps better, thinks clearer. Why?",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg"
+     },
+     {
+      "text": "Lifting changes your brain. Five ways. Number five changes its actual size.",
+      "visual": "the mascot, skinny brain glowing",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-brain-glowing.jpg",
+      "new_image": "skinny build standing in profile, his brain drawn glowing bright green inside his head, small sparkles around the head, side view, no text"
+     }
+    ]
+   },
+   {
+    "title": "Change 1: Your brain gets fertilizer",
+    "scenes": [
+     {
+      "text": "Change one. Your brain gets fertilizer, starting with your very first workout.",
+      "visual": "the mascot, brain green sprouts",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/brain-green-sprouts.jpg",
+      "new_image": "a simple cartoon brain in the same flat orange mascot art style, small green plant sprouts growing on top of it, soft glow, plain dark background, no text"
+     },
+     {
+      "text": "When you train, your body releases a protein called BDNF. Think of it as fertilizer for brain cells.",
+      "visual": "the mascot, skinny brain glowing",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-brain-glowing.jpg",
+      "new_image": "skinny build standing in profile, his brain drawn glowing bright green inside his head, small sparkles around the head, side view, no text"
+     },
+     {
+      "text": "It helps brain cells grow, connect, and learn. And it is found in high amounts in your brain and nerves.",
+      "visual": "the mascot, brain green sprouts",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/brain-green-sprouts.jpg",
+      "new_image": "a simple cartoon brain in the same flat orange mascot art style, small green plant sprouts growing on top of it, soft glow, plain dark background, no text"
+     },
+     {
+      "text": "When researchers pooled twenty-nine studies, they found BDNF goes up after a single session of exercise.",
+      "visual": "the mascot, skinny bodyweight squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-bodyweight-squat.jpg"
+     },
+     {
+      "text": "And people who kept training saw an even bigger rise after each session. Your brain gets better at answering the workout.",
+      "visual": "the mascot, skinny calendar checkmarks",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-calendar-checkmarks.jpg"
+     },
+     {
+      "text": "How to use it: you don't need a perfect plan. One real session today already counts.",
+      "visual": "the mascot, skinny goblet squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-goblet-squat.jpg"
+     },
+     {
+      "text": "The common mistake? Waiting to feel motivated first. Motivation usually shows up after you start, not before.",
+      "visual": "the mascot, skinny couch phone",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "static",
+      "image_file": "assets/characters/mascot/skinny-couch-phone.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Change 2: Low moods lose their grip",
+    "scenes": [
+     {
+      "text": "Change two. Low moods start to lose their grip.",
+      "visual": "the mascot, skinny stressed desk cloud",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "drone",
+      "image_file": "assets/characters/mascot/skinny-stressed-desk-cloud.jpg",
+      "new_image": "skinny build sitting at a plain desk holding his head in both hands, a small dark storm cloud above him, side view, no text on the screen"
+     },
+     {
+      "text": "Scientists looked at thirty-three trials with nearly two thousand people who did strength training.",
+      "visual": "the mascot, skinny dumbbell row",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-dumbbell-row.jpg"
+     },
+     {
+      "text": "Lifting was linked to a clear drop in symptoms of depression. Not a tiny one. A moderate, real drop.",
+      "visual": "the mascot, skinny calm after workout",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-calm-after-workout.jpg",
+      "new_image": "skinny build sitting cross-legged on the floor after a workout, eyes closed, calm smile, relaxed shoulders, a towel around his neck, front view, no text"
+     },
+     {
+      "text": "And here's the surprise. It didn't depend on how much training people were given.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg"
+     },
+     {
+      "text": "You don't need marathon sessions. A simple routine, done regularly, was enough to matter.",
+      "visual": "the mascot, skinny calendar checkmarks",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-calendar-checkmarks.jpg"
+     },
+     {
+      "text": "A huge newer review agrees. Over two hundred trials found walking, jogging, yoga and strength training work best for low mood.",
+      "visual": "the mascot, skinny jogging easy",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-jogging-easy.jpg"
+     },
+     {
+      "text": "And the effects grew with intensity. The harder people trained, within reason, the more it helped.",
+      "visual": "the mascot, skinny gasping hands on knees",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/skinny-gasping-hands-on-knees.jpg"
+     },
+     {
+      "text": "Strength training also had one more advantage. People were more likely to stick with it.",
+      "visual": "the mascot, skinny pushup top a",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-pushup-top-a.jpg"
+     },
+     {
+      "text": "One honest line here. Training can help a lot, but it's not a replacement for real help if you're struggling. Use both.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Change 3: Stress hits softer",
+    "scenes": [
+     {
+      "text": "Change three. Stress starts hitting softer.",
+      "visual": "the mascot, skinny stressed desk cloud",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/skinny-stressed-desk-cloud.jpg",
+      "new_image": "skinny build sitting at a plain desk holding his head in both hands, a small dark storm cloud above him, side view, no text on the screen"
+     },
+     {
+      "text": "Researchers combined trials on lifting and anxiety. Strength training significantly reduced anxiety symptoms.",
+      "visual": "the mascot, skinny goblet squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-goblet-squat.jpg"
+     },
+     {
+      "text": "It worked in people who were ill, and it worked even better in healthy people. That's probably you.",
+      "visual": "the mascot, skinny calm after workout",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-calm-after-workout.jpg",
+      "new_image": "skinny build sitting cross-legged on the floor after a workout, eyes closed, calm smile, relaxed shoulders, a towel around his neck, front view, no text"
+     },
+     {
+      "text": "And it didn't matter much how the program was built. Different routines, similar calm.",
+      "visual": "the mascot, skinny plank",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-plank.jpg"
+     },
+     {
+      "text": "Why does it feel this way? Your heart pounds, you breathe hard, you sweat, and nothing bad happens.",
+      "visual": "the mascot, skinny gasping hands on knees",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/skinny-gasping-hands-on-knees.jpg"
+     },
+     {
+      "text": "Your brain gets practice at feeling those signals and staying in control. Then a stressful email feels a little smaller.",
+      "visual": "the mascot, skinny slouched desk",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-slouched-desk.jpg"
+     },
+     {
+      "text": "The mistake: skipping the gym on your most stressful days. Those are the days a short session helps the most.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Change 4: You sleep deeper",
+    "scenes": [
+     {
+      "text": "Change four is the one most people never connect to the gym. Your sleep.",
+      "visual": "the mascot, skinny awake in bed night",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "wind",
+      "image_file": "assets/characters/mascot/skinny-awake-in-bed-night.jpg"
+     },
+     {
+      "text": "Researchers pulled together nine studies of people with insomnia, more than five hundred of them.",
+      "visual": "the mascot, skinny awake in bed night",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-awake-in-bed-night.jpg"
+     },
+     {
+      "text": "Exercise improved their sleep quality, and it eased how severe their insomnia felt.",
+      "visual": "the mascot, skinny sleeping",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-sleeping.jpg"
+     },
+     {
+      "text": "The evidence is still young, so think of it as a strong hint, not a promise.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg"
+     },
+     {
+      "text": "But here's why it matters for your brain. Better sleep feeds better mood, better focus, and better training tomorrow.",
+      "visual": "the mascot, skinny brain glowing",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-brain-glowing.jpg",
+      "new_image": "skinny build standing in profile, his brain drawn glowing bright green inside his head, small sparkles around the head, side view, no text"
+     },
+     {
+      "text": "It's a loop. Train, sleep better, feel better, train better. The guy on the couch is stuck in the opposite loop.",
+      "visual": "the mascot, two mascots couch vs squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/two-mascots-couch-vs-squat.jpg",
+      "new_image": "two skinny mascots side by side: the left one slumped on a plain couch looking stressed with a small dark storm cloud above his head, the right one doing a bodyweight squat with a calm smile, side view, no text"
+     },
+     {
+      "text": "The mistake: scrolling your phone in bed after training. Give your brain the quiet it earned.",
+      "visual": "the mascot, skinny couch phone",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "phone",
+      "image_file": "assets/characters/mascot/skinny-couch-phone.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Change 5: Your memory center grows",
+    "scenes": [
+     {
+      "text": "And change five. Part of your brain can actually get bigger.",
+      "visual": "the mascot, muscular walking brain glow",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/muscular-walking-brain-glow.jpg",
+      "new_image": "very muscular build walking briskly, his brain drawn glowing bright green inside his head, side view, no text"
+     },
+     {
+      "text": "It's called the hippocampus. It's your memory center, and it usually shrinks a little every year as you age.",
+      "visual": "the mascot, skinny brain glowing",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-brain-glowing.jpg",
+      "new_image": "skinny build standing in profile, his brain drawn glowing bright green inside his head, small sparkles around the head, side view, no text"
+     },
+     {
+      "text": "In one study, a hundred and twenty older adults were split up. Half walked briskly three days a week. Half only stretched.",
+      "visual": "the mascot, skinny brisk walking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "footsteps",
+      "image_file": "assets/characters/mascot/skinny-brisk-walking.jpg"
+     },
+     {
+      "text": "After a year, the walkers' hippocampus grew by about two percent.",
+      "visual": "the mascot, muscular walking brain glow",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-walking-brain-glow.jpg",
+      "new_image": "very muscular build walking briskly, his brain drawn glowing bright green inside his head, side view, no text"
+     },
+     {
+      "text": "The stretchers' shrank by more than one percent. The researchers said the walking turned back one to two years of brain aging.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg"
+     },
+     {
+      "text": "Honest catch: that was walking, not lifting, and their memory tests didn't beat the stretch group overall.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg"
+     },
+     {
+      "text": "But the people whose memory center grew the most were the ones whose memory improved. So don't only lift. Walk too.",
+      "visual": "the mascot, skinny jogging easy",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "footsteps",
+      "image_file": "assets/characters/mascot/skinny-jogging-easy.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Your brain plan",
+    "scenes": [
+     {
+      "text": "So here's the simple brain plan. Lift two or three times a week. Simple moves, done with real effort.",
+      "visual": "the mascot, skinny goblet squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-goblet-squat.jpg"
+     },
+     {
+      "text": "Add brisk walks on the other days. And protect your sleep like it's part of the program. Because it is.",
+      "visual": "the mascot, skinny brisk walking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "footsteps",
+      "image_file": "assets/characters/mascot/skinny-brisk-walking.jpg"
+     },
+     {
+      "text": "Results depend on the person: your training history, nutrition, intensity, genetics, sleep and recovery all play a part.",
+      "visual": "the mascot, skinny calendar checkmarks",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-calendar-checkmarks.jpg"
+     },
+     {
+      "text": "Now remember those two guys. Same job. Same terrible week.",
+      "visual": "the mascot, two mascots couch vs squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/two-mascots-couch-vs-squat.jpg",
+      "new_image": "two skinny mascots side by side: the left one slumped on a plain couch looking stressed with a small dark storm cloud above his head, the right one doing a bodyweight squat with a calm smile, side view, no text"
+     },
+     {
+      "text": "The difference wasn't willpower or luck. One of them gave his brain fertilizer, calm, sleep, and room to grow.",
+      "visual": "the mascot, muscular standing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-standing.jpg"
+     },
+     {
+      "text": "That's the difference between those two guys. Your next workout is for your mind too.",
+      "visual": "the mascot, muscular flexing red",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/muscular-flexing-red.jpg"
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the mascot, muscular pointing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-pointing.jpg"
+     }
+    ]
+   }
+  ],
+  "research_text": "Szuhany, Bugatti & Otto 2015, J Psychiatr Res (PMC4314337): meta-analysis of 29 studies, N=1,111. Moderate effect for increases in BDNF following a single session of exercise (Hedges' g = 0.46). Regular exercise intensified the effect of a session on BDNF (g = 0.58). Small effect on resting BDNF (g = 0.28), not robust. BDNF is a protein found in high concentrations in the central nervous system, implicated in neurogenesis, dendritic growth and long-term potentiation.\nGordon et al. 2018, JAMA Psychiatry (PMC6137526): 33 randomized clinical trials, 1877 participants. Resistance exercise training was associated with a significant reduction in depressive symptoms, moderate-sized effect (delta 0.66). Total volume of prescribed training, health status and strength improvements were not significantly associated with the effect.\nNoetel et al. 2024, BMJ (PMC10870815): 218 unique studies, 14,170 participants. Walking or jogging, yoga and strength training were more effective than other exercises, particularly when intense; effects proportional to the intensity prescribed. Strength training and yoga appeared to be the most acceptable modalities. Confidence low for walking/jogging, very low for others.\nGordon et al. 2017, Sports Med (summary at movingmedicine.ac.uk): resistance exercise training significantly improves anxiety symptoms; improvements not moderated by sex or features of the training; larger effects in healthy participants than in participants with a physical or mental illness.\nPeerJ 2018 (PubMed 30018855), 'Exercise can improve sleep quality': nine studies, 557 participants with insomnia; exercise improved Pittsburgh Sleep Quality Index and Insomnia Severity Index; evidence quality low / very low.\nErickson et al. 2011, PNAS (PMC3041121): 120 older adults (55-80), moderate-intensity aerobic exercise (walking) 3 days a week for 1 year vs stretching. Hippocampal volume increased by 2% (2.12% left, 1.97% right) in the aerobic group; the stretching group declined 1.40% and 1.43%; 'effectively reversing age-related loss in volume by 1 to 2 y'. Increased volume associated with greater serum BDNF; the aerobic group did not improve memory more than the stretching group, but within it, larger hippocampal increase related to memory improvement.",
+  "sources": [
+   {
+    "title": "Szuhany, Bugatti & Otto 2015: A meta-analytic review of the effects of exercise on BDNF (J Psychiatr Res)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4314337"
+   },
+   {
+    "title": "Gordon et al. 2018: Resistance exercise training and depressive symptoms, meta-analysis (JAMA Psychiatry)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6137526"
+   },
+   {
+    "title": "Noetel et al. 2024: Effect of exercise for depression, network meta-analysis (BMJ)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870815/"
+   },
+   {
+    "title": "Moving Medicine: Resistance training can reduce anxiety (Gordon et al. 2017, Sports Med)",
+    "url": "https://movingmedicine.ac.uk/evidence/anxiety-resistance-training-can-reduce-anxiety"
+   },
+   {
+    "title": "Exercise can improve sleep quality: a systematic review and meta-analysis (PeerJ 2018)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30018855/"
+   },
+   {
+    "title": "Erickson et al. 2011: Exercise training increases size of hippocampus and improves memory (PNAS)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3041121"
+   }
+  ],
+  "thumbnail": {
+   "visual": "the skinny orange mascot in profile lifting a dumbbell, his brain glowing bright green inside his head, bold contrast",
+   "text": "GYM = BRAIN",
+   "chars": [
+    "skinny"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "nobody talks about: one workout already changes your brain (BDNF)",
+    "hook": "Nobody talks about what one workout does to your brain."
+   },
+   {
+    "angle": "comparison: couch vs gym on a stressful week (mood, stress, sleep)",
+    "hook": "Same stressful week. Two guys. Very different brains."
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "nobody talks about: one workout already changes your brain (BDNF)",
+    "scenes": [
+     {
+      "text": "Nobody talks about what one workout does to your brain.",
+      "visual": "the mascot, skinny brain glowing",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-brain-glowing.jpg",
+      "new_image": "skinny build standing in profile, his brain drawn glowing bright green inside his head, small sparkles around the head, side view, no text",
+      "beat": "hook",
+      "emphasis": [
+       "ONE WORKOUT"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Everyone trains for arms, abs and a bigger chest.",
+      "visual": "the mascot, skinny mirror flexing",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-mirror-flexing.jpg",
+      "beat": "build",
+      "emphasis": [
+       "ARMS",
+       "ABS"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "But the moment you start moving, your body releases a protein called BDNF.",
+      "visual": "the mascot, skinny bodyweight squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-bodyweight-squat.jpg",
+      "beat": "build",
+      "emphasis": [
+       "BDNF"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Think of it as fertilizer for your brain cells. It helps them grow, connect and learn.",
+      "visual": "the mascot, brain green sprouts",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/brain-green-sprouts.jpg",
+      "new_image": "a simple cartoon brain in the same flat orange mascot art style, small green plant sprouts growing on top of it, soft glow, plain dark background, no text",
+      "beat": "build",
+      "emphasis": [
+       "FERTILIZER"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Researchers pooled twenty-nine studies. It went up after a single session.",
+      "visual": "the mascot, skinny calendar checkmarks",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-calendar-checkmarks.jpg",
+      "beat": "build",
+      "emphasis": [
+       "ONE SESSION"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Not after a month. Not after a year. After one.",
+      "visual": "the mascot, skinny goblet squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-goblet-squat.jpg",
+      "beat": "twist",
+      "emphasis": [
+       "AFTER ONE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "And people who kept training got an even bigger boost from each workout.",
+      "visual": "the mascot, skinny dumbbell row",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-dumbbell-row.jpg",
+      "beat": "build",
+      "emphasis": [
+       "BIGGER BOOST"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "So the next time you skip the gym because you're tired or stressed, remember that.",
+      "visual": "the mascot, skinny couch phone",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "phone",
+      "image_file": "assets/characters/mascot/skinny-couch-phone.jpg",
+      "beat": "build",
+      "emphasis": [
+       "TIRED"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Your muscles need weeks to show anything. Your brain starts reacting today.",
+      "visual": "the mascot, skinny calm after workout",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-calm-after-workout.jpg",
+      "new_image": "skinny build sitting cross-legged on the floor after a workout, eyes closed, calm smile, relaxed shoulders, a towel around his neck, front view, no text",
+      "beat": "build",
+      "emphasis": [
+       "TODAY"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "One workout. That's what it does to your brain. Full video on the channel.",
+      "visual": "the mascot, muscular pointing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-pointing.jpg",
+      "beat": "end",
+      "emphasis": [
+       "ONE WORKOUT"
+      ],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "Nobody Talks About What One Workout Does to Your Brain",
+     "titles": [
+      "Nobody Talks About What One Workout Does to Your Brain",
+      "One Workout Already Changes Your Brain",
+      "Your Brain After a Single Workout?"
+     ],
+     "best": 0,
+     "hook_line": "Nobody talks about what one workout does to your brain.",
+     "screen_hook": "What one workout does to your brain",
+     "hashtags": [
+      "#Shorts",
+      "#brain",
+      "#gym"
+     ]
+    }
+   },
+   {
+    "n": 2,
+    "angle": "comparison: couch vs gym on a stressful week (mood, stress, sleep)",
+    "scenes": [
+     {
+      "text": "Same stressful week. Two guys. Very different brains.",
+      "visual": "the mascot, two mascots couch vs squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/two-mascots-couch-vs-squat.jpg",
+      "new_image": "two skinny mascots side by side: the left one slumped on a plain couch looking stressed with a small dark storm cloud above his head, the right one doing a bodyweight squat with a calm smile, side view, no text",
+      "beat": "hook",
+      "emphasis": [
+       "SAME WEEK"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Guy one goes home and collapses on the couch with his phone.",
+      "visual": "the mascot, skinny couch phone",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "phone",
+      "image_file": "assets/characters/mascot/skinny-couch-phone.jpg",
+      "beat": "build",
+      "emphasis": [
+       "COUCH"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Guy two does a short strength workout. Squats, push-ups, a few rows. Done in thirty minutes.",
+      "visual": "the mascot, skinny goblet squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-goblet-squat.jpg",
+      "beat": "build",
+      "emphasis": [
+       "SHORT WORKOUT"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Trials on strength training found it clearly reduced symptoms of depression.",
+      "visual": "the mascot, skinny calm after workout",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-calm-after-workout.jpg",
+      "new_image": "skinny build sitting cross-legged on the floor after a workout, eyes closed, calm smile, relaxed shoulders, a towel around his neck, front view, no text",
+      "beat": "build",
+      "emphasis": [
+       "LOW MOOD"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "And it significantly reduced anxiety, even more in healthy people.",
+      "visual": "the mascot, skinny stressed desk cloud",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/skinny-stressed-desk-cloud.jpg",
+      "new_image": "skinny build sitting at a plain desk holding his head in both hands, a small dark storm cloud above him, side view, no text on the screen",
+      "beat": "build",
+      "emphasis": [
+       "ANXIETY"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "The wild part? It didn't depend on doing huge amounts of training.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg",
+      "beat": "twist",
+      "emphasis": [
+       "NOT HUGE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Then night comes. Exercise is linked to better sleep quality, too.",
+      "visual": "the mascot, skinny sleeping",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "soft",
+      "sfx": "wind",
+      "image_file": "assets/characters/mascot/skinny-sleeping.jpg",
+      "beat": "build",
+      "emphasis": [
+       "BETTER SLEEP"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Guy one lies awake, scrolling, replaying the whole day. Tomorrow starts worse.",
+      "visual": "the mascot, skinny awake in bed night",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "sad",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-awake-in-bed-night.jpg",
+      "beat": "build",
+      "emphasis": [
+       "AWAKE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Not a cure for everything, and not instead of real help. But a real edge.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg",
+      "beat": "build",
+      "emphasis": [
+       "REAL EDGE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Same stressful week. Be guy two. Full video on the channel.",
+      "visual": "the mascot, muscular pointing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-pointing.jpg",
+      "beat": "end",
+      "emphasis": [
+       "BE GUY TWO"
+      ],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "Same Stressful Week, Two Very Different Brains",
+     "titles": [
+      "Same Stressful Week, Two Very Different Brains",
+      "Couch vs Gym: What Stress Does to Your Brain",
+      "Why the Gym Guy Handles Stress Better?"
+     ],
+     "best": 0,
+     "hook_line": "Same stressful week. Two guys. Very different brains.",
+     "screen_hook": "Same week. Very different brains.",
+     "hashtags": [
+      "#Shorts",
+      "#mentalhealth",
+      "#gym"
+     ]
+    }
+   }
+  ],
+  "yt": {
+   "title": "THESE 5 Brain Changes Start When You Lift Weights",
+   "titles": [
+    "THESE 5 Brain Changes Start When You Lift Weights",
+    "Lifting Weights Rewires Your Brain: 5 Changes Backed by Science",
+    "The Gym Changes Your Mind: 5 Things Science Found"
+   ],
+   "best": 0,
+   "description_intro": "Lifting doesn't only change your muscles; it changes your brain. Five changes research has found: a brain-growth protein (BDNF) rises after a single session, low moods and anxiety ease, sleep quality improves, and in older adults regular brisk walking grew the brain's memory center. Results depend on the person, and exercise is not a replacement for professional help. Educational only, not medical advice. Visuals and voice are AI-generated.",
+   "tags": [
+    "gym and brain",
+    "exercise and mental health",
+    "lifting weights brain",
+    "BDNF",
+    "exercise depression",
+    "exercise anxiety",
+    "exercise and sleep",
+    "hippocampus exercise",
+    "strength training benefits",
+    "gym motivation",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#mentalhealth",
+    "#gym",
+    "#brain"
+   ],
+   "pinned_comment": "Which change have you felt the most since you started training: mood, stress, sleep or focus? Tell us below.",
+   "playlist": "Muscle Science"
+  },
+  "char_refs": {
+   "skinny": {
+    "default": "assets/characters/mascot/skinny-on-scale.jpg"
+   },
+   "muscular": {
+    "default": "assets/characters/mascot/muscular-standing.jpg"
+   }
+  },
+  "style": "flat 2D cartoon vector illustration with thick dark outlines, a bald orange-skinned character with a dark navy visor with two white dots, a black heartbeat line on the chest and navy shorts, plain dark navy background, simple clear composition, educational fitness illustration, no text, no letters, no logos",
+  "voice": "en-US-AndrewNeural",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB"
+ },
+ "fal_spend_usd": 0.2388
 }
