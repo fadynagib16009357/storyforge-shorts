@@ -96,7 +96,13 @@ jobs:
 
       - name: Install system tools
         if: steps.plan.outputs.work == 'true'
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-core > /dev/null
+        # 2026-12-23: apt hung for 57 minutes once and the whole run timed out: cap it and retry once
+        timeout-minutes: 12
+        run: |
+          for i in 1 2; do
+            timeout 300 sudo apt-get update -qq && timeout 300 sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-core > /dev/null && break
+            echo "apt attempt $i failed, retrying"; sleep 10
+          done
 
       - name: Cache models and packages
         if: steps.plan.outputs.work == 'true'
