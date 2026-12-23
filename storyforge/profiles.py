@@ -273,7 +273,7 @@ PROFILES = {
   once, as the closing line of every long video (owner 2026-12-22: every video and every Short ends with it).
 - Visuals: warm, bright illustrated everyday scenes that show the situation (a café, an airport, an office, a
   kitchen, friends talking); people shown naturally, no logos or brand marks, no readable text inside images.""",
-        "research": ["wikipedia"],
+        "research": [],  # Wikipedia searches for lesson titles returned unrelated pages (e.g. "Stop motion")
         "style": "bright friendly illustrated everyday scene, clean modern flat-shaded digital illustration, warm soft "
                  "light, cheerful colours, uncluttered composition, no text, no letters, no logos",
         "voice": "en-US-AndrewNeural", "short_voice": "en-US-AndrewNeural", "mood": "lesson", "category_id": "27",
