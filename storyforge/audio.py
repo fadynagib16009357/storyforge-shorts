@@ -19,7 +19,10 @@ MOODS = {
     "scifi": (52, [(0, 7, 14), (-3, 4, 9), (-5, 2, 7), (-7, 0, 5)], 66, 0.55, "arp"),
     "lesson": (57, [(0, 4, 7), (-5, -1, 2), (-3, 0, 4), (-7, -3, 0)], 76, 0.70, "piano"),
     "energy": (50, [(0, 7, 12), (-4, 3, 8), (-2, 5, 10), (-5, 2, 7)], 96, 0.60, "arp"),
+    # owner 2026-12-23 (History Decoded, Arabic): calm desert music in maqam Hijaz, a soft oud-like melody
+    "desert": (50, [(0, 4, 7), (1, 5, 8), (0, 4, 7), (-2, 1, 5)], 58, 0.35, "oud"),
 }
+HIJAZ = (0, 1, 4, 5, 7, 8, 10, 12)  # D Eb F# G A Bb C D
 
 
 def mtof(m):
@@ -98,6 +101,11 @@ def music(mood, duration):
                 note = ch[(k * (2 if pulse == "arp" else 1)) % 3] + (12 if pulse == "arp" else 0)
                 if pulse == "arp" or k % 2 == 0:
                     s = _pluck(mtof(root + 12 + note), 1.4, bright) * (0.22 if pulse == "arp" else 0.3)
+                    out[j:j + len(s)] += s[: max(0, len(out) - j)]
+            elif pulse == "oud" and k % 2 == 0:  # slow melody walking on the Hijaz scale, sometimes resting
+                if rng.random() < 0.75:
+                    deg = HIJAZ[int(rng.integers(0, len(HIJAZ)))]
+                    s = _pluck(mtof(root + 12 + deg), 1.8, bright) * 0.22
                     out[j:j + len(s)] += s[: max(0, len(out) - j)]
             elif pulse == "piano" and k % 2 == 0:
                 s = _piano(mtof(root + 12 + ch[(k // 2) % 3]), 2.4) * 0.35
@@ -198,6 +206,52 @@ def sfx(name):
         gate = (rng.random(int(d * 25) + 1) > 0.4).repeat(int(SR / 25) + 1)[: len(tt)].astype(float)
         clicks = _noise(d) * (np.diff(np.concatenate([[0], gate])) != 0) * 0.6
         return hum * gate + clicks
+    if name == "horses":  # galloping hooves on hard sand: three-beat gallop, slightly uneven, passing by
+        d = 3.6; out = np.zeros(int(d * SR)); tt = t(d)
+        cyc, st = 0.36, 0.05
+        while st < d - 0.2:
+            for off in (0.0, 0.07, 0.15):
+                h = _thump(95 + rng.uniform(-10, 10), 0.08) * 0.7
+                c = _fft_lowpass(_noise(0.03), 2500) * np.exp(-np.arange(int(0.03 * SR)) / 200) * 0.5
+                i = int((st + off + rng.uniform(-0.01, 0.01)) * SR)
+                out[i:i + len(h)] += h[: max(0, len(out) - i)]
+                out[i:i + len(c)] += c[: max(0, len(out) - i)]
+            st += cyc
+        dust = _fft_lowpass(_noise(d), 1200) * 0.08
+        return (out + dust) * np.sin(np.pi * tt / d) * 0.8
+    if name == "sand":  # desert wind carrying sand: a high hiss in gusts over a low wind
+        d = 4.0; tt = t(d)
+        x = _noise(d)
+        hiss = (x - _fft_lowpass(x, 2500))
+        hiss = _fft_lowpass(hiss, 7000) * (0.4 + 0.6 * np.clip(np.sin(2 * np.pi * 0.35 * tt + rng.uniform(0, 6)), 0, 1))
+        low = _fft_lowpass(_noise(d), 500) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.25 * tt))
+        return (hiss * 0.25 + low * 0.35) * np.sin(np.pi * tt / d)
+    if name in ("battle", "crowd"):  # many men shouting together (formant-shaped voices) over a low roar
+        d = 3.2; tt = t(d); out = np.zeros(len(tt))
+        voices = 18 if name == "battle" else 10
+        for _ in range(voices):
+            f0 = rng.uniform(95, 175)
+            vib = 1 + 0.03 * np.sin(2 * np.pi * rng.uniform(4, 7) * tt)
+            saw = 2 * ((np.cumsum(f0 * vib) / SR) % 1) - 1
+            st, ln = rng.uniform(0, d * 0.5), rng.uniform(0.9, d * 0.9)
+            env = np.clip((tt - st) / 0.15, 0, 1) * np.clip((st + ln - tt) / 0.4, 0, 1)
+            out += saw * env * rng.uniform(0.5, 1.0)
+        spec = np.fft.rfft(out); fr = np.fft.rfftfreq(len(out), 1 / SR)
+        form = sum(np.exp(-((fr - fc) / bw) ** 2) * g for fc, bw, g in ((750, 160, 1.0), (1200, 200, 0.7), (2600, 300, 0.25)))
+        out = np.fft.irfft(spec * form, len(out))
+        out /= np.max(np.abs(out)) or 1
+        roar = _fft_lowpass(_noise(d), 400) * 0.25
+        return (out * (0.55 if name == "battle" else 0.4) + roar) * np.sin(np.pi * tt / d) ** 0.5
+    if name == "swords":  # two metal blades clashing, then ringing
+        d = 1.6; out = np.zeros(int(d * SR))
+        for st in (0.0, 0.45):
+            tt = t(d - st)
+            ring = sum(np.sin(2 * np.pi * f * tt) * np.exp(-tt * k) for f, k in ((1180, 5), (2730, 7), (4150, 9), (5620, 12)))
+            hit = _noise(0.02) * np.exp(-np.arange(int(0.02 * SR)) / 120)
+            i = int(st * SR)
+            out[i:] += ring[: len(out) - i] * 0.12
+            out[i:i + len(hit)] += hit * 0.5
+        return out / (np.max(np.abs(out)) or 1) * 0.8
     if name == "power_down":
         d = 1.6; tt = t(d)
         return np.sin(2 * np.pi * (220 * np.exp(-tt * 2.2)) * tt) * np.exp(-tt * 1.8) * 0.35

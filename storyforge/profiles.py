@@ -230,6 +230,10 @@ PROFILES = {
   years.
 - Advertiser-friendly: no graphic descriptions of death, injury or violence; wars only at the level of decisions and
   consequences, never combat gore.
+- Sound (owner 2026-12-23): give scenes fitting "sfx": "horses" when riders or armies move, "battle" for the clash of
+  armies and men shouting, "swords" for single fights, "sand" or "wind" for the desert, "crowd" for markets and
+  gatherings, "footsteps" for walking; about one scene in three gets an effect, not every scene. Calm desert music plays
+  softly under the voice by itself.
 - Narrator, never a historian or eyewitness: no invented personal experience.
 - The channel's call to action is "اشترك ليصلك المزيد من حكايات التاريخ العربي." Use it once, as the closing line.
 - Charts: when the notes contain 3-8 comparable figures (dates, sizes, distances), add a "chart" scene using only
@@ -245,7 +249,7 @@ PROFILES = {
         "style": "cinematic historical documentary film still, period-accurate Arab and Islamic-world setting, costume and "
                  "architecture, warm desert and lamp light, rich film colour grade, 35mm, epic sense of place, people only "
                  "from behind, in silhouette or at a distance, no faces in close-up, no gore, no text or letters anywhere",
-        "voice": "ar-VoiceTut-Mohammed", "short_voice": "ar-VoiceTut-Mohammed", "mood": "mystery", "category_id": "27",
+        "voice": "ar-VoiceTut-Mohammed", "short_voice": "ar-VoiceTut-Mohammed", "mood": "desert", "category_id": "27",
         "tags": ["تاريخ العرب", "التاريخ العربي", "حكايات التاريخ", "تاريخ", "قصص تاريخية", "الأندلس", "التاريخ الإسلامي",
                  "وثائقي"],
         "label_start": "", "label_end": "صور وتعليق صوتي بالذكاء الاصطناعي · مشاهد تخيلية وليست صورًا تاريخية",

@@ -9,7 +9,7 @@ from .errors import QualityRejected
 
 CAMERAS = ["push_in", "pull_out", "pan_left", "pan_right", "pan_down", "tilt_up", "drift_left", "drift_right"]
 SFX = ["none", "whoosh", "boom", "riser", "heartbeat", "tick", "chime", "static", "radio", "drone", "wind",
-       "footsteps", "creak", "door", "phone", "flicker", "power_down"]
+       "footsteps", "creak", "door", "phone", "flicker", "power_down", "horses", "sand", "battle", "crowd", "swords"]
 DELIVERY = ["calm", "intrigue", "tense", "whisper", "sad", "soft", "warm", "urgent"]
 
 SYSTEM = """You are an award-winning short-fiction writer and YouTube Shorts story editor.
