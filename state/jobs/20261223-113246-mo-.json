@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "held",
+ "status": "running",
  "stage": "images",
  "progress": 15,
- "detail": "Waiting for the script review (approve_script)",
+ "detail": "Script approved: making pictures",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -57,7 +57,10 @@
   "[2026-12-23T21:07:44+00:00] redo requested from plan: new research and script",
   "[2026-12-23T21:11:04+00:00] Egyptian agent rewrote 1 narration lines into Egyptian colloquial",
   "[2026-12-23T21:11:04+00:00] plan ready: 'إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟', 6 chapters, 55 scenes, 803 words, 2 Shorts",
-  "[2026-12-23T21:11:07+00:00] script ready: waiting for review before pictures and narration"
+  "[2026-12-23T21:11:07+00:00] script ready: waiting for review before pictures and narration",
+  "[2026-12-23T22:03:29+00:00] plan patched before redo: style/characters + 2 scene visuals + 2 narration lines",
+  "[2026-12-23T22:03:29+00:00] script reviewed and approved with corrections",
+  "[2026-12-23T22:03:29+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [],
@@ -67,7 +70,7 @@
   "shorts": []
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-23T21:11:07+00:00",
+ "updated": "2026-12-23T22:03:29+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -557,8 +560,7 @@
      {
       "text": "المصادر بتقول إنه عاش حوالي خمس وثمانين سنة، من سنة خمستمية وخمست وعشرين لحد ستمية وتمنية ميلادية.",
       "intro": "",
-      "visual": "timeline scroll showing years 525 AD to 608 AD over a sand background, neutral, daylight, close-up of parchment with dates",
-      "environment": "neutral, daylight",
+      "visual": "An old leather saddle and a worn spear resting beside a black goat-hair tent at dusk in the Najd desert, no people, no text",
       "composition": "close-up of parchment with dates",
       "chars": [],
       "camera": "push_in",
@@ -590,8 +592,7 @@
      {
       "text": "القاتل استغل كبر سن الفارس وضعفه، فضربه ضربة غدر وهو على ظهر فرسه، فوقع عنترة على أرض نجد.",
       "intro": "",
-      "visual": "two distant silhouettes confronting each other, desert background, tension in posture, late afternoon, golden light, low angle showing both figures",
-      "environment": "late afternoon, golden light",
+      "visual": "A lone black goat-hair tent on a quiet desert plain at sunset, a horse tied beside it, no people",
       "composition": "low angle showing both figures",
       "chars": [],
       "camera": "pull_out",
@@ -932,7 +933,7 @@
       "#قصص_عربية",
       "#أساطير_العرب"
      ],
-     "title": "الكلمة الوحيدة التي غيرت حياة عنتر بن شداد للأبد"
+     "title": "الكلمة اللي غيّرت حياة عنترة بن شداد للأبد"
     }
    },
    {
@@ -1087,7 +1088,7 @@
    ],
    "best": 0,
    "why_best": "العنوان جذاب ومباشر ويطرح سؤالاً مثيرًا يدفع المشاهد لمتابعة قصة تحول عنترة بن شداد.",
-   "description_intro": "تعالوا نعرف مع بعض إزاي عنترة بن شداد اتنقل من حياة العبودية والتهميش وبقى فارس العرب الأبرز وصاحب المعلقة الخالدة. هنحكي تفاصيل قصة حب عبلة والمهر المستحيل اللي غير مجرى التاريخ.",
+   "description_intro": "تعالوا نعرف مع بعض إزاي عنترة بن شداد اتحول من عبد محروم من نسبه لأشهر فارس عند العرب وصاحب واحدة من المعلقات. وهنحكي حكاية عبلة والمهر المستحيل: ألف ناقة من عصافير النعمان.",
    "hashtags": [
     "#عنترة_بن_شداد",
     "#حكايات_العرب",
@@ -1125,5 +1126,6 @@
   "label_end": "صور وتعليق صوتي مولّدة بالذكاء الاصطناعي",
   "language": "ar",
   "scripture_tag": "ترجمة فاندايك"
- }
+ },
+ "script_approved": true
 }
