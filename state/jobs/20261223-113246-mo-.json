@@ -18,16 +18,17 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "running",
- "stage": "plan",
- "progress": 100,
- "detail": "Writing: chapter 4",
+ "status": "held",
+ "stage": "images",
+ "progress": 15,
+ "detail": "Waiting for the script review (approve_script)",
  "attempts": {},
  "errors": [],
  "warnings": [
   "custom thumbnail not set (forbidden: The thumbnail can't be set for the specified video. The request might not be properly authorized.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rOAGxdNdEv0/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
-  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Brw5lFDFQto/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save."
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Brw5lFDFQto/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
+  "Egyptian agent rewrote 1 narration lines into Egyptian colloquial"
  ],
  "log": [
   "[2026-12-23T11:32:46+00:00] job created for money-mechanics: عنترة بن شداد: من عبد إلى فارس العرب (arab_history, 10 long min, 2 Shorts, publish=auto)",
@@ -53,16 +54,20 @@
   "[2026-12-23T14:16:42+00:00] job finished",
   "[2026-12-23T15:01:54+00:00] plan patched before redo: style/characters + 0 scene visuals + 0 narration lines",
   "[2026-12-23T21:07:44+00:00] earlier uploads are deleted or replaced on YouTube; this redo will publish new videos",
-  "[2026-12-23T21:07:44+00:00] redo requested from plan: new research and script"
+  "[2026-12-23T21:07:44+00:00] redo requested from plan: new research and script",
+  "[2026-12-23T21:11:04+00:00] Egyptian agent rewrote 1 narration lines into Egyptian colloquial",
+  "[2026-12-23T21:11:04+00:00] plan ready: 'إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟', 6 chapters, 55 scenes, 803 words, 2 Shorts",
+  "[2026-12-23T21:11:07+00:00] script ready: waiting for review before pictures and narration"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "930477968"
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-23T21:10:11+00:00",
+ "updated": "2026-12-23T21:11:07+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -78,617 +83,1047 @@
   "rOAGxdNdEv0",
   "Brw5lFDFQto"
  ],
- "plan_steps": {
-  "research": {
-   "text": "### عنترة بن شداد\nأَبُو اَلْفَوَارِسِ عَنْتَرَةُ بْنُ شَدَّادِ بْنِ قُرَادٍ اَلْعَبْسِيُّ (525م - 608م) فارِسٌ عَرَبِيٌّ نَجْدِيٌّ مُضَرِيٌّ، يُعَدُّ مِنْ شُعَراء المُعَلَّقات، ومِنْ أشهر شُعَراء مُدَّةِ ما قبل الإسلام. اشتَهرَ بِشعر الفُروسية، وبِغَزلهِ العَفيف مَع مَعشوقَته عَبْلَةَ، عَدَّهُ ابْنُ سلَّام من الطّبقة السّادسة من الشّعراء مع أصحاب الواحدة. وهو أحد أغربة العرب الثّلاثة: (عنترة، وأمّه زبيبة، وخُفَاف بْن عُمَير الشَّرِيديِّ، وأمّه نُدبَة، والسُّلَيك بْن عَمْرِو السَّعْديّ، وأمّه سُلَكَة).\nوكان أبوه قد نفاه، وكان العرب في الجاهلية إذا كان لأحدهم ولد من أمّة (جارية) استعبده، ثم ادَّعاه بعد الكبر واعترف به وألحقه بنسبه.\nوكان سبب ادعاء أبيه إيّاه أن بعض أحياء العرب أغاروا على بني عبس فأصابوا منه واستاقوا إبلًا فتبعهم العبسيون فلحقوهم فقاتلوهم عمّا معهم، وعنترة يومئذ فيهم، فقال له أبوه: «كرّ يا عنترة»، فقال عنترة: «العبد لا يحسن الكر، إنّما يحسن الْحِلاب والصّر» فقال: «كرَّ وأنت حر». فَكرَّ، وقاتل يومئذ قتالًا حسنًا فادَّعاه أبوه بعد ذلك وألحقه بنسبه.\nلمّا أُنشدَ للنبي صلى الله عليه وسلم قول عنترة:\nوَلَقَد أَبِيتُ عَلَى الطَّوى وَأَظَلُّهُ ٭٭٭ حَتّى أَنَالَ بِهِ كَرِيمَ المَأكَلِ\nقال عليه الصّلاة والسّلام: «ما وصف لي أعرابي قط فأحببت أن أراه إلّا عنترة» ولكن هذا الحديث منكر\nقيل لعنترة: «أنت أشجع النّاس وأشدّها» قال: «لا»، قيل: «فبمَ إذن شاع لك هذا في النّاس؟» قال: «كنت أقدم إذا رأيت الإقدام عزمًا، وأحجم إذا رأيت الإحجام حزمًا، ولا أدخل موضعًا لا أرى لي منه مخرجًا، وكنت أعتمد الضّعيف الجبان فأضربه الضّربة الهائلة يطير لها قلب الشّجاع فأثني عليه فأقتله».\n\n== اسمه ==\nاشتق اسم عنترة من ضرب الذباب يقال له العنتر وإن كانت النون فيه ليست بزائدة (مثل قبيلة كندة أصلها كدة) فهو من العَتْرِ والعَتْرُ الذبح والعنترة أيضاً هو السلوك في الشدائد والشجاعة في الحرب. وإن كان الأقدمون لا يعرفون بأيهما كان يدعى: بعنتر أم بعنترة فقد اختلفوا أيضاً في كونه اسماً له أو لقباً. وكان عنترة يلقب بالفلحاء، من الفلح أي شق في شفته السفلى وكان يكنى بأبي الفوارس لفروسيته ويكنى بأبي المعايش وأبي أوفى وأبي المغلس لجرأته في الغلس أو لسواده الذي هو كالغلس، وقد ورث ذاك السواد من أمه زبيبة، إذ كانت أمه حبشية وبسبب هذا السواد الكثيف عده القدماء من أغرب العرب.\nدرج بعض الرواة على تسمية عنترة باسم عنتر أحياناً، ولربما استناداً إلى ما سمعوه من قوله:\n\nوقوله في موضع ثان:\n\nوقد شرح الخطيب التبريزي البيت الأول بقوله: «ويروى عنتر-أي بالضم- فمن رواه بفتح الراء فإنه رخّم عنترة وترك ما قبل المحذوف على حاله مفتوحاً، ومن روى عنتر وضمّ الراء احتمل الوجهين: أحدهما أن يكون قد جعل ما بقي اسماً على حاله إلّا أنه قد صار طرفاً كحرف الأعراب، والثاني ما رواه المبرّد عن بعضهم أنه كان يسمى» عنتراً«، فعلى هذا الوجه لا يجوز إلا الضمّ، هكذا ذكره النحاس، ويجوز أن يكون عنتر على هذا الوجه منصوباً بـ» يدعون\" \". ويذكر شارح القاموس أنه «قد يكون اسمه عنتراً كما ذهب إليه سيبويه». على أن المتواتر في الكتب المعتمدة وماعليه الكثيرون هو أن اسمه «عنترة» لا «عنتر» والعنترة السلوك في الشدائد والشجاعة في الحرب، وهذا أقرب إلى مسمى فارس بني عبس.\n\n== مولده ونشأته ==\nولد عنترة في بلاد نجد في أواسط شبه الجزيرة العربية في الربع الأول من القرن السادس الميلادي  ، وبالاستناد إلى أخباره، واشتراكه في حرب داحس والغبراء فقد حدّد ميلاده في سنة 525م. تعزّز هذه الأرقام تواتر الأخبار المتعلّقة بمعاصرته لكل من عمرو بن معديكرب والحطيئة وكلاهما أدرك الإسلام.\nأمه كانت أميرة حبشية يقال لها زبيبة ررغر، أُسرت في هجمة على قافلتها وأعجب بها شداد بن قراد الغطفاني فأنجب منها عنترة، وكان لعنترة أخوة من أمه عبيد هم جرير وشيبوب. وكان هو عبداً أيضاً لأن العرب كانت لا تعترف ببني الإماء إلا إذا امتازوا على أكفائهم ببطولة أو شاعرية أو سوى ذلك.\n\n== نسبه ==\nهو: عنترة بن عمرو بن شداد بن معاوية بن قراد بن مخزوم بن ربيعة بن عوذ بن مالك بن غالب بن قطيعة بن عبس بن بغيض بن ريث بن غطفان بن سعد بن قيس عيلان بن مضر.\n\n== صفاته ==\nوُلد عنترة لأب عربيّ وأمّ حبشيّة، فجاء مختلفاً عن بقية أقرانه في ضخامة خلقته وعبوس وجهه وتلفلف شعره وكبر شدقيه وصلابة عظامه وشدة منكبيه وطول قامته وشبه خلقته لأبيه شداد.\n\n== حياته في العبودية ==\n\nذاق عنترة مرارة الحرمان وشظف العيش ومهانة الدار لأن أباه لم يستلحقه بنسبه، فقد كان أبوه هو سيده، يعاقبه أشد العقاب على ما يقترفه من هنات، وكانت سمية زوجة أبيه تدس له عند أبيه وتحوك له المكائد، ومن ذلك أنها حرشت عليه أباه مرة، وقالت له: «إن عنترة يراودني عن نفسي». فغضب أبوه غضباً شديداً وعصفت برأسه حميته، فضربه ضرباً مبرحاً بالعصا وأتبعها بالسيف، ولكن سمية أدركتها الرحمة في النهاية فارتمت عليه باكية تمنع ضربات أبيه، فرقّ أبوه وكفّ عنه. فاعتبر عنترة بشعر يقول فيه:\n\n== استلحاقه بنسب أبيه ==\nذلك أن قبيلة طيء أغارت على عبس في ثأر لها، إذ سبق لقبيلة عبس أن غزتها واستاقت إبلها، وكان عنترة مع بني قومه في حومة النزال، ولكنه اشترك مدافعاً لا مهاجماً، وسبب ذلك ما روي أنه شارك من قبل في غزو طيء، ولكنهم بخسوه حقه في الغنائم، إذ فرضوا له نصيب العبد منها وهو النصف فأبى، ومن ثم تقاعس عن الخوض في المعركة. واشتد الخطب على بني عبس حتى كادت أن تُسلب خيراتها وتدور عليها الدوائر، وحينئذ صاح بعنترة أبوه قائلاً: «كُرّ يا عنترة!»، فأجاب عنترة على النداء: «لا يحسن العبد الكر إلا الحلاب والصر». وفي تلك اللحظة لم يجد أبوه بدلاً من أن يمنحه اعتباره فصاح به: «كُرّ وأنت حر». فكرّ عنترة وراح يهاجم وهو ينشد:\n\nوكان النصر لبني عبس فاحتفلت القبيلة بعنترة وكرمته.\n\n=== شعر عنترة في مجال الفخر ===\n\n== عنترة وعبلة ==\n\nتُذكر عبلة بنت مالك، ابنة عم عنترة بن شداد، في الروايات الأدبية والشعرية بوصفها محبوبته الأشهر، وقد ارتبط اسمها بقصته العاطفية معه في كثير من الأخبار والأشعار المنسوبة إليه. وتشير بعض المصادر إلى أن زواجه منها واجه صعوبات نسبت إلى موقف والدها مالك وأخيها عمرو.\nتقدم عنترة إلى عمه مالك يخطب ابنته عبلة، ولكنه رفض أن يزوج ابنته من رجل أسود. ويقال: إنه طلب منه تعجيزاً له وسداً للسبل في وجهه ألف ناقة من نوق النعمان المعروفة بالعصافير مهراً لإبنته، ويقال: أن عنترة خرج في طلب عصافير النعمان حتى يظفر بعبلة، وإنه لقي في سبيلها أهوالاً جساماً، ووقع في الأسر، ثم تحقق حلمه في النهاية وعاد إلى قبيلته ومعه مهر عبلة ألفاً من عصافير الملك النعمان. ولكن عمه عاد يماطله ويكلفه من أمره شططاً، ثم فكر في أن يتخلص منه، فعرض ابنته على فرسان القبائل على أن يكون المهر رأس عنترة.\nثم تكون النهاية التي أغفلتها المصادر القديمة وتركت الباحثين عنها يختلفون حولها، فمنهم من يرى أن عنترة فاز بعبلة وتزوجها، ومنهم من يرى أنه لم يتزوجها، وإنما ظفر بها فارس آخر من فرسان العرب.\nوقد سكتت المصادر العربية عن ذكر عبلة إلا في مجال تشبيب عنترة بها وحبه لها، فلم تنوّه عما إذا كان قد تزوج بها أم بقي حبه معلقاً.\nحيث ذهب البعض إلى القول بأن عنترة لم يتزوج عبلة، بل تبتل في حبها، وأن أباها وأخاها منعاه من زواجها، وأنها زوجت أحد أشراف قومها على رغم عنترة. وقد قاس أصحاب هذا الرأي قولهم هذا قياساً على عادة العرب من منعها بناتها أن يزففن إلى من يشبب بهن قبل الزواج.\nويميل البعض إلى الرأي القائل أن عنترة تزوج عبلة لعوامل وأسباب، منها أنه قد استلحق بنسب أبيه فزالت عنه هجنة النسب وأصبح ابن عم لعبلة، ثم إنه كان من أشهر فرسان قبيلة بني عبس بل فارسا من فرسان العرب، وقوته وفروسيته مما لا يغفله من حسابه من يريد زواج عبلة، إذ إنه سيتعرض لانتقام عنترة وثأره لكرامته.\n\n== وفاته ==\nانتهت حياة عنترة بعد أن بلغ من العمر تسعين عاماً تقريباً، فقد كانت حياته منحصرة بين سنتي 525 و 615 ميلادية، وذكر الزركلي في الأعلام أن وفاته كانت في عام 600 ميلادية، وهو ما يوازي العام الثاني والعشرين قبل الهجرة.\nوذكر في نهاية عنترة روايات عدة، على أن الرواية المتداولة والمرجّحة هي رواية صاحب الأغاني بقوله أن عنترة أغار على بني نبهان من طيء فطرد لهم طريدة وهو شيخ كبير، فجعل يرتجز وهو يطردها ويقول:\nآثار ظُلمان بقاعٍ محربٍ.\nقال: وكان زرّ (وقيل وزر) بن جابر النبهاني في فتوّة، فرماه وقال: خذها وأنا ابن سلمى، فقطع مطاه (أي ظهره)، فتحامل بالرمية حتى أتى أهله، فقال وهو مجروح:\n\nقال ابن الكلبي: وكان الذي قتله يلقّب بالأسد الرهيص الطائي.\n\n== عنترة بن شداد في السينما والتلفزيون ==\n\nجسدت شخصية عنترة بن شداد في مسلسلات وأفلام منها:\n\n1945 : فيلم عنتر وعبلة فيلم مصري من إخراج نيازي مصطفى وبطولة سراج منير وكوكا\n1948 : فيلم مغامرات عنتر وعبلة فيلم مصري من إخراج صلاح أبو سيف ومن بطولة سراج منير وكوكا\n1961 : فيلم عنتر يغزو الصحراء فيلم مصري من إخراج نيازي مصطفى ومن بطولة فريد شوقي وكوكا\n1961 : فيلم عنتر بن شداد فيلم مصري من إخراج نيازي مصطفى ومن بطولة فريد شوقي وكوكا\n1974 : فيلم عنتر في بلاد الرومان فيلم لبناني من إخراج سمير الغصيني ومن بطولة محمد المولى وسيلفانا بدرخان\n1974 : فيلم عنتر فارس الصحراء فيلم مصري من إخراج محمد سلمان  ومن بطولة محمود سعيد وسميرة توفيق\n1974 : مسلسل قوم عنتر مسلسل إماراتي من إخراج محمود أبو العباس ومن بطولة ضاعن جمعة وسلطان الشاعر\n1978 : مسلسل عنترة بن شداد مسلسل مصري من إخراج عباس أرناؤوط ومن بطولة أحمد مرعي وتيسير فهمي\n1987 : مسرحية عنتر بن شداد مسرحية كويتية من إخراج أحمد عبد الحليم ومن بطولة إبراهيم الحربي واستقلال أحمد وأحمد الصالح\n2007 : مسلسل عنترة بن شداد مسلسل كويتي من إخراج رامي حنا ومن بطولة فيصل العميري وكندة حنا\n2017 : فيلم عنترة ابن ابن ابن شداد فيلم مصري من إخراج شريف إسماعيل ومن بطولة محمد هنيدي ودرة\n\n== انظر أيضًا ==\nمعلقة عنترة بن شداد.\nفيلم عنتر بن شداد.\n\n== مراجع ==\n\n== وصلات خارجية ==\n\nمقالة عنترة بن شداد في الموسوعة العربية \nعنترة بن شداد على موقع بوابة الشعراء.\nعنترة بن شداد على موسوعة الديوان الشعرية.",
-   "sources": [
-    {
-     "title": "Wikipedia: عنترة بن شداد",
-     "url": "https://ar.wikipedia.org/wiki/عنترة_بن_شداد"
-    }
-   ]
+ "plan": {
+  "title": "إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟",
+  "logline": "قصة تحول عنترة بن شداد من عبد مهمش إلى فارس العرب الأبرز وشاعر المعلقة الخالدة.",
+  "source": "كتب الأغاني والمعاجم العربية وتاريخ ما قبل الإسلام",
+  "characters": [],
+  "style_extra": "cinematic documentary, pre-Islamic Arabian desert, warm sunset light, sand dunes, black goat-hair tents, historical realism, 8k resolution, photorealistic",
+  "chapters": [
+   {
+    "title": "بداية الحكاية والعبودية",
+    "scenes": [
+     {
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. تخيّل يا سيدي الصحراء في القرن السادس الميلادي، في بلاد نجد تحديداً سنة خمسمائة وخمس وعشرين.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Wide cinematic desert landscape in Nejd with rolling sand dunes under a vast twilight sky, ancient nomadic setting., open desert, late afternoon, warm golden light, wind-swept sand, wide establishing shot",
+      "environment": "open desert, late afternoon, warm golden light, wind-swept sand",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "هناك اتولد طفل في قبيلة عبس، هينسبوه لأب عربي من أشرافها، بس أمه كانت أميرة حبشية أسرت وسقطت في العبودية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Distant silhouette of a Bedouin camp with black goat-hair tents pitched near a dry riverbed among rocky hills., Arabian desert, campfires starting in the distance, dusk, medium wide shot",
+      "environment": "Arabian desert, campfires starting in the distance, dusk",
+      "composition": "medium wide shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "الولد ده هو عنتر بن شداد، أبو الفوارس وأشهر شعراء العرب في الجاهلية، بس بدايته ما كانتش سهلة أبداً.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of a heavy iron sword and a leather saddle resting against a weathered wooden tent pole., inside a Bedouin tent, soft dim light casting deep shadows, close-up",
+      "environment": "inside a Bedouin tent, soft dim light casting deep shadows",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "عاش سنين طويلة يذوق مرارة الحرمان وشظف العيش، عشان أبوه ما رضيش يعترف بنسبه في الأول واعتبره عبد زي بقية الخدم.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A lone figure of a young man carrying heavy wooden buckets of water near a stone desert well., arid desert oasis, dry harsh sunlight, barren rocky ground, medium shot from behind",
+      "environment": "arid desert oasis, dry harsh sunlight, barren rocky ground",
+      "composition": "medium shot from behind",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "sad",
+      "sfx": "none"
+     },
+     {
+      "text": "العرب في الوقت ده كانوا بيستعبدوا أولاد الإماء وما بيعترفوش بهم، إلا لو ظهرت منهم بطولة استثنائية تشرف القبيلة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Several Arabian horses standing tied near low acacia trees in a wide dry valley, desert dust hanging in the air., Nejd valley, bright daylight, hot and dry wind, wide shot",
+      "environment": "Nejd valley, bright daylight, hot and dry wind",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "horses"
+     },
+     {
+      "text": "يا نهار أبيض! إزاي شاب وُلد في الظروف دي وبلا نسب معترف بيه، يتحول لفارس تحسب له كل القبائل ألف حساب؟",
+      "scripture": "",
+      "intro": "",
+      "visual": "An ancient leather-bound manuscript scroll lying open on a coarse woven mat inside a simple tent, lit by a single beam of light., interior tent, dust motes floating in a sunbeam, close-up",
+      "environment": "interior tent, dust motes floating in a sunbeam",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "استنى معايا الحكاية، وعارف حصل إيه لما طيء هجمت على عبس وفجأة الكل احتاج دراعه وسيفه؟ ده اللي هنعرفه في الفصل الجاي.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Distant horsemen riding across a dusty horizon under a dramatic stormy sky, kicking up clouds of sand., open desert plains, gathering storm clouds, dim dramatic light, wide landscape shot",
+      "environment": "open desert plains, gathering storm clouds, dim dramatic light",
+      "composition": "wide landscape shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "sand"
+     }
+    ]
+   },
+   {
+    "title": "كلمة واحدة غيرت التاريخ",
+    "scenes": [
+     {
+      "text": "بص بقى يا سيدي، في يوم من الأيام، قبيلة طيء أغارت على بني عبس... وعاوزين ينهبوا الإبل ويشتتوها كلها.",
+      "visual": "A wide cinematic shot of a hostile desert raiding party riding horses and camels toward a distant Bedouin camp., Open desert, noon, dusty air, camels and horses, scattered black tents., wide establishing shot",
+      "environment": "Open desert, noon, dusty air, camels and horses, scattered black tents.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "horses"
+     },
+     {
+      "text": "الوضع بقى صعب قوي على بني عبس، وكادت الدوائر تدور عليهم... وهنا شداد، أبو عنترة، بص حواليه ومالقاش غير ابنه.",
+      "visual": "Close-up of a worried tribal elder looking across the battlefield, holding a spear., Desert battlefield, rocky valley, bright sunlight, dust rising., close-up",
+      "environment": "Desert battlefield, rocky valley, bright sunlight, dust rising.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "urgent",
+      "sfx": "battle"
+     },
+     {
+      "text": "شداد صرخ بصوت عالي: كُرّ يا عنترة! دافع عن قومك ومالنا!... لكن عنترة كان في قلبه وجع السنين والعبودية.",
+      "visual": "A warrior on a strong Arabian horse looking back hesitantly amidst the chaos of battle., Desert valley, rocky terrain, dust and wind., over-the-shoulder",
+      "environment": "Desert valley, rocky terrain, dust and wind.",
+      "composition": "over-the-shoulder",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "wind"
+     },
+     {
+      "text": "رد عليه بكل قسوة ومرارة وقال: العبد لا يحسن الكر... إنما يحسن الحلاب والصر!... إنت استعبدتني وماعترفتش بيا.",
+      "visual": "Close-up of a heavy iron milking bowl resting on the sand near a black goat-hair tent., Bedouin camp, quiet corner away from the noise, sand and simple wooden bowls., close-up",
+      "environment": "Bedouin camp, quiet corner away from the noise, sand and simple wooden bowls.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "sad",
+      "sfx": "none"
+     },
+     {
+      "text": "الخطر كان بيزيد وكل حاجة بتضيع... وهنا الأب ما لقاش قدامه حل تاني غير إنه يعترف بابنه قدام الكل.",
+      "visual": "Wide shot of a desperate elder shouting across the turbulent lines of the tribe., Rocky desert pass, midday, intense shadows, horses moving fast., wide establishing shot",
+      "environment": "Rocky desert pass, midday, intense shadows, horses moving fast.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "swords"
+     },
+     {
+      "text": "صاح بيه أبوه بصوت هز المكان كله: كُرّ وأنت حر!... الكلمة دي غيرت تاريخ عنترة للأبد وبدأت حكاية تانية خالص.",
+      "visual": "A lone powerful horseman charging forward with a raised spear, leading a counter-attack., Desert valley, dust storm, bright sun, galloping horses., low angle",
+      "environment": "Desert valley, dust storm, bright sun, galloping horses.",
+      "composition": "low angle",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "horses"
+     },
+     {
+      "text": "عنترة هجم بكل شجاعة وقاتل قتال العظماء لحد ما نصر قومه... تفتكر الفارس اللي حرر نفسه بالسيف هيسكت لحد هنا؟",
+      "visual": "A triumphant horseman standing proudly on a rocky hill overlooking the peaceful valley at sunset., Rocky desert hills, golden hour, long shadows, calm wind., wide landscape",
+      "environment": "Rocky desert hills, golden hour, long shadows, calm wind.",
+      "composition": "wide landscape",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "wind"
+     }
+    ]
+   },
+   {
+    "title": "سر الشجاعة الحقيقية",
+    "scenes": [
+     {
+      "text": "تخيّل يا سيدي... حد سأل عنترة وهو في عز مجده الفُروسِي:",
+      "scripture": "",
+      "intro": "",
+      "visual": "A wide cinematic shot of a vast desert landscape in Najd under the golden hour sun, with rocky hills and shadows stretching across the sand., open desert, late afternoon, warm golden sunlight, wide establishing shot",
+      "environment": "open desert, late afternoon, warm golden sunlight",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "يا أبا الفوارس... هل أنت أشجع الناس وأشدّهم في الحرب؟",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up on a traditional Bedouin spear planted vertically in the sand, casting a long shadow., desert sand, daylight, calm atmosphere, close-up",
+      "environment": "desert sand, daylight, calm atmosphere",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "لكن الإجابة كانت مفاجأة للكل... نفاها عنترة تماماً!",
+      "scripture": "",
+      "intro": "",
+      "visual": "An ancient leather shield resting against a rough woolen tent pole inside a Bedouin tent., inside a black goat-hair tent, dim warm light, medium shot",
+      "environment": "inside a black goat-hair tent, dim warm light",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "وقال بكل ثقة... الشجاعة مش مجرد قوة عمياء ولا تهوّر,",
+      "scripture": "",
+      "intro": "",
+      "visual": "A horseman riding a powerful Arabian horse across the desert plains, seen from a far distance in silhouette., open desert, bright day, dust kicked up by hooves, wide shot",
+      "environment": "open desert, bright day, dust kicked up by hooves",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "calm",
+      "sfx": "horses"
+     },
+     {
+      "text": "دي عقل وحسابات دقيقة جداً بين الإقدام والإحجام.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An old parchment map lying on a woven rug inside a tent, lit by a soft beam of light., tent interior, soft light, ancient atmosphere, overhead close-up",
+      "environment": "tent interior, soft light, ancient atmosphere",
+      "composition": "overhead close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "كان بيقول إنه بيقدم إذا شاف الإقدام عزم صحيح...",
+      "scripture": "",
+      "intro": "",
+      "visual": "A group of Arabian horses standing near a desert water well at sunset., desert well, rocky ground, twilight, wide landscape",
+      "environment": "desert well, rocky ground, twilight",
+      "composition": "wide landscape",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "ويحجم لو شاف إن الإحجام هو الحزم بعينه.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A Bedouin warrior looking across the horizon from a high rocky cliff., rocky mountain pass, windy day, low angle shot",
+      "environment": "rocky mountain pass, windy day",
+      "composition": "low angle shot",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "tense",
+      "sfx": "wind"
+     },
+     {
+      "text": "ولا يدخل أبداً مكان وهو مش شايف له مخرج آمن!",
+      "scripture": "",
+      "intro": "",
+      "visual": "A narrow rocky canyon in the desert with steep walls and sand on the ground., narrow valley, shadows, bright sky above, wide establishing shot",
+      "environment": "narrow valley, shadows, bright sky above",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "أما السر الأكبر بقى... فكانت طريقته الذكية في المعارك.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A curved Arabian sword (saif) lying on a traditional patterned carpet., tent floor, warm ambient light, close-up",
+      "environment": "tent floor, warm ambient light",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "كان بيدوّر على الضعيف الجبان في صفوف الأعداء...",
+      "scripture": "",
+      "intro": "",
+      "visual": "Distant figures of opposing groups facing each other across the desert sand., open plain, dusty air, daytime, wide shot",
+      "environment": "open plain, dusty air, daytime",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "battle"
+     },
+     {
+      "text": "ويوجه له ضربة واحدة مهولة تهز قلوب أجرأ الشجعان!",
+      "scripture": "",
+      "intro": "",
+      "visual": "A burst of sand kicked up by a charging horse, shot from a low angle close to the ground., desert floor, bright sunlight, low angle close-up",
+      "environment": "desert floor, bright sunlight",
+      "composition": "low angle close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "swords"
+     },
+     {
+      "text": "ودي الفلسفة اللي صنعت أسطورة أبي الفوارس على مر الزمان.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A lone Bedouin rider walking his horse slowly under a vast starry desert night sky., night desert, starry sky, campfire glow in the distance, wide landscape shot",
+      "environment": "night desert, starry sky, campfire glow in the distance",
+      "composition": "wide landscape shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "عشان تعرف إن القوة لوحدها من غير عقل ما تعملش بطل.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An ancient clay oil lamp flickering on a low wooden stool inside a dark tent., tent interior, warm candlelight, deep shadows, close-up",
+      "environment": "tent interior, warm candlelight, deep shadows",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "وده سر من أسرار خلود حكايته لحد النهارده.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A silhouette of a rider against the bright horizon of the Arabian desert at dawn., desert horizon, morning light, soft mist, wide shot",
+      "environment": "desert horizon, morning light, soft mist",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "تفتكر الشجاعة بالحرب محتاجة إيه أكتر من كده؟",
+      "scripture": "",
+      "intro": "",
+      "visual": "A path of camel footprints leading across the golden dunes into the distance., desert dunes, midday sun, bright lighting, wide tracking shot",
+      "environment": "desert dunes, midday sun, bright lighting",
+      "composition": "wide tracking shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "عبلة والمهر المستحيل",
+    "scenes": [
+     {
+      "text": "تخيّل يا سيدي قلب عنترة... اللي اتعلق ببنت عمه عبلة بنت مالك بقوة كبيرة وخلى شعره كله غزل عفيف فيها.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A wide cinematic view of an open desert in Najd with black Bedouin tents and a lone campfire burning softly., open desert, night, calm, campfire, wide establishing shot",
+      "environment": "open desert, night, calm, campfire",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "لكن الروايات بتقول إن عمه مالك وأخوها عمرو رفضوا تماماً يزوجوه بنته... عشان لونه وأصله اللي كان بحسب أعراف الجاهلية.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An old Bedouin tent exterior in the shadows, with distant camel silhouettes moving slowly across the sand dunes., desert encampment, dusk, cool air, medium shot",
+      "environment": "desert encampment, dusk, cool air",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "وعشان يسدوا قدامه كل السبل ويخلصوا منه... طلبوا منه مهر مستحيل ومعجز ما يخطرش على بال حد خالص.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Close-up of an old rusted Arabian sword stuck in the desert sand with the sun setting behind distant rocky hills., desert, sunset, warm glowing light, close-up",
+      "environment": "desert, sunset, warm glowing light",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "طلبوا منه ألف ناقة من نوق النعمان المعروفة بالعصافير... مهر عشان يطول يخطب عبلة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A large herd of Arabian camels walking slowly across a vast sandy valley under a wide golden sky., desert valley, day, bright sunlight, wide shot",
+      "environment": "desert valley, day, bright sunlight",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "sand"
+     },
+     {
+      "text": "وهنا ما ترددش لحظة واحدة... وخرج عنترة في رحلة طويلة وخطيرة وسط الصحراء عشان يجيب المهر المعجز.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A lone horseman seen from behind riding a strong Arabian horse across rocky ridges towards the horizon., rocky desert hills, daytime, dusty wind, over-the-shoulder",
+      "environment": "rocky desert hills, daytime, dusty wind",
+      "composition": "over-the-shoulder",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "horses"
+     },
+     {
+      "text": "يا نهار أبيض على الأهوال اللي شافها في طريقه... ده وقع في الأسر وواجه الموت بعينيه.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A dark, narrow rocky canyon in the desert with shadows stretching long across the dry ground., deep canyon, harsh daylight, dry wind, low angle shot",
+      "environment": "deep canyon, harsh daylight, dry wind",
+      "composition": "low angle shot",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "tense",
+      "sfx": "wind"
+     },
+     {
+      "text": "وفي الآخر رجع لقبيلته ومعاه المهر كاملاً... كأنه بيثبت للكل إنه فارس ما بيعرفش المستحيل.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A grand Bedouin camp gathered around large fires at night, with shadows dancing on the tent walls., desert camp, night, warm fire glow, wide tracking shot",
+      "environment": "desert camp, night, warm fire glow",
+      "composition": "wide tracking shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "crowd"
+     },
+     {
+      "text": "لكن هل عمه وفى بوعده ولّا رجع يماطل تاني؟... دي الحكاية اللي اختلف فيها الرواة لحد النهاردة.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Distant silhouette of a solitary rider on a camel moving slowly towards the horizon under a twilight sky., open desert, twilight, quiet, wide panoramic shot",
+      "environment": "open desert, twilight, quiet",
+      "composition": "wide panoramic shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "نهاية الفارس الأسطوري",
+    "scenes": [
+     {
+      "text": "تخيل يا سيدي، عنترة بعد كل السنين دي، وصل لنهاية أيامه وهو شيخ جليل على وش الصحراء.",
+      "intro": "",
+      "visual": "elderly Arab figure seated on a rug, back turned, desert sunset behind, distant dunes, open desert, evening, gentle breeze, wide establishing shot",
+      "environment": "open desert, evening, gentle breeze",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "المصادر بتقول إنه عاش حوالي خمس وثمانين سنة، من سنة خمستمية وخمست وعشرين لحد ستمية وتمنية ميلادية.",
+      "intro": "",
+      "visual": "timeline scroll showing years 525 AD to 608 AD over a sand background, neutral, daylight, close-up of parchment with dates",
+      "environment": "neutral, daylight",
+      "composition": "close-up of parchment with dates",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "بس يا ترى، إزاي انتهت حياة الفارس اللي ما خافش من الموت في يوم؟ المصادر القديمة سكتت عن تفاصيل كتير.",
+      "intro": "",
+      "visual": "simple tent interior, silhouette of an old warrior looking outside, sunrise light through fabric, early morning, campfire glow, over-the-shoulder view",
+      "environment": "early morning, campfire glow",
+      "composition": "over-the-shoulder view",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "wind"
+     },
+     {
+      "text": "بتقول الروايات إن نهاية الأسطورة كانت في مواجهة أخيرة وهو عجوز، لما قابله أسد بن الحصين أو زر بن جابر.",
+      "intro": "",
+      "visual": "elderly tribal chief on a camel, approaching a lone old warrior near an oasis, midday desert, clear sky, medium shot from side",
+      "environment": "midday desert, clear sky",
+      "composition": "medium shot from side",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "intrigue",
+      "sfx": "horses"
+     },
+     {
+      "text": "القاتل استغل كبر سن الفارس وضعفه، فضربه ضربة غدر وهو على ظهر فرسه، فوقع عنترة على أرض نجد.",
+      "intro": "",
+      "visual": "two distant silhouettes confronting each other, desert background, tension in posture, late afternoon, golden light, low angle showing both figures",
+      "environment": "late afternoon, golden light",
+      "composition": "low angle showing both figures",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "tense",
+      "sfx": "sand"
+     },
+     {
+      "text": "سقط فارس بني عبس، وسكت الصوت اللي طالما هز أرض المعارك، واختلف المؤرخون في تفاصيل اللحظة الأخيرة دي.",
+      "intro": "",
+      "visual": "silhouette of a fallen warrior on sand, mourners gathered around, night sky with stars, night, cool breeze, wide shot with focus on the fallen figure",
+      "environment": "night, cool breeze",
+      "composition": "wide shot with focus on the fallen figure",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "sad",
+      "sfx": "crowd"
+     },
+     {
+      "text": "لكن اسم عنترة فضل حي، يتردد في المجالس ومعلقاته على ألسنة العرب، لأن الشجاعة الحقيقية ما بتوتش أبدًا.",
+      "intro": "",
+      "visual": "ancient manuscript page open, verses highlighted, faint glow around the historical figure name, study room, soft lamp light, close-up of parchment",
+      "environment": "study room, soft lamp light",
+      "composition": "close-up of parchment",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "لماذا تهمنا قصة عنترة",
+    "scenes": [
+     {
+      "text": "ليه قصة عنترة بتعيش معانا لحد دلوقتي يا سيدي؟",
+      "visual": "A weathered ancient parchment manuscript lying on a wooden table, illuminated by warm sunlight., An old study room with stone walls and wooden beams, daytime, quiet and atmospheric., Close-up macro shot",
+      "environment": "An old study room with stone walls and wooden beams, daytime, quiet and atmospheric.",
+      "composition": "Close-up macro shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "عشان الراجل ده بدأ حياته في قاع المجتمع... عبد محروم من أبسط حقوقه.",
+      "visual": "A lone silhouette of a man walking across a vast, barren desert under a harsh sun., Open Arabian desert, midday, bright glaring sun, sand dunes., Wide establishing shot",
+      "environment": "Open Arabian desert, midday, bright glaring sun, sand dunes.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "sad",
+      "sfx": "wind"
+     },
+     {
+      "text": "عاش طفولة كلها مرارة وحرمان وشظف عيش ومهانة دار.",
+      "visual": "Traditional black goat-hair Bedouin tents set up in a wide, empty desert valley., Najd desert, daytime, dusty winds blowing around the camp., Wide shot",
+      "environment": "Najd desert, daytime, dusty winds blowing around the camp.",
+      "composition": "Wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "sad",
+      "sfx": "wind"
+     },
+     {
+      "text": "أبوه كان سيده ومعلموش نسبه، وكان بيعاقبه على كل هفوة.",
+      "visual": "Inside a dark tent with soft light filtering through the woven goat-hair walls., Bedouin tent interior, dim lighting, quiet atmosphere., Medium shot",
+      "environment": "Bedouin tent interior, dim lighting, quiet atmosphere.",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "لكن لما الأيام دارت وضاقت على قومه، احتاجوا لفروسيته الحقيقية.",
+      "visual": "A heavy steel Arabian sword resting on a dark wool carpet inside a tent., Inside a traditional goat-hair tent, soft shadows, warm lantern light., Close-up",
+      "environment": "Inside a traditional goat-hair tent, soft shadows, warm lantern light.",
+      "composition": "Close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "وهنا غيّر كلمته الشهيرة: العبد لا يحسن الكر، بكلمة حريته.",
+      "visual": "An ancient Bedouin campfire burning brightly against the twilight desert sky., Desert camp at dusk, glowing embers, smoke rising into the cool air., Medium shot",
+      "environment": "Desert camp at dusk, glowing embers, smoke rising into the cool air.",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "بقى رمزا للشجاعة اللي مش بتعتمد على النسب ولا اللون.",
+      "visual": "An old inkwell and a reed pen resting beside a blank roll of parchment., Simple wooden desk, soft natural light coming from a small window., Medium shot",
+      "environment": "Simple wooden desk, soft natural light coming from a small window.",
+      "composition": "Medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "وشعره في المعلقة فضل شاهد على عبقرية فذة ما تتنسيش.",
+      "visual": "A lone rider on an Arabian horse standing on a high hilltop overlooking a vast valley., Rocky hills of Najd, late afternoon, clear sky., Wide epic shot",
+      "environment": "Rocky hills of Najd, late afternoon, clear sky.",
+      "composition": "Wide epic shot",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "warm",
+      "sfx": "horses"
+     },
+     {
+      "text": "قصته بتقول لكل واحد فينا إن الصبر والإرادة بيصنعوا المعجزات.",
+      "visual": "Footprints left behind in the golden sand of a desert dune leading toward the horizon., Desert dunes, bright daylight, gentle breeze blowing sand., Low angle shot",
+      "environment": "Desert dunes, bright daylight, gentle breeze blowing sand.",
+      "composition": "Low angle shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "sand"
+     },
+     {
+      "text": "مهما كانت الظروف صعبة وقاسية، تقدر تثبت نفسك.",
+      "visual": "An endless expanse of desert merging with the starry night sky on the horizon., Deep desert at night, countless stars, calm and serene., Wide establishing shot",
+      "environment": "Deep desert at night, countless stars, calm and serene.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "تفتكر لو كنت مكانه، كنت هتقدر تعمل زيه وتغير مصيرك؟ ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
+      "visual": "An ancient stone well in the middle of a quiet desert oasis surrounded by palm trees., Desert oasis at dusk, peaceful water reflection, calm mood., Wide establishing shot",
+      "environment": "Desert oasis at dusk, peaceful water reflection, calm mood.",
+      "composition": "Wide establishing shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   }
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "سر كلمة الحرية التي غيرت حياة عنترة",
+    "hook": "عارف الكلمة الوحيدة اللي غيرت حياة عنترة بن شداد من عبد لفارس العرب؟"
+   },
+   {
+    "angle": "الحقيقة وراء شجاعة عنترة الحقيقية",
+    "hook": "ليه عنترة رفض إنه يكون أشجع ناس بالطريقة التقليدية؟"
+   }
+  ],
+  "thumbnail": {
+   "visual": "Wide cinematic shot of a lone warrior on a black Arabian horse riding across a vast desert dune at sunset, dramatic golden light, historical atmosphere",
+   "text": "سر فارس العرب",
+   "chars": []
   },
-  "outline": {
-   "title": "إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟",
-   "logline": "قصة تحول عنترة بن شداد من عبد مهمش إلى فارس العرب الأبرز وشاعر المعلقة الخالدة.",
-   "source": "كتب الأغاني والمعاجم العربية وتاريخ ما قبل الإسلام",
-   "characters": [],
-   "style_extra": "cinematic documentary, pre-Islamic Arabian desert, warm sunset light, sand dunes, black goat-hair tents, historical realism, 8k resolution, photorealistic",
-   "chapters": [
-    {
-     "title": "بداية الحكاية والعبودية",
-     "summary": "التعريف بعنترة ومولد في نجد ومعاناته مع العبودية ونسبه لأمه زبيبة.",
-     "key_points": [
-      "ولد عنترة في بلاد نجد سنة خمسمائة وخمس وعشرين ميلادية",
-      "أمه كانت أميرة حبشية أسرت واستعبدت",
-      "عانى من مرارة الحرمان لعدم إقرار أبيه بنسبه في البداية"
-     ],
-     "words": 150
-    },
-    {
-     "title": "كلمة واحدة غيرت التاريخ",
-     "summary": "غارة قبيلة طيء وصرخة الأب كر يا عنترة وتحوله إلى حر.",
-     "key_points": [
-      "أغارت قبيلة طيء على بني عبس وشتت إبلهم",
-      "طلب الأب شداد من عنترة الكر فاستطاع بحكمة ورفض في البداية",
-      "صاح به أبوه كر وأنت حر فقاتل دفاعا عن قومه"
-     ],
-     "words": 155
-    },
-    {
-     "title": "سر الشجاعة الحقيقية",
-     "summary": "إجابة عنترة عن سر شجاعته ورفضه لقب الشجاعة العشوائية.",
-     "key_points": [
-      "سئل عنترة عما إذا كان أشجع الناس فنفى ذلك",
-      "أوضح أن شجاعته تعتمد على الإقدام بحزم والإحجام بحزم",
-      "استهدافه للضعيف الجبان لضرب ضربة تهز قلوب الشجعان"
-     ],
-     "words": 150
-    },
-    {
-     "title": "عبلة والمهر المستحيل",
-     "summary": "قصة حبه لعبلة بنت مالك وطلب المهر المعجز من عصافير النعمان.",
-     "key_points": [
-      "تعلق قلبه بابنة عمه عبلة بنت مالك",
-      "رفض الأب زواجه منها وطلب منه ألف ناقة من عصافير النعمان",
-      "خاض أهوالاً عظيمة في سبيل جلب المهر المعجز"
-     ],
-     "words": 155
-    },
-    {
-     "title": "نهاية الفارس الأسطوري",
-     "summary": "وفاة عنترة بعد حياة حافلة بالمعارك والفروسية في شيخوخته.",
-     "key_points": [
-      "عاش حوالي تسعين عاماً حتى أواخر القرن السادس وبداية السابع الميلادي",
-      "رواية مقتله على يد زر بن جابر النبهاني وهو شيخ كبير",
-      "ظل اسمه يتردد في كتب الأدب والشعر كرمز للفروسية"
-     ],
-     "words": 150
-    },
-    {
-     "title": "لماذا تهمنا قصة عنترة",
-     "summary": "استخلاص العبرة من قصة الفارس الذي صنع مجده بنفسه.",
-     "key_points": [
-      "كيف قهر الصعاب وتجاوز نظرة المجتمع له بالعبودية",
-      "بقيت معلقته وشعره شاهداً على عبقريته الفذة",
-      "دعوة للمشاهدين للتفكير في قيمة الإرادة والصبر"
-     ],
-     "words": 160
-    }
-   ],
-   "shorts": [
-    {
-     "angle": "سر كلمة الحرية التي غيرت حياة عنترة",
-     "hook": "عارف الكلمة الوحيدة اللي غيرت حياة عنترة بن شداد من عبد لفارس العرب؟"
-    },
-    {
-     "angle": "الحقيقة وراء شجاعة عنترة الحقيقية",
-     "hook": "ليه عنترة رفض إنه يكون أشجع ناس بالطريقة التقليدية؟"
-    }
-   ],
-   "thumbnail": {
-    "visual": "Wide cinematic shot of a lone warrior on a black Arabian horse riding across a vast desert dune at sunset, dramatic golden light, historical atmosphere",
-    "text": "سر فارس العرب",
-    "chars": []
-   },
-   "format": "investigation"
+  "sources": [
+   {
+    "title": "Wikipedia: عنترة بن شداد",
+    "url": "https://ar.wikipedia.org/wiki/عنترة_بن_شداد"
+   }
+  ],
+  "research_text": "### عنترة بن شداد\nأَبُو اَلْفَوَارِسِ عَنْتَرَةُ بْنُ شَدَّادِ بْنِ قُرَادٍ اَلْعَبْسِيُّ (525م - 608م) فارِسٌ عَرَبِيٌّ نَجْدِيٌّ مُضَرِيٌّ، يُعَدُّ مِنْ شُعَراء المُعَلَّقات، ومِنْ أشهر شُعَراء مُدَّةِ ما قبل الإسلام. اشتَهرَ بِشعر الفُروسية، وبِغَزلهِ العَفيف مَع مَعشوقَته عَبْلَةَ، عَدَّهُ ابْنُ سلَّام من الطّبقة السّادسة من الشّعراء مع أصحاب الواحدة. وهو أحد أغربة العرب الثّلاثة: (عنترة، وأمّه زبيبة، وخُفَاف بْن عُمَير الشَّرِيديِّ، وأمّه نُدبَة، والسُّلَيك بْن عَمْرِو السَّعْديّ، وأمّه سُلَكَة).\nوكان أبوه قد نفاه، وكان العرب في الجاهلية إذا كان لأحدهم ولد من أمّة (جارية) استعبده، ثم ادَّعاه بعد الكبر واعترف به وألحقه بنسبه.\nوكان سبب ادعاء أبيه إيّاه أن بعض أحياء العرب أغاروا على بني عبس فأصابوا منه واستاقوا إبلًا فتبعهم العبسيون فلحقوهم فقاتلوهم عمّا معهم، وعنترة يومئذ فيهم، فقال له أبوه: «كرّ يا عنترة»، فقال عنترة: «العبد لا يحسن الكر، إنّما يحسن الْحِلاب والصّر» فقال: «كرَّ وأنت حر». فَكرَّ، وقاتل يومئذ قتالًا حسنًا فادَّعاه أبوه بعد ذلك وألحقه بنسبه.\nلمّا أُنشدَ للنبي صلى الله عليه وسلم قول عنترة:\nوَلَقَد أَبِيتُ عَلَى الطَّوى وَأَظَلُّهُ ٭٭٭ حَتّى أَنَالَ بِهِ كَرِيمَ المَأكَلِ\nقال عليه الصّلاة والسّلام: «ما وصف لي أعرابي قط فأحببت أن أراه إلّا عنترة» ولكن هذا الحديث منكر\nقيل لعنترة: «أنت أشجع النّاس وأشدّها» قال: «لا»، قيل: «فبمَ إذن شاع لك هذا في النّاس؟» قال: «كنت أقدم إذا رأيت الإقدام عزمًا، وأحجم إذا رأيت الإحجام حزمًا، ولا أدخل موضعًا لا أرى لي منه مخرجًا، وكنت أعتمد الضّعيف الجبان فأضربه الضّربة الهائلة يطير لها قلب الشّجاع فأثني عليه فأقتله».\n\n== اسمه ==\nاشتق اسم عنترة من ضرب الذباب يقال له العنتر وإن كانت النون فيه ليست بزائدة (مثل قبيلة كندة أصلها كدة) فهو من العَتْرِ والعَتْرُ الذبح والعنترة أيضاً هو السلوك في الشدائد والشجاعة في الحرب. وإن كان الأقدمون لا يعرفون بأيهما كان يدعى: بعنتر أم بعنترة فقد اختلفوا أيضاً في كونه اسماً له أو لقباً. وكان عنترة يلقب بالفلحاء، من الفلح أي شق في شفته السفلى وكان يكنى بأبي الفوارس لفروسيته ويكنى بأبي المعايش وأبي أوفى وأبي المغلس لجرأته في الغلس أو لسواده الذي هو كالغلس، وقد ورث ذاك السواد من أمه زبيبة، إذ كانت أمه حبشية وبسبب هذا السواد الكثيف عده القدماء من أغرب العرب.\nدرج بعض الرواة على تسمية عنترة باسم عنتر أحياناً، ولربما استناداً إلى ما سمعوه من قوله:\n\nوقوله في موضع ثان:\n\nوقد شرح الخطيب التبريزي البيت الأول بقوله: «ويروى عنتر-أي بالضم- فمن رواه بفتح الراء فإنه رخّم عنترة وترك ما قبل المحذوف على حاله مفتوحاً، ومن روى عنتر وضمّ الراء احتمل الوجهين: أحدهما أن يكون قد جعل ما بقي اسماً على حاله إلّا أنه قد صار طرفاً كحرف الأعراب، والثاني ما رواه المبرّد عن بعضهم أنه كان يسمى» عنتراً«، فعلى هذا الوجه لا يجوز إلا الضمّ، هكذا ذكره النحاس، ويجوز أن يكون عنتر على هذا الوجه منصوباً بـ» يدعون\" \". ويذكر شارح القاموس أنه «قد يكون اسمه عنتراً كما ذهب إليه سيبويه». على أن المتواتر في الكتب المعتمدة وماعليه الكثيرون هو أن اسمه «عنترة» لا «عنتر» والعنترة السلوك في الشدائد والشجاعة في الحرب، وهذا أقرب إلى مسمى فارس بني عبس.\n\n== مولده ونشأته ==\nولد عنترة في بلاد نجد في أواسط شبه الجزيرة العربية في الربع الأول من القرن السادس الميلادي  ، وبالاستناد إلى أخباره، واشتراكه في حرب داحس والغبراء فقد حدّد ميلاده في سنة 525م. تعزّز هذه الأرقام تواتر الأخبار المتعلّقة بمعاصرته لكل من عمرو بن معديكرب والحطيئة وكلاهما أدرك الإسلام.\nأمه كانت أميرة حبشية يقال لها زبيبة ررغر، أُسرت في هجمة على قافلتها وأعجب بها شداد بن قراد الغطفاني فأنجب منها عنترة، وكان لعنترة أخوة من أمه عبيد هم جرير وشيبوب. وكان هو عبداً أيضاً لأن العرب كانت لا تعترف ببني الإماء إلا إذا امتازوا على أكفائهم ببطولة أو شاعرية أو سوى ذلك.\n\n== نسبه ==\nهو: عنترة بن عمرو بن شداد بن معاوية بن قراد بن مخزوم بن ربيعة بن عوذ بن مالك بن غالب بن قطيعة بن عبس بن بغيض بن ريث بن غطفان بن سعد بن قيس عيلان بن مضر.\n\n== صفاته ==\nوُلد عنترة لأب عربيّ وأمّ حبشيّة، فجاء مختلفاً عن بقية أقرانه في ضخامة خلقته وعبوس وجهه وتلفلف شعره وكبر شدقيه وصلابة عظامه وشدة منكبيه وطول قامته وشبه خلقته لأبيه شداد.\n\n== حياته في العبودية ==\n\nذاق عنترة مرارة الحرمان وشظف العيش ومهانة الدار لأن أباه لم يستلحقه بنسبه، فقد كان أبوه هو سيده، يعاقبه أشد العقاب على ما يقترفه من هنات، وكانت سمية زوجة أبيه تدس له عند أبيه وتحوك له المكائد، ومن ذلك أنها حرشت عليه أباه مرة، وقالت له: «إن عنترة يراودني عن نفسي». فغضب أبوه غضباً شديداً وعصفت برأسه حميته، فضربه ضرباً مبرحاً بالعصا وأتبعها بالسيف، ولكن سمية أدركتها الرحمة في النهاية فارتمت عليه باكية تمنع ضربات أبيه، فرقّ أبوه وكفّ عنه. فاعتبر عنترة بشعر يقول فيه:\n\n== استلحاقه بنسب أبيه ==\nذلك أن قبيلة طيء أغارت على عبس في ثأر لها، إذ سبق لقبيلة عبس أن غزتها واستاقت إبلها، وكان عنترة مع بني قومه في حومة النزال، ولكنه اشترك مدافعاً لا مهاجماً، وسبب ذلك ما روي أنه شارك من قبل في غزو طيء، ولكنهم بخسوه حقه في الغنائم، إذ فرضوا له نصيب العبد منها وهو النصف فأبى، ومن ثم تقاعس عن الخوض في المعركة. واشتد الخطب على بني عبس حتى كادت أن تُسلب خيراتها وتدور عليها الدوائر، وحينئذ صاح بعنترة أبوه قائلاً: «كُرّ يا عنترة!»، فأجاب عنترة على النداء: «لا يحسن العبد الكر إلا الحلاب والصر». وفي تلك اللحظة لم يجد أبوه بدلاً من أن يمنحه اعتباره فصاح به: «كُرّ وأنت حر». فكرّ عنترة وراح يهاجم وهو ينشد:\n\nوكان النصر لبني عبس فاحتفلت القبيلة بعنترة وكرمته.\n\n=== شعر عنترة في مجال الفخر ===\n\n== عنترة وعبلة ==\n\nتُذكر عبلة بنت مالك، ابنة عم عنترة بن شداد، في الروايات الأدبية والشعرية بوصفها محبوبته الأشهر، وقد ارتبط اسمها بقصته العاطفية معه في كثير من الأخبار والأشعار المنسوبة إليه. وتشير بعض المصادر إلى أن زواجه منها واجه صعوبات نسبت إلى موقف والدها مالك وأخيها عمرو.\nتقدم عنترة إلى عمه مالك يخطب ابنته عبلة، ولكنه رفض أن يزوج ابنته من رجل أسود. ويقال: إنه طلب منه تعجيزاً له وسداً للسبل في وجهه ألف ناقة من نوق النعمان المعروفة بالعصافير مهراً لإبنته، ويقال: أن عنترة خرج في طلب عصافير النعمان حتى يظفر بعبلة، وإنه لقي في سبيلها أهوالاً جساماً، ووقع في الأسر، ثم تحقق حلمه في النهاية وعاد إلى قبيلته ومعه مهر عبلة ألفاً من عصافير الملك النعمان. ولكن عمه عاد يماطله ويكلفه من أمره شططاً، ثم فكر في أن يتخلص منه، فعرض ابنته على فرسان القبائل على أن يكون المهر رأس عنترة.\nثم تكون النهاية التي أغفلتها المصادر القديمة وتركت الباحثين عنها يختلفون حولها، فمنهم من يرى أن عنترة فاز بعبلة وتزوجها، ومنهم من يرى أنه لم يتزوجها، وإنما ظفر بها فارس آخر من فرسان العرب.\nوقد سكتت المصادر العربية عن ذكر عبلة إلا في مجال تشبيب عنترة بها وحبه لها، فلم تنوّه عما إذا كان قد تزوج بها أم بقي حبه معلقاً.\nحيث ذهب البعض إلى القول بأن عنترة لم يتزوج عبلة، بل تبتل في حبها، وأن أباها وأخاها منعاه من زواجها، وأنها زوجت أحد أشراف قومها على رغم عنترة. وقد قاس أصحاب هذا الرأي قولهم هذا قياساً على عادة العرب من منعها بناتها أن يزففن إلى من يشبب بهن قبل الزواج.\nويميل البعض إلى الرأي القائل أن عنترة تزوج عبلة لعوامل وأسباب، منها أنه قد استلحق بنسب أبيه فزالت عنه هجنة النسب وأصبح ابن عم لعبلة، ثم إنه كان من أشهر فرسان قبيلة بني عبس بل فارسا من فرسان العرب، وقوته وفروسيته مما لا يغفله من حسابه من يريد زواج عبلة، إذ إنه سيتعرض لانتقام عنترة وثأره لكرامته.\n\n== وفاته ==\nانتهت حياة عنترة بعد أن بلغ من العمر تسعين عاماً تقريباً، فقد كانت حياته منحصرة بين سنتي 525 و 615 ميلادية، وذكر الزركلي في الأعلام أن وفاته كانت في عام 600 ميلادية، وهو ما يوازي العام الثاني والعشرين قبل الهجرة.\nوذكر في نهاية عنترة روايات عدة، على أن الرواية المتداولة والمرجّحة هي رواية صاحب الأغاني بقوله أن عنترة أغار على بني نبهان من طيء فطرد لهم طريدة وهو شيخ كبير، فجعل يرتجز وهو يطردها ويقول:\nآثار ظُلمان بقاعٍ محربٍ.\nقال: وكان زرّ (وقيل وزر) بن جابر النبهاني في فتوّة، فرماه وقال: خذها وأنا ابن سلمى، فقطع مطاه (أي ظهره)، فتحامل بالرمية حتى أتى أهله، فقال وهو مجروح:\n\nقال ابن الكلبي: وكان الذي قتله يلقّب بالأسد الرهيص الطائي.\n\n== عنترة بن شداد في السينما والتلفزيون ==\n\nجسدت شخصية عنترة بن شداد في مسلسلات وأفلام منها:\n\n1945 : فيلم عنتر وعبلة فيلم مصري من إخراج نيازي مصطفى وبطولة سراج منير وكوكا\n1948 : فيلم مغامرات عنتر وعبلة فيلم مصري من إخراج صلاح أبو سيف ومن بطولة سراج منير وكوكا\n1961 : فيلم عنتر يغزو الصحراء فيلم مصري من إخراج نيازي مصطفى ومن بطولة فريد شوقي وكوكا\n1961 : فيلم عنتر بن شداد فيلم مصري من إخراج نيازي مصطفى ومن بطولة فريد شوقي وكوكا\n1974 : فيلم عنتر في بلاد الرومان فيلم لبناني من إخراج سمير الغصيني ومن بطولة محمد المولى وسيلفانا بدرخان\n1974 : فيلم عنتر فارس الصحراء فيلم مصري من إخراج محمد سلمان  ومن بطولة محمود سعيد وسميرة توفيق\n1974 : مسلسل قوم عنتر مسلسل إماراتي من إخراج محمود أبو العباس ومن بطولة ضاعن جمعة وسلطان الشاعر\n1978 : مسلسل عنترة بن شداد مسلسل مصري من إخراج عباس أرناؤوط ومن بطولة أحمد مرعي وتيسير فهمي\n1987 : مسرحية عنتر بن شداد مسرحية كويتية من إخراج أحمد عبد الحليم ومن بطولة إبراهيم الحربي واستقلال أحمد وأحمد الصالح\n2007 : مسلسل عنترة بن شداد مسلسل كويتي من إخراج رامي حنا ومن بطولة فيصل العميري وكندة حنا\n2017 : فيلم عنترة ابن ابن ابن شداد فيلم مصري من إخراج شريف إسماعيل ومن بطولة محمد هنيدي ودرة\n\n== انظر أيضًا ==\nمعلقة عنترة بن شداد.\nفيلم عنتر بن شداد.\n\n== مراجع ==\n\n== وصلات خارجية ==\n\nمقالة عنترة بن شداد في الموسوعة العربية \nعنترة بن شداد على موقع بوابة الشعراء.\nعنترة بن شداد على موسوعة الديوان الشعرية.",
+  "format": "investigation",
+  "review": {
+   "score": 10,
+   "applied": 0,
+   "problems": []
   },
-  "chapter_0": [
+  "shorts": [
    {
-    "text": "تخيّل يا سيدي الصحراء في القرن السادس الميلادي، في بلاد نجد تحديداً سنة خمسمائة وخمس وعشرين.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Wide cinematic desert landscape in Nejd with rolling sand dunes under a vast twilight sky, ancient nomadic setting.",
-    "environment": "open desert, late afternoon, warm golden light, wind-swept sand",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "wind"
+    "n": 1,
+    "angle": "سر كلمة الحرية التي غيرت حياة عنترة بن شداد من عبد لفارس العرب",
+    "scenes": [
+     {
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. كلمة واحدة غيرت تاريخ عنترة بن شداد من عبد لفارس العرب.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 12,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "كلمة واحدة",
+       "عنترة"
+      ]
+     },
+     {
+      "text": "لما طيء هجمت على بني عبس، الكل احتاج دراعه وسيفه.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 7,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "horses",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "طيء",
+       "دراعه وسيفه"
+      ]
+     },
+     {
+      "text": "شداد صرخ بيه عشان يدافع عن قومه ومالنا.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 9,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "urgent",
+      "beat": "build",
+      "emphasis": [
+       "شداد",
+       "قومه"
+      ]
+     },
+     {
+      "text": "لكن عنترة رد عليه بمرارة وقسوة شديدة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 10,
+      "visual": "",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "sad",
+      "beat": "build",
+      "emphasis": [
+       "بمرارة",
+       "قسوة"
+      ]
+     },
+     {
+      "text": "قال بكل ألم: العبد لا يحسن الكر إنما يحسن الحلاب.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 10,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "sad",
+      "beat": "build",
+      "emphasis": [
+       "العبد",
+       "الحلاب"
+      ]
+     },
+     {
+      "text": "الخطر كان بيزيد وكل حاجة بتضيع بسرعة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 11,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "wind",
+      "delivery": "tense",
+      "beat": "twist",
+      "emphasis": [
+       "الخطر",
+       "بتضيع"
+      ]
+     },
+     {
+      "text": "هنا الأب صرخ بأعلى صوت يغير كل التاريخ.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 12,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "boom",
+      "delivery": "urgent",
+      "beat": "twist",
+      "emphasis": [
+       "الأب صرخ",
+       "يغير كل التاريخ"
+      ]
+     },
+     {
+      "text": "كُرّ وأنت حر! الكلمة اللي صنعت أسطورة فارس العرب.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 12,
+      "visual": "",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "swords",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "وأنت حر",
+       "أسطورة فارس العرب"
+      ]
+     },
+     {
+      "text": "الحكاية كاملة على القناة. ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 13,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "الحكاية كاملة",
+       "القناة"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "الكلمة الوحيدة التي غيرت حياة عنتر بن شداد للأبد",
+      "سر كلمة الحرية التي صنعت فارس العرب عنترة",
+      "كيف تحول عنترة من عبد لفارس قومه بكلمة واحدة؟"
+     ],
+     "best": 0,
+     "hook_line": "عارف الكلمة الوحيدة اللي غيرت حياة عنترة بن شداد من عبد لفارس العرب؟",
+     "screen_hook": "الكلمة اللي غيرت حياة عنترة!",
+     "hashtags": [
+      "#Shorts",
+      "#عنترة_بن_شداد",
+      "#تاريخ_العرب",
+      "#قصص_عربية",
+      "#أساطير_العرب"
+     ],
+     "title": "الكلمة الوحيدة التي غيرت حياة عنتر بن شداد للأبد"
+    }
    },
    {
-    "text": "هناك اتولد طفل في قبيلة عبس، هينسبوه لأب عربي من أشرافها، لكن أمه كانت أميرة حبشية أسرت وسقطت في العبودية.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Distant silhouette of a Bedouin camp with black goat-hair tents pitched near a dry riverbed among rocky hills.",
-    "environment": "Arabian desert, campfires starting in the distance, dusk",
-    "composition": "medium wide shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "الولد ده هو عنتر بن شداد، أبو الفوارس وأشهر شعراء العرب في الجاهلية، بس بدايته ما كانتش سهلة أبداً.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up of a heavy iron sword and a leather saddle resting against a weathered wooden tent pole.",
-    "environment": "inside a Bedouin tent, soft dim light casting deep shadows",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "عاش سنين طويلة يذوق مرارة الحرمان وشظف العيش، عشان أبوه ما رضيش يعترف بنسبه في الأول واعتبره عبد زي بقية الخدم.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A lone figure of a young man carrying heavy wooden buckets of water near a stone desert well.",
-    "environment": "arid desert oasis, dry harsh sunlight, barren rocky ground",
-    "composition": "medium shot from behind",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "sad",
-    "sfx": "none"
-   },
-   {
-    "text": "العرب في الوقت ده كانوا بيستعبدوا أولاد الإماء وما بيعترفوش بهم، إلا لو ظهرت منهم بطولة استثنائية تشرف القبيلة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Several Arabian horses standing tied near low acacia trees in a wide dry valley, desert dust hanging in the air.",
-    "environment": "Nejd valley, bright daylight, hot and dry wind",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "horses"
-   },
-   {
-    "text": "يا نهار أبيض! إزاي شاب وُلد في الظروف دي وبلا نسب معترف بيه، يتحول لفارس تحسب له كل القبائل ألف حساب؟",
-    "scripture": "",
-    "intro": "",
-    "visual": "An ancient leather-bound manuscript scroll lying open on a coarse woven mat inside a simple tent, lit by a single beam of light.",
-    "environment": "interior tent, dust motes floating in a sunbeam",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "استنى معايا الحكاية، وعارف حصل إيه لما طيء هجمت على عبس وفجأة الكل احتاج دراعه وسيفه؟ ده اللي هنعرفه في الفصل الجاي.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Distant horsemen riding across a dusty horizon under a dramatic stormy sky, kicking up clouds of sand.",
-    "environment": "open desert plains, gathering storm clouds, dim dramatic light",
-    "composition": "wide landscape shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "sand"
+    "n": 2,
+    "angle": "الحقيقة وراء شجاعة عنترة الحقيقية وفلسفته في المعارك",
+    "scenes": [
+     {
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. الشجاعة عند عنترة مش مجرد تهوّر أو قوة عمياء.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 17,
+      "visual": "Cinematic wide shot of an empty, vast desert under a dramatic twilight sky, minimalist and moody.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "wind",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "مش مجرد تهوّر"
+      ]
+     },
+     {
+      "text": "ده كان بيعتبرها عقل وحسابات دقيقة بين الإقدام والإحجام.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 18,
+      "visual": "Close-up shot of an ancient Arab sword resting on the desert sand, reflecting the sunset light.",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "عقل وحسابات"
+      ]
+     },
+     {
+      "text": "عمره ما دخل مكان وهو مش شايف له مخرج آمن.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 21,
+      "visual": "A narrow, rocky canyon pass in the Arabian desert with dramatic shadows and golden sunlight.",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "مخرج آمن"
+      ]
+     },
+     {
+      "text": "أما السر الأكبر بقى...",
+      "scripture": "",
+      "intro": "",
+      "image_from": 22,
+      "visual": "Medium shot of a campfire burning brightly in the dark desert, throwing sparks upward.",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "twist",
+      "emphasis": [
+       "السر الأكبر"
+      ]
+     },
+     {
+      "text": "فكانت طريقته الذكية في اختيار أضعف شخص في صفوف الأعداء.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 23,
+      "visual": "Distant silhouette of a lone rider on a camel against a massive sand dune.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "طريقته الذكية"
+      ]
+     },
+     {
+      "text": "ويوجه له ضربة واحدة مهولة تهز قلوب أجرأ الشجعان!",
+      "scripture": "",
+      "intro": "",
+      "image_from": 24,
+      "visual": "A burst of sand kicked up by a galloping horse in the desert, blurred motion, warm tones.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "horses",
+      "delivery": "urgent",
+      "beat": "twist",
+      "emphasis": [
+       "ضربة واحدة"
+      ]
+     },
+     {
+      "text": "دي الفلسفة اللي صنعت أسطورة أبي الفوارس على مر التاريخ.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 25,
+      "visual": "Wide cinematic view of ancient Bedouin tents set up in a lush desert oasis with palm trees.",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "أسطورة أبي الفوارس"
+      ]
+     },
+     {
+      "text": "الحكاية كاملة على القناة. ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 43,
+      "visual": "Close-up of an old parchment map texture with soft warm lighting from the side.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "الحكاية كاملة"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "سر شجاعة عنترة الحقيقية التي لم تعرفها من قبل",
+      "ليه عنترة رفض يكون أشجع الناس بالطريقة التقليدية؟",
+      "الفلسفة السرية لفروسية عنترة بن شداد"
+     ],
+     "best": 1,
+     "hook_line": "ليه عنترة رفض إنه يكون أشجع الناس بالطريقة التقليدية؟",
+     "screen_hook": "سر شجاعة عنترة الحقيقية",
+     "hashtags": [
+      "#Shorts",
+      "#عنترة_بن_شداد",
+      "#تاريخ_العرب",
+      "#حكايات_عربية"
+     ],
+     "title": "ليه عنترة رفض يكون أشجع الناس بالطريقة التقليدية؟"
+    }
    }
   ],
-  "chapter_1": [
-   {
-    "text": "بص بقى يا سيدي، في يوم من الأيام، قبيلة طيء أغارت على بني عبس... وعاوزين ينهبوا الإبل ويشتتوها كلها.",
-    "visual": "A wide cinematic shot of a hostile desert raiding party riding horses and camels toward a distant Bedouin camp.",
-    "environment": "Open desert, noon, dusty air, camels and horses, scattered black tents.",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "horses"
-   },
-   {
-    "text": "الوضع بقى صعب قوي على بني عبس، وكادت الدوائر تدور عليهم... وهنا شداد، أبو عنترة، بص حواليه ومالقاش غير ابنه.",
-    "visual": "Close-up of a worried tribal elder looking across the battlefield, holding a spear.",
-    "environment": "Desert battlefield, rocky valley, bright sunlight, dust rising.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "urgent",
-    "sfx": "battle"
-   },
-   {
-    "text": "شداد صرخ بصوت عالي: كُرّ يا عنترة! دافع عن قومك ومالنا!... لكن عنترة كان في قلبه وجع السنين والعبودية.",
-    "visual": "A warrior on a strong Arabian horse looking back hesitantly amidst the chaos of battle.",
-    "environment": "Desert valley, rocky terrain, dust and wind.",
-    "composition": "over-the-shoulder",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "tense",
-    "sfx": "wind"
-   },
-   {
-    "text": "رد عليه بكل قسوة ومرارة وقال: العبد لا يحسن الكر... إنما يحسن الحلاب والصر!... إنت استعبدتني وماعترفتش بيا.",
-    "visual": "Close-up of a heavy iron milking bowl resting on the sand near a black goat-hair tent.",
-    "environment": "Bedouin camp, quiet corner away from the noise, sand and simple wooden bowls.",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "sad",
-    "sfx": "none"
-   },
-   {
-    "text": "الخطر كان بيزيد وكل حاجة بتضيع... وهنا الأب ما لقاش قدامه حل تاني غير إنه يعترف بابنه قدام الكل.",
-    "visual": "Wide shot of a desperate elder shouting across the turbulent lines of the tribe.",
-    "environment": "Rocky desert pass, midday, intense shadows, horses moving fast.",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "swords"
-   },
-   {
-    "text": "صاح بيه أبوه بصوت هز المكان كله: كُرّ وأنت حر!... الكلمة دي غيرت تاريخ عنترة للأبد وبدأت حكاية تانية خالص.",
-    "visual": "A lone powerful horseman charging forward with a raised spear, leading a counter-attack.",
-    "environment": "Desert valley, dust storm, bright sun, galloping horses.",
-    "composition": "low angle",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "intrigue",
-    "sfx": "horses"
-   },
-   {
-    "text": "عنترة هجم بكل شجاعة وقاتل قتال العظماء لحد ما نصر قومه... تفتكر الفارس اللي حرر نفسه بالسيف هيسكت لحد هنا؟",
-    "visual": "A triumphant horseman standing proudly on a rocky hill overlooking the peaceful valley at sunset.",
-    "environment": "Rocky desert hills, golden hour, long shadows, calm wind.",
-    "composition": "wide landscape",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "wind"
-   }
+  "yt": {
+   "titles": [
+    "إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟",
+    "قصة عنترة بن شداد من العبودية إلى المجد والشعر",
+    "سر شجاعة عنترة بن شداد ومهر عبلة المستحيل"
+   ],
+   "best": 0,
+   "why_best": "العنوان جذاب ومباشر ويطرح سؤالاً مثيرًا يدفع المشاهد لمتابعة قصة تحول عنترة بن شداد.",
+   "description_intro": "تعالوا نعرف مع بعض إزاي عنترة بن شداد اتنقل من حياة العبودية والتهميش وبقى فارس العرب الأبرز وصاحب المعلقة الخالدة. هنحكي تفاصيل قصة حب عبلة والمهر المستحيل اللي غير مجرى التاريخ.",
+   "hashtags": [
+    "#عنترة_بن_شداد",
+    "#حكايات_العرب",
+    "#تاريخ_العرب"
+   ],
+   "tags": [
+    "عنترة بن شداد",
+    "قصة عنترة",
+    "عبلة",
+    "حكايات العرب",
+    "أبطال العرب",
+    "فروسية الجاهلية",
+    "شعر العرب",
+    "المعلقات",
+    "قصص تاريخية",
+    "تاريخ العرب",
+    "التاريخ العربي",
+    "حكايات التاريخ",
+    "تاريخ",
+    "الأندلس",
+    "التاريخ الإسلامي",
+    "وثائقي"
+   ],
+   "pinned_comment": "يا ترى إيه أكتر موقف أثر فيكم في رحلة عنترة من العبودية للفروسية؟ استنى آراكم في الكومنتات!",
+   "playlist": "حكايات العرب",
+   "title": "إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟"
+  },
+  "style": "cinematic historical documentary film still, period-accurate setting for the story's exact era, natural desert sunlight or campfire light, rich film colour grade, 35mm, epic sense of place, people only from behind, in silhouette or at a distance, no faces in close-up, no gore, no text, letters, signs or calligraphy anywhere, no modern objects, no street lamps, cinematic documentary, pre-Islamic Arabian desert, warm sunset light, sand dunes, black goat-hair tents, historical realism, 8k resolution, photorealistic",
+  "voice": "ar-VoiceTut-Mohammed",
+  "mood": "desert",
+  "warnings": [
+   "Egyptian agent rewrote 1 narration lines into Egyptian colloquial"
   ],
-  "chapter_2": [
-   {
-    "text": "تخيّل يا سيدي... حد سأل عنترة وهو في عز مجده الفُروسِي:",
-    "scripture": "",
-    "intro": "",
-    "visual": "A wide cinematic shot of a vast desert landscape in Najd under the golden hour sun, with rocky hills and shadows stretching across the sand.",
-    "environment": "open desert, late afternoon, warm golden sunlight",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "wind"
-   },
-   {
-    "text": "يا أبا الفوارس... هل أنت أشجع الناس وأشدّهم في الحرب؟",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up on a traditional Bedouin spear planted vertically in the sand, casting a long shadow.",
-    "environment": "desert sand, daylight, calm atmosphere",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "لكن الإجابة كانت مفاجأة للكل... نفاها عنترة تماماً!",
-    "scripture": "",
-    "intro": "",
-    "visual": "An ancient leather shield resting against a rough woolen tent pole inside a Bedouin tent.",
-    "environment": "inside a black goat-hair tent, dim warm light",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "tense",
-    "sfx": "none"
-   },
-   {
-    "text": "وقال بكل ثقة... الشجاعة مش مجرد قوة عمياء ولا تهوّر,",
-    "scripture": "",
-    "intro": "",
-    "visual": "A horseman riding a powerful Arabian horse across the desert plains, seen from a far distance in silhouette.",
-    "environment": "open desert, bright day, dust kicked up by hooves",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "calm",
-    "sfx": "horses"
-   },
-   {
-    "text": "دي عقل وحسابات دقيقة جداً بين الإقدام والإحجام.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An old parchment map lying on a woven rug inside a tent, lit by a soft beam of light.",
-    "environment": "tent interior, soft light, ancient atmosphere",
-    "composition": "overhead close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "كان بيقول إنه بيقدم إذا شاف الإقدام عزم صحيح...",
-    "scripture": "",
-    "intro": "",
-    "visual": "A group of Arabian horses standing near a desert water well at sunset.",
-    "environment": "desert well, rocky ground, twilight",
-    "composition": "wide landscape",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "ويحجم لو شاف إن الإحجام هو الحزم بعينه.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A Bedouin warrior looking across the horizon from a high rocky cliff.",
-    "environment": "rocky mountain pass, windy day",
-    "composition": "low angle shot",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "tense",
-    "sfx": "wind"
-   },
-   {
-    "text": "ولا يدخل أبداً مكان وهو مش شايف له مخرج آمن!",
-    "scripture": "",
-    "intro": "",
-    "visual": "A narrow rocky canyon in the desert with steep walls and sand on the ground.",
-    "environment": "narrow valley, shadows, bright sky above",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "أما السر الأكبر بقى... فكانت طريقته الذكية في المعارك.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A curved Arabian sword (saif) lying on a traditional patterned carpet.",
-    "environment": "tent floor, warm ambient light",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "كان بيدوّر على الضعيف الجبان في صفوف الأعداء...",
-    "scripture": "",
-    "intro": "",
-    "visual": "Distant figures of opposing groups facing each other across the desert sand.",
-    "environment": "open plain, dusty air, daytime",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "tense",
-    "sfx": "battle"
-   },
-   {
-    "text": "ويوجه له ضربة واحدة مهولة تهز قلوب أجرأ الشجعان!",
-    "scripture": "",
-    "intro": "",
-    "visual": "A burst of sand kicked up by a charging horse, shot from a low angle close to the ground.",
-    "environment": "desert floor, bright sunlight",
-    "composition": "low angle close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "swords"
-   },
-   {
-    "text": "ودي الفلسفة اللي صنعت أسطورة أبي الفوارس على مر الزمان.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A lone Bedouin rider walking his horse slowly under a vast starry desert night sky.",
-    "environment": "night desert, starry sky, campfire glow in the distance",
-    "composition": "wide landscape shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "wind"
-   },
-   {
-    "text": "عشان تعرف إن القوة لوحدها من غير عقل ما تعملش بطل.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An ancient clay oil lamp flickering on a low wooden stool inside a dark tent.",
-    "environment": "tent interior, warm candlelight, deep shadows",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "وده سر من أسرار خلود حكايته لحد النهارده.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A silhouette of a rider against the bright horizon of the Arabian desert at dawn.",
-    "environment": "desert horizon, morning light, soft mist",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "تفتكر الشجاعة بالحرب محتاجة إيه أكتر من كده؟",
-    "scripture": "",
-    "intro": "",
-    "visual": "A path of camel footprints leading across the golden dunes into the distance.",
-    "environment": "desert dunes, midday sun, bright lighting",
-    "composition": "wide tracking shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   }
-  ],
-  "chapter_3": [
-   {
-    "text": "تخيّل يا سيدي قلب عنترة... اللي اتعلق ببنت عمه عبلة بنت مالك بقوة كبيرة وخلى شعره كله غزل عفيف فيها.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A wide cinematic view of an open desert in Najd with black Bedouin tents and a lone campfire burning softly.",
-    "environment": "open desert, night, calm, campfire",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "wind"
-   },
-   {
-    "text": "لكن الروايات بتقول إن عمه مالك وأخوها عمرو رفضوا تماماً يزوجوه بنته... عشان لونه وأصله اللي كان بحسب أعراف الجاهلية.",
-    "scripture": "",
-    "intro": "",
-    "visual": "An old Bedouin tent exterior in the shadows, with distant camel silhouettes moving slowly across the sand dunes.",
-    "environment": "desert encampment, dusk, cool air",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "none"
-   },
-   {
-    "text": "وعشان يسدوا قدامه كل السبل ويخلصوا منه... طلبوا منه مهر مستحيل ومعجز ما يخطرش على بال حد خالص.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Close-up of an old rusted Arabian sword stuck in the desert sand with the sun setting behind distant rocky hills.",
-    "environment": "desert, sunset, warm glowing light",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "طلبوا منه ألف ناقة من نوق النعمان المعروفة بالعصافير... مهر عشان يطول يخطب عبلة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A large herd of Arabian camels walking slowly across a vast sandy valley under a wide golden sky.",
-    "environment": "desert valley, day, bright sunlight",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "sand"
-   },
-   {
-    "text": "وهنا ما ترددش لحظة واحدة... وخرج عنترة في رحلة طويلة وخطيرة وسط الصحراء عشان يجيب المهر المعجز.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A lone horseman seen from behind riding a strong Arabian horse across rocky ridges towards the horizon.",
-    "environment": "rocky desert hills, daytime, dusty wind",
-    "composition": "over-the-shoulder",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "horses"
-   },
-   {
-    "text": "يا نهار أبيض على الأهوال اللي شافها في طريقه... ده وقع في الأسر وواجه الموت بعينيه.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A dark, narrow rocky canyon in the desert with shadows stretching long across the dry ground.",
-    "environment": "deep canyon, harsh daylight, dry wind",
-    "composition": "low angle shot",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "tense",
-    "sfx": "wind"
-   },
-   {
-    "text": "وفي الآخر رجع لقبيلته ومعاه المهر كاملاً... كأنه بيثبت للكل إنه فارس ما بيعرفش المستحيل.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A grand Bedouin camp gathered around large fires at night, with shadows dancing on the tent walls.",
-    "environment": "desert camp, night, warm fire glow",
-    "composition": "wide tracking shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "crowd"
-   },
-   {
-    "text": "لكن هل عمه وفى بوعده ولّا رجع يماطل تاني؟... دي الحكاية اللي اختلف فيها الرواة لحد النهاردة.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Distant silhouette of a solitary rider on a camel moving slowly towards the horizon under a twilight sky.",
-    "environment": "open desert, twilight, quiet",
-    "composition": "wide panoramic shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "intrigue",
-    "sfx": "none"
-   }
-  ],
-  "chapter_4": [
-   {
-    "text": "تخيل يا سيدي، عنترة بعد كل السنين دي، وصل لنهاية أيامه وهو شيخ جليل على وش الصحراء.",
-    "intro": "",
-    "visual": "elderly Arab figure seated on a rug, back turned, desert sunset behind, distant dunes",
-    "environment": "open desert, evening, gentle breeze",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "warm",
-    "sfx": "wind"
-   },
-   {
-    "text": "المصادر بتقول إنه عاش حوالي خمس وثمانين سنة، من سنة خمستمية وخمست وعشرين لحد ستمية وتمنية ميلادية.",
-    "intro": "",
-    "visual": "timeline scroll showing years 525 م to 608 م over a sand background",
-    "environment": "neutral, daylight",
-    "composition": "close-up of parchment with dates",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "بس يا ترى، إزاي انتهت حياة الفارس اللي ما خافش من الموت في يوم؟ المصادر القديمة سكتت عن تفاصيل كتير.",
-    "intro": "",
-    "visual": "simple tent interior, silhouette of an old warrior looking outside, sunrise light through fabric",
-    "environment": "early morning, campfire glow",
-    "composition": "over-the-shoulder view",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "wind"
-   },
-   {
-    "text": "بتقول الروايات إن نهاية الأسطورة كانت في مواجهة أخيرة وهو عجوز، لما قابله أسد بن الحصين أو زر بن جابر.",
-    "intro": "",
-    "visual": "elderly tribal chief on a camel, approaching a lone old warrior near an oasis",
-    "environment": "midday desert, clear sky",
-    "composition": "medium shot from side",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "intrigue",
-    "sfx": "horses"
-   },
-   {
-    "text": "القاتل استغل كبر سن الفارس وضعفه، فضربه ضربة غدر وهو على ظهر فرسه، فوقع عنترة على أرض نجد.",
-    "intro": "",
-    "visual": "two distant silhouettes confronting each other, desert background, tension in posture",
-    "environment": "late afternoon, golden light",
-    "composition": "low angle showing both figures",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "tense",
-    "sfx": "sand"
-   },
-   {
-    "text": "سقط فارس بني عبس، وسكت الصوت اللي طالما هز أرض المعارك، واختلف المؤرخون في تفاصيل اللحظة الأخيرة دي.",
-    "intro": "",
-    "visual": "silhouette of a fallen warrior on sand, mourners gathered around, night sky with stars",
-    "environment": "night, cool breeze",
-    "composition": "wide shot with focus on the fallen figure",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "sad",
-    "sfx": "crowd"
-   },
-   {
-    "text": "لكن اسم عنترة فضل حي، يتردد في المجالس ومعلقاته على ألسنة العرب، لأن الشجاعة الحقيقية ما بتوتش أبدًا.",
-    "intro": "",
-    "visual": "ancient manuscript page open, verses highlighted, faint glow around the name عنترة",
-    "environment": "study room, soft lamp light",
-    "composition": "close-up of parchment",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   }
-  ]
+  "label_start": "",
+  "label_end": "صور وتعليق صوتي مولّدة بالذكاء الاصطناعي",
+  "language": "ar",
+  "scripture_tag": "ترجمة فاندايك"
  }
 }
