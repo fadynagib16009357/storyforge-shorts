@@ -19,829 +19,1411 @@
  "also_upload": "",
  "created": "2026-12-23T10:13:28+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 2,
- "detail": "Writing: chapter 4",
+ "stage": "images",
+ "progress": 22,
+ "detail": "Generating images: 16/64",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-23T10:13:28+00:00] job created for bible-chronicles: English Expressions Quiz: 10 everyday English expressions. For each one, show the expression in a sentence, ask the viewer what it means with 3 choices (A, B, C (english_lessons, 10 long min, 2 Shorts, publish=public)"
+  "[2026-12-23T10:13:28+00:00] job created for bible-chronicles: English Expressions Quiz: 10 everyday English expressions. For each one, show the expression in a sentence, ask the viewer what it means with 3 choices (A, B, C (english_lessons, 10 long min, 2 Shorts, publish=public)",
+  "[2026-12-23T10:43:34+00:00] plan ready: 'English Expressions Quiz: 10 Everyday Phrases', 7 chapters, 75 scenes, 1310 words, 2 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "927406959"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T10:42:38+00:00",
- "plan_steps": {
-  "research": {
-   "text": "",
-   "sources": []
-  },
-  "outline": {
-   "title": "English Expressions Quiz: 10 Everyday Phrases",
-   "logline": "Test your English with ten real-life expressions and learn how to use them naturally like a native speaker.",
-   "source": "Standard modern English usage",
-   "characters": [
-    {
-     "id": "narrator",
-     "name": "Teacher",
-     "look": "friendly adult with a warm smile, casual neat sweater, bright modern classroom background, soft warm lighting"
-    }
-   ],
-   "style_extra": "warm pastel tones, clean minimal illustration style, bright daylight, cozy atmosphere",
-   "chapters": [
-    {
-     "title": "The Daily Quiz",
-     "summary": "Introduction to the quiz format and why native speakers use short expressions instead of literal words.",
-     "key_points": [
-      "Native speakers use idioms to save time and add feeling",
-      "Literal translations often fail",
-      "Ten common expressions tested in real situations"
-     ],
-     "words": 220
-    },
-    {
-     "title": "At the Coffee Shop",
-     "summary": "Expressions for ordering food, making small talk, and handling unexpected delays.",
-     "key_points": [
-      "To chip in",
-      "On the house",
-      "Spill the beans"
-     ],
-     "words": 220
-    },
-    {
-     "title": "The Job Interview",
-     "summary": "Phrases used in professional settings to describe effort, success, and challenges.",
-     "key_points": [
-      "Call it a day",
-      "Back to the drawing board",
-      "Ace an interview"
-     ],
-     "words": 220
-    },
-    {
-     "title": "Talking About Money",
-     "summary": "Common idioms related to spending, saving, and financial choices.",
-     "key_points": [
-      "Cost an arm and a leg",
-      "Break the bank"
-     ],
-     "words": 215
-    },
-    {
-     "title": "Handling Mistakes",
-     "summary": "How to apologize, fix errors, and move forward using everyday English.",
-     "key_points": [
-      "Under the weather",
-      "Once in a blue moon"
-     ],
-     "words": 215
-    },
-    {
-     "title": "Reviewing Your Score",
-     "summary": "Summary of all ten expressions with quick example sentences for reinforcement.",
-     "key_points": [
-      "Quick recap of meanings",
-      "Check your total score",
-      "Common learner mistakes"
-     ],
-     "words": 215
-    },
-    {
-     "title": "Keep Practicing",
-     "summary": "Final practice task and the channel call to action.",
-     "key_points": [
-      "Write your own sentence in the comments",
-      "Final encouraging words",
-      "Standard closing call to action"
-     ],
-     "words": 195
-    }
-   ],
-   "shorts": [
-    {
-     "angle": "What does 'cost an arm and a leg' actually mean?",
-     "hook": "Do you think this phrase means body parts or expensive prices?"
-    },
-    {
-     "angle": "The secret behind 'call it a day'",
-     "hook": "Stop translating this phrase literally; here is what it really means."
-    }
-   ],
-   "thumbnail": {
-    "visual": "a bright cozy café table with a steaming coffee cup, a notebook with a question mark, warm morning sunlight",
-    "text": "English Quiz",
-    "chars": [
-     "narrator"
+ "updated": "2026-12-23T10:44:03+00:00",
+ "plan": {
+  "title": "English Expressions Quiz: 10 Everyday Phrases",
+  "logline": "Test your English with ten real-life expressions and learn how to use them naturally like a native speaker.",
+  "source": "Standard modern English usage",
+  "characters": [
+   {
+    "id": "narrator",
+    "name": "Teacher",
+    "look": "friendly adult with a warm smile, casual neat sweater, bright modern classroom background, soft warm lighting"
+   }
+  ],
+  "style_extra": "warm pastel tones, clean minimal illustration style, bright daylight, cozy atmosphere",
+  "chapters": [
+   {
+    "title": "The Daily Quiz",
+    "scenes": [
+     {
+      "text": "Have you ever felt confused when native English speakers use short phrases that make no sense word for word?",
+      "visual": "A thoughtful adult sitting at a wooden table looking at an open notebook, warm indoor lighting, medium shot., bright cozy room, daytime, wooden desk and notebook",
+      "environment": "bright cozy room, daytime, wooden desk and notebook",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Today, we start our daily quiz on ten common everyday phrases that native speakers use all the time.",
+      "visual": "A friendly teacher smiling directly at the camera in a modern classroom, soft warm light, upper body shot., modern classroom, daytime, bright window in background, medium close-up",
+      "environment": "modern classroom, daytime, bright window in background",
+      "composition": "medium close-up",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "By the end of this quiz, you will recognize these ten idioms easily and speak with greater confidence every day.",
+      "visual": "A close-up of a hand writing clear notes in a blank journal with a blue pen, bright natural daylight., desk with a journal, daytime, indoor lighting",
+      "environment": "desk with a journal, daytime, indoor lighting",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Why do native speakers use idioms instead of plain words? The first big reason is speed and efficiency.",
+      "visual": "Two colleagues chatting easily beside a coffee station in a bright contemporary office, medium shot., modern office break room, daytime, soft natural light",
+      "environment": "modern office break room, daytime, soft natural light",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A two-word idiom often replaces a long, clunky sentence during a quick chat at work or school.",
+      "visual": "Two friends talking happily over mugs of tea at a small wooden café table, warm morning light., casual café, daytime, sunny window background, medium shot",
+      "environment": "casual café, daytime, sunny window background",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Short expressions also add warmth, humor, and strong feeling to regular conversations between good friends.",
+      "visual": "A person laughing and gesturing gently while speaking across a table, soft focus room background., bright living room, daytime, soft lighting, medium close-up",
+      "environment": "bright living room, daytime, soft lighting",
+      "composition": "medium close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Translating word by word does not work here. When you translate literally, the real meaning is lost.",
+      "visual": "A person looking down at an open reference book with a thoughtful, puzzled look, warm indoor light., study desk with books, daytime, soft lighting, close-up",
+      "environment": "study desk with books, daytime, soft lighting",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "For example, saying an item costs an arm and a leg has nothing to do with surgery. It means very expensive.",
+      "visual": "A shopper looking at a small price tag on a coat rack with wide eyes and a smile, retail shop., bright boutique clothing store, daytime, clean interior, medium shot",
+      "environment": "bright boutique clothing store, daytime, clean interior",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "In this lesson, we test ten expressions inside real situations you face at the store, at work, and with friends.",
+      "visual": "A friendly instructor writing clean numbers one through ten on a clean whiteboard in a bright classroom., bright classroom, daytime, clean wall background, medium shot",
+      "environment": "bright classroom, daytime, clean wall background",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Listen carefully to each mini story, choose your answer, and repeat the phrase out loud after me.",
+      "visual": "A student wearing headphones looking attentively at a laptop screen on a tidy desk, soft side lighting., home study area, daytime, tidy desk setup, over-the-shoulder",
+      "environment": "home study area, daytime, tidy desk setup",
+      "composition": "over-the-shoulder",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "Get ready to challenge your English skills right now with question number one.",
+      "visual": "A smiling teacher standing ready with an open notebook, giving a calm encouraging gesture to the viewer., bright modern room, daytime, soft lighting, medium shot",
+      "environment": "bright modern room, daytime, soft lighting",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     }
     ]
    },
-   "format": "situation"
+   {
+    "title": "At the Coffee Shop",
+    "scenes": [
+     {
+      "text": "Imagine you walk into a cozy café with two friends. You are ready to practice three natural everyday phrases.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Three friends walking through the glass door of a sunny neighborhood café, smiling and talking., Cozy café entrance, morning sunlight, potted plants, wooden door frame, no readable signs, medium shot",
+      "environment": "Cozy café entrance, morning sunlight, potted plants, wooden door frame, no readable signs",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "door"
+     },
+     {
+      "text": "First, the bill arrives on a small tray. You decide to share the cost together. We say, to chip in.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A wooden table with coffee cups, where several hands reach forward placing coins and cards on a tray., Café interior, warm morning light, wooden table, ceramic mugs, close-up",
+      "environment": "Café interior, warm morning light, wooden table, ceramic mugs",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Chip in. Chip in. It means to contribute money or help toward a shared goal with a group.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The friendly teacher in a neat sweater smiling directly at the camera, explaining with open hands., Bright modern classroom, soft warm lighting, neutral studio background, medium close-up",
+      "environment": "Bright modern classroom, soft warm lighting, neutral studio background",
+      "composition": "medium close-up",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "You can say: Let's each chip in five dollars for the pastry. Everyone gives a small part.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A plate of freshly baked blueberry muffins and croissants on a rustic café table., Café counter, soft natural morning light, ceramic plates, napkins, close-up",
+      "environment": "Café counter, soft natural morning light, ceramic plates, napkins",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Suddenly, the barista smiles and brings extra cookies. She says they are free. We say, on the house.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A barista in a clean apron placing a small plate of warm cookies next to coffee cups with a friendly smile., Café counter, soft indoor lighting, espresso machine in soft focus background, medium shot",
+      "environment": "Café counter, soft indoor lighting, espresso machine in soft focus background",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     },
+     {
+      "text": "On the house. On the house. This means the café or restaurant pays for it, not the customer.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The teacher looking encouraging, gesturing clearly while explaining the phrase., Bright modern classroom, warm ambient light, medium close-up",
+      "environment": "Bright modern classroom, warm ambient light",
+      "composition": "medium close-up",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "For example: We waited twenty minutes for a table, so our hot drinks were on the house.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Two steaming ceramic cups of cappuccino with latte art sitting on a sunny wooden café table., Café interior by a window, morning sunshine, quiet ambiance, close-up",
+      "environment": "Café interior by a window, morning sunshine, quiet ambiance",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now, your friend looks very excited because she knows a secret. You want her to tell you immediately.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Two friends leaning across a small café table, one whispering excitedly with wide eyes., Intimate café corner, warm indoor light, blurred background, medium shot",
+      "environment": "Intimate café corner, warm indoor light, blurred background",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "You ask her to spill the beans. Spill the beans. This idiom means to reveal secret information.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The teacher smiling knowingly, leaning slightly forward toward the camera., Bright modern classroom, warm studio lighting, medium close-up",
+      "environment": "Bright modern classroom, warm studio lighting",
+      "composition": "medium close-up",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "You say: Please do not spill the beans about the surprise party! Keep the news safe until tomorrow.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A person holding a finger to their lips in a gentle shushing gesture, laughing with friends at a table., Café seating area, soft daytime light, colorful coffee mugs, medium close-up",
+      "environment": "Café seating area, soft daytime light, colorful coffee mugs",
+      "composition": "medium close-up",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "So remember: chip in, on the house, and spill the beans. Next, let us prepare for a job interview.",
+      "scripture": "",
+      "intro": "",
+      "visual": "The teacher giving a cheerful nod, ready to introduce the next topic., Bright modern classroom, soft warm lighting, medium close-up",
+      "environment": "Bright modern classroom, soft warm lighting",
+      "composition": "medium close-up",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "whoosh"
+     }
+    ]
+   },
+   {
+    "title": "The Job Interview",
+    "scenes": [
+     {
+      "text": "Welcome to chapter three. Today we look at professional English for the job interview.",
+      "scripture": "",
+      "intro": "",
+      "visual": "friendly adult with a warm smile sitting at a clean wooden desk with a modern laptop, bright office setting, bright modern office, daytime, indoor, notebook and pen on desk, medium shot",
+      "environment": "bright modern office, daytime, indoor, notebook and pen on desk",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "By the end of this chapter, you will know three useful phrases to talk about work, effort, and success.",
+      "scripture": "",
+      "intro": "",
+      "visual": "friendly adult gesturing gently toward the camera, warm soft lighting, bright modern classroom background, daytime, indoor, medium close-up",
+      "environment": "bright modern classroom background, daytime, indoor",
+      "composition": "medium close-up",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Our first phrase is: Call it a day. Call it a day.",
+      "scripture": "",
+      "intro": "",
+      "visual": "a professional worker closing a laptop on an office desk at the end of the workday, modern corporate office, evening light through large windows, medium shot",
+      "environment": "modern corporate office, evening light through large windows",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "To call it a day means to stop working because you have finished enough for today.",
+      "scripture": "",
+      "intro": "",
+      "visual": "two colleagues smiling and packing their bags to leave the office together, office workspace, warm indoor lighting, daytime, wide shot",
+      "environment": "office workspace, warm indoor lighting, daytime",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here is an example: We worked hard for eight hours, so let us call it a day.",
+      "scripture": "",
+      "intro": "",
+      "visual": "a person walking out of glass office doors into the bright street outside, city street, late afternoon, clear sky, medium tracking shot",
+      "environment": "city street, late afternoon, clear sky",
+      "composition": "medium tracking shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Our second phrase is: Back to the drawing board. Back to the drawing board.",
+      "scripture": "",
+      "intro": "",
+      "visual": "a designer looking at notes spread across a wooden table, shaking their head slightly with a smile, creative studio, bright daylight, desk with paper sketches, medium shot",
+      "environment": "creative studio, bright daylight, desk with paper sketches",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "This means a plan failed, so you must start a new plan from the beginning.",
+      "scripture": "",
+      "intro": "",
+      "visual": "someone erasing notes on a clean white board in a meeting room, bright meeting room, indoor, daytime, over-the-shoulder shot",
+      "environment": "bright meeting room, indoor, daytime",
+      "composition": "over-the-shoulder shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Wrong: Let us go back to the drawing board to fix this small typo. Right: That project failed, back to the drawing board.",
+      "scripture": "",
+      "intro": "",
+      "visual": "a person pointing at a paper chart and talking with a colleague, bright office, daytime, indoor, medium shot",
+      "environment": "bright office, daytime, indoor",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Our third phrase is: Ace an interview. Ace an interview.",
+      "scripture": "",
+      "intro": "",
+      "visual": "a confident candidate shaking hands with a smiling interviewer across a desk, modern corporate office, bright natural light, daytime, medium shot",
+      "environment": "modern corporate office, bright natural light, daytime",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "To ace an interview means to do extremely well in a job interview.",
+      "scripture": "",
+      "intro": "",
+      "visual": "a smiling person holding a folder and walking out of an office building with confidence, city sidewalk, sunny day, modern building exterior, wide shot",
+      "environment": "city sidewalk, sunny day, modern building exterior",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here is an example: She practiced every common question and managed to ace an interview.",
+      "scripture": "",
+      "intro": "",
+      "visual": "friendly adult smiling at the camera in a modern classroom setting, bright modern classroom background, indoor, daytime, medium close-up",
+      "environment": "bright modern classroom background, indoor, daytime",
+      "composition": "medium close-up",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Talking About Money",
+    "scenes": [
+     {
+      "text": "Welcome to chapter four. Today we learn two idioms about money: cost an arm and a leg, and break the bank.",
+      "scripture": "",
+      "intro": "",
+      "visual": "friendly teacher smiling warmly in a bright modern classroom, bright modern classroom, daytime, indoor, books on shelf, medium shot",
+      "environment": "bright modern classroom, daytime, indoor, books on shelf",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "First, cost an arm and a leg. Cost an arm and a leg. This means something is very, very expensive.",
+      "scripture": "",
+      "intro": "",
+      "visual": "person looking at a very high price tag on a nice jacket in a bright shop, clothing boutique, daytime, indoor, close-up",
+      "environment": "clothing boutique, daytime, indoor",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here is an example. That new phone costs an arm and a leg. That new phone costs an arm and a leg.",
+      "scripture": "",
+      "intro": "",
+      "visual": "person holding a modern smartphone and looking worried at the receipt, living room, daytime, indoor, medium shot",
+      "environment": "living room, daytime, indoor",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here is another example. Tickets to the concert cost an arm and a leg. Tickets to the concert cost an arm and a leg.",
+      "scripture": "",
+      "intro": "",
+      "visual": "person looking at a computer screen showing expensive concert tickets, home desk, daytime, indoor, over-the-shoulder",
+      "environment": "home desk, daytime, indoor",
+      "composition": "over-the-shoulder",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now let us look at the second phrase. Break the bank. Break the bank.",
+      "scripture": "",
+      "intro": "",
+      "visual": "friendly teacher pointing to a small chalkboard with phrase written clearly, bright modern classroom, daytime, indoor, medium shot",
+      "environment": "bright modern classroom, daytime, indoor",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "To break the bank means to spend all your money, or to cost too much money.",
+      "scripture": "",
+      "intro": "",
+      "visual": "person opening an empty piggy bank and looking surprised, kitchen table, daytime, indoor, close-up",
+      "environment": "kitchen table, daytime, indoor",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here is an example. We want a simple vacation that will not break the bank. Will not break the bank.",
+      "scripture": "",
+      "intro": "",
+      "visual": "couple happily looking at travel brochures on a wooden table, living room, daytime, indoor, medium shot",
+      "environment": "living room, daytime, indoor",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Here is another example. Buying this used car will not break the bank. Will not break the bank.",
+      "scripture": "",
+      "intro": "",
+      "visual": "person smiling while leaning against a clean reliable car, outdoor parking lot, daytime, sunny, wide shot",
+      "environment": "outdoor parking lot, daytime, sunny",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Remember, cost an arm and a leg means very expensive. Break the bank means spending too much money.",
+      "scripture": "",
+      "intro": "",
+      "visual": "friendly teacher smiling and holding a small notepad, bright modern classroom, daytime, indoor, medium shot",
+      "environment": "bright modern classroom, daytime, indoor",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now, write your own sentence with cost an arm and a leg in the comments below.",
+      "scripture": "",
+      "intro": "",
+      "visual": "friendly teacher gesturing warmly toward the viewer with a bright smile, bright modern classroom, daytime, indoor, medium shot",
+      "environment": "bright modern classroom, daytime, indoor",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   },
+   {
+    "title": "Handling Mistakes",
+    "scenes": [
+     {
+      "text": "Now we move to handling mistakes. You’ll learn how to apologize, fix errors, and keep conversation smooth.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher standing beside a chalkboard, smiling and gesturing with one hand, bright modern classroom, daytime, soft warm lighting, chalkboard and desk props, medium shot",
+      "environment": "bright modern classroom, daytime, soft warm lighting, chalkboard and desk props",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "If you hurt someone, say 'I’m sorry' clearly. I’m sorry. I’m sorry. It shows respect.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher looking gently at the camera, hand open as if offering an apology, classroom, soft afternoon light, a small plant on a table, close‑up",
+      "environment": "classroom, soft afternoon light, a small plant on a table",
+      "composition": "close‑up",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "You can add details: I’m sorry for the mistake. I’m sorry for the mistake. It clarifies.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher writing the sentence on a whiteboard, pointing at the, classroom, daylight, whiteboard and markers visible, over‑the‑shoulder view of the board",
+      "environment": "classroom, daylight, whiteboard and markers visible",
+      "composition": "over‑the‑shoulder view of the board",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "When you’re ill, say you’re 'under the weather'. I’m under the weather today. I’m under the weather today.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher holding a steaming mug, looking slightly tired, cozy corner of the classroom, window showing light rain outside, medium shot",
+      "environment": "cozy corner of the classroom, window showing light rain outside",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "If you missed a meeting because you’re sick, apologize and explain: I’m under the weather, so I couldn’t attend.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher standing beside a calendar, crossing out a meeting slot, classroom wall with calendar, bright morning light, wide establishing shot",
+      "environment": "classroom wall with calendar, bright morning light",
+      "composition": "wide establishing shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "A rare error can be called 'once in a blue moon'. I make that mistake once in a blue moon.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher pointing to a night sky illustration with a blue moon, classroom ceiling poster of night sky, soft evening glow, close‑up on the poster and teacher’s hand",
+      "environment": "classroom ceiling poster of night sky, soft evening glow",
+      "composition": "close‑up on the poster and teacher’s hand",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "tilt_up",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "After apologizing, offer to fix it: I’ll correct it right away. I’ll correct it right away.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher holding a pen ready to write, smiling confidently, desk with notebook, natural light from a window, medium shot",
+      "environment": "desk with notebook, natural light from a window",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Wrong: 'My bad.' Right: 'I’m sorry, that was my mistake.' Wrong: My bad. Right: I’m sorry, that was my mistake.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher with two speech bubbles above head, one labeled 'Wrong' the other 'Right', classroom backdrop, bright lighting, simple illustrated bubbles, over‑the‑shoulder view of the bubbles",
+      "environment": "classroom backdrop, bright lighting, simple illustrated bubbles",
+      "composition": "over‑the‑shoulder view of the bubbles",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Once you’ve apologized and fixed the issue, move forward confidently. Everyone appreciates honesty and effort.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher walking forward with a confident stride, classroom door open behind, classroom hallway, late afternoon light, open door leading outside, wide shot",
+      "environment": "classroom hallway, late afternoon light, open door leading outside",
+      "composition": "wide shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Remember: I’m sorry, I’m under the weather, once in a blue moon, I’ll correct it right away.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher holding a notepad with the four key phrases listed as bullet points, classroom desk, soft lamp light, evening ambience, close‑up on notepad and teacher’s face",
+      "environment": "classroom desk, soft lamp light, evening ambience",
+      "composition": "close‑up on notepad and teacher’s face",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Now write a short apology using one of these phrases in the comments below. I look forward to reading them.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher looking at a floating comment box, smiling encouragingly, virtual classroom interface, subtle gradient background, medium shot",
+      "environment": "virtual classroom interface, subtle gradient background",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Teacher waving goodbye, classroom door framed by sunrise light, classroom doorway, early morning, warm glow through windows, wide establishing shot",
+      "environment": "classroom doorway, early morning, warm glow through windows",
+      "composition": "wide establishing shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Reviewing Your Score",
+    "scenes": [
+     {
+      "text": "Let us review all ten expressions. Let us check your total score and look at common learner mistakes together now.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A smiling teacher standing by a clean board holding a notebook in a bright classroom., Bright modern classroom, daytime, indoor, notebook and pen., medium shot",
+      "environment": "Bright modern classroom, daytime, indoor, notebook and pen.",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "First, \"call it a day.\" It means to stop working. Example: Let us call it a day.",
+      "scripture": "",
+      "intro": "",
+      "visual": "Two colleagues smiling and closing their laptops on wooden desks at sunset., Modern office, late afternoon, warm light, wooden desks., wide establishing shot",
+      "environment": "Modern office, late afternoon, warm light, wooden desks.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Second, \"break a leg.\" It means good luck. Example: Break a leg at your big show tonight.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A smiling person holding a microphone backstage before going onto a bright stage., Backstage area, evening, warm stage lights, curtains., over-the-shoulder",
+      "environment": "Backstage area, evening, warm stage lights, curtains.",
+      "composition": "over-the-shoulder",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Third, \"piece of cake.\" It means very easy. Example: The English test was a piece of cake.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A happy student looking at a paper on a desk with a satisfied smile., Bright study room, daytime, wooden table, papers., medium shot",
+      "environment": "Bright study room, daytime, wooden table, papers.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Fourth, \"under the weather.\" It means feeling sick. Example: I feel a bit under the weather today.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A person sitting on a comfortable sofa holding a warm mug of tea., Cozy living room, daytime, soft natural light, sofa., medium shot",
+      "environment": "Cozy living room, daytime, soft natural light, sofa.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "Fifth, \"cost an arm and a leg.\" It means very expensive. Example: That new phone cost an arm and a leg.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A person looking at a shiny new smartphone in a bright modern room., Bright living room, daytime, modern furniture., close-up",
+      "environment": "Bright living room, daytime, modern furniture.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Sixth, \"hit the sack.\" It means to go to sleep. Example: I am tired, so I will hit the sack.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A cozy bedroom with a neatly made bed and soft morning light., Bedroom, morning, soft sunlight, pillows and blankets., wide establishing shot",
+      "environment": "Bedroom, morning, soft sunlight, pillows and blankets.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Seventh, \"spill the beans.\" It means to share a secret. Example: Come on, spill the beans!",
+      "scripture": "",
+      "intro": "",
+      "visual": "Two friends sitting at a small coffee shop table laughing together., Cozy café, afternoon, warm lighting, wooden table., medium shot",
+      "environment": "Cozy café, afternoon, warm lighting, wooden table.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Eighth, \"burn the midnight oil.\" It means to work late into the night. Example: She studied hard and burned the midnight oil.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A desk with an open book and a warm glowing desk lamp in a quiet room., Study room, night, dark background, warm lamp light., close-up",
+      "environment": "Study room, night, dark background, warm lamp light.",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Ninth, \"bite off more than you can chew.\" It means taking on too many tasks at once.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A person looking at a desk with many open notebooks and a thoughtful expression., Office desk, daytime, natural light, books and pens., medium shot",
+      "environment": "Office desk, daytime, natural light, books and pens.",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Tenth, \"miss the boat.\" It means to miss an opportunity. Example: Buy your ticket now or you will miss the boat.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A traveler standing at a train station platform looking at a schedule board., Train station platform, daytime, bright sunlight., wide establishing shot",
+      "environment": "Train station platform, daytime, bright sunlight.",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     }
+    ]
+   },
+   {
+    "title": "Keep Practicing",
+    "scenes": [
+     {
+      "text": "You finished the quiz! Great job today. Learning new phrases takes time, but every step makes you better.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A smiling teacher standing by a bright window in a modern cozy room, holding a notebook., bright modern room, daytime, indoor, notebook and pen on a wooden desk, medium shot",
+      "environment": "bright modern room, daytime, indoor, notebook and pen on a wooden desk",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Now it is time for your final practice task. This helps you remember what you learned today.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A close-up of a wooden desk with an open notebook and a colorful pen ready to write., cozy wooden desk, daytime, indoor, warm sunlight",
+      "environment": "cozy wooden desk, daytime, indoor, warm sunlight",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Write your own sentence with one of the phrases from the quiz in the comments below.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A person typing on a sleek laptop keyboard in a bright, tidy home office., modern home office, daytime, indoor, green houseplant in the background, over-the-shoulder shot",
+      "environment": "modern home office, daytime, indoor, green houseplant in the background",
+      "composition": "over-the-shoulder shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Reading and writing your own examples is the best way to make these words stick in your mind.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A cup of coffee next to an open journal filled with neat handwritten English notes., sunny kitchen table, morning, indoor, ceramic mug, close-up",
+      "environment": "sunny kitchen table, morning, indoor, ceramic mug",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Try to use the exact words we practiced so you can build real confidence in daily conversations.",
+      "scripture": "",
+      "intro": "",
+      "visual": "An open notebook on a wooden table with a highlighter resting on the paper., bright study room, daytime, indoor, warm light, medium shot",
+      "environment": "bright study room, daytime, indoor, warm light",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Do not be afraid to make mistakes. Mistakes just mean you are trying hard and growing.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A friendly teacher smiling warmly and gesturing with open hands in a bright classroom., bright modern classroom, daytime, indoor, soft warm lighting, medium shot",
+      "environment": "bright modern classroom, daytime, indoor, soft warm lighting",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Keep practicing every day, even if it is only for a few minutes. Consistency is the true key.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A small green plant sitting on a windowsill with soft morning sunlight shining through., cozy room, morning, indoor, warm sunlight, close-up",
+      "environment": "cozy room, morning, indoor, warm sunlight",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "Thank you for joining this lesson and studying hard with me today. You are doing wonderful work.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A friendly teacher waving hello with a warm, encouraging smile in a bright room., bright modern room, daytime, indoor, soft warm lighting, medium shot",
+      "environment": "bright modern room, daytime, indoor, soft warm lighting",
+      "composition": "medium shot",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
+      "scripture": "",
+      "intro": "",
+      "visual": "A warm and inviting modern study space with a glowing desk lamp and books., cozy study room, evening, indoor, warm ambient light, wide establishing shot",
+      "environment": "cozy study room, evening, indoor, warm ambient light",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime"
+     }
+    ]
+   }
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "What does 'cost an arm and a leg' actually mean?",
+    "hook": "Do you think this phrase means body parts or expensive prices?"
+   },
+   {
+    "angle": "The secret behind 'call it a day'",
+    "hook": "Stop translating this phrase literally; here is what it really means."
+   }
+  ],
+  "thumbnail": {
+   "visual": "a bright cozy café table with a steaming coffee cup, a notebook with a question mark, warm morning sunlight",
+   "text": "ENGLISH QUIZ",
+   "chars": [
+    "narrator"
+   ]
   },
-  "chapter_0": [
+  "sources": [],
+  "research_text": "",
+  "format": "situation",
+  "review": {
+   "score": 8,
+   "applied": 2,
+   "problems": [
+    "Typo in phrase: 'bte off more than you can chew'",
+    "Extra words added to standard channel CTA"
+   ]
+  },
+  "shorts": [
    {
-    "text": "Have you ever felt confused when native English speakers use short phrases that make no sense word for word?",
-    "visual": "A thoughtful adult sitting at a wooden table looking at an open notebook, warm indoor lighting, medium shot.",
-    "environment": "bright cozy room, daytime, wooden desk and notebook",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
+    "n": 1,
+    "angle": "Explain what 'cost an arm and a leg' actually means in simple English.",
+    "scenes": [
+     {
+      "text": "Does this phrase mean body parts or expensive prices?",
+      "scripture": "",
+      "intro": "",
+      "image_from": 34,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "arm and a leg"
+      ]
+     },
+     {
+      "text": "It has nothing to do with surgery or body parts.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 7,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "nothing to do"
+      ]
+     },
+     {
+      "text": "Instead, it simply means something is very, very expensive.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 34,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "very expensive"
+      ]
+     },
+     {
+      "text": "For example: That new phone costs an arm and a leg.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 35,
+      "visual": "",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "new phone"
+      ]
+     },
+     {
+      "text": "Tickets to the big concert cost an arm and a leg too.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 36,
+      "visual": "",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "twist",
+      "emphasis": [
+       "big concert"
+      ]
+     },
+     {
+      "text": "Never translate idioms word by word in English.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 6,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "urgent",
+      "beat": "build",
+      "emphasis": [
+       "word by word"
+      ]
+     },
+     {
+      "text": "Full lesson on the channel. Subscribe and become a fluent English speaker.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 74,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "Subscribe"
+      ]
+     }
     ],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
+    "yt": {
+     "titles": [
+      "What Does 'Cost An Arm And A Leg' Mean?",
+      "Stop Translating English Idioms Literally",
+      "Learn Common English Money Idioms Fast"
+     ],
+     "best": 0,
+     "hook_line": "Do you think this phrase means body parts or expensive prices?",
+     "screen_hook": "What does cost an arm and a leg mean?",
+     "hashtags": [
+      "#Shorts",
+      "#EnglishIdioms",
+      "#LearnEnglish",
+      "#EnglishVocabulary"
+     ],
+     "title": "What Does 'Cost An Arm And A Leg' Mean?"
+    },
+    "img_keys": []
    },
    {
-    "text": "Today, we start our daily quiz on ten common everyday phrases that native speakers use all the time.",
-    "visual": "A friendly teacher smiling directly at the camera in a modern classroom, soft warm light, upper body shot.",
-    "environment": "modern classroom, daytime, bright window in background",
-    "composition": "medium close-up",
-    "chars": [
-     "narrator"
+    "n": 2,
+    "angle": "Stop translating 'call it a day' literally; discover its true meaning for daily English conversation.",
+    "scenes": [
+     {
+      "text": "Stop translating 'call it a day' literally. Here is what it really means.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 25,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "call it a day",
+       "literally"
+      ]
+     },
+     {
+      "text": "It has nothing to do with sunset or time. It means stopping work.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A tired office worker closing a laptop computer on a tidy desk under warm evening desk lamp light.",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "stopping work"
+      ]
+     },
+     {
+      "text": "Because you have finished enough for today. You are finally done.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A person stretching arms happily in a cozy home office with soft golden hour light coming through the window.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "finished enough"
+      ]
+     },
+     {
+      "text": "For example: We worked hard for eight hours, so let us call it a day.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 26,
+      "visual": "",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "call it a day"
+      ]
+     },
+     {
+      "text": "Use this phrase to finish your shift at work or tasks at home.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Two colleagues smiling and packing their bags in a bright modern workspace before leaving.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "finish your shift"
+      ]
+     },
+     {
+      "text": "Full lesson on the channel. Subscribe and become a fluent English speaker.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 74,
+      "visual": "",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "Subscribe",
+       "fluent English speaker"
+      ]
+     }
     ],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "By the end of this quiz, you will recognize these ten idioms easily and speak with greater confidence every day.",
-    "visual": "A close-up of a hand writing clear notes in a blank journal with a blue pen, bright natural daylight.",
-    "environment": "desk with a journal, daytime, indoor lighting",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Why do native speakers use idioms instead of plain words? The first big reason is speed and efficiency.",
-    "visual": "Two colleagues chatting easily beside a coffee station in a bright contemporary office, medium shot.",
-    "environment": "modern office break room, daytime, soft natural light",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "A two-word idiom often replaces a long, clunky sentence during a quick chat at work or school.",
-    "visual": "Two friends talking happily over mugs of tea at a small wooden café table, warm morning light.",
-    "environment": "casual café, daytime, sunny window background",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Short expressions also add warmth, humor, and strong feeling to regular conversations between good friends.",
-    "visual": "A person laughing and gesturing gently while speaking across a table, soft focus room background.",
-    "environment": "bright living room, daytime, soft lighting",
-    "composition": "medium close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Translating word by word does not work here. When you translate literally, the real meaning is lost.",
-    "visual": "A person looking down at an open reference book with a thoughtful, puzzled look, warm indoor light.",
-    "environment": "study desk with books, daytime, soft lighting",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "For example, saying an item costs an arm and a leg has nothing to do with surgery. It means very expensive.",
-    "visual": "A shopper looking at a small price tag on a coat rack with wide eyes and a smile, retail shop.",
-    "environment": "bright boutique clothing store, daytime, clean interior",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "In this lesson, we test ten expressions inside real situations you face at the store, at work, and with friends.",
-    "visual": "A friendly instructor writing clean numbers one through ten on a clean whiteboard in a bright classroom.",
-    "environment": "bright classroom, daytime, clean wall background",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Listen carefully to each mini story, choose your answer, and repeat the phrase out loud after me.",
-    "visual": "A student wearing headphones looking attentively at a laptop screen on a tidy desk, soft side lighting.",
-    "environment": "home study area, daytime, tidy desk setup",
-    "composition": "over-the-shoulder",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "Get ready to challenge your English skills right now with question number one.",
-    "visual": "A smiling teacher standing ready with an open notebook, giving a calm encouraging gesture to the viewer.",
-    "environment": "bright modern room, daytime, soft lighting",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
+    "yt": {
+     "titles": [
+      "What Does 'Call It A Day' Really Mean?",
+      "Stop Translating This Common English Phrase",
+      "Master The Idiom Call It A Day Fast"
+     ],
+     "best": 0,
+     "hook_line": "Stop translating 'call it a day' literally; here is what it really means.",
+     "screen_hook": "What 'Call It A Day' Really Means",
+     "hashtags": [
+      "#Shorts",
+      "#LearnEnglish",
+      "#EnglishIdioms",
+      "#SpeakEnglish"
+     ],
+     "title": "What Does 'Call It A Day' Really Mean?"
+    },
+    "img_keys": [
+     1,
+     2,
+     4
+    ]
    }
   ],
-  "chapter_1": [
-   {
-    "text": "Imagine you walk into a cozy café with two friends. You are ready to practice three natural everyday phrases.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Three friends walking through the glass door of a sunny neighborhood café, smiling and talking.",
-    "environment": "Cozy café entrance, morning sunlight, potted plants, wooden door frame, no readable signs",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "door"
-   },
-   {
-    "text": "First, the bill arrives on a small tray. You decide to share the cost together. We say, to chip in.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A wooden table with coffee cups, where several hands reach forward placing coins and cards on a tray.",
-    "environment": "Café interior, warm morning light, wooden table, ceramic mugs",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Chip in. Chip in. It means to contribute money or help toward a shared goal with a group.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The friendly teacher in a neat sweater smiling directly at the camera, explaining with open hands.",
-    "environment": "Bright modern classroom, soft warm lighting, neutral studio background",
-    "composition": "medium close-up",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "You can say: Let's each chip in five dollars for the pastry. Everyone gives a small part.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A plate of freshly baked blueberry muffins and croissants on a rustic café table.",
-    "environment": "Café counter, soft natural morning light, ceramic plates, napkins",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Suddenly, the barista smiles and brings extra cookies. She says they are free. We say, on the house.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A barista in a clean apron placing a small plate of warm cookies next to coffee cups with a friendly smile.",
-    "environment": "Café counter, soft indoor lighting, espresso machine in soft focus background",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "chime"
-   },
-   {
-    "text": "On the house. On the house. This means the café or restaurant pays for it, not the customer.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The teacher looking encouraging, gesturing clearly while explaining the phrase.",
-    "environment": "Bright modern classroom, warm ambient light",
-    "composition": "medium close-up",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "For example: We waited twenty minutes for a table, so our hot drinks were on the house.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Two steaming ceramic cups of cappuccino with latte art sitting on a sunny wooden café table.",
-    "environment": "Café interior by a window, morning sunshine, quiet ambiance",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Now, your friend looks very excited because she knows a secret. You want her to tell you immediately.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Two friends leaning across a small café table, one whispering excitedly with wide eyes.",
-    "environment": "Intimate café corner, warm indoor light, blurred background",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "You ask her to spill the beans. Spill the beans. This idiom means to reveal secret information.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The teacher smiling knowingly, leaning slightly forward toward the camera.",
-    "environment": "Bright modern classroom, warm studio lighting",
-    "composition": "medium close-up",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "You say: Please do not spill the beans about the surprise party! Keep the news safe until tomorrow.",
-    "scripture": "",
-    "intro": "",
-    "visual": "A person holding a finger to their lips in a gentle shushing gesture, laughing with friends at a table.",
-    "environment": "Café seating area, soft daytime light, colorful coffee mugs",
-    "composition": "medium close-up",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "So remember: chip in, on the house, and spill the beans. Next, let us prepare for a job interview.",
-    "scripture": "",
-    "intro": "",
-    "visual": "The teacher giving a cheerful nod, ready to introduce the next topic.",
-    "environment": "Bright modern classroom, soft warm lighting",
-    "composition": "medium close-up",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "pan_left",
-    "delivery": "warm",
-    "sfx": "whoosh"
-   }
-  ],
-  "chapter_2": [
-   {
-    "text": "Welcome to chapter three. Today we look at professional English for the job interview.",
-    "scripture": "",
-    "intro": "",
-    "visual": "friendly adult with a warm smile sitting at a clean wooden desk with a modern laptop, bright office setting",
-    "environment": "bright modern office, daytime, indoor, notebook and pen on desk",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "By the end of this chapter, you will know three useful phrases to talk about work, effort, and success.",
-    "scripture": "",
-    "intro": "",
-    "visual": "friendly adult gesturing gently toward the camera, warm soft lighting",
-    "environment": "bright modern classroom background, daytime, indoor",
-    "composition": "medium close-up",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Our first phrase is: Call it a day. Call it a day.",
-    "scripture": "",
-    "intro": "",
-    "visual": "a professional worker closing a laptop on an office desk at the end of the workday",
-    "environment": "modern corporate office, evening light through large windows",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "To call it a day means to stop working because you have finished enough for today.",
-    "scripture": "",
-    "intro": "",
-    "visual": "two colleagues smiling and packing their bags to leave the office together",
-    "environment": "office workspace, warm indoor lighting, daytime",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Here is an example: We worked hard for eight hours, so let us call it a day.",
-    "scripture": "",
-    "intro": "",
-    "visual": "a person walking out of glass office doors into the bright street outside",
-    "environment": "city street, late afternoon, clear sky",
-    "composition": "medium tracking shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Our second phrase is: Back to the drawing board. Back to the drawing board.",
-    "scripture": "",
-    "intro": "",
-    "visual": "a designer looking at notes spread across a wooden table, shaking their head slightly with a smile",
-    "environment": "creative studio, bright daylight, desk with paper sketches",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "This means a plan failed, so you must start a new plan from the beginning.",
-    "scripture": "",
-    "intro": "",
-    "visual": "someone erasing notes on a clean white board in a meeting room",
-    "environment": "bright meeting room, indoor, daytime",
-    "composition": "over-the-shoulder shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Wrong: Let us go back to the drawing board to fix this small typo. Right: That project failed, back to the drawing board.",
-    "scripture": "",
-    "intro": "",
-    "visual": "a person pointing at a paper chart and talking with a colleague",
-    "environment": "bright office, daytime, indoor",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Our third phrase is: Ace an interview. Ace an interview.",
-    "scripture": "",
-    "intro": "",
-    "visual": "a confident candidate shaking hands with a smiling interviewer across a desk",
-    "environment": "modern corporate office, bright natural light, daytime",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "To ace an interview means to do extremely well in a job interview.",
-    "scripture": "",
-    "intro": "",
-    "visual": "a smiling person holding a folder and walking out of an office building with confidence",
-    "environment": "city sidewalk, sunny day, modern building exterior",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Here is an example: She practiced every common question and managed to ace an interview.",
-    "scripture": "",
-    "intro": "",
-    "visual": "friendly adult smiling at the camera in a modern classroom setting",
-    "environment": "bright modern classroom background, indoor, daytime",
-    "composition": "medium close-up",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   }
-  ],
-  "chapter_3": [
-   {
-    "text": "Welcome to chapter four. Today we learn two idioms about money: cost an arm and a leg, and break the bank.",
-    "scripture": "",
-    "intro": "",
-    "visual": "friendly teacher smiling warmly in a bright modern classroom",
-    "environment": "bright modern classroom, daytime, indoor, books on shelf",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "First, cost an arm and a leg. Cost an arm and a leg. This means something is very, very expensive.",
-    "scripture": "",
-    "intro": "",
-    "visual": "person looking at a very high price tag on a nice jacket in a bright shop",
-    "environment": "clothing boutique, daytime, indoor",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Here is an example. That new phone costs an arm and a leg. That new phone costs an arm and a leg.",
-    "scripture": "",
-    "intro": "",
-    "visual": "person holding a modern smartphone and looking worried at the receipt",
-    "environment": "living room, daytime, indoor",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Here is another example. Tickets to the concert cost an arm and a leg. Tickets to the concert cost an arm and a leg.",
-    "scripture": "",
-    "intro": "",
-    "visual": "person looking at a computer screen showing expensive concert tickets",
-    "environment": "home desk, daytime, indoor",
-    "composition": "over-the-shoulder",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Now let us look at the second phrase. Break the bank. Break the bank.",
-    "scripture": "",
-    "intro": "",
-    "visual": "friendly teacher pointing to a small chalkboard with phrase written clearly",
-    "environment": "bright modern classroom, daytime, indoor",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "To break the bank means to spend all your money, or to cost too much money.",
-    "scripture": "",
-    "intro": "",
-    "visual": "person opening an empty piggy bank and looking surprised",
-    "environment": "kitchen table, daytime, indoor",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Here is an example. We want a simple vacation that will not break the bank. Will not break the bank.",
-    "scripture": "",
-    "intro": "",
-    "visual": "couple happily looking at travel brochures on a wooden table",
-    "environment": "living room, daytime, indoor",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Here is another example. Buying this used car will not break the bank. Will not break the bank.",
-    "scripture": "",
-    "intro": "",
-    "visual": "person smiling while leaning against a clean reliable car",
-    "environment": "outdoor parking lot, daytime, sunny",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Remember, cost an arm and a leg means very expensive. Break the bank means spending too much money.",
-    "scripture": "",
-    "intro": "",
-    "visual": "friendly teacher smiling and holding a small notepad",
-    "environment": "bright modern classroom, daytime, indoor",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Now, write your own sentence with cost an arm and a leg in the comments below.",
-    "scripture": "",
-    "intro": "",
-    "visual": "friendly teacher gesturing warmly toward the viewer with a bright smile",
-    "environment": "bright modern classroom, daytime, indoor",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "chime"
-   }
-  ],
-  "chapter_4": [
-   {
-    "text": "Now we move to handling mistakes. You’ll learn how to apologize, fix errors, and keep conversation smooth.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher standing beside a chalkboard, smiling and gesturing with one hand",
-    "environment": "bright modern classroom, daytime, soft warm lighting, chalkboard and desk props",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "If you hurt someone, say 'I’m sorry' clearly. I’m sorry. I’m sorry. It shows respect.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher looking gently at the camera, hand open as if offering an apology",
-    "environment": "classroom, soft afternoon light, a small plant on a table",
-    "composition": "close‑up",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "You can add details: I’m sorry for the mistake. I’m sorry for the mistake. It clarifies.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher writing the sentence on a whiteboard, pointing at the words",
-    "environment": "classroom, daylight, whiteboard and markers visible",
-    "composition": "over‑the‑shoulder view of the board",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "pull_out",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "When you’re ill, say you’re 'under the weather'. I’m under the weather today. I’m under the weather today.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher holding a steaming mug, looking slightly tired",
-    "environment": "cozy corner of the classroom, window showing light rain outside",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "If you missed a meeting because you’re sick, apologize and explain: I’m under the weather, so I couldn’t attend.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher standing beside a calendar, crossing out a meeting slot",
-    "environment": "classroom wall with calendar, bright morning light",
-    "composition": "wide establishing shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "A rare error can be called 'once in a blue moon'. I make that mistake once in a blue moon.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher pointing to a night sky illustration with a blue moon",
-    "environment": "classroom ceiling poster of night sky, soft evening glow",
-    "composition": "close‑up on the poster and teacher’s hand",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "tilt_up",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "After apologizing, offer to fix it: I’ll correct it right away. I’ll correct it right away.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher holding a pen ready to write, smiling confidently",
-    "environment": "desk with notebook, natural light from a window",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Wrong: 'My bad.' Right: 'I’m sorry, that was my mistake.' Wrong: My bad. Right: I’m sorry, that was my mistake.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher with two speech bubbles above head, one labeled 'Wrong' the other 'Right'",
-    "environment": "classroom backdrop, bright lighting, simple illustrated bubbles",
-    "composition": "over‑the‑shoulder view of the bubbles",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "Once you’ve apologized and fixed the issue, move forward confidently. Everyone appreciates honesty and effort.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher walking forward with a confident stride, classroom door open behind",
-    "environment": "classroom hallway, late afternoon light, open door leading outside",
-    "composition": "wide shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "pan_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Remember: I’m sorry, I’m under the weather, once in a blue moon, I’ll correct it right away.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher holding a notepad with the four key phrases listed as bullet points",
-    "environment": "classroom desk, soft lamp light, evening ambience",
-    "composition": "close‑up on notepad and teacher’s face",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "push_in",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "Now write a short apology using one of these phrases in the comments below. I look forward to reading them.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher looking at a floating comment box, smiling encouragingly",
-    "environment": "virtual classroom interface, subtle gradient background",
-    "composition": "medium shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "Subscribe and become a fluent English speaker, one lesson at a time. Join us for more practice.",
-    "scripture": "",
-    "intro": "",
-    "visual": "Teacher waving goodbye, classroom door framed by sunrise light",
-    "environment": "classroom doorway, early morning, warm glow through windows",
-    "composition": "wide establishing shot",
-    "chars": [
-     "narrator"
-    ],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "none"
-   }
+  "yt": {
+   "titles": [
+    "English Expressions Quiz: 10 Everyday Phrases",
+    "Test Your English: 10 Common Daily Expressions",
+    "Can You Pass This Everyday English Expressions Quiz?"
+   ],
+   "best": 0,
+   "why_best": "It clearly states the exact topic and format without any misleading clickbait.",
+   "description_intro": "Test your English with ten real-life expressions and learn how to use them naturally like a native speaker. In this quiz, you will see each phrase in a sentence and choose the correct meaning.",
+   "hashtags": [
+    "#EnglishQuiz",
+    "#LearnEnglish",
+    "#EnglishPhrases"
+   ],
+   "tags": [
+    "english expressions",
+    "english quiz",
+    "everyday english",
+    "learn english",
+    "english phrases",
+    "vocabulary test",
+    "speak english naturally",
+    "intermediate english",
+    "english practice",
+    "english lesson",
+    "english vocabulary",
+    "english grammar",
+    "speak english",
+    "esl",
+    "english for beginners"
+   ],
+   "pinned_comment": "Which expression was the trickiest for you in this quiz? Let us know in the comments!",
+   "playlist": "Everyday English Phrases",
+   "title": "English Expressions Quiz: 10 Everyday Phrases"
+  },
+  "style": "bright friendly illustrated everyday scene, clean modern flat-shaded digital illustration, warm soft light, cheerful colours, uncluttered composition, no text, no letters, no logos, warm pastel tones, clean minimal illustration style, bright daylight, cozy atmosphere",
+  "voice": "en-US-AndrewNeural",
+  "mood": "lesson",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   3,
+   5,
+   6,
+   7,
+   8,
+   8,
+   10,
+   11,
+   12,
+   13,
+   13,
+   15,
+   16,
+   17,
+   18,
+   18,
+   20,
+   21,
+   22,
+   23,
+   23,
+   25,
+   26,
+   27,
+   28,
+   28,
+   30,
+   31,
+   32,
+   33,
+   33,
+   35,
+   36,
+   37,
+   38,
+   38,
+   40,
+   41,
+   42,
+   43,
+   43,
+   45,
+   46,
+   47,
+   48,
+   48,
+   50,
+   51,
+   52,
+   53,
+   53,
+   55,
+   56,
+   57,
+   58,
+   58,
+   60,
+   61,
+   62,
+   63,
+   63,
+   65,
+   66,
+   67,
+   68,
+   68,
+   70,
+   71,
+   72,
+   72,
+   74
   ]
  }
 }
