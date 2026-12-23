@@ -77,16 +77,24 @@ def wikipedia(topic, max_articles=3, max_chars=9000):
     if config.OFFLINE:
         return {"text": "", "sources": []}
     if re.search(r"[\u0600-\u06FF]", topic):
-        out = _wikipedia(WIKI_AR, topic, max_articles, max_chars)
+        # the subject is the part before ":" ("غزوة بدر: اليوم الذي...") ; a long title matched the wrong battle
+        # (Banu al-Mustaliq for Badr, 2026-12-23), so the exact article is tried first, then a short search
+        core = re.split(r"[:：\-–|،]", topic)[0].strip() or topic
+        out = _wikipedia(WIKI_AR, core, max_articles, max_chars, exact=True)
+        if not out["text"]:
+            out = _wikipedia(WIKI_AR, core, 1, max_chars)
         if out["text"]:
             return out
     return _wikipedia(WIKI, topic, max_articles, max_chars)
 
 
-def _wikipedia(WIKI, topic, max_articles, max_chars):
-    s = _get(f"{WIKI}/w/api.php", {"action": "query", "list": "search", "srsearch": topic, "srlimit": max_articles,
-                                   "format": "json"})
-    titles = [h["title"] for h in (s or {}).get("query", {}).get("search", [])]
+def _wikipedia(WIKI, topic, max_articles, max_chars, exact=False):
+    if exact:  # the article whose title is exactly the subject (redirects followed), e.g. "غزوة بدر"
+        titles = [topic]
+    else:
+        s = _get(f"{WIKI}/w/api.php", {"action": "query", "list": "search", "srsearch": topic,
+                                       "srlimit": max_articles, "format": "json"})
+        titles = [h["title"] for h in (s or {}).get("query", {}).get("search", [])]
     text, sources, budget = [], [], max_chars
     for t in titles:
         d = _get(f"{WIKI}/w/api.php", {"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1,
