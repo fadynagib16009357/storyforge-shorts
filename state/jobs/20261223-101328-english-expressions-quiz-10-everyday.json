@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T10:13:28+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7ive54JjKqc/edit → 'Related video' → choose “English Expressions Quiz: 10 Everyday Phrases” (https://youtu.be/xIg3VY8jQU8) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Cw-jOkO4BPs/edit → 'Related video' → choose “English Expressions Quiz: 10 Everyday Phrases” (https://youtu.be/xIg3VY8jQU8) → Save."
+ ],
  "log": [
   "[2026-12-23T10:13:28+00:00] job created for bible-chronicles: English Expressions Quiz: 10 everyday English expressions. For each one, show the expression in a sentence, ask the viewer what it means with 3 choices (A, B, C (english_lessons, 10 long min, 2 Shorts, publish=public)",
   "[2026-12-23T10:43:34+00:00] plan ready: 'English Expressions Quiz: 10 Everyday Phrases', 7 chapters, 75 scenes, 1310 words, 2 Shorts",
@@ -34,7 +37,13 @@
   "[2026-12-23T11:23:24+00:00] long video rendered in 464s: 1920x1080, 7.6 min",
   "[2026-12-23T11:23:32+00:00] thumbnail ready",
   "[2026-12-23T11:26:03+00:00] Short 1 rendered: 30.5s — What Does 'Cost An Arm And A Leg' Mean?",
-  "[2026-12-23T11:28:24+00:00] Short 2 rendered: 30.5s — What Does 'Call It A Day' Really Mean?"
+  "[2026-12-23T11:28:24+00:00] Short 2 rendered: 30.5s — What Does 'Call It A Day' Really Mean?",
+  "[2026-12-23T11:28:32+00:00] quality checks passed",
+  "[2026-12-23T11:28:36+00:00] long video uploaded: https://youtu.be/xIg3VY8jQU8 (public)",
+  "[2026-12-23T11:28:41+00:00] Short 1 uploaded: https://youtube.com/shorts/7ive54JjKqc (public). Related video: manual_required",
+  "[2026-12-23T11:28:41+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7ive54JjKqc/edit → 'Related video' → choose “English Expressions Quiz: 10 Everyday Phrases” (https://youtu.be/xIg3VY8jQU8) → Save.",
+  "[2026-12-23T11:28:43+00:00] Short 2 uploaded: https://youtube.com/shorts/Cw-jOkO4BPs (public). Related video: manual_required",
+  "[2026-12-23T11:28:43+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Cw-jOkO4BPs/edit → 'Related video' → choose “English Expressions Quiz: 10 Everyday Phrases” (https://youtu.be/xIg3VY8jQU8) → Save."
  ],
  "assets": {
   "shorts": [
@@ -55,7 +64,7 @@
     "title": "What Does 'Call It A Day' Really Mean?"
    }
   ],
-  "work": "927600233",
+  "work": "927623032",
   "long": {
    "file": "20261223-101328-english-expressions-quiz-10-everyday-long.mp4",
    "asset": "927598656",
@@ -64,9 +73,56 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "7ive54JjKqc",
+    "url": "https://youtube.com/shorts/7ive54JjKqc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T11:28:41+00:00",
+    "title": "What Does 'Cost An Arm And A Leg' Mean?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "7ive54JjKqc",
+     "long_id": "xIg3VY8jQU8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/7ive54JjKqc/edit → 'Related video' → choose “English Expressions Quiz: 10 Everyday Phrases” (https://youtu.be/xIg3VY8jQU8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "Cw-jOkO4BPs",
+    "url": "https://youtube.com/shorts/Cw-jOkO4BPs",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T11:28:43+00:00",
+    "title": "What Does 'Call It A Day' Really Mean?",
+    "related": {
+     "status": "manual_required",
+     "short_id": "Cw-jOkO4BPs",
+     "long_id": "xIg3VY8jQU8",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Cw-jOkO4BPs/edit → 'Related video' → choose “English Expressions Quiz: 10 Everyday Phrases” (https://youtu.be/xIg3VY8jQU8) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "xIg3VY8jQU8",
+   "url": "https://youtu.be/xIg3VY8jQU8",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-23T11:28:36+00:00",
+   "thumbnail": "set",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-23T11:28:24+00:00",
+ "updated": "2026-12-23T11:28:44+00:00",
  "plan": {
   "title": "English Expressions Quiz: 10 Everyday Phrases",
   "logline": "Test your English with ten real-life expressions and learn how to use them naturally like a native speaker.",
@@ -1487,5 +1543,69 @@
    "Keep Practicing"
   ]
  ],
- "thumb_path": "state/jobs/20261223-101328-english-expressions-quiz-10-everyday/thumb.jpg"
+ "thumb_path": "state/jobs/20261223-101328-english-expressions-quiz-10-everyday/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-23T11:28:31+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261223-101328-english-expressions-quiz-10-everyday-long.mp4",
+   "title": "English Expressions Quiz: 10 Everyday Phrases",
+   "description": "Test your English with ten real-life expressions and learn how to use them naturally like a native speaker. In this quiz, you will see each phrase in a sentence and choose the correct meaning.\n\nChapters\n00:00 The Daily Quiz\n01:05 At the Coffee Shop\n02:14 The Job Interview\n03:08 Talking About Money\n04:09 Handling Mistakes\n05:28 Reviewing Your Score\n06:49 Keep Practicing\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\n#EnglishQuiz #LearnEnglish #EnglishPhrases",
+   "tags": "english expressions, english quiz, everyday english, learn english, english phrases, vocabulary test, speak english naturally, intermediate english, english practice, english lesson, english vocabulary, english grammar, speak english, esl, english for beginners",
+   "thumbnail": "state/jobs/20261223-101328-english-expressions-quiz-10-everyday/thumb.jpg",
+   "titles": [
+    "English Expressions Quiz: 10 Everyday Phrases",
+    "Test Your English: 10 Common Daily Expressions",
+    "Can You Pass This Everyday English Expressions Quiz?"
+   ],
+   "pinned_comment": "Which expression was the trickiest for you in this quiz? Let us know in the comments!",
+   "playlist": "Everyday English Phrases"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261223-101328-english-expressions-quiz-10-everyday-short1.mp4",
+    "title": "What Does 'Cost An Arm And A Leg' Mean?",
+    "description": "Do you think this phrase means body parts or expensive prices?\n\n▶ Full video: English Expressions Quiz: 10 Everyday Phrases\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #EnglishIdioms #LearnEnglish #EnglishVocabulary",
+    "titles": [
+     "What Does 'Cost An Arm And A Leg' Mean?",
+     "Stop Translating English Idioms Literally",
+     "Learn Common English Money Idioms Fast"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “English Expressions Quiz: 10 Everyday Phrases”."
+   },
+   {
+    "n": 2,
+    "file": "20261223-101328-english-expressions-quiz-10-everyday-short2.mp4",
+    "title": "What Does 'Call It A Day' Really Mean?",
+    "description": "Stop translating 'call it a day' literally; here is what it really means.\n\n▶ Full video: English Expressions Quiz: 10 Everyday Phrases\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\n#Shorts #LearnEnglish #EnglishIdioms #SpeakEnglish",
+    "titles": [
+     "What Does 'Call It A Day' Really Mean?",
+     "Stop Translating This Common English Phrase",
+     "Master The Idiom Call It A Day Fast"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “English Expressions Quiz: 10 Everyday Phrases”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
