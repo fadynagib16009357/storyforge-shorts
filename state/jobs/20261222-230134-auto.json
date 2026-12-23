@@ -19,12 +19,10 @@
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 2,
- "detail": "Retrying the failed step",
- "attempts": {
-  "plan": 0
- },
+ "stage": "images",
+ "progress": 45,
+ "detail": "Generating images: 16/16",
+ "attempts": {},
  "errors": [
   {
    "at": "2026-12-22T23:59:12+00:00",
@@ -57,7 +55,11 @@
    "message": "plan failed (attempt 3/3): QualityRejected('no valid Shorts scripts')"
   }
  ],
- "warnings": [],
+ "warnings": [
+  "Short 3 skipped: 63 words / 10 scenes",
+  "Short 4 skipped: 58 words / 8 scenes",
+  "Short 6 skipped: 51 words / 9 scenes"
+ ],
  "log": [
   "[2026-12-22T23:01:34+00:00] job created for bible-chronicles: auto (english_lessons, no long min, 6 Shorts, publish=public)",
   "[2026-12-22T23:58:56+00:00] topic chosen automatically: Stop Saying 'Very': 10 Advanced Alternatives for Daily Conversation",
@@ -68,956 +70,704 @@
   "[2026-12-23T00:38:14+00:00] plan failed (attempt 1/3): QualityRejected('no valid Shorts scripts')",
   "[2026-12-23T00:41:29+00:00] plan failed (attempt 2/3): QualityRejected('no valid Shorts scripts')",
   "[2026-12-23T00:44:12+00:00] plan failed (attempt 3/3): QualityRejected('no valid Shorts scripts')",
-  "[2026-12-23T01:45:57+00:00] retry requested at stage plan"
+  "[2026-12-23T01:45:57+00:00] retry requested at stage plan",
+  "[2026-12-23T01:46:51+00:00] Short 3 skipped: 63 words / 10 scenes",
+  "[2026-12-23T01:46:51+00:00] Short 4 skipped: 58 words / 8 scenes",
+  "[2026-12-23T01:46:51+00:00] Short 6 skipped: 51 words / 9 scenes",
+  "[2026-12-23T01:46:51+00:00] plan ready: 'Stop Saying Very', 0 chapters, 0 scenes, 0 words, 3 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "925098128"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T01:45:57+00:00",
+ "updated": "2026-12-23T01:47:22+00:00",
  "topic_auto": true,
- "plan_steps": {
-  "research": {
-   "text": "### Stop motion\nStop motion (also known as stop frame animation or object animation) is an animated filmmaking and special effects technique in which objects are physically manipulated in small increments between individually photographed frames so that they will appear to exhibit independent motion or change when the series of frames is played back. Any kind of object can thus be animated, but puppets with movable joints (puppet animation) or clay figures (claymation) are most commonly used. Puppets, models or clay figures built around an armature are used in model animation. Stop motion with live actors is often referred to as pixilation. Stop motion of flat materials such as paper, fabrics or photographs is usually called cutout animation.\n\n== Terminology ==\nThe term \"stop motion\", relating to the animation technique, is often spelled with a hyphen as \"stop-motion\"—either standalone or as a compound modifier. Both orthographic variants, with and without the hyphen, are correct, but the hyphenated one has a second meaning that is unrelated to animation or cinema: \"a device for automatically stopping a machine or engine when something has gone wrong\".\n\n== History ==\nThe use of animated objects in film has been present since the early days of cinema.\n\n=== 1849 to 1895: Before film ===\n\nBefore the advent of chronophotography in 1878, a small number of photograph series depicted subjects in successive positions. These can now be regarded as a form of stop motion or pixilation, although very few results were meant to be animated. Until celluloid film base was established in 1888 and set the standard for the moving image, animation could only be presented via mechanisms such as the zoetrope.\nIn 1849, Joseph Plateau published a note about improvements for his Fantascope (a.k.a. phénakisticope). A new translucent variation had improved picture quality and could be viewed with both eyes, by several people at the same time. Plateau stated that the illusion could be advanced even further with an idea communicated to him by Charles Wheatstone: a combination of the fantascope and Wheatstone's stereoscope. Plateau thought the construction of a sequential set of stereoscopic image pairs would be the more difficult part of the plan than adapting two copies of his improved fantascope to be fitted with a stereoscope. Wheatstone had suggested using photographs on paper of a solid object, for instance a statuette. Plateau concluded that for this purpose 16 plaster models could be made with 16 regular modifications. He believed such a project would take much time and careful effort, but would be quite worth it because of the expected marvelous results. The plan was never executed, possibly because Plateau was almost completely blind by this time.\nIn 1852, Jules Duboscq patented a \"Stéréoscope-fantascope ou Bïoscope\" (or abbreviated as stéréofantascope) stroboscopic disc. The only known extant disc contains stereoscopic photograph pairs of different phases of the motion of a machine. Due to the long exposure times necessary to capture an image with the photographic emulsions of the period, the sequence could not be recorded live and must have been assembled from separate photographs of the various positions of the machinery.\nIn 1855, Johann Nepomuk Czermak published an article about his Stereophoroskop and other experiments aimed at stereoscopic moving images. He mentioned a method of sticking needles in a stroboscopic disc so that it looked like one needle was being pushed in and out of the cardboard when animated. He realized that this method provided basically endless possibilities to make different 3D animations. He then introduced two methods to animate stereoscopic pairs of images, one was basically a stereo viewer using two stroboscopic discs and the other was more or less similar to the later zoetrope. Czermak explained how suitable stereoscopic photographs could be made by recording a series of models, for instance to animate a growing pyramid.\nOn 27 February 1860, Peter Hubert Desvignes received British patent no. 537 for 28 monocular and stereoscopic variations of cylindrical stroboscopic devices (much like the later zoetrope). Desvignes' Mimoscope, received an Honourable Mention \"for ingenuity of construction\" at the 1862 International Exhibition in London. Desvignes \"employed models, insects and other objects, instead of pictures, with perfect success\".\nIn 1874, Jules Janssen made several practice discs for the recording of the passage of Venus with his series Passage de Vénus with his photographic revolver. He used a model of the planet and a light source standing in for the sun. While actual recordings of the passage of Venus have not been located, some practice discs survived and the images of one were turned into a short animated film decades after the development of cinematography.\nIn 1887, Étienne-Jules Marey created a large zoetrope with a series of plaster models based on his chronophotographs of birds in flight.\n\n=== 1895–1928: The silent film era ===\nIt is estimated that 80 to 90 percent of all silent films are lost. Extant contemporary movie catalogs, reviews and other documentation can provide some details on lost films, but this kind of written documentation is also incomplete and often insufficient to properly date all extant films or even identify them if original titles are missing. Whether any scene was created with stop-motion techniques often remains unclear in extant descriptions. The principles of animation and other special effects were mostly kept a secret, not only to prevent use of such techniques by competitors, but also to keep audiences interested in the mystery of the magic tricks.\nStop motion is closely related to the stop trick, in which the camera is temporarily stopped during the recording of a scene to create a change before filming is continued (or for which the cause of the change is edited out of the film). In the resulting film, the change will be sudden and a logical cause of the change will be mysteriously absent or replaced with a fake cause that is suggested in the scene. The oldest known example is used for the beheading in Edison Manufacturing Company's 1895 film The Execution of Mary Stuart. The technique of stop motion can be interpreted as repeatedly applying the stop trick. In 1917, clay animation pioneer Helena Smith-Dayton referred to the principle behind her work as \"stop action\", a synonym of \"stop motion\".\nFrench trick film pioneer Georges Méliès claimed to have invented the stop-trick and popularized it by using it in many of his short films. He reportedly used stop-motion animation in 1899 to produce moving letterforms.\n\n==== Segundo de Chomón ====\n\nSpanish filmmaker Segundo de Chomón (1871–1929) made many trick films in France for Pathé. He has often been compared to Georges Méliès as he also made many fantasy films with stop tricks and other illusions (helped by his wife, Julienne Mathieu).\nLe théâtre de Bob (March 1906) features stop motion with dolls and objects to represent a fictional automated theatre owned by Bob, played by a live-action child actor. The film used to be credited to De Chomón, but this has been disputed since new research proved that he wasn't in Paris during the film's production. Direction and special effects have also been attributed to Gaston Velle. De Chomon more likely directed the similar 1909 short Le théâtre électrique de Bob.\n\nDe Chomón's La maison ensorcelée (December 1907) features stop-motion-animated cutlery and food, among other special effects that depict paranormal activity.\n\nDe Chomón's Sculpteur moderne was released on 31 January 1908 and features heaps of clay molding itself into detailed sculptures that are capable of minor movements. The final sculpture depicts an old woman and walks around before it's picked up, squashed and molded back into a sitting old lady.\n\n==== Edwin S. Porter and Wallace McCutcheon Sr. ====\nAmerican film pioneer Edwin S. Porter filmed a single-shot \"lightning sculpting\" film with a baker molding faces from a patch of dough in Fun in a Bakery Shop (1902), considered as foreshadowing of clay animation.\nIn 1905, Porter showed animated letters and very simple cutout animation of two hands in the intertitles in How Jones Lost His Roll.\nPorter experimented with a small bit of crude stop-motion animation in his trick film Dream of a Rarebit Fiend (1906).\nThe \"Teddy\" Bears (2 March 1907), made in collaboration with Wallace McCutcheon Sr., mainly shows people in bear costumes, but the short film also features a short stop motion segment with small teddy bears.\nOn 15 February 1908, Porter released the trick film A Sculptor's Welsh Rabbit Dream that featured clay molding itself into three complete busts. No copy of the film has yet been located. It was soon followed by the similar extant film The Sculptor's Nightmare (6 May 1908) by Wallace McCutcheon Sr.\n\n==== J. Stuart Blackton ====\nJ. Stuart Blackton's The Haunted Hotel (23 February 19",
-   "sources": [
-    {
-     "title": "Wikipedia: Stop motion",
-     "url": "https://en.wikipedia.org/wiki/Stop_motion"
-    }
-   ]
+ "plan": {
+  "title": "Stop Saying Very",
+  "logline": "",
+  "source": "",
+  "chapters": [],
+  "characters": [
+   {
+    "id": "narrator",
+    "name": "Teacher",
+    "look": "friendly teacher in a bright cozy room, warm natural light, casual attire"
+   }
+  ],
+  "style_extra": "bright warm cinematic still image, cozy everyday indoor setting, simple clean composition, no text",
+  "shorts_ideas": [
+   {
+    "angle": "Stop saying very tired. Say exhausted.",
+    "hook": "Stop saying very tired. It sounds basic. Let's learn a better word!"
+   },
+   {
+    "angle": "Stop saying very cold. Say freezing.",
+    "hook": "Stop saying very cold. Upgrade your daily English right now."
+   },
+   {
+    "angle": "Stop saying very angry. Say furious.",
+    "hook": "Stop saying very angry. Here is a much stronger word."
+   },
+   {
+    "angle": "Stop saying very happy. Say ecstatic.",
+    "hook": "Stop saying very happy. Sound like a native speaker today."
+   },
+   {
+    "angle": "Stop saying very big. Say massive.",
+    "hook": "Stop saying very big. Use this advanced word instead."
+   },
+   {
+    "angle": "Stop saying very small. Say tiny.",
+    "hook": "Stop saying very small. Let's make your English sound natural."
+   }
+  ],
+  "thumbnail": {
+   "text": "STOP SAYING VERY",
+   "chars": []
   },
-  "ideas": {
+  "sources": [
+   {
+    "title": "Wikipedia: Stop motion",
+    "url": "https://en.wikipedia.org/wiki/Stop_motion"
+   }
+  ],
+  "research_text": "### Stop motion\nStop motion (also known as stop frame animation or object animation) is an animated filmmaking and special effects technique in which objects are physically manipulated in small increments between individually photographed frames so that they will appear to exhibit independent motion or change when the series of frames is played back. Any kind of object can thus be animated, but puppets with movable joints (puppet animation) or clay figures (claymation) are most commonly used. Puppets, models or clay figures built around an armature are used in model animation. Stop motion with live actors is often referred to as pixilation. Stop motion of flat materials such as paper, fabrics or photographs is usually called cutout animation.\n\n== Terminology ==\nThe term \"stop motion\", relating to the animation technique, is often spelled with a hyphen as \"stop-motion\"—either standalone or as a compound modifier. Both orthographic variants, with and without the hyphen, are correct, but the hyphenated one has a second meaning that is unrelated to animation or cinema: \"a device for automatically stopping a machine or engine when something has gone wrong\".\n\n== History ==\nThe use of animated objects in film has been present since the early days of cinema.\n\n=== 1849 to 1895: Before film ===\n\nBefore the advent of chronophotography in 1878, a small number of photograph series depicted subjects in successive positions. These can now be regarded as a form of stop motion or pixilation, although very few results were meant to be animated. Until celluloid film base was established in 1888 and set the standard for the moving image, animation could only be presented via mechanisms such as the zoetrope.\nIn 1849, Joseph Plateau published a note about improvements for his Fantascope (a.k.a. phénakisticope). A new translucent variation had improved picture quality and could be viewed with both eyes, by several people at the same time. Plateau stated that the illusion could be advanced even further with an idea communicated to him by Charles Wheatstone: a combination of the fantascope and Wheatstone's stereoscope. Plateau thought the construction of a sequential set of stereoscopic image pairs would be the more difficult part of the plan than adapting two copies of his improved fantascope to be fitted with a stereoscope. Wheatstone had suggested using photographs on paper of a solid object, for instance a statuette. Plateau concluded that for this purpose 16 plaster models could be made with 16 regular modifications. He believed such a project would take much time and careful effort, but would be quite worth it because of the expected marvelous results. The plan was never executed, possibly because Plateau was almost completely blind by this time.\nIn 1852, Jules Duboscq patented a \"Stéréoscope-fantascope ou Bïoscope\" (or abbreviated as stéréofantascope) stroboscopic disc. The only known extant disc contains stereoscopic photograph pairs of different phases of the motion of a machine. Due to the long exposure times necessary to capture an image with the photographic emulsions of the period, the sequence could not be recorded live and must have been assembled from separate photographs of the various positions of the machinery.\nIn 1855, Johann Nepomuk Czermak published an article about his Stereophoroskop and other experiments aimed at stereoscopic moving images. He mentioned a method of sticking needles in a stroboscopic disc so that it looked like one needle was being pushed in and out of the cardboard when animated. He realized that this method provided basically endless possibilities to make different 3D animations. He then introduced two methods to animate stereoscopic pairs of images, one was basically a stereo viewer using two stroboscopic discs and the other was more or less similar to the later zoetrope. Czermak explained how suitable stereoscopic photographs could be made by recording a series of models, for instance to animate a growing pyramid.\nOn 27 February 1860, Peter Hubert Desvignes received British patent no. 537 for 28 monocular and stereoscopic variations of cylindrical stroboscopic devices (much like the later zoetrope). Desvignes' Mimoscope, received an Honourable Mention \"for ingenuity of construction\" at the 1862 International Exhibition in London. Desvignes \"employed models, insects and other objects, instead of pictures, with perfect success\".\nIn 1874, Jules Janssen made several practice discs for the recording of the passage of Venus with his series Passage de Vénus with his photographic revolver. He used a model of the planet and a light source standing in for the sun. While actual recordings of the passage of Venus have not been located, some practice discs survived and the images of one were turned into a short animated film decades after the development of cinematography.\nIn 1887, Étienne-Jules Marey created a large zoetrope with a series of plaster models based on his chronophotographs of birds in flight.\n\n=== 1895–1928: The silent film era ===\nIt is estimated that 80 to 90 percent of all silent films are lost. Extant contemporary movie catalogs, reviews and other documentation can provide some details on lost films, but this kind of written documentation is also incomplete and often insufficient to properly date all extant films or even identify them if original titles are missing. Whether any scene was created with stop-motion techniques often remains unclear in extant descriptions. The principles of animation and other special effects were mostly kept a secret, not only to prevent use of such techniques by competitors, but also to keep audiences interested in the mystery of the magic tricks.\nStop motion is closely related to the stop trick, in which the camera is temporarily stopped during the recording of a scene to create a change before filming is continued (or for which the cause of the change is edited out of the film). In the resulting film, the change will be sudden and a logical cause of the change will be mysteriously absent or replaced with a fake cause that is suggested in the scene. The oldest known example is used for the beheading in Edison Manufacturing Company's 1895 film The Execution of Mary Stuart. The technique of stop motion can be interpreted as repeatedly applying the stop trick. In 1917, clay animation pioneer Helena Smith-Dayton referred to the principle behind her work as \"stop action\", a synonym of \"stop motion\".\nFrench trick film pioneer Georges Méliès claimed to have invented the stop-trick and popularized it by using it in many of his short films. He reportedly used stop-motion animation in 1899 to produce moving letterforms.\n\n==== Segundo de Chomón ====\n\nSpanish filmmaker Segundo de Chomón (1871–1929) made many trick films in France for Pathé. He has often been compared to Georges Méliès as he also made many fantasy films with stop tricks and other illusions (helped by his wife, Julienne Mathieu).\nLe théâtre de Bob (March 1906) features stop motion with dolls and objects to represent a fictional automated theatre owned by Bob, played by a live-action child actor. The film used to be credited to De Chomón, but this has been disputed since new research proved that he wasn't in Paris during the film's production. Direction and special effects have also been attributed to Gaston Velle. De Chomon more likely directed the similar 1909 short Le théâtre électrique de Bob.\n\nDe Chomón's La maison ensorcelée (December 1907) features stop-motion-animated cutlery and food, among other special effects that depict paranormal activity.\n\nDe Chomón's Sculpteur moderne was released on 31 January 1908 and features heaps of clay molding itself into detailed sculptures that are capable of minor movements. The final sculpture depicts an old woman and walks around before it's picked up, squashed and molded back into a sitting old lady.\n\n==== Edwin S. Porter and Wallace McCutcheon Sr. ====\nAmerican film pioneer Edwin S. Porter filmed a single-shot \"lightning sculpting\" film with a baker molding faces from a patch of dough in Fun in a Bakery Shop (1902), considered as foreshadowing of clay animation.\nIn 1905, Porter showed animated letters and very simple cutout animation of two hands in the intertitles in How Jones Lost His Roll.\nPorter experimented with a small bit of crude stop-motion animation in his trick film Dream of a Rarebit Fiend (1906).\nThe \"Teddy\" Bears (2 March 1907), made in collaboration with Wallace McCutcheon Sr., mainly shows people in bear costumes, but the short film also features a short stop motion segment with small teddy bears.\nOn 15 February 1908, Porter released the trick film A Sculptor's Welsh Rabbit Dream that featured clay molding itself into three complete busts. No copy of the film has yet been located. It was soon followed by the similar extant film The Sculptor's Nightmare (6 May 1908) by Wallace McCutcheon Sr.\n\n==== J. Stuart Blackton ====\nJ. Stuart Blackton's The Haunted Hotel (23 February 19",
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "Stop saying very tired. Say exhausted.",
+    "scenes": [
+     {
+      "text": "Stop saying very tired. Say this instead.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A tired person rubbing their eyes in a cozy dim room, warm lighting, medium shot.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "very tired",
+       "exhausted"
+      ]
+     },
+     {
+      "text": "Saying very tired sounds completely basic in English.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A student looking at a notebook with a simple red pen scribble, bright desk setup.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pan_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "basic"
+      ]
+     },
+     {
+      "text": "Instead, use a much stronger, advanced word.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A friendly teacher smiling warmly in a bright classroom, close up, soft focus.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_right",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "stronger",
+       "advanced"
+      ]
+     },
+     {
+      "text": "Say you are exhausted after a long day.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A person leaning back on a sofa relaxing deeply, warm afternoon light.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "exhausted"
+      ]
+     },
+     {
+      "text": "Let's repeat it together out loud right now.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Teacher speaking directly to the camera with an encouraging expression.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "repeat"
+      ]
+     },
+     {
+      "text": "Exhausted. Exhausted. Means completely drained of all energy.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Close up of a wooden desk with a cup of tea and a notebook, bright morning light.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_left",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "Exhausted"
+      ]
+     },
+     {
+      "text": "Wrong: I am very tired after work.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A digital screen graphic showing a simple red cross mark over .",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pan_right",
+      "sfx": "static",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "Wrong"
+      ]
+     },
+     {
+      "text": "Right: I am totally exhausted after work today.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A digital screen graphic showing a bright green check mark over .",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "Right"
+      ]
+     },
+     {
+      "text": "Write your own sentence in the comments below.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A person typing cheerfully on a laptop keyboard, bright cozy room.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "tilt_up",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "Write",
+       "comments"
+      ]
+     },
+     {
+      "text": "Subscribe and become a fluent English speaker.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Teacher smiling and waving goodbye in a bright warm room.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pull_out",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "Subscribe",
+       "fluent English speaker"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "Stop Saying Very Tired",
+      "Advanced English Vocabulary: Exhausted",
+      "Sound More Natural in English"
+     ],
+     "best": 0,
+     "hook_line": "Stop saying very tired. Say this instead!",
+     "screen_hook": "Stop Saying Very Tired",
+     "hashtags": [
+      "#Shorts",
+      "#LearnEnglish",
+      "#EnglishVocabulary",
+      "#SpeakEnglish"
+     ],
+     "title": "Stop Saying Very Tired"
+    },
+    "img_keys": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "English vocabulary upgrade - Stop saying very cold",
+    "scenes": [
+     {
+      "text": "Stop saying very cold. Upgrade your English now.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A cozy room with a window showing soft blue snow outside, warm indoor lighting.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "very cold",
+       "freezing"
+      ]
+     },
+     {
+      "text": "Instead of very cold, use this single powerful word.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A person holding a warm ceramic mug near a frosty window, soft morning light.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_right",
+      "sfx": "whoosh",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "powerful word"
+      ]
+     },
+     {
+      "text": "Say freezing. Repeat after me. Freezing.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A close-up of a warm woolen scarf on a wooden table, bright and cozy.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "Freezing"
+      ]
+     },
+     {
+      "text": "Freezing means extremely cold weather or water.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A frosted glass window with delicate ice patterns catching the morning sun.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "pan_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "extremely cold"
+      ]
+     },
+     {
+      "text": "Listen to this example sentence from daily life.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A pair of warm leather gloves resting on a wooden chair, bright indoor light.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "example sentence"
+      ]
+     },
+     {
+      "text": "Put on your coat because it is freezing outside.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A yellow winter coat hanging on a wooden hook near a bright sunny door.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "freezing outside"
+      ]
+     },
+     {
+      "text": "Here is a second natural example for you.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A glowing desk lamp casting a warm circle of light on a clean wooden desk.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "second natural example"
+      ]
+     },
+     {
+      "text": "My hands are freezing after walking in the snow.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A pair of red knitted mittens resting on a bright windowsill.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "hands are freezing"
+      ]
+     },
+     {
+      "text": "Now write your own sentence with freezing in the comments.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "An open notebook and a dark pen on a bright, tidy wooden table.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "drift_left",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "twist",
+      "emphasis": [
+       "your own sentence",
+       "comments"
+      ]
+     },
+     {
+      "text": "Subscribe and become a fluent English speaker.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A friendly teacher smiling warmly in a bright, sunlit modern room.",
+      "chars": [
+       "narrator"
+      ],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "fluent English speaker"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "Stop Saying Very Cold",
+      "Upgrade Your English Vocabulary",
+      "Speak Better English Today"
+     ],
+     "best": 0,
+     "hook_line": "Stop saying very cold. Upgrade your daily English right now.",
+     "screen_hook": "Stop Saying Very Cold!",
+     "hashtags": [
+      "#Shorts",
+      "#LearnEnglish",
+      "#EnglishVocabulary",
+      "#SpeakEnglish"
+     ],
+     "title": "Stop Saying Very Cold"
+    },
+    "img_keys": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "n": 3,
+    "angle": "Stop saying very big. Say massive.",
+    "scenes": [
+     {
+      "text": "Stop saying very big.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A person looking at a giant object in a bright modern room, soft warm light",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "whoosh",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "very big"
+      ]
+     },
+     {
+      "text": "Use this advanced word instead.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Close-up of a teacher smiling in a cozy, sunlit room with plants",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "advanced word"
+      ]
+     },
+     {
+      "text": "Stop saying very big. Say massive.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A person pointing at a huge building under a bright blue sky",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "chime",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "massive"
+      ]
+     },
+     {
+      "text": "Massive means extremely large or huge.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A large tree standing in an open green field, bright daylight",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "extremely large"
+      ]
+     },
+     {
+      "text": "For example, they bought a massive house.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A large modern house with big windows surrounded by green grass",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "massive house"
+      ]
+     },
+     {
+      "text": "They bought a massive house.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A happy family standing in front of a big new home",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "massive"
+      ]
+     },
+     {
+      "text": "Here is another natural example.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A close-up of a notebook on a wooden desk with a pen, warm lighting",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "natural example"
+      ]
+     },
+     {
+      "text": "There was a massive crowd at the concert.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A large group of people enjoying an outdoor event on a sunny day",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "build",
+      "emphasis": [
+       "massive crowd"
+      ]
+     },
+     {
+      "text": "There was a massive crowd at the concert.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A cheerful crowd raising their hands at a bright daytime festival",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "massive"
+      ]
+     },
+     {
+      "text": "Write your own sentence with massive in the comments.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A friendly teacher smiling warmly in a bright cozy room",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "massive",
+       "comments"
+      ]
+     },
+     {
+      "text": "Subscribe and become a fluent English speaker.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "A smiling teacher pointing slightly upward in a bright, inviting room",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "Subscribe",
+       "fluent English speaker"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "Stop Saying Very Big",
+      "Use Massive Instead of Very Big",
+      "Advanced English Vocabulary: Massive"
+     ],
+     "best": 0,
+     "hook_line": "Stop saying very big. Use this advanced word instead.",
+     "screen_hook": "Stop Saying Very Big",
+     "hashtags": [
+      "#Shorts",
+      "#LearnEnglish",
+      "#EnglishVocabulary",
+      "#SpeakEnglish"
+     ],
+     "title": "Stop Saying Very Big"
+    },
+    "img_keys": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10
+    ]
+   }
+  ],
+  "yt": {
    "title": "Stop Saying Very",
-   "characters": [
-    {
-     "id": "narrator",
-     "name": "Teacher",
-     "look": "friendly teacher in a bright cozy room, warm natural light, casual attire"
-    }
-   ],
-   "style_extra": "bright warm cinematic still image, cozy everyday indoor setting, simple clean composition, no text",
-   "shorts": [
-    {
-     "angle": "Stop saying very tired. Say exhausted.",
-     "hook": "Stop saying very tired. It sounds basic. Let's learn a better word!"
-    },
-    {
-     "angle": "Stop saying very cold. Say freezing.",
-     "hook": "Stop saying very cold. Upgrade your daily English right now."
-    },
-    {
-     "angle": "Stop saying very angry. Say furious.",
-     "hook": "Stop saying very angry. Here is a much stronger word."
-    },
-    {
-     "angle": "Stop saying very happy. Say ecstatic.",
-     "hook": "Stop saying very happy. Sound like a native speaker today."
-    },
-    {
-     "angle": "Stop saying very big. Say massive.",
-     "hook": "Stop saying very big. Use this advanced word instead."
-    },
-    {
-     "angle": "Stop saying very small. Say tiny.",
-     "hook": "Stop saying very small. Let's make your English sound natural."
-    }
+   "description_intro": "",
+   "hashtags": [],
+   "tags": [
+    "learn english",
+    "english lesson",
+    "english vocabulary",
+    "english grammar",
+    "speak english",
+    "esl",
+    "english phrases",
+    "english for beginners"
    ]
   },
-  "short_0": {
-   "angle": "Stop Saying 'Very': 10 Advanced Alternatives for Daily Conversation - Stop saying very tired. Say exhausted.",
-   "scenes": [
-    {
-     "text": "Stop saying very tired. It sounds basic.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person yawning at a desk, warm cozy room, soft window light",
-     "chars": [
-      "narrator"
-     ],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "very tired",
-      "basic"
-     ]
-    },
-    {
-     "text": "Let us learn a better word.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Close up of a friendly teacher smiling in a bright room",
-     "chars": [
-      "narrator"
-     ],
-     "camera": "drift_left",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "better word"
-     ]
-    },
-    {
-     "text": "Instead of very tired, say exhausted.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person resting their head on a wooden table, tired expression",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "exhausted"
-     ]
-    },
-    {
-     "text": "Exhausted. Exhausted.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A steaming cup of tea on a desk next to an open notebook, morning light",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "Exhausted"
-     ]
-    },
-    {
-     "text": "Example one: I am completely exhausted after work.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person closing a laptop in a bright home office, smiling with relief",
-     "chars": [],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "completely exhausted"
-     ]
-    },
-    {
-     "text": "Example two: She felt exhausted after the long run.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A pair of running shoes near a sunny doorway, bright morning",
-     "chars": [],
-     "camera": "pan_left",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "felt exhausted"
-     ]
-    },
-    {
-     "text": "Write your own sentence with exhausted in the comments.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A clean wooden desk with a pen and paper, bright warm sunlight",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "exhausted",
-      "comments"
-     ]
-    },
-    {
-     "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "The friendly teacher smiling warmly in a bright cozy room",
-     "chars": [
-      "narrator"
-     ],
-     "camera": "pull_out",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "fluent English speaker"
-     ]
-    }
-   ],
-   "yt": {
-    "titles": [
-     "Stop Saying 'Very Tired'!",
-     "Sound More Advanced: Stop Saying Very",
-     "Upgrade Your English: Tired vs Exhausted"
-    ],
-    "best": 0,
-    "hook_line": "Stop saying very tired. Say exhausted instead.",
-    "screen_hook": "Stop Saying Very Tired",
-    "hashtags": [
-     "#Shorts",
-     "#LearnEnglish",
-     "#EnglishVocabulary",
-     "#SpeakEnglish"
-    ],
-    "title": "Stop Saying 'Very Tired'!"
-   }
-  },
-  "short_1": {
-   "angle": "Stop saying very cold. Say freezing. Upgrade your daily English right now.",
-   "scenes": [
-    {
-     "text": "Stop saying very cold. Say freezing.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person shivering outdoors in a heavy winter coat, breath visible in cold air, soft morning light.",
-     "chars": [
-      "narrator"
-     ],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "urgent",
-     "beat": "hook",
-     "emphasis": [
-      "very cold",
-      "freezing"
-     ]
-    },
-    {
-     "text": "Freezing means extremely cold.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Close up of icicles hanging from a wooden roof with a snowy background, bright daylight.",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "Freezing",
-      "extremely cold"
-     ]
-    },
-    {
-     "text": "Listen to this example.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A cozy indoor living room looking out a frosted window at falling snow.",
-     "chars": [],
-     "camera": "pan_left",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "example"
-     ]
-    },
-    {
-     "text": "My hands are freezing today.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person rubbing gloved hands together to stay warm outside.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "freezing"
-     ]
-    },
-    {
-     "text": "Do not say very cold.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A red warning icon softly glowing in a clean modern kitchen setting.",
-     "chars": [],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "urgent",
-     "beat": "twist",
-     "emphasis": [
-      "very cold"
-     ]
-    },
-    {
-     "text": "Say freezing instead.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A warm cup of steaming tea on a wooden table near a sunny window.",
-     "chars": [],
-     "camera": "drift_left",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "freezing"
-     ]
-    },
-    {
-     "text": "It sounds much more natural.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Two friends smiling and talking together in a bright coffee shop.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "end",
-     "emphasis": [
-      "natural"
-     ]
-    },
-    {
-     "text": "Follow for more daily English tips.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A friendly teacher smiling in a warm bright study room.",
-     "chars": [
-      "narrator"
-     ],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "Follow",
-      "English tips"
-     ]
-    }
-   ],
-   "yt": {
-    "titles": [
-     "Stop Saying Very Cold",
-     "Upgrade Your English Vocabulary",
-     "Speak Better English Today"
-    ],
-    "best": 0,
-    "hook_line": "Stop saying very cold. Upgrade your daily English right now.",
-    "screen_hook": "Stop Saying Very Cold",
-    "hashtags": [
-     "#Shorts",
-     "#LearnEnglish",
-     "#EnglishVocabulary",
-     "#SpeakEnglish"
-    ],
-    "title": "Stop Saying Very Cold"
-   }
-  },
-  "short_2": {
-   "angle": "Stop saying 'very angry'. Say furious.",
-   "scenes": [
-    {
-     "text": "Stop saying very angry. Say furious.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person looking intensely frustrated in a bright living room, warm morning light, close-up framing.",
-     "chars": [
-      "narrator"
-     ],
-     "camera": "push_in",
-     "sfx": "whoosh",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "very angry",
-      "furious"
-     ]
-    },
-    {
-     "text": "Very angry means feeling strong displeasure.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A notebook with an open page on a wooden desk, soft indoor lighting, top-down view.",
-     "chars": [],
-     "camera": "drift_left",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "very angry",
-      "displeasure"
-     ]
-    },
-    {
-     "text": "Furious means extremely angry.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A close-up of a person speaking clearly in a bright modern kitchen, soft natural light.",
-     "chars": [
-      "narrator"
-     ],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "Furious",
-      "extremely"
-     ]
-    },
-    {
-     "text": "For example: He was furious about the delayed train.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person standing at a sunny train platform looking at a schedule board, natural daylight.",
-     "chars": [],
-     "camera": "pan_right",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "furious",
-      "delayed train"
-     ]
-    },
-    {
-     "text": "Wrong: I am very angry.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person shaking their head in a bright home office, soft window light.",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "none",
-     "delivery": "tense",
-     "beat": "build",
-     "emphasis": [
-      "Wrong",
-      "very angry"
-     ]
-    },
-    {
-     "text": "Right: I am furious.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person smiling confidently in a well-lit cozy room, warm ambient light.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "Right",
-      "furious"
-     ]
-    },
-    {
-     "text": "Another example: She was furious with the noisy neighbors.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person sitting at a bright kitchen table looking toward a window, soft natural light.",
-     "chars": [],
-     "camera": "pan_left",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "furious",
-      "noisy neighbors"
-     ]
-    },
-    {
-     "text": "Write your own sentence with furious in the comments.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A laptop open on a wooden table in a bright room, soft daylight.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "furious",
-      "comments"
-     ]
-    },
-    {
-     "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A friendly teacher smiling warmly in a bright cozy room, natural light.",
-     "chars": [
-      "narrator"
-     ],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "Subscribe",
-      "fluent English speaker"
-     ]
-    }
-   ],
-   "yt": {
-    "titles": [
-     "Stop Saying Very Angry",
-     "Better Than Very Angry",
-     "Sound More Advanced in English"
-    ],
-    "best": 0,
-    "hook_line": "Stop saying very angry. Here is a much stronger word.",
-    "screen_hook": "Stop Saying Very Angry",
-    "hashtags": [
-     "#Shorts",
-     "#LearnEnglish",
-     "#EnglishVocabulary",
-     "#SpeakEnglish"
-    ],
-    "title": "Stop Saying Very Angry"
-   }
-  },
-  "short_3": {
-   "angle": "vertical",
-   "scenes": [
-    {
-     "text": "Stop saying very happy. Say ecstatic.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person smiling brightly in a sunlit living room, holding a glowing gift box, warm golden light, cinematic soft focus",
-     "chars": [
-      {
-       "id": "narrator",
-       "name": "Teacher",
-       "look": "friendly teacher in a bright cozy room, warm natural light, casual attire"
-      }
-     ],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "very happy",
-      "ecstatic"
-     ]
-    },
-    {
-     "text": "Ecstatic means extremely happy and excited.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Close up of hands clapping with joy, bright cheerful background, indoor warm lighting",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "Ecstatic",
-      "extremely happy"
-     ]
-    },
-    {
-     "text": "She was ecstatic when she won the prize.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A happy woman holding a golden trophy in a bright room, natural soft lighting",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "ecstatic"
-     ]
-    },
-    {
-     "text": "They were ecstatic about their new home.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A joyful couple standing in an empty sunlit apartment, smiling and laughing",
-     "chars": [],
-     "camera": "pan_left",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "ecstatic"
-     ]
-    },
-    {
-     "text": "Stop saying very happy.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person looking at a notebook with a pen, cozy wooden desk, soft morning light",
-     "chars": [],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "urgent",
-     "beat": "build",
-     "emphasis": [
-      "very happy"
-     ]
-    },
-    {
-     "text": "Say ecstatic instead!",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A close up of a bright green checkmark drawn on paper, friendly bright atmosphere",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "ecstatic"
-     ]
-    },
-    {
-     "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Friendly teacher smiling in a warm cozy study room, soft glowing lights in the background",
-     "chars": [
-      {
-       "id": "narrator",
-       "name": "Teacher",
-       "look": "friendly teacher in a bright cozy room, warm natural light, casual attire"
-      }
-     ],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "fluent English speaker"
-     ]
-    }
-   ],
-   "yt": {
-    "titles": [
-     "Stop Saying Very Happy",
-     "Sound Like a Native Speaker",
-     "Advanced English Vocabulary"
-    ],
-    "best": 0,
-    "hook_line": "Stop saying very happy. Sound like a native speaker today.",
-    "screen_hook": "Stop saying very happy.",
-    "hashtags": [
-     "#Shorts",
-     "#LearnEnglish",
-     "#EnglishVocabulary",
-     "#SpeakEnglish"
-    ],
-    "title": "Stop Saying Very Happy"
-   }
-  },
-  "short_4": {
-   "angle": "English vocabulary lesson focusing on stopping the use of 'very big' and using 'massive' instead.",
-   "scenes": [
-    {
-     "text": "Stop saying very big. Use this advanced word instead.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A bright, cozy room with a large glowing sign showing the word huge crossed out.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "whoosh",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "very big",
-      "massive"
-     ]
-    },
-    {
-     "text": "Instead of very big, say massive.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A teacher smiling warmly in front of a clean white wall holding a card with the word massive.",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "chime",
-     "delivery": "warm",
-     "build": "",
-     "beat": "build",
-     "emphasis": [
-      "massive"
-     ]
-    },
-    {
-     "text": "Massive means extremely large in size or degree.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A large modern building viewed from below against a bright sunny sky.",
-     "chars": [],
-     "camera": "tilt_up",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "massive",
-      "extremely large"
-     ]
-    },
-    {
-     "text": "For example: The company made a massive profit.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A bright modern office desk with a laptop and a cup of coffee near a sunny window.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "massive profit"
-     ]
-    },
-    {
-     "text": "Another example: They built a massive bridge over the river.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A wide shot of a long steel bridge crossing a calm blue river on a clear day.",
-     "chars": [],
-     "camera": "pan_right",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "massive bridge"
-     ]
-    },
-    {
-     "text": "Stop saying very big. Start saying massive today.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A friendly teacher pointing cheerfully at the text massive on a bright screen.",
-     "chars": [],
-     "camera": "pull_out",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "twist",
-     "emphasis": [
-      "massive"
-     ]
-    },
-    {
-     "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A warm, bright home office with a glowing subscribe button icon on a clean desk.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "fluent English speaker"
-     ]
-    }
-   ],
-   "yt": {
-    "titles": [
-     "Stop Saying Very Big",
-     "Improve Your English Vocabulary",
-     "Speak English More Naturally"
-    ],
-    "best": 0,
-    "hook_line": "Stop saying very big. Use this advanced word instead.",
-    "screen_hook": "Stop Saying Very Big!",
-    "hashtags": [
-     "#Shorts",
-     "#LearnEnglish",
-     "#EnglishVocabulary",
-     "#SpeakEnglish"
-    ],
-    "title": "Stop Saying Very Big"
-   }
-  },
-  "short_5": {
-   "angle": "Stop saying very small. Say tiny.",
-   "scenes": [
-    {
-     "text": "Stop saying very small. Let's upgrade your English.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A friendly teacher smiling in a bright, cozy room with warm natural light.",
-     "chars": [
-      "narrator"
-     ],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "very small",
-      "tiny"
-     ]
-    },
-    {
-     "text": "Instead of very small, say tiny.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A close-up of a tiny green plant sprout growing out of rich dark soil.",
-     "chars": [],
-     "camera": "drift_left",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "tiny"
-     ]
-    },
-    {
-     "text": "Tiny. Say it twice. Tiny. Tiny.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A person gently holding a tiny ladybug on the tip of their finger outdoors.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "Tiny",
-      "Tiny"
-     ]
-    },
-    {
-     "text": "Here is a natural example from daily life.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A cozy kitchen counter with a cup of coffee and a small ceramic bowl.",
-     "chars": [],
-     "camera": "pan_right",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "natural example"
-     ]
-    },
-    {
-     "text": "The kitten is tiny.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A very small fluffy kitten sitting on a soft woolen blanket.",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "kitten",
-      "tiny"
-     ]
-    },
-    {
-     "text": "Not very small. Tiny.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A hand holding a tiny vintage key against a softly blurred background.",
-     "chars": [],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "build",
-     "emphasis": [
-      "very small",
-      "Tiny"
-     ]
-    },
-    {
-     "text": "Write your own sentence with tiny in the comments.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "A wooden desk with a notebook and pen in warm afternoon sunlight.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "tiny",
-      "comments"
-     ]
-    },
-    {
-     "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "The friendly teacher smiling warmly and waving goodbye in the cozy room.",
-     "chars": [
-      "narrator"
-     ],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "Subscribe",
-      "fluent English speaker"
-     ]
-    }
-   ],
-   "yt": {
-    "titles": [
-     "Stop Saying Very Small",
-     "Improve Your English Vocabulary",
-     "Advanced Alternatives for Daily Conversation"
-    ],
-    "best": 0,
-    "hook_line": "Stop saying very small. Let's make your English sound natural.",
-    "screen_hook": "Stop saying very small.",
-    "hashtags": [
-     "#Shorts",
-     "#LearnEnglish",
-     "#EnglishVocabulary",
-     "#SpeakEnglish"
-    ],
-    "title": "Stop Saying Very Small"
-   }
-  }
+  "style": "bright friendly illustrated everyday scene, clean modern flat-shaded digital illustration, warm soft light, cheerful colours, uncluttered composition, no text, no letters, no logos, bright warm cinematic still image, cozy everyday indoor setting, simple clean composition, no text",
+  "voice": "en-US-AndrewNeural",
+  "mood": "lesson",
+  "warnings": [
+   "Short 3 skipped: 63 words / 10 scenes",
+   "Short 4 skipped: 58 words / 8 scenes",
+   "Short 6 skipped: 51 words / 9 scenes"
+  ],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": []
  }
 }
