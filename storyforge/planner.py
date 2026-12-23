@@ -617,6 +617,40 @@ def _use_library(plan, style="anime_anatomy"):
         th["chars"] = [c for c in dict.fromkeys(remap.get(c, _library_id(c, "", style)) for c in _char_ids(th.get("chars"))) if c in used]
 
 
+def english_visuals(plan):
+    """Picture prompts must be English: the image model does not understand Arabic, and Arabic prompts came out as
+    generic mosques and street lamps (Antarah, 2026-12-23: 56 of 70 visuals were written in Arabic). One model call
+    translates every Arabic "visual" (and the thumbnail visual). Returns how many were translated."""
+    import re as _re
+    ar = lambda t: bool(_re.search(r"[\u0600-\u06FF]", str(t or "")))
+    items = [x for c in plan.get("chapters", []) for x in c.get("scenes", [])] + \
+            [x for sh in plan.get("shorts", []) for x in sh.get("scenes", [])]
+    items = [x for x in items if isinstance(x, dict) and ar(x.get("visual"))]
+    th = plan.get("thumbnail") or {}
+    if ar(th.get("visual")):
+        items.append(th)
+    if not items:
+        return 0
+    done = 0
+    for start in range(0, len(items), 40):
+        batch = items[start:start + 40]
+        prompt = ("Translate each picture description into clear English for an image generator. Keep every detail, "
+                  "add nothing, no Arabic words, no names of prophets or companions. Return JSON: "
+                  '{"visuals": ["english 1", "english 2", ...]} in the same order and count.\n'
+                  + json.dumps([x["visual"] for x in batch], ensure_ascii=False))
+        try:
+            out = _obj(llm.generate_json(prompt, temperature=0.2), "visuals")
+        except Exception as e:
+            print(f"[planner] could not translate picture prompts: {e}")
+            continue
+        if isinstance(out, list) and len(out) == len(batch):
+            for x, v in zip(batch, out):
+                if isinstance(v, str) and v.strip() and not ar(v):
+                    x["visual"] = v.strip()
+                    done += 1
+    return done
+
+
 def _is_cta(text):
     import re as _re
     return bool(_re.search(r"اشترك|الاشتراك|subscribe", str(text or ""), _re.I))
@@ -707,6 +741,8 @@ def finalize(job, plan):
         shorts.append({"n": len(shorts) + 1, "angle": sh.get("angle", ""), "scenes": sc, "yt": yt})
     plan["shorts"] = shorts
     _bookend(plan, prof)
+    if lang.is_ar(job):
+        english_visuals(plan)
     if not shorts and job["shorts"]:
         raise QualityRejected("no valid Shorts scripts")
     yt = plan.setdefault("yt", {})

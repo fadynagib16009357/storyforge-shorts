@@ -244,14 +244,25 @@ PROFILES = {
 - Visuals: cinematic, period-accurate scenes of places, cities, markets, ships, manuscripts, buildings, objects and
   maps; people only from behind, in silhouette or at a distance (no realistic portraits of real people); no gore, no
   flags or readable text anywhere.
+- Pictures follow the story's ERA, written in English in every "visual": old Arabia before Islam (Antarah, Hatim,
+  the Basus war, Imru al-Qais) = open desert, Bedouin tents of black goat hair, camels, Arabian horses, campfires,
+  oases, wells, rocky valleys, tribal gatherings; NO mosques, minarets, domes or cities. Early Islam (the Hijra and the
+  battles) = Mecca and Medina as small towns of mud-brick and stone houses, palm groves, wells, desert valleys and
+  hills, camps and armies seen far away; no big domes or tall minarets (they came centuries later). Later eras
+  (Damascus, Baghdad, Cairo, Al-Andalus) = palaces, mosques, markets and libraries of that city and century. Vary the
+  shots: wide landscapes, close-ups of objects (a sword, a saddle, a bowl, a camel's head), maps, riders, campfires,
+  crowds at a distance; never the same "man from behind in front of a building" twice in a row.
 - NEVER depict the Prophet ﷺ, any prophet, the Prophet's family or the companions in any picture, not even as a
   silhouette, from behind or as a light: in their scenes show only places, landscapes, the desert, wells, tents,
   camels, palm trees, distant armies of unidentifiable figures, maps, swords or banners without text. Never write a
   "visual" that names them.""",
         "research": ["wikipedia"],
-        "style": "cinematic historical documentary film still, period-accurate Arab and Islamic-world setting, costume and "
-                 "architecture, warm desert and lamp light, rich film colour grade, 35mm, epic sense of place, people only "
-                 "from behind, in silhouette or at a distance, no faces in close-up, no gore, no text or letters anywhere",
+        # owner 2026-12-23: the first pictures showed mosques and street lamps in a pre-Islamic story: the look follows
+        # the story's era, set in each scene's "visual" (see the rules), never a generic Islamic city
+        "style": "cinematic historical documentary film still, period-accurate setting for the story's exact era, natural "
+                 "desert sunlight or campfire light, rich film colour grade, 35mm, epic sense of place, people only from "
+                 "behind, in silhouette or at a distance, no faces in close-up, no gore, no text, letters, signs or "
+                 "calligraphy anywhere, no modern objects, no street lamps",
         "voice": "ar-VoiceTut-Mohammed", "short_voice": "ar-VoiceTut-Mohammed", "mood": "desert", "category_id": "27",
         "tags": ["تاريخ العرب", "التاريخ العربي", "حكايات التاريخ", "تاريخ", "قصص تاريخية", "الأندلس", "التاريخ الإسلامي",
                  "وثائقي"],

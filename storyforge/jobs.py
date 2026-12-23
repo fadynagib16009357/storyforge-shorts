@@ -956,7 +956,10 @@ def _make_missing_pictures(job, missing):
 
 
 def stage_images(job, deadline):
-    from . import images, libpic
+    from . import images, libpic, planner
+    if lang.is_ar(job) and job.get("plan") and planner.english_visuals(job["plan"]):
+        log(job, "picture prompts translated to English (the image model does not read Arabic)")
+        save(job)
     scenes = long_scenes(job)
     wd = work_dir(job)
     missing = missing_library_pictures(job)
