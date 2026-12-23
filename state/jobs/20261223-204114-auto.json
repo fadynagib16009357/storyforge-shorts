@@ -18,16 +18,25 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T20:41:14+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "plan",
  "progress": 2,
- "detail": "Writing: chapter 5",
- "attempts": {},
- "errors": [],
+ "detail": "'plan' failed; retrying in the next run",
+ "attempts": {
+  "plan": 1
+ },
+ "errors": [
+  {
+   "at": "2026-12-23T20:51:57+00:00",
+   "stage": "plan",
+   "message": "plan failed (attempt 1/3): QualityRejected('long script has 986 words; expected 1080-1950 for 10 min')"
+  }
+ ],
  "warnings": [],
  "log": [
   "[2026-12-23T20:41:14+00:00] job created for bible-chronicles: auto (english_lessons, 10 long min, 2 Shorts, publish=public)",
-  "[2026-12-23T20:50:45+00:00] topic chosen automatically: 10 Everyday English Idioms for Small Talk and Workplace Conversations"
+  "[2026-12-23T20:50:45+00:00] topic chosen automatically: 10 Everyday English Idioms for Small Talk and Workplace Conversations",
+  "[2026-12-23T20:51:57+00:00] plan failed (attempt 1/3): QualityRejected('long script has 986 words; expected 1080-1950 for 10 min')"
  ],
  "assets": {
   "shorts": []
@@ -35,7 +44,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T20:51:45+00:00",
+ "updated": "2026-12-23T20:51:57+00:00",
  "topic_auto": true,
  "plan_steps": {
   "research": {
@@ -933,7 +942,7 @@
     "sfx": "none"
    },
    {
-    "text": "First, we started with break the ice to start a conversation.",
+    "text": "First, we started with bite the bullet to face a hard task bravely.",
     "scripture": "",
     "intro": "",
     "visual": "two colleagues smiling and shaking hands in a bright modern office",
@@ -945,7 +954,7 @@
     "sfx": "none"
    },
    {
-    "text": "Then we learned hit the nail on the head to describe being completely right.",
+    "text": "Then we learned in the ballpark for a rough estimate that is close.",
     "scripture": "",
     "intro": "",
     "visual": "a person nodding thoughtfully while listening in a bright meeting room",
@@ -957,7 +966,7 @@
     "sfx": "none"
    },
    {
-    "text": "Second, piece of cake meant something is very easy to do.",
+    "text": "Third, spill the beans meant to reveal a secret to others.",
     "scripture": "",
     "intro": "",
     "visual": "a person holding a plate with a slice of delicious chocolate cake, smiling",
@@ -969,7 +978,7 @@
     "sfx": "none"
    },
    {
-    "text": "And once in a blue moon described something that happens very rarely.",
+    "text": "And cut corners described doing something poorly to save valuable time.",
     "scripture": "",
     "intro": "",
     "visual": "a person looking up at a clear evening sky near a window",
@@ -981,7 +990,7 @@
     "sfx": "none"
    },
    {
-    "text": "Third, cost an arm and a leg meant something is extremely expensive.",
+    "text": "Next, back to the drawing board meant starting a failed plan over.",
     "scripture": "",
     "intro": "",
     "visual": "a person looking at a shopping receipt with a surprised expression",
@@ -993,7 +1002,7 @@
     "sfx": "none"
    },
    {
-    "text": "And spill the beans meant to share a secret by accident.",
+    "text": "And call it a day meant to stop working and go home.",
     "scripture": "",
     "intro": "",
     "visual": "two friends laughing together while sharing a snack at a wooden table",
@@ -1005,7 +1014,7 @@
     "sfx": "none"
    },
    {
-    "text": "Fourth, on the fence meant unable to make a clear decision.",
+    "text": "Then, on the fence meant unable to make a clear decision yet.",
     "scripture": "",
     "intro": "",
     "visual": "a person looking thoughtfully out a large glass window at a park",
@@ -1017,7 +1026,7 @@
     "sfx": "none"
    },
    {
-    "text": "And burn bridges meant to ruin a relationship permanently.",
+    "text": "And burn bridges meant to ruin a professional relationship permanently.",
     "scripture": "",
     "intro": "",
     "visual": "a person closing a notebook and looking away with a serious expression",
@@ -1116,6 +1125,1919 @@
     "delivery": "warm",
     "sfx": "chime"
    }
-  ]
+  ],
+  "review": {
+   "plan": {
+    "title": "10 Everyday Idioms for Small Talk and Work",
+    "logline": "Master 10 essential English idioms for workplace conversations and small talk through an interactive quiz.",
+    "source": "Standard American and British English idioms",
+    "characters": [
+     {
+      "id": "narrator",
+      "name": "Narrator",
+      "look": "warm friendly teacher, casual smart blazer, soft lighting, blurred cozy room background"
+     }
+    ],
+    "style_extra": "warm cinematic photography, bright natural light, shallow depth of field",
+    "chapters": [
+     {
+      "title": "The Small Talk Secret",
+      "scenes": [
+       {
+        "text": "Do you say 'I am agree' or do you sound like a textbook at work?",
+        "visual": "A person sitting at a bright office desk, looking confused at a laptop screen., Modern office, daytime, indoor, bright natural light., medium close-up",
+        "environment": "Modern office, daytime, indoor, bright natural light.",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "10 Everyday Idioms for Small Talk and Work. Master natural phrases for your job.",
+        "visual": "A friendly teacher smiling warmly in a cozy, well-lit study room., Cozy home office, warm indoor lighting, blurred bookshelves background., medium shot",
+        "environment": "Cozy home office, warm indoor lighting, blurred bookshelves background.",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Native speakers rarely speak literally at work. They use colorful phrases instead.",
+        "visual": "Two colleagues smiling and chatting over coffee near an office window., Bright office kitchen, morning light, ceramic mugs on the counter., wide shot",
+        "environment": "Bright office kitchen, morning light, ceramic mugs on the counter.",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "If a coworker says 'Let us touch base tomorrow,' they do not mean touching a physical base.",
+        "visual": "A person pointing gently at a calendar on a clean wooden desk., Bright office desk, daytime, desk calendar and pen., close-up",
+        "environment": "Bright office desk, daytime, desk calendar and pen.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "They simply mean they want to talk to you tomorrow to check on progress.",
+        "visual": "Two people nodding in agreement during a friendly workplace chat., Modern office hallway, soft warm lighting., medium shot",
+        "environment": "Modern office hallway, soft warm lighting.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Using idioms makes you sound natural, confident, and never robotic.",
+        "visual": "A smiling professional typing confidently on a laptop keyboard., Bright minimalist desk setup, daytime, potted plant nearby., medium close-up",
+        "environment": "Bright minimalist desk setup, daytime, potted plant nearby.",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Let us test your skills with a quick question before we begin our list.",
+        "visual": "A subtle light glow softly on a simple digital screen., Minimalist dark background with soft warm ambient light., center framing",
+        "environment": "Minimalist dark background with soft warm ambient light.",
+        "composition": "center framing",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "intrigue",
+        "sfx": "chime"
+       },
+       {
+        "text": "What does it mean when someone tells you to 'pull your socks up'?",
+        "visual": "A thoughtful person holding a pen, looking up while working., Cozy study room, warm afternoon light, wooden table., medium shot",
+        "environment": "Cozy study room, warm afternoon light, wooden table.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Does it mean fixing your clothes, or does it mean trying much harder?",
+        "visual": "A pair of colorful socks neatly folded on a clean wooden chair., Bright room, morning light, simple home setting., close-up",
+        "environment": "Bright room, morning light, simple home setting.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Think about your answer carefully as we move forward together.",
+        "visual": "A person looking thoughtfully out a large window at a sunny day., Bright living room, soft daylight, indoor plants., wide shot",
+        "environment": "Bright living room, soft daylight, indoor plants.",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Idioms are the hidden key to sounding like a native speaker in any meeting.",
+        "visual": "A brass key resting on top of an open notebook with a pen., Wooden desktop, soft warm lighting, cozy atmosphere., close-up",
+        "environment": "Wooden desktop, soft warm lighting, cozy atmosphere.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Let us dive into our very first group of workplace idioms right now.",
+        "visual": "A friendly teacher smiling and gesturing toward the camera., Cozy room, warm lighting, blurred background., medium shot",
+        "environment": "Cozy room, warm lighting, blurred background.",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Biting the Bullet and Ballparks",
+      "scenes": [
+       {
+        "text": "Do you say \"I will bite the bullet\" when facing a hard task?",
+        "scripture": "",
+        "intro": "",
+        "visual": "Close-up of a person taking a deep breath before opening a heavy office door, warm morning light., Modern office hallway, morning, bright natural light.",
+        "environment": "Modern office hallway, morning, bright natural light.",
+        "composition": "Close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Bite the bullet. Bite the bullet.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person sitting at a desk, looking at a stack of difficult paperwork with a determined expression., Cozy home office, daytime, warm lighting., Medium shot",
+        "environment": "Cozy home office, daytime, warm lighting.",
+        "composition": "Medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "It means to force yourself to do something difficult or unpleasant that you have been avoiding.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person holding a pen, finally signing a tricky document, looking relieved., Office desk, daytime, soft indoor light., Medium close-up",
+        "environment": "Office desk, daytime, soft indoor light.",
+        "composition": "Medium close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "For example: \"I hate going to the dentist, but I must bite the bullet.\"",
+        "scripture": "",
+        "intro": "",
+        "visual": "A smiling person walking out of a clinic into the bright daylight, holding a small bag., City street outside a building, sunny day., Wide establishing shot",
+        "environment": "City street outside a building, sunny day.",
+        "composition": "Wide establishing shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "pan_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Another example: \"We have no money left, so we must bite the bullet and cut our spending.\"",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person looking at a notebook at a kitchen table, smiling gently while organizing receipts., Bright kitchen, morning, warm light., Medium shot",
+        "environment": "Bright kitchen, morning, warm light.",
+        "composition": "Medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Now, question one. Which phrase means to face a tough situation bravely?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A friendly teacher standing near a soft lit background, gesturing slightly with an open hand., Cozy room, warm lighting, blurred background., Medium shot",
+        "environment": "Cozy room, warm lighting, blurred background.",
+        "composition": "Medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Is it bite the bullet, or drop the ball?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A split visual idea showing a person facing a challenge versus someone dropping a small object., Indoor living space, daytime, soft lighting., Medium shot",
+        "environment": "Indoor living space, daytime, soft lighting.",
+        "composition": "Medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "The correct answer is bite the bullet!",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person nodding happily with a cup of coffee in hand, looking satisfied., Cozy cafe interior, warm morning light., Medium close-up",
+        "environment": "Cozy cafe interior, warm morning light.",
+        "composition": "Medium close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "chime"
+       },
+       {
+        "text": "Next, let us look at our second phrase: In the ballpark. In the ballpark.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person sketching ideas on a large notepad at a wooden table, smiling thoughtfully., Bright creative studio, daytime, natural light., Medium shot",
+        "environment": "Bright creative studio, daytime, natural light.",
+        "composition": "Medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "pan_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "It means a rough estimate that is close to the correct number or idea.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Two colleagues looking at a laptop screen together, pointing at a chart and smiling., Modern workspace, daytime, soft light., Over-the-shoulder shot",
+        "environment": "Modern workspace, daytime, soft light.",
+        "composition": "Over-the-shoulder shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "For example: \"I do not know the exact cost, but fifty dollars is in the ballpark.\"",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person holding a small item in a shop, talking to a friend with a friendly smile., Bright small shop, afternoon, warm lighting., Medium shot",
+        "environment": "Bright small shop, afternoon, warm lighting.",
+        "composition": "Medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Question two. What does in the ballpark mean during a business meeting?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person looking attentively forward, asking a question in a bright meeting room., Office meeting room, daytime, soft light., Medium close-up",
+        "environment": "Office meeting room, daytime, soft light.",
+        "composition": "Medium close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Does it mean completely wrong, or a close estimate?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person thinking with a hand gently touching their chin, smiling warmly., Cozy room, daytime, soft lighting., Medium shot",
+        "environment": "Cozy room, daytime, soft lighting.",
+        "composition": "Medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "It means a close estimate! Excellent work so far in our lesson.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person giving a gentle thumbs up with a bright, encouraging smile., Cozy room, warm indoor light, blurred background., Medium close-up",
+        "environment": "Cozy room, warm indoor light, blurred background.",
+        "composition": "Medium close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "chime"
+       }
+      ]
+     },
+     {
+      "title": "Spilling Beans and Cutting Corners",
+      "scenes": [
+       {
+        "text": "Question three. What does it mean when someone says, spill the beans?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person looking surprised while holding a jar of coffee beans in a bright kitchen., Modern sunny kitchen, daytime, indoor, coffee jar on counter., medium close-up",
+        "environment": "Modern sunny kitchen, daytime, indoor, coffee jar on counter.",
+        "composition": "medium close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Spill the beans. Spill the beans means to reveal a secret.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Two colleagues whispering near a window in a bright office., Office hallway, daytime, soft natural light., medium shot",
+        "environment": "Office hallway, daytime, soft natural light.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "For example, she accidentally spilled the beans about the surprise party.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A smiling woman holding a wrapped gift box behind her back., Living room, warm afternoon light, cozy decor., close-up",
+        "environment": "Living room, warm afternoon light, cozy decor.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "chime"
+       },
+       {
+        "text": "She accidentally spilled the beans about the surprise party to her friend.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Friends smiling and clapping in a brightly lit room., Cozy living room, afternoon, warm lighting., wide shot",
+        "environment": "Cozy living room, afternoon, warm lighting.",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Here is another example. Do not spill the beans before the meeting.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A man holding a finger to his lips with a playful expression., Office desk, daytime, clean modern workspace., medium close-up",
+        "environment": "Office desk, daytime, clean modern workspace.",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do not spill the beans before the official company announcement.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A closed office door with warm light glowing underneath., Office corridor, daytime, quiet atmosphere., medium shot",
+        "environment": "Office corridor, daytime, quiet atmosphere.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "Now, question four. What does it mean to cut corners?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person looking at a half-built wooden shelf with a worried face., Workshop, daytime, tools scattered on a wooden table., medium close-up",
+        "environment": "Workshop, daytime, tools scattered on a wooden table.",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Cut corners. Cut corners means to do something poorly to save time.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person quickly taping a broken box instead of fixing it properly., Storage room, bright daylight, cardboard boxes., close-up",
+        "environment": "Storage room, bright daylight, cardboard boxes.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "For example, do not cut corners when building the new website.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person typing carefully on a laptop computer at a clean desk., Modern home office, daytime, indoor lighting., medium shot",
+        "environment": "Modern home office, daytime, indoor lighting.",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do not cut corners when building the new website for the client.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Lines of colorful computer code glowing softly on a monitor screen., Darkened room with a bright screen, evening., close-up",
+        "environment": "Darkened room with a bright screen, evening.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Here is another example. They cut corners on safety and failed the inspection.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person looking at a clipboard with a serious expression., Industrial workshop, daytime, bright windows., medium close-up",
+        "environment": "Industrial workshop, daytime, bright windows.",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "They cut corners on safety rules and failed the building inspection.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A red warning stamp on a paper document on a wooden desk., Office desk, daytime, clean overhead light., close-up",
+        "environment": "Office desk, daytime, clean overhead light.",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "soft",
+        "sfx": "chime"
+       }
+      ]
+     },
+     {
+      "title": "Back to the Drawing Board",
+      "scenes": [
+       {
+        "text": "Question five. Your project failed completely. Do you say back to the drawing board?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person looking at a blueprint on a wooden desk, thoughtful expression, cinematic side lighting, bright modern office, daytime, indoor, medium close-up",
+        "environment": "bright modern office, daytime, indoor",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Back to the drawing board means start over. Back to the drawing board. Start over.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Hands erasing pencil marks on a large architectural drawing on a table, bright studio, daytime, natural light, close-up",
+        "environment": "bright studio, daytime, natural light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Use it when a plan fails and you must design a completely new approach from scratch.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person holding a red pen, staring at a new blank sheet of paper, cozy home office, daytime, soft lighting, medium shot",
+        "environment": "cozy home office, daytime, soft lighting",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Our first marketing plan failed, so it was back to the drawing board for the team.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Two colleagues sitting together at a desk with notes scattered around them, bright office, daytime, indoor, wide shot",
+        "environment": "bright office, daytime, indoor",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "pan_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "The software update crashed the system. Back to the drawing board for the programmers.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person looking at a computer screen displaying blue light in a dim room, modern workspace, evening, indoor, medium close-up",
+        "environment": "modern workspace, evening, indoor",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Question six. You finish all your work for the evening. Do you call it a day?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person closing a laptop computer on a tidy desk with a coffee mug, warm office, late afternoon, warm light, medium shot",
+        "environment": "warm office, late afternoon, warm light",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Call it a day means stop working. Call it a day. Stop working.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person stretching their arms while sitting back in an office chair, bright workspace, late afternoon, soft window light, medium close-up",
+        "environment": "bright workspace, late afternoon, soft window light",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Use this phrase when you decide to finish your tasks and go home to relax.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person putting on a jacket and picking up a bag near an office door, office hallway, evening, warm indoor light, wide shot",
+        "environment": "office hallway, evening, warm indoor light",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "pan_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "We worked hard for eight hours, so we decided to call it a day and leave.",
+        "scripture": "",
+        "intro": "",
+        "visual": "Two colleagues walking out of an office building together into the evening, city street, dusk, street lights, medium shot",
+        "environment": "city street, dusk, street lights",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "It is getting very late. Let us call it a day and finish this tomorrow morning.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A single desk lamp glowing brightly on a wooden table in a dark room, home study, night, warm light, close-up",
+        "environment": "home study, night, warm light",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Back to the drawing board means start over. Call it a day means stop working.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A split composition showing a blueprint on one side and a closed laptop on the other, clean studio background, daytime, bright lighting, wide shot",
+        "environment": "clean studio background, daytime, bright lighting",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Write your own sentence with back to the drawing board in the comments below.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person typing on a laptop keyboard with focus, soft ambient lighting, cozy room, daytime, indoor, medium close-up",
+        "environment": "cozy room, daytime, indoor",
+        "composition": "medium close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "chime"
+       }
+      ]
+     },
+     {
+      "title": "On the Fence and Burning Bridges",
+      "scenes": [
+       {
+        "text": "Question number seven. Are you making a choice, or are you on the fence?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person sitting at a park bench looking at two different paths ahead, daytime, soft natural light., Park with green trees, bright daylight, a wooden bench., medium shot",
+        "environment": "Park with green trees, bright daylight, a wooden bench.",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "On the fence. On the fence. That means you are undecided and cannot make a choice yet.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A close-up of a person shrugging their shoulders with a thoughtful expression., Cozy indoor room, soft afternoon light, simple background.",
+        "environment": "Cozy indoor room, soft afternoon light, simple background.",
+        "composition": "close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "I am still on the fence about the new job offer.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person looking at a document on a wooden desk, holding a pen., Bright office desk, morning light, coffee cup nearby., medium shot",
+        "environment": "Bright office desk, morning light, coffee cup nearby.",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "She is on the fence about taking a long holiday.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person holding a travel brochure, looking out a large window., Bright living room, daytime, indoor plants., medium shot",
+        "environment": "Bright living room, daytime, indoor plants.",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Never say 'I am on fence'. Always include the article: 'I am on the fence'.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A close-up of a hand pointing gently at a notebook page., Simple desk setup, warm lighting.",
+        "environment": "Simple desk setup, warm lighting.",
+        "composition": "close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "Question number eight. Did you leave a job nicely, or did you burn bridges?",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person standing at a wooden bridge looking back over their shoulder., Quiet park pathway with a small wooden bridge, afternoon sun., wide shot",
+        "environment": "Quiet park pathway with a small wooden bridge, afternoon sun.",
+        "composition": "wide shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "pull_out",
+        "delivery": "intrigue",
+        "sfx": "none"
+       },
+       {
+        "text": "Burn bridges. Burn bridges. That means you ruin your relationships so you can never go back.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A close-up of a person shaking their head with a serious expression., Warm indoor setting, soft neutral background.",
+        "environment": "Warm indoor setting, soft neutral background.",
+        "composition": "close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Do not burn bridges when you leave your old company.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person smiling and shaking hands with an unseen colleague in an office., Modern bright office, daytime, indoor plants., medium shot",
+        "environment": "Modern bright office, daytime, indoor plants.",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "He quit angrily and burned all his bridges with the team.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person walking away from a modern office building with a suitcase., City street outside an office, bright daylight., wide shot",
+        "environment": "City street outside an office, bright daylight.",
+        "composition": "wide shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Never say 'burn bridge' in the singular. Always say 'burn bridges' in plural.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A close-up of a person speaking clearly and pointing gently., Cozy indoor room, warm soft light.",
+        "environment": "Cozy indoor room, warm soft light.",
+        "composition": "close-up",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "soft",
+        "sfx": "none"
+       },
+       {
+        "text": "On the fence means undecided. Burn bridges means ruin relationships completely.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person smiling and looking thoughtfully at the camera., Cozy room background, warm friendly lighting., medium shot",
+        "environment": "Cozy room background, warm friendly lighting.",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Write your own sentence with on the fence in the comments.",
+        "scripture": "",
+        "intro": "",
+        "visual": "A person writing in a notebook with a simple pen at a clean wooden desk., Bright cozy room, natural daylight, warm tones., medium shot",
+        "environment": "Bright cozy room, natural daylight, warm tones.",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       }
+      ]
+     },
+     {
+      "title": "Final Score and Review",
+      "scenes": [
+       {
+        "text": "Let us review all eight everyday idioms we learned together today.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a friendly teacher standing near a soft lit whiteboard with colorful sticky notes, warm smile, cozy modern classroom, bright daytime, natural light, medium shot",
+        "environment": "cozy modern classroom, bright daytime, natural light",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "First, we started with bite the bullet to face a hard task bravely.",
+        "scripture": "",
+        "intro": "",
+        "visual": "two colleagues smiling and shaking hands in a bright modern office, sunlit office, morning, indoor plants, medium shot",
+        "environment": "sunlit office, morning, indoor plants",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Then we learned in the ballpark for a rough estimate that is close.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a person nodding thoughtfully while listening in a bright meeting room, bright modern office, daytime, medium shot",
+        "environment": "bright modern office, daytime",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Third, spill the beans meant to reveal a secret to others.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a person holding a plate with a slice of delicious chocolate cake, smiling, bright cozy kitchen, afternoon, close-up",
+        "environment": "bright cozy kitchen, afternoon",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "And cut corners described doing something poorly to save valuable time.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a person looking up at a clear evening sky near a window, cozy living room, twilight, medium shot",
+        "environment": "cozy living room, twilight",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Next, back to the drawing board meant starting a failed plan over.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a person looking at a shopping receipt with a surprised expression, bright living room, daytime, medium shot",
+        "environment": "bright living room, daytime",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "And call it a day meant to stop working and go home.",
+        "scripture": "",
+        "intro": "",
+        "visual": "two friends laughing together while sharing a snack at a wooden table, bright kitchen, daytime, medium shot",
+        "environment": "bright kitchen, daytime",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Then, on the fence meant unable to make a clear decision yet.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a person looking thoughtfully out a large glass window at a park, cozy cafe, afternoon, medium shot",
+        "environment": "cozy cafe, afternoon",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "And burn bridges meant to ruin a professional relationship permanently.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a person closing a notebook and looking away with a serious expression, quiet study room, daytime, medium shot",
+        "environment": "quiet study room, daytime",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "calm",
+        "sfx": "none"
+       },
+       {
+        "text": "Using these phrases makes your English sound natural and confident.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a smiling student writing in a notebook with a colorful pen, bright study desk, indoor, daytime, close-up",
+        "environment": "bright study desk, indoor, daytime",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Practice them in your daily conversations to remember them well.",
+        "scripture": "",
+        "intro": "",
+        "visual": "two friends chatting happily and drinking coffee together at a small table, sunlit outdoor cafe, daytime, medium shot",
+        "environment": "sunlit outdoor cafe, daytime",
+        "composition": "medium shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Write your own sentence with one of these idioms in the comments.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a laptop open on a wooden table showing a blank comment box, cozy room, warm lighting, daytime, close-up",
+        "environment": "cozy room, warm lighting, daytime",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "I love reading your examples and seeing your progress every single day.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a friendly teacher smiling warmly at the camera in a cozy room, cozy study, soft lighting, daytime, medium shot",
+        "environment": "cozy study, soft lighting, daytime",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Thank you for joining this lesson on everyday idioms for work and small talk.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a neat stack of colorful notebooks and a warm cup of tea on a desk, bright workspace, daytime, close-up",
+        "environment": "bright workspace, daytime",
+        "composition": "close-up",
+        "chars": [],
+        "camera": "pull_out",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Keep practicing your skills and never stop learning new words.",
+        "scripture": "",
+        "intro": "",
+        "visual": "a person walking happily on a sunny path lined with green trees, park, bright afternoon, sunny, wide shot",
+        "environment": "park, bright afternoon, sunny",
+        "composition": "wide shot",
+        "chars": [],
+        "camera": "drift_right",
+        "delivery": "warm",
+        "sfx": "none"
+       },
+       {
+        "text": "Subscribe and become a fluent English speaker, one lesson at a time.",
+        "scripture": "",
+        "intro": "",
+        "visual": "the friendly teacher smiling and waving gently goodbye to the camera, cozy room, soft lighting, daytime, medium shot",
+        "environment": "cozy room, soft lighting, daytime",
+        "composition": "medium shot",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "delivery": "warm",
+        "sfx": "chime"
+       }
+      ]
+     }
+    ],
+    "shorts_ideas": [
+     {
+      "angle": "Stop saying 'I am very busy' at work",
+      "hook": "What does 'swamped' actually mean in an office?"
+     },
+     {
+      "angle": "Never use 'start over' when this idiom fits better",
+      "hook": "Can you guess what 'back to the drawing board' means?"
+     }
+    ],
+    "thumbnail": {
+     "visual": "A wooden office desk with a coffee cup, a notepad with colorful sticky notes, and soft warm window light",
+     "text": "SPEAK LIKE A NATIVE",
+     "chars": [
+      "narrator"
+     ]
+    },
+    "sources": [],
+    "research_text": "",
+    "format": "expressions_quiz",
+    "review": {
+     "score": 8,
+     "applied": 8,
+     "problems": [
+      "Mentions idioms (break the ice, hit the nail on the head) that were not actually taught in the main body of this script.",
+      "Mentions idioms not taught in this specific script.",
+      "Mentions idioms not taught in this script.",
+      "Mentions idioms not taught in this script.",
+      "Mentions idioms not taught in this script.",
+      "Mentions idioms not taught in this script.",
+      "Inconsistent numbering and reviewing idioms not taught.",
+      "Mentions idioms not taught consistently."
+     ]
+    },
+    "shorts": [
+     {
+      "angle": "Stop saying 'I am very busy' at work by mastering the office idiom 'swamped'.",
+      "scenes": [
+       {
+        "text": "What does 'swamped' actually mean in an office?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A stressed office worker buried under a tall stack of paper files at a wooden desk.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "sfx": "tick",
+        "delivery": "intrigue",
+        "beat": "hook",
+        "emphasis": [
+         "swamped"
+        ]
+       },
+       {
+        "text": "Quiz question one. Does 'swamped' mean having too much work, or being very bored?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A glowing computer screen showing two multiple choice options in a dim office.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "sfx": "none",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "too much work"
+        ]
+       },
+       {
+        "text": "The answer is having too much work! You are extremely busy.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A smiling professional holding a cup of coffee near a bright sunny window.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "pull_out",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "extremely busy"
+        ]
+       },
+       {
+        "text": "Quiz question two. Which sentence is correct? A: I am swamped today. B: I am very swamped today.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Close up of a notebook with handwritten sentences and a pen resting on top.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "pan_left",
+        "sfx": "none",
+        "delivery": "intrigue",
+        "beat": "build",
+        "emphasis": [
+         "A",
+         "B"
+        ]
+       },
+       {
+        "text": "The correct answer is A. Never say very swamped because swamped already means very busy.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A calendar on a clean office desk with many red reminder notes attached.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "sfx": "chime",
+        "delivery": "calm",
+        "beat": "build",
+        "emphasis": [
+         "Never say very"
+        ]
+       },
+       {
+        "text": "Quiz question three. When a boss asks for help, can you say 'I am swamped right now'?",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "Two colleagues talking politely across a modern meeting table.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "intrigue",
+        "beat": "build",
+        "emphasis": [
+         "I am swamped"
+        ]
+       },
+       {
+        "text": "Yes, it is a great natural phrase for work! Write in the comments how many you got right out of 3.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A glowing laptop keyboard in a cozy workspace with soft ambient lighting.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "twist",
+        "emphasis": [
+         "how many you got right"
+        ]
+       },
+       {
+        "text": "Full lesson on the channel. Subscribe and become a fluent English speaker.",
+        "scripture": "",
+        "intro": "",
+        "image_from": null,
+        "visual": "A bright warm study desk with books and a steaming cup of tea.",
+        "chars": [
+         "narrator"
+        ],
+        "camera": "pull_out",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "Subscribe"
+        ]
+       }
+      ],
+      "yt": {
+       "titles": [
+        "What Does 'Swamped' Mean at Work?",
+        "Stop Saying 'I Am Very Busy' at Work",
+        "Test Your Office English Quiz: Swamped"
+       ],
+       "best": 0,
+       "hook_line": "What does swamped actually mean in an office?",
+       "screen_hook": "Stop Saying Very Busy!",
+       "hashtags": [
+        "#Shorts",
+        "#EnglishQuiz",
+        "#LearnEnglish",
+        "#BusinessEnglish"
+       ],
+       "title": "What Does 'Swamped' Mean at Work?"
+      }
+     },
+     {
+      "angle": "Can you guess what 'back to the drawing board' means?",
+      "scenes": [
+       {
+        "text": "Can you guess what 'back to the drawing board' means?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 41,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "intrigue",
+        "beat": "hook",
+        "emphasis": [
+         "drawing board"
+        ]
+       },
+       {
+        "text": "Level A2: Does it mean drawing a picture, or starting a failed plan over?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 39,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "A2",
+         "starting over"
+        ]
+       },
+       {
+        "text": "Answer: starting over! Use it when a plan fails completely.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 40,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "starting over"
+        ]
+       },
+       {
+        "text": "Level B1: What does 'in the ballpark' mean in a meeting?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 23,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "B1",
+         "ballpark"
+        ]
+       },
+       {
+        "text": "Is it completely wrong, or a close estimate?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 24,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "close estimate"
+        ]
+       },
+       {
+        "text": "Answer: a close estimate!",
+        "scripture": "",
+        "intro": "",
+        "image_from": 22,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "close estimate"
+        ]
+       },
+       {
+        "text": "Level B2: What does 'burn bridges' mean?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 55,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "B2",
+         "burn bridges"
+        ]
+       },
+       {
+        "text": "Is it crossing a river, or ruining professional relationships permanently?",
+        "scripture": "",
+        "intro": "",
+        "image_from": 56,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "ruining relationships"
+        ]
+       },
+       {
+        "text": "Answer: ruining relationships permanently!",
+        "scripture": "",
+        "intro": "",
+        "image_from": 57,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_right",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "permanently"
+        ]
+       },
+       {
+        "text": "If you got 1 or none right, your level is A2 or below. If you got 2 right, your level is B1. If you got all 3 right, your level is B2 or higher.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 1,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "drift_left",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "build",
+        "emphasis": [
+         "level"
+        ]
+       },
+       {
+        "text": "Write your level in the comments.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 49,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "sfx": "none",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "comments"
+        ]
+       },
+       {
+        "text": "Full lesson on the channel. Subscribe and become a fluent English speaker.",
+        "scripture": "",
+        "intro": "",
+        "image_from": 77,
+        "visual": null,
+        "chars": [
+         "narrator"
+        ],
+        "camera": "push_in",
+        "sfx": "chime",
+        "delivery": "warm",
+        "beat": "end",
+        "emphasis": [
+         "Subscribe"
+        ]
+       }
+      ],
+      "yt": {
+       "titles": [
+        "Can You Guess What 'Back to the Drawing Board' Means?",
+        "Test Your English Idioms: A2 to B2 Level Check",
+        "Workplace Idioms Quiz: What Is Your Level?"
+       ],
+       "best": 0,
+       "hook_line": "Test your English idioms from A2 to B2!",
+       "screen_hook": "Idioms Level Check Quiz",
+       "hashtags": [
+        "#Shorts",
+        "#EnglishQuiz",
+        "#LearnEnglish",
+        "#Idioms"
+       ],
+       "title": "Can You Guess What 'Back to the Drawing Board' Means?"
+      }
+     }
+    ],
+    "yt": {
+     "titles": [
+      "10 Everyday Idioms for Small Talk and Work",
+      "Master 10 Essential Idioms for Work and Small Talk",
+      "How to Use 10 Common English Idioms at Work"
+     ],
+     "best": 0,
+     "why_best": "This title is clear, exact, and matches the requested video topic without using any forbidden start words or repetition.",
+     "description_intro": "Master 10 essential English idioms for workplace conversations and small talk through clear examples. Learn how to sound more natural when chatting with colleagues and clients.",
+     "hashtags": [
+      "#EnglishIdioms",
+      "#LearnEnglish",
+      "#BusinessEnglish"
+     ],
+     "tags": [
+      "english idioms",
+      "small talk english",
+      "workplace english",
+      "learn english idioms",
+      "idioms for work",
+      "english phrases",
+      "fluent english",
+      "english vocabulary",
+      "conversational english",
+      "intermediate english"
+     ],
+     "pinned_comment": "Which of these 10 idioms was new to you? Write your own sentence using one of them in the comments!",
+     "playlist": "Phrasal Verbs & Idioms",
+     "title": "10 Everyday Idioms for Small Talk and Work"
+    },
+    "style": "bright friendly illustrated everyday scene, clean modern flat-shaded digital illustration, warm soft light, cheerful colours, uncluttered composition, no text, no letters, no logos, warm cinematic photography, bright natural light, shallow depth of field",
+    "voice": "en-US-AndrewNeural",
+    "mood": "lesson",
+    "warnings": []
+   },
+   "result": {
+    "score": 8,
+    "applied": 8,
+    "problems": [
+     "Mentions idioms (break the ice, hit the nail on the head) that were not actually taught in the main body of this script.",
+     "Mentions idioms not taught in this specific script.",
+     "Mentions idioms not taught in this script.",
+     "Mentions idioms not taught in this script.",
+     "Mentions idioms not taught in this script.",
+     "Mentions idioms not taught in this script.",
+     "Inconsistent numbering and reviewing idioms not taught.",
+     "Mentions idioms not taught consistently."
+    ]
+   }
+  },
+  "short_0": {
+   "angle": "Stop saying 'I am very busy' at work by mastering the office idiom 'swamped'.",
+   "scenes": [
+    {
+     "text": "What does 'swamped' actually mean in an office?",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A stressed office worker buried under a tall stack of paper files at a wooden desk.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "tick",
+     "delivery": "intrigue",
+     "beat": "hook",
+     "emphasis": [
+      "swamped"
+     ]
+    },
+    {
+     "text": "Quiz question one. Does 'swamped' mean having too much work, or being very bored?",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A glowing computer screen showing two multiple choice options in a dim office.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "too much work"
+     ]
+    },
+    {
+     "text": "The answer is having too much work! You are extremely busy.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A smiling professional holding a cup of coffee near a bright sunny window.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "pull_out",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "extremely busy"
+     ]
+    },
+    {
+     "text": "Quiz question two. Which sentence is correct? A: I am swamped today. B: I am very swamped today.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Close up of a notebook with handwritten sentences and a pen resting on top.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "pan_left",
+     "sfx": "none",
+     "delivery": "intrigue",
+     "beat": "build",
+     "emphasis": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "text": "The correct answer is A. Never say very swamped because swamped already means very busy.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A calendar on a clean office desk with many red reminder notes attached.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "drift_left",
+     "sfx": "chime",
+     "delivery": "calm",
+     "beat": "build",
+     "emphasis": [
+      "Never say very"
+     ]
+    },
+    {
+     "text": "Quiz question three. When a boss asks for help, can you say 'I am swamped right now'?",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "Two colleagues talking politely across a modern meeting table.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "intrigue",
+     "beat": "build",
+     "emphasis": [
+      "I am swamped"
+     ]
+    },
+    {
+     "text": "Yes, it is a great natural phrase for work! Write in the comments how many you got right out of 3.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A glowing laptop keyboard in a cozy workspace with soft ambient lighting.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "drift_right",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "twist",
+     "emphasis": [
+      "how many you got right"
+     ]
+    },
+    {
+     "text": "Full lesson on the channel. Subscribe and become a fluent English speaker.",
+     "scripture": "",
+     "intro": "",
+     "image_from": null,
+     "visual": "A bright warm study desk with books and a steaming cup of tea.",
+     "chars": [
+      "narrator"
+     ],
+     "camera": "pull_out",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "Subscribe"
+     ]
+    }
+   ],
+   "yt": {
+    "titles": [
+     "What Does 'Swamped' Mean at Work?",
+     "Stop Saying 'I Am Very Busy' at Work",
+     "Test Your Office English Quiz: Swamped"
+    ],
+    "best": 0,
+    "hook_line": "What does swamped actually mean in an office?",
+    "screen_hook": "Stop Saying Very Busy!",
+    "hashtags": [
+     "#Shorts",
+     "#EnglishQuiz",
+     "#LearnEnglish",
+     "#BusinessEnglish"
+    ],
+    "title": "What Does 'Swamped' Mean at Work?"
+   }
+  },
+  "short_1": {
+   "angle": "Can you guess what 'back to the drawing board' means?",
+   "scenes": [
+    {
+     "text": "Can you guess what 'back to the drawing board' means?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 41,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "intrigue",
+     "beat": "hook",
+     "emphasis": [
+      "drawing board"
+     ]
+    },
+    {
+     "text": "Level A2: Does it mean drawing a picture, or starting a failed plan over?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 39,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "drift_right",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "A2",
+      "starting over"
+     ]
+    },
+    {
+     "text": "Answer: starting over! Use it when a plan fails completely.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 40,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "starting over"
+     ]
+    },
+    {
+     "text": "Level B1: What does 'in the ballpark' mean in a meeting?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 23,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "drift_left",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "B1",
+      "ballpark"
+     ]
+    },
+    {
+     "text": "Is it completely wrong, or a close estimate?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 24,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "close estimate"
+     ]
+    },
+    {
+     "text": "Answer: a close estimate!",
+     "scripture": "",
+     "intro": "",
+     "image_from": 22,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "drift_right",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "close estimate"
+     ]
+    },
+    {
+     "text": "Level B2: What does 'burn bridges' mean?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 55,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "drift_left",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "B2",
+      "burn bridges"
+     ]
+    },
+    {
+     "text": "Is it crossing a river, or ruining professional relationships permanently?",
+     "scripture": "",
+     "intro": "",
+     "image_from": 56,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "ruining relationships"
+     ]
+    },
+    {
+     "text": "Answer: ruining relationships permanently!",
+     "scripture": "",
+     "intro": "",
+     "image_from": 57,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "drift_right",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "permanently"
+     ]
+    },
+    {
+     "text": "If you got 1 or none right, your level is A2 or below. If you got 2 right, your level is B1. If you got all 3 right, your level is B2 or higher.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 1,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "drift_left",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "build",
+     "emphasis": [
+      "level"
+     ]
+    },
+    {
+     "text": "Write your level in the comments.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 49,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "none",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "comments"
+     ]
+    },
+    {
+     "text": "Full lesson on the channel. Subscribe and become a fluent English speaker.",
+     "scripture": "",
+     "intro": "",
+     "image_from": 77,
+     "visual": null,
+     "chars": [
+      "narrator"
+     ],
+     "camera": "push_in",
+     "sfx": "chime",
+     "delivery": "warm",
+     "beat": "end",
+     "emphasis": [
+      "Subscribe"
+     ]
+    }
+   ],
+   "yt": {
+    "titles": [
+     "Can You Guess What 'Back to the Drawing Board' Means?",
+     "Test Your English Idioms: A2 to B2 Level Check",
+     "Workplace Idioms Quiz: What Is Your Level?"
+    ],
+    "best": 0,
+    "hook_line": "Test your English idioms from A2 to B2!",
+    "screen_hook": "Idioms Level Check Quiz",
+    "hashtags": [
+     "#Shorts",
+     "#EnglishQuiz",
+     "#LearnEnglish",
+     "#Idioms"
+    ],
+    "title": "Can You Guess What 'Back to the Drawing Board' Means?"
+   }
+  },
+  "metadata": {
+   "titles": [
+    "10 Everyday Idioms for Small Talk and Work",
+    "Master 10 Essential Idioms for Work and Small Talk",
+    "How to Use 10 Common English Idioms at Work"
+   ],
+   "best": 0,
+   "why_best": "This title is clear, exact, and matches the requested video topic without using any forbidden start words or repetition.",
+   "description_intro": "Master 10 essential English idioms for workplace conversations and small talk through clear examples. Learn how to sound more natural when chatting with colleagues and clients.",
+   "hashtags": [
+    "#EnglishIdioms",
+    "#LearnEnglish",
+    "#BusinessEnglish"
+   ],
+   "tags": [
+    "english idioms",
+    "small talk english",
+    "workplace english",
+    "learn english idioms",
+    "idioms for work",
+    "english phrases",
+    "fluent english",
+    "english vocabulary",
+    "conversational english",
+    "intermediate english"
+   ],
+   "pinned_comment": "Which of these 10 idioms was new to you? Write your own sentence using one of them in the comments!",
+   "playlist": "Phrasal Verbs & Idioms",
+   "title": "10 Everyday Idioms for Small Talk and Work"
+  }
  }
 }
