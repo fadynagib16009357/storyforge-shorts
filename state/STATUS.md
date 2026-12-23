@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-23T00:35:28+00:00
+Updated: 2026-12-23T00:38:14+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -25,7 +25,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 - **How the gym changes your brain: 5 changes (owner pick 2026-12-23)** — queued · plan · 0% — Waiting to start
 - **5 mistakes that quietly stop your gym progress (owner pick 2026-12-23)** — waiting · verify · 97% — YouTube is still processing 3 video(s)
-- **Stop Saying 'Very': 10 Advanced Alternatives for Daily Conversation** — failed · plan · 2% — Stopped at 'plan': unhashable type: 'dict'. Fix the cause and press Retry.
+- **Stop Saying 'Very': 10 Advanced Alternatives for Daily Conversation** — retrying · plan · 2% — 'plan' failed; retrying in the next run
 - **50 Essential Phrasal Verbs for Daily English Conversations** — done · done · 100% — Finished — see the related-video step for each Short
 - **How the Thames Tunnel Conquered Underwater Mining Despite Repeated Catastrophic Floods** — done · done · 100% — Finished — see the related-video step for each Short
 - **Can AI + YouTube Make $1,000? Our Honest Numbers After a Month** — held · publish · 90% — Ready. Not uploaded (publishing set to 'review first'). Download the files from the draft release, or press Publish on the dashboard.
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-23T00:35:28+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-23T00:38:14+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
