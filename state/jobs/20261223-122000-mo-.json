@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T12:20:00+00:00",
  "status": "running",
- "stage": "plan",
- "progress": 45,
- "detail": "Writing: short 0",
+ "stage": "images",
+ "progress": 23,
+ "detail": "Generating images: 16/54",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -32,1465 +32,1047 @@
   "[2026-12-23T15:01:57+00:00] restored saved work files from the previous run",
   "[2026-12-23T15:59:44+00:00] cancelled by request",
   "[2026-12-23T15:59:49+00:00] redo requested from plan: new research and script",
-  "[2026-12-23T15:59:50+00:00] redo requested from plan: new research and script"
+  "[2026-12-23T15:59:50+00:00] redo requested from plan: new research and script",
+  "[2026-12-23T16:11:23+00:00] plan ready: 'غزوة بدر: تفاصيل اليوم الذي غير موازين القوة', 6 chapters, 49 scenes, 791 words, 2 Shorts"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "929025054"
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-23T16:10:29+00:00",
- "plan_steps": {
-  "research": {
-   "text": "",
-   "sources": []
-  },
-  "outline": {
-   "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
-   "logline": "نستعرض ست قرارات ومواقف حاسمة في معركة بدر وكيف غيرت مسار تاريخ العرب والمسلمين إلى الأبد.",
-   "source": "القرآن والسيرة النبوية وتاريخ الطبقات",
-   "characters": [
-    {
-     "id": "abubakr",
-     "name": "أبو بكر الصديق",
-     "look": "رجل متوسط العمر، بدين، لحية خفيفة، يلبس عباءة بنية بسيطة، حذاء جلدي"
-    },
-    {
-     "id": "umar",
-     "name": "عمر بن الخطاب",
-     "look": "رجل قوي البنية، لحية كثيفة، عباءة سوداء، قبعة قش بسيطة"
-    },
-    {
-     "id": "ali",
-     "name": "علي بن أبي طالب",
-     "look": "شاب نحيف، شعر أسود قصير، عيون حادة، عباءة حمراء، سيف على ظهره"
-    },
-    {
-     "id": "hamza",
-     "name": "حمزة بن عبد المطلب",
-     "look": "محارب شجاع، شعر بني مجعد، لحية طويلة، درع جلدي، سلاح رمح"
-    }
-   ],
-   "style_extra": "ألوان ترابية، إضاءة شمس غروب، تفاصيل صحراء واقعية",
-   "chapters": [
-    {
-     "title": "القرار بالمقابلة",
-     "summary": "كيف اختار النبي ﷺ وأصحابه مواجهة قريش في بدر بدل الهروب، وما دلالة هذا القرار على تحول الوعي العسكري للمجتمع الإسلامي.",
-     "key_points": [
-      "تحديد موعد ومكان المعركة في صحراء بدر",
-      "التحفيز الروحي والاعتماد على الوعد الإلهي",
-      "تأثير القرار على وحدة المسلمين"
-     ],
-     "words": 150
-    },
-    {
-     "title": "السرقة القوافل",
-     "summary": "العملية التي استهدفت قافلة أمية بن خلف، وكيف أدت إلى تصعيد الصراع وجعلت القريشيين يخرجون للمعركة.",
-     "key_points": [
-      "ملاحظة القافلة من قبل عبد الله بن مسعود",
-      "مشاركة أبو سفيان في تتبع القافلة",
-      "النتيجة: تحفيز قريش للمعركة"
-     ],
-     "words": 130
-    },
-    {
-     "title": "التحكم بالآبار",
-     "summary": "دور بئر «العُقبة» في بدر، وكيف كان امتلاك المياه سلاحًا استراتيجيًا غير متوقع للجيش الصغير.",
-     "key_points": [
-      "معرفة المسلمين بموقع الآبار قبل القريش",
-      "تأمين الماء للجنود",
-      "إجبار القريش على القتال في ظروف صعبة"
-     ],
-     "words": 120
-    },
-    {
-     "title": "توزيع القوات",
-     "summary": "كيفية تقسيم القادة المسلمين (أبو بكر، عمر، علي، حمزة) للمعركة وتطبيق تكتيك الجناحين لتفكيك صفوف قريش.",
-     "key_points": [
-      "تشكيل الفصيلة اليمنية والشامية",
-      "استخدام الرماة في المرتفعات",
-      "تعاون القادة في اتخاذ قرارات سريعة"
-     ],
-     "words": 170
-    },
-    {
-     "title": "الانتصار المفاجئ",
-     "summary": "النتيجة غير المتوقعة لهزيمة جيش قريش الأكبر عددًا، وتأثير ذلك على معنويات العرب وموقفهم من الإسلام.",
-     "key_points": [
-      "سقوط قادة قريش البارزين (أبو جهل، وائل بن حرب)",
-      "نقطة تحول في الثقة بالنفس للمسلمين",
-      "انتشار الخبر في الجزيرة العربية"
-     ],
-     "words": 140
-    },
-    {
-     "title": "العواقب الدائمة",
-     "summary": "كيف أصبحت بدر نقطة ارتكاز لتوحيد القبائل، وتعزيز قوة الدولة الإسلامية الناشئة، وماذا تعلمنا من هذا الدرس اليوم.",
-     "key_points": [
-      "تحول العلاقات القبلية نحو التحالف مع المسلمين",
-      "تمهيد الفتوحات اللاحقة (أحد، خيبر)",
-      "أهمية اتخاذ قرارات حاسمة في أوقات الضعف"
-     ],
-     "words": 210
-    }
-   ],
-   "shorts": [
-    {
-     "angle": "أهمية بئر العُقبة في معركة بدر",
-     "hook": "هل تعلم أن بئرًا واحدة غيرت مجرى تاريخ معركة بدر؟"
-    },
-    {
-     "angle": "كيف هزم 313 مسلمًا جيشًا من ألف رجل؟",
-     "hook": "كيف استطاعوا 313 مقاتل يكسّروا جيشًا من ألف رجل؟"
-    }
-   ],
-   "thumbnail": {
-    "visual": "صورة بانورامية لصحراء بدر عند شمس الغروب، بئر حجرية في المقدمة، ظلين متقابلين يرمزان للجيشين، ضوء ذهبي يسلط على البئر",
-    "text": "بدر: نقطة التحوّل",
-    "chars": []
-   },
-   "format": "countdown"
-  },
-  "chapter_0": [
+ "updated": "2026-12-23T16:11:52+00:00",
+ "plan": {
+  "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
+  "logline": "نستعرض ست قرارات ومواقف حاسمة في معركة بدر وكيف غيرت مسار تاريخ العرب والمسلمين إلى الأبد.",
+  "source": "القرآن والسيرة النبوية وتاريخ الطبقات",
+  "characters": [
    {
-    "text": "تخيّل يا سيدي، في صحراء بدر، كان القوم بيننا قليل، والقبيلة القريش جايّة بأعداد ضخمة، لكننا قررنا نواجههم.",
-    "visual": "wide view of endless sand dunes under a bright midday sun, tiny silhouettes of a small group far in the distance",
-    "environment": "desert, midday, clear sky, sand dunes",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "intrigue",
-    "sfx": "wind"
+    "id": "abubakr",
+    "name": "أبو بكر الصديق",
+    "look": "رجل متوسط العمر، بدين، لحية خفيفة، يلبس عباءة بنية بسيطة، حذاء جلدي"
    },
    {
-    "text": "في ليلة قبل المعركة، اجتمعنا تحت شجرة نخيل، سمعنا نداء النبي ﷺ، وقال إن الله وعدنا بالنصر إذا صبرنا.",
-    "visual": "group of companions gathered around a low fire beneath a lone palm tree, seen from behind, night sky dotted with stars",
-    "environment": "desert oasis, night, firelight, palm tree",
-    "composition": "medium group shot",
-    "chars": [
-     "abubakr",
-     "umar",
-     "ali",
-     "hamza"
-    ],
-    "camera": "pull_out",
-    "delivery": "soft",
-    "sfx": "none"
+    "id": "umar",
+    "name": "عمر بن الخطاب",
+    "look": "رجل قوي البنية، لحية كثيفة، عباءة سوداء، قبعة قش بسيطة"
    },
    {
-    "text": "أبو بكر الصديق رضي الله عنه كان يثبت الصحابة، ويأكد إن الثبات في اللحظة دي هو طريق النصر.",
-    "visual": "silhouette of أبو بكر standing slightly apart, hand raised, desert background with faint sunrise",
-    "environment": "desert camp, early dawn, sand",
-    "composition": "close-up",
-    "chars": [
-     "abubakr"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
+    "id": "ali",
+    "name": "علي بن أبي طالب",
+    "look": "شاب نحيف، شعر أسود قصير، عيون حادة، عباءة حمراء، سيف على ظهره"
    },
    {
-    "text": "عمر بن الخطاب رضي الله عنه كان واقف بعزيمة لا تلن، وواثق إن الحق لازم ينتصر.",
-    "visual": "silhouette of عمر leaning on a wooden staff, strong posture, desert hill behind him",
-    "environment": "desert hill, late afternoon, golden light",
-    "composition": "close-up",
-    "chars": [
-     "umar"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "علي بن أبي طالب رضي الله عنه استعد للقاء، وكان حاضر بكل شجاعة وثبات في صفوف المسلمين.",
-    "visual": "silhouette of علي with a red cloak, sword on his back, standing beside the palm tree, twilight glow",
-    "environment": "under a palm tree, twilight, soft shadows",
-    "composition": "close-up",
-    "chars": [
-     "ali"
-    ],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "حمزة بن عبد المطلب رضي الله عنه كان من أبطال المسلمين البارزين، مستعد للدفاع عن الدين بكل قوة.",
-    "visual": "silhouette of حمزة wearing leather armor, holding a spear, looking determined, campfire glow behind",
-    "environment": "near a camp, dusk, faint firelight",
-    "composition": "close-up",
-    "chars": [
-     "hamza"
-    ],
-    "camera": "push_in",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "النبي ﷺ، وهو جالس خلفهم، أشار للسماء، وقال إن الله سيُظهر لنا الفجر الجديد في ساحة بدر، فالقلب ارتاح.",
-    "visual": "empty desert horizon with a soft sunrise breaking over dunes, subtle golden light spreading",
-    "environment": "desert horizon, sunrise, calm",
-    "composition": "wide sunrise shot",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "soft",
-    "sfx": "wind"
-   },
-   {
-    "text": "بهذا القرار، تلاحمنا كجسد واحد، كل واحد حس إن هدفنا أكبر من الخوف، وده خلّى الروح القتالية ترتفع.",
-    "visual": "silhouettes of أبو بكر، عمر، علي، حمزة standing side‑by‑side on a sand ridge, sunrise behind them, unified stance",
-    "environment": "sunrise over Badr, sand, clear sky",
-    "composition": "wide silhouette group",
-    "chars": [
-     "abubakr",
-     "umar",
-     "ali",
-     "hamza"
-    ],
-    "camera": "pan_right",
-    "delivery": "tense",
-    "sfx": "wind"
+    "id": "hamza",
+    "name": "حمزة بن عبد المطلب",
+    "look": "محارب شجاع، شعر بني مجعد، لحية طويلة، درع جلدي، سلاح رمح"
    }
   ],
-  "chapter_1": [
+  "style_extra": "ألوان ترابية، إضاءة شمس غروب، تفاصيل صحراء واقعية",
+  "chapters": [
    {
-    "text": "تخيّل يا سيدي، عيون المسلمين كانت مراقبة كل حركة في الصحراء، واستخبارات النبي عليه الصلاة والسلام رصدت قافلة قريش الكبيرة.",
-    "visual": "a lone scout on a camel perched on a rocky outcrop, looking toward a distant caravan",
-    "environment": "desert, midday sun, clear sky, few clouds",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "intrigue",
-    "sfx": "wind"
-   },
-   {
-    "text": "أبو سفيان قائد القافلة حس بالخطر، فبعث ضمضم بن عمرو الغفاري لمكة يطلب النجدة، وقرر يغير طريقه بحذر شديد.",
-    "visual": "a figure on a horse chasing a dusty trail, caravan silhouettes in the background",
-    "environment": "early morning desert, cool breeze, faint sunrise",
-    "composition": "low angle following the horse",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "horses"
-   },
-   {
-    "text": "الخبر وصل مكة، وقريش ما تصدّرتش، جهّزت جيشها فوراً وقالت لازم نطلع نحامي عن أموالنا ونورّي الكل قوتنا.",
-    "visual": "large group of Quraysh warriors assembling near a settlement, horses ready, banners unseen",
-    "environment": "late afternoon, dusty wind, sun low on horizon",
-    "composition": "wide shot of the assembling force",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "tense",
-    "sfx": "crowd"
-   },
-   {
-    "text": "في الوقت ده، النبي محمد صلى الله عليه وسلم استشار أصحابه، والكل أعلن استعداده الكامل للخطوة الجاية.",
-    "visual": "interior of a simple tent, silhouettes of two men sitting on rugs, a scroll on a low table",
-    "environment": "dim interior, lantern light flickering, night outside",
-    "composition": "over-the-shoulder view focusing on the two figures",
-    "chars": [
-     "abubakr",
-     "umar"
-    ],
-    "camera": "drift_left",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "القافلة نجت، لكن جيش قريش كان خلاص خرج وبدأ مسيرته الطويلة ناحية مياه بدر.",
-    "visual": "silhouetted figures around camel loads, sacks of dates spread on sand",
-    "environment": "hot desert afternoon, bright sand dunes",
-    "composition": "close-up of the loot on the ground",
-    "chars": [
-     "abubakr"
-    ],
-    "camera": "tilt_up",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "وهنا بقى يا سيدي، الأمور اتدردكت بسرعة، والجزيرة العربية كلها كانت على موعد مع ليلة غيرت تاريخها للأبد.",
-    "visual": "panoramic desert view, two distant groups of silhouettes moving toward a valley, sky turning orange",
-    "environment": "evening desert, warm colors, gentle wind",
-    "composition": "wide landscape shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "wind"
-   }
-  ],
-  "chapter_2": [
-   {
-    "text": "تخيّل يا سيدي، المسلمين وصلوا لأرض بدر، واختاروا مكان النزول بعناية كبيرة جنب آبار المياه.",
-    "visual": "desert landscape with faint rocky outcrop indicating a hidden well, sun high, sand dunes stretching",
-    "environment": "open desert, midday, dry wind",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "intrigue",
-    "sfx": "wind"
-   },
-   {
-    "text": "أبو بكر الصديق رضي الله عنه شارك في المشاورات لتأمين موقع الجيش بجوار الماء.",
-    "visual": "Abu Bakr standing beside a small group, pointing towards a distant well, sand under his feet",
-    "environment": "camp near the well, late afternoon, soft light",
-    "composition": "medium shot from behind, focusing on his arm pointing",
-    "chars": [
-     "abubakr"
-    ],
-    "camera": "push_in",
-    "delivery": "warm",
-    "sfx": "footsteps"
-   },
-   {
-    "text": "الصحابة رضي الله عنهم سارعوا لتنظيم الصفوف، وتأمين حماية آبار المياه للجيش.",
-    "visual": "Umar handing leather water skins to men inside a simple tent, sun casting shadows",
-    "environment": "tent camp, early evening, gentle breeze",
-    "composition": "close-up of hands passing skins",
-    "chars": [
-     "umar"
-    ],
-    "camera": "drift_left",
-    "delivery": "calm",
-    "sfx": "water_splash"
-   },
-   {
-    "text": "علي بن أبي طالب رضي الله عنه كان يشارك في حراسة وتأمين مواقع الجيش بكل يقظة.",
-    "visual": "Ali standing at the edge of the well, sword raised, desert background behind",
-    "environment": "well area, twilight, faint glow",
-    "composition": "low angle focusing on the shining sword",
-    "chars": [
-     "ali"
-    ],
-    "camera": "tilt_up",
-    "delivery": "tense",
-    "sfx": "swords"
-   },
-   {
-    "text": "الصحابة رضي الله عنهم رتبوا مواقعهم حول الآبار، عشان يمنعوا وصول جيش قريش للمياه.",
-    "visual": "Hamza on a horse arranging stone barriers around the well, dust rising",
-    "environment": "well site, late afternoon, warm light",
-    "composition": "over-the-shoulder view of Hamza working",
-    "chars": [
-     "hamza"
-    ],
-    "camera": "pan_left",
-    "delivery": "urgent",
-    "sfx": "horses"
-   },
-   {
-    "text": "القريش وصلوا بعيد، الشمس تحرق، ما في ماء، فاضطروا يختاروا المعركة في حرارة لا ترحم.",
-    "visual": "Quraysh caravan silhouette approaching from a distance, camels trudging under scorching sun",
-    "environment": "open plain, high noon, heat haze",
-    "composition": "wide shot showing distant figures",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "soft",
-    "sfx": "wind"
-   },
-   {
-    "text": "المسلمين استغلوا الوقت، شربوا من البئر، ارتاحوا، ثم اتجهوا لتشكيل صفوفهم تحت ظل النخيل القريب.",
-    "visual": "Muslim fighters drinking from the well, some resting under a palm tree, tents in background",
-    "environment": "well area, late afternoon, gentle shade",
-    "composition": "medium shot of group activity",
-    "chars": [
-     "abubakr",
-     "umar",
-     "ali",
-     "hamza"
-    ],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "water"
-   },
-   {
-    "text": "في النهاية، القريش اضطر يهاجموا بضعف، لأن العطش أضعف سلاحهم من السيوف، وده كان سر النصر.",
-    "visual": "Quraysh fighters looking exhausted, forming battle lines under blazing sun, no water visible",
-    "environment": "battlefield near the well, midday heat",
-    "composition": "pan across tired silhouettes",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "heartbeat"
-   }
-  ],
-  "chapter_3": [
-   {
-    "text": "تخيّل يا سيدي اللحظة دي، النبي عليه الصلاة والسلام بدأ يرتب الصفوف بدقة عجيبة.",
-    "visual": "Wide cinematic view of a desert valley with distant palm trees and mountain slopes, early morning golden light, atmospheric dust.",
-    "environment": "valley of Badr, early morning, quiet desert breeze",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "wind"
-   },
-   {
-    "text": "بص بقى، الجيش اتقسم لفصيلة يمين وفصيلة شمال، كل قائد عارف مكانه كويس أوي.",
-    "visual": "Close-up of a wooden spear stuck in the sand near a simple leather shield, dramatic side lighting.",
-    "environment": "desert ground, rocky soil, daytime",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "عارف توزيع القادة كان إزاي؟ كبار الصحابة رضي الله عنهم كانوا في قلب القرار، والكل بيتحرك بانتظام.",
-    "visual": "Medium wide shot of rocky hillocks and ridges in the desert under a clear sky.",
-    "environment": "Badr hills, daytime, bright sun",
-    "composition": "medium wide shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "tense",
-    "sfx": "footsteps"
-   },
-   {
-    "text": "تذكر كتب السيرة إن الخطة اعتمدت على تكتيك دقيق، عشان تفكك صفوف قريش المتقدمة.",
-    "visual": "Low angle shot looking up at a rocky ridge against a bright desert sky, shadows stretching long.",
-    "environment": "desert highland, midday, clear sky",
-    "composition": "low angle",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "urgent",
-    "sfx": "none"
-   },
-   {
-    "text": "النبي عليه الصلاة والسلام رتب المدافعين، عشان يمنعوا أي مفاجأة ويحموا مواقع الجيش كويس.",
-    "visual": "Wide shot of a rocky plateau overlooking a vast sandy valley below, distant heat haze.",
-    "environment": "plateau of Badr, daytime, hot",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "calm",
-    "sfx": "wind"
-   },
-   {
-    "text": "النبي عليه الصلاة والسلام أمرهم بالثبات في أماكنهم مهما حصل، ومحدش يتحرك من مكانه أبداً.",
-    "visual": "Close-up of old arrows in a simple quiver made of hide, resting on dry desert earth.",
-    "environment": "rocky ground near the ridge, daytime",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "tense",
-    "sfx": "none"
-   },
-   {
-    "text": "القرارات كانت سريعة ومش متحملة تأخير، والتعاون بين القادة كان على أتم وجه.",
-    "visual": "Close-up of an old leather water skin resting on a flat rock, subtle dust motes in the air.",
-    "environment": "rocky ground, camp area, afternoon",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "التنظيم ده كله خلى الصفوف متماسكة قدام أي مفاجأة ممكن تحصل من جيش قريش.",
-    "visual": "Medium shot of several stone markers in the desert sand, aligned neatly.",
-    "environment": "desert terrain, afternoon light",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "وهنا بقى، المعركة اتحولت من مجرد أعداد لكفاءة عالية وتخطيط عسكري محكم.",
-    "visual": "Medium shot of several swords and leather shields neatly arranged on the sand next to a tethered camel.",
-    "environment": "Muslim camp perimeter, late afternoon, warm light",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "tense",
-    "sfx": "swords"
-   },
-   {
-    "text": "تفتكر التكتيك ده كان كفيل يغير مجرى اليوم كله؟ ده اللي هنعرفه.",
-    "visual": "Wide panoramic shot of the desert valley as shadows lengthen with the approaching evening.",
-    "environment": "Badr valley, sunset, fading light",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "wind"
-   }
-  ],
-  "chapter_4": [
-   {
-    "text": "تخيّل يا سيدي المعركة خلصت فجأة، وجيش قريش الضخم بيلهث ويهرب في كل حتة!",
-    "visual": "Wide cinematic desert landscape after a battle, scattered shields on the sand, dust settling, warm late afternoon light, no people",
-    "environment": "Open desert valley, dusty air, sunset approaching",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "intrigue",
-    "sfx": "wind"
-   },
-   {
-    "text": "بص بقى اللي حصل كبار قريش اللي كانوا ماليين السمع والبصر سقطوا في الميدان!",
-    "visual": "Close-up of an abandoned ornate Arabian sword lying in the sand next to a broken leather shield",
-    "environment": "Desert sand, harsh sunlight, scattered weapons",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "tense",
-    "sfx": "swords"
-   },
-   {
-    "text": "أبو جهل وغيره من زعماء الشرك انتهى أمرهم، والجيش اللي ماكنش بيتقهر اتهزم تماماً.",
-    "visual": "Distant view of a rugged valley with rocky hills under a vast cloudy sky, quiet and still",
-    "environment": "Rocky valley near Badr, afternoon, dry wind",
-    "composition": "wide shot",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "أما الصحابة رضي الله عنهم فكانوا واقفين مش مصدقين حجم النصر اللي ربنا كتبه لهم في الميدان.",
-    "visual": "A weathered wooden water well in a sandy valley with empty clay jars resting nearby",
-    "environment": "Badr well area, quiet afternoon, dry earth",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "عارف النتيجة دي عملت إيه في نفوس المسلمين؟ الثقة بالنفس اتغيرت مية وثمانين درجة.",
-    "visual": "A simple mud-brick wall in Medina bathed in soft morning light, palm tree shadows falling across it",
-    "environment": "Medina outskirts, morning, peaceful",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "warm",
-    "sfx": "none"
-   },
-   {
-    "text": "المؤمنين حسوا بقوة الإيمان وإن ربنا نصرهم رغم قلة عددهم وعدتهم قدام جيش جرار.",
-    "visual": "Close-up of a clay bowl of water reflecting the bright blue sky, sitting on a woven mat",
-    "environment": "Simple interior of a clay house, soft daylight",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "soft",
-    "sfx": "none"
-   },
-   {
-    "text": "وفجأة الخبر طار في الجزيرة العربية كلها زي الهشيم في النار، والكل وقف منبهراً.",
-    "visual": "A rider on a camel speeding across the horizon of the Arabian desert, dust kicking up behind them",
-    "environment": "Open desert plain, bright noon sun, dust",
-    "composition": "wide panning shot",
-    "chars": [],
-    "camera": "pan_left",
-    "delivery": "urgent",
-    "sfx": "horses"
-   },
-   {
-    "text": "القبائل العربية في كل مكان عرفت إن موازين القوة في شبه الجزيرة اتلخبطت خالص!",
-    "visual": "A campfire burning at dusk outside a Bedouin tent, smoke rising slowly into the darkening sky",
-    "environment": "Desert camp, twilight, glowing embers",
-    "composition": "medium shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "intrigue",
-    "sfx": "wind"
-   }
-  ],
-  "chapter_5": [
-   {
-    "text": "تخيّل يا سيدي إن يوم واحد ممكن يغيّر شكل الجزيرة العربية كلها... بص بقى اللي حصل بعد بدر شكل تاني خالص.",
-    "visual": "Cinematic wide shot of the Arabian desert at sunrise, vast sandy dunes and distant rocky mountains under a golden light",
-    "environment": "open desert, early morning, clear sky, sandy landscape",
-    "composition": "wide establishing shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "wind"
-   },
-   {
-    "text": "القبائل العربية اللي حوالين المدينة بقيت تبص للمسلمين بنظرة تانية... قوة جديدة ظهرت ومحدش يقدر ينكرها أبداً.",
-    "visual": "Distant view of Bedouin tents scattered near a desert oasis with tall palm trees against a bright sky",
-    "environment": "oasis with palm trees, daytime, warm desert sun",
-    "composition": "wide landscape shot",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   },
-   {
-    "text": "عارف ده معناه إيه؟ العلاقات القبلية اتكلفت وتحولت لاتفاقيات حلف وتحالف مع الدولة الإسلامية الناشئة.",
-    "visual": "A weathered wooden staff resting against a stone wall in an ancient desert settlement",
-    "environment": "mud-brick wall, daylight, rustic textures",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "pan_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "الوضع السياسي في مكة اتهز تماماً، وقريش خسرت هيبتها التجارية والعسكرية قدام العرب كلهم في السوق.",
-    "visual": "A distant caravan trail crossing through a vast dry desert valley under a bright afternoon sun",
-    "environment": "arid desert valley, daytime, open space",
-    "composition": "wide landscape shot",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "تذكر كتب السيرة إن النصر ده فتح باب لتوحيد الصفوف وتمهيد الطريق لمعارك ومعاهدات لاحقة زي أحد وخيبر.",
-    "visual": "An old metallic sword lying on a woven palm leaf mat inside a simple stone structure",
-    "environment": "interior of a stone room, soft natural light from a doorway",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "drift_right",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "القرارات الحاسمة في أوقات الضعف هي اللي بتصنع التاريخ يا صاحبي... مش الكثافة والعدد ولا كثرة الفلوس.",
-    "visual": "A winding path through rocky hills under a wide open desert sky with soft clouds",
-    "environment": "rocky valley, daytime, calm weather",
-    "composition": "wide landscape shot",
-    "chars": [],
-    "camera": "pull_out",
-    "delivery": "warm",
-    "sfx": "footsteps"
-   },
-   {
-    "text": "بدر علمتنا إن الثبات على المبدأ بيغير موازين القوة حتى لو كانت الظروف كلها ضدك تماماً.",
-    "visual": "An old clay bowl filled with clean water reflecting the bright blue sky outdoors",
-    "environment": "stone courtyard, sunny day, simple rustic props",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "tilt_up",
-    "delivery": "calm",
-    "sfx": "none"
-   },
-   {
-    "text": "وهنا بتخلص حكاية بدر، بس تأثيرها كمل وعاش وساهم في بناء دولة فضلت حاضرة في التاريخ الإنساني.",
-    "visual": "Distant silhouette of palm trees and a low stone wall against a deep orange sunset sky",
-    "environment": "desert edge, sunset, calm evening atmosphere",
-    "composition": "wide horizon shot",
-    "chars": [],
-    "camera": "drift_left",
-    "delivery": "warm",
-    "sfx": "wind"
-   },
-   {
-    "text": "تفتكر لو كنت مكان الصحابة في بدر، كنت هتاخد نفس القرار الصعب ده ولا إيه؟",
-    "visual": "An open ancient leather-bound manuscript page lying flat on a wooden table with soft side lighting",
-    "environment": "indoor setting, warm lighting, historical props",
-    "composition": "close-up",
-    "chars": [],
-    "camera": "push_in",
-    "delivery": "intrigue",
-    "sfx": "none"
-   }
-  ],
-  "review": {
-   "plan": {
-    "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
-    "logline": "نستعرض ست قرارات ومواقف حاسمة في معركة بدر وكيف غيرت مسار تاريخ العرب والمسلمين إلى الأبد.",
-    "source": "القرآن والسيرة النبوية وتاريخ الطبقات",
-    "characters": [
+    "title": "القرار بالمقابلة",
+    "scenes": [
      {
-      "id": "abubakr",
-      "name": "أبو بكر الصديق",
-      "look": "رجل متوسط العمر، بدين، لحية خفيفة، يلبس عباءة بنية بسيطة، حذاء جلدي"
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. تخيّل يا سيدي، في صحراء بدر، كان القوم بيننا قليل، والقبيلة القريش جايّة بأعداد ضخمة، لكننا قررنا نواجههم.",
+      "visual": "wide view of endless sand dunes under a bright midday sun, tiny silhouettes of a small group far in the distance, desert, midday, clear sky, sand dunes, wide establishing shot",
+      "environment": "desert, midday, clear sky, sand dunes",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "wind"
      },
      {
-      "id": "umar",
-      "name": "عمر بن الخطاب",
-      "look": "رجل قوي البنية، لحية كثيفة، عباءة سوداء، قبعة قش بسيطة"
+      "text": "في ليلة قبل المعركة، اجتمعنا تحت شجرة نخيل، سمعنا نداء النبي ﷺ، وقال إن الله وعدنا بالنصر إذا صبرنا.",
+      "visual": "group of companions gathered around a low fire beneath a lone palm tree, seen from behind, night sky dotted with stars, desert oasis, night, firelight, palm tree, medium group shot",
+      "environment": "desert oasis, night, firelight, palm tree",
+      "composition": "medium group shot",
+      "chars": [
+       "abubakr",
+       "umar",
+       "ali",
+       "hamza"
+      ],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "none"
      },
      {
-      "id": "ali",
-      "name": "علي بن أبي طالب",
-      "look": "شاب نحيف، شعر أسود قصير، عيون حادة، عباءة حمراء، سيف على ظهره"
+      "text": "أبو بكر الصديق رضي الله عنه كان يثبت الصحابة، ويأكد إن الثبات في اللحظة دي هو طريق النصر.",
+      "visual": "silhouette of a man standing slightly apart, hand raised, desert background with faint sunrise, desert camp, early dawn, sand, close-up",
+      "environment": "desert camp, early dawn, sand",
+      "composition": "close-up",
+      "chars": [
+       "abubakr"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
      },
      {
-      "id": "hamza",
-      "name": "حمزة بن عبد المطلب",
-      "look": "محارب شجاع، شعر بني مجعد، لحية طويلة، درع جلدي، سلاح رمح"
+      "text": "عمر بن الخطاب رضي الله عنه كان واقف بعزيمة لا تلن، وواثق إن الحق لازم ينتصر.",
+      "visual": "silhouette of a man leaning on a wooden staff, strong posture, desert hill behind him, desert hill, late afternoon, golden light, close-up",
+      "environment": "desert hill, late afternoon, golden light",
+      "composition": "close-up",
+      "chars": [
+       "umar"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "علي بن أبي طالب رضي الله عنه استعد للقاء، وكان حاضر بكل شجاعة وثبات في صفوف المسلمين.",
+      "visual": "silhouette of a man with a red cloak, sword on his back, standing beside the palm tree, twilight glow, under a palm tree, twilight, soft shadows, close-up",
+      "environment": "under a palm tree, twilight, soft shadows",
+      "composition": "close-up",
+      "chars": [
+       "ali"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "حمزة بن عبد المطلب رضي الله عنه كان من أبطال المسلمين البارزين، مستعد للدفاع عن الدين بكل قوة.",
+      "visual": "silhouette of a man wearing leather armor, holding a spear, looking determined, campfire glow behind, near a camp, dusk, faint firelight, close-up",
+      "environment": "near a camp, dusk, faint firelight",
+      "composition": "close-up",
+      "chars": [
+       "hamza"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "النبي ﷺ، وهو جالس خلفهم، أشار للسماء، وقال إن الله سيُظهر لنا الفجر الجديد في ساحة بدر، فالقلب ارتاح.",
+      "visual": "empty desert horizon with a soft sunrise breaking over dunes, subtle golden light spreading, desert horizon, sunrise, calm, wide sunrise shot",
+      "environment": "desert horizon, sunrise, calm",
+      "composition": "wide sunrise shot",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "soft",
+      "sfx": "wind"
+     },
+     {
+      "text": "بهذا القرار، تلاحمنا كجسد واحد، كل واحد حس إن هدفنا أكبر من الخوف، وده خلّى الروح القتالية ترتفع.",
+      "visual": "silhouettes of four men standing side-by-side on a sand ridge, sunrise behind them, unified stance, sunrise over the battlefield, sand, clear sky, wide silhouette group, sunrise over Badr, sand, clear sky",
+      "environment": "sunrise over Badr, sand, clear sky",
+      "composition": "wide silhouette group",
+      "chars": [
+       "abubakr",
+       "umar",
+       "ali",
+       "hamza"
+      ],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "wind"
      }
-    ],
-    "style_extra": "ألوان ترابية، إضاءة شمس غروب، تفاصيل صحراء واقعية",
-    "chapters": [
-     {
-      "title": "القرار بالمقابلة",
-      "scenes": [
-       {
-        "text": "تخيّل يا سيدي، في صحراء بدر، كان القوم بيننا قليل، والقبيلة القريش جايّة بأعداد ضخمة، لكننا قررنا نواجههم.",
-        "visual": "wide view of endless sand dunes under a bright midday sun, tiny silhouettes of a small group far in the distance",
-        "environment": "desert, midday, clear sky, sand dunes",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "intrigue",
-        "sfx": "wind"
-       },
-       {
-        "text": "في ليلة قبل المعركة، اجتمعنا تحت شجرة نخيل، سمعنا نداء النبي ﷺ، وقال إن الله وعدنا بالنصر إذا صبرنا.",
-        "visual": "group of companions gathered around a low fire beneath a lone palm tree, seen from behind, night sky dotted with stars",
-        "environment": "desert oasis, night, firelight, palm tree",
-        "composition": "medium group shot",
-        "chars": [
-         "abubakr",
-         "umar",
-         "ali",
-         "hamza"
-        ],
-        "camera": "pull_out",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "أبو بكر الصديق رضي الله عنه كان يثبت الصحابة، ويأكد إن الثبات في اللحظة دي هو طريق النصر.",
-        "visual": "silhouette of أبو بكر standing slightly apart, hand raised, desert background with faint sunrise",
-        "environment": "desert camp, early dawn, sand",
-        "composition": "close-up",
-        "chars": [
-         "abubakr"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "عمر بن الخطاب رضي الله عنه كان واقف بعزيمة لا تلن، وواثق إن الحق لازم ينتصر.",
-        "visual": "silhouette of عمر leaning on a wooden staff, strong posture, desert hill behind him",
-        "environment": "desert hill, late afternoon, golden light",
-        "composition": "close-up",
-        "chars": [
-         "umar"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "علي بن أبي طالب رضي الله عنه استعد للقاء، وكان حاضر بكل شجاعة وثبات في صفوف المسلمين.",
-        "visual": "silhouette of علي with a red cloak, sword on his back, standing beside the palm tree, twilight glow",
-        "environment": "under a palm tree, twilight, soft shadows",
-        "composition": "close-up",
-        "chars": [
-         "ali"
-        ],
-        "camera": "push_in",
-        "delivery": "urgent",
-        "sfx": "none"
-       },
-       {
-        "text": "حمزة بن عبد المطلب رضي الله عنه كان من أبطال المسلمين البارزين، مستعد للدفاع عن الدين بكل قوة.",
-        "visual": "silhouette of حمزة wearing leather armor, holding a spear, looking determined, campfire glow behind",
-        "environment": "near a camp, dusk, faint firelight",
-        "composition": "close-up",
-        "chars": [
-         "hamza"
-        ],
-        "camera": "push_in",
-        "delivery": "urgent",
-        "sfx": "none"
-       },
-       {
-        "text": "النبي ﷺ، وهو جالس خلفهم، أشار للسماء، وقال إن الله سيُظهر لنا الفجر الجديد في ساحة بدر، فالقلب ارتاح.",
-        "visual": "empty desert horizon with a soft sunrise breaking over dunes, subtle golden light spreading",
-        "environment": "desert horizon, sunrise, calm",
-        "composition": "wide sunrise shot",
-        "chars": [],
-        "camera": "tilt_up",
-        "delivery": "soft",
-        "sfx": "wind"
-       },
-       {
-        "text": "بهذا القرار، تلاحمنا كجسد واحد، كل واحد حس إن هدفنا أكبر من الخوف، وده خلّى الروح القتالية ترتفع.",
-        "visual": "silhouettes of أبو بكر، عمر، علي، حمزة standing side‑by‑side on a sand ridge, sunrise behind them, unified stance",
-        "environment": "sunrise over Badr, sand, clear sky",
-        "composition": "wide silhouette group",
-        "chars": [
-         "abubakr",
-         "umar",
-         "ali",
-         "hamza"
-        ],
-        "camera": "pan_right",
-        "delivery": "tense",
-        "sfx": "wind"
-       }
-      ]
-     },
-     {
-      "title": "السرقة القوافل",
-      "scenes": [
-       {
-        "text": "تخيّل يا سيدي، عيون المسلمين كانت مراقبة كل حركة في الصحراء، واستخبارات النبي عليه الصلاة والسلام رصدت قافلة قريش الكبيرة.",
-        "visual": "a lone scout on a camel perched on a rocky outcrop, looking toward a distant caravan",
-        "environment": "desert, midday sun, clear sky, few clouds",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "intrigue",
-        "sfx": "wind"
-       },
-       {
-        "text": "أبو سفيان قائد القافلة حس بالخطر، فبعث ضمضم بن عمرو الغفاري لمكة يطلب النجدة، وقرر يغير طريقه بحذر شديد.",
-        "visual": "a figure on a horse chasing a dusty trail, caravan silhouettes in the background",
-        "environment": "early morning desert, cool breeze, faint sunrise",
-        "composition": "low angle following the horse",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "tense",
-        "sfx": "horses"
-       },
-       {
-        "text": "الخبر وصل مكة، وقريش ما تصدّرتش، جهّزت جيشها فوراً وقالت لازم نطلع نحامي عن أموالنا ونورّي الكل قوتنا.",
-        "visual": "large group of Quraysh warriors assembling near a settlement, horses ready, banners unseen",
-        "environment": "late afternoon, dusty wind, sun low on horizon",
-        "composition": "wide shot of the assembling force",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "tense",
-        "sfx": "crowd"
-       },
-       {
-        "text": "في الوقت ده، النبي محمد صلى الله عليه وسلم استشار أصحابه، والكل أعلن استعداده الكامل للخطوة الجاية.",
-        "visual": "interior of a simple tent, silhouettes of two men sitting on rugs, a scroll on a low table",
-        "environment": "dim interior, lantern light flickering, night outside",
-        "composition": "over-the-shoulder view focusing on the two figures",
-        "chars": [
-         "abubakr",
-         "umar"
-        ],
-        "camera": "drift_left",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "القافلة نجت، لكن جيش قريش كان خلاص خرج وبدأ مسيرته الطويلة ناحية مياه بدر.",
-        "visual": "silhouetted figures around camel loads, sacks of dates spread on sand",
-        "environment": "hot desert afternoon, bright sand dunes",
-        "composition": "close-up of the loot on the ground",
-        "chars": [
-         "abubakr"
-        ],
-        "camera": "tilt_up",
-        "delivery": "urgent",
-        "sfx": "none"
-       },
-       {
-        "text": "وهنا بقى يا سيدي، الأمور اتدردكت بسرعة، والجزيرة العربية كلها كانت على موعد مع ليلة غيرت تاريخها للأبد.",
-        "visual": "panoramic desert view, two distant groups of silhouettes moving toward a valley, sky turning orange",
-        "environment": "evening desert, warm colors, gentle wind",
-        "composition": "wide landscape shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "wind"
-       }
-      ]
-     },
-     {
-      "title": "التحكم بالآبار",
-      "scenes": [
-       {
-        "text": "تخيّل يا سيدي، المسلمين وصلوا لأرض بدر، واختاروا مكان النزول بعناية كبيرة جنب آبار المياه.",
-        "visual": "desert landscape with faint rocky outcrop indicating a hidden well, sun high, sand dunes stretching",
-        "environment": "open desert, midday, dry wind",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "intrigue",
-        "sfx": "wind"
-       },
-       {
-        "text": "أبو بكر الصديق رضي الله عنه شارك في المشاورات لتأمين موقع الجيش بجوار الماء.",
-        "visual": "Abu Bakr standing beside a small group, pointing towards a distant well, sand under his feet",
-        "environment": "camp near the well, late afternoon, soft light",
-        "composition": "medium shot from behind, focusing on his arm pointing",
-        "chars": [
-         "abubakr"
-        ],
-        "camera": "push_in",
-        "delivery": "warm",
-        "sfx": "footsteps"
-       },
-       {
-        "text": "الصحابة رضي الله عنهم سارعوا لتنظيم الصفوف، وتأمين حماية آبار المياه للجيش.",
-        "visual": "Umar handing leather water skins to men inside a simple tent, sun casting shadows",
-        "environment": "tent camp, early evening, gentle breeze",
-        "composition": "close-up of hands passing skins",
-        "chars": [
-         "umar"
-        ],
-        "camera": "drift_left",
-        "delivery": "calm",
-        "sfx": "water_splash"
-       },
-       {
-        "text": "علي بن أبي طالب رضي الله عنه كان يشارك في حراسة وتأمين مواقع الجيش بكل يقظة.",
-        "visual": "Ali standing at the edge of the well, sword raised, desert background behind",
-        "environment": "well area, twilight, faint glow",
-        "composition": "low angle focusing on the shining sword",
-        "chars": [
-         "ali"
-        ],
-        "camera": "tilt_up",
-        "delivery": "tense",
-        "sfx": "swords"
-       },
-       {
-        "text": "الصحابة رضي الله عنهم رتبوا مواقعهم حول الآبار، عشان يمنعوا وصول جيش قريش للمياه.",
-        "visual": "Hamza on a horse arranging stone barriers around the well, dust rising",
-        "environment": "well site, late afternoon, warm light",
-        "composition": "over-the-shoulder view of Hamza working",
-        "chars": [
-         "hamza"
-        ],
-        "camera": "pan_left",
-        "delivery": "urgent",
-        "sfx": "horses"
-       },
-       {
-        "text": "القريش وصلوا بعيد، الشمس تحرق، ما في ماء، فاضطروا يختاروا المعركة في حرارة لا ترحم.",
-        "visual": "Quraysh caravan silhouette approaching from a distance, camels trudging under scorching sun",
-        "environment": "open plain, high noon, heat haze",
-        "composition": "wide shot showing distant figures",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "soft",
-        "sfx": "wind"
-       },
-       {
-        "text": "المسلمين استغلوا الوقت، شربوا من البئر، ارتاحوا، ثم اتجهوا لتشكيل صفوفهم تحت ظل النخيل القريب.",
-        "visual": "Muslim fighters drinking from the well, some resting under a palm tree, tents in background",
-        "environment": "well area, late afternoon, gentle shade",
-        "composition": "medium shot of group activity",
-        "chars": [
-         "abubakr",
-         "umar",
-         "ali",
-         "hamza"
-        ],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "water"
-       },
-       {
-        "text": "في النهاية، القريش اضطر يهاجموا بضعف، لأن العطش أضعف سلاحهم من السيوف، وده كان سر النصر.",
-        "visual": "Quraysh fighters looking exhausted, forming battle lines under blazing sun, no water visible",
-        "environment": "battlefield near the well, midday heat",
-        "composition": "pan across tired silhouettes",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "tense",
-        "sfx": "heartbeat"
-       }
-      ]
-     },
-     {
-      "title": "توزيع القوات",
-      "scenes": [
-       {
-        "text": "تخيّل يا سيدي اللحظة دي، النبي عليه الصلاة والسلام بدأ يرتب الصفوف بدقة عجيبة.",
-        "visual": "Wide cinematic view of a desert valley with distant palm trees and mountain slopes, early morning golden light, atmospheric dust.",
-        "environment": "valley of Badr, early morning, quiet desert breeze",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "intrigue",
-        "sfx": "wind"
-       },
-       {
-        "text": "بص بقى، الجيش اتقسم لفصيلة يمين وفصيلة شمال، كل قائد عارف مكانه كويس أوي.",
-        "visual": "Close-up of a wooden spear stuck in the sand near a simple leather shield, dramatic side lighting.",
-        "environment": "desert ground, rocky soil, daytime",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "عارف توزيع القادة كان إزاي؟ كبار الصحابة رضي الله عنهم كانوا في قلب القرار، والكل بيتحرك بانتظام.",
-        "visual": "Medium wide shot of rocky hillocks and ridges in the desert under a clear sky.",
-        "environment": "Badr hills, daytime, bright sun",
-        "composition": "medium wide shot",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "tense",
-        "sfx": "footsteps"
-       },
-       {
-        "text": "تذكر كتب السيرة إن الخطة اعتمدت على تكتيك دقيق، عشان تفكك صفوف قريش المتقدمة.",
-        "visual": "Low angle shot looking up at a rocky ridge against a bright desert sky, shadows stretching long.",
-        "environment": "desert highland, midday, clear sky",
-        "composition": "low angle",
-        "chars": [],
-        "camera": "tilt_up",
-        "delivery": "urgent",
-        "sfx": "none"
-       },
-       {
-        "text": "النبي عليه الصلاة والسلام رتب المدافعين، عشان يمنعوا أي مفاجأة ويحموا مواقع الجيش كويس.",
-        "visual": "Wide shot of a rocky plateau overlooking a vast sandy valley below, distant heat haze.",
-        "environment": "plateau of Badr, daytime, hot",
-        "composition": "wide shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "calm",
-        "sfx": "wind"
-       },
-       {
-        "text": "النبي عليه الصلاة والسلام أمرهم بالثبات في أماكنهم مهما حصل، ومحدش يتحرك من مكانه أبداً.",
-        "visual": "Close-up of old arrows in a simple quiver made of hide, resting on dry desert earth.",
-        "environment": "rocky ground near the ridge, daytime",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "tense",
-        "sfx": "none"
-       },
-       {
-        "text": "القرارات كانت سريعة ومش متحملة تأخير، والتعاون بين القادة كان على أتم وجه.",
-        "visual": "Close-up of an old leather water skin resting on a flat rock, subtle dust motes in the air.",
-        "environment": "rocky ground, camp area, afternoon",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "التنظيم ده كله خلى الصفوف متماسكة قدام أي مفاجأة ممكن تحصل من جيش قريش.",
-        "visual": "Medium shot of several stone markers in the desert sand, aligned neatly.",
-        "environment": "desert terrain, afternoon light",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "وهنا بقى، المعركة اتحولت من مجرد أعداد لكفاءة عالية وتخطيط عسكري محكم.",
-        "visual": "Medium shot of several swords and leather shields neatly arranged on the sand next to a tethered camel.",
-        "environment": "Muslim camp perimeter, late afternoon, warm light",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "tense",
-        "sfx": "swords"
-       },
-       {
-        "text": "تفتكر التكتيك ده كان كفيل يغير مجرى اليوم كله؟ ده اللي هنعرفه.",
-        "visual": "Wide panoramic shot of the desert valley as shadows lengthen with the approaching evening.",
-        "environment": "Badr valley, sunset, fading light",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "wind"
-       }
-      ]
-     },
-     {
-      "title": "الانتصار المفاجئ",
-      "scenes": [
-       {
-        "text": "تخيّل يا سيدي المعركة خلصت فجأة، وجيش قريش الضخم بيلهث ويهرب في كل حتة!",
-        "visual": "Wide cinematic desert landscape after a battle, scattered shields on the sand, dust settling, warm late afternoon light, no people",
-        "environment": "Open desert valley, dusty air, sunset approaching",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "intrigue",
-        "sfx": "wind"
-       },
-       {
-        "text": "بص بقى اللي حصل كبار قريش اللي كانوا ماليين السمع والبصر سقطوا في الميدان!",
-        "visual": "Close-up of an abandoned ornate Arabian sword lying in the sand next to a broken leather shield",
-        "environment": "Desert sand, harsh sunlight, scattered weapons",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "tense",
-        "sfx": "swords"
-       },
-       {
-        "text": "أبو جهل وغيره من زعماء الشرك انتهى أمرهم، والجيش اللي ماكنش بيتقهر اتهزم تماماً.",
-        "visual": "Distant view of a rugged valley with rocky hills under a vast cloudy sky, quiet and still",
-        "environment": "Rocky valley near Badr, afternoon, dry wind",
-        "composition": "wide shot",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "أما الصحابة رضي الله عنهم فكانوا واقفين مش مصدقين حجم النصر اللي ربنا كتبه لهم في الميدان.",
-        "visual": "A weathered wooden water well in a sandy valley with empty clay jars resting nearby",
-        "environment": "Badr well area, quiet afternoon, dry earth",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "عارف النتيجة دي عملت إيه في نفوس المسلمين؟ الثقة بالنفس اتغيرت مية وثمانين درجة.",
-        "visual": "A simple mud-brick wall in Medina bathed in soft morning light, palm tree shadows falling across it",
-        "environment": "Medina outskirts, morning, peaceful",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "warm",
-        "sfx": "none"
-       },
-       {
-        "text": "المؤمنين حسوا بقوة الإيمان وإن ربنا نصرهم رغم قلة عددهم وعدتهم قدام جيش جرار.",
-        "visual": "Close-up of a clay bowl of water reflecting the bright blue sky, sitting on a woven mat",
-        "environment": "Simple interior of a clay house, soft daylight",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "soft",
-        "sfx": "none"
-       },
-       {
-        "text": "وفجأة الخبر طار في الجزيرة العربية كلها زي الهشيم في النار، والكل وقف منبهراً.",
-        "visual": "A rider on a camel speeding across the horizon of the Arabian desert, dust kicking up behind them",
-        "environment": "Open desert plain, bright noon sun, dust",
-        "composition": "wide panning shot",
-        "chars": [],
-        "camera": "pan_left",
-        "delivery": "urgent",
-        "sfx": "horses"
-       },
-       {
-        "text": "القبائل العربية في كل مكان عرفت إن موازين القوة في شبه الجزيرة اتلخبطت خالص!",
-        "visual": "A campfire burning at dusk outside a Bedouin tent, smoke rising slowly into the darkening sky",
-        "environment": "Desert camp, twilight, glowing embers",
-        "composition": "medium shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "intrigue",
-        "sfx": "wind"
-       }
-      ]
-     },
-     {
-      "title": "العواقب الدائمة",
-      "scenes": [
-       {
-        "text": "تخيّل يا سيدي إن يوم واحد ممكن يغيّر شكل الجزيرة العربية كلها... بص بقى اللي حصل بعد بدر شكل تاني خالص.",
-        "visual": "Cinematic wide shot of the Arabian desert at sunrise, vast sandy dunes and distant rocky mountains under a golden light",
-        "environment": "open desert, early morning, clear sky, sandy landscape",
-        "composition": "wide establishing shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "warm",
-        "sfx": "wind"
-       },
-       {
-        "text": "القبائل العربية اللي حوالين المدينة بقيت تبص للمسلمين بنظرة تانية... قوة جديدة ظهرت ومحدش يقدر ينكرها أبداً.",
-        "visual": "Distant view of Bedouin tents scattered near a desert oasis with tall palm trees against a bright sky",
-        "environment": "oasis with palm trees, daytime, warm desert sun",
-        "composition": "wide landscape shot",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "none"
-       },
-       {
-        "text": "عارف ده معناه إيه؟ العلاقات القبلية اتكلفت وتحولت لاتفاقيات حلف وتحالف مع الدولة الإسلامية الناشئة.",
-        "visual": "A weathered wooden staff resting against a stone wall in an ancient desert settlement",
-        "environment": "mud-brick wall, daylight, rustic textures",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "pan_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "الوضع السياسي في مكة اتهز تماماً، وقريش خسرت هيبتها التجارية والعسكرية قدام العرب كلهم في السوق.",
-        "visual": "A distant caravan trail crossing through a vast dry desert valley under a bright afternoon sun",
-        "environment": "arid desert valley, daytime, open space",
-        "composition": "wide landscape shot",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "تذكر كتب السيرة إن النصر ده فتح باب لتوحيد الصفوف وتمهيد الطريق لمعارك ومعاهدات لاحقة زي أحد وخيبر.",
-        "visual": "An old metallic sword lying on a woven palm leaf mat inside a simple stone structure",
-        "environment": "interior of a stone room, soft natural light from a doorway",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "drift_right",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "القرارات الحاسمة في أوقات الضعف هي اللي بتصنع التاريخ يا صاحبي... مش الكثافة والعدد ولا كثرة الفلوس.",
-        "visual": "A winding path through rocky hills under a wide open desert sky with soft clouds",
-        "environment": "rocky valley, daytime, calm weather",
-        "composition": "wide landscape shot",
-        "chars": [],
-        "camera": "pull_out",
-        "delivery": "warm",
-        "sfx": "footsteps"
-       },
-       {
-        "text": "بدر علمتنا إن الثبات على المبدأ بيغير موازين القوة حتى لو كانت الظروف كلها ضدك تماماً.",
-        "visual": "An old clay bowl filled with clean water reflecting the bright blue sky outdoors",
-        "environment": "stone courtyard, sunny day, simple rustic props",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "tilt_up",
-        "delivery": "calm",
-        "sfx": "none"
-       },
-       {
-        "text": "وهنا بتخلص حكاية بدر، بس تأثيرها كمل وعاش وساهم في بناء دولة فضلت حاضرة في التاريخ الإنساني.",
-        "visual": "Distant silhouette of palm trees and a low stone wall against a deep orange sunset sky",
-        "environment": "desert edge, sunset, calm evening atmosphere",
-        "composition": "wide horizon shot",
-        "chars": [],
-        "camera": "drift_left",
-        "delivery": "warm",
-        "sfx": "wind"
-       },
-       {
-        "text": "تفتكر لو كنت مكان الصحابة في بدر، كنت هتاخد نفس القرار الصعب ده ولا إيه؟",
-        "visual": "An open ancient leather-bound manuscript page lying flat on a wooden table with soft side lighting",
-        "environment": "indoor setting, warm lighting, historical props",
-        "composition": "close-up",
-        "chars": [],
-        "camera": "push_in",
-        "delivery": "intrigue",
-        "sfx": "none"
-       }
-      ]
-     }
-    ],
-    "shorts_ideas": [
-     {
-      "angle": "أهمية بئر العُقبة في معركة بدر",
-      "hook": "هل تعلم أن بئرًا واحدة غيرت مجرى تاريخ معركة بدر؟"
-     },
-     {
-      "angle": "كيف هزم 313 مسلمًا جيشًا من ألف رجل؟",
-      "hook": "كيف استطاعوا 313 مقاتل يكسّروا جيشًا من ألف رجل؟"
-     }
-    ],
-    "thumbnail": {
-     "visual": "صورة بانورامية لصحراء بدر عند شمس الغروب، بئر حجرية في المقدمة، ظلين متقابلين يرمزان للجيشين، ضوء ذهبي يسلط على البئر",
-     "text": "بدر: نقطة التحوّل",
-     "chars": []
-    },
-    "sources": [],
-    "research_text": "",
-    "format": "countdown",
-    "review": {
-     "score": 4,
-     "applied": 10,
-     "problems": [
-      "Invented dialogue for Abu Bakr",
-      "Invented dialogue for Umar",
-      "Invented details about Ali's sword and dialogue",
-      "Invented details and dialogue for Hamza",
-      "Historical inaccuracy: well at Badr is not 'Bi'r al-Aqaba'",
-      "Invented dialogue for Abu Bakr",
-      "Anachronistic and invented detail about tents and water bottles",
-      "Invented description of Ali's sword",
-      "Historical inaccuracy regarding Bi'r al-Aqaba",
-      "Anachronism: Archers on mountain (Uhud tactic applied to Badr)"
-     ]
-    }
+    ]
    },
-   "result": {
-    "score": 4,
-    "applied": 10,
-    "problems": [
-     "Invented dialogue for Abu Bakr",
-     "Invented dialogue for Umar",
-     "Invented details about Ali's sword and dialogue",
-     "Invented details and dialogue for Hamza",
-     "Historical inaccuracy: well at Badr is not 'Bi'r al-Aqaba'",
-     "Invented dialogue for Abu Bakr",
-     "Anachronistic and invented detail about tents and water bottles",
-     "Invented description of Ali's sword",
-     "Historical inaccuracy regarding Bi'r al-Aqaba",
-     "Anachronism: Archers on mountain (Uhud tactic applied to Badr)"
+   {
+    "title": "السرقة القوافل",
+    "scenes": [
+     {
+      "text": "تخيّل يا سيدي، عيون المسلمين كانت مراقبة كل حركة في الصحراء، واستخبارات النبي عليه الصلاة والسلام رصدت قافلة قريش الكبيرة.",
+      "visual": "a lone scout on a camel perched on a rocky outcrop, looking toward a distant caravan, desert, midday sun, clear sky, few clouds, wide establishing shot",
+      "environment": "desert, midday sun, clear sky, few clouds",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "intrigue",
+      "sfx": "wind"
+     },
+     {
+      "text": "أبو سفيان قائد القافلة حس بالخطر، فبعث ضمضم بن عمرو الغفاري لمكة يطلب النجدة، وقرر يغير طريقه بحذر شديد.",
+      "visual": "a figure on a horse chasing a dusty trail, caravan silhouettes in the background, early morning desert, cool breeze, faint sunrise, low angle following the horse",
+      "environment": "early morning desert, cool breeze, faint sunrise",
+      "composition": "low angle following the horse",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "horses"
+     },
+     {
+      "text": "الخبر وصل مكة، وقريش ما تصدّرتش، جهّزت جيشها فوراً وقالت لازم نطلع نحامي عن أموالنا ونورّي الكل قوتنا.",
+      "visual": "large group of Quraysh warriors assembling near a settlement, horses ready, banners unseen, late afternoon, dusty wind, sun low on horizon, wide shot of the assembling force",
+      "environment": "late afternoon, dusty wind, sun low on horizon",
+      "composition": "wide shot of the assembling force",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "crowd"
+     },
+     {
+      "text": "في الوقت ده، النبي محمد صلى الله عليه وسلم استشار أصحابه، والكل أعلن استعداده الكامل للخطوة الجاية.",
+      "visual": "interior of a simple tent, silhouettes of two men sitting on rugs, a scroll on a low table, dim interior, lantern light flickering, night outside, over-the-shoulder view focusing on the two figures",
+      "environment": "dim interior, lantern light flickering, night outside",
+      "composition": "over-the-shoulder view focusing on the two figures",
+      "chars": [
+       "abubakr",
+       "umar"
+      ],
+      "camera": "drift_left",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "القافلة نجت، لكن جيش قريش كان خلاص خرج وبدأ مسيرته الطويلة ناحية مياه بدر.",
+      "visual": "silhouetted figures around camel loads, sacks of dates spread on sand, hot desert afternoon, bright sand dunes, close-up of the loot on the ground",
+      "environment": "hot desert afternoon, bright sand dunes",
+      "composition": "close-up of the loot on the ground",
+      "chars": [
+       "abubakr"
+      ],
+      "camera": "tilt_up",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "وهنا بقى يا سيدي، الأمور اتدردكت بسرعة، والجزيرة العربية كلها كانت على موعد مع ليلة غيرت تاريخها للأبد.",
+      "visual": "panoramic desert view, two distant groups of silhouettes moving toward a valley, sky turning orange, evening desert, warm colors, gentle wind, wide landscape shot",
+      "environment": "evening desert, warm colors, gentle wind",
+      "composition": "wide landscape shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "wind"
+     }
+    ]
+   },
+   {
+    "title": "التحكم بالآبار",
+    "scenes": [
+     {
+      "text": "تخيّل يا سيدي، المسلمين وصلوا لأرض بدر، واختاروا مكان النزول بعناية كبيرة جنب آبار المياه.",
+      "visual": "desert landscape with faint rocky outcrop indicating a hidden well, sun high, sand dunes stretching, open desert, midday, dry wind, wide establishing shot",
+      "environment": "open desert, midday, dry wind",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "intrigue",
+      "sfx": "wind"
+     },
+     {
+      "text": "أبو بكر الصديق رضي الله عنه شارك في المشاورات لتأمين موقع الجيش بجوار الماء.",
+      "visual": "Abu Bakr standing beside a small group, pointing towards a distant well, sand under his feet, camp near the well, late afternoon, soft light, medium shot from behind, focusing on his arm pointing",
+      "environment": "camp near the well, late afternoon, soft light",
+      "composition": "medium shot from behind, focusing on his arm pointing",
+      "chars": [
+       "abubakr"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "الصحابة رضي الله عنهم سارعوا لتنظيم الصفوف، وتأمين حماية آبار المياه للجيش.",
+      "visual": "Umar handing leather water skins to men inside a simple tent, sun casting shadows, tent camp, early evening, gentle breeze, close-up of hands passing skins",
+      "environment": "tent camp, early evening, gentle breeze",
+      "composition": "close-up of hands passing skins",
+      "chars": [
+       "umar"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "علي بن أبي طالب رضي الله عنه كان يشارك في حراسة وتأمين مواقع الجيش بكل يقظة.",
+      "visual": "Ali standing at the edge of the well, sword raised, desert background behind, well area, twilight, faint glow, low angle focusing on the shining sword",
+      "environment": "well area, twilight, faint glow",
+      "composition": "low angle focusing on the shining sword",
+      "chars": [
+       "ali"
+      ],
+      "camera": "tilt_up",
+      "delivery": "tense",
+      "sfx": "swords"
+     },
+     {
+      "text": "الصحابة رضي الله عنهم رتبوا مواقعهم حول الآبار، عشان يمنعوا وصول جيش قريش للمياه.",
+      "visual": "Hamza on a horse arranging stone barriers around the well, dust rising, well site, late afternoon, warm light, over-the-shoulder view of Hamza working",
+      "environment": "well site, late afternoon, warm light",
+      "composition": "over-the-shoulder view of Hamza working",
+      "chars": [
+       "hamza"
+      ],
+      "camera": "pan_left",
+      "delivery": "urgent",
+      "sfx": "horses"
+     },
+     {
+      "text": "القريش وصلوا بعيد، الشمس تحرق، ما في ماء، فاضطروا يختاروا المعركة في حرارة لا ترحم.",
+      "visual": "Quraysh caravan silhouette approaching from a distance, camels trudging under scorching sun, open plain, high noon, heat haze, wide shot showing distant figures",
+      "environment": "open plain, high noon, heat haze",
+      "composition": "wide shot showing distant figures",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "soft",
+      "sfx": "wind"
+     },
+     {
+      "text": "المسلمين استغلوا الوقت، شربوا من البئر، ارتاحوا، ثم اتجهوا لتشكيل صفوفهم تحت ظل النخيل القريب.",
+      "visual": "Muslim fighters drinking from the well, some resting under a palm tree, tents in background, well area, late afternoon, gentle shade, medium shot of group activity",
+      "environment": "well area, late afternoon, gentle shade",
+      "composition": "medium shot of group activity",
+      "chars": [
+       "abubakr",
+       "umar",
+       "ali",
+       "hamza"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "في النهاية، القريش اضطر يهاجموا بضعف، لأن العطش أضعف سلاحهم من السيوف، وده كان سر النصر.",
+      "visual": "Quraysh fighters looking exhausted, forming battle lines under blazing sun, no water visible, battlefield near the well, midday heat, pan across tired silhouettes",
+      "environment": "battlefield near the well, midday heat",
+      "composition": "pan across tired silhouettes",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat"
+     }
+    ]
+   },
+   {
+    "title": "توزيع القوات",
+    "scenes": [
+     {
+      "text": "تخيّل يا سيدي اللحظة دي، النبي عليه الصلاة والسلام بدأ يرتب الصفوف بدقة عجيبة.",
+      "visual": "Wide cinematic view of a desert valley with distant palm trees and mountain slopes, early morning golden light, atmospheric dust., valley of Badr, early morning, quiet desert breeze, wide establishing shot",
+      "environment": "valley of Badr, early morning, quiet desert breeze",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "wind"
+     },
+     {
+      "text": "بص بقى، الجيش اتقسم لفصيلة يمين وفصيلة شمال، كل قائد عارف مكانه كويس أوي.",
+      "visual": "Close-up of a wooden spear stuck in the sand near a simple leather shield, dramatic side lighting., desert ground, rocky soil, daytime, close-up",
+      "environment": "desert ground, rocky soil, daytime",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "عارف توزيع القادة كان إزاي؟ كبار الصحابة رضي الله عنهم كانوا في قلب القرار، والكل بيتحرك بانتظام.",
+      "visual": "Medium wide shot of rocky hillocks and ridges in the desert under a clear sky., Badr hills, daytime, bright sun, medium wide shot",
+      "environment": "Badr hills, daytime, bright sun",
+      "composition": "medium wide shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "tense",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "تذكر كتب السيرة إن الخطة اعتمدت على تكتيك دقيق، عشان تفكك صفوف قريش المتقدمة.",
+      "visual": "Low angle shot looking up at a rocky ridge against a bright desert sky, shadows stretching long., desert highland, midday, clear sky, low angle",
+      "environment": "desert highland, midday, clear sky",
+      "composition": "low angle",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "urgent",
+      "sfx": "none"
+     },
+     {
+      "text": "النبي عليه الصلاة والسلام رتب المدافعين، عشان يمنعوا أي مفاجأة ويحموا مواقع الجيش كويس.",
+      "visual": "Wide shot of a rocky plateau overlooking a vast sandy valley below, distant heat haze., plateau of Badr, daytime, hot, wide shot",
+      "environment": "plateau of Badr, daytime, hot",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "wind"
+     },
+     {
+      "text": "النبي عليه الصلاة والسلام أمرهم بالثبات في أماكنهم مهما حصل، ومحدش يتحرك من مكانه أبداً.",
+      "visual": "Close-up of old arrows in a simple quiver made of hide, resting on dry desert earth., rocky ground near the ridge, daytime, close-up",
+      "environment": "rocky ground near the ridge, daytime",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "none"
+     },
+     {
+      "text": "القرارات كانت سريعة ومش متحملة تأخير، والتعاون بين القادة كان على أتم وجه.",
+      "visual": "Close-up of an old leather water skin resting on a flat rock, subtle dust motes in the air., rocky ground, camp area, afternoon, close-up",
+      "environment": "rocky ground, camp area, afternoon",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "التنظيم ده كله خلى الصفوف متماسكة قدام أي مفاجأة ممكن تحصل من جيش قريش.",
+      "visual": "Medium shot of several stone markers in the desert sand, aligned neatly., desert terrain, afternoon light, medium shot",
+      "environment": "desert terrain, afternoon light",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "وهنا بقى، المعركة اتحولت من مجرد أعداد لكفاءة عالية وتخطيط عسكري محكم.",
+      "visual": "Medium shot of several swords and leather shields neatly arranged on the sand next to a tethered camel., Muslim camp perimeter, late afternoon, warm light, medium shot",
+      "environment": "Muslim camp perimeter, late afternoon, warm light",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "tense",
+      "sfx": "swords"
+     },
+     {
+      "text": "تفتكر التكتيك ده كان كفيل يغير مجرى اليوم كله؟ ده اللي هنعرفه.",
+      "visual": "Wide panoramic shot of the desert valley as shadows lengthen with the approaching evening., Badr valley, sunset, fading light, wide establishing shot",
+      "environment": "Badr valley, sunset, fading light",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "wind"
+     }
+    ]
+   },
+   {
+    "title": "الانتصار المفاجئ",
+    "scenes": [
+     {
+      "text": "تخيّل يا سيدي المعركة خلصت فجأة، وجيش قريش الضخم بيلهث ويهرب في كل حتة!",
+      "visual": "Wide cinematic desert landscape after a battle, scattered shields on the sand, dust settling, warm late afternoon light, no people, Open desert valley, dusty air, sunset approaching, wide establishing shot",
+      "environment": "Open desert valley, dusty air, sunset approaching",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "intrigue",
+      "sfx": "wind"
+     },
+     {
+      "text": "بص بقى اللي حصل كبار قريش اللي كانوا ماليين السمع والبصر سقطوا في الميدان!",
+      "visual": "Close-up of an abandoned ornate Arabian sword lying in the sand next to a broken leather shield, Desert sand, harsh sunlight, scattered weapons, close-up",
+      "environment": "Desert sand, harsh sunlight, scattered weapons",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "swords"
+     },
+     {
+      "text": "أبو جهل وغيره من زعماء الشرك انتهى أمرهم، والجيش اللي ماكنش بيتقهر اتهزم تماماً.",
+      "visual": "Distant view of a rugged valley with rocky hills under a vast cloudy sky, quiet and still, Rocky valley near Badr, afternoon, dry wind, wide shot",
+      "environment": "Rocky valley near Badr, afternoon, dry wind",
+      "composition": "wide shot",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "أما الصحابة رضي الله عنهم فكانوا واقفين مش مصدقين حجم النصر اللي ربنا كتبه لهم في الميدان.",
+      "visual": "A weathered wooden water well in a sandy valley with empty clay jars resting nearby, Badr well area, quiet afternoon, dry earth, medium shot",
+      "environment": "Badr well area, quiet afternoon, dry earth",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "عارف النتيجة دي عملت إيه في نفوس المسلمين؟ الثقة بالنفس اتغيرت مية وثمانين درجة.",
+      "visual": "A simple mud-brick wall in Medina bathed in soft morning light, palm tree shadows falling across it, Medina outskirts, morning, peaceful, medium shot",
+      "environment": "Medina outskirts, morning, peaceful",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none"
+     },
+     {
+      "text": "المؤمنين حسوا بقوة الإيمان وإن ربنا نصرهم رغم قلة عددهم وعدتهم قدام جيش جرار.",
+      "visual": "Close-up of a clay bowl of water reflecting the bright blue sky, sitting on a woven mat, Simple interior of a clay house, soft daylight, close-up",
+      "environment": "Simple interior of a clay house, soft daylight",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "soft",
+      "sfx": "none"
+     },
+     {
+      "text": "وفجأة الخبر طار في الجزيرة العربية كلها زي الهشيم في النار، والكل وقف منبهراً.",
+      "visual": "A rider on a camel speeding across the horizon of the Arabian desert, dust kicking up behind them, Open desert plain, bright noon sun, dust, wide panning shot",
+      "environment": "Open desert plain, bright noon sun, dust",
+      "composition": "wide panning shot",
+      "chars": [],
+      "camera": "pan_left",
+      "delivery": "urgent",
+      "sfx": "horses"
+     },
+     {
+      "text": "القبائل العربية في كل مكان عرفت إن موازين القوة في شبه الجزيرة اتلخبطت خالص!",
+      "visual": "A campfire burning at dusk outside a Bedouin tent, smoke rising slowly into the darkening sky, Desert camp, twilight, glowing embers, medium shot",
+      "environment": "Desert camp, twilight, glowing embers",
+      "composition": "medium shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "intrigue",
+      "sfx": "wind"
+     }
+    ]
+   },
+   {
+    "title": "العواقب الدائمة",
+    "scenes": [
+     {
+      "text": "تخيّل يا سيدي إن يوم واحد ممكن يغيّر شكل الجزيرة العربية كلها... بص بقى اللي حصل بعد بدر شكل تاني خالص.",
+      "visual": "Cinematic wide shot of the Arabian desert at sunrise, vast sandy dunes and distant rocky mountains under a golden light, open desert, early morning, clear sky, sandy landscape, wide establishing shot",
+      "environment": "open desert, early morning, clear sky, sandy landscape",
+      "composition": "wide establishing shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "القبائل العربية اللي حوالين المدينة بقيت تبص للمسلمين بنظرة تانية... قوة جديدة ظهرت ومحدش يقدر ينكرها أبداً.",
+      "visual": "Distant view of Bedouin tents scattered near a desert oasis with tall palm trees against a bright sky, oasis with palm trees, daytime, warm desert sun, wide landscape shot",
+      "environment": "oasis with palm trees, daytime, warm desert sun",
+      "composition": "wide landscape shot",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     },
+     {
+      "text": "عارف ده معناه إيه؟ العلاقات القبلية اتكلفت وتحولت لاتفاقيات حلف وتحالف مع الدولة الإسلامية الناشئة.",
+      "visual": "A weathered wooden staff resting against a stone wall in an ancient desert settlement, mud-brick wall, daylight, rustic textures, close-up",
+      "environment": "mud-brick wall, daylight, rustic textures",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "pan_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "الوضع السياسي في مكة اتهز تماماً، وقريش خسرت هيبتها التجارية والعسكرية قدام العرب كلهم في السوق.",
+      "visual": "A distant caravan trail crossing through a vast dry desert valley under a bright afternoon sun, arid desert valley, daytime, open space, wide landscape shot",
+      "environment": "arid desert valley, daytime, open space",
+      "composition": "wide landscape shot",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "تذكر كتب السيرة إن النصر ده فتح باب لتوحيد الصفوف وتمهيد الطريق لمعارك ومعاهدات لاحقة زي أحد وخيبر.",
+      "visual": "An old metallic sword lying on a woven palm leaf mat inside a simple stone structure, interior of a stone room, soft natural light from a doorway, close-up",
+      "environment": "interior of a stone room, soft natural light from a doorway",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "القرارات الحاسمة في أوقات الضعف هي اللي بتصنع التاريخ يا صاحبي... مش الكثافة والعدد ولا كثرة الفلوس.",
+      "visual": "A winding path through rocky hills under a wide open desert sky with soft clouds, rocky valley, daytime, calm weather, wide landscape shot",
+      "environment": "rocky valley, daytime, calm weather",
+      "composition": "wide landscape shot",
+      "chars": [],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "footsteps"
+     },
+     {
+      "text": "بدر علمتنا إن الثبات على المبدأ بيغير موازين القوة حتى لو كانت الظروف كلها ضدك تماماً.",
+      "visual": "An old clay bowl filled with clean water reflecting the bright blue sky outdoors, stone courtyard, sunny day, simple rustic props, close-up",
+      "environment": "stone courtyard, sunny day, simple rustic props",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "tilt_up",
+      "delivery": "calm",
+      "sfx": "none"
+     },
+     {
+      "text": "وهنا بتخلص حكاية بدر، بس تأثيرها كمل وعاش وساهم في بناء دولة فضلت حاضرة في التاريخ الإنساني.",
+      "visual": "Distant silhouette of palm trees and a low stone wall against a deep orange sunset sky, desert edge, sunset, calm evening atmosphere, wide horizon shot",
+      "environment": "desert edge, sunset, calm evening atmosphere",
+      "composition": "wide horizon shot",
+      "chars": [],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "wind"
+     },
+     {
+      "text": "تفتكر لو كنت مكان الصحابة في بدر، كنت هتاخد نفس القرار الصعب ده ولا إيه؟ ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
+      "visual": "An open ancient leather-bound manuscript page lying flat on a wooden table with soft side lighting, indoor setting, warm lighting, historical props, close-up",
+      "environment": "indoor setting, warm lighting, historical props",
+      "composition": "close-up",
+      "chars": [],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none"
+     }
     ]
    }
-  },
-  "short_0": {
-   "angle": "تسليط الضوء على دور بئر العُقبة الاستراتيجي في معركة بدر",
-   "scenes": [
-    {
-     "text": "بئر العُقبة واحدة غيرت معركة بدر!",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Close‑up of a solitary desert well at sunrise, sand dunes surrounding, water surface shimmering.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "wind",
-     "delivery": "intrigue",
-     "beat": "hook",
-     "emphasis": [
-      "بئر العُقبة"
-     ]
-    },
-    {
-     "text": "المسلمين سكنوا جنبها قبل القريش",
-     "scripture": "",
-     "intro": "",
-     "image_from": 14,
-     "visual": "Muslim camp beside the well, tents of goat‑hair, camels drinking, horizon in soft light.",
-     "chars": [],
-     "camera": "pan_left",
-     "sfx": "sand",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "المسلمين",
-      "القريش"
-     ]
-    },
-    {
-     "text": "العطش كان سلاح قريش، وهم ما لقوش ميه",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Silhouette of a massive Quraysh army marching under a blazing sun, dust swirling.",
-     "chars": [],
-     "camera": "drift_right",
-     "sfx": "horses",
-     "delivery": "tense",
-     "beat": "build",
-     "emphasis": [
-      "العطش",
-      "قريش"
-     ]
-    },
-    {
-     "text": "المؤمنين رشفوا من البئر، ارتاحوا قبل القتال",
-     "scripture": "",
-     "intro": "",
-     "image_from": 20,
-     "visual": "Groups of Muslims drinking from the well, shadows of palm trees, relaxed faces.",
-     "chars": [],
-     "camera": "pan_right",
-     "sfx": "sand",
-     "delivery": "warm",
-     "beat": "build",
-     "emphasis": [
-      "المؤمنين",
-      "البئر"
-     ]
-    },
-    {
-     "text": "القريش اضطر يهاجموا في حرارة شديدة",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Quraysh warriors under scorching sun, sweat visible, camel riders in the distance.",
-     "chars": [],
-     "camera": "tilt_up",
-     "sfx": "horses",
-     "delivery": "urgent",
-     "beat": "twist",
-     "emphasis": [
-      "القريش",
-      "حرارة"
-     ]
-    },
-    {
-     "text": "العطش أضعف سيفهم، فصارت الفرصة للمسلمين",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Artistic scale balancing water on one side and swords on the other, water tipping the balance.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "none",
-     "delivery": "soft",
-     "beat": "twist",
-     "emphasis": [
-      "العطش",
-      "المسلمين"
-     ]
-    },
-    {
-     "text": "النجاح في بدر بدأ من بئر العُقبة",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Map of the Badr valley with a highlighted point on the well, arrows showing Muslim positions.",
-     "chars": [],
-     "camera": "drift_left",
-     "sfx": "none",
-     "delivery": "calm",
-     "beat": "twist",
-     "emphasis": [
-      "النجاح",
-      "بئر العُقبة"
-     ]
-    },
-    {
-     "text": "الدرس: الماء يتحكم بمسار الحروب",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Close‑up of an ancient stone inscription about water’s role in battles, weathered texture.",
-     "chars": [],
-     "camera": "pull_out",
-     "sfx": "none",
-     "delivery": "warm",
-     "beat": "end",
-     "emphasis": [
-      "الماء",
-      "الحروب"
-     ]
-    },
-    {
-     "text": "الحكاية كاملة على القناة.",
-     "scripture": "",
-     "intro": "",
-     "image_from": null,
-     "visual": "Silhouette of a lone traveler on a desert path toward a distant horizon, sunrise colors.",
-     "chars": [],
-     "camera": "push_in",
-     "sfx": "chime",
-     "delivery": "soft",
-     "beat": "end",
-     "emphasis": []
-    }
-   ],
-   "yt": {
-    "titles": [
-     "كيف أنقذت بئر العُقبة معركة بدر؟",
-     "سر ماء بئر العُقبة وتغيّر موازين القوة",
-     "بئر واحدة غيرت مصير بدر: القصة الكاملة"
-    ],
-    "best": 0,
-    "hook_line": "بئر العُقبة غيرت معركة بدر بلمسة ماء!",
-    "screen_hook": "بئر العُقبة... سر النصر!",
-    "hashtags": [
-     "#Shorts",
-     "#بئر_العُقبة",
-     "#غزوة_بدر",
-     "#تاريخ_الإسلام"
-    ],
-    "title": "كيف أنقذت بئر العُقبة معركة بدر؟"
+  ],
+  "shorts_ideas": [
+   {
+    "angle": "أهمية بئر العُقبة في معركة بدر",
+    "hook": "هل تعلم أن بئرًا واحدة غيرت مجرى تاريخ معركة بدر؟"
+   },
+   {
+    "angle": "كيف هزم 313 مسلمًا جيشًا من ألف رجل؟",
+    "hook": "كيف استطاعوا 313 مقاتل يكسّروا جيشًا من ألف رجل؟"
    }
-  }
- },
- "wipe_images": true
+  ],
+  "thumbnail": {
+   "visual": "panoramic image of a desert at sunset, a stone well in the foreground, two opposing shadows symbolizing two armies, golden light shining on the well",
+   "text": "بدر: نقطة التحوّل",
+   "chars": []
+  },
+  "sources": [],
+  "research_text": "",
+  "format": "countdown",
+  "review": {
+   "score": 4,
+   "applied": 10,
+   "problems": [
+    "Invented dialogue for Abu Bakr",
+    "Invented dialogue for Umar",
+    "Invented details about Ali's sword and dialogue",
+    "Invented details and dialogue for Hamza",
+    "Historical inaccuracy: well at Badr is not 'Bi'r al-Aqaba'",
+    "Invented dialogue for Abu Bakr",
+    "Anachronistic and invented detail about tents and water bottles",
+    "Invented description of Ali's sword",
+    "Historical inaccuracy regarding Bi'r al-Aqaba",
+    "Anachronism: Archers on mountain (Uhud tactic applied to Badr)"
+   ]
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "تسليط الضوء على دور بئر العُقبة الاستراتيجي في معركة بدر",
+    "scenes": [
+     {
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. بئر العُقبة واحدة غيرت معركة بدر!",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Close‑up of a solitary desert well at sunrise, sand dunes surrounding, water surface shimmering.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "wind",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "بئر العُقبة"
+      ]
+     },
+     {
+      "text": "المسلمين سكنوا جنبها قبل القريش",
+      "scripture": "",
+      "intro": "",
+      "image_from": 14,
+      "visual": "Muslim camp beside the well, tents of goat‑hair, camels drinking, horizon in soft light.",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "sand",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "المسلمين",
+       "القريش"
+      ]
+     },
+     {
+      "text": "العطش كان سلاح قريش، وهم ما لقوش ميه",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Silhouette of a massive Quraysh army marching under a blazing sun, dust swirling.",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "horses",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "العطش",
+       "قريش"
+      ]
+     },
+     {
+      "text": "المؤمنين رشفوا من البئر، ارتاحوا قبل القتال",
+      "scripture": "",
+      "intro": "",
+      "image_from": 20,
+      "visual": "Groups of Muslims drinking from the well, shadows of palm trees, relaxed faces.",
+      "chars": [],
+      "camera": "pan_right",
+      "sfx": "sand",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "المؤمنين",
+       "البئر"
+      ]
+     },
+     {
+      "text": "القريش اضطر يهاجموا في حرارة شديدة",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Quraysh warriors under scorching sun, sweat visible, camel riders in the distance.",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "horses",
+      "delivery": "urgent",
+      "beat": "twist",
+      "emphasis": [
+       "القريش",
+       "حرارة"
+      ]
+     },
+     {
+      "text": "العطش أضعف سيفهم، فصارت الفرصة للمسلمين",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Artistic scale balancing water on one side and swords on the other, water tipping the balance.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "none",
+      "delivery": "soft",
+      "beat": "twist",
+      "emphasis": [
+       "العطش",
+       "المسلمين"
+      ]
+     },
+     {
+      "text": "النجاح في بدر بدأ من بئر العُقبة",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Map of the Badr valley with a highlighted point on the well, arrows showing Muslim positions.",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "twist",
+      "emphasis": [
+       "النجاح",
+       "بئر العُقبة"
+      ]
+     },
+     {
+      "text": "الدرس: الماء يتحكم بمسار الحروب",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Close‑up of an ancient stone inscription about water’s role in battles, weathered texture.",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "none",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "الماء",
+       "الحروب"
+      ]
+     },
+     {
+      "text": "الحكاية كاملة على القناة. ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": null,
+      "visual": "Silhouette of a lone traveler on a desert path toward a distant horizon, sunrise colors.",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "soft",
+      "beat": "end",
+      "emphasis": []
+     }
+    ],
+    "yt": {
+     "titles": [
+      "كيف أنقذت بئر العُقبة معركة بدر؟",
+      "سر ماء بئر العُقبة وتغيّر موازين القوة",
+      "بئر واحدة غيرت مصير بدر: القصة الكاملة"
+     ],
+     "best": 0,
+     "hook_line": "بئر العُقبة غيرت معركة بدر بلمسة ماء!",
+     "screen_hook": "بئر العُقبة... سر النصر!",
+     "hashtags": [
+      "#Shorts",
+      "#بئر_العقبة",
+      "#غزوة_بدر",
+      "#تاريخ_الإسلام"
+     ],
+     "title": "كيف أنقذت بئر العُقبة معركة بدر؟"
+    },
+    "img_keys": [
+     0,
+     4,
+     6,
+     8
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "كيف استطاع ٣١٣ مقاتل هزيمة جيش من ألف رجل في غزوة بدر",
+    "scenes": [
+     {
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. كيف استطاع ٣١٣ مقاتل يكسّروا جيشًا من ألف رجل؟",
+      "scripture": "",
+      "intro": "",
+      "image_from": 37,
+      "visual": "Cinematic wide shot of the vast desert of Badr at sunrise, distant figures of an army standing firm under palm trees, moody warm lighting, highly detailed",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "wind",
+      "delivery": "intrigue",
+      "beat": "hook",
+      "emphasis": [
+       "٣١٣ مقاتل",
+       "ألف رجل"
+      ]
+     },
+     {
+      "text": "بص يا سيدي، المسلمين راحوا بدر وهما قليلين جداً.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 0,
+      "visual": "Cinematic shot of a small group of camels and men walking through a rocky desert valley, dusty atmosphere, natural sunlight",
+      "chars": [],
+      "camera": "drift_right",
+      "sfx": "sand",
+      "delivery": "warm",
+      "beat": "build",
+      "emphasis": [
+       "قليلين جداً"
+      ]
+     },
+     {
+      "text": "وقريش طلعت بجيش جرار متبختر بأسلحته وماله.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 10,
+      "visual": "Cinematic wide shot of a massive army marching across the desert raising dust clouds, shields and spears glinting in the sun",
+      "chars": [],
+      "camera": "pan_left",
+      "sfx": "horses",
+      "delivery": "tense",
+      "beat": "build",
+      "emphasis": [
+       "جيش جرار"
+      ]
+     },
+     {
+      "text": "لكن التنظيم العسكري والنظام المحكم غيروا الموازين.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 30,
+      "visual": "Cinematic close up of an old leather shield and a sword resting on desert sand, dramatic side lighting",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "swords",
+      "delivery": "calm",
+      "beat": "twist",
+      "emphasis": [
+       "التنظيم العسكري"
+      ]
+     },
+     {
+      "text": "العطش والتعب هدوا حيل جيش قريش قبل المعركة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 19,
+      "visual": "Cinematic shot of cracked dry earth under a blazing sun, heat haze distorting the horizon",
+      "chars": [],
+      "camera": "tilt_up",
+      "sfx": "none",
+      "delivery": "urgent",
+      "beat": "build",
+      "emphasis": [
+       "العطش"
+      ]
+     },
+     {
+      "text": "وفي لحظات حاسمة، الثبات على المبدأ صنع المعجزة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 46,
+      "visual": "Cinematic shot of palm trees swaying in the wind near a quiet desert well, peaceful yet tense atmosphere",
+      "chars": [],
+      "camera": "pull_out",
+      "sfx": "wind",
+      "delivery": "warm",
+      "beat": "twist",
+      "emphasis": [
+       "الثبات",
+       "المعجزة"
+      ]
+     },
+     {
+      "text": "يوم بدر غير شكل الجزيرة العربية كلها للأبد.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 40,
+      "visual": "Cinematic wide shot of the sun setting over the desert horizon, casting long shadows across the dunes",
+      "chars": [],
+      "camera": "drift_left",
+      "sfx": "none",
+      "delivery": "calm",
+      "beat": "end",
+      "emphasis": [
+       "الجزيرة العربية"
+      ]
+     },
+     {
+      "text": "الحكاية كاملة على القناة. ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
+      "scripture": "",
+      "intro": "",
+      "image_from": 48,
+      "visual": "Cinematic cinematic shot of an ancient parchment map on a wooden table, illuminated by a single warm lantern",
+      "chars": [],
+      "camera": "push_in",
+      "sfx": "chime",
+      "delivery": "warm",
+      "beat": "end",
+      "emphasis": [
+       "الحكاية كاملة"
+      ]
+     }
+    ],
+    "yt": {
+     "titles": [
+      "كيف هزم ٣١٣ مسلمًا جيشًا من ألف رجل في بدر؟",
+      "سر انتصار المسلمين في غزوة بدر ضد قريش",
+      "لحظات حاسمة من غزوة بدر الكبرى"
+     ],
+     "best": 0,
+     "hook_line": "كيف استطاع ٣١٣ مقاتل يكسّروا جيشًا من ألف رجل؟",
+     "screen_hook": "كيف هزم ٣١٣ جيش ألف رجل؟",
+     "hashtags": [
+      "#Shorts",
+      "#غزوة_بدر",
+      "#تاريخ_الإسلام",
+      "#حكايات_عربية"
+     ],
+     "title": "كيف هزم ٣١٣ مسلمًا جيشًا من ألف رجل في بدر؟"
+    },
+    "img_keys": []
+   }
+  ],
+  "yt": {
+   "titles": [
+    "غزوة بدر: تفاصيل اليوم الذي غير موازين القوة",
+    "إزاي غيرت غزوة بدر تاريخ الجزيرة العربية للأبد؟",
+    "قصة غزوة بدر: لحظات حاسمة وقرارات غيرت التاريخ"
+   ],
+   "best": 0,
+   "why_best": "العنوان واضح ومباشر ويحتوي على الكلمات المفتاحية الأساسية بدون أي مبالغة أو عناوين وهمية.",
+   "description_intro": "تخيل اليوم اللي اتغيرت فيه موازين القوة في الجزيرة العربية كلها. هنحكي مع بعض عن ست قرارات ومواقف حاسمة في غزوة بدر وإزاي صنعت تاريخ المسلمين للأبد.",
+   "hashtags": [
+    "#غزوة_بدر",
+    "#السيرة_النبوبة",
+    "#تاريخ_العرب"
+   ],
+   "tags": [
+    "غزوة بدر",
+    "السيرة النبوية",
+    "تاريخ الإسلام",
+    "النبي محمد",
+    "معركة بدر",
+    "غزوات الرسول",
+    "تاريخ العرب",
+    "الجزيرة العربية",
+    "التاريخ العربي",
+    "حكايات التاريخ",
+    "تاريخ",
+    "قصص تاريخية",
+    "الأندلس",
+    "التاريخ الإسلامي",
+    "وثائقي"
+   ],
+   "pinned_comment": "في رأيك، إيه أكتر موقف حاسم ساهم في النتيجة دي في غزوة بدر؟",
+   "playlist": "غزوات الرسول ﷺ",
+   "title": "غزوة بدر: تفاصيل اليوم الذي غير موازين القوة"
+  },
+  "style": "cinematic historical documentary film still, period-accurate setting for the story's exact era, natural desert sunlight or campfire light, rich film colour grade, 35mm, epic sense of place, people only from behind, in silhouette or at a distance, no faces in close-up, no gore, no text, letters, signs or calligraphy anywhere, no modern objects, no street lamps, ألوان ترابية، إضاءة شمس غروب، تفاصيل صحراء واقعية",
+  "voice": "ar-VoiceTut-Mohammed",
+  "mood": "desert",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "صور وتعليق صوتي مولّدة بالذكاء الاصطناعي",
+  "language": "ar",
+  "scripture_tag": "ترجمة فاندايك",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48
+  ]
+ }
 }
