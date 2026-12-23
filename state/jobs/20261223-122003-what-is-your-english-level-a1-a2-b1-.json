@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T12:20:03+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the 8.2-minute video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,23 @@
   "[2026-12-23T12:20:03+00:00] job created for bible-chronicles: What Is Your English Level? A1, A2, B1, B2 or C1 - Take This Quick Test. 15 questions in 5 rounds that get harder (A1, A2, B1, B2, C1). At the end: If you got 0 (english_lessons, 10 long min, 2 Shorts, publish=public)",
   "[2026-12-23T16:27:20+00:00] plan ready: 'What is your English level? A1 to C1 quick test', 8 chapters, 80 scenes, 1283 words, 2 Shorts",
   "[2026-12-23T16:31:37+00:00] 71 images ready",
-  "[2026-12-23T16:52:06+00:00] narration: 8.2 min at speed 1.00, 1283 timed words, voice en-US-AndrewNeural (chatterbox)"
+  "[2026-12-23T16:52:06+00:00] narration: 8.2 min at speed 1.00, 1283 timed words, voice en-US-AndrewNeural (chatterbox)",
+  "[2026-12-23T17:03:55+00:00] long video rendered in 573s: 1920x1080, 8.2 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "929233758"
+  "work": "929295294",
+  "long": {
+   "file": "20261223-122003-what-is-your-english-level-a1-a2-b1--long.mp4",
+   "asset": "929292949",
+   "sha256": "aa42d7a93226c385f227353e749c8ebd73c08508072baf642158de614bee0b72",
+   "duration": 490.5
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T16:54:22+00:00",
+ "updated": "2026-12-23T17:04:02+00:00",
  "plan": {
   "title": "What Is Your English Level? A1 to C1 Quick Test",
   "logline": "Test your English level across five difficulty rounds and discover your true CEFR grade from A1 to C1.",
@@ -1596,5 +1603,39 @@
    79
   ]
  },
- "tts_engine": "chatterbox"
+ "tts_engine": "chatterbox",
+ "chapters": [
+  [
+   0.0,
+   "Finding Your True Level"
+  ],
+  [
+   57.0,
+   "Round One: A1 Basics"
+  ],
+  [
+   127.3,
+   "Round Two: A2 Elementary"
+  ],
+  [
+   192.9,
+   "Round Three: B1 Intermediate"
+  ],
+  [
+   273.1,
+   "Round Four: B2 Upper-Intermediate"
+  ],
+  [
+   331.9,
+   "Round Five: C1 Advanced"
+  ],
+  [
+   405.3,
+   "Calculate Your Score"
+  ],
+  [
+   455.5,
+   "Your Next Big Step"
+  ]
+ ]
 }
