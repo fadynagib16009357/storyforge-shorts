@@ -18,21 +18,1028 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
- "status": "queued",
- "stage": "plan",
- "progress": 0,
- "detail": "Waiting to start",
+ "status": "running",
+ "stage": "narrate",
+ "progress": 45,
+ "detail": "Recording the narration",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
-  "[2026-12-22T23:01:34+00:00] job created for body-decoded: 5 mistakes that quietly stop your gym progress (owner pick 2026-12-23) (fitness, 4 long min, 2 Shorts, publish=auto)"
+  "[2026-12-22T23:01:34+00:00] job created for body-decoded: 5 mistakes that quietly stop your gym progress (owner pick 2026-12-23) (fitness, 4 long min, 2 Shorts, publish=auto)",
+  "[2026-12-23T00:04:40+00:00] using the hand-written production plan 'THESE 5 Gym Mistakes Quietly Stop Your Progress' (seed)",
+  "[2026-12-23T00:04:40+00:00] plan ready: 'THESE 5 Gym Mistakes Quietly Stop Your Progress', 7 chapters, 37 scenes, 576 words, 2 Shorts",
+  "[2026-12-23T00:05:32+00:00] 4 new mascot picture(s) drawn and added to the library ($0.16): two-mascots-one-year-later.jpg, skinny-same-dumbbell-bored.jpg, skinny-half-squat-wrong.jpg, skinny-notebook-writing.jpg",
+  "[2026-12-23T00:05:42+00:00] 58 images ready"
  ],
  "assets": {
-  "shorts": []
+  "shorts": [],
+  "work": "924689058"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-22T23:01:34+00:00"
+ "updated": "2026-12-23T00:05:46+00:00",
+ "plan": {
+  "title": "THESE 5 Gym Mistakes Quietly Stop Your Progress",
+  "logline": "Two guys, same gym, same hours, a year later only one has changed. Five quiet mistakes that stall progress and how to fix each.",
+  "source": "ACSM 2009; Schoenfeld & Grgic 2020; Refalo 2023; Lundberg 2022; Chen 2023",
+  "style_extra": "",
+  "visual_style": "mascot",
+  "living": true,
+  "fast_cuts": true,
+  "characters": [
+   {
+    "id": "skinny",
+    "name": "The skinny mascot",
+    "look": "thin skinny build, bald orange-skinned cartoon character with a dark navy visor with two white dots over the eyes, a black heartbeat line on the chest, plain navy shorts, barefoot, flat cartoon style with thick dark outlines"
+   },
+   {
+    "id": "muscular",
+    "name": "The muscular mascot",
+    "look": "very muscular build, bald orange-skinned cartoon character with a dark navy visor with two white dots over the eyes, a black heartbeat line on the chest, plain navy shorts, barefoot, flat cartoon style with thick dark outlines"
+   }
+  ],
+  "chapters": [
+   {
+    "title": "Same gym, different results",
+    "scenes": [
+     {
+      "text": "Two guys start the gym on the same day. A year later, one looks completely different. The other looks exactly the same.",
+      "visual": "the mascot, two mascots one year later",
+      "chars": [
+       "muscular",
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/two-mascots-one-year-later.jpg",
+      "new_image": "two mascots standing side by side, front view: the left one now very muscular and proud, the right one still skinny and confused, both in the same plain gym clothes, no text"
+     },
+     {
+      "text": "Same gym. Same hours. So what went wrong?",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg"
+     },
+     {
+      "text": "Usually one of five quiet mistakes. Number four is the one people are proud of.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Mistake 1: The same weights every week",
+    "scenes": [
+     {
+      "text": "Mistake one. Lifting the same weight, for the same reps, every single week.",
+      "visual": "the mascot, skinny same dumbbell bored",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "static",
+      "image_file": "assets/characters/mascot/skinny-same-dumbbell-bored.jpg",
+      "new_image": "skinny build curling the same small light dumbbell with a bored face, a few cobwebs on the dumbbell, side view, no text on the dumbbell"
+     },
+     {
+      "text": "It feels productive. You sweat, you show up. But your body has no reason to change.",
+      "visual": "the mascot, skinny gasping hands on knees",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-gasping-hands-on-knees.jpg"
+     },
+     {
+      "text": "Muscles adapt to what you ask of them. Once that's easy, they stop adapting.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg"
+     },
+     {
+      "text": "The American College of Sports Medicine says it plainly: training has to progress to keep getting results.",
+      "visual": "the mascot, skinny calendar checkmarks",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-calendar-checkmarks.jpg"
+     },
+     {
+      "text": "Their simple rule: when you can do one or two reps more than your target, add a little weight. About two to ten percent.",
+      "visual": "the mascot, skinny dumbbell row",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-dumbbell-row.jpg"
+     },
+     {
+      "text": "No heavier weights at home? Make the move harder instead. Feet up for push-ups. Slower reps.",
+      "visual": "the mascot, skinny feet elevated pushup",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-feet-elevated-pushup.jpg"
+     },
+     {
+      "text": "The mistake inside the mistake: jumping way up in weight and losing your form. Small steps win.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Mistake 2: Half reps",
+    "scenes": [
+     {
+      "text": "Mistake two. Half reps.",
+      "visual": "the mascot, skinny half squat wrong",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-half-squat-wrong.jpg",
+      "new_image": "skinny build doing a very shallow quarter squat, knees barely bent, a big red X next to him, side view, no text"
+     },
+     {
+      "text": "A quarter squat lets you use more weight and feel strong. But your legs do a lot less work.",
+      "visual": "the mascot, skinny half squat wrong",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-half-squat-wrong.jpg",
+      "new_image": "skinny build doing a very shallow quarter squat, knees barely bent, a big red X next to him, side view, no text"
+     },
+     {
+      "text": "A review of range of motion studies found full range training was better for growing the lower body.",
+      "visual": "the mascot, skinny goblet squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-goblet-squat.jpg"
+     },
+     {
+      "text": "For the upper body the research is still mixed. So full range is the safe default.",
+      "visual": "the mascot, skinny pushup bottom",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-pushup-bottom.jpg"
+     },
+     {
+      "text": "How to fix it: drop the weight until you can go all the way down, with control.",
+      "visual": "the mascot, muscular squat",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/muscular-squat.jpg"
+     },
+     {
+      "text": "Push-ups too. Chest close to the floor, then all the way up. Not a little bounce in the middle.",
+      "visual": "the mascot, skinny pushup half rep wrong",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "static",
+      "image_file": "assets/characters/mascot/skinny-pushup-half-rep-wrong.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Mistake 3: Writing nothing down",
+    "scenes": [
+     {
+      "text": "Mistake three. Writing nothing down.",
+      "visual": "the mascot, skinny notebook writing",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-notebook-writing.jpg",
+      "new_image": "skinny build sitting on a gym bench writing in a small plain notebook with a pencil, focused, side view, the page shows only simple lines, no readable text"
+     },
+     {
+      "text": "Remember the rule from mistake one? Add weight when you beat your target.",
+      "visual": "the mascot, skinny dumbbell row",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-dumbbell-row.jpg"
+     },
+     {
+      "text": "You can't beat a number you don't remember. Most people guess, and guessing feels like progress.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg"
+     },
+     {
+      "text": "The fix is boring. The move, the weight, the reps. One line each, every workout.",
+      "visual": "the mascot, skinny notebook writing",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-notebook-writing.jpg",
+      "new_image": "skinny build sitting on a gym bench writing in a small plain notebook with a pencil, focused, side view, the page shows only simple lines, no readable text"
+     },
+     {
+      "text": "Next week, your only job is to beat one of those lines by a little. That's how the two guys split apart.",
+      "visual": "the mascot, two mascots one year later",
+      "chars": [
+       "muscular",
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/two-mascots-one-year-later.jpg",
+      "new_image": "two mascots standing side by side, front view: the left one now very muscular and proud, the right one still skinny and confused, both in the same plain gym clothes, no text"
+     }
+    ]
+   },
+   {
+    "title": "Mistake 4: Every set to total failure",
+    "scenes": [
+     {
+      "text": "Mistake four. The one people are proud of. Taking every single set to total failure.",
+      "visual": "the mascot, skinny pushup struggle",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/skinny-pushup-struggle.jpg"
+     },
+     {
+      "text": "Shaking arms. Last rep you can't finish. It feels like the only way to grow.",
+      "visual": "the mascot, skinny gasping hands on knees",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/skinny-gasping-hands-on-knees.jpg"
+     },
+     {
+      "text": "But a review of fifteen studies found no clear evidence that training to complete failure builds more muscle.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg"
+     },
+     {
+      "text": "At best, the edge was tiny. Hard sets matter. Destroying yourself on every set doesn't add much.",
+      "visual": "the mascot, skinny resting water stopwatch",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-resting-water-stopwatch.jpg"
+     },
+     {
+      "text": "So train hard, close to your limit, with good form. Save the all-out effort for the last set, if you want it at all.",
+      "visual": "the mascot, skinny pushup top a",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-pushup-top-a.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Mistake 5: Being scared of cardio",
+    "scenes": [
+     {
+      "text": "Mistake five. Skipping cardio because it kills your gains.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg"
+     },
+     {
+      "text": "That fear is mostly a myth. A review of fifteen studies looked at lifting plus cardio versus lifting alone.",
+      "visual": "the mascot, skinny cycling",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-cycling.jpg"
+     },
+     {
+      "text": "There was a small effect on muscle fiber size. But earlier work found no interference with whole muscle growth.",
+      "visual": "the mascot, muscular jogging",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/muscular-jogging.jpg"
+     },
+     {
+      "text": "The small effect showed up with running, not with cycling. So if you're worried, ride a bike.",
+      "visual": "the mascot, skinny cycling",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-cycling.jpg"
+     },
+     {
+      "text": "And your heart, lungs and stamina still need training. Easy cardio is a teammate, not an enemy.",
+      "visual": "the mascot, skinny jogging easy",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "footsteps",
+      "image_file": "assets/characters/mascot/skinny-jogging-easy.jpg"
+     }
+    ]
+   },
+   {
+    "title": "The guy who changed",
+    "scenes": [
+     {
+      "text": "So let's fix it. Add a little weight when you beat your target. Full range on every rep. Write it down.",
+      "visual": "the mascot, skinny notebook writing",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-notebook-writing.jpg",
+      "new_image": "skinny build sitting on a gym bench writing in a small plain notebook with a pencil, focused, side view, the page shows only simple lines, no readable text"
+     },
+     {
+      "text": "Train hard, but not to failure every set. And keep some cardio in your week.",
+      "visual": "the mascot, skinny goblet squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/skinny-goblet-squat.jpg"
+     },
+     {
+      "text": "Results still depend on the person: training history, nutrition, intensity, genetics, sleep and recovery.",
+      "visual": "the mascot, skinny calendar checkmarks",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-calendar-checkmarks.jpg"
+     },
+     {
+      "text": "Now look at those two guys again. Same gym. Same hours.",
+      "visual": "the mascot, two mascots one year later",
+      "chars": [
+       "muscular",
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/two-mascots-one-year-later.jpg",
+      "new_image": "two mascots standing side by side, front view: the left one now very muscular and proud, the right one still skinny and confused, both in the same plain gym clothes, no text"
+     },
+     {
+      "text": "One of them fixed these five mistakes. That's the difference between those two guys.",
+      "visual": "the mascot, muscular flexing red",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-flexing-red.jpg"
+     },
+     {
+      "text": "Subscribe to build your body.",
+      "visual": "the mascot, muscular pointing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-pointing.jpg"
+     }
+    ]
+   }
+  ],
+  "research_text": "ACSM 2009 position stand, Progression models in resistance training for healthy adults (Med Sci Sports Exerc 41(3):687-708; PubMed 19204579): progressive resistance training protocols are necessary to stimulate further adaptation; when training at a specific RM load, a 2-10% increase in load is recommended when the individual can perform the current workload for one to two repetitions over the desired number.\nSchoenfeld & Grgic 2020, SAGE Open Med (PMC6977096): systematic review of 6 studies; performing resistance training through a full range of motion confers beneficial effects on hypertrophy of the lower body; three of four lower-body studies favored full ROM; research on the upper limbs is limited and conflicting.\nRefalo et al. 2023, Sports Med (PMC9935748): 15 studies; trivial advantage for training to set failure versus non-failure (ES 0.19); no advantage for momentary failure vs non-failure (ES 0.12, not significant); no evidence that training to momentary muscular failure is superior for hypertrophy.\nLundberg et al. 2022, Sports Med (PMC9474354): 15 studies; concurrent aerobic and strength training may have a small negative effect on muscle fiber hypertrophy compared with strength training alone (SMD -0.23); the authors' earlier analysis found no interference effect on whole muscle hypertrophy; the effect on type I fibers appeared when aerobic training was running but not cycling (only three running studies).\nChen et al. 2023/2024, J Exerc Sci Fit (PMC10767279): network meta-analysis of 40 studies, 841 participants; all four concurrent training modalities increased muscle cross-sectional area; lower-limb strength differences vs resistance training alone were not significant.",
+  "sources": [
+   {
+    "title": "ACSM position stand 2009: Progression models in resistance training for healthy adults",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+   },
+   {
+    "title": "Schoenfeld & Grgic 2020: Effects of range of motion on muscle development (SAGE Open Medicine)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6977096"
+   },
+   {
+    "title": "Refalo et al. 2023: Proximity-to-failure and muscle hypertrophy, meta-analysis (Sports Medicine)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9935748"
+   },
+   {
+    "title": "Lundberg et al. 2022: Concurrent aerobic and strength training and muscle fiber hypertrophy (Sports Medicine)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9474354"
+   },
+   {
+    "title": "Chen et al.: Concurrent training types, lower limb strength and hypertrophy, network meta-analysis (J Exerc Sci Fit)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10767279"
+   }
+  ],
+  "thumbnail": {
+   "visual": "two orange mascots side by side, the left very muscular and proud, the right still skinny and confused, a big red X above the skinny one, bold contrast",
+   "text": "STUCK? READ THIS",
+   "chars": [
+    "muscular",
+    "skinny"
+   ]
+  },
+  "shorts_ideas": [
+   {
+    "angle": "wrong vs right: half reps vs full range of motion",
+    "hook": "You're doing squats wrong. Do this instead."
+   },
+   {
+    "angle": "nobody talks about: you don't need to train to failure",
+    "hook": "Your last rep doesn't have to destroy you."
+   }
+  ],
+  "shorts": [
+   {
+    "n": 1,
+    "angle": "wrong vs right: half reps vs full range of motion",
+    "scenes": [
+     {
+      "text": "You're doing squats wrong. Do this instead.",
+      "visual": "the mascot, skinny half squat wrong",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-half-squat-wrong.jpg",
+      "new_image": "skinny build doing a very shallow quarter squat, knees barely bent, a big red X next to him, side view, no text",
+      "beat": "hook",
+      "emphasis": [
+       "WRONG"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Quarter squats. Heavy weight, knees barely bent, feels strong.",
+      "visual": "the mascot, skinny half squat wrong",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "static",
+      "image_file": "assets/characters/mascot/skinny-half-squat-wrong.jpg",
+      "new_image": "skinny build doing a very shallow quarter squat, knees barely bent, a big red X next to him, side view, no text",
+      "beat": "build",
+      "emphasis": [
+       "QUARTER SQUATS"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "But your legs are only doing a small part of the job.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "intrigue",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg",
+      "beat": "build",
+      "emphasis": [
+       "SMALL PART"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "A review of range of motion studies found full range training was better for growing the lower body.",
+      "visual": "the mascot, skinny goblet squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-goblet-squat.jpg",
+      "beat": "twist",
+      "emphasis": [
+       "FULL RANGE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "So drop the weight. Go as deep as you can while staying in control.",
+      "visual": "the mascot, muscular squat",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "whoosh",
+      "image_file": "assets/characters/mascot/muscular-squat.jpg",
+      "beat": "build",
+      "emphasis": [
+       "DROP THE WEIGHT"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Slow on the way down. Strong on the way up.",
+      "visual": "the mascot, skinny bodyweight squat",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-bodyweight-squat.jpg",
+      "beat": "build",
+      "emphasis": [
+       "SLOW DOWN"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Same with push-ups. Chest close to the floor, not a tiny bounce.",
+      "visual": "the mascot, skinny pushup bottom",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-pushup-bottom.jpg",
+      "beat": "build",
+      "emphasis": [
+       "CHEST DOWN"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "It feels harder, and it looks less impressive. That's exactly why it works.",
+      "visual": "the mascot, skinny gasping hands on knees",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/skinny-gasping-hands-on-knees.jpg",
+      "beat": "build",
+      "emphasis": [
+       "HARDER"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Lighter weight, full range, more growth.",
+      "visual": "the mascot, muscular standing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-standing.jpg",
+      "beat": "build",
+      "emphasis": [
+       "FULL RANGE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Stop doing half squats. Full video on the channel.",
+      "visual": "the mascot, muscular pointing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-pointing.jpg",
+      "beat": "end",
+      "emphasis": [
+       "FULL VIDEO"
+      ],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "❌✅ You're Doing Squats Wrong. Do This Instead",
+     "titles": [
+      "❌✅ You're Doing Squats Wrong. Do This Instead",
+      "❌✅ Half Squats Are Stealing Your Leg Gains",
+      "Why Your Legs Aren't Growing?"
+     ],
+     "best": 0,
+     "hook_line": "You're doing squats wrong. Do this instead.",
+     "screen_hook": "You're doing squats wrong.",
+     "hashtags": [
+      "#Shorts",
+      "#squats",
+      "#legday"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "n": 2,
+    "angle": "nobody talks about: you don't need to train to failure",
+    "scenes": [
+     {
+      "text": "Your last rep doesn't have to destroy you.",
+      "visual": "the mascot, skinny pushup struggle",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "urgent",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/skinny-pushup-struggle.jpg",
+      "beat": "hook",
+      "emphasis": [
+       "LAST REP"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Shaking arms, red face, the rep you can't finish. Every set.",
+      "visual": "the mascot, skinny gasping hands on knees",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "tense",
+      "sfx": "heartbeat",
+      "image_file": "assets/characters/mascot/skinny-gasping-hands-on-knees.jpg",
+      "beat": "build",
+      "emphasis": [
+       "EVERY SET"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Most people think that's the only way muscles grow.",
+      "visual": "the mascot, skinny thinking",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-thinking.jpg",
+      "beat": "build",
+      "emphasis": [
+       "ONLY WAY?"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "But a review of fifteen studies found no clear evidence that training to total failure builds more muscle.",
+      "visual": "the mascot, skinny resting water stopwatch",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "intrigue",
+      "sfx": "riser",
+      "image_file": "assets/characters/mascot/skinny-resting-water-stopwatch.jpg",
+      "beat": "twist",
+      "emphasis": [
+       "NO CLEAR EVIDENCE"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "At best, the advantage was tiny. Sometimes there was none at all.",
+      "visual": "the mascot, skinny stop hand worried",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "calm",
+      "sfx": "tick",
+      "image_file": "assets/characters/mascot/skinny-stop-hand-worried.jpg",
+      "beat": "build",
+      "emphasis": [
+       "TINY"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "What matters is that your sets are hard, close to your limit, with clean form.",
+      "visual": "the mascot, skinny pushup top a",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_left",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-pushup-top-a.jpg",
+      "beat": "build",
+      "emphasis": [
+       "HARD SETS"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Stop a little before your form breaks. Then beat that number next week.",
+      "visual": "the mascot, skinny notebook writing",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/skinny-notebook-writing.jpg",
+      "new_image": "skinny build sitting on a gym bench writing in a small plain notebook with a pencil, focused, side view, the page shows only simple lines, no readable text",
+      "beat": "build",
+      "emphasis": [
+       "NEXT WEEK"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "You'll recover faster, and you'll keep showing up.",
+      "visual": "the mascot, skinny calendar checkmarks",
+      "chars": [
+       "skinny"
+      ],
+      "camera": "drift_right",
+      "delivery": "warm",
+      "sfx": "none",
+      "image_file": "assets/characters/mascot/skinny-calendar-checkmarks.jpg",
+      "beat": "build",
+      "emphasis": [
+       "SHOW UP"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Hard, not destroyed. That's the sweet spot.",
+      "visual": "the mascot, muscular flexing red",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "push_in",
+      "delivery": "warm",
+      "sfx": "boom",
+      "image_file": "assets/characters/mascot/muscular-flexing-red.jpg",
+      "beat": "build",
+      "emphasis": [
+       "SWEET SPOT"
+      ],
+      "image_from": null
+     },
+     {
+      "text": "Your last rep doesn't have to destroy you. Full video on the channel.",
+      "visual": "the mascot, muscular pointing",
+      "chars": [
+       "muscular"
+      ],
+      "camera": "pull_out",
+      "delivery": "calm",
+      "sfx": "chime",
+      "image_file": "assets/characters/mascot/muscular-pointing.jpg",
+      "beat": "end",
+      "emphasis": [
+       "FULL VIDEO"
+      ],
+      "image_from": null
+     }
+    ],
+    "yt": {
+     "title": "Nobody Talks About This: You Don't Need to Train to Failure",
+     "titles": [
+      "Nobody Talks About This: You Don't Need to Train to Failure",
+      "Training to Failure Every Set? Read This",
+      "Your Last Rep Doesn't Have to Destroy You"
+     ],
+     "best": 0,
+     "hook_line": "Your last rep doesn't have to destroy you.",
+     "screen_hook": "Your last rep doesn't have to destroy you.",
+     "hashtags": [
+      "#Shorts",
+      "#gymtips",
+      "#musclegrowth"
+     ]
+    },
+    "img_keys": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "yt": {
+   "title": "THESE 5 Gym Mistakes Quietly Stop Your Progress",
+   "titles": [
+    "THESE 5 Gym Mistakes Quietly Stop Your Progress",
+    "Same Gym, No Results? 5 Mistakes Holding You Back",
+    "Why You're Not Making Gains: 5 Mistakes (Backed by Science)"
+   ],
+   "best": 0,
+   "description_intro": "Two people train in the same gym for a year and only one changes. Five quiet mistakes that stall progress, and the fix for each: never adding weight, half reps, not writing anything down, taking every set to total failure, and skipping cardio out of fear. Results depend on the person. Educational only, not medical advice. Visuals and voice are AI-generated.",
+   "tags": [
+    "gym mistakes",
+    "why am i not making gains",
+    "progressive overload",
+    "full range of motion",
+    "training to failure",
+    "cardio and muscle growth",
+    "beginner gym tips",
+    "how to build muscle",
+    "workout mistakes",
+    "fitness",
+    "workout",
+    "human body",
+    "exercise science",
+    "muscle",
+    "anatomy",
+    "health"
+   ],
+   "hashtags": [
+    "#gymtips",
+    "#musclegrowth",
+    "#fitness"
+   ],
+   "pinned_comment": "Which of the five mistakes were you making: same weights, half reps, no notes, failure every set, or no cardio? Tell us below.",
+   "playlist": "Myths Busted"
+  },
+  "char_refs": {
+   "skinny": {
+    "default": "assets/characters/mascot/skinny-on-scale.jpg"
+   },
+   "muscular": {
+    "default": "assets/characters/mascot/muscular-standing.jpg"
+   }
+  },
+  "style": "flat 2D cartoon vector illustration with thick dark outlines, a bald orange-skinned character with a dark navy visor with two white dots, a black heartbeat line on the chest and navy shorts, plain dark navy background, simple clear composition, educational fitness illustration, no text, no letters, no logos",
+  "voice": "en-US-AndrewNeural",
+  "mood": "energy",
+  "warnings": [],
+  "label_start": "",
+  "label_end": "AI-generated visuals and narration · educational, not medical advice",
+  "language": "en",
+  "scripture_tag": "WEB",
+  "img_map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36
+  ]
+ },
+ "fal_spend_usd": 0.1592
 }

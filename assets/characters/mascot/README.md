@@ -150,6 +150,11 @@ usual `"image_file"` (the still is the fallback). Scenes without a clip are unch
 | skinny-before-after-wide.jpg | before and after side by side, 16:9, empty left side (thumbnail) (drawn with code) | body shape, muscle and food topics |
 
 <!-- new pictures are added below by storyforge/mascot.py -->
+| two-mascots-one-year-later.jpg | two mascots standing side by side, front view: the left one now very muscular and proud, the right one still skinny and  | made automatically, 2026-12-23 |
+| skinny-same-dumbbell-bored.jpg | skinny build curling the same small light dumbbell with a bored face, a few cobwebs on the dumbbell, side view, no text  | made automatically, 2026-12-23 |
+| skinny-half-squat-wrong.jpg | skinny build doing a very shallow quarter squat, knees barely bent, a big red X next to him, side view, no text | made automatically, 2026-12-23 |
+| skinny-notebook-writing.jpg | skinny build sitting on a gym bench writing in a small plain notebook with a pencil, focused, side view, the page shows  | made automatically, 2026-12-23 |
+
 | two-mascots-same-workout.jpg | two mascots side by side doing the same push-up on the floor, the left one muscular and confident, the right one skinny, | made automatically, 2026-12-22 |
 
 | mascot-repair-crew-arm.jpg | the skinny build asleep in bed, his upper arm muscle glowing green, three tiny mascots in yellow hard hats repairing the | made automatically, 2026-12-22 |
