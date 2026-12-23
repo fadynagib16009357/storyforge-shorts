@@ -285,7 +285,9 @@ PROFILES = {
         # owner 2026-12-23: VoiceTut is trained on Egyptian Arabic only; narration in فصحى came out slurred and read.
         # The narration is now told in Egyptian colloquial, like a café storyteller.
         "ar_rule": """LANGUAGE: the narration ("text" of every scene, in the long video and the Shorts) is spoken EGYPTIAN
-COLLOQUIAL Arabic (العامية المصرية), like a storyteller at a Cairo café telling the story to friends: "تخيّل يا سيدي...",
+COLLOQUIAL Arabic (العامية المصرية), exactly like a man telling the story to his friends on an ahwa (قهوة) in Cairo
+(owner 2026-12-23): warm, relaxed, talking TO the listeners, asking them questions, reacting to the story himself
+("يا نهار أبيض!"، "تصدّق؟"), never reading. Examples: "تخيّل يا سيدي...",
 "بص بقى..."، "وهنا بقى الحكاية قلبت"، "عارف حصل إيه؟". Natural Egyptian words and grammar (ده، دي، كان عايز، راح، مش،
 إزاي، ليه، عشان، دلوقتي), never فصحى sentence structure. Names, places, poetry lines and any Quran verse or hadith stay in
 their original wording (say "زي ما بيقول القرآن" / "زي ما قال الشاعر" before them). EVERYTHING else the viewer
