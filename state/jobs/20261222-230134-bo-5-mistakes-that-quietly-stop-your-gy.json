@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Recording the narration",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -30,16 +30,17 @@
   "[2026-12-23T00:04:40+00:00] using the hand-written production plan 'THESE 5 Gym Mistakes Quietly Stop Your Progress' (seed)",
   "[2026-12-23T00:04:40+00:00] plan ready: 'THESE 5 Gym Mistakes Quietly Stop Your Progress', 7 chapters, 37 scenes, 576 words, 2 Shorts",
   "[2026-12-23T00:05:32+00:00] 4 new mascot picture(s) drawn and added to the library ($0.16): two-mascots-one-year-later.jpg, skinny-same-dumbbell-bored.jpg, skinny-half-squat-wrong.jpg, skinny-notebook-writing.jpg",
-  "[2026-12-23T00:05:42+00:00] 58 images ready"
+  "[2026-12-23T00:05:42+00:00] 58 images ready",
+  "[2026-12-23T00:18:07+00:00] narration: 3.5 min at speed 1.00, 576 timed words, voice en-US-AndrewNeural (chatterbox)"
  ],
  "assets": {
   "shorts": [],
-  "work": "924689058"
+  "work": "924740935"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T00:05:46+00:00",
+ "updated": "2026-12-23T00:18:12+00:00",
  "plan": {
   "title": "THESE 5 Gym Mistakes Quietly Stop Your Progress",
   "logline": "Two guys, same gym, same hours, a year later only one has changed. Five quiet mistakes that stall progress and how to fix each.",
@@ -1041,5 +1042,6 @@
    36
   ]
  },
- "fal_spend_usd": 0.1592
+ "fal_spend_usd": 0.1592,
+ "tts_engine": "chatterbox"
 }
