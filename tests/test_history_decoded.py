@@ -108,7 +108,7 @@ def test_branding_request(monkeypatch):
     bs = fake.updates[-1]["brandingSettings"]
     assert bs["channel"]["description"].startswith("حكاوي تاريخ") and "تاريخ العرب" in bs["channel"]["keywords"]
     assert bs["image"]["bannerExternalUrl"] == "https://banner/x"
-    assert "name is now 'History Decoded'" in out[0]
+    assert "name is now 'حكاوي تاريخ'" in out[0]
     assert [b["id"] for b in fake.pl_updates] == ["P1"] and fake.pl_updates[0]["status"]["privacyStatus"] == "private"
     wrong = _FakeYT("UCother")
     monkeypatch.setattr(youtube, "client", lambda creds=None: wrong)
