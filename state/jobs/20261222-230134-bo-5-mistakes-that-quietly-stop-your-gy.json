@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,16 +31,23 @@
   "[2026-12-23T00:04:40+00:00] plan ready: 'THESE 5 Gym Mistakes Quietly Stop Your Progress', 7 chapters, 37 scenes, 576 words, 2 Shorts",
   "[2026-12-23T00:05:32+00:00] 4 new mascot picture(s) drawn and added to the library ($0.16): two-mascots-one-year-later.jpg, skinny-same-dumbbell-bored.jpg, skinny-half-squat-wrong.jpg, skinny-notebook-writing.jpg",
   "[2026-12-23T00:05:42+00:00] 58 images ready",
-  "[2026-12-23T00:18:07+00:00] narration: 3.5 min at speed 1.00, 576 timed words, voice en-US-AndrewNeural (chatterbox)"
+  "[2026-12-23T00:18:07+00:00] narration: 3.5 min at speed 1.00, 576 timed words, voice en-US-AndrewNeural (chatterbox)",
+  "[2026-12-23T00:26:33+00:00] long video rendered in 483s: 1920x1080, 3.5 min"
  ],
  "assets": {
   "shorts": [],
-  "work": "924740935"
+  "work": "924773960",
+  "long": {
+   "file": "20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy-long.mp4",
+   "asset": "924773137",
+   "sha256": "cb0364e323a912f6075974a3e802c3a13800b2a2817996664252c89e085d1993",
+   "duration": 207.2
+  }
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T00:18:12+00:00",
+ "updated": "2026-12-23T00:26:38+00:00",
  "plan": {
   "title": "THESE 5 Gym Mistakes Quietly Stop Your Progress",
   "logline": "Two guys, same gym, same hours, a year later only one has changed. Five quiet mistakes that stall progress and how to fix each.",
@@ -1043,5 +1050,35 @@
   ]
  },
  "fal_spend_usd": 0.1592,
- "tts_engine": "chatterbox"
+ "tts_engine": "chatterbox",
+ "chapters": [
+  [
+   0.0,
+   "Same gym, different results"
+  ],
+  [
+   16.3,
+   "Mistake 1: The same weights every week"
+  ],
+  [
+   59.6,
+   "Mistake 2: Half reps"
+  ],
+  [
+   89.5,
+   "Mistake 3: Writing nothing down"
+  ],
+  [
+   114.6,
+   "Mistake 4: Every set to total failure"
+  ],
+  [
+   145.8,
+   "Mistake 5: Being scared of cardio"
+  ],
+  [
+   174.8,
+   "The guy who changed"
+  ]
+ ]
 }
