@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T10:13:28+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -31,10 +31,21 @@
   "[2026-12-23T10:45:34+00:00] 64 images ready",
   "[2026-12-23T11:00:11+00:00] restored saved work files from the previous run",
   "[2026-12-23T11:14:38+00:00] narration: 7.6 min at speed 1.00, 1310 timed words, voice en-US-AndrewNeural (chatterbox)",
-  "[2026-12-23T11:23:24+00:00] long video rendered in 464s: 1920x1080, 7.6 min"
+  "[2026-12-23T11:23:24+00:00] long video rendered in 464s: 1920x1080, 7.6 min",
+  "[2026-12-23T11:23:32+00:00] thumbnail ready",
+  "[2026-12-23T11:26:03+00:00] Short 1 rendered: 30.5s — What Does 'Cost An Arm And A Leg' Mean?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261223-101328-english-expressions-quiz-10-everyday-short1.mp4",
+    "asset": "927611318",
+    "sha256": "9be9d4c6903d57ed81d9b4bf7839648b5096d427fef4f162851798e481d08ae0",
+    "n": 1,
+    "duration": 30.5,
+    "title": "What Does 'Cost An Arm And A Leg' Mean?"
+   }
+  ],
   "work": "927600233",
   "long": {
    "file": "20261223-101328-english-expressions-quiz-10-everyday-long.mp4",
@@ -46,7 +57,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T11:23:30+00:00",
+ "updated": "2026-12-23T11:26:03+00:00",
  "plan": {
   "title": "English Expressions Quiz: 10 Everyday Phrases",
   "logline": "Test your English with ten real-life expressions and learn how to use them naturally like a native speaker.",
@@ -1466,5 +1477,6 @@
    409.8,
    "Keep Practicing"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261223-101328-english-expressions-quiz-10-everyday/thumb.jpg"
 }
