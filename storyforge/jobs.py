@@ -603,6 +603,13 @@ def handle_request(req):
             job["stage"], job["status"], job["detail"] = "publish", "queued", f"Publishing as {mode}"
             job["attempts"]["publish"] = 0
             log(job, f"publish requested ({mode})")
+    elif a == "approve_script":  # the reviewed script goes on to pictures and voice (optionally corrected first)
+        if req.get("plan_patch") and job.get("plan"):
+            apply_plan_patch(job, req["plan_patch"])
+        job["script_approved"] = True
+        if job["status"] == "held" and job["stage"] == "images":
+            job["status"], job["detail"] = "queued", "Script approved: making pictures"
+        log(job, "script reviewed and approved" + (" with corrections" if req.get("plan_patch") else ""))
     elif a == "redo":  # re-make the videos from a given step (e.g. after an app update), keeping script + images
         frm = req.get("stage", "narrate")
         if req.get("forget_uploads"):  # the uploaded videos were deleted from YouTube: start publishing afresh
@@ -959,6 +966,12 @@ def _make_missing_pictures(job, missing):
 
 def stage_images(job, deadline):
     from . import images, libpic, planner
+    if _chan(job, "review_script") and not job.get("script_approved") and not job.get("script"):
+        # owner 2026-12-23: Claude reads every قهوة الحكاوي script before pictures and voice are made; it is released
+        # with an "approve_script" request (optionally with corrections), then the video publishes by itself
+        job["status"], job["detail"] = "held", "Waiting for the script review (approve_script)"
+        log(job, "script ready: waiting for review before pictures and narration")
+        raise _Hold()
     if lang.is_ar(job) and job.get("plan") and planner.english_visuals(job["plan"]):
         log(job, "picture prompts translated to English (the image model does not read Arabic)")
         save(job)

@@ -43,6 +43,9 @@ CHANNELS = {
         "name": "قهوة الحكاوي", "channel_id": "UCqzlj0m_r7MSnxF4XdxbqmQ", "secret_suffix": "_MM",
         "release_tag": "money-mechanics-queue", "release_name": "History Decoded video queue (draft, private)",
         "state_suffix": "_money-mechanics", "default_profile": "arab_history", "profiles": ["arab_history", "history_docs"],
+        # owner 2026-12-23: every script waits for Claude's review (jobs.stage_images); if it is fine it goes on and
+        # publishes by itself, no owner approval
+        "review_script": True,
         # owner 2026-12-23: the channel becomes ARABIC ("حكاوي تاريخ"): Arab tales and the Prophet's battles, VoiceTut (Mohammed)
         "language": "ar",
         # the day the niche changed: topic discovery learns only from videos published since then
