@@ -357,9 +357,10 @@ PROFILES = {
         # Shorts with no long lesson (Shorts packs): the same subscribe line (owner 2026-12-22)
         "solo_cta": 'subscribe, ending with exactly: "Subscribe and become a fluent English speaker."',
         # owner 2026-12-23: more quiz Shorts. Most Shorts are quizzes (every 3rd is a normal mini-lesson for variety)
-        "short_quiz": "ask the viewer one question about an everyday English expression or word (what it means, or "
-                      "which sentence is correct) with three choices A, B and C, tell them to pause and comment their "
-                      "answer, then reveal the right answer and why with one more example, then the closing line",
+        "short_quiz": "three quick questions about everyday English expressions or words (what it means, or which "
+                      "sentence is correct), each with two short choices A and B and a one-second pause, the answer "
+                      "revealed right after each; then say exactly: \"Write in the comments how many you got right "
+                      "out of 3.\" and then the closing line",
         "short_quiz_skip_every": 3,
         # rotated by planner.pick_format so no two videos in a row share a shape
         "formats": {
@@ -371,8 +372,9 @@ PROFILES = {
             # owner 2026-12-23: expressions quiz; viewers comment how many they got right
             "expressions_quiz": "a quiz on 8-10 everyday English expressions: for each, show it in a sentence, ask what "
                                 "it means with three choices (A, B, C), tell the viewer to pause and answer, then reveal "
-                                "the right answer with two more examples; recap all of them at the end and ask viewers "
-                                "to write in the comments how many they got right",
+                                "the right answer with two more examples; recap all of them at the end, then say exactly: "
+                                "\"Write in the comments how many you got right out of 10.\" (use the real number of "
+                                "questions) before the closing line",
         },
         "playlists": ["Everyday English Phrases", "Common English Mistakes", "English Grammar Made Simple",
                       "Phrasal Verbs & Idioms", "English for Real Life", "Vocabulary Builder"],
