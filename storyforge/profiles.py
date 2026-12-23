@@ -283,6 +283,8 @@ PROFILES = {
         "quick_shorts": True,
         "hook_example": "Stop saying 'very good'. Say this instead.",
         "short_cta": 'watch the full lesson and subscribe, ending with exactly: "Full lesson on the channel. Subscribe and become a fluent English speaker."',
+        # Shorts with no long lesson (Shorts packs): the same subscribe line (owner 2026-12-22)
+        "solo_cta": 'subscribe, ending with exactly: "Subscribe and become a fluent English speaker."',
         # rotated by planner.pick_format so no two videos in a row share a shape
         "formats": {
             "phrases": "10-15 useful words or phrases on one theme, each with meaning and two example sentences",

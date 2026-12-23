@@ -278,6 +278,14 @@ SCENES: {json.dumps(flat, ensure_ascii=False)}"""
 
 
 # ---------------------------------------------------------------- step 5: Shorts
+def _short_min_words(job):
+    return 40 if lang.is_ar(job) else 70  # the same minimum finalize() uses
+
+
+def _short_ok(job, sh):
+    return isinstance(sh, dict) and sum(_words(x.get("text")) for x in sh.get("scenes", []) if isinstance(x, dict)) >= _short_min_words(job)
+
+
 def short(job, plan, k):
     idea = plan["shorts_ideas"][k]
     others = [s.get("angle") for j, s in enumerate(plan["shorts_ideas"]) if j != k]
@@ -288,7 +296,8 @@ def short(job, plan, k):
         context = f"Long-video scenes: {json.dumps(index, ensure_ascii=False)[:9000]}"
     else:  # Shorts-only job: no long video to point to
         about = f'about: {job["topic"]}'
-        ending = 'want more (a question, or "Follow for more stories like this.")'
+        ending = (profiles.get(job["profile"]).get("solo_cta")
+                  or 'want more (a question, or "Follow for more stories like this.")')
         context = f"RESEARCH NOTES (use only these facts and numbers):\n{plan.get('research_text', '')[:7000]}"
     quick = profiles.get(job["profile"]).get("quick_shorts")
     secs, words, nsc = ("32-42", "80-100", "8-11") if quick else ("35-55", "90-125", "9-13")
@@ -312,6 +321,14 @@ Return JSON: {{"angle": "...", "scenes": [{{"text": "...", "scripture": "", "int
 "beat": "hook|build|twist|end", "emphasis": ["1-2 key words"]}}],
 "yt": {{"titles": ["3 different honest curiosity titles under 60 characters"], "best": 0, "hook_line": "one-line teaser", "screen_hook": "3-7 word headline for the first 3 seconds", "hashtags": ["#Shorts", "3-5 relevant"]}}}}"""
     raw = llm.generate_json(prompt, system=_system(job), temperature=0.9)
+    lo = _short_min_words(job)
+    got = sum(_words(x.get("text")) for x in _obj(raw, "scenes") if isinstance(x, dict))
+    if got < lo:  # the model often writes too little; a Short under the minimum is skipped, so ask once more
+        raw2 = llm.generate_json(prompt + f"\nYour previous draft had only {got} words. Write at least {lo + 10} words "
+                                 f"(count them), keeping every rule above.", system=_system(job), temperature=0.8)
+        got2 = sum(_words(x.get("text")) for x in _obj(raw2, "scenes") if isinstance(x, dict))
+        if got2 > got:
+            raw = raw2
     out = _obj(raw)
     out["scenes"] = [x for x in _obj(raw, "scenes") if isinstance(x, dict)]
     for x in out["scenes"]:
@@ -390,7 +407,9 @@ def make_plan(job, save_step):
     plan["review"] = steps["review"]["result"]
     for k in range(job["shorts"]):
         key = f"short_{k}"
-        if key not in steps:
+        if key not in steps or (not _short_ok(job, steps[key]) and f"{key}_r" not in steps):
+            if key in steps:
+                save_step(f"{key}_r", True)  # a saved Short that is too short: write it again, once
             save_step(key, short(job, plan, k))
     plan["shorts"] = [steps[f"short_{k}"] for k in range(job["shorts"])]
     if "metadata" not in steps:
@@ -420,7 +439,9 @@ Return JSON: {{"title": "series title", "characters": [{{"id": "lowercase_id", "
             "research_text": brief.get("text", "")}
     for k in range(job["shorts"]):
         key = f"short_{k}"
-        if key not in steps:
+        if key not in steps or (not _short_ok(job, steps[key]) and f"{key}_r" not in steps):
+            if key in steps:
+                save_step(f"{key}_r", True)  # a saved Short that is too short: write it again, once
             save_step(key, short(job, plan, k))
     plan["shorts"] = [steps[f"short_{k}"] for k in range(job["shorts"])]
     plan["yt"] = {"title": plan["title"], "description_intro": "", "hashtags": [], "tags": []}
