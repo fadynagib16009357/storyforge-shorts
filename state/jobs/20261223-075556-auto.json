@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T07:55:56+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Recording the narration",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 5",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -32,16 +32,26 @@
   "[2026-12-23T07:56:16+00:00] topic chosen automatically: Stop Saying 'I Think': 5 Better Ways to Express Your Opinion",
   "[2026-12-23T07:57:38+00:00] Short 3 skipped: 68 words / 9 scenes",
   "[2026-12-23T07:57:38+00:00] plan ready: 'Stop Saying 'I Think': 5 Better Ways to Express Your Opinion', 0 chapters, 0 scenes, 0 words, 5 Shorts",
-  "[2026-12-23T07:58:31+00:00] 23 images ready"
+  "[2026-12-23T07:58:31+00:00] 23 images ready",
+  "[2026-12-23T08:02:51+00:00] Short 1 rendered: 33.8s — Stop Saying 'I Think' For Better English"
  ],
  "assets": {
-  "shorts": [],
-  "work": "926632687"
+  "shorts": [
+   {
+    "file": "20261223-075556-auto-short1.mp4",
+    "asset": "926650398",
+    "sha256": "0808bd2772f65e4c29a9b5643fb71badc8726361c64d5327e8bd901e46a6dd5b",
+    "n": 1,
+    "duration": 33.8,
+    "title": "Stop Saying 'I Think' For Better English"
+   }
+  ],
+  "work": "926633330"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T07:58:35+00:00",
+ "updated": "2026-12-23T08:02:51+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Stop Saying 'I Think': 5 Better Ways to Express Your Opinion",
@@ -931,5 +941,6 @@
   "language": "en",
   "scripture_tag": "WEB",
   "img_map": []
- }
+ },
+ "tts_engine": "chatterbox"
 }
