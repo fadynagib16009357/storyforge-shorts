@@ -73,7 +73,10 @@ ARAB_HISTORY_SEEDS = [
     "البتراء مدينة الأنباط المنحوتة في الصخر", "الملكة زنوبيا وتحدي روما", "الخوارزمي وولادة علم الجبر",
     "ابن الهيثم ولغز الضوء", "شجرة الدر المرأة التي حكمت مصر", "قرطبة أعظم مدن أوروبا في القرن العاشر",
     "مكتبة الإسكندرية بين الحقيقة والأسطورة", "سد مأرب وانهيار مملكة سبأ", "معركة عين جالوت ووقف زحف المغول",
-    # owner 2026-12-23 (later): "حكايات العرب" (Arab tales) instead of the Prophet's battles
+    # owner 2026-12-23 (final): the Prophet's battles mixed with Arab tales
+    "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية", "غزوة أحد ودرس الرماة على الجبل",
+    "غزوة الخندق: الحفرة التي أوقفت عشرة آلاف مقاتل", "صلح الحديبية: الاتفاق الذي بدا هزيمة وكان فتحًا",
+    "فتح مكة دون قتال", "الهجرة إلى المدينة: الرحلة التي بدأ بها التاريخ الهجري",
     "عنترة بن شداد: من عبد إلى فارس العرب", "حاتم الطائي أكرم العرب", "حرب البسوس: أربعون عامًا بسبب ناقة",
     "داحس والغبراء: الحرب التي بدأت بسباق خيل", "زرقاء اليمامة التي رأت الجيش من مسيرة ثلاثة أيام",
     "امرؤ القيس الملك الضليل", "الزير سالم وثأر كليب",
@@ -90,7 +93,8 @@ BRIEFS = {
                         "kingdoms, Umayyad Damascus, Abbasid Baghdad, Fatimid and Mamluk Cairo, Al-Andalus, famous Arab "
                         "scientists, travellers, rulers and poets, famous Arab tales "
                         "and legends (heroes, poets and tribes of old Arabia: Antarah, Hatim al-Tai, the Basus war, Dahis "
-                        "and al-Ghabra, Zarqa al-Yamama, Imru al-Qais), never the Prophet's life or battles, lost cities, mysteries and turning points, with a "
+                        "and al-Ghabra, Zarqa al-Yamama, Imru al-Qais), mixed with the battles of the Prophet (Hijra, Badr, Uhud, the Trench, Hudaybiyya, the conquest of "
+                        "Mecca; alternate between the two kinds), lost cities, mysteries and turning points, with a "
                         "surprising angle. Factual, well documented (on Wikipedia), evergreen; respectful and neutral on "
                         "religion and sects; nothing from the last 30 years, no conspiracy theories or gore",
                         ARAB_HISTORY_SEEDS),
