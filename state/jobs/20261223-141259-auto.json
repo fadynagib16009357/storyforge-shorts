@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T14:12:59+00:00",
  "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [
   {
@@ -39,10 +39,21 @@
   "[2026-12-23T19:07:34+00:00] plan ready: 'Make vs Do: 14 Common Verbs You Are Mixing Up', 5 chapters, 70 scenes, 1237 words, 2 Shorts",
   "[2026-12-23T19:09:46+00:00] 69 images ready",
   "[2026-12-23T19:29:22+00:00] narration: 7.8 min at speed 1.00, 1237 timed words, voice en-US-AndrewNeural (chatterbox)",
-  "[2026-12-23T19:36:04+00:00] long video rendered in 357s: 1920x1080, 7.8 min"
+  "[2026-12-23T19:36:04+00:00] long video rendered in 357s: 1920x1080, 7.8 min",
+  "[2026-12-23T19:36:38+00:00] thumbnail ready",
+  "[2026-12-23T19:39:21+00:00] Short 1 rendered: 38.3s — Can You Pass This Make vs Do Quiz?"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261223-141259-auto-short1.mp4",
+    "asset": "930049865",
+    "sha256": "d6ca190663e86d8300eca92b1a5765e401861fbc57edca5264b12f59d1b6d066",
+    "n": 1,
+    "duration": 38.3,
+    "title": "Can You Pass This Make vs Do Quiz?"
+   }
+  ],
   "work": "930035759",
   "long": {
    "file": "20261223-141259-auto-long.mp4",
@@ -54,7 +65,7 @@
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T19:36:36+00:00",
+ "updated": "2026-12-23T19:39:21+00:00",
  "topic_auto": true,
  "plan": {
   "title": "Make vs Do: Stop Mixing Up These 14 English Verbs",
@@ -1532,5 +1543,6 @@
    397.8,
    "Quiz and Summary"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261223-141259-auto/thumb.jpg"
 }
