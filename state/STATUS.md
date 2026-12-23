@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-23T02:47:02+00:00
+Updated: 2026-12-23T02:50:00+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **Stop Making These 10 Common English Grammar Mistakes** — waiting · verify · 97% — YouTube is still processing 3 video(s)
+- **Stop Making These 10 Common English Grammar Mistakes** — done · done · 100% — Finished — see the related-video step for each Short
 - **How the gym changes your brain: 5 changes (owner pick 2026-12-23)** — waiting · publish · 90% — 2 Shorts already published today; the next one goes out Thu 14:00 UTC
 - **5 mistakes that quietly stop your gym progress (owner pick 2026-12-23)** — done · done · 100% — Finished — see the related-video step for each Short
 - **Stop Saying 'Very': 10 Advanced Alternatives for Daily Conversation** — done · done · 100% — Finished
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-23T02:47:02+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-23T02:50:00+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
