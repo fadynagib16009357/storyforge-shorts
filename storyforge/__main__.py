@@ -40,6 +40,7 @@ def plan():
     if out:
         with open(out, "a") as f:
             f.write(f"work={'true' if reasons else 'false'}\n")
+            f.write(f"arabic={'true' if jobs.needs_voicetut() else 'false'}\n")
     print("work:", ", ".join(reasons) or "none (paused or queue full)")
 
 

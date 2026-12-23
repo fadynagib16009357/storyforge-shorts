@@ -66,6 +66,15 @@ WHISPER_MODEL = env("WHISPER_MODEL", "base")  # tiny / base / small: bigger hear
 CHATTERBOX = env_bool("CHATTERBOX", True)
 CHATTERBOX_PYTHON = env("CHATTERBOX_PYTHON", os.path.expanduser("~/.cache/sf-chatterbox/bin/python"))
 CHATTERBOX_MAX_RTF = float(env("CHATTERBOX_MAX_RTF") or 0)
+# VoiceTut-TTS (Apache-2.0, free, CPU): Egyptian Arabic narration for every "ar-VoiceTut-<speaker>" voice. Like
+# Chatterbox it has its own Python environment (the workflow builds it, only when an Arabic job is waiting) and no speed
+# limit; if it can't run, the video uses the normal Arabic voice. Measured on
+# a GitHub runner: about 32 s of work per second of speech at 32 steps, so the default is 16 (about twice as fast).
+VOICETUT = env_bool("VOICETUT", True)
+VOICETUT_HOME = env("VOICETUT_HOME", os.path.expanduser("~/.cache/sf-voicetut"))
+VOICETUT_PYTHON = env("VOICETUT_PYTHON", os.path.join(VOICETUT_HOME, "bin", "python"))
+VOICETUT_STEPS = env_int("VOICETUT_STEPS", 16)
+VOICETUT_SKIPPED = env_bool("VOICETUT_SKIPPED")  # this run did not install it (no Arabic job was waiting at the start)
 GEMINI_MODEL = env("GEMINI_MODEL")  # optional; auto-picks the newest Flash model
 FAL_KEY = env("FAL_KEY")  # fal.ai: new mascot pictures (paid, prepaid balance; see storyforge/mascot.py)
 MASCOT_MAX_USD_PER_VIDEO = float(env("MASCOT_MAX_USD_PER_VIDEO") or 2)

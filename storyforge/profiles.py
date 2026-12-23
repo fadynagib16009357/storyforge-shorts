@@ -4,6 +4,7 @@ Add a new niche by adding an entry here; nothing else is hard-coded to a niche.
 mood -> keys of audio.MOODS / render.GRADES (mystery, horror, emotional, psychological, scifi, lesson).
 YouTube categories: 22 People & Blogs, 24 Entertainment, 27 Education, 28 Science & Technology.
 """
+from . import lang
 
 COMMON_RULES = """- Write original narration in your own words. Never copy text from books, articles, films or other videos.
 - Plain, vivid spoken English for listening: short sentences, concrete details, no filler, no generic AI phrases
@@ -375,6 +376,8 @@ VOICES = {
     "ar-SA-HamedNeural": "حامد · Arabic male (Saudi)",
     "en-US-AndrewNeural": "Andrew · American male, natural (Edge)",
 }
+VOICES.update({f"ar-VoiceTut-{n}": f"{n} · Egyptian male (VoiceTut)" for n in lang.VOICETUT_MALE})
+VOICES.update({f"ar-VoiceTut-{n}": f"{n} · Egyptian female (VoiceTut)" for n in lang.VOICETUT_FEMALE})
 LANGUAGES = {"en-US": "English (US)", "en-GB": "English (UK)", "ar": "العربية (Arabic)"}
 
 

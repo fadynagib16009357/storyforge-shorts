@@ -131,8 +131,23 @@ jobs:
             ~/.cache/sf-chatterbox/bin/pip install -q -r requirements-chatterbox.txt
           fi
 
+      - name: Cache VoiceTut voice (Arabic)
+        if: steps.plan.outputs.arabic == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/sf-voicetut
+          key: sf-voicetut-${{ runner.os }}-${{ hashFiles('requirements-voicetut.txt', 'tools/install_voicetut.sh') }}
+
+      - name: Install VoiceTut voice (Arabic jobs only; the app uses the normal Arabic voice if this fails)
+        if: steps.plan.outputs.arabic == 'true'
+        continue-on-error: true
+        run: bash tools/install_voicetut.sh
+
       - name: Produce and publish
         if: steps.plan.outputs.work == 'true'
+        env:
+          VOICETUT_SKIPPED: ${{ steps.plan.outputs.arabic != 'true' }}
+          VOICETUT_STEPS: ${{ vars.VOICETUT_STEPS }}
         run: python -m storyforge run --budget 45
 
       - name: Save progress

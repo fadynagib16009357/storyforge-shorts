@@ -33,6 +33,7 @@ Everything below is free. Nothing in this system will spend money.
 | Wikipedia, bible-api.com | Research facts; exact World English Bible text | Free public APIs |
 | Cloudflare Workers AI | Scene images (FLUX.1 schnell, commercial use OK) | 10,000 neurons/day ≈ 150–175 images ≈ 12–14 videos/day; resets 00:00 UTC |
 | Kokoro-82M | Narration (Apache-2.0) | Runs locally on the runner |
+| VoiceTut-TTS | Arabic narration, Egyptian voices (Apache-2.0) | Runs locally on the runner; installed only when an Arabic job is waiting. Slow on CPU, so a long video continues over several runs. Repo variable `VOICETUT_STEPS=32` sounds slightly cleaner but takes twice as long |
 | YouTube Data API | Uploads + analytics | ~100 uploads/day bucket + 10,000 units/day |
 
 On the Gemini free tier, Google may use your prompts to improve its products. Scripts are fiction, so

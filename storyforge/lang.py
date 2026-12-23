@@ -5,7 +5,12 @@ translation, the subtitle font and every viewer-facing string (labels, descripti
 """
 from . import config
 
-AR_VOICE = "ar-EG-ShakirNeural"  # Microsoft Edge neural voice (Egyptian male), reads Modern Standard Arabic well
+VOICETUT_MALE = ("Mohammed", "Ahmed", "Ali", "Hassan", "Karim", "Mahmoud", "Mostafa", "Ramy", "Shaker", "Tareq", "Yehia",
+                 "Youssef")
+VOICETUT_FEMALE = ("Yasmin", "Hadeer", "Hanan", "Mariam", "Rana", "Sarah", "Yara")
+AR_VOICE = "ar-VoiceTut-Mohammed"  # owner 2026-12-23: VoiceTut-TTS (free, Egyptian) voices the Arabic videos
+AR_FALLBACK_MALE = "ar-EG-ShakirNeural"  # Microsoft neural voices, used when VoiceTut can't run
+AR_FALLBACK_FEMALE = "ar-EG-SalmaNeural"
 AR_FONT = "Noto Sans Arabic"
 
 AR_RULE = """LANGUAGE: write every viewer-facing text in Modern Standard Arabic (فصحى) with full, correct grammar:
@@ -13,6 +18,18 @@ narration "text", "intro", titles, hook lines, screen hooks, thumbnail text, cha
 pinned comments and hashtags (plus #Shorts). Use the familiar Arabic names (يوسف، داود، موسى، إبراهيم، مصر).
 Keep JSON keys, "visual" descriptions, "camera", "sfx", "delivery", "beat" values and "scripture" references in English
 (for example "Genesis 37:3"). Write numbers as words when they are read aloud. No English words inside Arabic narration."""
+
+
+def voicetut_speaker(voice):
+    """"ar-VoiceTut-Yasmin" -> "Yasmin"; None for any other voice."""
+    return voice.split("-", 2)[2] if str(voice).startswith("ar-VoiceTut-") else None
+
+
+def fallback_voice(voice):
+    """The normal Arabic voice (same gender) for a VoiceTut voice; other voices are returned as they are."""
+    sp = voicetut_speaker(voice)
+    return voice if sp is None else AR_FALLBACK_FEMALE if sp in VOICETUT_FEMALE else AR_FALLBACK_MALE
+
 
 STRINGS = {
     "en": {

@@ -169,6 +169,8 @@ def clean_options(opts):
     o["voice"] = o["voice"] if o["voice"] in profiles.VOICES else ""
     if lang.is_ar(o["language"]):  # Arabic: an Arabic voice, and no hand-written (English) seed plans
         o["voice"] = o["voice"] if o["voice"].startswith("ar-") else lang.AR_VOICE
+        if not config.VOICETUT:
+            o["voice"] = lang.fallback_voice(o["voice"])
         o["use_seed"] = False
     elif o["voice"].startswith("ar-"):
         o["voice"] = ""
@@ -201,7 +203,9 @@ def create(opts):
            "assets": {"shorts": []}, "youtube": {"shorts": []}}
     if lang.is_ar(o["language"]):
         # Edge TTS is unreachable from GitHub's runners: Azure (Egyptian Shakir) when its key is set, else Google, else Piper
-        job["tts_engine"] = ("azure" if config.AZURE_SPEECH_KEY else
+        # owner 2026-12-23: VoiceTut-TTS (free, runs on the runner) comes first
+        job["tts_engine"] = ("voicetut" if lang.voicetut_speaker(o["voice"]) else
+                             "azure" if config.AZURE_SPEECH_KEY else
                              "gcloud" if config.GOOGLE_TTS_API_KEY else "piper")
     log(job, f"job created for {o['channel']}: {o['topic']} ({o['profile']}, "
              f"{o['long_minutes'] or 'no'} long min, {o['shorts']} Shorts, publish={o['publish']})")
@@ -1037,6 +1041,12 @@ def _chan(job, key, default=None):
 def _voice_engine(job, story, deadline):
     """Pick the narration engine for this job: a cloud fallback the job already switched to, or Chatterbox for a
     channel whose "tts_engine" is "chatterbox" (English only; a job that already fell back keeps its normal voice)."""
+    if lang.voicetut_speaker(story.get("voice")):
+        if config.VOICETUT and job.get("tts_engine") in (None, "", "voicetut"):
+            story["engine"] = "voicetut"
+            story["_cbx"] = {"cache_dir": str(work_dir(job) / "tts_cache"), "deadline": deadline}
+            return
+        story["voice"] = lang.fallback_voice(story["voice"])  # switched off, or this job already fell back
     if job.get("tts_engine") in ("piper", "gcloud", "azure") and not story["edge_only"]:
         story["engine"] = job["tts_engine"]
     elif (_chan(job, "tts_engine") == "chatterbox" and config.CHATTERBOX and not lang.is_ar(job)
@@ -1061,8 +1071,8 @@ def _narrate_fit(story, lo, hi, target, max_speed=1.15):
             raise QuotaExhausted("Edge voice", in_hours(1), str(e)[:200])
         if nar.get("engine") in ("piper", "gcloud") and story.get("engine") != nar["engine"]:
             story["engine"] = nar["engine"]  # a cloud voice failed: keep the voice that worked for the next attempt
-        if story.get("engine") == "chatterbox" and nar.get("engine") != "chatterbox":
-            story["engine"] = nar["engine"]  # Chatterbox failed: the rest of this job keeps the normal voice
+        if story.get("engine") in ("chatterbox", "voicetut") and nar.get("engine") != story["engine"]:
+            story["engine"] = nar["engine"]  # Chatterbox or VoiceTut failed: the rest of this job keeps the normal voice
         total = nar["duration"] + 1.6
         if total > hi and speed < max_speed:
             speed = min(max_speed, speed * total / target)
@@ -1101,7 +1111,7 @@ def stage_narrate(job, deadline):
         "sr": nar["sr"], "scenes": nar["scenes"], "words": nar["words"], "duration": nar["duration"],
         "total": total, "speed": speed, "words_expected": words_expected}))
     job["tts_engine"] = nar.get("engine", "")
-    log(job, f"narration: {total / 60:.1f} min at speed {speed:.2f}, {len(nar['words'])} timed words, voice {plan['voice']} ({nar.get('engine')})")
+    log(job, f"narration: {total / 60:.1f} min at speed {speed:.2f}, {len(nar['words'])} timed words, voice {story['voice']} ({nar.get('engine')})")
 
 
 def chapter_marks(job, timing):
@@ -1231,6 +1241,8 @@ def stage_shorts(job, deadline):
             nar, total, _speed = _narrate_fit(story, config.SHORT_MIN_SECONDS + 3, lmax - 2, min(lmax - 5, 52.0), max_speed)
             if nar.get("engine") in ("piper", "gcloud") and story.get("engine") != nar["engine"]:
                 job["tts_engine"] = story["engine"] = nar["engine"]  # keep every Short of this job on the same voice
+            if job.get("tts_engine") == "voicetut" and nar.get("engine") != "voicetut":
+                job["tts_engine"] = nar["engine"]  # VoiceTut failed: its other Shorts keep the voice that worked
             if nar.get("engine") and not job.get("tts_engine"):
                 job["tts_engine"] = nar["engine"]  # Shorts-only job: its other Shorts use the same voice
             if total <= lmax - 0.3:
@@ -1665,6 +1677,20 @@ def has_work():
         if j["status"] == "waiting" and j.get("retry_after") and state.parse(j["retry_after"]) > state.now():
             continue
         return True
+    return False
+
+
+def needs_voicetut():
+    """True when a waiting job or request is Arabic: only then does the workflow install the VoiceTut voice."""
+    if not config.VOICETUT:
+        return False
+    before = ("plan", "images", "narrate", "render_long", "thumbnail", "shorts")
+    if any(lang.is_ar(j.get("language")) and j.get("stage") in before for j in active_jobs()):
+        return True
+    for d, pattern in (("requests", "*.json"), ("scripts/queue", "*/*.json")):
+        for p in (config.STATE_DIR / d).glob(pattern):
+            if re.search(r'"language"\s*:\s*"ar"', p.read_text(encoding="utf-8").replace('\\"', '"')):
+                return True
     return False
 
 
