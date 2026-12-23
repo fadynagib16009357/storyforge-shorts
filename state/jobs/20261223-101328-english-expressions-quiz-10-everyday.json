@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T10:13:28+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
@@ -29,16 +29,17 @@
   "[2026-12-23T10:13:28+00:00] job created for bible-chronicles: English Expressions Quiz: 10 everyday English expressions. For each one, show the expression in a sentence, ask the viewer what it means with 3 choices (A, B, C (english_lessons, 10 long min, 2 Shorts, publish=public)",
   "[2026-12-23T10:43:34+00:00] plan ready: 'English Expressions Quiz: 10 Everyday Phrases', 7 chapters, 75 scenes, 1310 words, 2 Shorts",
   "[2026-12-23T10:45:34+00:00] 64 images ready",
-  "[2026-12-23T11:00:11+00:00] restored saved work files from the previous run"
+  "[2026-12-23T11:00:11+00:00] restored saved work files from the previous run",
+  "[2026-12-23T11:14:38+00:00] narration: 7.6 min at speed 1.00, 1310 timed words, voice en-US-AndrewNeural (chatterbox)"
  ],
  "assets": {
   "shorts": [],
-  "work": "927470914"
+  "work": "927560525"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T11:00:11+00:00",
+ "updated": "2026-12-23T11:14:44+00:00",
  "plan": {
   "title": "English Expressions Quiz: 10 Everyday Phrases",
   "logline": "Test your English with ten real-life expressions and learn how to use them naturally like a native speaker.",
@@ -1427,5 +1428,6 @@
    72,
    74
   ]
- }
+ },
+ "tts_engine": "chatterbox"
 }
