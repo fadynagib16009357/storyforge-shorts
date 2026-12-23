@@ -19,25 +19,26 @@
  "also_upload": "",
  "created": "2026-12-23T12:20:03+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Recording the narration",
+ "stage": "render_long",
+ "progress": 55,
+ "detail": "Rendering the long video",
  "attempts": {},
  "errors": [],
  "warnings": [],
  "log": [
   "[2026-12-23T12:20:03+00:00] job created for bible-chronicles: What Is Your English Level? A1, A2, B1, B2 or C1 - Take This Quick Test. 15 questions in 5 rounds that get harder (A1, A2, B1, B2, C1). At the end: If you got 0 (english_lessons, 10 long min, 2 Shorts, publish=public)",
   "[2026-12-23T16:27:20+00:00] plan ready: 'What is your English level? A1 to C1 quick test', 8 chapters, 80 scenes, 1283 words, 2 Shorts",
-  "[2026-12-23T16:31:37+00:00] 71 images ready"
+  "[2026-12-23T16:31:37+00:00] 71 images ready",
+  "[2026-12-23T16:52:06+00:00] narration: 8.2 min at speed 1.00, 1283 timed words, voice en-US-AndrewNeural (chatterbox)"
  ],
  "assets": {
   "shorts": [],
-  "work": "929129097"
+  "work": "929233758"
  },
  "youtube": {
   "shorts": []
  },
- "updated": "2026-12-23T16:31:42+00:00",
+ "updated": "2026-12-23T16:52:59+00:00",
  "plan": {
   "title": "What Is Your English Level? A1 to C1 Quick Test",
   "logline": "Test your English level across five difficulty rounds and discover your true CEFR grade from A1 to C1.",
@@ -1594,5 +1595,6 @@
    77,
    79
   ]
- }
+ },
+ "tts_engine": "chatterbox"
 }
