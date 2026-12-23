@@ -18,13 +18,16 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 3 video(s)",
  "attempts": {},
  "errors": [],
- "warnings": [],
+ "warnings": [
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/782BT-sZ1Ik/edit → 'Related video' → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress” (https://youtu.be/ZF4E_YRGsfI) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/shUxz8cyZws/edit → 'Related video' → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress” (https://youtu.be/ZF4E_YRGsfI) → Save."
+ ],
  "log": [
   "[2026-12-22T23:01:34+00:00] job created for body-decoded: 5 mistakes that quietly stop your gym progress (owner pick 2026-12-23) (fitness, 4 long min, 2 Shorts, publish=auto)",
   "[2026-12-23T00:04:40+00:00] using the hand-written production plan 'THESE 5 Gym Mistakes Quietly Stop Your Progress' (seed)",
@@ -35,7 +38,13 @@
   "[2026-12-23T00:26:33+00:00] long video rendered in 483s: 1920x1080, 3.5 min",
   "[2026-12-23T00:26:40+00:00] thumbnail ready",
   "[2026-12-23T00:30:40+00:00] Short 1 rendered: 41.0s — ❌✅ You're Doing Squats Wrong. Do This Instead",
-  "[2026-12-23T00:35:07+00:00] Short 2 rendered: 41.1s — Nobody Talks About This: You Don't Need to Train to Failure"
+  "[2026-12-23T00:35:07+00:00] Short 2 rendered: 41.1s — Nobody Talks About This: You Don't Need to Train to Failure",
+  "[2026-12-23T00:35:14+00:00] quality checks passed",
+  "[2026-12-23T00:35:17+00:00] long video uploaded: https://youtu.be/ZF4E_YRGsfI (public)",
+  "[2026-12-23T00:35:24+00:00] Short 1 uploaded: https://youtube.com/shorts/782BT-sZ1Ik (public). Related video: manual_required",
+  "[2026-12-23T00:35:24+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/782BT-sZ1Ik/edit → 'Related video' → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress” (https://youtu.be/ZF4E_YRGsfI) → Save.",
+  "[2026-12-23T00:35:27+00:00] Short 2 uploaded: https://youtube.com/shorts/shUxz8cyZws (public). Related video: manual_required",
+  "[2026-12-23T00:35:27+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/shUxz8cyZws/edit → 'Related video' → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress” (https://youtu.be/ZF4E_YRGsfI) → Save."
  ],
  "assets": {
   "shorts": [
@@ -56,7 +65,7 @@
     "title": "Nobody Talks About This: You Don't Need to Train to Failure"
    }
   ],
-  "work": "924773960",
+  "work": "924808368",
   "long": {
    "file": "20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy-long.mp4",
    "asset": "924773137",
@@ -65,9 +74,66 @@
   }
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "782BT-sZ1Ik",
+    "url": "https://youtube.com/shorts/782BT-sZ1Ik",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T00:35:23+00:00",
+    "title": "❌✅ You're Doing Squats Wrong. Do This Instead",
+    "related": {
+     "status": "manual_required",
+     "short_id": "782BT-sZ1Ik",
+     "long_id": "ZF4E_YRGsfI",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/782BT-sZ1Ik/edit → 'Related video' → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress” (https://youtu.be/ZF4E_YRGsfI) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgxAOZEkKE90Le4aM0p4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   },
+   {
+    "n": 2,
+    "video_id": "shUxz8cyZws",
+    "url": "https://youtube.com/shorts/shUxz8cyZws",
+    "privacy": "public",
+    "uploaded_at": "2026-12-23T00:35:27+00:00",
+    "title": "Nobody Talks About This: You Don't Need to Train to Failure",
+    "related": {
+     "status": "manual_required",
+     "short_id": "shUxz8cyZws",
+     "long_id": "ZF4E_YRGsfI",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/shUxz8cyZws/edit → 'Related video' → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress” (https://youtu.be/ZF4E_YRGsfI) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Myths Busted",
+    "comment_id": "UgxdBbixEhI0gXPqJIF4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
+   }
+  ],
+  "long": {
+   "video_id": "ZF4E_YRGsfI",
+   "url": "https://youtu.be/ZF4E_YRGsfI",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-23T00:35:17+00:00",
+   "thumbnail": "set",
+   "playlist": "Myths Busted",
+   "comment_id": "Ugyrgua-cWPTg76qRcp4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
- "updated": "2026-12-23T00:35:07+00:00",
+ "updated": "2026-12-23T00:35:28+00:00",
  "plan": {
   "title": "THESE 5 Gym Mistakes Quietly Stop Your Progress",
   "logline": "Two guys, same gym, same hours, a year later only one has changed. Five quiet mistakes that stall progress and how to fix each.",
@@ -1101,5 +1167,69 @@
    "The guy who changed"
   ]
  ],
- "thumb_path": "state/jobs/20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy/thumb.jpg"
+ "thumb_path": "state/jobs/20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-23T00:35:14+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy-long.mp4",
+   "title": "THESE 5 Gym Mistakes Quietly Stop Your Progress",
+   "description": "Two people train in the same gym for a year and only one changes. Five quiet mistakes that stall progress, and the fix for each: never adding weight, half reps, not writing anything down, taking every set to total failure, and skipping cardio out of fear. Results depend on the person. Educational only, not medical advice. Visuals and voice are AI-generated.\n\nChapters\n00:00 Same gym, different results\n00:16 Mistake 1: The same weights every week\n00:59 Mistake 2: Half reps\n01:29 Mistake 3: Writing nothing down\n01:54 Mistake 4: Every set to total failure\n02:25 Mistake 5: Being scared of cardio\n02:54 The guy who changed\n\nSources\n• ACSM position stand 2009: Progression models in resistance training for healthy adults — https://pubmed.ncbi.nlm.nih.gov/19204579/\n• Schoenfeld & Grgic 2020: Effects of range of motion on muscle development (SAGE Open Medicine) — https://pmc.ncbi.nlm.nih.gov/articles/PMC6977096\n• Refalo et al. 2023: Proximity-to-failure and muscle hypertrophy, meta-analysis (Sports Medicine) — https://pmc.ncbi.nlm.nih.gov/articles/PMC9935748\n• Lundberg et al. 2022: Concurrent aerobic and strength training and muscle fiber hypertrophy (Sports Medicine) — https://pmc.ncbi.nlm.nih.gov/articles/PMC9474354\n• Chen et al.: Concurrent training types, lower limb strength and hypertrophy, network meta-analysis (J Exerc Sci Fit) — https://pmc.ncbi.nlm.nih.gov/articles/PMC10767279\n\nAbout this video: narration and images are AI-generated (text-to-speech, FLUX image model); the script was written with AI assistance and checked against the sources above. Music is original.\n\nSubscribe to build your body.\n\n#gymtips #musclegrowth #fitness",
+   "tags": "gym mistakes, why am i not making gains, progressive overload, full range of motion, training to failure, cardio and muscle growth, beginner gym tips, how to build muscle, workout mistakes, fitness, workout, human body, exercise science, muscle, anatomy, health",
+   "thumbnail": "state/jobs/20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy/thumb.jpg",
+   "titles": [
+    "THESE 5 Gym Mistakes Quietly Stop Your Progress",
+    "Same Gym, No Results? 5 Mistakes Holding You Back",
+    "Why You're Not Making Gains: 5 Mistakes (Backed by Science)"
+   ],
+   "pinned_comment": "Which of the five mistakes were you making: same weights, half reps, no notes, failure every set, or no cardio? Tell us below.",
+   "playlist": "Myths Busted"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy-short1.mp4",
+    "title": "❌✅ You're Doing Squats Wrong. Do This Instead",
+    "description": "You're doing squats wrong. Do this instead.\n\n▶ Full video: THESE 5 Gym Mistakes Quietly Stop Your Progress\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #squats #legday",
+    "titles": [
+     "❌✅ You're Doing Squats Wrong. Do This Instead",
+     "❌✅ Half Squats Are Stealing Your Leg Gains",
+     "Why Your Legs Aren't Growing?"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress”."
+   },
+   {
+    "n": 2,
+    "file": "20261222-230134-bo-5-mistakes-that-quietly-stop-your-gy-short2.mp4",
+    "title": "Nobody Talks About This: You Don't Need to Train to Failure",
+    "description": "Your last rep doesn't have to destroy you.\n\n▶ Full video: THESE 5 Gym Mistakes Quietly Stop Your Progress\nhttps://youtu.be/LONG_VIDEO_ID\n(Tap the related video link on this Short, or find it on our channel.)\n\nAI-generated narration and images. Original music.\n\nGo watch the whole video, and subscribe to build your body.\n\n#Shorts #gymtips #musclegrowth",
+    "titles": [
+     "Nobody Talks About This: You Don't Need to Train to Failure",
+     "Training to Failure Every Set? Read This",
+     "Your Last Rep Doesn't Have to Destroy You"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “THESE 5 Gym Mistakes Quietly Stop Your Progress”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
