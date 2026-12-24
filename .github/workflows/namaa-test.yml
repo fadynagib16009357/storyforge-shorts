@@ -1,0 +1,37 @@
+name: NAMAA voice test
+# Owner 2026-12-24: try NAMAA-Egyptian-TTS for قهوة الحكاوي. Speaks a few lines and keeps the audio as an artifact.
+# Publishes nothing and does not touch the app's jobs.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/namaa/**, .github/workflows/namaa-test.yml]
+permissions:
+  contents: read
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/sf-chatterbox
+          key: sf-chatterbox-${{ runner.os }}-${{ hashFiles('requirements-chatterbox.txt') }}
+      - name: Chatterbox environment
+        run: |
+          if [ ! -x ~/.cache/sf-chatterbox/bin/python ]; then
+            python -m venv ~/.cache/sf-chatterbox
+            ~/.cache/sf-chatterbox/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            ~/.cache/sf-chatterbox/bin/pip install -q -r requirements-chatterbox.txt
+          fi
+          ~/.cache/sf-chatterbox/bin/pip install -q huggingface_hub safetensors
+      - run: ~/.cache/sf-chatterbox/bin/python tools/namaa/sample.py samples
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: namaa-samples
+          path: samples/
