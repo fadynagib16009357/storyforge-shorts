@@ -39,7 +39,12 @@ def main():
                     kw.update(prompt_wav_path=ref, prompt_text=ref_text)
             torch.manual_seed(int(req.get("seed", 0)) + 42)  # this voxcpm version has no seed argument
             with torch.inference_mode():
-                wav = model.generate(text=req["text"], cfg_value=cfg, inference_timesteps=steps, **kw)
+                # a take that runs on far past the text (normal: ~0.5 frames per text token) is cut and made again;
+                # the library's default allows 6x and once spent an hour on one line
+                wav = model.generate(text=req["text"], cfg_value=cfg, inference_timesteps=steps, retry_badcase=True,
+                                     retry_badcase_max_times=int(os.environ.get("VOXCPM_RETRIES") or 2),
+                                     retry_badcase_ratio_threshold=float(os.environ.get("VOXCPM_MAX_RATIO") or 1.2),
+                                     **kw)
             a = np.asarray(wav, dtype=np.float32).reshape(-1)
             if sr != 24000:  # the app works at 24 kHz
                 import torchaudio.functional as F

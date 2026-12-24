@@ -307,8 +307,11 @@ def apply_plan_patch(job, patch):
     t = 0
     for path, text in (patch.get("texts") or {}).items():  # owner: rewrite narration lines (e.g. a stronger hook)
         o = plan
+        parts = path.strip("/").split("/")
+        if parts and parts[-1] == "text":  # "/chapters/0/scenes/1/text" names the line itself (was silently skipped)
+            parts = parts[:-1]
         try:
-            for part in path.strip("/").split("/"):
+            for part in parts:
                 o = o[int(part)] if isinstance(o, list) else o[part]
         except (KeyError, IndexError, ValueError, TypeError):
             continue
@@ -544,6 +547,18 @@ def handle_request(req):
             save(job)
             out.append(f"{jid}: shorts_first")
         return "shorts_first: " + ", ".join(out)
+    if a == "plan_texts":  # re-apply script corrections to a job that is still being made (missed by a patch bug)
+        job = load(str(req.get("id", "")))
+        if not job or job.get("status") in ("done", "cancelled", "failed"):
+            return f"plan_texts: {req.get('id')} not active"
+        apply_plan_patch(job, req.get("plan_patch") or {})
+        if (work_dir(job) / "long_voice.npz").exists() or job["stage"] not in ("plan", "images", "narrate"):
+            job["redo_narration"] = True
+            job["assets"].pop("long", None)
+            if job["stage"] in ("render_long", "thumbnail", "shorts", "qa"):
+                job["stage"] = "narrate"
+        save(job)
+        return f"plan_texts {job['id']}: applied"
     if a == "switch_voice":  # owner 2026-12-24: stop the old voice; re-record the job's narration with another engine
         engine = str(req.get("engine") or "voxcpm")
         out = []

@@ -505,3 +505,12 @@ def test_voxcpm_reference_clip_exists():
     from storyforge import tts
     wav, txt = tts.voxcpm_ref("Mohammed")
     assert wav.endswith("mohammed.wav") and txt
+
+
+def test_plan_patch_texts_accepts_paths_ending_in_text():
+    from storyforge import jobs
+    job = {"id": "x", "log": [], "plan": {"chapters": [{"scenes": [{"text": "old", "visual": "v"}]}], "shorts": []}}
+    jobs.apply_plan_patch(job, {"texts": {"/chapters/0/scenes/0/text": "new", "/chapters/0/scenes/0": "newer"}})
+    assert job["plan"]["chapters"][0]["scenes"][0]["text"] == "newer"
+    jobs.apply_plan_patch(job, {"texts": {"/chapters/0/scenes/0/text": "fixed"}})
+    assert job["plan"]["chapters"][0]["scenes"][0]["text"] == "fixed"
