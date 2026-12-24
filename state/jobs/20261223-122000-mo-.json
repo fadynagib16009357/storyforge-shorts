@@ -18,12 +18,12 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T12:20:00+00:00",
- "status": "running",
+ "status": "failed",
  "stage": "render_long",
  "progress": 55,
- "detail": "Rendering the 5.8-minute video",
+ "detail": "Stopped at 'render_long': [Errno 2] No such file or directory: '/home/runner/work/storyforge-shorts/storyforge-shorts/work/job-20261223-122000-mo-/long_timing.json'. Fix the cause and press Retry.",
  "attempts": {
-  "render_long": 2
+  "render_long": 3
  },
  "errors": [
   {
@@ -40,6 +40,11 @@
    "at": "2026-12-24T15:06:14+00:00",
    "stage": "render_long",
    "message": "render_long failed (attempt 2/3): FileNotFoundError(2, 'No such file or directory')"
+  },
+  {
+   "at": "2026-12-24T15:16:57+00:00",
+   "stage": "render_long",
+   "message": "render_long failed (attempt 3/3): FileNotFoundError(2, 'No such file or directory')"
   }
  ],
  "warnings": [
@@ -109,7 +114,8 @@
   "[2026-12-24T15:05:27+00:00] restored saved work files from the previous run",
   "[2026-12-24T15:06:14+00:00] render_long failed (attempt 2/3): FileNotFoundError(2, 'No such file or directory')",
   "[2026-12-24T15:10:55+00:00] restored saved work files from the previous run",
-  "[2026-12-24T15:16:42+00:00] could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/935148762); missing files will be regenerated"
+  "[2026-12-24T15:16:42+00:00] could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/935148762); missing files will be regenerated",
+  "[2026-12-24T15:16:57+00:00] render_long failed (attempt 3/3): FileNotFoundError(2, 'No such file or directory')"
  ],
  "assets": {
   "shorts": [
@@ -130,7 +136,7 @@
     "title": "ليه أبو جهل رفض يرجع مكة في غزوة بدر؟"
    }
   ],
-  "work": "935148762"
+  "work": "935201767"
  },
  "youtube": {
   "shorts": [
@@ -164,7 +170,7 @@
   ]
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-24T15:16:42+00:00",
+ "updated": "2026-12-24T15:16:59+00:00",
  "plan": {
   "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
   "logline": "كيف واجه ثلاثمائة رجل جيشاً ضخماً في بدر ليغيروا تاريخ الجزيرة العربية للأبد؟",

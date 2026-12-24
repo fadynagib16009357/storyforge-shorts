@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:16:42+00:00",
+ "updated": "2026-12-24T15:17:06+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "English@studios",
@@ -498,12 +498,12 @@
    "profile": "arab_history",
    "channel": "money-mechanics",
    "title": "غزوة بدر: إزاي تلاتمية راجل وقفوا قدام جيش قريش كله؟",
-   "status": "running",
+   "status": "failed",
    "stage": "render_long",
    "progress": 55,
-   "detail": "Rendering the 5.8-minute video",
+   "detail": "Stopped at 'render_long': [Errno 2] No such file or directory: '/home/runner/work/storyforge-shorts/storyforge-shorts/work/job-20261223-122000-mo-/long_timing.json'. Fix the cause and press Retry.",
    "created": "2026-12-23T12:20:00+00:00",
-   "updated": "2026-12-24T15:16:42+00:00",
+   "updated": "2026-12-24T15:16:59+00:00",
    "publish": "auto",
    "shorts": 2,
    "long_minutes": 10,
@@ -547,11 +547,6 @@
    },
    "errors": [
     {
-     "at": "2026-12-23T17:08:21+00:00",
-     "stage": "plan",
-     "message": "plan failed (attempt 1/3): QualityRejected('outline has fewer than 3 chapters')"
-    },
-    {
      "at": "2026-12-24T15:00:13+00:00",
      "stage": "render_long",
      "message": "render_long failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
@@ -560,6 +555,11 @@
      "at": "2026-12-24T15:06:14+00:00",
      "stage": "render_long",
      "message": "render_long failed (attempt 2/3): FileNotFoundError(2, 'No such file or directory')"
+    },
+    {
+     "at": "2026-12-24T15:16:57+00:00",
+     "stage": "render_long",
+     "message": "render_long failed (attempt 3/3): FileNotFoundError(2, 'No such file or directory')"
     }
    ],
    "warnings": [
@@ -3399,10 +3399,10 @@
    "title": "How to Go From 0 to 30 Push-Ups: The Complete Guide",
    "status": "waiting",
    "stage": "publish",
-   "progress": 90,
-   "detail": "2 Shorts already published today; the next one goes out Thu 14:00 UTC",
+   "progress": 92,
+   "detail": "2 Shorts already published today; the next one goes out Fri 14:00 UTC",
    "created": "2026-12-17T21:12:06+00:00",
-   "updated": "2026-12-23T16:13:14+00:00",
+   "updated": "2026-12-24T15:17:05+00:00",
    "publish": "auto",
    "shorts": 2,
    "long_minutes": 10,
@@ -3418,7 +3418,26 @@
     "pin": "posted; pin it in Studio (the API can't pin)",
     "captions": "skipped to save YouTube quota (burned-in captions)"
    },
-   "short_videos": [],
+   "short_videos": [
+    {
+     "n": 1,
+     "video_id": "aGYaNkEUTtI",
+     "url": "https://youtube.com/shorts/aGYaNkEUTtI",
+     "privacy": "public",
+     "uploaded_at": "2026-12-24T15:17:04+00:00",
+     "title": "Can't Do 10 Push-Ups? Start Here",
+     "related": {
+      "status": "manual_required",
+      "short_id": "aGYaNkEUTtI",
+      "long_id": "KZVZ3vqwfNc",
+      "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/aGYaNkEUTtI/edit → 'Related video' → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide” (https://youtu.be/KZVZ3vqwfNc) → Save.",
+      "doc": "https://support.google.com/youtube/answer/14075157"
+     },
+     "playlist": "Push-Ups",
+     "comment_id": "Ugx6ePPj3UCTdt0t6kl4AaABAg",
+     "pin": "posted; pin it in Studio (the API can't pin)"
+    }
+   ],
    "files": {
     "long": "20261217-211206-bo-how-to-go-from-0-to-30-push-ups-long.mp4",
     "shorts": [
@@ -3427,7 +3446,9 @@
     ]
    },
    "errors": [],
-   "warnings": [],
+   "warnings": [
+    "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/aGYaNkEUTtI/edit → 'Related video' → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide” (https://youtu.be/KZVZ3vqwfNc) → Save."
+   ],
    "qa": {
     "checked": "2026-12-17T23:43:29+00:00",
     "long": [],
