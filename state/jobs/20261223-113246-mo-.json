@@ -18,7 +18,7 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "waiting",
+ "status": "running",
  "stage": "narrate",
  "progress": 45,
  "detail": "Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.",
@@ -64,7 +64,9 @@
   "[2026-12-23T22:05:48+00:00] 56 images ready",
   "[2026-12-23T22:46:47+00:00] restored saved work files from the previous run",
   "[2026-12-23T23:30:01+00:00] restored saved work files from the previous run",
-  "[2026-12-24T00:17:26+00:00] restored saved work files from the previous run"
+  "[2026-12-24T00:17:26+00:00] restored saved work files from the previous run",
+  "[2026-12-24T00:57:34+00:00] shorts_first: the Shorts will be made and published before the long narration",
+  "[2026-12-24T00:57:37+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [],
@@ -74,7 +76,7 @@
   "shorts": []
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-24T00:53:58+00:00",
+ "updated": "2026-12-24T00:57:37+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -1189,5 +1191,6 @@
    54
   ]
  },
- "script_approved": true
+ "script_approved": true,
+ "shorts_first": true
 }
