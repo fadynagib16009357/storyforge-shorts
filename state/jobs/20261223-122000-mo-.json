@@ -18,16 +18,23 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T12:20:00+00:00",
- "status": "running",
+ "status": "retrying",
  "stage": "render_long",
  "progress": 55,
- "detail": "Paused: not enough time left in this run for rendering the 6-minute video (~8 min). Continues automatically in the next run.",
- "attempts": {},
+ "detail": "'render_long' failed; retrying in the next run",
+ "attempts": {
+  "render_long": 1
+ },
  "errors": [
   {
    "at": "2026-12-23T17:08:21+00:00",
    "stage": "plan",
    "message": "plan failed (attempt 1/3): QualityRejected('outline has fewer than 3 chapters')"
+  },
+  {
+   "at": "2026-12-24T15:00:13+00:00",
+   "stage": "render_long",
+   "message": "render_long failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
   }
  ],
  "warnings": [
@@ -91,7 +98,8 @@
   "[2026-12-24T13:20:24+00:00] restored saved work files from the previous run",
   "[2026-12-24T14:13:16+00:00] restored saved work files from the previous run",
   "[2026-12-24T14:54:00+00:00] narration: 5.8 min at speed 0.90, 773 timed words, voice ar-VoiceTut-Mohammed (voxcpm)",
-  "[2026-12-24T14:58:58+00:00] restored saved work files from the previous run"
+  "[2026-12-24T14:58:58+00:00] restored saved work files from the previous run",
+  "[2026-12-24T15:00:13+00:00] render_long failed (attempt 1/3): FileNotFoundError(2, 'No such file or directory')"
  ],
  "assets": {
   "shorts": [
@@ -112,7 +120,7 @@
     "title": "ليه أبو جهل رفض يرجع مكة في غزوة بدر؟"
    }
   ],
-  "work": "935092641"
+  "work": "935120856"
  },
  "youtube": {
   "shorts": [
@@ -146,7 +154,7 @@
   ]
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-24T14:58:58+00:00",
+ "updated": "2026-12-24T15:01:08+00:00",
  "plan": {
   "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
   "logline": "كيف واجه ثلاثمائة رجل جيشاً ضخماً في بدر ليغيروا تاريخ الجزيرة العربية للأبد؟",
