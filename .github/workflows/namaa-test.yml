@@ -7,7 +7,7 @@ on:
     branches: [main]
     paths: [tools/namaa/**, .github/workflows/namaa-test.yml]
 permissions:
-  contents: read
+  contents: write   # samples go to the namaa-samples branch (artifacts can't be downloaded from Claude's side)
 jobs:
   speak:
     runs-on: ubuntu-latest
@@ -35,3 +35,10 @@ jobs:
         with:
           name: namaa-samples
           path: samples/
+      - name: Keep the samples on the namaa-samples branch
+        if: always()
+        run: |
+          cd samples
+          git init -q -b namaa-samples && git add -A
+          git -c user.name=storyforge -c user.email=storyforge@users.noreply.github.com commit -qm "NAMAA samples ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" namaa-samples
