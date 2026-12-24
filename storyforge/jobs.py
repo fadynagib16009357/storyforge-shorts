@@ -544,6 +544,23 @@ def handle_request(req):
             save(job)
             out.append(f"{jid}: shorts_first")
         return "shorts_first: " + ", ".join(out)
+    if a == "switch_voice":  # owner 2026-12-24: stop the old voice; re-record the job's narration with another engine
+        engine = str(req.get("engine") or "voxcpm")
+        out = []
+        for jid in req.get("ids") or [req.get("id")]:
+            job = load(str(jid or ""))
+            if not job or job.get("status") in ("done", "cancelled", "failed"):
+                out.append(f"{jid}: not active")
+                continue
+            job["tts_engine"] = engine
+            job["redo_narration"] = True
+            job["assets"].pop("long", None)
+            if job.get("stage") in ("render_long", "thumbnail", "shorts", "qa"):
+                job["stage"] = "narrate"
+            log(job, f"switch_voice: narration will be recorded again with {engine}")
+            save(job)
+            out.append(f"{jid}: {engine}")
+        return "switch_voice: " + ", ".join(out)
     if a == "voice_sample":  # owner 2026-12-23: hear the Chatterbox voice; saved to state/previews/ as an MP3
         import subprocess
         import numpy as np
