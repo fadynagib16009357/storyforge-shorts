@@ -19,6 +19,13 @@ def main():
     from voxcpm import VoxCPM
 
     torch.set_num_threads(max(1, os.cpu_count() or 1))
+    try:  # speed check: the app's runs were ~5x slower per step than the test runs (2026-12-24)
+        cpu = next((l.split(":", 1)[1].strip() for l in open("/proc/cpuinfo") if l.startswith("model name")), "?")
+        mem = next((l.split()[1] for l in open("/proc/meminfo") if l.startswith("MemAvailable")), "?")
+        print(f"voxcpm machine: {cpu}, {os.cpu_count()} cpus, torch threads {torch.get_num_threads()}, "
+              f"available memory {int(mem) // 1024 if mem != '?' else '?'} MB", flush=True)
+    except Exception:
+        pass
     model = VoxCPM.from_pretrained(os.environ.get("VOXCPM_MODEL") or "openbmb/VoxCPM2", load_denoiser=False)
     sr = model.tts_model.sample_rate
     ref = os.environ.get("VOXCPM_REF_WAV") or None
