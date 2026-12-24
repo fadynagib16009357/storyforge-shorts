@@ -1,4 +1,4 @@
-name: NAMAA voice test
+name: NAMAA voice test (also Chatterbox MSA)
 # Owner 2026-12-24: try NAMAA-Egyptian-TTS for قهوة الحكاوي. Speaks a few lines and keeps the audio as an artifact.
 # Publishes nothing and does not touch the app's jobs.
 on:
@@ -30,6 +30,12 @@ jobs:
           fi
           ~/.cache/sf-chatterbox/bin/pip install -q huggingface_hub safetensors
       - run: ~/.cache/sf-chatterbox/bin/python tools/namaa/sample.py samples
+      - name: Whisper check of the takes
+        if: always()
+        continue-on-error: true
+        run: |
+          ~/.cache/sf-chatterbox/bin/pip install -q faster-whisper
+          ~/.cache/sf-chatterbox/bin/python tools/whisper_check.py samples
       - uses: actions/upload-artifact@v4
         if: always()
         with:

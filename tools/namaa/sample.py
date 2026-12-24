@@ -17,14 +17,11 @@ os.makedirs(out, exist_ok=True)
 here = os.path.dirname(os.path.abspath(__file__))
 lines = json.load(open(os.path.join(here, "lines.json"), encoding="utf-8"))
 torch.set_num_threads(max(1, os.cpu_count() or 1))
-ckpt = snapshot_download(repo_id="NAMAA-Space/NAMAA-Egyptian-TTS", repo_type="model",
-                         allow_patterns=["t3_mtl23ls_v2.safetensors", "conds.pt", "README.md"])
+# 2026-12-24: Modern Standard Arabic test with the base Chatterbox Multilingual model (MIT), not the Egyptian fine-tune
 model = mtl_tts.ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-model.t3.load_state_dict(load_file(os.path.join(ckpt, "t3_mtl23ls_v2.safetensors")))
-model.t3.to("cpu").eval()
 notes = {"sr": model.sr, "runs": []}
-own = os.path.join(ckpt, "conds.pt")
-for tag, ref in (("namaa-voice", None), ("namaa-mohammed", os.path.join(here, "mohammed-ref.wav"))):
+own = ""
+for tag, ref in (("cbx-msa-voice", None), ("cbx-msa-mohammed", os.path.join(here, "mohammed-ref.wav"))):
     if ref is None and os.path.exists(own):
         try:
             model.conds = mtl_tts.Conditionals.load(own, map_location="cpu").to("cpu")
