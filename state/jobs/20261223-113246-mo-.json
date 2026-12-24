@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "held",
+ "status": "running",
  "stage": "images",
  "progress": 15,
- "detail": "Waiting for the script review (approve_script)",
+ "detail": "Script approved: making pictures",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -105,7 +105,10 @@
   "[2026-12-24T17:13:46+00:00] earlier uploads are deleted or replaced on YouTube; this redo will publish new videos",
   "[2026-12-24T17:13:46+00:00] redo requested from plan: new research and script",
   "[2026-12-24T17:53:05+00:00] plan ready: 'عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب', 6 chapters, 47 scenes, 864 words, 2 Shorts",
-  "[2026-12-24T17:53:08+00:00] script ready: waiting for review before pictures and narration"
+  "[2026-12-24T17:53:08+00:00] script ready: waiting for review before pictures and narration",
+  "[2026-12-24T18:00:57+00:00] plan patched before redo: style/characters + 1 scene visuals + 10 narration lines",
+  "[2026-12-24T18:00:57+00:00] script reviewed and approved with corrections",
+  "[2026-12-24T18:00:57+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [],
@@ -115,7 +118,7 @@
   "shorts": []
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-24T17:53:08+00:00",
+ "updated": "2026-12-24T18:00:57+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -368,7 +371,7 @@
       "sfx": "horses"
      },
      {
-      "text": "استاقت طيّءُ الإبل، وتراجعت عبسُ مذعورة، والرجالُ يصرخون طلباً للنجدة، لكنّ عيناً واحدة كانت تتابع المشهد ببرودٍ تام.",
+      "text": "استاقت طيّءُ الإبل، وتراجعت عبسُ مذعورة، والرجالُ يصرخون طلباً للنجدة، لكنّ رجلاً واحداً لم يتحرك من مكانه.",
       "scripture": "",
       "intro": "",
       "visual": "Bedouin tents of black goat hair in disarray, abandoned campfires, a scattered herd of camels being driven away in extreme long shot., Bedouin encampment, scattered embers, chaotic desert terrain, wide high angle shot",
@@ -465,7 +468,7 @@
     "title": "عقل الفارس لا عضلاته",
     "scenes": [
      {
-      "text": "لم تكن شجاعة عنترة ضرباً من التهور، بل اقترنت بحكمة وذكاء حربي سبق به فرسان عصره.",
+      "text": "لم تكن شجاعة عنترة ضرباً من التهور، بل اقترنت بحكمة وذكاء في الحرب.",
       "scripture": "",
       "intro": "",
       "visual": "A lone warrior seen from behind in dramatic silhouette, standing atop a rugged rocky desert ridge at dusk, holding a tall pre-Islamic spear against a dusky amber sky., Najd desert ridge, sunset with deep orange and dusty sky, harsh rocky terrain, wide low angle shot",
@@ -618,7 +621,7 @@
       "sfx": "none"
      },
      {
-      "text": "وتضيف السيرة أنه خرج في طلب تلك الإبل فخاض أهوالاً جساماً، وسقط في الأسر في العراق، قبل أن يعود محققاً حلمه.",
+      "text": "وتضيف الحكاية أنه خرج في طلب تلك الإبل، فخاض أهوالاً جساماً، ووقع في الأسر، ثم عاد محققاً حلمه.",
       "scripture": "",
       "intro": "",
       "visual": "A long caravan of noble Arabian camels traversing high windswept sand dunes in the far northern desert expanse., Northern Arabian desert dunes, harsh midday sunlight, heat haze, Extreme wide panoramic shot",
@@ -654,7 +657,7 @@
       "sfx": "none"
      },
      {
-      "text": "الحقيقة أن المصادر التاريخية سكتت تماماً عن قصة عصافير النعمان، ولم تذكر عبلة إلا في شعر تشبيبه وغزله العفيف.",
+      "text": "والحقيقة أن المصادر العربية القديمة سكتت عن عبلة إلا في شعر تشبيبه وغزله العفيف، وبقيت قصة المهر روايةً يتناقلها الرواة.",
       "scripture": "",
       "intro": "",
       "visual": "A hand holding an old reed pen above a blank sheet of dark parchment in a quiet tent., Bedouin tent interior, soft daylight, Close-up over the shoulder",
@@ -683,7 +686,7 @@
     "title": "سهم الغدر وسر الخلود",
     "scenes": [
      {
-      "text": "مَرّتِ السِّنون، وتَبدّلَت أحوالُ نَجد، وشاخَ الفارسُ الذي أرعبَ الصَّحراء، حتى جاوزَ الثَّمانينَ من عُمره.",
+      "text": "مرّت السنون، وشاخ الفارس الذي أرعب الصحراء، حتى بلغ نحو التسعين من عمره، كما تذكر بعض الروايات.",
       "scripture": "",
       "intro": "",
       "visual": "An elderly Arab warrior, seen from behind in dramatic silhouette, leaning slightly on a heavy pre-Islamic spear atop a desolate rocky hill at sunset., Rocky desert plateau in Najd, violent red and amber dusk, dry gusty wind., Wide establishing shot",
@@ -697,7 +700,7 @@
       "sfx": "wind"
      },
      {
-      "text": "تَروي الحِكاياتُ أَنَّ نِهايتَه لم تَكُنْ في مُبارزةٍ صَريحة، بل بِسهمٍ غادرٍ رَماهُ وِزْرُ بنُ جابرٍ النَّبهانيُّ المُلقَّبُ بالأسدِ الرَّهيص.",
+      "text": "وتروي الحكاية المرجّحة أنه أغار وهو شيخ كبير على بني نبهان من طيء، فرماه وزر بن جابر النبهاني، الملقب بالأسد الرهيص، بسهم.",
       "scripture": "",
       "intro": "",
       "visual": "A weathered wooden pre-Islamic hunting arrow embedded deep into dry desert sand, bathed in the fading crimson light of evening., Arid Najd wilderness, harsh dusk, twilight shadows stretching long., Close-up",
@@ -709,7 +712,7 @@
       "sfx": "sand"
      },
      {
-      "text": "أصابَهُ السَّهمُ القاتلُ في ليلةٍ عاصفة، فَسقَطَ جسدُ الفارسِ الذي لم تَكسِرْهُ مئاتُ السُّيوفِ في حَومةِ النِّزال.",
+      "text": "أصابه السهم في ظهره، فتحامل على جرحه حتى بلغ أهله، وهناك انتهت حكاية فارس بني عبس.",
       "scripture": "",
       "intro": "",
       "visual": "A battered ancient round leather shield lying abandoned on coarse desert gravel, surrounded by barren scrub and scattered stones., Desert battlefield ground, dusk turning to blue night, dust settling., Low angle",
@@ -721,11 +724,11 @@
       "sfx": "wind"
      },
      {
-      "text": "تَناقلَ الرُّواةُ خَبَراً مَنسوباً للنبيِّ صلّى اللهُ عليهِ وسلّمَ في شَهامةِ شِعرِه، لكنَّ عُلماءَ الحديثِ حَكموا بأنّهُ حديثٌ مُنكَر.",
+      "text": "وبقي شعره في الفخر والفروسية يُروى جيلاً بعد جيل، ومنه قوله: ولقد أبيت على الطوى وأظلّه، حتى أنال به كريم المأكل.",
       "scripture": "",
       "intro": "",
-      "visual": "An ancient parchment manuscript with archaic Arabic calligraphy written in dark ink, resting on a rustic wooden stand under soft lantern light., Quiet historical study atmosphere, ancient desert dwelling, warm lantern glow., Close-up",
-      "environment": "Quiet historical study atmosphere, ancient desert dwelling, warm lantern glow.",
+      "visual": "An ancient parchment with faded handwritten Arabic poetry lines, no readable text, resting beside a clay oil lamp in a Bedouin tent at night",
+      "environment": "Bedouin tent interior, night, warm lamp light",
       "composition": "Close-up",
       "chars": [],
       "camera": "tilt_up",
@@ -918,7 +921,7 @@
       ]
      },
      {
-      "text": "وتحت وطأة السقوط، صرخ الأب: أعتقْتُكَ فاحْمِنا!",
+      "text": "وتحت وطأة الهزيمة، صرخ الأب: كُرّ وأنت حُرّ!",
       "scripture": "",
       "intro": "",
       "image_from": 21,
@@ -1038,7 +1041,7 @@
       ]
      },
      {
-      "text": "فكشف عن فلسفة حربية لم يسبقه إليها أحد.",
+      "text": "فكشف لهم عن فلسفته في الحرب.",
       "scripture": "",
       "intro": "",
       "image_from": 25,
@@ -1200,5 +1203,6 @@
   "label_end": "صور وتعليق صوتي مولّدة بالذكاء الاصطناعي",
   "language": "ar",
   "scripture_tag": "ترجمة فاندايك"
- }
+ },
+ "script_approved": true
 }

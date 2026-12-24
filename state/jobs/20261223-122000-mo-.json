@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T12:20:00+00:00",
- "status": "held",
+ "status": "queued",
  "stage": "images",
  "progress": 15,
- "detail": "Waiting for the script review (approve_script)",
+ "detail": "Script approved: making pictures",
  "attempts": {},
  "errors": [
   {
@@ -117,7 +117,9 @@
   "[2026-12-24T17:13:46+00:00] earlier uploads are deleted or replaced on YouTube; this redo will publish new videos",
   "[2026-12-24T17:13:46+00:00] redo requested from plan: new research and script",
   "[2026-12-24T17:54:21+00:00] plan ready: 'غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية', 6 chapters, 48 scenes, 839 words, 2 Shorts",
-  "[2026-12-24T17:54:25+00:00] script ready: waiting for review before pictures and narration"
+  "[2026-12-24T17:54:25+00:00] script ready: waiting for review before pictures and narration",
+  "[2026-12-24T18:00:57+00:00] plan patched before redo: style/characters + 2 scene visuals + 16 narration lines",
+  "[2026-12-24T18:00:57+00:00] script reviewed and approved with corrections"
  ],
  "assets": {
   "shorts": [],
@@ -127,7 +129,7 @@
   "shorts": []
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-24T17:54:25+00:00",
+ "updated": "2026-12-24T18:00:57+00:00",
  "redo_narration": true,
  "replaced_uploads": [
   "jy0UXVFDOow",
@@ -183,8 +185,8 @@
       "text": "وفي المدينة المنورة... خرج النبي محمد صلى الله عليه وسلم وأصحابه لاعتراض هذه العير تعويضاً لما سُلب منهم بمكة.",
       "scripture": "",
       "intro": "",
-      "visual": "A group of companions on foot and camels leaving the mud-brick houses of early Medina at dawn, Medina outskirts, early morning, palm trees, dusty tracks, medium shot",
-      "environment": "Medina outskirts, early morning, palm trees, dusty tracks",
+      "visual": "Mud-brick houses and palm trees of early Medina at dawn, an empty dirt road leading out into the desert, no people",
+      "environment": "Medina, 7th century, dawn",
       "composition": "medium shot",
       "chars": [
        "prophet"
@@ -218,7 +220,7 @@
       "sfx": "horses"
      },
      {
-      "text": "ولم يتوقف الأمر هنا... بل أرسل رسولاً مستنفراً أهل مكة ليحمو أموالهم ويخبرهم بما حدث.",
+      "text": "ولم يتوقف الأمر هنا... بل أرسل رسولاً يستنفر أهل مكة ليحموا أموالهم، ويخبرهم بما حدث.",
       "scripture": "",
       "intro": "",
       "visual": "A rider galloping fast on a horse across the dusty plains, kicking up a trail of sand, Open desert plain, daytime, dusty wind, action shot",
@@ -283,7 +285,7 @@
       "sfx": "none"
      },
      {
-      "text": "ولم يكن مع هذا الجيش الكبير سوى فرسان فقط وسبعين بعيراً تتسع للجميع بالتناوب.",
+      "text": "ولم يكن معهم سوى فرسين اثنين وسبعين بعيراً، فكانوا يتناوبون ركوبها.",
       "intro": "",
       "scripture": "",
       "visual": "Medium shot of several camels walking slowly across a dry valley, led by figures at a distance., arid valley, daytime, dusty trail, medium shot",
@@ -295,7 +297,7 @@
       "sfx": "horses"
      },
      {
-      "text": "فكان كل ثلاثة من الصحابة يتناوبون ركوب البعير الواحد صبراً واحتساباً في طريقهم.",
+      "text": "وتذكر كتب السيرة أن كل ثلاثة منهم كانوا يتناوبون ركوب البعير الواحد طوال الطريق.",
       "intro": "",
       "scripture": "",
       "visual": "Close-up of a camel's saddle made of woven palm leaves and rough cloth, cinematic lighting., desert camp, afternoon light, rustic props, close-up",
@@ -370,7 +372,7 @@
       "sfx": "horses"
      },
      {
-      "text": "كان ضمضم قد غيّر رحله وجدع أنف بعيره وشق قميصه، إعلاناً للنفير العام واستنجاداً بقبيلته لإنقاذ العير.",
+      "text": "كان ضمضم قد حوّل رحله، وجدع أنف بعيره، وشق قميصه، ليستنفر قريشاً لإنقاذ القافلة.",
       "visual": "Close-up of a distressed messenger in traditional Arabian attire looking towards a distant town., Desert track near Mecca, daytime, bright sun, close-up",
       "environment": "Desert track near Mecca, daytime, bright sun",
       "composition": "close-up",
@@ -380,7 +382,7 @@
       "sfx": "wind"
      },
      {
-      "text": "فلم تتخلف قبيلة قريش عن النداء، وخرج منهم ألف وثلاثمائة مقاتل، مدججين بالسلاح والفرسان، عازمين على منع المسلمين من الوصول لأموالهم.",
+      "text": "فخرجت قريش مسرعة، عازمة على منع المسلمين من الوصول إلى أموالها.",
       "visual": "A large group of Arabian warriors preparing horses and camels near stone dwellings, vast desert background., Mecca valley, daytime, stone houses, tents, wide establishing shot",
       "environment": "Mecca valley, daytime, stone houses, tents",
       "composition": "wide establishing shot",
@@ -390,7 +392,7 @@
       "sfx": "crowd"
      },
      {
-      "text": "وهنا برز أبو جهل عمرو بن هشام، مصراً على المضي إلى بدر، وقال بغطرسةٍ واضحة: والله لا نرجع حتى نرد بدراً فننحر الجزور.",
+      "text": "ولما نجت القافلة، طلب أبو سفيان من قريش أن تعود، لكن أبا جهل أصرّ وقال: والله لا نرجع حتى نرد بدراً، فنقيم بها ثلاثاً.",
       "visual": "A tribal leader standing before a gathering of men, gesturing firmly with his hand, dramatic shadows., Encampment near Mecca, late afternoon, tents, medium shot",
       "environment": "Encampment near Mecca, late afternoon, tents",
       "composition": "medium shot",
@@ -402,7 +404,7 @@
       "sfx": "none"
      },
      {
-      "text": "تذكر كتب السيرة أن أبا جهل أراد إرهاب العرب وإظهار القوة، فرفض كل دعوات العودة، وسار بالجيش نحو آبار بدر.",
+      "text": "أراد أبو جهل أن تسمع العرب بمسيرهم فتهابهم، فرفض العودة، وسار بالجيش نحو آبار بدر.",
       "visual": "An army of horsemen and camel riders moving across a rocky desert valley under a blazing sun., Rocky desert pass, daytime, clear sky, wide panoramic shot",
       "environment": "Rocky desert pass, daytime, clear sky",
       "composition": "wide panoramic shot",
@@ -469,7 +471,7 @@
       "sfx": "crowd"
      },
      {
-      "text": "أتعرفون ماذا حدث بعد ذلك؟ تذكر كتب السيرة أن النبي استشار الناس لعلمه أن الأنصار لم يعاهدوه على القتال خارج المدينة.",
+      "text": "أتعرفون ماذا حدث بعد ذلك؟ قام كبار المهاجرين والأنصار واحداً بعد الآخر، يعلنون رأيهم بوضوح.",
       "visual": "Distant view of palm trees and dark tents under a starlit desert sky, calm and quiet., Desert night, deep silence., wide shot",
       "environment": "Desert night, deep silence.",
       "composition": "wide shot",
@@ -479,7 +481,7 @@
       "sfx": "none"
      },
      {
-      "text": "فقام أبو بكر الصديق رضي الله عنه فأحسن الكلام، ثم قام عمر بن الخطاب رضي الله عنه فأحسن.",
+      "text": "فتكلم أبو بكر الصديق رضي الله عنه، ثم عمر بن الخطاب رضي الله عنه، فأحسنا الكلام.",
       "visual": "An open ancient parchment scroll resting on a rough wooden surface under soft moonlight., Interior of a simple tent, dark and quiet., close-up",
       "environment": "Interior of a simple tent, dark and quiet.",
       "composition": "close-up",
@@ -489,7 +491,7 @@
       "sfx": "none"
      },
      {
-      "text": "ثم قام سعد بن معاذ رضي الله عنه فقال: لكأنك تريدنا يا رسول الله؟ قال: أجل.",
+      "text": "ثم قام المقداد بن الأسود رضي الله عنه، فأكّد أنهم سيقاتلون معه ولن يتخلّوا عنه.",
       "visual": "Wide cinematic view of horsemen silhouettes riding across a ridge against the rising morning sun., Desert horizon, bright morning light., wide shot",
       "environment": "Desert horizon, bright morning light.",
       "composition": "wide shot",
@@ -499,7 +501,7 @@
       "sfx": "horses"
      },
      {
-      "text": "فقال سعد: فآمنا بك وصدقناك... فامض يا رسول الله لما أردت فوالذي بعثك بالحق لو استعرضت بنا هذا البحر لخوضناه معك.",
+      "text": "ثم تكلم سعد بن معاذ رضي الله عنه باسم الأنصار، فأعلن أنهم ماضون معه حيث أراد.",
       "visual": "A pair of Arabian horses tethered near a rocky outcrop, standing still in the morning breeze., Rocky valley, daylight., medium shot",
       "environment": "Rocky valley, daylight.",
       "composition": "medium shot",
@@ -509,7 +511,7 @@
       "sfx": "none"
      },
      {
-      "text": "وهنا ظهر معدن الرجال الأجلاء... فتقدم المقداد بن الأسود رضي الله عنه يؤكد السمع والطاعة.",
+      "text": "وهنا ظهر معدن الرجال... فقد اجتمعت كلمة المهاجرين والأنصار على المضي معه.",
       "visual": "Distant view of an army camp waking up at dawn, smoke rising from small fires between palm trees., Oasis edge, dawn, cool air., wide establishing shot",
       "environment": "Oasis edge, dawn, cool air.",
       "composition": "wide establishing shot",
@@ -519,7 +521,7 @@
       "sfx": "none"
      },
      {
-      "text": "قال المقداد كلمته الشهيرة المأثورة كما تروي كتب السيرة: لا نقول لك يا رسول الله كما قالت بنو إسرائيل لموسى: اذهب أنت وربك فققاتلا إنا ههنا قاعدون، بل نقول: اذهب أنت وربك فقاتلا إنا معكما قاتلون.",
+      "text": "وتذكر كتب السيرة أن هذه المشاورة ثبّتت قلوب المسلمين، فساروا نحو بدر وهم على يقين.",
       "visual": "A desert valley path stretching between rocky hills under the clear morning light, with camel tracks on the ground., Open rocky valley, bright day., medium wide shot",
       "environment": "Open rocky valley, bright day.",
       "composition": "medium wide shot",
@@ -530,8 +532,8 @@
      },
      {
       "text": "وبهذا القرار الحاسم... ثبتت أقدام المؤمنين، واستعد الجميع ليومٍ سينقش في تاريخ العرب إلى الأبد.",
-      "visual": "Distant view of banners fluttering without  over an advancing camp of believers in the desert., Desert expanse, morning sunlight., wide establishing shot",
-      "environment": "Desert expanse, morning sunlight.",
+      "visual": "Distant camp tents and plain banners without any text over a desert valley at dawn, figures too far to see",
+      "environment": "Desert valley near Badr, dawn",
       "composition": "wide establishing shot",
       "chars": [],
       "camera": "push_in",
@@ -819,7 +821,7 @@
       ]
      },
      {
-      "text": "لكن الأقدار ساق الجميع نحو صدام غير محسوب.",
+      "text": "لكن الأقدار ساقت الجميع نحو صدام لم يحسبه أحد.",
       "scripture": "",
       "intro": "",
       "image_from": 6,
@@ -890,7 +892,7 @@
     "angle": "كيف كشف أبو سفيان سر السرية الاستطلاعية للمسلمين عبر آثار الإبل",
     "scenes": [
      {
-      "text": "صلّوا على النبي، عليه الصلاة والسلام. هل تعلمون كيف كشف أبو سفيان سر السرية الاستطلاعية؟",
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. هل تعلمون كيف عرف أبو سفيان أن المسلمين قريبون منه؟",
       "scripture": "",
       "intro": "",
       "image_from": 3,
@@ -936,7 +938,7 @@
       ]
      },
      {
-      "text": "أدرك حينها أن القوم ليسوا سوى جنود المدينة.",
+      "text": "أدرك حينها أن هذه الإبل جاءت من المدينة، وأن المسلمين قريبون.",
       "scripture": "",
       "intro": "",
       "image_from": null,
@@ -1059,5 +1061,6 @@
   "label_end": "صور وتعليق صوتي مولّدة بالذكاء الاصطناعي",
   "language": "ar",
   "scripture_tag": "ترجمة فاندايك"
- }
+ },
+ "script_approved": true
 }
