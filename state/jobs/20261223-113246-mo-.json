@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 90,
- "detail": "Paused: not enough time left in this run for uploading long. Continues automatically in the next run.",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
  "attempts": {
   "qa_fix": 1
  },
@@ -31,7 +31,9 @@
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rOAGxdNdEv0/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
   "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Brw5lFDFQto/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
   "Egyptian agent rewrote 1 narration lines into Egyptian colloquial",
-  "QA failed on the long video; re-narrating and re-rendering once: duration 377.0s"
+  "QA failed on the long video; re-narrating and re-rendering once: duration 377.0s",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3zwMZqokd8A/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IB6F0nT6s8c/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save."
  ],
  "log": [
   "[2026-12-23T11:32:46+00:00] job created for money-mechanics: عنترة بن شداد: من عبد إلى فارس العرب (arab_history, 10 long min, 2 Shorts, publish=auto)",
@@ -90,7 +92,12 @@
   "[2026-12-24T06:58:55+00:00] long video rendered in 507s: 1920x1080, 6.3 min",
   "[2026-12-24T06:59:04+00:00] thumbnail ready",
   "[2026-12-24T06:59:13+00:00] quality checks passed",
-  "[2026-12-24T07:03:48+00:00] restored saved work files from the previous run"
+  "[2026-12-24T07:03:48+00:00] restored saved work files from the previous run",
+  "[2026-12-24T07:04:11+00:00] long video uploaded: https://youtu.be/ZQgArwOC8rc (public)",
+  "[2026-12-24T07:04:15+00:00] Short 1 now points to the long video. Related video: manual_required",
+  "[2026-12-24T07:04:15+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3zwMZqokd8A/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save.",
+  "[2026-12-24T07:04:15+00:00] Short 2 now points to the long video. Related video: manual_required",
+  "[2026-12-24T07:04:15+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IB6F0nT6s8c/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save."
  ],
  "assets": {
   "shorts": [
@@ -129,11 +136,18 @@
     "uploaded_at": "2026-12-24T01:59:43+00:00",
     "title": "الكلمة اللي غيّرت حياة عنترة بن شداد للأبد",
     "related": {
-     "status": "none"
+     "status": "manual_required",
+     "short_id": "3zwMZqokd8A",
+     "long_id": "ZQgArwOC8rc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3zwMZqokd8A/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
     },
     "playlist": "حكايات العرب (عربي)",
     "comment_id": "UgyEMLV9JKzuAdpg5ZV4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 10,
+    "is_short": true
    },
    {
     "n": 2,
@@ -143,16 +157,37 @@
     "uploaded_at": "2026-12-24T01:59:47+00:00",
     "title": "ليه عنترة رفض يكون أشجع الناس بالطريقة التقليدية؟",
     "related": {
-     "status": "none"
+     "status": "manual_required",
+     "short_id": "IB6F0nT6s8c",
+     "long_id": "ZQgArwOC8rc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IB6F0nT6s8c/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
     },
     "playlist": "حكايات العرب (عربي)",
     "comment_id": "UgyLEsdSIKQd41854D54AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 20,
+    "is_short": true
    }
-  ]
+  ],
+  "long": {
+   "video_id": "ZQgArwOC8rc",
+   "url": "https://youtu.be/ZQgArwOC8rc",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-24T07:04:11+00:00",
+   "thumbnail": "set",
+   "playlist": "حكايات العرب (عربي)",
+   "comment_id": "UgwzSnmNfwUDs-F44014AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-24T07:03:48+00:00",
+ "updated": "2026-12-24T07:04:17+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -1349,5 +1384,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
