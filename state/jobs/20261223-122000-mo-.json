@@ -77,7 +77,9 @@
   "[2026-12-24T08:53:43+00:00] Short 2 uploaded: https://youtube.com/shorts/rGl1L3QdYCA (public). Related video: none",
   "[2026-12-24T08:53:43+00:00] Shorts published before the long video (shorts_first)",
   "[2026-12-24T09:20:04+00:00] restored saved work files from the previous run",
-  "[2026-12-24T10:02:22+00:00] restored saved work files from the previous run"
+  "[2026-12-24T10:02:22+00:00] restored saved work files from the previous run",
+  "[2026-12-24T10:17:27+00:00] switch_voice: narration will be recorded again with voxcpm",
+  "[2026-12-24T10:17:28+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [
@@ -131,8 +133,8 @@
    }
   ]
  },
- "tts_engine": "voicetut",
- "updated": "2026-12-24T10:02:22+00:00",
+ "tts_engine": "voxcpm",
+ "updated": "2026-12-24T10:17:28+00:00",
  "plan": {
   "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
   "logline": "كيف واجه ثلاثمائة رجل جيشاً ضخماً في بدر ليغيروا تاريخ الجزيرة العربية للأبد؟",
@@ -1091,5 +1093,6 @@
   ]
  },
  "script_approved": true,
- "shorts_first": "done"
+ "shorts_first": "done",
+ "redo_narration": true
 }
