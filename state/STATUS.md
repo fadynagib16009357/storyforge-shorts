@@ -1,8 +1,16 @@
 # StoryForge status
-Updated: 2026-12-24T15:17:06+00:00
+Updated: 2026-12-24T17:47:41+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
+- gemini:gemini-flash-latest paused until 2026-12-25T08:05:00+00:00 ({
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,)
+- gemini:gemini-3.8-flash paused until 2026-12-25T08:05:00+00:00 ({
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota,)
 
 ## Waiting for your approval
 Download them from the draft release **StoryForge video queue** (Releases page), then set repo variable `FIRST_BATCH_APPROVED=true`.
@@ -21,10 +29,10 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **10 Everyday English Idioms for Small Talk and Workplace Conversations** — failed · plan · 2% — Stopped at 'plan': long script has 1066 words; expected 1080-1950 for 10 min. Fix the cause and press Retry.
 - **Master 10 Phrasal Verbs for Travel and Airports** — done · done · 100% — Finished — see the related-video step for each Short
 - **What Is Your English Level? A1, A2, B1, B2 or C1 - Take This Quick Test. 15 questions in 5 rounds that get harder (A1, A2, B1, B2, C1). At the end: If you got 0** — done · done · 100% — Finished — see the related-video step for each Short
-- **غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية** — failed · render_long · 55% — Stopped at 'render_long': [Errno 2] No such file or directory: '/home/runner/work/storyforge-shorts/storyforge-shorts/work/job-20261223-122000-mo-/long_timing.json'. Fix the cause and press Retry.
-- **عنترة بن شداد: من عبد إلى فارس العرب** — done · done · 100% — Finished — see the related-video step for each Short
+- **غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية** — held · images · 15% — Waiting for the script review (approve_script)
+- **عنترة بن شداد: من عبد إلى فارس العرب** — held · images · 15% — Waiting for the script review (approve_script)
 
 ## Last run log
 ```
-[2026-12-24T15:17:06+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-24T17:47:41+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
