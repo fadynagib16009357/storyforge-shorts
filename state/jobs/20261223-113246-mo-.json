@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -31,16 +31,11 @@
   "Egyptian agent rewrote 1 narration lines into Egyptian colloquial",
   "QA failed on the long video; re-narrating and re-rendering once: duration 377.0s",
   "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3zwMZqokd8A/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save.",
-  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IB6F0nT6s8c/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save."
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IB6F0nT6s8c/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save.",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3B4g1OT0mSc/edit → 'Related video' → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب” (https://youtu.be/QL_ykm7x4sA) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/H2Tyu42aF6Y/edit → 'Related video' → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب” (https://youtu.be/QL_ykm7x4sA) → Save."
  ],
  "log": [
-  "[2026-12-23T14:08:01+00:00] quality checks passed",
-  "[2026-12-23T14:08:06+00:00] long video uploaded: https://youtu.be/huHkzPZE2BA (public)",
-  "[2026-12-23T14:08:06+00:00] custom thumbnail not set (forbidden: The thumbnail can't be set for the specified video. The request might not be properly authorized.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
-  "[2026-12-23T14:08:12+00:00] Short 1 uploaded: https://youtube.com/shorts/rOAGxdNdEv0 (public). Related video: manual_required",
-  "[2026-12-23T14:08:12+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rOAGxdNdEv0/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
-  "[2026-12-23T14:08:15+00:00] Short 2 uploaded: https://youtube.com/shorts/Brw5lFDFQto (public). Related video: manual_required",
-  "[2026-12-23T14:08:15+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Brw5lFDFQto/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
   "[2026-12-23T14:16:27+00:00] restored saved work files from the previous run",
   "[2026-12-23T14:16:42+00:00] publishing verified: huHkzPZE2BA=public, rOAGxdNdEv0=public, Brw5lFDFQto=public",
   "[2026-12-23T14:16:42+00:00] job finished",
@@ -113,7 +108,14 @@
   "[2026-12-24T21:48:46+00:00] restored saved work files from the previous run",
   "[2026-12-24T22:35:24+00:00] restored saved work files from the previous run",
   "[2026-12-24T22:58:06+00:00] narration: 7.6 min at speed 1.00, 863 timed words, voice ar-VoiceTut-Mohammed (voxcpm)",
-  "[2026-12-24T23:06:33+00:00] long video rendered in 428s: 1920x1080, 7.6 min"
+  "[2026-12-24T23:06:33+00:00] long video rendered in 428s: 1920x1080, 7.6 min",
+  "[2026-12-24T23:06:56+00:00] thumbnail ready",
+  "[2026-12-24T23:07:12+00:00] quality checks passed",
+  "[2026-12-24T23:07:17+00:00] long video uploaded: https://youtu.be/QL_ykm7x4sA (public)",
+  "[2026-12-24T23:07:22+00:00] Short 1 now points to the long video. Related video: manual_required",
+  "[2026-12-24T23:07:22+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3B4g1OT0mSc/edit → 'Related video' → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب” (https://youtu.be/QL_ykm7x4sA) → Save.",
+  "[2026-12-24T23:07:22+00:00] Short 2 now points to the long video. Related video: manual_required",
+  "[2026-12-24T23:07:22+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/H2Tyu42aF6Y/edit → 'Related video' → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب” (https://youtu.be/QL_ykm7x4sA) → Save."
  ],
  "assets": {
   "shorts": [
@@ -134,7 +136,7 @@
     "title": "هل كان عنترة أشجع العرب حقاً؟"
    }
   ],
-  "work": "937235027",
+  "work": "937236526",
   "long": {
    "file": "20261223-113246-mo--long.mp4",
    "asset": "937232912",
@@ -152,11 +154,18 @@
     "uploaded_at": "2026-12-24T20:05:59+00:00",
     "title": "لماذا رفض عنترة القتال وسط المعركة؟",
     "related": {
-     "status": "none"
+     "status": "manual_required",
+     "short_id": "3B4g1OT0mSc",
+     "long_id": "QL_ykm7x4sA",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3B4g1OT0mSc/edit → 'Related video' → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب” (https://youtu.be/QL_ykm7x4sA) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
     },
     "playlist": "حكايات العرب (عربي)",
     "comment_id": "Ugx66Brev4Kq6mxmCsl4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 28,
+    "is_short": true
    },
    {
     "n": 2,
@@ -166,16 +175,37 @@
     "uploaded_at": "2026-12-24T20:06:03+00:00",
     "title": "هل كان عنترة أشجع العرب حقاً؟",
     "related": {
-     "status": "none"
+     "status": "manual_required",
+     "short_id": "H2Tyu42aF6Y",
+     "long_id": "QL_ykm7x4sA",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/H2Tyu42aF6Y/edit → 'Related video' → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب” (https://youtu.be/QL_ykm7x4sA) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
     },
     "playlist": "حكايات العرب (عربي)",
     "comment_id": "UgxPz_67vebW7b8Bo9d4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 25,
+    "is_short": true
    }
-  ]
+  ],
+  "long": {
+   "video_id": "QL_ykm7x4sA",
+   "url": "https://youtu.be/QL_ykm7x4sA",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-24T23:07:17+00:00",
+   "thumbnail": "set",
+   "playlist": "حكايات العرب (عربي)",
+   "comment_id": "Ugybim7oG5tg8ZUXj2N4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-24T23:06:53+00:00",
+ "updated": "2026-12-24T23:07:24+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -1338,5 +1368,61 @@
    384.3,
    "سهم الغدر وسر الخلود"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261223-113246-mo-/thumb.jpg",
+ "qa": {
+  "checked": "2026-12-24T23:07:09+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261223-113246-mo--long.mp4",
+   "title": "عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب",
+   "description": "نأخذكم في رحلة تحقيق تاريخية لسيرة عنترة بن شداد، لنكشف كيف استطاع بذكائه وشعره كسر قيود العبودية والطبقات الصارمة في الجاهلية ليصبح فارس العرب الأبرز.\n\nالفصول\n00:00 لغز الحرية المستحيلة\n01:07 مرارة العبودية ومكائد الدار\n02:21 الكر والحلاب: مساومة الوجود\n03:44 عقل الفارس لا عضلاته\n04:56 حقيقة عبلة وعصافير النعمان\n06:24 سهم الغدر وسر الخلود\n\nالمصادر\n• Wikipedia: عنترة بن شداد — https://ar.wikipedia.org/wiki/عنترة_بن_شداد\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الصور إعادة تخيل مولّدة بالذكاء الاصطناعي وليست صورًا تاريخية. الحقائق والأرقام من المصادر المذكورة أعلاه.\n\n#عنترة_بن_شداد #حكايات_العرب #تاريخ_العرب",
+   "tags": "عنترة بن شداد, فارس العرب, العرب في الجاهلية, بني عبس, عبلة, شعر العرب, قصص عربية, تاريخ العرب القديم, فرسان الجاهلية, تاريخ العرب, التاريخ العربي, حكايات التاريخ, تاريخ, قصص تاريخية, الأندلس, التاريخ الإسلامي, وثائقي",
+   "thumbnail": "state/jobs/20261223-113246-mo-/thumb.jpg",
+   "titles": [
+    "عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب",
+    "كيف كسر عنترة بن شداد نظام الطبقات في الجاهلية؟",
+    "حقيقة عنترة بن شداد: الشعر والذكاء الذي صنع الأسطورة"
+   ],
+   "pinned_comment": "في رأيكم، هل كان لشعر عنترة الدور الأكبر في نيل حريته أم ذكاؤه العسكري في المعارك؟ شاركونا آراءكم في التعليقات!",
+   "playlist": "حكايات العرب"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261223-113246-mo--short1.mp4",
+    "title": "لماذا رفض عنترة القتال وسط المعركة؟",
+    "description": "كيف أجبر هذا العبد والده أن يمنحه الحرية بسبع كلمات فقط وسط المعركة؟\n\n▶ الفيديو الكامل: عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية.\n\n#Shorts #عنترة_بن_شداد #تاريخ_العرب #قصص_عربية",
+    "titles": [
+     "لماذا رفض عنترة القتال وسط المعركة؟",
+     "كيف انتزع عنترة حريته بسبع كلمات؟",
+     "السر وراء صمت عنترة ساعة الهجوم"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب”."
+   },
+   {
+    "n": 2,
+    "file": "20261223-113246-mo--short2.mp4",
+    "title": "هل كان عنترة أشجع العرب حقاً؟",
+    "description": "حين سألوا عنترة: 'هل أنت أشجع الناس؟' صدمهم بإجابة لم يتوقعها أحد!\n\n▶ الفيديو الكامل: عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية.\n\n#Shorts #عنترة_بن_شداد #تاريخ_العرب #قصص_العرب #فرسان_العرب",
+    "titles": [
+     "هل كان عنترة أشجع العرب حقاً؟",
+     "سر ذكاء عنترة بن شداد في المعارك",
+     "الحقيقة وراء شجاعة فارس العرب عنترة"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
