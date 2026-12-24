@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T12:20:00+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "narrate",
+ "progress": 94,
+ "detail": "Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.",
  "attempts": {},
  "errors": [
   {
@@ -72,7 +72,10 @@
   "[2026-12-24T07:40:14+00:00] Short 1 rendered: 45.9s — إزاي عرف أبو سفيان إن المسلمين في بدر؟",
   "[2026-12-24T07:54:38+00:00] restored saved work files from the previous run",
   "[2026-12-24T08:41:57+00:00] restored saved work files from the previous run",
-  "[2026-12-24T08:53:28+00:00] Short 2 rendered: 42.4s — ليه أبو جهل رفض يرجع مكة في غزوة بدر؟"
+  "[2026-12-24T08:53:28+00:00] Short 2 rendered: 42.4s — ليه أبو جهل رفض يرجع مكة في غزوة بدر؟",
+  "[2026-12-24T08:53:38+00:00] Short 1 uploaded: https://youtube.com/shorts/jy0UXVFDOow (public). Related video: none",
+  "[2026-12-24T08:53:43+00:00] Short 2 uploaded: https://youtube.com/shorts/rGl1L3QdYCA (public). Related video: none",
+  "[2026-12-24T08:53:43+00:00] Shorts published before the long video (shorts_first)"
  ],
  "assets": {
   "shorts": [
@@ -93,13 +96,41 @@
     "title": "ليه أبو جهل رفض يرجع مكة في غزوة بدر؟"
    }
   ],
-  "work": "933328787"
+  "work": "933501464"
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "jy0UXVFDOow",
+    "url": "https://youtube.com/shorts/jy0UXVFDOow",
+    "privacy": "public",
+    "uploaded_at": "2026-12-24T08:53:37+00:00",
+    "title": "إزاي عرف أبو سفيان إن المسلمين في بدر؟",
+    "related": {
+     "status": "none"
+    },
+    "comment_id": "UgxiGb38j0nzsnZ86Bh4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   },
+   {
+    "n": 2,
+    "video_id": "rGl1L3QdYCA",
+    "url": "https://youtube.com/shorts/rGl1L3QdYCA",
+    "privacy": "public",
+    "uploaded_at": "2026-12-24T08:53:42+00:00",
+    "title": "ليه أبو جهل رفض يرجع مكة في غزوة بدر؟",
+    "related": {
+     "status": "none"
+    },
+    "playlist": "غزوات الرسول ﷺ (عربي)",
+    "comment_id": "Ugx395nHKLTlqpO7_ZZ4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ]
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-24T08:53:28+00:00",
+ "updated": "2026-12-24T09:15:05+00:00",
  "plan": {
   "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
   "logline": "كيف واجه ثلاثمائة رجل جيشاً ضخماً في بدر ليغيروا تاريخ الجزيرة العربية للأبد؟",
@@ -1058,5 +1089,5 @@
   ]
  },
  "script_approved": true,
- "shorts_first": true
+ "shorts_first": "done"
 }
