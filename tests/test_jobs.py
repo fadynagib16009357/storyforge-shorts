@@ -466,3 +466,26 @@ def test_body_decoded_long_video_every_8_hours(monkeypatch):
     assert discover.due_jobs(t(12)) == []
     assert discover.due_jobs(t(16)) and discover.due_jobs(t(20)) == [] # three a day at most
     assert discover.due_jobs(datetime(2026, 12, 20, 0, 17, tzinfo=timezone.utc))  # next day starts again
+
+
+def test_shorts_first_runs_shorts_then_returns_to_narrate(monkeypatch, tmp_path):
+    from storyforge import jobs
+    calls = []
+    job = {"id": "x", "long_minutes": 8, "shorts_first": True, "stage": "narrate", "log": [], "plan": {}}
+    monkeypatch.setattr(jobs, "work_dir", lambda j: tmp_path)
+    monkeypatch.setattr(jobs, "stage_shorts", lambda j, d: (calls.append("shorts"), jobs._set(j, "shorts", "x")))
+    monkeypatch.setattr(jobs, "stage_publish", lambda j, d, shorts_only=False: calls.append(("publish", shorts_only)))
+    monkeypatch.setattr(jobs, "save", lambda *a, **k: None)
+
+    class Stop(Exception):
+        pass
+
+    def need(*a):
+        raise Stop()
+    monkeypatch.setattr(jobs, "_need", need)
+    try:
+        jobs.stage_narrate(job, 0)
+    except Stop:
+        pass
+    assert calls == ["shorts", ("publish", True)]
+    assert job["stage"] == "narrate" and job["shorts_first"] == "done"

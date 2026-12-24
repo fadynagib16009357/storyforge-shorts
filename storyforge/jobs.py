@@ -528,6 +528,19 @@ def handle_request(req):
         kw = {k: bool(req[k]) for k in ("auto", "paused") if k in req}
         discover.set_schedule(key, **kw)
         return f"schedule {key}: {kw}"
+    if a == "shorts_first":  # owner 2026-12-24: put a job's Shorts out before its long video is finished
+        out = []
+        for jid in req.get("ids") or [req.get("id")]:
+            job = load(str(jid or ""))
+            if not job or job.get("status") in ("done", "cancelled", "failed"):
+                out.append(f"{jid}: not active")
+                continue
+            if job.get("shorts_first") != "done":
+                job["shorts_first"] = True
+            log(job, "shorts_first: the Shorts will be made and published before the long narration")
+            save(job)
+            out.append(f"{jid}: shorts_first")
+        return "shorts_first: " + ", ".join(out)
     if a == "voice_sample":  # owner 2026-12-23: hear the Chatterbox voice; saved to state/previews/ as an MP3
         import subprocess
         import numpy as np
@@ -1112,6 +1125,16 @@ def stage_narrate(job, deadline):
         return  # Shorts-only job: each Short is narrated when it is rendered
     if (wd / "long_voice.npz").exists() and (wd / "long_timing.json").exists() and not job.pop("redo_narration", False):
         return
+    if job.get("shorts_first") is True:
+        # owner 2026-12-24: publish the job's Shorts while the long narration is still being recorded
+        try:
+            stage_shorts(job, deadline)
+            stage_publish(job, deadline, shorts_only=True)
+        finally:
+            job["stage"] = "narrate"  # _set() inside moved it; the long narration comes next
+        job["shorts_first"] = "done"
+        log(job, "Shorts published before the long video (shorts_first)")
+        save(job, push=True)
     _need(deadline, 600, "narration")
     plan = job["plan"]
     from . import planner
@@ -1443,7 +1466,7 @@ def ref_tag(job, what):
     return "sf" + hashlib.sha1(f"{job['id']}:{what}".encode()).hexdigest()[:12]
 
 
-def stage_publish(job, deadline):
+def stage_publish(job, deadline, shorts_only=False):
     from . import related, youtube
     mode = publish_mode(job)
     if mode == "hold":
@@ -1535,7 +1558,7 @@ def stage_publish(job, deadline):
                 rec["pin"] = "posted; pin it in Studio (the API can't pin)"
 
     # 1) long-form video first, so every Short can point to it
-    if job.get("long_minutes") and not (ytj.get("long") or {}).get("video_id"):
+    if job.get("long_minutes") and not shorts_only and not (ytj.get("long") or {}).get("video_id"):
         _set(job, "publish", "Uploading the long video", PROGRESS["publish"])
         save(job, push=True)
         vid, privacy = upload_one("long", job["assets"]["long"], plan["yt"]["title"], long_description(job),
@@ -1561,6 +1584,13 @@ def stage_publish(job, deadline):
         add_captions(job, cconf)
         save(job, push=True)
     long_id = (ytj.get("long") or {}).get("video_id")
+    if long_id:  # Shorts published before the long video (shorts_first): point them to it now
+        for rec in ytj.get("shorts", []):
+            if rec.get("video_id") and (rec.get("related") or {}).get("status") == "none":
+                rec["related"] = related.link(rec["video_id"], long_id, plan["yt"]["title"])
+                log(job, f"Short {rec['n']} now points to the long video. Related video: {rec['related']['status']}")
+                if rec["related"]["status"] == "manual_required":
+                    log(job, f"ACTION NEEDED for Short {rec['n']}: {rec['related']['instructions']}", "warn")
 
     # 2) Shorts, each published as soon as it's uploaded, linked to the long video where possible
     blocked = {b.split(":")[0] for b in (job.get("qa") or {}).get("blocked", [])}
