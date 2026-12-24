@@ -32,7 +32,8 @@ for tag, kw in modes.items():
     for i, text in enumerate(lines[:n]):
         t0 = time.time()
         try:
-            wav = model.generate(text=prefix + text, cfg_value=2.0, inference_timesteps=10, seed=42, **kw)
+            torch.manual_seed(42)
+            wav = model.generate(text=prefix + text, cfg_value=2.0, inference_timesteps=10, **kw)
             sf.write(os.path.join(out, f"{tag}-{i:02d}.wav"), wav, model.tts_model.sample_rate)
             notes["runs"].append({"tag": tag, "i": i, "sec": len(wav) / model.tts_model.sample_rate, "gen": time.time() - t0})
         except Exception as e:
