@@ -20,7 +20,7 @@ jobs:
       - name: VoxCPM environment
         run: |
           python -m venv ~/vox
-          ~/vox/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          ~/vox/bin/pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           ~/vox/bin/pip install -q voxcpm soundfile faster-whisper
           df -h / | tail -1
       - run: ~/vox/bin/python tools/voxcpm/sample.py samples
