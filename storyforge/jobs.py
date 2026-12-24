@@ -1349,7 +1349,11 @@ def stage_qa(job, deadline):
         tmin = job["long_minutes"] * 60
         long_info = job["assets"]["long"]
         lp = fetch_video(job, long_info)
-        meta, problems = render.validate(lp, (config.LONG_W, config.LONG_H), tmin * 0.7, tmin * 1.35)
+        lo = tmin * 0.7
+        if job.get("tts_engine") in ("voicetut", "voxcpm"):
+            # owner 2026-12-23: these voices are never time-stretched, so the video is as long as the natural telling
+            lo = min(lo, 180.0)
+        meta, problems = render.validate(lp, (config.LONG_W, config.LONG_H), lo, tmin * 1.35)
         qa["long"] += problems
         got = len(timing["words"])
         from .planner import _words
