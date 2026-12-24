@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-24T01:37:18+00:00
+Updated: 2026-12-24T02:19:11+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -27,12 +27,12 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 - **Master 10 Phrasal Verbs for Travel and Airports** — done · done · 100% — Finished — see the related-video step for each Short
 - **What Is Your English Level? A1, A2, B1, B2 or C1 - Take This Quick Test. 15 questions in 5 rounds that get harder (A1, A2, B1, B2, C1). At the end: If you got 0** — done · done · 100% — Finished — see the related-video step for each Short
 - **غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية** — waiting · narrate · 45% — Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.
-- **عنترة بن شداد: من عبد إلى فارس العرب** — waiting · narrate · 80% — Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.
+- **عنترة بن شداد: من عبد إلى فارس العرب** — waiting · narrate · 94% — Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.
 - **English Expressions Quiz: 10 everyday English expressions. For each one, show the expression in a sentence, ask the viewer what it means with 3 choices (A, B, C** — done · done · 100% — Finished — see the related-video step for each Short
 - **Stop Saying 'I Think': 5 Better Ways to Express Your Opinion** — done · done · 100% — Finished
 - **Stop Making These 10 Common English Grammar Mistakes** — done · done · 100% — Finished — see the related-video step for each Short
 
 ## Last run log
 ```
-[2026-12-24T01:37:18+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-24T02:19:11+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
