@@ -547,6 +547,36 @@ def handle_request(req):
             save(job)
             out.append(f"{jid}: shorts_first")
         return "shorts_first: " + ", ".join(out)
+    if a == "restore_files":  # 2026-12-24: a job's work backup was lost; put its files back from a git branch
+        import shutil, subprocess, tempfile
+        job = load(str(req.get("id", "")))
+        if not job or job.get("status") in ("done", "cancelled"):
+            return f"restore_files: {req.get('id')} not active"
+        branch = str(req.get("branch") or "work-restore")
+        with tempfile.TemporaryDirectory() as tmp:
+            subprocess.run(["git", "fetch", "-q", "--depth", "1", "origin", branch], cwd=config.ROOT, check=True)
+            arch = subprocess.run(["git", "archive", "FETCH_HEAD", f"restore/{job['id']}"], cwd=config.ROOT,
+                                  check=True, capture_output=True).stdout
+            subprocess.run(["tar", "-x", "-C", tmp], input=arch, check=True)
+            src = Path(tmp) / "restore" / job["id"]
+            wd = work_dir(job)
+            wd.mkdir(parents=True, exist_ok=True)
+            n = 0
+            for f in src.rglob("*"):
+                if f.is_file():
+                    dst = wd / f.relative_to(src)
+                    dst.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(f, dst)
+                    n += 1
+        (wd / ".restored").write_text(state.iso())  # don't fetch the lost backup
+        backup_work(job)
+        job["attempts"].pop(job.get("stage"), None)
+        if job.get("status") in ("failed", "retrying", "waiting"):
+            job["status"] = "queued"
+        job.pop("retry_after", None)
+        log(job, f"restore_files: {n} work files put back from branch {branch}; backup saved again")
+        save(job)
+        return f"restore_files {job['id']}: {n} files"
     if a == "plan_texts":  # re-apply script corrections to a job that is still being made (missed by a patch bug)
         job = load(str(req.get("id", "")))
         if not job or job.get("status") in ("done", "cancelled", "failed"):
