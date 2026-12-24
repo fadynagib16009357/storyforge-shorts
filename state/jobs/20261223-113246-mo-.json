@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -34,7 +34,6 @@
   "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IB6F0nT6s8c/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save."
  ],
  "log": [
-  "[2026-12-23T14:07:53+00:00] Short 2 rendered: 33.6s — لماذا لا يزال شعر عنترة يصدح عبر الزمان؟",
   "[2026-12-23T14:08:01+00:00] quality checks passed",
   "[2026-12-23T14:08:06+00:00] long video uploaded: https://youtu.be/huHkzPZE2BA (public)",
   "[2026-12-23T14:08:06+00:00] custom thumbnail not set (forbidden: The thumbnail can't be set for the specified video. The request might not be properly authorized.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
@@ -113,7 +112,8 @@
   "[2026-12-24T21:03:24+00:00] restored saved work files from the previous run",
   "[2026-12-24T21:48:46+00:00] restored saved work files from the previous run",
   "[2026-12-24T22:35:24+00:00] restored saved work files from the previous run",
-  "[2026-12-24T22:58:06+00:00] narration: 7.6 min at speed 1.00, 863 timed words, voice ar-VoiceTut-Mohammed (voxcpm)"
+  "[2026-12-24T22:58:06+00:00] narration: 7.6 min at speed 1.00, 863 timed words, voice ar-VoiceTut-Mohammed (voxcpm)",
+  "[2026-12-24T23:06:33+00:00] long video rendered in 428s: 1920x1080, 7.6 min"
  ],
  "assets": {
   "shorts": [
@@ -134,7 +134,13 @@
     "title": "هل كان عنترة أشجع العرب حقاً؟"
    }
   ],
-  "work": "937201545"
+  "work": "937235027",
+  "long": {
+   "file": "20261223-113246-mo--long.mp4",
+   "asset": "937232912",
+   "sha256": "c9a3382a3392f64f82b9896ade1e8fd4855017e39e8146bf6d888503bdb6edf8",
+   "duration": 457.6
+  }
  },
  "youtube": {
   "shorts": [
@@ -169,7 +175,7 @@
   ]
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-24T22:58:27+00:00",
+ "updated": "2026-12-24T23:06:53+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -1306,5 +1312,31 @@
   ]
  },
  "script_approved": true,
- "shorts_first": "done"
+ "shorts_first": "done",
+ "chapters": [
+  [
+   0.0,
+   "لغز الحرية المستحيلة"
+  ],
+  [
+   67.7,
+   "مرارة العبودية ومكائد الدار"
+  ],
+  [
+   141.1,
+   "الكر والحلاب: مساومة الوجود"
+  ],
+  [
+   224.4,
+   "عقل الفارس لا عضلاته"
+  ],
+  [
+   296.9,
+   "حقيقة عبلة وعصافير النعمان"
+  ],
+  [
+   384.3,
+   "سهم الغدر وسر الخلود"
+  ]
+ ]
 }
