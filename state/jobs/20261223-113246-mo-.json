@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -36,8 +36,6 @@
   "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/H2Tyu42aF6Y/edit → 'Related video' → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب” (https://youtu.be/QL_ykm7x4sA) → Save."
  ],
  "log": [
-  "[2026-12-23T14:16:42+00:00] publishing verified: huHkzPZE2BA=public, rOAGxdNdEv0=public, Brw5lFDFQto=public",
-  "[2026-12-23T14:16:42+00:00] job finished",
   "[2026-12-23T15:01:54+00:00] plan patched before redo: style/characters + 0 scene visuals + 0 narration lines",
   "[2026-12-23T21:07:44+00:00] earlier uploads are deleted or replaced on YouTube; this redo will publish new videos",
   "[2026-12-23T21:07:44+00:00] redo requested from plan: new research and script",
@@ -115,7 +113,9 @@
   "[2026-12-24T23:07:22+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/3B4g1OT0mSc/edit → 'Related video' → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب” (https://youtu.be/QL_ykm7x4sA) → Save.",
   "[2026-12-24T23:07:22+00:00] Short 2 now points to the long video. Related video: manual_required",
   "[2026-12-24T23:07:22+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/H2Tyu42aF6Y/edit → 'Related video' → choose “عنترة بن شداد: اللغز الحقيقي وراء حرية فارس العرب” (https://youtu.be/QL_ykm7x4sA) → Save.",
-  "[2026-12-24T23:12:40+00:00] restored saved work files from the previous run"
+  "[2026-12-24T23:12:40+00:00] restored saved work files from the previous run",
+  "[2026-12-24T23:13:00+00:00] publishing verified: QL_ykm7x4sA=public, 3B4g1OT0mSc=public, H2Tyu42aF6Y=public",
+  "[2026-12-24T23:13:01+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -164,7 +164,7 @@
     "comment_id": "Ugx66Brev4Kq6mxmCsl4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
     "upload_status": "processed",
-    "views": 28,
+    "views": 33,
     "is_short": true
    },
    {
@@ -185,7 +185,7 @@
     "comment_id": "UgxPz_67vebW7b8Bo9d4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
     "upload_status": "processed",
-    "views": 25,
+    "views": 29,
     "is_short": true
    }
   ],
@@ -200,12 +200,12 @@
    "comment_id": "Ugybim7oG5tg8ZUXj2N4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
    "captions": "skipped to save YouTube quota (burned-in captions)",
-   "upload_status": "uploaded",
+   "upload_status": "processed",
    "views": 0
   }
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-24T23:12:40+00:00",
+ "updated": "2026-12-24T23:13:01+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -1424,5 +1424,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
