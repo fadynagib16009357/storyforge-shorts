@@ -569,6 +569,8 @@ def handle_request(req):
                     shutil.copy2(f, dst)
                     n += 1
         (wd / ".restored").write_text(state.iso())  # don't fetch the lost backup
+        if req.get("hold"):  # owner wants to hear it before it goes out
+            job["publish"] = "hold"
         backup_work(job)
         job["attempts"].pop(job.get("stage"), None)
         if job.get("status") in ("failed", "retrying", "waiting"):

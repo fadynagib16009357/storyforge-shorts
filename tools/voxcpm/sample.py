@@ -16,15 +16,14 @@ lines = json.load(open(os.path.join(here, "lines.json"), encoding="utf-8"))
 n = int(os.environ.get("VOX_LINES", "5"))
 ref = os.path.join(here, "mohammed-ref.wav")
 ref_text = "تصدّق إنهم مكنوش عاملين حسابهم لمعركة ولا حرب؟ كانوا طالعين يسيطروا على القافلة وبس، عشان كده ناس كتير تخلفت في المدينة."
-design = "(A middle-aged Egyptian man telling a story to his friends in a Cairo café, warm, relaxed, natural pace)"
+design = "(A deep, warm, middle-aged Arab male documentary narrator, calm and clear, classical Arabic, unhurried)"
 torch.set_num_threads(max(1, os.cpu_count() or 1))
 t0 = time.time()
 model = VoxCPM.from_pretrained("openbmb/VoxCPM2", load_denoiser=False)
 notes = {"load": time.time() - t0, "sr": model.tts_model.sample_rate, "runs": []}
 modes = {
-    "vox-mohammed": dict(reference_wav_path=ref),
-    "vox-mohammed-full": dict(prompt_wav_path=ref, prompt_text=ref_text, reference_wav_path=ref),
-    "vox-design": dict(prefix=design),
+    "msa-mohammed": dict(reference_wav_path=ref),
+    "msa-narrator": dict(prefix=design),
 }
 for tag, kw in modes.items():
     kw = dict(kw)
