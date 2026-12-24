@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {
   "qa_fix": 1
  },
@@ -86,7 +86,8 @@
   "[2026-12-24T06:09:45+00:00] thumbnail ready",
   "[2026-12-24T06:10:58+00:00] QA failed on the long video; re-narrating and re-rendering once: duration 377.0s",
   "[2026-12-24T06:19:26+00:00] restored saved work files from the previous run",
-  "[2026-12-24T06:49:12+00:00] narration: 6.3 min at speed 0.90, 803 timed words, voice ar-VoiceTut-Mohammed (voicetut)"
+  "[2026-12-24T06:49:12+00:00] narration: 6.3 min at speed 0.90, 803 timed words, voice ar-VoiceTut-Mohammed (voicetut)",
+  "[2026-12-24T06:58:55+00:00] long video rendered in 507s: 1920x1080, 6.3 min"
  ],
  "assets": {
   "shorts": [
@@ -107,7 +108,13 @@
     "title": "ليه عنترة رفض يكون أشجع الناس بالطريقة التقليدية؟"
    }
   ],
-  "work": "932869384"
+  "work": "932909200",
+  "long": {
+   "file": "20261223-113246-mo--long.mp4",
+   "asset": "932907645",
+   "sha256": "a9c43f254f885de6a4c4e844d746fa68095926102fcbbbfa48c2b2b2fa1c4a62",
+   "duration": 375.8
+  }
  },
  "youtube": {
   "shorts": [
@@ -142,7 +149,7 @@
   ]
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-24T06:49:32+00:00",
+ "updated": "2026-12-24T06:59:02+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -1265,23 +1272,23 @@
    "بداية الحكاية والعبودية"
   ],
   [
-   65.5,
+   65.8,
    "كلمة واحدة غيرت التاريخ"
   ],
   [
-   130.3,
+   130.7,
    "سر الشجاعة الحقيقية"
   ],
   [
-   193.0,
+   192.8,
    "عبلة والمهر المستحيل"
   ],
   [
-   257.5,
+   256.9,
    "نهاية الفارس الأسطوري"
   ],
   [
-   315.7,
+   314.6,
    "لماذا تهمنا قصة عنترة"
   ]
  ],
