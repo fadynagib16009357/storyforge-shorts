@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
  "status": "running",
- "stage": "narrate",
- "progress": 45,
- "detail": "Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.",
+ "stage": "shorts",
+ "progress": 73,
+ "detail": "Rendering Short 1 of 2",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -34,7 +34,6 @@
   "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/IB6F0nT6s8c/edit → 'Related video' → choose “إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟” (https://youtu.be/ZQgArwOC8rc) → Save."
  ],
  "log": [
-  "[2026-12-23T11:32:46+00:00] job created for money-mechanics: عنترة بن شداد: من عبد إلى فارس العرب (arab_history, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-23T11:43:54+00:00] plan ready: 'عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس', 6 chapters, 53 scenes, 880 words, 2 Shorts",
   "[2026-12-23T11:45:55+00:00] 65 images ready",
   "[2026-12-23T12:20:04+00:00] restored saved work files from the previous run",
@@ -113,17 +112,27 @@
   "[2026-12-24T18:08:47+00:00] restored saved work files from the previous run",
   "[2026-12-24T18:54:10+00:00] restored saved work files from the previous run",
   "[2026-12-24T19:31:40+00:00] shorts_first: the Shorts will be made and published before the long narration",
-  "[2026-12-24T19:31:43+00:00] restored saved work files from the previous run"
+  "[2026-12-24T19:31:43+00:00] restored saved work files from the previous run",
+  "[2026-12-24T19:52:35+00:00] Short 1 rendered: 49.1s — لماذا رفض عنترة القتال وسط المعركة؟"
  ],
  "assets": {
-  "shorts": [],
+  "shorts": [
+   {
+    "file": "20261223-113246-mo--short1.mp4",
+    "asset": "936463765",
+    "sha256": "22d042b68aae07047ca2750b467e41cd6e91aa56f96d0f2f7aeb5e0171cbf266",
+    "n": 1,
+    "duration": 49.1,
+    "title": "لماذا رفض عنترة القتال وسط المعركة؟"
+   }
+  ],
   "work": "936356698"
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-24T19:31:43+00:00",
+ "updated": "2026-12-24T19:52:35+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
