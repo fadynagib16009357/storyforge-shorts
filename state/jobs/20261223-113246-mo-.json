@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
- "status": "running",
- "stage": "images",
+ "status": "waiting",
+ "stage": "narrate",
  "progress": 45,
- "detail": "Generating images: 48/48",
+ "detail": "Paused: VoxCPM was not installed in this run (the Arabic job came later); the next run installs it. Continues automatically in the next run.",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -108,17 +108,18 @@
   "[2026-12-24T17:53:08+00:00] script ready: waiting for review before pictures and narration",
   "[2026-12-24T18:00:57+00:00] plan patched before redo: style/characters + 1 scene visuals + 10 narration lines",
   "[2026-12-24T18:00:57+00:00] script reviewed and approved with corrections",
-  "[2026-12-24T18:00:57+00:00] restored saved work files from the previous run"
+  "[2026-12-24T18:00:57+00:00] restored saved work files from the previous run",
+  "[2026-12-24T18:04:07+00:00] 48 images ready"
  ],
  "assets": {
   "shorts": [],
-  "work": "935942912"
+  "work": "935993523"
  },
  "youtube": {
   "shorts": []
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-24T18:04:05+00:00",
+ "updated": "2026-12-24T18:04:14+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
