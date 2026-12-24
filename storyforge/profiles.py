@@ -237,18 +237,18 @@ PROFILES = {
   gatherings, "footsteps" for walking; about one scene in three gets an effect, not every scene. Calm desert music plays
   softly under the voice by itself.
 - STORYTELLING, not reading (owner 2026-12-23: "it sounds like someone reading, not someone telling a story"):
-  narrate like a حكواتي telling the story to friends, in Egyptian colloquial (see the LANGUAGE rule). Short spoken
-  sentences of 6-14 words, one idea each, everyday words. Put the listener inside the scene ("تخيّل الصحراء في تلك الليلة..."),
+  narrate like a classic Arab حكواتي, in simple, clear فصحى (see the LANGUAGE rule). Short spoken
+  sentences of 6-14 words, one idea each, common words. Put the listener inside the scene ("تخيّل الصحراء في تلك الليلة..."),
   build suspense with questions and turns ("لكن..."، "وفجأة..."، "وهنا بدأت الحكاية الحقيقية."), tell what people
   did, decided and felt, then what happened next. Never a row of dates, numbers or names: at most one date per
   chapter. Every scene moves the story forward; recap nothing.
 - Write for the voice: commas where a storyteller takes a breath, "..." for a dramatic pause, vowel marks only on a
   name or word the voice would clearly misread (not everywhere). Never put two sentences that start with the same words
   next to each other.
-- The narrator was NOT there: never "we", "us", "our army", "قررنا"، "اجتمعنا"، "جيشنا"; always "المسلمين"، "قريش"، "هم".
+- The narrator was NOT there: never "we", "us", "our army", "قررنا"، "اجتمعنا"، "جيشنا"; always "المسلمون"، "قريش"، "هم".
 - NEVER put words in the mouth of the Prophet or a companion: no "قال النبي إن..." and no invented speech or thoughts.
-  Tell what they did ("استشار أصحابه"، "اختار المكان جنب الآبار") and, only if the research notes quote it, a famous
-  saying word for word with "زي ما بتقول كتب السيرة". No invented details at all: if it is not in the notes, leave it out.
+  Tell what they did ("استشار أصحابه"، "اختار المكان قرب الآبار") and, only if the research notes quote it, a famous
+  saying word for word with "كما تروي كتب السيرة". No invented details at all: if it is not in the notes, leave it out.
 - Narrator, never a historian or eyewitness: no invented personal experience.
 - The app itself adds "صلّوا على النبي" as the first line and the call to action as the last line of every video and
   Short (owner 2026-12-23): do NOT write any greeting, prayer line or like/subscribe request yourself.
@@ -270,7 +270,9 @@ PROFILES = {
   camels, palm trees, distant armies of unidentifiable figures, maps, swords or banners without text. Never write a
   "visual" that names them.""",
         "research": ["wikipedia"], "needs_research": True,
-        "dialect": "egyptian",  # planner.to_egyptian: the Egyptian agent re-reads every line
+        # owner 2026-12-24: the voice models pronounce Egyptian colloquial badly ("like a child learning to talk, half
+        # the words swallowed"); the channel is told in simple فصحى from now on (no Egyptian agent)
+        "dialect": "msa",
         # owner 2026-12-23: the first pictures showed mosques and street lamps in a pre-Islamic story: the look follows
         # the story's era, set in each scene's "visual" (see the rules), never a generic Islamic city
         "style": "cinematic historical documentary film still, period-accurate setting for the story's exact era, natural "
@@ -286,21 +288,18 @@ PROFILES = {
         "short_cta": 'watch the full video, ending with exactly: "الحكاية كاملة على القناة."',
         # owner 2026-12-23: every long video and Short starts and ends with these lines (added by planner._bookend)
         "open_line": "صلّوا على النبي، عليه الصلاة والسلام.",
-        "close_line": "ماتنسوش اللايك والاشتراك، وصلّوا على النبي، وهستناكم بكرة على القهوة في قصة جديدة.",
-        # owner 2026-12-23: VoiceTut is trained on Egyptian Arabic only; narration in فصحى came out slurred and read.
-        # The narration is now told in Egyptian colloquial, like a café storyteller.
-        "ar_rule": """LANGUAGE: the narration ("text" of every scene, in the long video and the Shorts) is spoken EGYPTIAN
-COLLOQUIAL Arabic (العامية المصرية), exactly like a man telling the story to his friends on an ahwa (قهوة) in Cairo
-(owner 2026-12-23): warm, relaxed, talking TO the listeners, asking them questions, reacting to the story himself
-("يا نهار أبيض!"، "تصدّق؟"), never reading. Examples: "تخيّل يا سيدي...",
-"بص بقى..."، "وهنا بقى الحكاية قلبت"، "عارف حصل إيه؟". Natural Egyptian words and grammar (ده، دي، كان عايز، راح، مش،
-إزاي، ليه، عشان، دلوقتي), never فصحى sentence structure. Names, places, poetry lines and any Quran verse or hadith stay in
-their original wording (say "زي ما بيقول القرآن" / "زي ما قال الشاعر" before them). EVERYTHING else the viewer
-sees is Egyptian colloquial too (owner 2026-12-23: "خلي كله بالعامية المصرية"): titles, hook lines, screen hooks,
-thumbnail text, chapter titles, descriptions, hashtags and pinned comments ("إزاي عنترة اتحول من عبد لأشهر فارس
-عند العرب؟"). Keep the main names and keywords people search for (عنترة بن شداد، غزوة بدر) in every title. Keep JSON keys, "visual" descriptions (ENGLISH), "camera", "sfx", "delivery"
-and "beat" values in English. Write numbers as words. No English words inside the narration. Vowel marks only on a
-word the voice would clearly misread.""",
+        "close_line": "لا تنسوا الإعجاب والاشتراك، وصلّوا على النبي، ونلقاكم غدًا على القهوة في حكاية جديدة.",
+        # owner 2026-12-24: simple فصحى storytelling (the voices read Egyptian colloquial badly)
+        "ar_rule": """LANGUAGE: the narration ("text" of every scene, in the long video and the Shorts) is SIMPLE, CLEAR
+MODERN STANDARD ARABIC (فصحى مبسّطة) told like a classic Arab حكواتي (owner 2026-12-24): warm and alive, talking TO the
+listeners and asking them questions ("تخيّلوا..."، "أتعرفون ماذا حدث؟"، "وهنا انقلبت الحكاية...")، never dry or academic.
+Correct grammar, common words, short sentences; no Egyptian or other dialect words. Names, places, poetry lines and any
+Quran verse or hadith stay in their original wording ("كما يقول القرآن" / "كما قال الشاعر" before them). EVERYTHING
+else the viewer sees is فصحى too: titles, hook lines, screen hooks, thumbnail text, chapter titles, descriptions,
+hashtags and pinned comments ("كيف تحوّل عنترة من عبدٍ إلى أشهر فرسان العرب؟"). Keep the main names and keywords people
+search for (عنترة بن شداد، غزوة بدر) in every title. Keep JSON keys, "visual" descriptions (ENGLISH), "camera", "sfx",
+"delivery" and "beat" values in English. Write numbers as words. No English words inside the narration. Vowel marks
+only on a name or word the voice would clearly misread.""",
         "formats": {
             "documentary": "the full story in order, from the beginning to what it left behind",
             "investigation": "open with the mystery or question, test the explanations one by one, reveal the best answer",
