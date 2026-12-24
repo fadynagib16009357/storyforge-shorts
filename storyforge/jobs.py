@@ -1822,7 +1822,8 @@ def needs_voicetut():
     if not config.VOICETUT:
         return False
     before = ("plan", "images", "narrate", "render_long", "thumbnail", "shorts")
-    if any(lang.is_ar(j.get("language")) and j.get("stage") in before for j in active_jobs()):
+    if any(lang.is_ar(j.get("language")) and j.get("stage") in before
+           for j in all_jobs() if j["status"] in ACTIVE or j["status"] == "held"):  # held: a script approval may free it
         return True
     for d, pattern in (("requests", "*.json"), ("scripts/queue", "*/*.json")):
         for p in (config.STATE_DIR / d).glob(pattern):
