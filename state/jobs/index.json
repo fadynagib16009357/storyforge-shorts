@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:09:43+00:00",
+ "updated": "2026-12-24T06:10:58+00:00",
  "channels": {
   "bible-chronicles": {
    "name": "English@studios",
@@ -484,15 +484,15 @@
    "channel": "money-mechanics",
    "title": "إزاي عنترة اتحول من عبد لأشهر فارس عند العرب؟",
    "status": "running",
-   "stage": "thumbnail",
-   "progress": 70,
-   "detail": "Making the thumbnail",
+   "stage": "narrate",
+   "progress": 88,
+   "detail": "Checking quality",
    "created": "2026-12-23T11:32:46+00:00",
-   "updated": "2026-12-24T06:09:43+00:00",
+   "updated": "2026-12-24T06:10:58+00:00",
    "publish": "auto",
    "shorts": 2,
    "long_minutes": 10,
-   "thumb": null,
+   "thumb": "state/jobs/20261223-113246-mo-/thumb.jpg",
    "long": null,
    "short_videos": [
     {
@@ -525,7 +525,7 @@
     }
    ],
    "files": {
-    "long": "20261223-113246-mo--long.mp4",
+    "long": null,
     "shorts": [
      "20261223-113246-mo--short1.mp4",
      "20261223-113246-mo--short2.mp4"
@@ -536,9 +536,23 @@
     "custom thumbnail not set (forbidden: The thumbnail can't be set for the specified video. The request might not be properly authorized.). Custom thumbnails need a phone-verified channel: https://www.youtube.com/verify — then upload state/jobs/.../thumb.jpg in Studio.",
     "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/rOAGxdNdEv0/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
     "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/Brw5lFDFQto/edit → 'Related video' → choose “عنترة بن شداد: من قيود العبودية إلى زعامة قبيلة عبس” (https://youtu.be/huHkzPZE2BA) → Save.",
-    "Egyptian agent rewrote 1 narration lines into Egyptian colloquial"
+    "Egyptian agent rewrote 1 narration lines into Egyptian colloquial",
+    "QA failed on the long video; re-narrating and re-rendering once: duration 377.0s"
    ],
-   "qa": null,
+   "qa": {
+    "checked": "2026-12-24T06:09:52+00:00",
+    "long": [
+     "duration 377.0s"
+    ],
+    "shorts": {
+     "1": [],
+     "2": []
+    },
+    "thumbnail": [],
+    "metadata": [],
+    "blocked": [],
+    "passed": false
+   },
    "upload_kit": null
   },
   {
