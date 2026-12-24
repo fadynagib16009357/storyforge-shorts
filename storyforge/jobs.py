@@ -716,8 +716,10 @@ def handle_request(req):
             for f in ("long_voice.npz", "long_timing.json"):
                 (work_dir(job) / f).unlink(missing_ok=True)
             job["assets"] = {"shorts": []}
-            for k in ("qa", "upload_kit", "thumb_path", "chapters"):
-                job.pop(k, None)
+            for k in ("qa", "upload_kit", "thumb_path", "chapters", "script_approved", "shorts_first"):
+                job.pop(k, None)  # a new script is reviewed again
+            if req.get("tts_engine"):
+                job["tts_engine"] = req["tts_engine"]
             job["stage"], job["status"], job["detail"] = "plan", "queued", "Re-writing the script from fresh research"
             job["attempts"] = {}
             log(job, "redo requested from plan: new research and script")
