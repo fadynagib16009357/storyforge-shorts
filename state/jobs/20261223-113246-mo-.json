@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T11:32:46+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -78,7 +78,8 @@
   "[2026-12-24T03:52:01+00:00] restored saved work files from the previous run",
   "[2026-12-24T04:37:41+00:00] restored saved work files from the previous run",
   "[2026-12-24T05:33:42+00:00] restored saved work files from the previous run",
-  "[2026-12-24T06:03:46+00:00] narration: 6.3 min at speed 0.90, 803 timed words, voice ar-VoiceTut-Mohammed (voicetut)"
+  "[2026-12-24T06:03:46+00:00] narration: 6.3 min at speed 0.90, 803 timed words, voice ar-VoiceTut-Mohammed (voicetut)",
+  "[2026-12-24T06:09:24+00:00] long video rendered in 290s: 1920x1080, 6.3 min"
  ],
  "assets": {
   "shorts": [
@@ -99,7 +100,13 @@
     "title": "ليه عنترة رفض يكون أشجع الناس بالطريقة التقليدية؟"
    }
   ],
-  "work": "932686474"
+  "work": "932709386",
+  "long": {
+   "file": "20261223-113246-mo--long.mp4",
+   "asset": "932707760",
+   "sha256": "7eacada3a542c03f6a388bdf03fa4678da9a8b0e77522eab795e742b69cc125b",
+   "duration": 377.0
+  }
  },
  "youtube": {
   "shorts": [
@@ -134,7 +141,7 @@
   ]
  },
  "tts_engine": "voicetut",
- "updated": "2026-12-24T06:04:07+00:00",
+ "updated": "2026-12-24T06:09:43+00:00",
  "licenses": {
   "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
   "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
@@ -1250,5 +1257,31 @@
   ]
  },
  "script_approved": true,
- "shorts_first": "done"
+ "shorts_first": "done",
+ "chapters": [
+  [
+   0.0,
+   "بداية الحكاية والعبودية"
+  ],
+  [
+   65.5,
+   "كلمة واحدة غيرت التاريخ"
+  ],
+  [
+   130.3,
+   "سر الشجاعة الحقيقية"
+  ],
+  [
+   193.0,
+   "عبلة والمهر المستحيل"
+  ],
+  [
+   257.5,
+   "نهاية الفارس الأسطوري"
+  ],
+  [
+   315.7,
+   "لماذا تهمنا قصة عنترة"
+  ]
+ ]
 }
