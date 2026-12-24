@@ -78,7 +78,17 @@ VOICETUT_TAKES = env_int("VOICETUT_TAKES", 3)  # takes per line at most; Whisper
 # owner 2026-12-23: "VoiceTut only": an Arabic video never switches to the Microsoft/Google/Piper voices; if VoiceTut
 # can't run, the job waits and tries VoiceTut again (VOICETUT_ONLY=0 brings the normal Arabic voice back as fallback)
 VOICETUT_ONLY = env_bool("VOICETUT_ONLY", True)
-VOICETUT_SKIPPED = env_bool("VOICETUT_SKIPPED")  # this run did not install it (no Arabic job was waiting at the start)
+VOICETUT_SKIPPED = env_bool("VOICETUT_SKIPPED")
+# VoxCPM2 (OpenBMB, Apache-2.0, free, CPU): owner 2026-12-24 "use VoxCPM from now on" for قهوة الحكاوي (channel
+# "tts_engine": "voxcpm"). Own Python environment like VoiceTut; the voice is copied from a reference clip
+# (assets/voices/<speaker>.wav, its words in <speaker>.txt). Jobs already narrated with VoiceTut keep VoiceTut.
+VOXCPM = env_bool("VOXCPM", True)
+VOXCPM_HOME = env("VOXCPM_HOME", os.path.expanduser("~/.cache/sf-voxcpm"))
+VOXCPM_PYTHON = env("VOXCPM_PYTHON", os.path.join(VOXCPM_HOME, "bin", "python"))
+VOXCPM_STEPS = env_int("VOXCPM_STEPS", 10)
+VOXCPM_TAKES = env_int("VOXCPM_TAKES", 2)  # takes per line at most; Whisper picks the one that matches the script
+VOXCPM_FULL_CLONE = env_bool("VOXCPM_FULL_CLONE", False)  # also give the clip's words (closest copy of the voice)
+VOXCPM_SKIPPED = env_bool("VOXCPM_SKIPPED")  # this run did not install it  # this run did not install it (no Arabic job was waiting at the start)
 GEMINI_MODEL = env("GEMINI_MODEL")  # optional; auto-picks the newest Flash model
 FAL_KEY = env("FAL_KEY")  # fal.ai: new mascot pictures (paid, prepaid balance; see storyforge/mascot.py)
 MASCOT_MAX_USD_PER_VIDEO = float(env("MASCOT_MAX_USD_PER_VIDEO") or 2)

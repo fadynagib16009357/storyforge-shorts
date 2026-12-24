@@ -54,8 +54,9 @@ CHANNELS = {
         "schedule": {"long_weekdays": [0, 1, 2, 3, 4, 5, 6], "long_minutes": 10, "shorts_per_long": 2, "shorts_per_day": 2},
         "playlists": True, "post_pinned_comment": True,
         # Edge voice only: if Edge can't be reached the video waits and retries, never the offline Piper voice
-        # owner 2026-12-23: narrated by Chatterbox (no daily limit); the Edge voice only if Chatterbox can't run
-        "edge_only": True, "tts_engine": "chatterbox",
+        # owner 2026-12-24: narrated by VoxCPM2 (voice copied from the Mohammed clip); jobs already narrated with
+        # VoiceTut finish with VoiceTut
+        "edge_only": True, "tts_engine": "voxcpm",
         # captions are burned in; save YouTube quota for uploads
         "upload_captions": False,
     },

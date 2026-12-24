@@ -149,10 +149,24 @@ jobs:
         continue-on-error: true
         run: bash tools/install_voicetut.sh
 
+      - name: Cache VoxCPM voice (Arabic)
+        if: steps.plan.outputs.arabic == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/sf-voxcpm
+          key: sf-voxcpm-${{ runner.os }}-${{ hashFiles('requirements-voxcpm.txt', 'tools/install_voxcpm.sh') }}
+
+      - name: Install VoxCPM voice (Arabic jobs only; a job waits and tries again if this fails)
+        if: steps.plan.outputs.arabic == 'true'
+        continue-on-error: true
+        timeout-minutes: 25
+        run: bash tools/install_voxcpm.sh
+
       - name: Produce and publish
         if: steps.plan.outputs.work == 'true'
         env:
           VOICETUT_SKIPPED: ${{ steps.plan.outputs.arabic != 'true' }}
+          VOXCPM_SKIPPED: ${{ steps.plan.outputs.arabic != 'true' }}
           VOICETUT_STEPS: ${{ vars.VOICETUT_STEPS }}
         run: python -m storyforge run --budget 45
 

@@ -166,6 +166,10 @@ class VoicetutUnavailable(RuntimeError):
     """VoiceTut can't be used (not installed or failed): the whole video uses the normal Arabic voice."""
 
 
+class VoxcpmUnavailable(VoicetutUnavailable):
+    """VoxCPM can't be used right now (not installed or failed): the job waits and tries again (never a mix of voices)."""
+
+
 class OutOfTime(RuntimeError):
     """Not enough time left in this run to voice the next line; finished lines are cached for the next run."""
 
@@ -173,6 +177,7 @@ class OutOfTime(RuntimeError):
 # ------------------------------------------------------------------ voices with their own Python env (see the workers)
 _cbx = {}  # Chatterbox worker state
 _vt = {}   # VoiceTut worker state
+_vx = {}   # VoxCPM worker state
 
 
 def _reply(st, name, err, timeout):
@@ -359,6 +364,52 @@ def voicetut_close():
     _worker_close(_vt)
 
 
+def voxcpm_ref(speaker):
+    """(clip, its words) for a VoxCPM voice: assets/voices/<speaker lower>.wav and .txt."""
+    import os
+    base = os.path.join(str(config.ROOT), "assets", "voices", (speaker or "mohammed").lower())
+    wav = base + ".wav"
+    txt = open(base + ".txt", encoding="utf-8").read().strip() if os.path.exists(base + ".txt") else ""
+    return (wav if os.path.exists(wav) else ""), txt
+
+
+def _vx_start(speaker):
+    import os
+    if config.VOXCPM_SKIPPED and not os.path.exists(config.VOXCPM_PYTHON):
+        raise OutOfTime("VoxCPM was not installed in this run (the Arabic job came later); the next run installs it")
+    env = {k: v for k, v in os.environ.items()  # the voice needs none of the app's keys
+           if not re.search(r"KEY|TOKEN|SECRET|CLIENT_ID|ACCOUNT_ID", k)}
+    wav, txt = voxcpm_ref(speaker)
+    env.update(HF_HOME=os.path.join(config.VOXCPM_HOME, "hf"), VOXCPM_STEPS=str(config.VOXCPM_STEPS),
+               VOXCPM_REF_WAV=wav, VOXCPM_REF_TEXT=txt if config.VOXCPM_FULL_CLONE else "")
+    return _worker_start(_vx, "VoxCPM", config.VOXCPM_PYTHON, "voxcpm_worker.py", VoxcpmUnavailable, voxcpm_close, env)
+
+
+def _voxcpm(text, voice, ctx):
+    """Arabic narration with VoxCPM2 in the voice of the reference clip; Whisper picks the best of a few takes."""
+    from . import lang
+    speaker = lang.voicetut_speaker(voice) or "Mohammed"
+    tag = f"{speaker}|{config.VOXCPM_STEPS}|{int(config.VOXCPM_FULL_CLONE)}"
+    best, best_score = None, -1.0
+    for seed in range(max(1, config.VOXCPM_TAKES)):
+        key = f"{tag}|{text}" + (f"|seed{seed}" if seed else "")
+        a = _cached_line("vx", key, {"text": text, "seed": seed}, _vx, lambda: _vx_start(speaker),
+                         "VoxCPM", VoxcpmUnavailable, ctx, len(text.split()))
+        score = take_score(text, a)
+        if score is None:
+            best = a
+            break
+        if score > best_score:
+            best, best_score = a, score
+        if score >= 0.9:
+            break
+    return _finish_line(best, text, 1.0)  # natural pace, never time-stretched (same rule as VoiceTut)
+
+
+def voxcpm_close():
+    _worker_close(_vx)
+
+
 _azure_cache = {}  # (voice, text) -> (audio at normal speed, words): each line is billed by Azure only once per run
 
 
@@ -514,6 +565,8 @@ def synth_line(text, voice, speed, engine=None, ctx=None):
         return _chatterbox(_speakable(text), speed, ctx)
     if engine == "voicetut":
         return _voicetut(_speakable(text), speed, voice, ctx)
+    if engine == "voxcpm":
+        return _voxcpm(_speakable(text), voice, ctx)
     if engine == "piper":
         return _piper(_speakable(text), speed)
     if engine == "gcloud":
@@ -590,6 +643,8 @@ def narrate(story, speed_scale=1.0):
     from . import lang
     engine = story.get("engine") or ("voicetut" if lang.voicetut_speaker(story["voice"]) else
                                      "edge" if is_edge(story["voice"]) else "kokoro")
+    if engine == "voxcpm":  # owner 2026-12-24: VoxCPM for Arabic; if it can't run, the job waits (no other voice)
+        return _narrate(story, speed_scale, "voxcpm")
     if engine == "voicetut":
         try:
             return _narrate(story, speed_scale, "voicetut")

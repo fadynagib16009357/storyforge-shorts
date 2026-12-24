@@ -489,3 +489,19 @@ def test_shorts_first_runs_shorts_then_returns_to_narrate(monkeypatch, tmp_path)
         pass
     assert calls == ["shorts", ("publish", True)]
     assert job["stage"] == "narrate" and job["shorts_first"] == "done"
+
+
+def test_voxcpm_for_new_arabic_jobs_voicetut_jobs_keep_voicetut(monkeypatch, tmp_path):
+    from storyforge import jobs
+    monkeypatch.setattr(jobs, "work_dir", lambda j: tmp_path)
+    for engine, want in ((None, "voxcpm"), ("voxcpm", "voxcpm"), ("voicetut", "voicetut")):
+        job = {"id": "x", "channel": "money-mechanics", "language": "ar", "tts_engine": engine}
+        story = {"voice": "ar-VoiceTut-Mohammed", "edge_only": True}
+        jobs._voice_engine(job, story, 0)
+        assert story["engine"] == want, engine
+
+
+def test_voxcpm_reference_clip_exists():
+    from storyforge import tts
+    wav, txt = tts.voxcpm_ref("Mohammed")
+    assert wav.endswith("mohammed.wav") and txt

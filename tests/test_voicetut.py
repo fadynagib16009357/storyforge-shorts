@@ -85,7 +85,9 @@ def test_waits_for_the_next_run_when_not_installed_in_this_one(vt, tmp_path, mon
 
 def test_arabic_jobs_use_voicetut_on_every_channel_and_keep_a_fallback(monkeypatch):
     monkeypatch.setattr(config, "VOICETUT_ONLY", False)
-    for ch in ("bible-chronicles", "money-mechanics"):
+    vx = jobs.create({"channel": "money-mechanics", "topic": "Pompeii", "language": "ar"})
+    assert vx["voice"] == lang.AR_VOICE and vx["tts_engine"] == "voxcpm"  # owner 2026-12-24: VoxCPM there
+    for ch in ("bible-chronicles",):
         job = jobs.create({"channel": ch, "topic": "Pompeii", "language": "ar"})
         assert job["voice"] == lang.AR_VOICE and job["tts_engine"] == "voicetut"
         s = {"edge_only": True, "voice": job["voice"]}

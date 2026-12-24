@@ -206,7 +206,10 @@ def create(opts):
     if lang.is_ar(o["language"]):
         # Edge TTS is unreachable from GitHub's runners: Azure (Egyptian Shakir) when its key is set, else Google, else Piper
         # owner 2026-12-23: VoiceTut-TTS (free, runs on the runner) comes first
-        job["tts_engine"] = ("voicetut" if lang.voicetut_speaker(o["voice"]) else
+        from . import channels as _ch
+        vx = (_ch.get(o.get("channel") or _ch.DEFAULT).get("tts_engine") == "voxcpm"
+              and config.VOXCPM and lang.voicetut_speaker(o["voice"]))  # owner 2026-12-24: VoxCPM from now on
+        job["tts_engine"] = ("voxcpm" if vx else "voicetut" if lang.voicetut_speaker(o["voice"]) else
                              "azure" if config.AZURE_SPEECH_KEY else
                              "gcloud" if config.GOOGLE_TTS_API_KEY else "piper")
     log(job, f"job created for {o['channel']}: {o['topic']} ({o['profile']}, "
@@ -1075,6 +1078,12 @@ def _voice_engine(job, story, deadline):
     """Pick the narration engine for this job: a cloud fallback the job already switched to, or Chatterbox for a
     channel whose "tts_engine" is "chatterbox" (English only; a job that already fell back keeps its normal voice)."""
     if lang.voicetut_speaker(story.get("voice")):
+        # owner 2026-12-24: VoxCPM for the channel from now on; a job that already narrated with VoiceTut keeps it
+        if (_chan(job, "tts_engine") == "voxcpm" and config.VOXCPM
+                and job.get("tts_engine") in (None, "", "voxcpm")):
+            story["engine"] = "voxcpm"
+            story["_cbx"] = {"cache_dir": str(work_dir(job) / "tts_cache"), "deadline": deadline}
+            return
         if config.VOICETUT and (config.VOICETUT_ONLY or job.get("tts_engine") in (None, "", "voicetut")):
             story["engine"] = "voicetut"
             story["_cbx"] = {"cache_dir": str(work_dir(job) / "tts_cache"), "deadline": deadline}
@@ -1106,7 +1115,7 @@ def _narrate_fit(story, lo, hi, target, max_speed=1.15):
             raise QuotaExhausted("Edge voice", in_hours(1), str(e)[:200])
         if nar.get("engine") in ("piper", "gcloud") and story.get("engine") != nar["engine"]:
             story["engine"] = nar["engine"]  # a cloud voice failed: keep the voice that worked for the next attempt
-        if story.get("engine") in ("chatterbox", "voicetut") and nar.get("engine") != story["engine"]:
+        if story.get("engine") in ("chatterbox", "voicetut", "voxcpm") and nar.get("engine") != story["engine"]:
             story["engine"] = nar["engine"]  # Chatterbox or VoiceTut failed: the rest of this job keeps the normal voice
         total = nar["duration"] + 1.6
         if total > hi and speed < max_speed:
