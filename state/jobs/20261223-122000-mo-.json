@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-23T12:20:00+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
  "attempts": {},
  "errors": [
   {
@@ -52,16 +52,11 @@
   "chart dropped (value 70.0 not found in the research notes): تخيل إن قريش خسرت سبعين قتيل وسبعين أسير، بينما المسلمين ما ",
   "Egyptian agent rewrote 8 narration lines into Egyptian colloquial",
   "could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/933703040); missing files will be regenerated",
-  "could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/935148762); missing files will be regenerated"
+  "could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/935148762); missing files will be regenerated",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/aczfHgC4ZCs/edit → 'Related video' → choose “غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية” (https://youtu.be/01gGx8uV0B4) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MHi06E1R9UY/edit → 'Related video' → choose “غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية” (https://youtu.be/01gGx8uV0B4) → Save."
  ],
  "log": [
-  "[2026-12-23T14:22:02+00:00] plan ready: 'غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية', 6 chapters, 42 scenes, 918 words, 2 Shorts",
-  "[2026-12-23T14:24:26+00:00] 51 images ready",
-  "[2026-12-23T15:01:57+00:00] restored saved work files from the previous run",
-  "[2026-12-23T15:59:44+00:00] cancelled by request",
-  "[2026-12-23T15:59:49+00:00] redo requested from plan: new research and script",
-  "[2026-12-23T15:59:50+00:00] redo requested from plan: new research and script",
-  "[2026-12-23T16:11:23+00:00] plan ready: 'غزوة بدر: تفاصيل اليوم الذي غير موازين القوة', 6 chapters, 49 scenes, 791 words, 2 Shorts",
   "[2026-12-23T16:13:04+00:00] 54 images ready",
   "[2026-12-23T16:13:09+00:00] cancelled by request (during a run)",
   "[2026-12-23T17:06:50+00:00] redo requested from plan: new research and script",
@@ -134,7 +129,14 @@
   "[2026-12-25T03:01:06+00:00] restored saved work files from the previous run",
   "[2026-12-25T03:45:03+00:00] restored saved work files from the previous run",
   "[2026-12-25T04:04:23+00:00] narration: 6.7 min at speed 0.90, 782 timed words, voice ar-VoiceTut-Mohammed (voxcpm)",
-  "[2026-12-25T04:11:58+00:00] long video rendered in 408s: 1920x1080, 6.7 min"
+  "[2026-12-25T04:11:58+00:00] long video rendered in 408s: 1920x1080, 6.7 min",
+  "[2026-12-25T04:12:06+00:00] thumbnail ready",
+  "[2026-12-25T04:12:28+00:00] quality checks passed",
+  "[2026-12-25T04:12:33+00:00] long video uploaded: https://youtu.be/01gGx8uV0B4 (public)",
+  "[2026-12-25T04:12:37+00:00] Short 1 now points to the long video. Related video: manual_required",
+  "[2026-12-25T04:12:37+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/aczfHgC4ZCs/edit → 'Related video' → choose “غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية” (https://youtu.be/01gGx8uV0B4) → Save.",
+  "[2026-12-25T04:12:37+00:00] Short 2 now points to the long video. Related video: manual_required",
+  "[2026-12-25T04:12:37+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MHi06E1R9UY/edit → 'Related video' → choose “غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية” (https://youtu.be/01gGx8uV0B4) → Save."
  ],
  "assets": {
   "shorts": [
@@ -155,7 +157,7 @@
     "title": "كيف كشف أبو سفيان سر المسلمين؟"
    }
   ],
-  "work": "938451394",
+  "work": "938451845",
   "long": {
    "file": "20261223-122000-mo--long.mp4",
    "asset": "938450319",
@@ -173,11 +175,18 @@
     "uploaded_at": "2026-12-25T00:05:32+00:00",
     "title": "لماذا لم تكن غزوة بدر معركة حتمية في بدايتها؟",
     "related": {
-     "status": "none"
+     "status": "manual_required",
+     "short_id": "aczfHgC4ZCs",
+     "long_id": "01gGx8uV0B4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/aczfHgC4ZCs/edit → 'Related video' → choose “غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية” (https://youtu.be/01gGx8uV0B4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
     },
     "playlist": "غزوات الرسول ﷺ (عربي)",
     "comment_id": "Ugz6N28rgLJsC8ieRZ94AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 15,
+    "is_short": true
    },
    {
     "n": 2,
@@ -187,16 +196,37 @@
     "uploaded_at": "2026-12-25T00:05:37+00:00",
     "title": "كيف كشف أبو سفيان سر المسلمين؟",
     "related": {
-     "status": "none"
+     "status": "manual_required",
+     "short_id": "MHi06E1R9UY",
+     "long_id": "01gGx8uV0B4",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/MHi06E1R9UY/edit → 'Related video' → choose “غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية” (https://youtu.be/01gGx8uV0B4) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
     },
     "playlist": "غزوات الرسول ﷺ (عربي)",
     "comment_id": "UgxE0X3XE1mJxldn_xd4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 27,
+    "is_short": true
    }
-  ]
+  ],
+  "long": {
+   "video_id": "01gGx8uV0B4",
+   "url": "https://youtu.be/01gGx8uV0B4",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-25T04:12:33+00:00",
+   "thumbnail": "set",
+   "playlist": "غزوات الرسول ﷺ (عربي)",
+   "comment_id": "Ugz2jyfu1mRTcfhZIXZ4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-25T04:12:04+00:00",
+ "updated": "2026-12-25T04:12:39+00:00",
  "redo_narration": true,
  "replaced_uploads": [
   "jy0UXVFDOow",
@@ -1212,5 +1242,70 @@
    326.2,
    "لماذا تظل بدر علامة فارقة"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261223-122000-mo-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-25T04:12:26+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261223-122000-mo--long.mp4",
+   "title": "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
+   "description": "نأخذكم في رحلة عبر الزمن إلى أحداث غزوة بدر الكبرى، لنستكشف كيف واجه ثلاثمائة وثلاثة عشر رجلاً جيش قريش الجبار وصنعوا نقطة تحول كبرى في تاريخ الإسلام. تعرف معنا على تفاصيل القافلة، والمشاورة الكبرى، والقرار الذي غير موازين القوة في الجزيرة العربية.\n\nالفصول\n00:00 القافلة التي غيرت كل شيء\n01:02 رحلة الصحراء وقلة العتاد\n02:14 استنفار مكة ومسير الألف مقاتل\n03:17 المشاورة الكبرى والقرار الصعب\n04:30 يوم الفرقان وارتفاع شأن الدولة\n05:26 لماذا تظل بدر علامة فارقة\n\nالمصادر\n• Wikipedia: غزوة بدر — https://ar.wikipedia.org/wiki/غزوة_بدر\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الصور إعادة تخيل مولّدة بالذكاء الاصطناعي وليست صورًا تاريخية. الحقائق والأرقام من المصادر المذكورة أعلاه.\n\n#غزوات_الرسول #التاريخ_الإسلامي #قصص_التاريخ",
+   "tags": "غزوة بدر, يوم الفرقان, السيرة النبوية, تاريخ الإسلام, غزوات الرسول, المسلمين وقريش, الجزيرة العربية, معارك تاريخية, تاريخ العرب, التاريخ العربي, حكايات التاريخ, تاريخ, قصص تاريخية, الأندلس, التاريخ الإسلامي, وثائقي",
+   "thumbnail": "state/jobs/20261223-122000-mo-/thumb.jpg",
+   "titles": [
+    "غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية",
+    "قصة غزوة بدر الكبرى: كيف صنع ثلاثمائة رجل نقطة التحول",
+    "يوم الفرقان: تفاصيل غزوة بدر وقراراتها المصيرية"
+   ],
+   "pinned_comment": "في رأيكم، ما هو الدرس الأهم الذي يمكن أن نتعلمه من قرار الصحابة في غزوة بدر؟ شاركونا آراءكم في التعليقات.",
+   "playlist": "غزوات الرسول ﷺ"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261223-122000-mo--short1.mp4",
+    "title": "لماذا لم تكن غزوة بدر معركة حتمية في بدايتها؟",
+    "description": "لماذا لم يعتبر خروج بدر معركة حتمية في بدايته؟\n\n▶ الفيديو الكامل: غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية.\n\n#Shorts #غزوة_بدر #تاريخ_الإسلام #قصص_التاريخ",
+    "titles": [
+     "لماذا لم تكن غزوة بدر معركة حتمية في بدايتها؟",
+     "السر وراء خروج المسلمين الأول في بدر",
+     "قصة غزوة بدر كما لم تسمعها من قبل"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية”."
+   },
+   {
+    "n": 2,
+    "file": "20261223-122000-mo--short2.mp4",
+    "title": "كيف كشف أبو سفيان سر المسلمين؟",
+    "description": "كيف كشف أبو سفيان تحركات المسلمين من آثار الإبل؟\n\n▶ الفيديو الكامل: غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية.\n\n#Shorts #غزوة_بدر #تاريخ_الإسلام #قصص_العرب",
+    "titles": [
+     "كيف كشف أبو سفيان سر المسلمين؟",
+     "سر آثار الإبل في غزوة بدر",
+     "قصة ذكاء أبي سفيان في الصحراء"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
