@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-25T04:57:47+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "narrate",
+ "progress": 94,
+ "detail": "Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.",
  "attempts": {},
  "errors": [
   {
@@ -42,7 +42,10 @@
   "[2026-12-25T05:48:12+00:00] 55 images ready",
   "[2026-12-25T06:25:40+00:00] Short 1 rendered: 58.0s — اللحظة التي غيرت تاريخ حاتم الطائي للأبد",
   "[2026-12-25T06:30:27+00:00] restored saved work files from the previous run",
-  "[2026-12-25T06:49:33+00:00] Short 2 rendered: 52.0s — مواقف كرم لا يعرفها إلا القليل عن حاتم الطائي"
+  "[2026-12-25T06:49:33+00:00] Short 2 rendered: 52.0s — مواقف كرم لا يعرفها إلا القليل عن حاتم الطائي",
+  "[2026-12-25T06:49:41+00:00] Short 1 uploaded: https://youtube.com/shorts/JjOk5aODG3Y (public). Related video: none",
+  "[2026-12-25T06:49:44+00:00] Short 2 uploaded: https://youtube.com/shorts/usm2IIX1Lak (public). Related video: none",
+  "[2026-12-25T06:49:44+00:00] Shorts published before the long video (shorts_first)"
  ],
  "assets": {
   "shorts": [
@@ -63,14 +66,43 @@
     "title": "مواقف كرم لا يعرفها إلا القليل عن حاتم الطائي"
    }
   ],
-  "work": "938960974"
+  "work": "939154722"
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "JjOk5aODG3Y",
+    "url": "https://youtube.com/shorts/JjOk5aODG3Y",
+    "privacy": "public",
+    "uploaded_at": "2026-12-25T06:49:40+00:00",
+    "title": "اللحظة التي غيرت تاريخ حاتم الطائي للأبد",
+    "related": {
+     "status": "none"
+    },
+    "playlist": "حكايات العرب (عربي)",
+    "comment_id": "Ugxn8UTUQqdeib-gpbl4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   },
+   {
+    "n": 2,
+    "video_id": "usm2IIX1Lak",
+    "url": "https://youtube.com/shorts/usm2IIX1Lak",
+    "privacy": "public",
+    "uploaded_at": "2026-12-25T06:49:43+00:00",
+    "title": "مواقف كرم لا يعرفها إلا القليل عن حاتم الطائي",
+    "related": {
+     "status": "none"
+    },
+    "playlist": "حكايات العرب (عربي)",
+    "comment_id": "UgxqL8BFPjJRsGQWp-F4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ]
  },
  "tts_engine": "voxcpm",
- "shorts_first": true,
- "updated": "2026-12-25T06:49:33+00:00",
+ "shorts_first": "done",
+ "updated": "2026-12-25T07:11:31+00:00",
  "plan": {
   "title": "حاتم الطائي: اللحظة التي حولته إلى أكرم العرب",
   "logline": "نستكشف الحدث المفصلي الذي جعل حاتم الطائي رمزاً للكرم في الذاكرة العربية وأثره المستمر حتى اليوم.",
