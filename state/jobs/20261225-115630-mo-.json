@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-25T11:56:30+00:00",
- "status": "running",
- "stage": "shorts",
- "progress": 80,
- "detail": "Rendering Short 2 of 2",
+ "status": "waiting",
+ "stage": "narrate",
+ "progress": 94,
+ "detail": "Paused: not enough time left in this run for the next narration line. Continues automatically in the next run.",
  "attempts": {},
  "errors": [
   {
@@ -47,7 +47,10 @@
   "[2026-12-25T12:32:09+00:00] restored saved work files from the previous run",
   "[2026-12-25T12:34:16+00:00] 50 images ready",
   "[2026-12-25T12:50:21+00:00] Short 1 rendered: 54.9s — كيف أنقذ عود خشب صغير مهاجري الحبشة؟",
-  "[2026-12-25T12:59:42+00:00] Short 2 rendered: 36.7s — الشائعة التي خدعت مهاجري الحبشة الأوائل"
+  "[2026-12-25T12:59:42+00:00] Short 2 rendered: 36.7s — الشائعة التي خدعت مهاجري الحبشة الأوائل",
+  "[2026-12-25T12:59:50+00:00] Short 1 uploaded: https://youtube.com/shorts/lnI4uM4Jnzc (public). Related video: none",
+  "[2026-12-25T12:59:55+00:00] Short 2 uploaded: https://youtube.com/shorts/SNo5VKhzwjI (public). Related video: none",
+  "[2026-12-25T12:59:55+00:00] Shorts published before the long video (shorts_first)"
  ],
  "assets": {
   "shorts": [
@@ -68,14 +71,43 @@
     "title": "الشائعة التي خدعت مهاجري الحبشة الأوائل"
    }
   ],
-  "work": "940540794"
+  "work": "940708533"
  },
  "youtube": {
-  "shorts": []
+  "shorts": [
+   {
+    "n": 1,
+    "video_id": "lnI4uM4Jnzc",
+    "url": "https://youtube.com/shorts/lnI4uM4Jnzc",
+    "privacy": "public",
+    "uploaded_at": "2026-12-25T12:59:49+00:00",
+    "title": "كيف أنقذ عود خشب صغير مهاجري الحبشة؟",
+    "related": {
+     "status": "none"
+    },
+    "playlist": "غزوات الرسول ﷺ (عربي)",
+    "comment_id": "UgzpVm8dHVo7WIIHqwN4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   },
+   {
+    "n": 2,
+    "video_id": "SNo5VKhzwjI",
+    "url": "https://youtube.com/shorts/SNo5VKhzwjI",
+    "privacy": "public",
+    "uploaded_at": "2026-12-25T12:59:53+00:00",
+    "title": "الشائعة التي خدعت مهاجري الحبشة الأوائل",
+    "related": {
+     "status": "none"
+    },
+    "playlist": "غزوات الرسول ﷺ (عربي)",
+    "comment_id": "Ugyx7KgkWN49ghnQS4F4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)"
+   }
+  ]
  },
  "tts_engine": "voxcpm",
- "shorts_first": true,
- "updated": "2026-12-25T12:59:42+00:00",
+ "shorts_first": "done",
+ "updated": "2026-12-25T13:13:50+00:00",
  "plan": {
   "title": "الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟",
   "logline": "قبل الهجرة إلى المدينة بسنوات، قطع أوائل المسلمين البحر نحو مملكة أكسوم بحثاً عن العدل، في رحلة دبلوماسية وروحية أسست لبقاء الإسلام.",
