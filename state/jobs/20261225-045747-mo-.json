@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-25T04:57:47+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -52,7 +52,8 @@
   "[2026-12-25T09:37:32+00:00] restored saved work files from the previous run",
   "[2026-12-25T10:25:14+00:00] restored saved work files from the previous run",
   "[2026-12-25T11:12:49+00:00] restored saved work files from the previous run",
-  "[2026-12-25T11:36:39+00:00] narration: 6.1 min at speed 0.90, 743 timed words, voice ar-VoiceTut-Mohammed (voxcpm)"
+  "[2026-12-25T11:36:39+00:00] narration: 6.1 min at speed 0.90, 743 timed words, voice ar-VoiceTut-Mohammed (voxcpm)",
+  "[2026-12-25T11:44:14+00:00] long video rendered in 387s: 1920x1080, 6.1 min"
  ],
  "assets": {
   "shorts": [
@@ -73,7 +74,13 @@
     "title": "مواقف كرم لا يعرفها إلا القليل عن حاتم الطائي"
    }
   ],
-  "work": "940293908"
+  "work": "940324101",
+  "long": {
+   "file": "20261225-045747-mo--long.mp4",
+   "asset": "940322858",
+   "sha256": "fe5fa5322f926c5557fb945fc5a7c4c0d65c59040a338dd79012c2e2cd3b9d87",
+   "duration": 365.8
+  }
  },
  "youtube": {
   "shorts": [
@@ -109,7 +116,7 @@
  },
  "tts_engine": "voxcpm",
  "shorts_first": "done",
- "updated": "2026-12-25T11:36:59+00:00",
+ "updated": "2026-12-25T11:44:31+00:00",
  "plan": {
   "title": "حاتم الطائي: اللحظة التي حولته إلى أكرم العرب",
   "logline": "نستكشف الحدث المفصلي الذي جعل حاتم الطائي رمزاً للكرم في الذاكرة العربية وأثره المستمر حتى اليوم.",
@@ -1269,5 +1276,31 @@
    53
   ]
  },
- "script_approved": true
+ "script_approved": true,
+ "chapters": [
+  [
+   0.0,
+   "التمهيد"
+  ],
+  [
+   60.2,
+   "نسبه وبداياته"
+  ],
+  [
+   103.4,
+   "اللحظة المفصلية"
+  ],
+  [
+   193.7,
+   "انتشار الصيت"
+  ],
+  [
+   235.5,
+   "الإرث الأدبي والروحي"
+  ],
+  [
+   288.2,
+   "الخلاصة والدعوة"
+  ]
+ ]
 }
