@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-22T23:01:34+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 2 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -46,7 +46,9 @@
   "[2026-12-25T04:15:56+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/_-HmyrprO8Q/edit → 'Related video' → choose “THESE 5 Brain Changes Start When You Lift Weights” (https://youtu.be/bgm4iVHuD8s) → Save.",
   "[2026-12-25T04:16:01+00:00] Short 2 uploaded: https://youtube.com/shorts/K4tBZD8ZsMw (public). Related video: manual_required",
   "[2026-12-25T04:16:01+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/K4tBZD8ZsMw/edit → 'Related video' → choose “THESE 5 Brain Changes Start When You Lift Weights” (https://youtu.be/bgm4iVHuD8s) → Save.",
-  "[2026-12-25T04:18:59+00:00] restored saved work files from the previous run"
+  "[2026-12-25T04:18:59+00:00] restored saved work files from the previous run",
+  "[2026-12-25T04:19:17+00:00] publishing verified: bgm4iVHuD8s=public, _-HmyrprO8Q=public, K4tBZD8ZsMw=public",
+  "[2026-12-25T04:19:17+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -94,9 +96,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgzqUei0YiGxrPIurb94AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    },
    {
     "n": 2,
@@ -115,9 +117,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgxeNQHtj7la3Lkw_214AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -135,7 +137,7 @@
    "views": 66
   }
  },
- "updated": "2026-12-25T04:18:59+00:00",
+ "updated": "2026-12-25T04:19:17+00:00",
  "plan": {
   "title": "THESE 5 Brain Changes Start When You Lift Weights",
   "logline": "Lifting doesn't only change your muscles. Five changes in your brain, from the first workout to a memory center that can grow.",
@@ -1358,5 +1360,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
