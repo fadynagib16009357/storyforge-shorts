@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-25T11:56:30+00:00",
- "status": "running",
- "stage": "thumbnail",
- "progress": 70,
- "detail": "Making the thumbnail",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
  "attempts": {},
  "errors": [
   {
@@ -32,7 +32,9 @@
  ],
  "warnings": [
   "dropped scripture scene 'كهيعص ۝١ ذِكْرُ رَحْمَةِ رَبِّكَ عَبْدَهُ زَكَرِيَّا ۝٢ إِذْ نَادَى رَبَّهُ نِدَاءً خَفِيًّا ۝٣' (could not fetch the exact verse text)",
-  "dropped scripture scene 'وَاذْكُرْ فِي الْكِتَابِ مَرْيَمَ إِذِ انْتَبَذَتْ مِنْ أَهْلِهَا مَكَانًا شَرْقِيًّا ۝١٦ فَاتَّخَذَتْ مِنْ دُونِهِمْ حِجَابًا فَأَرْسَلْنَا إِلَيْهَا رُوحَنَا فَتَمَثَّلَ لَهَا بَشَرًا سَوِيًّا ۝١٧' (could not fetch the exact verse text)"
+  "dropped scripture scene 'وَاذْكُرْ فِي الْكِتَابِ مَرْيَمَ إِذِ انْتَبَذَتْ مِنْ أَهْلِهَا مَكَانًا شَرْقِيًّا ۝١٦ فَاتَّخَذَتْ مِنْ دُونِهِمْ حِجَابًا فَأَرْسَلْنَا إِلَيْهَا رُوحَنَا فَتَمَثَّلَ لَهَا بَشَرًا سَوِيًّا ۝١٧' (could not fetch the exact verse text)",
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lnI4uM4Jnzc/edit → 'Related video' → choose “الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟” (https://youtu.be/5IabrMBv-Mw) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/SNo5VKhzwjI/edit → 'Related video' → choose “الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟” (https://youtu.be/5IabrMBv-Mw) → Save."
  ],
  "log": [
   "[2026-12-25T11:56:30+00:00] job created for money-mechanics: الهجرة إلى المدينة: الرحلة التي بدأ بها التاريخ الهجري (arab_history, 10 long min, 2 Shorts, publish=auto)",
@@ -58,7 +60,14 @@
   "[2026-12-25T16:14:28+00:00] restored saved work files from the previous run",
   "[2026-12-25T16:57:55+00:00] narration: 6.3 min at speed 0.90, 753 timed words, voice ar-VoiceTut-Mohammed (voxcpm)",
   "[2026-12-25T17:02:54+00:00] restored saved work files from the previous run",
-  "[2026-12-25T17:10:13+00:00] long video rendered in 370s: 1920x1080, 6.3 min"
+  "[2026-12-25T17:10:13+00:00] long video rendered in 370s: 1920x1080, 6.3 min",
+  "[2026-12-25T17:10:35+00:00] thumbnail ready",
+  "[2026-12-25T17:10:45+00:00] quality checks passed",
+  "[2026-12-25T17:10:50+00:00] long video uploaded: https://youtu.be/5IabrMBv-Mw (public)",
+  "[2026-12-25T17:10:54+00:00] Short 1 now points to the long video. Related video: manual_required",
+  "[2026-12-25T17:10:54+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lnI4uM4Jnzc/edit → 'Related video' → choose “الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟” (https://youtu.be/5IabrMBv-Mw) → Save.",
+  "[2026-12-25T17:10:54+00:00] Short 2 now points to the long video. Related video: manual_required",
+  "[2026-12-25T17:10:54+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/SNo5VKhzwjI/edit → 'Related video' → choose “الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟” (https://youtu.be/5IabrMBv-Mw) → Save."
  ],
  "assets": {
   "shorts": [
@@ -79,7 +88,7 @@
     "title": "الشائعة التي خدعت مهاجري الحبشة الأوائل"
    }
   ],
-  "work": "941763124",
+  "work": "941764950",
   "long": {
    "file": "20261225-115630-mo--long.mp4",
    "asset": "941761338",
@@ -97,11 +106,18 @@
     "uploaded_at": "2026-12-25T12:59:49+00:00",
     "title": "كيف أنقذ عود خشب صغير مهاجري الحبشة؟",
     "related": {
-     "status": "none"
+     "status": "manual_required",
+     "short_id": "lnI4uM4Jnzc",
+     "long_id": "5IabrMBv-Mw",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/lnI4uM4Jnzc/edit → 'Related video' → choose “الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟” (https://youtu.be/5IabrMBv-Mw) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
     },
     "playlist": "غزوات الرسول ﷺ (عربي)",
     "comment_id": "UgzpVm8dHVo7WIIHqwN4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 0,
+    "is_short": true
    },
    {
     "n": 2,
@@ -111,17 +127,38 @@
     "uploaded_at": "2026-12-25T12:59:53+00:00",
     "title": "الشائعة التي خدعت مهاجري الحبشة الأوائل",
     "related": {
-     "status": "none"
+     "status": "manual_required",
+     "short_id": "SNo5VKhzwjI",
+     "long_id": "5IabrMBv-Mw",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/SNo5VKhzwjI/edit → 'Related video' → choose “الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟” (https://youtu.be/5IabrMBv-Mw) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
     },
     "playlist": "غزوات الرسول ﷺ (عربي)",
     "comment_id": "Ugyx7KgkWN49ghnQS4F4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 0,
+    "is_short": true
    }
-  ]
+  ],
+  "long": {
+   "video_id": "5IabrMBv-Mw",
+   "url": "https://youtu.be/5IabrMBv-Mw",
+   "privacy": "public",
+   "requested": "public",
+   "uploaded_at": "2026-12-25T17:10:50+00:00",
+   "thumbnail": "set",
+   "playlist": "غزوات الرسول ﷺ (عربي)",
+   "comment_id": "Ugz96e2U-2Od35ca3ZZ4AaABAg",
+   "pin": "posted; pin it in Studio (the API can't pin)",
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "uploaded",
+   "views": 0
+  }
  },
  "tts_engine": "voxcpm",
  "shorts_first": "done",
- "updated": "2026-12-25T17:10:33+00:00",
+ "updated": "2026-12-25T17:10:57+00:00",
  "plan": {
   "title": "الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟",
   "logline": "قبل الهجرة إلى المدينة بسنوات، قطع أوائل المسلمين البحر نحو مملكة أكسوم بحثاً عن العدل، في رحلة دبلوماسية وروحية أسست لبقاء الإسلام.",
@@ -1229,5 +1266,70 @@
    312.8,
    "ما بعد الحبشة: أثر القرار"
   ]
- ]
+ ],
+ "thumb_path": "state/jobs/20261225-115630-mo-/thumb.jpg",
+ "licenses": {
+  "images_cloudflare": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed",
+  "images_local": "SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)",
+  "voice": "Kokoro-82M text-to-speech — Apache-2.0",
+  "music": "Original music and sound effects generated procedurally by this app (no third-party audio)",
+  "font": "Caption font under SIL Open Font License (assets/fonts/OFL.txt)",
+  "text": "Script written by AI models (Gemini / Llama) and checked against the listed sources",
+  "images": "FLUX.1 [schnell] via Cloudflare Workers AI — Apache-2.0, commercial use allowed; fallback: SD-Turbo (Stability AI Community License: free commercial use under $1M/yr revenue)"
+ },
+ "qa": {
+  "checked": "2026-12-25T17:10:41+00:00",
+  "long": [],
+  "shorts": {
+   "1": [],
+   "2": []
+  },
+  "thumbnail": [],
+  "metadata": [],
+  "blocked": [],
+  "passed": true
+ },
+ "upload_kit": {
+  "long": {
+   "file": "20261225-115630-mo--long.mp4",
+   "title": "الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟",
+   "description": "تعرف معنا على قصة الهجرة الأولى إلى الحبشة وكيف لجأ أوائل المسلمين إلى مملكة أكسوم بحثاً عن الأمان والعدل. استكشف تفاصيل الرحلة السرية وموقف النجاشي في قصة حقيقية غيرت مجرى التاريخ.\n\nالفصول\n00:00 أرض لا يُظلم فيها أحد\n00:51 الرحيل السري عبر البحر\n01:48 شائعة رمضان والعودة الصعبة\n02:23 الهجرة الكبرى ووفد قريش\n03:18 مجلس البلاط وسورة مريم\n04:11 امتحان العود ومؤامرة اليوم التالي\n05:12 ما بعد الحبشة: أثر القرار\n\nالمصادر\n• Wikipedia: الهجرة إلى الحبشة — https://ar.wikipedia.org/wiki/الهجرة_إلى_الحبشة\n\nعن هذا الفيديو: التعليق الصوتي والصور مولّدة بالذكاء الاصطناعي، والنص مكتوب بمساعدة الذكاء الاصطناعي ومراجَع على المصادر المذكورة أعلاه. الموسيقى أصلية. الصور إعادة تخيل مولّدة بالذكاء الاصطناعي وليست صورًا تاريخية. الحقائق والأرقام من المصادر المذكورة أعلاه.\n\n#السيرة_النبوية #تاريخ_الإسلام #قصص_تاريخية",
+   "tags": "الهجرة إلى الحبشة, النجاشي ملك الحبشة, أوائل المسلمين, مملكة أكسوم, السيرة النبوية, قريش والنبي محمد, الهجرة الأولى, تاريخ العرب, قصص إسلامية, الصحابة الأوائل, التاريخ العربي, حكايات التاريخ, تاريخ, قصص تاريخية, الأندلس, التاريخ الإسلامي, وثائقي",
+   "thumbnail": "state/jobs/20261225-115630-mo-/thumb.jpg",
+   "titles": [
+    "الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟",
+    "رحلة الحبشة السرية: القصة الحقيقية لأول هجرة في الإسلام",
+    "حين ذهب المسلمون بحثاً عن العدل في مملكة أكسوم"
+   ],
+   "pinned_comment": "تخيل لو لم يجد المسلمون الأمان في الحبشة، كيف كان سيختلف مسار التاريخ؟ شاركونا آراءكم في التعليقات.",
+   "playlist": "غزوات الرسول ﷺ"
+  },
+  "shorts": [
+   {
+    "n": 1,
+    "file": "20261225-115630-mo--short1.mp4",
+    "title": "كيف أنقذ عود خشب صغير مهاجري الحبشة؟",
+    "description": "ماذا تفعل لو سألك ملكٌ عن عيسى ابن مريم وأنت لاجئٌ في أرضه؟\n\n▶ الفيديو الكامل: الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية.\n\n#Shorts #السيرة_النبوية #قصص_التاريخ #الهجرة_إلى_الحبشة",
+    "titles": [
+     "كيف أنقذ عود خشب صغير مهاجري الحبشة؟",
+     "سؤال ملك أكسوم الذي غير تاريخ الهجرة",
+     "مواجهة بلاط أكسوم وعود النجاشي الصغير"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟”."
+   },
+   {
+    "n": 2,
+    "file": "20261225-115630-mo--short2.mp4",
+    "title": "الشائعة التي خدعت مهاجري الحبشة الأوائل",
+    "description": "خبرٌ واحد كاذب أعاد المهاجرين إلى مكة!\n\n▶ الفيديو الكامل: الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟\nhttps://youtu.be/LONG_VIDEO_ID\n(اضغط على رابط الفيديو المرتبط في هذا الشورت، أو تجده على قناتنا.)\n\nتعليق صوتي وصور مولّدة بالذكاء الاصطناعي. موسيقى أصلية.\n\n#Shorts #الهجرة_الأولى #قصص_تاريخية #السيرة_النبوية #الحبشة #shorts",
+    "titles": [
+     "الشائعة التي خدعت مهاجري الحبشة الأوائل",
+     "كيف سقط المهاجرون في فخ مكة؟",
+     "قصة الشائعة التي قلبت موازين الهجرة الأولى"
+    ],
+    "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟”."
+   }
+  ]
+ },
+ "verify_tries": 1
 }
