@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-23T12:20:00+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Rendering the long video",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -55,7 +55,6 @@
   "could not restore saved work (404 Client Error: Not Found for url: https://api.github.com/repos/fadynagib16009357/storyforge-shorts/releases/assets/935148762); missing files will be regenerated"
  ],
  "log": [
-  "[2026-12-23T12:20:00+00:00] job created for money-mechanics: غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية (arab_history, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-23T14:22:02+00:00] plan ready: 'غزوة بدر: اليوم الذي غير موازين القوة في الجزيرة العربية', 6 chapters, 42 scenes, 918 words, 2 Shorts",
   "[2026-12-23T14:24:26+00:00] 51 images ready",
   "[2026-12-23T15:01:57+00:00] restored saved work files from the previous run",
@@ -134,7 +133,8 @@
   "[2026-12-25T02:18:49+00:00] restored saved work files from the previous run",
   "[2026-12-25T03:01:06+00:00] restored saved work files from the previous run",
   "[2026-12-25T03:45:03+00:00] restored saved work files from the previous run",
-  "[2026-12-25T04:04:23+00:00] narration: 6.7 min at speed 0.90, 782 timed words, voice ar-VoiceTut-Mohammed (voxcpm)"
+  "[2026-12-25T04:04:23+00:00] narration: 6.7 min at speed 0.90, 782 timed words, voice ar-VoiceTut-Mohammed (voxcpm)",
+  "[2026-12-25T04:11:58+00:00] long video rendered in 408s: 1920x1080, 6.7 min"
  ],
  "assets": {
   "shorts": [
@@ -155,7 +155,13 @@
     "title": "كيف كشف أبو سفيان سر المسلمين؟"
    }
   ],
-  "work": "938421873"
+  "work": "938451394",
+  "long": {
+   "file": "20261223-122000-mo--long.mp4",
+   "asset": "938450319",
+   "sha256": "e260b3a90616ad7e6a2fecb24b48797765aff0406eb922e708825cd7cc284515",
+   "duration": 399.3
+  }
  },
  "youtube": {
   "shorts": [
@@ -190,7 +196,7 @@
   ]
  },
  "tts_engine": "voxcpm",
- "updated": "2026-12-25T04:04:29+00:00",
+ "updated": "2026-12-25T04:12:04+00:00",
  "redo_narration": true,
  "replaced_uploads": [
   "jy0UXVFDOow",
@@ -1180,5 +1186,31 @@
   ]
  },
  "script_approved": true,
- "shorts_first": "done"
+ "shorts_first": "done",
+ "chapters": [
+  [
+   0.0,
+   "القافلة التي غيرت كل شيء"
+  ],
+  [
+   62.1,
+   "رحلة الصحراء وقلة العتاد"
+  ],
+  [
+   134.7,
+   "استنفار مكة ومسير الألف مقاتل"
+  ],
+  [
+   197.9,
+   "المشاورة الكبرى والقرار الصعب"
+  ],
+  [
+   270.5,
+   "يوم الفرقان وارتفاع شأن الدولة"
+  ],
+  [
+   326.2,
+   "لماذا تظل بدر علامة فارقة"
+  ]
+ ]
 }
