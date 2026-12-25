@@ -212,6 +212,9 @@ def create(opts):
         job["tts_engine"] = ("voxcpm" if vx else "voicetut" if lang.voicetut_speaker(o["voice"]) else
                              "azure" if config.AZURE_SPEECH_KEY else
                              "gcloud" if config.GOOGLE_TTS_API_KEY else "piper")
+    from . import channels as _chs
+    if _chs.get(o.get("channel") or _chs.DEFAULT).get("shorts_first") and o.get("long_minutes"):
+        job["shorts_first"] = True  # owner 2026-12-25: put the Shorts out while the long video is still recording
     log(job, f"job created for {o['channel']}: {o['topic']} ({o['profile']}, "
              f"{o['long_minutes'] or 'no'} long min, {o['shorts']} Shorts, publish={o['publish']})")
     save(job)

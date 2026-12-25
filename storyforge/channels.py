@@ -46,6 +46,8 @@ CHANNELS = {
         # owner 2026-12-23: every script waits for Claude's review (jobs.stage_images); if it is fine it goes on and
         # publishes by itself, no owner approval
         "review_script": True,
+        # owner 2026-12-25: never stop; publish whatever is finished: a video's Shorts go out before its long video
+        "shorts_first": True,
         # owner 2026-12-23: the channel becomes ARABIC ("حكاوي تاريخ"): Arab tales and the Prophet's battles, VoiceTut (Mohammed)
         "language": "ar",
         # the day the niche changed: topic discovery learns only from videos published since then
