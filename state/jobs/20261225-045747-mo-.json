@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-25T04:57:47+00:00",
- "status": "held",
+ "status": "running",
  "stage": "images",
  "progress": 15,
- "detail": "Waiting for the script review (approve_script)",
+ "detail": "Script approved: making pictures",
  "attempts": {},
  "errors": [
   {
@@ -35,7 +35,10 @@
   "[2026-12-25T04:57:47+00:00] job created for money-mechanics: حاتم الطائي: أكرم العرب (arab_history, 10 long min, 2 Shorts, publish=auto)",
   "[2026-12-25T04:58:14+00:00] plan failed (attempt 1/3): QualityRejected('outline has fewer than 3 chapters')",
   "[2026-12-25T05:10:51+00:00] plan ready: 'حاتم الطائي: اللحظة التي حولته إلى أكرم العرب', 6 chapters, 54 scenes, 746 words, 2 Shorts",
-  "[2026-12-25T05:10:53+00:00] script ready: waiting for review before pictures and narration"
+  "[2026-12-25T05:10:53+00:00] script ready: waiting for review before pictures and narration",
+  "[2026-12-25T05:45:53+00:00] plan patched before redo: style/characters + 4 scene visuals + 37 narration lines",
+  "[2026-12-25T05:45:53+00:00] script reviewed and approved with corrections",
+  "[2026-12-25T05:45:54+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [],
@@ -46,7 +49,7 @@
  },
  "tts_engine": "voxcpm",
  "shorts_first": true,
- "updated": "2026-12-25T05:10:53+00:00",
+ "updated": "2026-12-25T05:45:54+00:00",
  "plan": {
   "title": "حاتم الطائي: اللحظة التي حولته إلى أكرم العرب",
   "logline": "نستكشف الحدث المفصلي الذي جعل حاتم الطائي رمزاً للكرم في الذاكرة العربية وأثره المستمر حتى اليوم.",
@@ -154,7 +157,7 @@
       "sfx": "sand"
      },
      {
-      "text": "هذا ما يفوت معظم الباحثين في سيرته... حين تتداخل الحقيقة التاريخية بروايات الأجداد.",
+      "text": "وهنا تتداخل الحقيقة التاريخية بروايات الأجداد.",
       "scripture": "",
       "intro": "",
       "visual": "A stone fireplace ruin in the desert sands, ancient and weathered, with mountains in the background, Tuwarin village near Ha'il, daytime, wide shot",
@@ -166,7 +169,7 @@
       "sfx": "wind"
      },
      {
-      "text": "وهنا تبدأ الحكاية الحقيقية لأمير طيء... قبل مئات السنين من ظهور الإسلام في جزيرة العرب.",
+      "text": "وهنا تبدأ الحكاية الحقيقية لأمير طيء، في القرن السادس الميلادي، قبل ظهور الإسلام بسنوات.",
       "scripture": "",
       "intro": "",
       "visual": "Black goat-hair Bedouin tents pitched near an oasis with palm trees and a water well, distant camels, oasis in northern Najd, sunny afternoon, wide establishing shot",
@@ -183,7 +186,7 @@
     "title": "نسبه وبداياته",
     "scenes": [
      {
-      "text": "تخيّلوا جبال أجا وسلمى الشامخة في قلب الصحراء، حيث وُلد حاتم بن عبد الله الطائي في أرض طيء...",
+      "text": "تخيّلوا جبال أجا وسلمى الشامخة في قلب الصحراء، حيث عاش حاتم بن عبد الله الطائي في أرض طيء...",
       "scripture": "",
       "intro": "",
       "visual": "Wide cinematic shot of rugged, rocky desert mountains under a clear golden sunset sky, with sparse desert shrubs., wide establishing shot",
@@ -235,7 +238,7 @@
       "sfx": "sand"
      },
      {
-      "text": "ومع شبابِه، ارتحل إلى بلاد الشام، فتزوج ماوية بنت حجر الغسانية، ليزداد صيته بين العرب.",
+      "text": "ومع شبابه، زار بلاد الشام، فتزوج ماوية بنت حجر الغسانية.",
       "scripture": "",
       "intro": "",
       "visual": "Distant view of a green oasis with palm trees and water wells surrounded by dry desert hills., wide establishing shot",
@@ -264,7 +267,7 @@
     "title": "اللحظة المفصلية",
     "scenes": [
      {
-      "text": "حاتم الطائي من سلالة عدي بن أخزم، عاش في جبال طيء بحائل. يذبح عشرة إبل يوميًا للفقراء.",
+      "text": "وتروي الأخبار أنه كان ينحر كل يوم عشرًا من الإبل، فيُطعم الناس ويجتمعون إليه.",
       "visual": "Panoramic view of rugged Najd mountains with a modest stone house and grazing camels at sunrise., Mountainous Najd landscape, early morning light., wide establishing shot",
       "environment": "Mountainous Najd landscape, early morning light.",
       "composition": "wide establishing shot",
@@ -304,7 +307,7 @@
       "sfx": "none"
      },
      {
-      "text": "طلب الضيوف طعامًا بسيطًا، لكن حاتم لم يكتفِ بالنصف.",
+      "text": "طلب الضيوف القِرى، أي طعام الضيف، فلم يتردد حاتم لحظة.",
       "visual": "Close-up of an ornate traditional Arab coffee pot and wooden bowls resting on a carpet inside a tent., Inside a black goat-hair tent, soft natural light., close-up",
       "environment": "Inside a black goat-hair tent, soft natural light.",
       "composition": "close-up",
@@ -326,7 +329,7 @@
       "sfx": "none"
      },
      {
-      "text": "قال عبيد مخاطباً حاتماً بدهشة: أردنا اللبن فقط، فلماذا كل هذه الذبائح والقرى؟",
+      "text": "فقال عبيد بدهشة: إنما أردنا بالقرى اللبن، وكانت تكفينا بكرة.",
       "visual": "A wide view of a desert campfire site with smoke rising slowly against rocky hills at sunset., Desert camp, late afternoon, calm atmosphere., wide shot",
       "environment": "Desert camp, late afternoon, calm atmosphere.",
       "composition": "wide shot",
@@ -336,7 +339,7 @@
       "sfx": "none"
      },
      {
-      "text": "فأجاب حاتم بكل ثقة: رأيت وجوهاً مختلفة، فأردت أن يذكر كل واحد منكم ما رأى لقومه.",
+      "text": "فأجاب حاتم: رأيت وجوهًا مختلفة وألوانًا متفرقة، فأردت أن يذكر كل واحد منكم ما رأى إذا أتى قومه.",
       "visual": "Medium shot of a figure in a traditional Bedouin cloak sitting by the embers of a campfire, seen from behind., Campsite, dusk, glowing fire embers., medium shot",
       "environment": "Campsite, dusk, glowing fire embers.",
       "composition": "medium shot",
@@ -348,7 +351,7 @@
       "sfx": "none"
      },
      {
-      "text": "وهنا انقلبت الحكاية تماماً...فصار للضيوف الفضل في المدح والثناء.",
+      "text": "فمدحه الشعراء بأشعارهم، فقال حاتم: أردت أن أحسن إليكم، فصار لكم الفضل عليّ.",
       "visual": "Close-up of an old parchment scroll resting on a wooden chest in soft golden light., Tent interior, warm lamplight., close-up",
       "environment": "Tent interior, warm lamplight.",
       "composition": "close-up",
@@ -358,7 +361,7 @@
       "sfx": "none"
      },
      {
-      "text": "انتشرت قصائدهم كالنار في الصحراء، سمعها كل قافلة.",
+      "text": "ثم أقسم أن يقسموا إبله كلها بينهم، فأصاب كل واحد منهم تسعة وثلاثين بعيرًا.",
       "visual": "Open scroll with inked verses glowing in candlelight, placed on a wooden table., Tent interior, dim candlelight., close-up",
       "environment": "Tent interior, dim candlelight.",
       "composition": "close-up",
@@ -368,7 +371,7 @@
       "sfx": "none"
      },
      {
-      "text": "أنشد الشعراء قصائد خالدة تخلّد كرمه...وانتشرت أبياتهم في كل قافلة ترتحل بالصحراء.",
+      "text": "ومضى الشعراء إلى النعمان، وأشعارهم في مدحه تنتشر بين القبائل.",
       "visual": "A caravan of camels walking slowly across a vast desert horizon under a clear sky., Open desert, bright day, dust rising from camel hooves., wide tracking shot",
       "environment": "Open desert, bright day, dust rising from camel hooves.",
       "composition": "wide tracking shot",
@@ -378,9 +381,9 @@
       "sfx": "horses"
      },
      {
-      "text": "وصل سمعه إلى مصر والشام، استُدعي كرمُه في المجالس.",
-      "visual": "Bustling market street in medieval Cairo, merchants discussing generosity, with arches visible., Urban courtyard, late afternoon sun., wide shot",
-      "environment": "Urban courtyard, late afternoon sun.",
+      "text": "فلما سمع أبوه بما فعل، سأله عن الإبل، فقال حاتم: يا أبت، طوّقتك بها طوق الحمامة، مجد الدهر وكرمًا.",
+      "visual": "An old Bedouin chieftain seen from behind standing before an empty camel pen at dusk, desert mountains behind",
+      "environment": "Najd desert, dusk",
       "composition": "wide shot",
       "chars": [],
       "camera": "pull_out",
@@ -388,9 +391,9 @@
       "sfx": "crowd"
      },
      {
-      "text": "لكن ما يغفل عنه الكثيرون اليوم...أن هذا الكرم المبالغ فيه كان في عمقه وسيلة ذكية لتقوية التحالفات القبلية.",
-      "visual": "Wide view of ancient stone ruins and palm trees in a desert valley under a dramatic sky., Historical site in Ha'il region, rocky mountains in the background., wide establishing shot",
-      "environment": "Historical site in Ha'il region, rocky mountains in the background.",
+      "text": "فغضب أبوه وقال: والله لا أساكنك أبدًا، ثم رحل بأهله وترك حاتمًا وحده.",
+      "visual": "A Bedouin family loading black goat-hair tents onto camels at dawn and leaving, one lone tent left behind, seen from far away",
+      "environment": "Najd desert, dawn",
       "composition": "wide establishing shot",
       "chars": [],
       "camera": "pull_out",
@@ -398,7 +401,7 @@
       "sfx": "wind"
      },
      {
-      "text": "توفي حاتم عام 605 م، دفن في توارن بحائل؛ بقايا قصره ما زالت تُرى.",
+      "text": "وتختلف الروايات في سنة وفاته، وقد دُفن في توارن بحائل، حيث ما زالت أطلال قصره وقبره.",
       "visual": "Mausoleum ruins at Turan, stone walls half-buried in sand, twilight sky., Desert dusk, soft shadows., wide establishing shot",
       "environment": "Desert dusk, soft shadows.",
       "composition": "wide establishing shot",
@@ -437,7 +440,7 @@
       "sfx": "none"
      },
      {
-      "text": "تروي الحكاية أن ضيفاً نزل به، فلم يجد ما يقريه به، فنحر له ناقته الخاصة.",
+      "text": "وتروي الأخبار أنه وقع أسيرًا عند بني بكر بن وائل، فطلبت منه امرأة اسمها عالية أن يفصد ناقتها.",
       "scripture": "",
       "intro": "",
       "visual": "A woman standing near a camel in a desert camp, looking surprised as a man approaches., desert camp, daytime, tents, medium close-up",
@@ -451,11 +454,11 @@
       "sfx": "none"
      },
      {
-      "text": "فلم يتردد حاتم الطائي، ونحرها فوراً لضيوفه بلا تردد.",
+      "text": "فقام حاتم ونحر الناقة بدل أن يفصدها.",
       "scripture": "",
       "intro": "",
-      "visual": "A majestic Arabian horse standing near a rocky valley with soft daylight filtering through., rocky valley, daytime, sunlight, wide shot",
-      "environment": "rocky valley, daytime, sunlight",
+      "visual": "A camel kneeling in a desert camp at dusk, seen from a distance, campfire smoke",
+      "environment": "Bedouin camp, dusk",
       "composition": "wide shot",
       "chars": [
        "hatim"
@@ -465,7 +468,7 @@
       "sfx": "horses"
      },
      {
-      "text": "وأذهلت جرأته المرأة التي لم تصور قط أن يعقر الضيف ناقته.",
+      "text": "فصرخت المرأة مذهولة، وتقول الرواية إنه تزوجها فيما بعد.",
       "scripture": "",
       "intro": "",
       "visual": "Close-up of an old bronze bowl and a traditional dagger resting on a woven mat in a tent., tent interior, warm light, close-up",
@@ -489,7 +492,7 @@
       "sfx": "none"
      },
      {
-      "text": "ووصل خبر جوده حتى بلاد الشام، فدخل شعاراً في كتب الأدب.",
+      "text": "ووصل خبر جوده إلى أطراف الجزيرة، وصار مضرب المثل في كتب الأدب.",
       "scripture": "",
       "intro": "",
       "visual": "An old open Arabic manuscript scroll with stylized calligraphy on a wooden table., indoor, soft warm light, wooden table, close-up",
@@ -501,7 +504,7 @@
       "sfx": "none"
      },
      {
-      "text": "وحتى في كتاب ألف ليلة وليلة، بقي اسمه خالداً على مر العصور.",
+      "text": "وحتى كتاب ألف ليلة وليلة وصف قبره، فبقي اسمه حيًا على مر العصور.",
       "scripture": "",
       "intro": "",
       "visual": "A glowing oil lamp beside old leather-bound books in a dim desert tent., tent interior, night, warm lamplight, close-up",
@@ -540,7 +543,7 @@
       "sfx": "none"
      },
      {
-      "text": "أما في كتب التاريخ الإسلامي، فذُكر ولده عدي بن حاتم في أحاديث نبوية كثيرة تروي أخبار عائلته الشهيرة.",
+      "text": "وأما ابنه عدي بن حاتم، وابنته سفانة، فقد صارا من صحابة النبي صلى الله عليه وسلم.",
       "intro": "",
       "visual": "A wide desert horizon under a golden sunset, with distant palm trees and calm camel silhouettes., Open Najd desert at sunset, warm golden light, quiet atmosphere., wide establishing shot",
       "environment": "Open Najd desert at sunset, warm golden light, quiet atmosphere.",
@@ -586,10 +589,10 @@
       "sfx": "none"
      },
      {
-      "text": "فكيف انتهت مسيرة هذا الأمير الشجاع؟ وهل بقي قبره شاهداً على سيرته حتى يومنا هذا؟",
+      "text": "وتروي الأخبار أنه كان يأمر غلامه في ليالي الشتاء الباردة أن يوقد النار، ليهتدي بها من ضل الطريق.",
       "intro": "",
-      "visual": "Stone ruins of an ancient historical site in a rocky valley, illuminated by soft morning sunlight., Twaran village near Hail, old stone foundations, early morning light., medium shot",
-      "environment": "Twaran village near Hail, old stone foundations, early morning light.",
+      "visual": "A large bonfire burning on a rocky hill on a cold winter night in the desert, a distant traveller walking toward it",
+      "environment": "Desert hills, winter night",
       "composition": "medium shot",
       "chars": [],
       "camera": "push_in",
@@ -642,7 +645,7 @@
       "sfx": "none"
      },
      {
-      "text": "فالشاعر الفارسي سعدي الشيرازي كتب عنه بإعجاب، مؤكداً أن اسمه الجليل سيبقى مشهوراً بالفضيلة إلى الأبد.",
+      "text": "وما زالت أطلال قصره وموقدته الشهيرة في بلدة توارن، شاهدةً على سيرته.",
       "visual": "A close-up of an old, weathered parchment scroll with classical Arabic calligraphy lying on wooden planks., dimly lit study, ancient manuscripts",
       "environment": "dimly lit study, ancient manuscripts",
       "composition": "close-up",
@@ -662,7 +665,7 @@
       "sfx": "none"
      },
      {
-      "text": "عاش حاتم قبل آلاف السنين، لكن مبدأه في العطاء ظل حياً يعبر الزمن والقرون كلها.",
+      "text": "عاش حاتم قبل نحو ألف وخمسمئة عام، لكن مبدأه في العطاء ظل حيًا يعبر القرون.",
       "visual": "A wide shot of distant camel riders moving slowly across the horizon under a pale morning sun., desert horizon, morning light",
       "environment": "desert horizon, morning light",
       "composition": "wide shot",
@@ -744,7 +747,7 @@
     "angle": "اللحظة التي حولت حاتم الطائي من فارس عادي إلى أسطورة كرم خالدة بسبب ثلاث إبل",
     "scenes": [
      {
-      "text": "صلّوا على النبي، عليه الصلاة والسلام. هل تعلم أن ثلاث إبل فقط غيرت تاريخ العرب إلى الأبد؟",
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. هل تعلم كيف جعلت ثلاث إبل حاتمًا مضرب المثل في الكرم؟",
       "scripture": "",
       "intro": "",
       "image_from": 20,
@@ -760,7 +763,7 @@
       ]
      },
      {
-      "text": "في ليلة باردة وسط الصحراء القاحلة...",
+      "text": "كان ثلاثة من أعظم شعراء العرب في طريقهم إلى النعمان...",
       "scripture": "",
       "intro": "",
       "image_from": 0,
@@ -776,7 +779,7 @@
       ]
      },
      {
-      "text": "نزل ثلاثة من أعظم شعراء العرب ضيوفاً على حاتم.",
+      "text": "فنزلوا ضيوفًا على حاتم الطائي.",
       "scripture": "",
       "intro": "",
       "image_from": 16,
@@ -792,7 +795,7 @@
       ]
      },
      {
-      "text": "طلب الضيوف طعاماً بسيطاً ليقوتوا به أنفسهم.",
+      "text": "طلب الضيوف القِرى، أي طعام الضيف.",
       "scripture": "",
       "intro": "",
       "image_from": 19,
@@ -807,7 +810,7 @@
       ]
      },
      {
-      "text": "لكن حاتماً لم يكتفِ بالنصف أبداً...",
+      "text": "فلم يتردد حاتم لحظة...",
       "scripture": "",
       "intro": "",
       "image_from": 20,
@@ -855,7 +858,7 @@
       ]
      },
      {
-      "text": "قالوا بدهشة: أردنا اللبن فقط فلماذا كل هذا؟",
+      "text": "قالوا بدهشة: إنما أردنا بالقرى اللبن!",
       "scripture": "",
       "intro": "",
       "image_from": 21,
@@ -870,7 +873,7 @@
       ]
      },
      {
-      "text": "فأجاب بثقة: أردت أن يذكر كل واحد منكم ما رأى!",
+      "text": "فأجاب: رأيت وجوهًا مختلفة، فأردت أن يذكر كل واحد منكم ما رأى!",
       "scripture": "",
       "intro": "",
       "image_from": 22,
@@ -887,7 +890,7 @@
       ]
      },
      {
-      "text": "فانشرت قصائدهم كالنار في الهشيم بكل قافلة.",
+      "text": "فانتشرت أشعارهم في مدحه بين القبائل.",
       "scripture": "",
       "intro": "",
       "image_from": 24,
@@ -902,7 +905,7 @@
       ]
      },
      {
-      "text": "وهكذا تحول حاتم من فارس إلى أسطورة كرم لا تُنسى.",
+      "text": "وهكذا صار حاتم أسطورة كرم لا تُنسى.",
       "scripture": "",
       "intro": "",
       "image_from": 42,
@@ -956,7 +959,7 @@
     "angle": "ثلاثة مواقف كرم غير معروفة لحاتم الطائي",
     "scenes": [
      {
-      "text": "صلّوا على النبي، عليه الصلاة والسلام. ثلاث قصص تجعل حاتم الطائي أكثر من مجرد كرمٍ سطحي!",
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. ثلاث حكايات تكشف لماذا صار حاتم الطائي أكرم العرب.",
       "scripture": "",
       "intro": "",
       "image_from": 3,
@@ -972,7 +975,7 @@
       ]
      },
      {
-      "text": "هل تعلمون أن كرمه لم يكن لطعامٍ فحسب... بل لإنقاذ كرامة شعراء ضاقت بهم الحيل؟",
+      "text": "نحر للشعراء الثلاثة ثلاثًا من الإبل، ثم قسم عليهم إبله كلها.",
       "scripture": "",
       "intro": "",
       "image_from": 17,
@@ -988,7 +991,7 @@
       ]
      },
      {
-      "text": "حين نزل به ثلاثة من أعظم شعراء العرب... ولم يجدوا سوى الجود المطلق.",
+      "text": "فأصاب كل واحد منهم تسعة وثلاثين بعيرًا.",
       "scripture": "",
       "intro": "",
       "image_from": 16,
@@ -1004,7 +1007,7 @@
       ]
      },
      {
-      "text": "ولم يكتفِ بإطعامهم... بل منحهم الإبل لتكون وسيلة فخرهم بين القبائل.",
+      "text": "وفي سنة قحط، ذبح فرسه ليطعم امرأة جائعة وأطفالها.",
       "scripture": "",
       "intro": "",
       "image_from": 20,
@@ -1020,7 +1023,7 @@
       ]
      },
      {
-      "text": "وفي موقفٍ آخر أذهل العرب... نحر ناقته الخاصة لضيفٍ نزل به فجأة.",
+      "text": "ثم دعا الحي كله إلى الطعام، ولم يذق منه شيئًا، وهو أشدهم جوعًا.",
       "scripture": "",
       "intro": "",
       "image_from": 31,
@@ -1147,5 +1150,6 @@
   "label_end": "صور وتعليق صوتي مولّدة بالذكاء الاصطناعي",
   "language": "ar",
   "scripture_tag": "ترجمة فاندايك"
- }
+ },
+ "script_approved": true
 }
