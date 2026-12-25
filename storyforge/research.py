@@ -68,6 +68,9 @@ def strip_quran(text):
 
 # ---------------------------------------------------------------- Wikipedia
 WIKI_AR = "https://ar.wikipedia.org"
+# 2026-12-25: "الهجرة إلى المدينة" matched the article on the Abyssinia migration; map topic words to the right article
+AR_ARTICLES = {"الهجرة إلى المدينة": "الهجرة النبوية", "الهجرة النبوية إلى المدينة": "الهجرة النبوية",
+               "فتح مكة دون قتال": "فتح مكة"}
 
 
 def wikipedia(topic, max_articles=3, max_chars=9000):
@@ -80,6 +83,7 @@ def wikipedia(topic, max_articles=3, max_chars=9000):
         # the subject is the part before ":" ("غزوة بدر: اليوم الذي...") ; a long title matched the wrong battle
         # (Banu al-Mustaliq for Badr, 2026-12-23), so the exact article is tried first, then a short search
         core = re.split(r"[:：\-–|،]", topic)[0].strip() or topic
+        core = AR_ARTICLES.get(core, core)  # topic words that are not the article's title
         out = _wikipedia(WIKI_AR, core, max_articles, max_chars, exact=True)
         if not out["text"]:
             out = _wikipedia(WIKI_AR, core, 1, max_chars)
