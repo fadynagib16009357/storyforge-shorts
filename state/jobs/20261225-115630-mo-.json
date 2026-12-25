@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-25T11:56:30+00:00",
- "status": "held",
+ "status": "running",
  "stage": "images",
  "progress": 15,
- "detail": "Waiting for the script review (approve_script)",
+ "detail": "Script approved: making pictures",
  "attempts": {},
  "errors": [
   {
@@ -40,7 +40,11 @@
   "[2026-12-25T12:22:01+00:00] dropped scripture scene 'كهيعص ۝١ ذِكْرُ رَحْمَةِ رَبِّكَ عَبْدَهُ زَكَرِيَّا ۝٢ إِذْ نَادَى رَبَّهُ نِدَاءً خَفِيًّا ۝٣' (could not fetch the exact verse text)",
   "[2026-12-25T12:22:01+00:00] dropped scripture scene 'وَاذْكُرْ فِي الْكِتَابِ مَرْيَمَ إِذِ انْتَبَذَتْ مِنْ أَهْلِهَا مَكَانًا شَرْقِيًّا ۝١٦ فَاتَّخَذَتْ مِنْ دُونِهِمْ حِجَابًا فَأَرْسَلْنَا إِلَيْهَا رُوحَنَا فَتَمَثَّلَ لَهَا بَشَرًا سَوِيًّا ۝١٧' (could not fetch the exact verse text)",
   "[2026-12-25T12:22:01+00:00] plan ready: 'الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟', 7 chapters, 46 scenes, 798 words, 2 Shorts",
-  "[2026-12-25T12:22:03+00:00] script ready: waiting for review before pictures and narration"
+  "[2026-12-25T12:22:03+00:00] script ready: waiting for review before pictures and narration",
+  "[2026-12-25T12:32:08+00:00] plan patched before redo: style/characters + 26 scene visuals + 49 narration lines",
+  "[2026-12-25T12:32:08+00:00] script reviewed and approved with corrections",
+  "[2026-12-25T12:32:09+00:00] shorts_first: the Shorts will be made and published before the long narration",
+  "[2026-12-25T12:32:09+00:00] restored saved work files from the previous run"
  ],
  "assets": {
   "shorts": [],
@@ -51,23 +55,12 @@
  },
  "tts_engine": "voxcpm",
  "shorts_first": true,
- "updated": "2026-12-25T12:22:03+00:00",
+ "updated": "2026-12-25T12:32:09+00:00",
  "plan": {
   "title": "الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟",
   "logline": "قبل الهجرة إلى المدينة بسنوات، قطع أوائل المسلمين البحر نحو مملكة أكسوم بحثاً عن العدل، في رحلة دبلوماسية وروحية أسست لبقاء الإسلام.",
   "source": "سيرة ابن إسحاق وتاريخ الطبري والبداية والنهاية لابن كثير",
-  "characters": [
-   {
-    "id": "najashi",
-    "name": "النجاشي أصحمة",
-    "look": "An African king in his forties with dignified posture, dark brown skin, regal golden-embroidered Aksumite royal robe, seated on an ornate wooden throne with historical East African carvings, seen from distance or side angle."
-   },
-   {
-    "id": "quraish_envoy",
-    "name": "عمرو بن العاص (قبل إسلامه)",
-    "look": "A clever Meccan envoy in his thirties, sharp-featured, wrapped in high-quality dark desert travelling cloak over fine Arabian tunic, viewed from behind or profile."
-   }
-  ],
+  "characters": [],
   "style_extra": "Cinematic historical documentary style, warm desert tones contrasted with the lush stone architecture of 7th-century Kingdom of Aksum, atmospheric natural lighting, authentic pre-Islamic and early Islamic material culture.",
   "chapters": [
    {
@@ -89,7 +82,7 @@
       "text": "فلم يعد هناك مكان آمن لمن نطق بكلمة التوحيد...",
       "intro": "",
       "scripture": "",
-      "visual": "A winding rocky path through dusty desert valleys, distant anonymous figures walking away, cinematic perspective, Arabian desert valley, sunny day, wide angle",
+      "visual": "A winding rocky path through dusty desert valleys near Mecca, empty, footprints in the sand, wide angle",
       "environment": "Arabian desert valley, sunny day",
       "composition": "wide angle",
       "chars": [],
@@ -110,7 +103,7 @@
       "sfx": "none"
      },
      {
-      "text": "ووصف ملكها أصحمة النجاشي بأنه عادلٌ لا يُظلَم عنده أحدٌ أبداً.",
+      "text": "ووصف ملكها أصحمة النجاشي بأنه ملكٌ لا يُظلَم عنده أحد.",
       "intro": "",
       "scripture": "",
       "visual": "An ornate wooden throne inside an ancient East African palace with historical carvings, warm golden light, side angle, Aksumite palace hall, interior, calm, medium shot",
@@ -127,7 +120,7 @@
       "text": "فكانت وجهتهم أرضاً غريبة وراء عباب البحر، في قرارٍ غيّر مسار التاريخ الإسلامي مبكراً.",
       "intro": "",
       "scripture": "",
-      "visual": "A small group of travelers walking toward a distant harbor along a dry coastal path, silhouette style, sunny day, coastal track near the Red Sea, bright daylight, wide landscape",
+      "visual": "A dry coastal path leading toward a distant ancient harbor on the Red Sea, no people, wide landscape",
       "environment": "coastal track near the Red Sea, bright daylight",
       "composition": "wide landscape",
       "chars": [],
@@ -148,7 +141,7 @@
       "sfx": "wind"
      },
      {
-      "text": "تسللوا سراً تحت جنح الظلام، وكل خطوة على الرمال كانت تختصر مصير دعوة بأكملها.",
+      "text": "خرجوا من مكة بعيدًا عن أعين قريش، وكل خطوة على الرمال كانت تحمل مصير دعوة بأكملها.",
       "intro": "",
       "scripture": "",
       "visual": "Distant riders on horses galloping along a dusty shore, looking toward the sea where tiny sails appear on the horizon, sea shore and desert fringe, daytime, wide angle",
@@ -160,7 +153,7 @@
       "sfx": "horses"
      },
      {
-      "text": "فكيف استطاعت تلك العصبة المؤمنة عبور البحر، وتأسيس أول موطئ قدم للحرية الدينية؟",
+      "text": "فكيف عبرت تلك العصبة المؤمنة البحر، ووجدت أول ملاذٍ آمنٍ لدينها؟",
       "intro": "",
       "scripture": "",
       "visual": "A small sailing vessel moving across the wide open sea toward a distant mountainous coastline, sunrise, open sea, early morning, gentle breeze, wide landscape",
@@ -177,11 +170,11 @@
     "title": "الرحيل السري عبر البحر",
     "scenes": [
      {
-      "text": "في تلك الليلة من رجب، تسللت قافلةٌ صغيرة في عتمة الليل، بعيداً عن عيون قريش المتربصة.",
+      "text": "في رجب من العام الخامس بعد البعثة، خرجت جماعةٌ صغيرة من مكة، بعيدًا عن عيون قريش المتربصة.",
       "scripture": "",
       "intro": "",
-      "visual": "A small group of unidentifiable travelers with packed camels moving quietly through a rugged desert valley under the stars., Meccan desert mountains at night, moonlight casting long shadows over rocky terrain., wide establishing shot, silhouette",
-      "environment": "Meccan desert mountains at night, moonlight casting long shadows over rocky terrain.",
+      "visual": "A rugged desert valley near Mecca at dawn with fresh camel tracks in the sand, no people, wide establishing shot",
+      "environment": "Meccan desert mountains at dawn, long shadows over rocky terrain",
       "composition": "wide establishing shot, silhouette",
       "chars": [],
       "camera": "pan_right",
@@ -192,8 +185,8 @@
       "text": "خرجوا كما تذكر كتب السيرة، أحد عشر رجلاً وأربع نسوة، أمَّروا عليهم عثمان بن مظعون رضي الله عنه.",
       "scripture": "",
       "intro": "",
-      "visual": "A small caravan seen from a distance navigating narrow sandstone paths, figures cloaked in dark wool., Desert mountain pass, pre-dawn cold blue light., long shot, distant figures",
-      "environment": "Desert mountain pass, pre-dawn cold blue light.",
+      "visual": "A narrow sandstone desert pass in pre-dawn blue light, empty, long shot",
+      "environment": "Desert mountain pass, pre-dawn cold blue light",
       "composition": "long shot, distant figures",
       "chars": [],
       "camera": "pull_out",
@@ -204,8 +197,8 @@
       "text": "وكان أول من هاجر بأهله عثمان بن عفان وزوجته رقية بنت رسول الله عليه الصلاة والسلام.",
       "scripture": "",
       "intro": "",
-      "visual": "Unidentifiable veiled traveler adjusting saddlebags on a resting camel beside a rocky desert cliff before dawn., Rugged desert pass, pre-dawn twilight with soft blue and amber hues., medium shot, figure from behind",
-      "environment": "Rugged desert pass, pre-dawn twilight with soft blue and amber hues.",
+      "visual": "Leather saddlebags resting on a kneeling camel beside a rocky desert cliff before dawn, no people, medium shot",
+      "environment": "Rugged desert pass, pre-dawn twilight with soft blue and amber hues",
       "composition": "medium shot, figure from behind",
       "chars": [],
       "camera": "push_in",
@@ -213,7 +206,7 @@
       "sfx": "none"
      },
      {
-      "text": "ساروا ليالٍ متتالية يقطعون دروب تهامة الوعرة، متوجهين نحو ساحل بحر القلزم يبتغون النجاة بدينهم.",
+      "text": "ومضوا حتى وصلوا ساحل بحر القلزم، يبتغون النجاة بدينهم.",
       "scripture": "",
       "intro": "",
       "visual": "Camel footprints sinking deep into coarse coastal sand dunes as the horizon begins to show the first glow of morning., Red Sea coastal desert, early dawn, gusty wind., close-up low angle shot",
@@ -225,7 +218,7 @@
       "sfx": "wind"
      },
      {
-      "text": "وعند شاطئ البحر، هيّأ الله لهم سفينتين تجاريتين تستعدان للإقلاع نحو بلاد الحبشة.",
+      "text": "وعند شاطئ البحر، وجدوا سفينتين تحملانهم إلى بلاد الحبشة.",
       "scripture": "",
       "intro": "",
       "visual": "Two ancient wooden merchant dhows moored along a rugged Red Sea shore with woven sails beginning to catch the morning breeze., Ancient Red Sea shore at dawn, gentle turquoise waves lapping against coral rocks., wide landscape shot",
@@ -240,8 +233,8 @@
       "text": "دفع كلُّ مهاجر نصف دينار ثمناً لأجرته، وصعدوا على عجل في سباقٍ حاسم مع الزمن.",
       "scripture": "",
       "intro": "",
-      "visual": "Ancient early 7th-century gold dinars resting in a traveler's weathered palm over worn ship timbers., Onboard an ancient wooden trading vessel, early morning light., close-up detail shot",
-      "environment": "Onboard an ancient wooden trading vessel, early morning light.",
+      "visual": "Two ancient gold coins resting on worn wooden ship timbers, close-up detail shot",
+      "environment": "Onboard an ancient wooden trading vessel, early morning light",
       "composition": "close-up detail shot",
       "chars": [],
       "camera": "push_in",
@@ -249,7 +242,7 @@
       "sfx": "none"
      },
      {
-      "text": "لكن زعماء مكة تنبهوا للرحيل، فانطلقت خيولهم السريعة تقتفي الأثر لإعادتهم إلى العذاب.",
+      "text": "لكن قريشًا علمت بخروجهم، فأسرعت في تعقّبهم إلى الساحل.",
       "scripture": "",
       "intro": "",
       "visual": "A squad of fierce Arabian horse riders galloping fast across coastal sands kicking up clouds of dust, seen from behind., Bright morning desert coast, harsh sunlight, dusty air., over-the-shoulder dynamic tracking shot",
@@ -278,7 +271,7 @@
     "title": "شائعة رمضان والعودة الصعبة",
     "scenes": [
      {
-      "text": "في شهر رمضانَ من العامِ الخامسِ للبعثة، سرَت شائعةٌ مفاجئةٌ في أرضِ الحبشة، قيلَ فيها إنّ قريشاً كُلَّها أسلَمَت، وعمَّ السلام.",
+      "text": "وفي شهر رمضان من العام الخامس للبعثة، بلغ المهاجرين في أرض الحبشة خبرٌ مفاجئ: أنّ أهل مكة قد أسلموا.",
       "scripture": "",
       "intro": "",
       "visual": "A tranquil Aksumite courtyard at twilight, with ancient stone arches, an incense burner smoking gently, and a desert breeze stirring the curtains, capturing the quiet moment news arrives., Ancient Aksum courtyard, twilight, gentle breeze, historical oil lamps and stone columns, wide establishing shot",
@@ -290,10 +283,10 @@
       "sfx": "wind"
      },
      {
-      "text": "اشتاقت القلوبُ لترابِ الوطن، فتحرّك المهاجرون في شوالَ عائدين، لكنّ المفاجأةَ الصاعقةَ كانت بانتظارهم عند مشارفِ مكة، فالخبرُ كان باطلاً تماماً.",
+      "text": "فرجع بعضهم إلى مكة، وقدموا في شوال، لكنهم حين دنوا منها علموا أنّ الخبر كان باطلًا.",
       "scripture": "",
       "intro": "",
-      "visual": "A small group of wrapped desert travelers seen from a distance behind rocky hilltops, looking out toward the distant, hazy valley of Mecca under a blazing sun., Rocky barren hills surrounding Mecca, daytime, bright desert heat haze, wide landscape shot",
+      "visual": "The hazy distant valley of Mecca seen from rocky hilltops under a blazing sun, no people, wide landscape shot",
       "environment": "Rocky barren hills surrounding Mecca, daytime, bright desert heat haze",
       "composition": "wide landscape shot",
       "chars": [],
@@ -302,7 +295,7 @@
       "sfx": "footsteps"
      },
      {
-      "text": "لم تسلم قريش، بل اشتدَّ غضبُها على المسلمين، ووجدَ العائدونَ أنفسَهم محاصرين بين صحراءَ موحشة، وبلدةٍ يتربّصُ بهم كفارُها في كلِّ زاوية.",
+      "text": "لم يكن أهل مكة قد أسلموا، ووجد العائدون أنفسهم أمام الأذى الذي خرجوا فرارًا منه.",
       "scripture": "",
       "intro": "",
       "visual": "A dramatic close view of cracked dry earth and rugged black basalt stones on the outskirts of Mecca, with the silhouette of distant mud-brick homes far away., Rugged mountainous pass, harsh late afternoon light, dry dusty ground, low angle",
@@ -314,7 +307,7 @@
       "sfx": "none"
      },
      {
-      "text": "أمام هذا الخطر، لم يكن الدخولُ سهلاً، فإما أن يدخلَ الرجلُ متخفياً في ظلامِ الليل، أو يحتمي بجوارِ رجلٍ قويٍّ من قريش.",
+      "text": "فمنهم من رجع إلى الحبشة، ومنهم من دخل مكة مستخفيًا، أو في جوار رجلٍ من قريش.",
       "scripture": "",
       "intro": "",
       "visual": "A quiet narrow alley of ancient Mecca at night, mud-brick walls and wooden gates cast in deep moonlight and dark shadows, completely deserted., Mecca narrow alleyway, night, moonlight, heavy deep shadows, over-the-shoulder",
@@ -326,7 +319,7 @@
       "sfx": "sand"
      },
      {
-      "text": "وهكذا تحوّلت فرحةُ العودةِ إلى محنةٍ قاسية، دفعت المسلمينَ للتفكيرِ سريعاً في نجاةٍ أكبر، وحمايةٍ لا تنكسرُ في هجرةٍ ثانية.",
+      "text": "ثم أذن لهم النبي صلى الله عليه وسلم في الخروج إلى الحبشة مرةً ثانية.",
       "scripture": "",
       "intro": "",
       "visual": "An ancient wooden merchant ship anchored near the rocky Red Sea coast under a dramatic starry night sky, ready for a perilous journey., Red Sea shore, nocturnal, starry sky, gentle rippling dark water against wooden hull, wide establishing shot",
@@ -343,11 +336,11 @@
     "title": "الهجرة الكبرى ووفد قريش",
     "scenes": [
      {
-      "text": "تخيّلوا تلك اللحظة... بعد خيبة العودة، أدرك المسلمون أن مكة لم تعد آمنة، فكان القرار بالرحيل مجددًا وبأعداد أكبر.",
+      "text": "تخيّلوا تلك اللحظة... هذه المرة كان الرحيل بأعدادٍ أكبر بكثير.",
       "scripture": "",
       "intro": "",
-      "visual": "A silhouette of a small caravan of Arabian travellers walking along a sandy desert ridge under a vast twilight sky., Hejaz desert coast, late evening, quiet and cool wind, wide establishing shot",
-      "environment": "Hejaz desert coast, late evening, quiet and cool wind",
+      "visual": "A sandy desert ridge under a vast twilight sky, camel tracks leading toward the coast, no people, wide shot",
+      "environment": "Hejaz desert coast, late evening",
       "composition": "wide establishing shot",
       "chars": [],
       "camera": "drift_right",
@@ -367,7 +360,7 @@
       "sfx": "none"
      },
      {
-      "text": "لكن قريشًا لم تحتمل فكرة نجاتهم، فاجتمع سادتها في دار الندوة، يخططون لمطاردة دبلوماسية سريعة قبل فوات الأوان.",
+      "text": "لكن قريشًا اجتمعت في دار الندوة، واتفقت على أن تجمع الأموال والهدايا وتهديها إلى النجاشي.",
       "scripture": "",
       "intro": "",
       "visual": "A dimly lit ancient stone council room in pre-Islamic Mecca, burning oil lamps casting shadows on empty low wooden benches and stone walls., Dar al-Nadwa interior in ancient Mecca, night, flickering lamplight, medium shot",
@@ -379,10 +372,10 @@
       "sfx": "none"
      },
      {
-      "text": "أرسلت مكة عمرو بن العاص ومعه عبد الله بن أبي ربيعة، محملين بأثمن الهدايا لبطارقة الحبشة.",
+      "text": "وبعثت قريش عمرو بن العاص ومعه عبد الله بن أبي ربيعة بالهدايا، فركبا البحر إلى الحبشة.",
       "scripture": "",
       "intro": "",
-      "visual": "quraish_envoy seen from profile, wrapped in a high-quality dark travelling cloak, overseeing stacks of rich leather goods and wrapped gifts in front of an ancient African palace courtyard., Aksum palace courtyard, early morning, crisp highland light, over-the-shoulder",
+      "visual": "Stacks of rich leather goods and wrapped gifts in the courtyard of an ancient Aksumite stone palace, no people",
       "environment": "Aksum palace courtyard, early morning, crisp highland light",
       "composition": "over-the-shoulder",
       "chars": [
@@ -393,7 +386,7 @@
       "sfx": "footsteps"
      },
      {
-      "text": "دخل الوفد على النجاشي أصحمة، وطلبوا تسليم اللاجئين بحجة أنهم فارقوا دين آبائهم ولم يدخلوا في دين الملك.",
+      "text": "دخل الرسولان على النجاشي أصحمة، وطلبا تسليم المهاجرين بحجة أنهم فارقوا دين قومهم ولم يدخلوا في دين الملك.",
       "scripture": "",
       "intro": "",
       "visual": "Grand Aksumite royal court lined with massive carved wooden pillars, courtiers and bishops standing in long ornate robes., Royal throne room in Aksum, midday, shafts of dusty sunlight through stone lattice windows, wide shot",
@@ -405,7 +398,7 @@
       "sfx": "crowd"
      },
      {
-      "text": "أغرت الهدايا البطارقة، فأشاروا على الملك بإعادتهم فورًا... وهنا بدأت الحكاية الحقيقية وامتحان العدل.",
+      "text": "واتفق وفد قريش مع البطارقة أن يشيروا على الملك بتسليمهم... وهنا بدأ امتحان العدل.",
       "scripture": "",
       "intro": "",
       "visual": "Close-up of ornate golden vessels, precious frankincense burners, and piles of fine leather gifts resting on a woven Ethiopian carpet before court officials., Aksum throne room dais, warm light reflecting off metal and leather, close-up",
@@ -417,11 +410,11 @@
       "sfx": "none"
      },
      {
-      "text": "لكن النجاشي بحكمته رفض تسليمهم، وقرر ألا يقضي في أمرهم أبدًا حتى يسمع حجة المهاجرين بنفسه في البلاط.",
+      "text": "لكن النجاشي رأى أن يدعو المسلمين ليستمع بنفسه إلى ما يقولون.",
       "scripture": "",
       "intro": "",
-      "visual": "najashi seated upon an ornate carved wooden throne with historical East African motifs, wearing a regal golden-embroidered robe, viewed from a side angle., Elevated royal throne platform, soft interior palace lighting, medium shot",
-      "environment": "Elevated royal throne platform, soft interior palace lighting",
+      "visual": "An ornate carved wooden throne with East African motifs on an elevated platform, empty, soft palace light, medium shot",
+      "environment": "Aksumite royal throne platform, interior",
       "composition": "medium shot",
       "chars": [
        "najashi"
@@ -436,11 +429,11 @@
     "title": "مجلس البلاط وسورة مريم",
     "scenes": [
      {
-      "text": "سَادَ الصمتُ أرجاءَ القصرِ العظيم، ونظرَ النجاشيُّ إلى المهاجرينَ وسألَهم: هل معَكم شيءٌ مِمّا جاءَ بهِ نبيُّكم عنِ الله؟",
+      "text": "وفي مجلس الملك، وقد نشر أساقفته مصاحفهم حوله، سأل النجاشي: «هل معك مما جاء به عن الله من شيء؟»",
       "scripture": "",
       "intro": "",
-      "visual": "A grand ancient Aksumite throne room with massive stone pillars, incense smoke drifting in sunbeams, an Ethiopian king in ornate golden robes seated on an elevated carved wooden throne, viewed from side angle., Aksumite palace interior, daylight through tall stone windows, rising incense smoke, wooden carvings, wide establishing shot",
-      "environment": "Aksumite palace interior, daylight through tall stone windows, rising incense smoke, wooden carvings",
+      "visual": "A grand ancient Aksumite throne room with massive stone pillars, incense smoke drifting in sunbeams, a carved wooden throne seen from a side angle, wide shot",
+      "environment": "Aksumite palace interior, daylight through tall stone windows",
       "composition": "wide establishing shot",
       "chars": [
        "najashi"
@@ -450,11 +443,11 @@
       "sfx": "drone"
      },
      {
-      "text": "فقالَ جعفرُ بنُ أبي طالبٍ رضيَ اللهُ عنه: نعم... فطلبَ منهُ الملكُ أن يقرأَ عليهِ ممّا أُنْزِلَ من وحي السماء.",
+      "text": "فقال جعفر بن أبي طالب رضي الله عنه: «نعم». فقال النجاشي: «فاقرأه علي»، فقرأ عليه صدرًا من سورة مريم.",
       "scripture": "",
       "intro": "",
-      "visual": "Over-the-shoulder perspective from behind the Meccan refugees facing the raised throne of the Aksumite court, bishops seated in rows holding large illuminated parchment scrolls., Palace council hall, solemn atmosphere, shafts of warm sunlight, parchment manuscripts, over-the-shoulder",
-      "environment": "Palace council hall, solemn atmosphere, shafts of warm sunlight, parchment manuscripts",
+      "visual": "Aksumite bishops in long ornate robes seated in rows, large illuminated parchment codices spread open on their laps, medium shot",
+      "environment": "Palace council hall, solemn atmosphere, shafts of warm sunlight",
       "composition": "over-the-shoulder",
       "chars": [
        "najashi"
@@ -464,7 +457,7 @@
       "sfx": "none"
      },
      {
-      "text": "تذكرُ كتبُ السيرةِ أنَّ النجاشيَّ بكى حتى اخضلّتْ لحيتُه، وبكتِ الأساقفةُ حولَهُ حتى بلّلوا مصاحفَهم تأثّرًا بما سمعوا.",
+      "text": "قالت أم سلمة: فبكى والله النجاشي حتى اخضلت لحيته، وبكت أساقفته حتى أخضلوا مصاحفهم حين سمعوا ما تلا عليهم.",
       "scripture": "",
       "intro": "",
       "visual": "A row of Christian Aksumite bishops draped in heavy ceremonial vestments, heads bowed in deep emotion, open leather-bound codices resting on their laps, seen from a respectful medium distance., Throne hall, solemn and reverent light, shadows of church leaders in deep thought, medium shot",
@@ -476,11 +469,11 @@
       "sfx": "none"
      },
      {
-      "text": "وهنا نطقَ النجاشيُّ بكلمتِهِ الخالدة: إنَّ هذا والذي جاءَ بهِ عيسى لَيَخْرُجُ مِن مشكاةٍ واحدةٍ نورٍ وهداية!",
+      "text": "ثم قال النجاشي: «إن هذا والذي جاء به عيسى ليخرج من مشكاة واحدة».",
       "scripture": "",
       "intro": "",
-      "visual": "The dignified African king on his carved wooden throne leaning forward with profound conviction, golden Aksumite royal regalia catching the warm beam of light, viewed from low angle profile., Royal throne room, dramatic light shaft illuminating the monarch, carved wood textures",
-      "environment": "Royal throne room, dramatic light shaft illuminating the monarch, carved wood textures",
+      "visual": "A dramatic shaft of light falling on a carved wooden throne and golden Aksumite regalia resting on its armrest",
+      "environment": "Royal throne room, carved wood textures",
       "composition": "low angle",
       "chars": [
        "najashi"
@@ -490,11 +483,11 @@
       "sfx": "boom"
      },
      {
-      "text": "ثم التفتَ إلى وَفْدِ قريشٍ وقال بحزمٍ شديد: انطلِقا، فلا واللهِ لا أُسلِمُهم إليكما أبداً ولا أسمحُ باِئذائهم.",
+      "text": "ثم التفت إلى رسولي قريش وقال: «انطلقا، فلا والله لا أسلمهم إليكما».",
       "scripture": "",
       "intro": "",
-      "visual": "Rich piles of Meccan gifts and fine tanned leathers cast onto the polished stone floor, while a Meccan envoy in a dark travelling cloak stands frozen in silence, seen from behind., Aksumite palace stone floor, scattered diplomatic gift bundles, harsh side shadows, medium shot",
-      "environment": "Aksumite palace stone floor, scattered diplomatic gift bundles, harsh side shadows",
+      "visual": "Rich piles of gifts and fine tanned leathers lying on the polished stone floor of the Aksumite palace, harsh side shadows, no people",
+      "environment": "Aksumite palace stone floor",
       "composition": "medium shot",
       "chars": [
        "quraish_envoy"
@@ -504,11 +497,11 @@
       "sfx": "none"
      },
      {
-      "text": "خرجَ عمرو بنُ العاصِ حانقًا مِن المجلس، ولكنَّ دهاءَهُ لم يستسلم، فدبّرَ في نفسِهِ خطةً أشدَّ مكرًا لليومِ التالي.",
+      "text": "فلما خرج رسولا قريش من عنده، قال عمرو بن العاص: «والله لآتينه غدًا عنهم بما أستأصل به خضراءهم».",
       "scripture": "",
       "intro": "",
-      "visual": "Silhouetted figures of two Meccan emissaries in Arabian desert cloaks departing through the massive wooden gates of the Aksumite stone palace into the late afternoon haze., Palace exterior gate, dusty courtyard, warm sunset glow, lengthening shadows, wide shot",
-      "environment": "Palace exterior gate, dusty courtyard, warm sunset glow, lengthening shadows",
+      "visual": "Massive wooden gates of an ancient Aksumite stone palace half-open onto a dusty courtyard at sunset, no people, wide shot",
+      "environment": "Palace exterior gate, warm sunset glow, long shadows",
       "composition": "wide shot",
       "chars": [
        "quraish_envoy"
@@ -523,11 +516,11 @@
     "title": "امتحان العود ومؤامرة اليوم التالي",
     "scenes": [
      {
-      "text": "في الصباح التالي، عادَ مبعوثُ قريشٍ إلى البلاطِ بمكيدةٍ جديدة، ليُشعلَ الخلافَ حولَ عقيدةِ المسلمينَ في عيسى بنِ مريم.",
+      "text": "ومن الغد عاد عمرو إلى النجاشي فقال: «أيها الملك، إنهم يقولون في عيسى بن مريم قولًا عظيمًا، فأرسل إليهم فسلهم عما يقولون فيه».",
       "scripture": "",
       "intro": "",
-      "visual": "A clever Meccan envoy in his thirties, wrapped in a high-quality dark desert travelling cloak over a fine Arabian tunic, viewed from behind as he stands firmly before a grand royal hall., Grand Aksumite royal palace hall, morning light streaming through stone carved windows, polished stone floor., over-the-shoulder shot from behind the envoy facing the throne room",
-      "environment": "Grand Aksumite royal palace hall, morning light streaming through stone carved windows, polished stone floor.",
+      "visual": "A grand Aksumite royal hall, morning light streaming through carved stone windows onto a polished stone floor, no people",
+      "environment": "Aksumite royal palace hall, morning",
       "composition": "over-the-shoulder shot from behind the envoy facing the throne room",
       "chars": [
        "quraish_envoy"
@@ -537,11 +530,11 @@
       "sfx": "footsteps"
      },
      {
-      "text": "استدعى النجاشيُّ المهاجرينَ مرةً أخرى... فاجتمعوا في حيرة، لكنهم اتّفقوا على الصدقِ التام، مهما كانت العواقبُ أمامَ الملِك.",
+      "text": "فأرسل النجاشي إلى المهاجرين مرةً أخرى، فاجتمعوا وقالوا: «نقول والله ما قال الله، وما جاءنا به نبينا، كائنًا في ذلك ما هو كائن».",
       "scripture": "",
       "intro": "",
-      "visual": "An African king in his forties with dignified posture, dark brown skin, regal golden-embroidered Aksumite royal robe, seated on an ornate wooden throne with historical East African carvings, seen from a distance., Aksumite throne room, morning sunlight, silent priests holding illuminated manuscripts in the background., wide establishing shot of the royal court",
-      "environment": "Aksumite throne room, morning sunlight, silent priests holding illuminated manuscripts in the background.",
+      "visual": "Aksumite throne room in morning sunlight, silent priests holding illuminated manuscripts beside an empty ornate wooden throne",
+      "environment": "Aksumite throne room, morning sunlight",
       "composition": "wide establishing shot of the royal court",
       "chars": [
        "najashi"
@@ -551,11 +544,11 @@
       "sfx": "none"
      },
      {
-      "text": "سألهم الملِك، فجاءَ الجوابُ حاسمًا دونَ مواربة: هو عبدُ اللهِ ورسولُه، وروحُه وكلمتُه التي ألقاها إلى مريمَ العذراء.",
+      "text": "فلما سألهم الملك عن عيسى بن مريم، قال جعفر: «نقول كما قال الله: هو كلمته وروحه ألقاها إلى العذراء البتول».",
       "scripture": "",
       "intro": "",
-      "visual": "Distant unidentifiable silhouettes of desert travelers standing respectfully before the high dais in an ancient African hall., Dim royal stone hall, shafts of early sun striking the polished stone tiles, solemn atmosphere., low angle shot looking towards the center of the hall",
-      "environment": "Dim royal stone hall, shafts of early sun striking the polished stone tiles, solemn atmosphere.",
+      "visual": "A dim royal stone hall, shafts of early sun striking polished stone tiles before a high dais, no people, low angle",
+      "environment": "Dim royal stone hall, solemn atmosphere",
       "composition": "low angle shot looking towards the center of the hall",
       "chars": [],
       "camera": "pan_right",
@@ -563,7 +556,7 @@
       "sfx": "none"
      },
      {
-      "text": "سادَ صمتٌ مهيبٌ في القاعة... انحنى النجاشيُّ فالتقطَ عودًا صغيرًا من الأرض، ونظرَ إلى الحاضرينَ بعينينِ واثقتين.",
+      "text": "فضرب النجاشي بيده إلى الأرض، فأخذ منها عودًا صغيرًا.",
       "scripture": "",
       "intro": "",
       "visual": "A detailed close-up of a regal hand adorned with a simple carved stone ring picking up a small wooden twig from the stone floor., Aksumite palace stone floor, warm morning dust motes drifting in sunbeams., extreme close-up on the ground and hands",
@@ -577,11 +570,11 @@
       "sfx": "drone"
      },
      {
-      "text": "رفعَ العودَ وقال: ما عدا عيسى بنُ مريمَ ما قلتُم بمقدارِ هذا العود، مؤكدًا توافقَ الحقِ بين الرسالتين.",
+      "text": "ثم قال: «والله ما عدا عيسى بن مريم ما قلت هذا العود»، أي أن قوله لم يزد على حقيقة عيسى بمقدار هذا العود.",
       "scripture": "",
       "intro": "",
-      "visual": "The African king in profile on his wooden throne, holding a thin wooden splinter horizontally before him with deep contemplation., High-ceilinged stone chamber, ornate Ethiopian architectural columns behind him., medium profile shot",
-      "environment": "High-ceilinged stone chamber, ornate Ethiopian architectural columns behind him.",
+      "visual": "A thin wooden twig lying on the carved armrest of an ornate wooden throne, warm light, close-up",
+      "environment": "High-ceilinged Aksumite stone chamber",
       "composition": "medium profile shot",
       "chars": [
        "najashi"
@@ -591,7 +584,7 @@
       "sfx": "chime"
      },
      {
-      "text": "ثم أعلنَ أمانَه المطلقَ للمسلمينَ في أرضِه، رافضًا جبالَ الذهب، وردَّ هدايا قريشٍ خائبةً إلى مكة.",
+      "text": "ثم أعلن أن المهاجرين آمنون في أرضه، وقال إنه ما يحب أن له جبلًا من ذهب وأنه آذى رجلًا منهم، وأمر بردّ هدايا قريش، فخرج رسولاها مردودًا عليهما ما جاءا به.",
       "scripture": "",
       "intro": "",
       "visual": "Richly embroidered leather pouches, heaps of carved red leathers, and golden tribute chests lying rejected on the stone floor before the palace exit., Palace entrance corridor, bright daylight pouring from outside, empty space around the discarded gifts., close-up of gifts on the ground with palace portal in background",
@@ -620,11 +613,11 @@
       "sfx": "wind"
      },
      {
-      "text": "وهنا انطلقَ الزبيرُ بنُ العوّامِ رضيَ اللهُ عنه، فسبحَ عبرَ النهرِ على قِربةٍ منفوخة، ليراقبَ المعركةَ، حتى عادَ مبشّرًا بانتصارِ النجاشي.",
+      "text": "وهنا تطوّع الزبير بن العوام رضي الله عنه، وكان من أحدثهم سنًّا، فسبح في النيل على قربةٍ منفوخة حتى حضر الوقعة، ثم عاد يبشّرهم بانتصار النجاشي.",
       "scripture": "",
       "intro": "",
-      "visual": "A wide shot of a wide ancient river flowing through African cliffs; a tiny silhouette in the water swims across holding an inflated leather water skin, dust and distant battle smoke on the far horizon., River valley in East Africa, late afternoon, hazy sunlight and battle smoke in the distant hills, wide panoramic shot",
-      "environment": "River valley in East Africa, late afternoon, hazy sunlight and battle smoke in the distant hills",
+      "visual": "A wide ancient river flowing between East African cliffs, an inflated leather waterskin on the riverbank, distant battle smoke on the horizon, no people, wide panoramic shot",
+      "environment": "River valley in East Africa, late afternoon, hazy sunlight",
       "composition": "wide panoramic shot",
       "chars": [],
       "camera": "pan_right",
@@ -632,7 +625,7 @@
       "sfx": "battle"
      },
      {
-      "text": "بقيَ أولئك المهاجرونَ في رعايةِ الملكِ الصالح، يحفظونَ بذرةَ المجتمعِ الأولى، حتى أذِنَ اللهُ باجتماعِ الشملِ في المدينةِ المنوّرة.",
+      "text": "وحين بلغ المهاجرين خبرُ هجرة النبي صلى الله عليه وسلم إلى المدينة، عاد منهم ثلاثة وثلاثون رجلًا وثماني نسوة.",
       "scripture": "",
       "intro": "",
       "visual": "A serene coastal camp along the Red Sea shore at sunrise; wooden trading dhows anchored peacefully near sandy dunes, soft golden morning light reflecting on water., Red Sea shore, sunrise, calm sea breeze, wooden vintage ships, wide landscape shot",
@@ -644,7 +637,7 @@
       "sfx": "none"
      },
      {
-      "text": "عادتِ القوافلُ بعدَ سنواتٍ طويلة، ليلتقي المهاجرون بالنبي صلى الله عليه وسلم عقب فتح خيبر.",
+      "text": "وأقام من أقام منهم عند النجاشي في خير دار، مع خير جار.",
       "scripture": "",
       "intro": "",
       "visual": "A desert caravan trail seen from an elevated angle; Arabian camels walking slowly across stony desert hills heading toward an oasis valley lined with distant date palms., Hejaz desert corridor approaching Medina, midday, warm clear sunlight, distant palm groves, high angle wide shot",
@@ -695,11 +688,9 @@
    }
   ],
   "thumbnail": {
-   "visual": "A grand, dimly-lit stone throne room in ancient Aksum, showing the silhouette of King Najashi holding a small wooden twig, facing a respectful scholar from behind, with golden gifts cast aside on the stone floor.",
-   "text": "هجرة أنقذت أمة",
-   "chars": [
-    "najashi"
-   ]
+   "visual": "A grand dimly-lit stone throne room in ancient Aksum, an empty ornate carved wooden throne, a small wooden twig lying on the stone floor before it, golden gifts cast aside, no people",
+   "text": "ملكٌ لا يُظلم عنده أحد",
+   "chars": []
   },
   "sources": [
    {
@@ -720,7 +711,7 @@
     "angle": "كيف كاد عود صغير من الخشب أن يشعل حرباً دبلوماسية في بلاط أكسوم.",
     "scenes": [
      {
-      "text": "صلّوا على النبي، عليه الصلاة والسلام. ماذا تفعل لو طلب منك ملك مسيحي أن تحدد موقفك في المسيح وأنت لاجئ في قصره؟",
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. ماذا تفعل لو سألك ملكٌ عن عيسى ابن مريم وأنت لاجئٌ في أرضه؟",
       "scripture": "",
       "intro": "",
       "image_from": 39,
@@ -736,11 +727,11 @@
       ]
      },
      {
-      "text": "في بلاط أكسوم، وقف المسلمون أمام النجاشي في محنة جديدة لا ترحم.",
+      "text": "في بلاط أكسوم، وقف المسلمون أمام النجاشي من جديد.",
       "scripture": "",
       "intro": "",
       "image_from": 38,
-      "visual": "Medium wide shot of a group of travelers standing respectfully inside a stone palace hall, figures seen from behind and profile in warm torchlight.",
+      "visual": "An empty stone palace hall in warm torchlight, polished floor and carved pillars, medium wide shot",
       "chars": [],
       "camera": "drift_left",
       "sfx": "none",
@@ -752,7 +743,7 @@
       ]
      },
      {
-      "text": "سألهم الملِك بحزم عن عقيدتهم في عيسى بن مريم عليه السلام.",
+      "text": "فسألهم الملك عمّا يقولون في عيسى بن مريم عليه السلام.",
       "scripture": "",
       "intro": "",
       "image_from": 38,
@@ -768,7 +759,7 @@
       ]
      },
      {
-      "text": "فجاء الجواب حاسماً دون مواربة: هو عبد الله ورسوله.",
+      "text": "فقال جعفر بن أبي طالب: «نقول كما قال الله: هو كلمته وروحه ألقاها إلى العذراء البتول».",
       "scripture": "",
       "intro": "",
       "image_from": 38,
@@ -784,7 +775,7 @@
       ]
      },
      {
-      "text": "ساد صمت مهيب في القاعة، وأطرق الملك برهة طويلة.",
+      "text": "وكان أساقفة الملك وبطارقته حوله يسمعون.",
       "scripture": "",
       "intro": "",
       "image_from": 39,
@@ -799,7 +790,7 @@
       ]
      },
      {
-      "text": "وهنا انحنى النجاشي فالتقط عوداً صغيراً من الأرض.",
+      "text": "فضرب النجاشي بيده إلى الأرض، فأخذ منها عودًا.",
       "scripture": "",
       "intro": "",
       "image_from": 39,
@@ -814,7 +805,7 @@
       ]
      },
      {
-      "text": "ورفع العود قائلاً: ما عدا عيسى ما قلتم بمقدار هذا العود!",
+      "text": "ثم قال: «والله ما عدا عيسى بن مريم ما قلت هذا العود».",
       "scripture": "",
       "intro": "",
       "image_from": 40,
@@ -866,7 +857,7 @@
       "مواجهة بلاط أكسوم وعود النجاشي الصغير"
      ],
      "best": 0,
-     "hook_line": "ماذا تفعل لو طلب منك ملك مسيحي أن تحدد موقفك في المسيح؟",
+     "hook_line": "ماذا تفعل لو سألك ملكٌ عن عيسى ابن مريم وأنت لاجئٌ في أرضه؟",
      "screen_hook": "عود خشب أنقذ المسلمين!",
      "hashtags": [
       "#Shorts",
@@ -882,7 +873,7 @@
     "angle": "شائعة غيرت حسابات المهاجرين",
     "scenes": [
      {
-      "text": "صلّوا على النبي، عليه الصلاة والسلام. شائعة كاذبة أفزعت مهاجري الحبشة!",
+      "text": "صلّوا على النبي، عليه الصلاة والسلام. خبرٌ كاذب أعاد مهاجري الحبشة إلى مكة!",
       "scripture": "",
       "intro": "",
       "image_from": 16,
@@ -901,7 +892,7 @@
       "scripture": "",
       "intro": "",
       "image_from": null,
-      "visual": "A silhouette of a traveler looking toward the horizon from a rocky hill at dusk.",
+      "visual": "A rocky hill at dusk overlooking a vast desert horizon, no people",
       "chars": [],
       "camera": "drift_left",
       "sfx": "none",
@@ -912,11 +903,11 @@
       ]
      },
      {
-      "text": "فحزموا أمتعتهم عائدين على عجالة.",
+      "text": "فرجع بعضهم إلى مكة.",
       "scripture": "",
       "intro": "",
       "image_from": 17,
-      "visual": "A small group of travelers packing simple leather bags under sparse acacia trees.",
+      "visual": "Simple leather travel bags lying under sparse acacia trees, no people",
       "chars": [],
       "camera": "pan_left",
       "sfx": "footsteps",
@@ -931,7 +922,7 @@
       "scripture": "",
       "intro": "",
       "image_from": 18,
-      "visual": "Distant view of Meccan riders blocking a desert path near rocky cliffs.",
+      "visual": "Rocky hills around Mecca under harsh sun, an empty desert path near the cliffs",
       "chars": [],
       "camera": "push_in",
       "sfx": "horses",
@@ -942,11 +933,11 @@
       ]
      },
      {
-      "text": "وجدوا أنفسهم محاصرين من جديد.",
+      "text": "فقد كان الخبر باطلًا.",
       "scripture": "",
       "intro": "",
       "image_from": 18,
-      "visual": "A wide desert horizon with dark silhouettes of guards patrolling a valley.",
+      "visual": "A wide desert valley horizon under a darkening sky, no people",
       "chars": [],
       "camera": "drift_right",
       "sfx": "wind",
@@ -957,7 +948,7 @@
       ]
      },
      {
-      "text": "فلم تكن العودة سحابة صيف عابرة.",
+      "text": "فمنهم من رجع إلى الحبشة،",
       "scripture": "",
       "intro": "",
       "image_from": 20,
@@ -972,11 +963,11 @@
       ]
      },
      {
-      "text": "بل بداية محنة جديدة تحتار فيها العقول.",
+      "text": "ومنهم من دخل مكة مستخفيًا، أو في جوار رجلٍ من قريش.",
       "scripture": "",
       "intro": "",
       "image_from": 21,
-      "visual": "Distant silhouette of people walking back toward a rocky mountain pass in twilight.",
+      "visual": "Narrow alley of ancient mud-brick houses at dusk, wooden doors, empty",
       "chars": [],
       "camera": "pan_right",
       "sfx": "footsteps",
@@ -987,7 +978,7 @@
       ]
      },
      {
-      "text": "كيف واجهوا تلك الخدعة الاستخباراتية؟",
+      "text": "ثم خرجوا إلى الحبشة مرةً ثانية، في أكثر من ثمانين رجلًا.",
       "scripture": "",
       "intro": "",
       "image_from": 22,
@@ -1024,8 +1015,8 @@
       "قصة الشائعة التي قلبت موازين الهجرة الأولى"
      ],
      "best": 0,
-     "hook_line": "شائعة واحدة كادت تعيد المهاجرين إلى جحيم مكة!",
-     "screen_hook": "شائعة كاذبة أفزعت المهاجرين!",
+     "hook_line": "خبرٌ واحد كاذب أعاد المهاجرين إلى مكة!",
+     "screen_hook": "خبرٌ كاذب أعادهم!",
      "hashtags": [
       "#Shorts",
       "#الهجرة_الأولى",
@@ -1086,5 +1077,6 @@
   "label_end": "",
   "language": "ar",
   "scripture_tag": "ترجمة فاندايك"
- }
+ },
+ "script_approved": true
 }
