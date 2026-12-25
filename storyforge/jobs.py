@@ -1004,7 +1004,7 @@ def stage_plan(job, deadline):
     plan["scripture_tag"] = lang.s(job, "scripture_tag")
     if lang.is_ar(job):
         plan["label_start"] = lang.s(job, "label_start_bible").format(source=src) if job["profile"] == "bible" else ""
-        plan["label_end"] = lang.s(job, "label_end")
+        plan["label_end"] = lang.s(job, "label_end") if prof["label_end"] else ""
     for w in plan.get("warnings", []):
         log(job, w, "warn")
     job["plan"] = plan
@@ -1289,6 +1289,8 @@ def stage_render_long(job, deadline):
                     with_music=_chan(job, "music", True))
     audio.write_wav(wd / "long.wav", mix)
     marks = chapter_marks(job, timing)
+    if not profiles.get(job["profile"])["label_end"]:  # profile without an end label (also for older plans)
+        job["plan"]["label_end"] = ""
     render_long.build_ass(job["plan"], timing["words"], marks, ref_marks(scenes, timing), total, wd / "long.ass")
     render_long.srt(timing["words"], wd / "long.srt")
     imap = job["plan"]["img_map"]

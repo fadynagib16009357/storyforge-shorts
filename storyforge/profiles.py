@@ -282,7 +282,9 @@ PROFILES = {
         "voice": "ar-VoiceTut-Mohammed", "short_voice": "ar-VoiceTut-Mohammed", "mood": "desert", "category_id": "27",
         "tags": ["تاريخ العرب", "التاريخ العربي", "حكايات التاريخ", "تاريخ", "قصص تاريخية", "الأندلس", "التاريخ الإسلامي",
                  "وثائقي"],
-        "label_start": "", "label_end": "صور وتعليق صوتي بالذكاء الاصطناعي · مشاهد تخيلية وليست صورًا تاريخية",
+        # owner 2026-12-25: no "AI-generated" text on screen at the end of the videos (the upload keeps YouTube's
+        # synthetic-media flag and the description note)
+        "label_start": "", "label_end": "",
         "charts": True, "quick_shorts": True,
         "hook_example": "سقطت غرناطة دون معركة كبيرة.",
         "short_cta": 'watch the full video, ending with exactly: "الحكاية كاملة على القناة."',
