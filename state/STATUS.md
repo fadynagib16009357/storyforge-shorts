@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-25T04:58:14+00:00
+Updated: 2026-12-25T05:10:53+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **حاتم الطائي: أكرم العرب** — retrying · plan · 2% — 'plan' failed; retrying in the next run
+- **حاتم الطائي: أكرم العرب** — held · images · 15% — Waiting for the script review (approve_script)
 - **حاتم الطائي: أكرم العرب** — held · images · 15% — Waiting for the script review (approve_script)
 - **auto** — cancelled · plan · 0% — Cancelled by you
 - **auto** — cancelled · plan · 0% — Cancelled by you
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-25T04:58:14+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-25T05:10:53+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
