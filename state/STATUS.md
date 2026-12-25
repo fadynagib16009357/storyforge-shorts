@@ -1,5 +1,5 @@
 # StoryForge status
-Updated: 2026-12-25T17:10:57+00:00
+Updated: 2026-12-25T17:13:44+00:00
 
 - Upload mode: **hold**  |  first batch approved: **False**
 - Queue: awaiting_approval: 5, ready: 20
@@ -23,7 +23,7 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Topic jobs (long video + Shorts)
 
-- **الهجرة إلى المدينة: الرحلة التي بدأ بها التاريخ الهجري** — waiting · verify · 97% — YouTube is still processing 1 video(s)
+- **الهجرة إلى المدينة: الرحلة التي بدأ بها التاريخ الهجري** — done · done · 100% — Finished — see the related-video step for each Short
 - **حاتم الطائي: أكرم العرب** — done · done · 100% — Finished — see the related-video step for each Short
 - **حاتم الطائي: أكرم العرب** — cancelled · images · 15% — Cancelled by you
 - **auto** — cancelled · plan · 0% — Cancelled by you
@@ -34,5 +34,5 @@ Download them from the draft release **StoryForge video queue** (Releases page),
 
 ## Last run log
 ```
-[2026-12-25T17:10:57+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
+[2026-12-25T17:13:44+00:00] this run was used by a topic job; fiction Shorts production resumes when no job is active
 ```
