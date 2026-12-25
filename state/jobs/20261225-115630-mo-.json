@@ -19,9 +19,9 @@
  "also_upload": "",
  "created": "2026-12-25T11:56:30+00:00",
  "status": "running",
- "stage": "render_long",
- "progress": 55,
- "detail": "Paused: not enough time left in this run for rendering the 6-minute video (~9 min). Continues automatically in the next run.",
+ "stage": "thumbnail",
+ "progress": 70,
+ "detail": "Making the thumbnail",
  "attempts": {},
  "errors": [
   {
@@ -57,7 +57,8 @@
   "[2026-12-25T15:26:07+00:00] restored saved work files from the previous run",
   "[2026-12-25T16:14:28+00:00] restored saved work files from the previous run",
   "[2026-12-25T16:57:55+00:00] narration: 6.3 min at speed 0.90, 753 timed words, voice ar-VoiceTut-Mohammed (voxcpm)",
-  "[2026-12-25T17:02:54+00:00] restored saved work files from the previous run"
+  "[2026-12-25T17:02:54+00:00] restored saved work files from the previous run",
+  "[2026-12-25T17:10:13+00:00] long video rendered in 370s: 1920x1080, 6.3 min"
  ],
  "assets": {
   "shorts": [
@@ -78,7 +79,13 @@
     "title": "الشائعة التي خدعت مهاجري الحبشة الأوائل"
    }
   ],
-  "work": "941708974"
+  "work": "941763124",
+  "long": {
+   "file": "20261225-115630-mo--long.mp4",
+   "asset": "941761338",
+   "sha256": "467b7bc4d630ace3d6bc8ef0a580b943c75a00de00e66157d3ea1c92b35e8c59",
+   "duration": 379.9
+  }
  },
  "youtube": {
   "shorts": [
@@ -114,7 +121,7 @@
  },
  "tts_engine": "voxcpm",
  "shorts_first": "done",
- "updated": "2026-12-25T17:02:54+00:00",
+ "updated": "2026-12-25T17:10:33+00:00",
  "plan": {
   "title": "الهجرة الأولى: كيف أنقذت أرض الحبشة دعوة الإسلام؟",
   "logline": "قبل الهجرة إلى المدينة بسنوات، قطع أوائل المسلمين البحر نحو مملكة أكسوم بحثاً عن العدل، في رحلة دبلوماسية وروحية أسست لبقاء الإسلام.",
@@ -1192,5 +1199,35 @@
    45
   ]
  },
- "script_approved": true
+ "script_approved": true,
+ "chapters": [
+  [
+   0.0,
+   "أرض لا يُظلم فيها أحد"
+  ],
+  [
+   51.0,
+   "الرحيل السري عبر البحر"
+  ],
+  [
+   108.4,
+   "شائعة رمضان والعودة الصعبة"
+  ],
+  [
+   143.6,
+   "الهجرة الكبرى ووفد قريش"
+  ],
+  [
+   198.6,
+   "مجلس البلاط وسورة مريم"
+  ],
+  [
+   251.8,
+   "امتحان العود ومؤامرة اليوم التالي"
+  ],
+  [
+   312.8,
+   "ما بعد الحبشة: أثر القرار"
+  ]
+ ]
 }
