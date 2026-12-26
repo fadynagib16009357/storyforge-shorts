@@ -18,14 +18,15 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-17T21:12:06+00:00",
- "status": "running",
- "stage": "publish",
- "progress": 92,
- "detail": "2 Shorts already published today; the next one goes out Sat 14:00 UTC",
+ "status": "waiting",
+ "stage": "verify",
+ "progress": 97,
+ "detail": "YouTube is still processing 1 video(s)",
  "attempts": {},
  "errors": [],
  "warnings": [
-  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/aGYaNkEUTtI/edit → 'Related video' → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide” (https://youtu.be/KZVZ3vqwfNc) → Save."
+  "ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/aGYaNkEUTtI/edit → 'Related video' → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide” (https://youtu.be/KZVZ3vqwfNc) → Save.",
+  "ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hGEeuBmUn2A/edit → 'Related video' → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide” (https://youtu.be/KZVZ3vqwfNc) → Save."
  ],
  "log": [
   "[2026-12-17T21:12:06+00:00] job created for body-decoded: How to go from 0 to 30 push-ups (fitness, 10 long min, 2 Shorts, publish=auto)",
@@ -51,7 +52,9 @@
   "[2026-12-24T15:17:05+00:00] Short 1 uploaded: https://youtube.com/shorts/aGYaNkEUTtI (public). Related video: manual_required",
   "[2026-12-24T15:17:05+00:00] ACTION NEEDED for Short 1: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/aGYaNkEUTtI/edit → 'Related video' → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide” (https://youtu.be/KZVZ3vqwfNc) → Save.",
   "[2026-12-25T17:13:44+00:00] restored saved work files from the previous run",
-  "[2026-12-26T16:27:35+00:00] restored saved work files from the previous run"
+  "[2026-12-26T16:27:35+00:00] restored saved work files from the previous run",
+  "[2026-12-26T16:27:53+00:00] Short 2 uploaded: https://youtube.com/shorts/hGEeuBmUn2A (public). Related video: manual_required",
+  "[2026-12-26T16:27:53+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hGEeuBmUn2A/edit → 'Related video' → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide” (https://youtu.be/KZVZ3vqwfNc) → Save."
  ],
  "assets": {
   "shorts": [
@@ -98,7 +101,31 @@
     },
     "playlist": "Push-Ups",
     "comment_id": "Ugx6ePPj3UCTdt0t6kl4AaABAg",
-    "pin": "posted; pin it in Studio (the API can't pin)"
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "processed",
+    "views": 408,
+    "is_short": true
+   },
+   {
+    "n": 2,
+    "video_id": "hGEeuBmUn2A",
+    "url": "https://youtube.com/shorts/hGEeuBmUn2A",
+    "privacy": "public",
+    "uploaded_at": "2026-12-26T16:27:52+00:00",
+    "title": "Wall, Bench, Knees, Floor: The Push-Up Ladder",
+    "related": {
+     "status": "manual_required",
+     "short_id": "hGEeuBmUn2A",
+     "long_id": "KZVZ3vqwfNc",
+     "instructions": "In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hGEeuBmUn2A/edit → 'Related video' → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide” (https://youtu.be/KZVZ3vqwfNc) → Save.",
+     "doc": "https://support.google.com/youtube/answer/14075157"
+    },
+    "playlist": "Push-Ups",
+    "comment_id": "UgzUZPAVJADFiAZIuSx4AaABAg",
+    "pin": "posted; pin it in Studio (the API can't pin)",
+    "upload_status": "uploaded",
+    "views": 0,
+    "is_short": false
    }
   ],
   "long": {
@@ -110,10 +137,12 @@
    "thumbnail": "set",
    "comment_id": "UgytI9qvmEsToMZBINB4AaABAg",
    "pin": "posted; pin it in Studio (the API can't pin)",
-   "captions": "skipped to save YouTube quota (burned-in captions)"
+   "captions": "skipped to save YouTube quota (burned-in captions)",
+   "upload_status": "processed",
+   "views": 128
   }
  },
- "updated": "2026-12-26T16:27:35+00:00",
+ "updated": "2026-12-26T16:27:55+00:00",
  "plan": {
   "title": "How to Go From 0 to 30 Push-Ups: The Complete Guide",
   "logline": "A ladder from the first push-up to thirty, with the form, the plan and the recovery.",
@@ -1492,5 +1521,6 @@
     "related_video": "After uploading, open the Short in YouTube Studio → Related video → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide”."
    }
   ]
- }
+ },
+ "verify_tries": 1
 }
