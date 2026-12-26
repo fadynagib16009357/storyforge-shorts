@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-17T21:12:06+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -55,7 +55,9 @@
   "[2026-12-26T16:27:35+00:00] restored saved work files from the previous run",
   "[2026-12-26T16:27:53+00:00] Short 2 uploaded: https://youtube.com/shorts/hGEeuBmUn2A (public). Related video: manual_required",
   "[2026-12-26T16:27:53+00:00] ACTION NEEDED for Short 2: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/hGEeuBmUn2A/edit → 'Related video' → choose “How to Go From 0 to 30 Push-Ups: The Complete Guide” (https://youtu.be/KZVZ3vqwfNc) → Save.",
-  "[2026-12-26T16:30:29+00:00] restored saved work files from the previous run"
+  "[2026-12-26T16:30:29+00:00] restored saved work files from the previous run",
+  "[2026-12-26T16:30:49+00:00] publishing verified: KZVZ3vqwfNc=public, aGYaNkEUTtI=public, hGEeuBmUn2A=public",
+  "[2026-12-26T16:30:49+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -104,7 +106,7 @@
     "comment_id": "Ugx6ePPj3UCTdt0t6kl4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
     "upload_status": "processed",
-    "views": 408,
+    "views": 400,
     "is_short": true
    },
    {
@@ -124,9 +126,9 @@
     "playlist": "Push-Ups",
     "comment_id": "UgzUZPAVJADFiAZIuSx4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -143,7 +145,7 @@
    "views": 128
   }
  },
- "updated": "2026-12-26T16:30:29+00:00",
+ "updated": "2026-12-26T16:30:49+00:00",
  "plan": {
   "title": "How to Go From 0 to 30 Push-Ups: The Complete Guide",
   "logline": "A ladder from the first push-up to thirty, with the form, the plan and the recovery.",
@@ -1523,5 +1525,5 @@
    }
   ]
  },
- "verify_tries": 1
+ "verify_tries": 2
 }
