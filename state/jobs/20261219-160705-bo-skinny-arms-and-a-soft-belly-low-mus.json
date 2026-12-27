@@ -18,10 +18,10 @@
  "first": false,
  "also_upload": "",
  "created": "2026-12-19T16:07:05+00:00",
- "status": "running",
- "stage": "verify",
- "progress": 97,
- "detail": "YouTube is still processing 1 video(s)",
+ "status": "done",
+ "stage": "done",
+ "progress": 100,
+ "detail": "Finished — see the related-video step for each Short",
  "attempts": {},
  "errors": [],
  "warnings": [
@@ -76,7 +76,9 @@
   "[2026-12-27T14:40:44+00:00] restored saved work files from the previous run",
   "[2026-12-27T14:41:04+00:00] Short 3 uploaded: https://youtube.com/shorts/DiuqFTFU1hc (public). Related video: manual_required",
   "[2026-12-27T14:41:04+00:00] ACTION NEEDED for Short 3: In YouTube Studio: Content → Shorts → open https://studio.youtube.com/video/DiuqFTFU1hc/edit → 'Related video' → choose “Skinny Arms, Soft Belly? Fix This First” (https://youtu.be/k2uqnSnZRaI) → Save.",
-  "[2026-12-27T14:43:41+00:00] restored saved work files from the previous run"
+  "[2026-12-27T14:43:41+00:00] restored saved work files from the previous run",
+  "[2026-12-27T14:43:57+00:00] publishing verified: k2uqnSnZRaI=public, q6VHhJMo9O0=public, Qn0834Vlpik=public, DiuqFTFU1hc=public",
+  "[2026-12-27T14:43:57+00:00] job finished"
  ],
  "assets": {
   "shorts": [
@@ -160,7 +162,7 @@
     "comment_id": "UgwRyQLWtA7xuOdVfCt4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
     "upload_status": "processed",
-    "views": 191,
+    "views": 189,
     "is_short": true
    },
    {
@@ -180,9 +182,9 @@
     "playlist": "Muscle Science",
     "comment_id": "UgyHBkJ21VAkeBOb6KR4AaABAg",
     "pin": "posted; pin it in Studio (the API can't pin)",
-    "upload_status": "uploaded",
+    "upload_status": "processed",
     "views": 0,
-    "is_short": false
+    "is_short": true
    }
   ],
   "long": {
@@ -200,7 +202,7 @@
    "views": 98
   }
  },
- "updated": "2026-12-27T14:43:41+00:00",
+ "updated": "2026-12-27T14:43:57+00:00",
  "plan": {
   "title": "Skinny Arms, Soft Belly? Fix This First",
   "logline": "If your weight is normal, the problem is missing muscle, not extra weight.",
@@ -1718,5 +1720,5 @@
    }
   ]
  },
- "verify_tries": 3
+ "verify_tries": 4
 }
